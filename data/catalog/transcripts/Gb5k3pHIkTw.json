@@ -1,33 +1,33 @@
 {
  "id": "Gb5k3pHIkTw",
- "model": "gemini-3.5-flash-lite",
- "created_at": "2026-10-06T17:04:59.298469Z",
+ "model": "gpt-6.3-astra, gemini-3.5-flash-lite",
+ "created_at": "2026-12-18T18:11:13.376185Z",
  "duration": 2914.7,
  "chunks": 4,
  "chunk_info": [
   {
    "start": 0.0,
    "end": 718.8495,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T17:04:59.298469Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T18:11:13.376185Z",
    "problem": null,
-   "segment_count": 24
+   "segment_count": 44
   },
   {
    "start": 718.8495,
    "end": 1439.0149999999999,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T17:04:59.298469Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T18:11:13.376185Z",
    "problem": null,
-   "segment_count": 75
+   "segment_count": 36
   },
   {
    "start": 1439.0149999999999,
    "end": 2157.4750000000004,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T17:04:59.298469Z",
-   "problem": "timestamps overran the clip by 16% (rescaled)",
-   "segment_count": 32
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T18:11:13.376185Z",
+   "problem": null,
+   "segment_count": 52
   },
   {
    "start": 2157.4750000000004,
@@ -41,96 +41,154 @@
  "segments": [
   {
    "start": 0.0,
-   "end": 33.0,
-   "speaker": "al-Haydari",
+   "end": 34.0,
+   "speaker": null,
    "kind": "other",
    "text": "[Intro music]",
    "terms": []
   },
   {
-   "start": 33.0,
-   "end": 54.0,
+   "start": 34.0,
+   "end": 45.0,
    "speaker": "al-Haydari",
    "kind": "dua",
-   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful, and upon Him we rely. Prayers and peace be upon Muhammad and his pure, immaculate family.",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. It is His assistance that we seek. Blessings and peace be upon Muhammad and his good and pure family.",
    "terms": [
-    "أعوذ بالله السميع العليم",
-    "محمد وآله الطيبين الطاهرين"
+    "محمد",
+    "آله الطيبين الطاهرين"
    ]
   },
   {
-   "start": 54.0,
-   "end": 73.0,
+   "start": 45.0,
+   "end": 47.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 47.0,
+   "end": 55.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 55.0,
+   "end": 60.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "O God, send prayers upon Muhammad and the family of Muhammad, and expedite their relief. Firstly, the best way to begin is with His statement, Exalted is He, \"My Lord, expand for me my breast [and ease for me my task] and untie the knot from my tongue that they may understand my speech\" [Taha 20:25-28]. Peace be upon you, and the mercy of God and His blessings.",
+   "text": "To begin with, the best way for us to open is with the words of God Most High.",
+   "terms": []
+  },
+  {
+   "start": 60.0,
+   "end": 70.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“My Lord, expand my breast for me, make my task easy for me, and untie the knot in my tongue, that they may understand my speech.” [Ta Ha 20:25–28]",
    "terms": [
     "رب اشرح لي صدري",
-    "ويسر لي أمري"
+    "يفقهوا قولي"
    ]
   },
   {
-   "start": 73.0,
-   "end": 113.0,
+   "start": 70.0,
+   "end": 86.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It is evident that we are living in the month of Muharram for the year 1441 AH. Therefore, just as we began in the past year some discussions related to the Husayni renaissance, it is not logical to begin these discussions without entering into or without pointing to some of the issues related to this blessed movement.",
+   "text": "And upon you be peace and the mercy of God. It is evident that we are now in the month of Muharram of the year 1441 AH.",
    "terms": [
-    "شهر محرم",
-    "النهضة الحسينية"
+    "محرم",
+    "هجري"
    ]
   },
   {
-   "start": 113.0,
-   "end": 142.0,
+   "start": 86.0,
+   "end": 117.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Of course, it is evident that we cannot enter into the details of this movement and this renaissance, but rather we try, to the best of our ability, to point to some general principles related to this issue.",
+   "text": "Accordingly, just as we began last year with some discussions relating to the uprising of al-Husayn (al-nahda al-Husayniyya), it would be illogical for us to begin these discussions without going into, or at least touching upon, some of the issues connected with this blessed movement.",
    "terms": [
+    "النهضة الحسينية",
+    "الحركة المباركة"
+   ]
+  },
+  {
+   "start": 117.0,
+   "end": 143.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, it is clear that we cannot go into the details of this movement and this uprising. We shall simply try, as far as possible, to indicate some of the general principles relating to this matter.",
+   "terms": [
+    "الحركة",
     "النهضة",
     "الأصول العامة"
    ]
   },
   {
-   "start": 142.0,
-   "end": 157.0,
+   "start": 143.0,
+   "end": 160.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And the title that I chose for pointing to these discussions is the logic of understanding the Husayni renaissance.",
+   "text": "The title I have chosen to designate these discussions is “The Logic of Understanding the Uprising of al-Husayn.”",
    "terms": [
     "منطق فهم النهضة الحسينية"
    ]
   },
   {
-   "start": 157.0,
-   "end": 201.0,
+   "start": 160.0,
+   "end": 191.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I say this speech, believing that this movement cannot be understood well, nor can it give its foods, fruits, and yields in a precise way, and have its required impacts upon us, unless we understand the logic of this event, the rules of this event, and the principles and foundations of this event.",
+   "text": "I say this because I believe that this movement cannot be properly understood, cannot yield its fruits, its benefits and its results in a precise manner, and cannot exert the effects expected of it,",
    "terms": [
-    "منطق فهم هذه الحادثة",
-    "قواعد هذه الحادثة"
+    "الحركة",
+    "ثمراتها",
+    "معطياتها"
    ]
   },
   {
-   "start": 201.0,
-   "end": 234.0,
+   "start": 191.0,
+   "end": 211.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And this is what we miss in almost every one who wrote about the Husayni issue. I do not want to say an absolute statement, but in the vast majority of studies or books that were written about the Husayni renaissance, they are usually narrative writings and not analytical writings for knowing the logic of this event.",
+   "text": "unless we understand the logic (mantiq) of this event, the rules governing this event, and the principles and foundations of this event. This is what we find lacking in virtually everyone who has written about the cause of al-Husayn.",
+   "terms": [
+    "منطق",
+    "قواعد",
+    "أصول ومباني",
+    "القضية الحسينية"
+   ]
+  },
+  {
+   "start": 211.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not wish to make an absolute statement, but in the overwhelming majority of cases, the studies or books written about the uprising of al-Husayn are generally narrative accounts, rather than analytical works seeking to uncover the logic of this event.",
    "terms": [
     "النهضة الحسينية",
-    "كتابات سردية"
+    "كتابات سردية",
+    "كتابات تحليلية",
+    "منطق هذه الحادثة"
    ]
   },
   {
-   "start": 234.0,
+   "start": 235.0,
    "end": 262.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You know very well that this issue, practically, is considered a very strange issue. Why strange? Because the separation between it and between the departure of the greatest Messenger does not exceed except five decades, 50 years only.",
+   "text": "You know very well that this affair is, in reality, an exceedingly remarkable one. Why is it remarkable? Because the interval between it and the passing of the Most Noble Messenger was no more than five decades, just fifty years.",
    "terms": [
-    "هذه القضية",
+    "ارتحال الرسول الأعظم",
     "خمسة عقود"
    ]
   },
@@ -139,415 +197,513 @@
    "end": 286.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What happened in the Islamic umma (Muslim community) until Imam al-Husayn had to stand with this movement to return the caravan to its correct and straight path? What is the deviation that happened in the umma?",
+   "text": "What happened within the Muslim community (umma) that compelled Imam al-Husayn to undertake this movement to restore its course to the right and straight path? What was the deviation that occurred within the community?",
    "terms": [
     "الأمة الإسلامية",
-    "الإمام الحسين"
+    "الإمام الحسين",
+    "المسيرة",
+    "الانحراف"
    ]
   },
   {
    "start": 286.0,
-   "end": 311.0,
+   "end": 297.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You know that if there was no deviation in the caravan of his grandfather (peace be upon him and his family), just as he said, \"Indeed, I only went out for reform in the umma of my grandfather, in the umma of my grandfather.\" So there occurred a deviation in the umma of what? In the umma of his grandfather, in the umma of the Messenger of God (peace be upon him and his family).",
+   "text": "You know that had there been no deviation from the course pursued by his grandfather (peace be upon him and his family) ... As he himself said,",
    "terms": [
-    "أمة جدي",
-    "انحراف"
+    "انحراف",
+    "مسيرة جده"
    ]
   },
   {
-   "start": 311.0,
-   "end": 335.0,
+   "start": 297.0,
+   "end": 304.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I have risen up solely to seek reform in the community of my grandfather.” In the community of my grandfather!",
+   "terms": [
+    "طلب الإصلاح",
+    "أمة جدي"
+   ]
+  },
+  {
+   "start": 304.0,
+   "end": 317.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What is this deviation? What is the size of this deviation? Why did the caravan drift in five decades to this level of deviation that cannot be established and repaired except with such blessed and sacred bloods? Why?",
+   "text": "So a deviation had occurred in whose community? In the community of his grandfather, in the community of the Messenger of God (peace be upon him and his family). What was this deviation? How extensive was this deviation?",
    "terms": [
-    "هذا الانحراف",
+    "الانحراف",
+    "أمة جده",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why, in the space of five decades, had the course of events deviated to such an extent that it could be set right and reformed only through the shedding of such blessed and sacred blood? Why?",
+   "terms": [
+    "خمسة عقود",
+    "الانحراف",
+    "الدماء المباركة والمقدسة"
+   ]
+  },
+  {
+   "start": 336.0,
+   "end": 339.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These words are to be found among his own statements. He said,",
+   "terms": []
+  },
+  {
+   "start": 339.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then farewell to Islam!”",
+   "terms": [
+    "فعلى الإسلام السلام"
+   ]
+  },
+  {
+   "start": 341.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What happened? We must understand the logic of the earliest period of Islam, the historical logic of early Islam. We must analyze this period, a period of no more than fifty years, because the Most Noble Messenger passed away in the year 11 AH.",
+   "terms": [
+    "صدر الإسلام",
+    "المنطق التاريخي",
+    "الهجرة",
+    "الرسول الأعظم"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 374.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when did this uprising take place? When did this painful event occur, my dear sir? In the year 61 AH. So how long was the interval, my dear friends? The interval was fifty years, five decades, no more.",
+   "terms": [
+    "النهضة",
+    "الواقعة الأليمة",
+    "الهجرة",
     "خمسة عقود"
    ]
   },
   {
-   "start": 335.0,
-   "end": 389.0,
+   "start": 374.0,
+   "end": 392.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And it is in his words that this speech is found, he said, \"So upon Islam be peace.\" What happened? We must know the logic behind the birth of Islam, the historical logic behind the birth of Islam, analysis of this period, this period that does not exceed, that exceeds 50 years only, because 11 from the Hijra, the migration of the greatest Messenger, and this renaissance occurred when? And this painful reality occurred when, Mawlana? In 61 from the Hijra. So the separation how much, dear ones? The separation 50 years, five decades, not more.",
-   "terms": [
-    "صدر الإسلام",
-    "المنطق التاريخي لصدر الإسلام"
-   ]
-  },
-  {
-   "start": 389.0,
-   "end": 413.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And many of those who lived alongside the Messenger of God reached Imam al-Husayn as well. They were in Medina, rather, they were in Kufa, rather, some of them participated in this painful reality.",
+   "text": "Many of those who had been contemporaries of the Messenger of God lived to see Imam al-Husayn. They were also in Medina. Indeed, they were in Kufa. Some of them even participated in this painful event. What happened?",
    "terms": [
     "رسول الله",
-    "الإمام الحسين"
+    "الإمام الحسين",
+    "المدينة",
+    "الكوفة"
    ]
   },
   {
-   "start": 413.0,
+   "start": 392.0,
+   "end": 414.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is insufficient for us to recount the events and read the accounts of the martyrdom (maqatil). This is what you find nowadays from the pulpits, my dear sir, that we read the account of the martyrdom, weep, beat our breasts and hold mourning ceremonies. All of this is called for, but it does not do this cause the justice it deserves.",
+   "terms": [
+    "المقاتل",
+    "المنابر",
+    "نلطم",
+    "العزاء"
+   ]
+  },
+  {
+   "start": 414.0,
+   "end": 425.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This blessed tree, to use the expression of the Noble Qur'an ... In reality, one of the clearest instances of the blessed tree is this very event.",
+   "terms": [
+    "الشجرة المباركة",
+    "القرآن الكريم",
+    "مصاديق"
+   ]
+  },
+  {
+   "start": 425.0,
+   "end": 436.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And the likeness of a good word is that of a good tree, whose root is firmly established and whose branches reach into heaven.” [Ibrahim 14:24]",
+   "terms": [
+    "كلمة طيبة",
+    "شجرة طيبة",
+    "أصلها ثابت"
+   ]
+  },
+  {
+   "start": 436.0,
+   "end": 438.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what comes next, my dear friends?",
+   "terms": []
+  },
+  {
+   "start": 438.0,
+   "end": 441.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“It yields its fruit at all times.” [Ibrahim 14:25]",
+   "terms": [
+    "تؤتي أكلها كل حين"
+   ]
+  },
+  {
+   "start": 441.0,
    "end": 463.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What happened? It is not enough that we narrate the events and that we read the battles, this which you find it now on the pulpits, that we read the murder, Mawlana, and that we weep, and that we lament, and that we establish the mourning. This is all required, but this does not give this issue its right that it deserves. This blessed tree, by the expression of the Glorious Qur'an, truly, from the clearest manifestations of the blessed tree, this reality, and the parable of a good word is like a good tree, its root is firm and its branch is in the sky.",
+   "text": "But when does the cause of al-Husayn, the epic of al-Husayn, yield its fruit? When we come to understand its logic, when we come to understand the rules upon which it was founded. This is what has yet to be investigated. And where it has been investigated, it has been treated only in fragments, scattered here and there.",
    "terms": [
-    "المصادق",
-    "الشجرة الطيبة"
+    "القضية الحسينية",
+    "الملحمة الحسينية",
+    "منطقها",
+    "القواعد"
    ]
   },
   {
    "start": 463.0,
-   "end": 501.0,
+   "end": 486.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "After what, dear ones? Its fruits are given at every time. But when is the Husayni issue and the Husayni epic given its fruits? If we get to know its logic, if we get to know the rules that it was established upon, and this is what has not been researched until now. And if it is researched, it is researched as scattered sparks here and there.",
+   "text": "My dear friends, as a preliminary, we need to consider something. Pay close attention to me. As a preliminary, we need to consider that the most important distinguishing characteristic of the human being, my dear friends, is thought (fikr). That is, he is what kind of being? What kind? A thinking being. A being who thinks.",
    "terms": [
-    "المنشأ",
-    "المنطق"
-   ]
-  },
-  {
-   "start": 501.0,
-   "end": 544.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Dear ones, as a preliminary we need, pay attention to me well, as a preliminary we need, the most important peculiarity in human beings, dear ones, is the intellect. Is that he is a being, what? What? Thinker. A being who thinks. A being that has a present and has a, what? Pardon, that has a past and has a present and has a future.",
-   "terms": [
+    "الإنسان",
     "الفكر",
     "كائن مفكر"
    ]
   },
   {
-   "start": 544.0,
-   "end": 570.0,
+   "start": 486.0,
+   "end": 511.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The other entities do not have that. And therefore you find that human beings are the ones who build civilizations, not animals. Why? Because the human being is a being who thinks about his past and about his present to build, what? To build his future.",
+   "text": "A being who has a present, a current state, and what else? Excuse me, he has a past, a present and a future. Other beings do not have this. This is why you find that it is human beings who build civilizations, not animals.",
    "terms": [
+    "الموجودات الأخرى",
+    "الإنسان",
     "الحضارات",
-    "الإنسان كائن مفكر"
+    "الحيوانات"
    ]
   },
   {
-   "start": 570.0,
-   "end": 583.0,
+   "start": 511.0,
+   "end": 529.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "As for the other entities, at least to the extent that we know it from induction, there is nothing of this in it.",
+   "text": "Why? Because the human being is a being who reflects on his past and his present in order to build what? To build his future. As for other beings, at least as far as we know from induction (istiqra'), they do not possess this capacity.",
    "terms": [
-    "الاستقراء",
-    "الموجودات الأخرى"
+    "الإنسان",
+    "الموجودات الأخرى",
+    "الاستقراء"
    ]
   },
   {
-   "start": 583.0,
-   "end": 614.0,
+   "start": 529.0,
+   "end": 545.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You, when you return to the history of humanity, you find that humanity built, at least, this is the known part of it, 6,000 to 7,000 years, built at least until now 25 civilizations in the world, dear ones. Meaning from 3,200 before the birth and to our day today. About 3,500 before the birth to our day today, 5,000 to 6,000 years.",
+   "text": "When you look back at human history, you find that humanity, over the period of which we have knowledge, some six to seven thousand years, has built at least twenty-five civilizations in the world to date, my dear friends.",
    "terms": [
     "تاريخ البشرية",
-    "الحضارات"
+    "البشرية",
+    "حضارة"
    ]
   },
   {
-   "start": 614.0,
-   "end": 630.0,
+   "start": 545.0,
+   "end": 557.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is from the characteristics of the human being, but it is not possible for the human being to think what does not exist in him, what?",
+   "text": "That is, from 3200 BCE to the present day, from approximately 3500 BCE to the present day, five to six thousand years. This is one of the distinguishing characteristics of the human being.",
    "terms": [
-    "خصائص الإنسان",
-    "لا يمكن للإنسان"
+    "قبل الميلاد",
+    "خصائص الإنسان"
    ]
   },
   {
-   "start": 630.0,
-   "end": 672.0,
+   "start": 557.0,
+   "end": 576.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "A logic for thought. And what is a logic, what? And what is the logic that you read? Of course, when I say the logic, this is the Aristotelian logic, and there can be other types that exist, what? From the logic. And therefore, look, pay attention to me well. Look at Ibn Sina, dear ones, in the indications and warnings.",
+   "text": "But the human being cannot think unless he possesses what? A logic of thought. And what logic is that? It is the logic that you study.",
    "terms": [
-    "منطق الفكر",
-    "منطق أرسطو"
+    "الإنسان",
+    "منطق للفكر",
+    "المنطق"
    ]
   },
   {
-   "start": 672.0,
-   "end": 708.0,
+   "start": 576.0,
+   "end": 593.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What does he define, dear ones, pay attention to me well? What does he say? He says, the intended from the logic is that there should be for the human being laws that protect his considerations from getting lost in his thinking, because the human being is a being, what?",
+   "text": "Of course, when I say logic, I mean this Aristotelian logic (al-mantiq al-Aristi). There are also other kinds of what? Of logic. So look, pay close attention to me, look at Ibn Sina, my dear friends, in al-Isharat wa-l-Tanbihat.",
    "terms": [
-    "المراد من المنطق",
-    "قوانين"
+    "المنطق الأرسطي",
+    "ابن سينا",
+    "الإشارات والتنبيهات"
    ]
   },
   {
-   "start": 708.0,
+   "start": 593.0,
+   "end": 615.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How does he define it, my dear friends? Pay close attention to me. What does he say? He says, “The purpose of logic is for a person to possess a rule-governed instrument (ala qanuniyya), observance of which safeguards him against going astray in his thinking.”",
+   "terms": [
+    "المنطق",
+    "آلة قانونية",
+    "مراعاتها",
+    "فكره"
+   ]
+  },
+  {
+   "start": 615.0,
+   "end": 634.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the human being is what kind of being? A thinking being. So, lest he lose his way, go astray in his thinking and take the wrong path, what must he possess? He must possess logic. Pay close attention, my dear friends. These are the Shaykh's own words that I am reading.",
+   "terms": [
+    "كائن مفكر",
+    "الفكر",
+    "منطق",
+    "الشيخ"
+   ]
+  },
+  {
+   "start": 634.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What comes next, my dear sir? “And by thought I mean ...” What is it, my dear friends? “And by thought here I mean what takes place when a person resolves to proceed",
+   "terms": [
+    "الفكر",
+    "إجماع الإنسان"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 667.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from matters present in his mind, either conceived or assented to, with an assent (tasdiq) based on knowledge, probability, or stipulation and concession ...” What comes next, my dear friends?",
+   "terms": [
+    "متصورة",
+    "مصدق بها",
+    "تصديقا علميا",
+    "ظنيا أو وضعيا وتسليما"
+   ]
+  },
+  {
+   "start": 667.0,
+   "end": 682.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, “to matters that are not present in it.” That is, he proceeds from the known (ma'lum) to the unknown (majhul). “And this transition ...” This is what is important, my dear friends.",
+   "terms": [
+    "المعلوم",
+    "المجهول",
+    "الانتقال"
+   ]
+  },
+  {
+   "start": 682.0,
+   "end": 700.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And this transition necessarily involves an ordering (tartib).” There must be rules, there must be foundations, there must be governing principles and criteria for him to make the transition, to proceed from something known to something unknown.",
+   "terms": [
+    "ترتيب",
+    "قواعد",
+    "ضوابط",
+    "ملاكات"
+   ]
+  },
+  {
+   "start": 700.0,
    "end": 718.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "A thinking being, so in order for him not to get lost and remain in the thought and miss the path, he must have, what?",
+   "text": "“This transition necessarily involves an ordering of the material upon which one operates,” and what else, my dear sir? “And a configuration (hay'a).” Now, “That ordering and configuration may occur in a correct manner, or they may occur in a manner that is not correct.”",
    "terms": [
-    "الإنسان كائن مفكر",
-    "طريق"
+    "الانتقال",
+    "ترتيب",
+    "هيئة",
+    "وجه صواب"
    ]
   },
   {
    "start": 718.85,
-   "end": 725.85,
+   "end": 739.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This arrangement might be a correct arrangement, producing correct results, and it might not be so.",
-   "terms": []
+   "text": "This ordering (tartib) may be correct and thus yield correct results, or it may be otherwise. “And often” — and this is the subject of fallacy (mughalata) — “the manner that is incorrect resembles” what? “Resembles what is correct.” And that is a fallacy.",
+   "terms": [
+    "الترتيب",
+    "المغالطة",
+    "الصواب"
+   ]
   },
   {
-   "start": 725.85,
-   "end": 740.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Often--and this is the core of fallacy--often the face that is not correct is what? It is similar to the correct one, and that is fallacy.",
-   "terms": []
-  },
-  {
-   "start": 740.85,
-   "end": 747.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Fallacies are in the tens, dear ones, not just fallacies in Aristotelian logic, but tens, nay hundreds of types of fallacies.",
-   "terms": []
-  },
-  {
-   "start": 747.85,
+   "start": 739.85,
    "end": 762.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Or it is deluded that it is similar to it, for logic is the science in which the rules of transitions from matters to other matters are learned.",
-   "terms": []
+   "text": "There are dozens of fallacies, my dear friends. They are by no means confined to the fallacies of Aristotelian logic. There are dozens, indeed hundreds, of kinds of fallacies, my dear sir. “Or it gives the impression that it resembles it. Logic (mantiq), then, is a science in which one learns the various ways of making transitions from certain things,” and so on.",
+   "terms": [
+    "المغالطات",
+    "المنطق الأرسطي",
+    "المنطق",
+    "الانتقالات"
+   ]
   },
   {
    "start": 762.85,
-   "end": 768.85,
+   "end": 783.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It is clear, dear ones, very well, this meaning that the Sheikh pointed out.",
-   "terms": []
-  },
-  {
-   "start": 768.85,
-   "end": 788.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And it has been clarified, dear ones, in the words--actually, it has been clarified in the words, and perhaps he is one of the best who defined for us these definitions between me and God, this who finally reached me, may God reward Sheikh Muhammad Qaim 'Abidi, our Master, the definition of the logic of the first part, al-Manhaj al-Awwal,",
+   "text": "Is that clear, my dear friends? This point to which the Shaykh has drawn attention is very good indeed. It has been explained in the writings of scholars, my dear friends. Indeed, it has been explained in their writings. Perhaps one of the best treatments of these definitions, in all honesty before God, is this work that has recently reached me. May God reward him well.",
    "terms": [
-    "محمد قائم عابدي",
-    "المنهج الأول"
+    "الشيخ",
+    "التعريفات"
    ]
   },
   {
-   "start": 788.85,
-   "end": 795.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "which is for one of the specialists in this field, who is Ahfad Faramarza, Qara Maliki, dear ones.",
-   "terms": [
-    "أحفاد فرامرز",
-    "قرا ملكي"
-   ]
-  },
-  {
-   "start": 795.85,
+   "start": 783.85,
    "end": 803.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I pray for the dear ones, and I hope they read this part, because this part has not reached me more than this part, Master. I do not know if it has been printed more than this or not.",
-   "terms": []
+   "text": "Shaykh Muhammad Qa'im 'Abidi, my dear sir. Ta'rif-e Mantiq, Bakhsh-e Avval az Nahj-e Avval, by a specialist in this field, Ahad Faramarz Qaramaliki, my dear friends. I really urge you to read this volume, because this is the only volume that has reached me, my dear sir. I do not know whether any more has been published.",
+   "terms": [
+    "محمد قائم عابدي",
+    "تعريف منطق",
+    "أحد فرامرز قراملكي"
+   ]
   },
   {
    "start": 803.85,
-   "end": 808.85,
+   "end": 821.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This part, actually, the definition of its logic, al-Manhaj al-Awwal, the brothers review it.",
+   "text": "This volume, indeed, is Ta'rif-e Mantiq, Bakhsh-e Avval az Nahj-e Avval. The brothers should consult it. You will find this definition in full in this book, my dear sir. Hence, my dear friends, you find that in recent times scholars have begun to investigate the particular logic of each discipline.",
    "terms": [
-    "المنهج الأول"
+    "تعريف منطق",
+    "المنطق الخاص"
    ]
   },
   {
-   "start": 808.85,
-   "end": 813.85,
+   "start": 821.85,
+   "end": 843.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This definition, Master, completely you find it in this book.",
-   "terms": []
-  },
-  {
-   "start": 813.85,
-   "end": 826.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "From here, dear ones, you find in recent times that scholars began to search for every science about its special logic. This is the general logic.",
-   "terms": []
-  },
-  {
-   "start": 826.85,
-   "end": 836.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And therefore you find the martyr al-Sadr, what does he write, master? He says, what is the science of usul? The logic of the science of jurisprudence (fiqh).",
+   "text": "This is general logic (al-mantiq al-'amm). That is why you find that the martyr al-Sadr writes what, my dear sir? He says, what is the discipline of the principles of jurisprudence (usul al-fiqh)? It is the logic of the discipline of jurisprudence (fiqh). For unless you have a logic in any given discipline...",
    "terms": [
+    "المنطق العام",
+    "الشهيد الصدر",
     "علم الأصول",
-    "الفقه"
+    "علم الفقه"
    ]
   },
   {
-   "start": 836.85,
-   "end": 853.85,
+   "start": 843.85,
+   "end": 867.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Because as long as there is no logic for you in any science of the sciences, just as we have a general philosophy and added philosophies, we have a general logic and a logic, what? Added to a special science.",
-   "terms": []
-  },
-  {
-   "start": 853.85,
-   "end": 862.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And therefore we also, dear ones, remember the dear ones, what did we write? What did we write?",
-   "terms": []
-  },
-  {
-   "start": 862.85,
-   "end": 866.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? The logic of understanding the Qur'an.",
+   "text": "Just as we have general philosophy and philosophies of particular disciplines (falsafat mudafa), we have general logic and what other kind of logic? Logic pertaining to a particular discipline. That is why we too, my dear friends, as you will recall, wrote what? What did we write? Well? Mantiq Fahm al-Qur'an, The Logic of Understanding the Qur'an.",
    "terms": [
+    "فلسفة عامة",
+    "فلسفات مضافة",
+    "منطق مضاف",
     "منطق فهم القرآن"
    ]
   },
   {
-   "start": 866.85,
-   "end": 882.85,
+   "start": 867.85,
+   "end": 889.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Because the Qur'an, this divine book, has its special logic, its special language, its special rules. You should not load upon it rules, what? Rules of other sciences.",
+   "text": "Because the Qur'an, this divine book, has its own particular logic, its own particular language, its own particular rules. You ought not to impose upon it the rules of what? The rules of other disciplines. And so it goes, my dear friends. This has begun, my dear sir. This door is open without end.",
    "terms": [
-    "القرآن"
+    "القرآن",
+    "منطقه الخاص",
+    "قواعد العلوم الأخرى"
    ]
   },
   {
-   "start": 882.85,
-   "end": 892.85,
+   "start": 889.85,
+   "end": 908.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And thus, dear ones, started, master, started this door open with no end.",
-   "terms": []
-  },
-  {
-   "start": 892.85,
-   "end": 900.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The logic of understanding hadith. Now this is a book, ah, dear ones, who want to read it, master.",
+   "text": "The logic of understanding hadith. Here is a book, my dear friends, for those who wish to read it, my dear sir. Mantiq-e Fahm-e Hadith, by Sayyid Muhammad Kazim Tabataba'i. What else, my dear sir? The logic of hadith criticism (naqd al-hadith).",
    "terms": [
-    "الحديث"
+    "منطق فهم الحديث",
+    "محمد كاظم طباطبائي",
+    "منطق نقد الحديث"
    ]
   },
   {
-   "start": 900.85,
-   "end": 904.85,
+   "start": 908.85,
+   "end": 927.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The logic of understanding hadith, Sayyid Muhammad Kazim Tabataba'i.",
+   "text": "Here it is. Ravish-shinasi, which is logic. Ravish, which is logic. Ravish-shinasi-ye Naqd-e Ahadith, a doctoral dissertation by Dr. 'Ali Nasiri, my dear sir. What else, my dear sir? What else? The logic of Qur'anic exegesis (tafsir). What do we have? The logic of understanding the Qur'an.",
    "terms": [
-    "محمد كاظم طباطبائي"
+    "روش شناسي نقد أحاديث",
+    "علي نصيري",
+    "منطق تفسير القرآن",
+    "فهم القرآن"
    ]
   },
   {
-   "start": 904.85,
-   "end": 918.85,
+   "start": 927.85,
+   "end": 945.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "After, master? The logic of critiquing hadith. This is rabi' al-shinasi, which is logic; rabi', which is logic. Rabi' shinasi, the critique of hadiths, a PhD thesis by Dr. Ali Nasiri, master.",
-   "terms": [
-    "نقد الحديث",
-    "علي نصيري"
-   ]
-  },
-  {
-   "start": 918.85,
-   "end": 934.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "After, master? The logic of exegesis of the Qur'an. We have the logic of what? Understanding the Qur'an. And we mentioned repeatedly and repeatedly that exegesis is something and understanding is what? Something else.",
+   "text": "We have said time and again that exegesis is one thing, and understanding (fahm) is what? Something else. Now you might ask me, does exegesis come first, or does understanding come first? That is a discussion for its proper place. Here is one of our contemporary professors, my dear friends.",
    "terms": [
     "التفسير",
-    "القرآن"
+    "الفهم"
    ]
   },
   {
-   "start": 934.85,
-   "end": 952.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now you say, you tell me: is exegesis advanced or is understanding advanced? That is a discussion in its place. This is, master, now one of the contemporary professors, dear ones, Dr. Muhammad Ali Reza Isfahani, master, the logic of exegesis of the Qur'an,",
-   "terms": [
-    "التفسير",
-    "محمد علي رضا اصفهاني"
-   ]
-  },
-  {
-   "start": 952.85,
-   "end": 956.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "who says foundations and rules of exegesis of the Qur'an.",
-   "terms": [
-    "التفسير",
-    "القرآن"
-   ]
-  },
-  {
-   "start": 956.85,
+   "start": 945.85,
    "end": 971.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It is not possible other than this, dear ones, it is not possible. Gone is that time in which you can enter into a science and not vet in the introduction the logic of what? That science, the foundations of that science, the criteria of that science, dear ones.",
-   "terms": []
+   "text": "Dr. Muhammad 'Ali Rida Isfahani, my dear sir. Mantiq-e Tafsir-e Qur'an, which he describes as Mabani va Qava'id-e Tafsir-e Qur'an, The Foundations and Rules of Qur'anic Exegesis. There is no other way, my dear friends. It is impossible. Gone are the days when you could enter a discipline without first thoroughly establishing the logic of what? Of that discipline, the foundations of that discipline, the criteria of that discipline, my dear friends.",
+   "terms": [
+    "محمد علي رضا أصفهاني",
+    "منطق تفسير القرآن",
+    "مباني وقواعد تفسير القرآن",
+    "ملاكات"
+   ]
   },
   {
    "start": 971.85,
-   "end": 974.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "After, dear ones,",
-   "terms": []
-  },
-  {
-   "start": 974.85,
-   "end": 982.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "after, this is from the last, master, now from the books that reached me lately for one of our dear ones also, from the contemporary writers, dear ones,",
-   "terms": []
-  },
-  {
-   "start": 982.85,
    "end": 998.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Sheikh Haider Hobballah, dear ones: The logic of the critique of the isnad. Basically, when we want to critique the sanad of narrations, what is the logic that must what? That we follow in this field.",
+   "text": "What else, my dear friends? What else? Here, my dear sir, is one of the most recent books to reach me, also by one of our dear colleagues, a contemporary writer, my dear friends, Shaykh Haydar Hubb Allah. Mantiq al-Naqd al-Sanadi, The Logic of Criticizing Chains of Transmission. Fundamentally, when we wish to criticize the chains of transmission (asanid) of narrations (riwayat), what logic must we follow in this field?",
    "terms": [
     "حيدر حب الله",
-    "السند",
-    "الروايات"
+    "منطق النقد السندي",
+    "أسانيد الروايات"
    ]
   },
   {
@@ -555,706 +711,857 @@
    "end": 1018.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "If the matter is such, dear ones, of course, here it is not hidden from the dear ones, every science in addition to the general logic of all sciences, exists, what? Huh?",
-   "terms": []
+   "text": "If that is the case, my dear friends, then of course it will be clear to you that in every discipline, in addition to the general logic common to all disciplines, there is what? Well? A logic peculiar to that discipline.",
+   "terms": [
+    "المنطق العام",
+    "منطق خاص"
+   ]
   },
   {
    "start": 1018.85,
-   "end": 1034.85,
+   "end": 1039.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "A logic specific to that science. Now, now, if this preliminary introduction became very fast, and I do not want to enter into the details, now we move to the issue, what? To the Hussaini issue.",
-   "terms": []
-  },
-  {
-   "start": 1034.85,
-   "end": 1045.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The Hussaini issue, what is it, dear ones? A philosophical research, a mystical research, or a historical research, master?",
-   "terms": []
-  },
-  {
-   "start": 1045.85,
-   "end": 1053.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? Historical par excellence, master.",
-   "terms": []
-  },
-  {
-   "start": 1053.85,
-   "end": 1056.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So what does it need, dear ones?",
-   "terms": []
-  },
-  {
-   "start": 1056.85,
-   "end": 1062.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? The logic of the science of history.",
+   "text": "Now, if this very brief preliminary introduction is clear, and I do not wish to go into the details, we now turn to what issue? To the question of al-Husayn. What sort of question is that, my dear friends? Is it a philosophical inquiry, an inquiry based on revelation, or a historical inquiry, my dear sir?",
    "terms": [
-    "التاريخ"
+    "القضية الحسينية",
+    "بحث فلسفي",
+    "بحث وحياني",
+    "بحث تاريخي"
    ]
   },
   {
-   "start": 1062.85,
-   "end": 1089.85,
+   "start": 1039.85,
+   "end": 1057.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Meaning, in order for us to study this phenomenon that occurred in hours--meaning, it does not exceed, master, the age of this phenomenon, except the first days, second, and so on, until the tenth day, master, the incident started, master, with the Dhuhr prayer and did not last except three or four hours, master.",
-   "terms": []
-  },
-  {
-   "start": 1089.85,
-   "end": 1100.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And until the third, fourth hour before Maghrib, master, this incident, what? What is it that happened in Karbala? And why did it happen in this shape?",
+   "text": "Well? It is a historical inquiry par excellence, my dear sir. So what does it require, my dear friends? Well? The logic of the discipline of history. That is to say, in order for us to study this phenomenon...",
    "terms": [
-    "كربلاء"
+    "منطق علم التاريخ",
+    "الظاهرة"
    ]
   },
   {
-   "start": 1100.85,
-   "end": 1114.85,
+   "start": 1057.85,
+   "end": 1083.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In order for us to understand this incident, this occurrence, this epic, this uprising, this movement, call it what you will, what does it need, dear ones?",
-   "terms": []
-  },
-  {
-   "start": 1114.85,
-   "end": 1122.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? What does it need? First, it needs the logic of understanding general history.",
+   "text": "This phenomenon took place over a matter of hours. I mean, the duration of this phenomenon was no more than that, my dear sir. Leaving aside the first few days, the second day and so forth, up to the tenth day, my dear sir, the event began with the noon prayer and lasted only three or four hours, my dear sir. By three or four o'clock, before sunset, my dear sir, what had become of this event?",
    "terms": [
-    "التاريخ"
+    "يوم العاشر",
+    "صلاة الظهر",
+    "المغرب"
    ]
   },
   {
-   "start": 1122.85,
-   "end": 1130.85,
+   "start": 1083.85,
+   "end": 1103.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Just as we have, because we have a logic, what? Understanding the idea, in general, meaning the general logic, then we need, what?",
-   "terms": []
+   "text": "What happened at Karbala? And why did it happen in this particular way? To understand this event, this occurrence, this epic, this uprising (nahda), this movement, call it what you will, what do you need, my dear friends? Well? What do you need?",
+   "terms": [
+    "كربلاء",
+    "الواقعة",
+    "الملحمة",
+    "النهضة"
+   ]
   },
   {
-   "start": 1130.85,
+   "start": 1103.85,
+   "end": 1123.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, you need the logic of understanding history in general, just as we had the logic of what? Of understanding thought in general, that is, general logic. Then what do we need? The logic peculiar to this event.",
+   "terms": [
+    "منطق فهم التاريخ العام",
+    "فهم الفكر",
+    "المنطق العام",
+    "المنطق الخاص"
+   ]
+  },
+  {
+   "start": 1123.85,
    "end": 1139.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The specific logic for this occurrence.",
-   "terms": []
+   "text": "A question. In modern studies of the understanding of history, my dear sir, how many schools are there? How many tendencies? How many perspectives? How many systems of logic are there?",
+   "terms": [
+    "الدراسات الحديثة",
+    "فهم التاريخ",
+    "مدرسة",
+    "منطق"
+   ]
   },
   {
    "start": 1139.85,
-   "end": 1150.85,
+   "end": 1163.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Question: Now, the modern studies, master, in understanding history...",
+   "text": "This book recently came into my hands, my dear sir. I would very much like those of you who read Arabic to make a point of reading this book. Read it. Al-Madaris al-Tarikhiyya al-Haditha, Modern Schools of History. Al-Madaris al-Tarikhiyya al-Haditha.",
    "terms": [
-    "التاريخ"
+    "المدارس التاريخية الحديثة"
    ]
   },
   {
-   "start": 1150.85,
-   "end": 1156.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "How many schools? How many directions?",
-   "terms": []
-  },
-  {
-   "start": 1156.85,
-   "end": 1165.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "How many visions? How many logics exist?",
-   "terms": []
-  },
-  {
-   "start": 1165.85,
-   "end": 1176.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This book came to my hands recently, master. I wish that the dear ones who read Arabic--must--read this book.",
-   "terms": []
-  },
-  {
-   "start": 1176.85,
+   "start": 1163.85,
    "end": 1182.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Read it. Modern historical schools, modern historical modern...",
-   "terms": []
+   "text": "It is in Arabic, by Dr. al-Hadi al-Taymumi, my dear friends. In this book, he says that in order to understand history — pay attention to the headings — chapter one is “On the Meaning of the Word History.”",
+   "terms": [
+    "الهادي التيمومي",
+    "معنى كلمة التاريخ"
+   ]
   },
   {
    "start": 1182.85,
-   "end": 1189.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In the Arabic language, Dr. Hadi al-Taimumi,",
-   "terms": [
-    "هادي التيمومي"
-   ]
-  },
-  {
-   "start": 1189.85,
-   "end": 1192.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "dear, in this book,",
-   "terms": []
-  },
-  {
-   "start": 1192.85,
-   "end": 1196.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "he says, in order for us to understand history, turn to the table of contents.",
-   "terms": [
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 1196.85,
    "end": 1202.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Chapter One: In the meaning of the word 'history'.",
+   "text": "Chapter two, “The Humanist Logic of Understanding History.” Chapter three, “The Rationalist Logic of Understanding History.” Chapter four, “The Romantic Logic of Understanding History.”",
    "terms": [
-    "التاريخ"
+    "المنطق الإنساني",
+    "المنطق العقلاني",
+    "المنطق الرومانطيقي",
+    "فهم التاريخ"
    ]
   },
   {
    "start": 1202.85,
-   "end": 1211.85,
+   "end": 1224.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Chapter Two: The human logic for understanding history.",
+   "text": "Chapter five, “The Positivist Logic” — the positivist logic we find in Comte — “of Understanding History.” Chapter six, “The Historicist Logic of Understanding History.” Now, what is the difference between the historical and the historicist? Here he explains to you the difference between the two, which Arkoun explained very clearly.",
    "terms": [
-    "التاريخ"
+    "المنطق الوضعي",
+    "كونت",
+    "المنطق التاريخاني",
+    "أركون"
    ]
   },
   {
-   "start": 1211.85,
-   "end": 1216.85,
+   "start": 1224.85,
+   "end": 1240.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Chapter Three: The rational logic for understanding history.",
+   "text": "Chapter seven, “The Marxist Logic of Understanding History,” materialism. Chapter eight, “The Structuralist Logic of Understanding History.” Chapter nine, “The Freudian Logic of Understanding History.”",
    "terms": [
-    "التاريخ"
+    "المنطق الماركسي",
+    "المادية",
+    "المنطق البنيوي",
+    "المنطق الفرويدي"
    ]
   },
   {
-   "start": 1216.85,
-   "end": 1222.85,
+   "start": 1240.85,
+   "end": 1259.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Chapter Four: The romantic logic for understanding history.",
+   "text": "Chapter ten, “The Logic of the Annales School,” the French Annales theory, my dear sir, for understanding history. Chapter ten, “The Philosophical Logic of Understanding History.” A question. Within which of these systems of logic do you wish to understand history, my dear friend? Well?",
    "terms": [
-    "التاريخ"
+    "منطق الحوليات",
+    "نظرية الحوليات الفرنسية",
+    "المنطق الفلسفي"
    ]
   },
   {
-   "start": 1222.85,
-   "end": 1229.85,
+   "start": 1259.85,
+   "end": 1278.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Chapter Five: The positivist logic for understanding history, the material.",
+   "text": "In all honesty before God, if you do not understand these approaches well, can you understand the logic of al-Husayn's revolution and what happened in the earliest days of Islam, or can you not? Either you employ one of these methodologies (manahij), or what do you say to me?",
    "terms": [
-    "التاريخ"
+    "الثورة الحسينية",
+    "صدر الإسلام",
+    "المناهج"
    ]
   },
   {
-   "start": 1229.85,
-   "end": 1235.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Chapter Eight: The structural logic for understanding history.",
-   "terms": [
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 1235.85,
-   "end": 1241.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Chapter Nine: The Freudian logic for understanding history.",
-   "terms": [
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 1241.85,
-   "end": 1248.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Chapter Ten: The Annales logic (the French Annales theory, master) for understanding history.",
-   "terms": [
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 1248.85,
-   "end": 1252.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Chapter Eleven: The philosophical logic for understanding history.",
-   "terms": [
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 1252.85,
-   "end": 1257.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Question: You want to understand history from which logic, dear?",
-   "terms": [
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 1257.85,
-   "end": 1269.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? Between you and God, if you do not understand these well, you can understand the logic of the Hussaini revolution and what happened in early Islam, or you cannot understand?",
-   "terms": [
-    "الثورة الحسينية"
-   ]
-  },
-  {
-   "start": 1269.85,
-   "end": 1275.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Either you use one of these methodologies,",
-   "terms": []
-  },
-  {
-   "start": 1275.85,
-   "end": 1283.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "or you say to me: Why? No, Islam has its own specific logic. Is it your right? Of course.",
-   "terms": []
-  },
-  {
-   "start": 1283.85,
-   "end": 1289.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You say I come to the Qur'an, and this is what is designated, they wrote a sentence, they wrote, master, they wrote. Sunan al-Tarikh.",
-   "terms": [
-    "القرآن",
-    "سنن التاريخ"
-   ]
-  },
-  {
-   "start": 1289.85,
+   "start": 1278.85,
    "end": 1299.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Sunan al-Tarikh means the logic of what? Or sunan al-Qur'an, and this is the logic, what? The historical logic.",
+   "text": "“No, Islam has its own particular logic.” You are entitled to say that. You are entitled to say, “I turn to the Qur'an.” And this is precisely what a number of people have written about, my dear sir. A number have written about the laws of history (sunan al-tarikh). The laws of history mean the logic of what? Or the laws of the Qur'an. And this is what logic? Historical logic.",
    "terms": [
-    "سنن التاريخ"
+    "الإسلام",
+    "سنن التاريخ",
+    "سنن القرآن",
+    "المنطق التاريخي"
    ]
   },
   {
    "start": 1299.85,
-   "end": 1308.85,
+   "end": 1316.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I, today, brought many sources for my research, but I want to stop at some of the points pointed to by this man.",
+   "text": "Today I had brought along a great many sources. I have a discussion to present, but I want to dwell on some of the points this man has made. Turn with me, my dear friends, to page eleven, my dear sir. This is very important, my dear friends. Page eleven, my dear sir.",
    "terms": []
   },
   {
-   "start": 1308.85,
-   "end": 1312.85,
+   "start": 1316.85,
+   "end": 1333.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Come with us, dear ones, to page 11, master.",
-   "terms": []
-  },
-  {
-   "start": 1312.85,
-   "end": 1323.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And why, important, dear ones? Page 11, master. I am commenting on this book, and I wish, I wish that our scientific hawzas were interested in these issues.",
+   "text": "I have made annotations in this book. If only, if only our seminaries (hawzat 'ilmiyya) took an interest in these issues. Pay close attention. Hegel says, “The problem of history is the history of the problem.”",
    "terms": [
-    "الحوزات"
+    "الحوزات العلمية",
+    "هيغل",
+    "مشكل التاريخ",
+    "تاريخ المشكل"
    ]
   },
   {
-   "start": 1323.85,
-   "end": 1330.85,
+   "start": 1333.85,
+   "end": 1351.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Pay attention well. Hegel says: The problem of history is the history of the problem.",
-   "terms": [
-    "هيغل"
-   ]
-  },
-  {
-   "start": 1330.85,
-   "end": 1342.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Marx and Engels say: We do not know except one science, which is the science of what? It is the science of history.",
+   "text": "Marx and Engels say, “We know only one science.” What science is that? “It is the science of history.” Unless we acquaint ourselves with the science of history and the logic of history, what are we unable to understand? Any other science.",
    "terms": [
     "ماركس",
-    "انغلز"
+    "إنجلز",
+    "علم التاريخ",
+    "منطق التاريخ"
    ]
   },
   {
-   "start": 1342.85,
-   "end": 1349.85,
+   "start": 1351.85,
+   "end": 1371.85,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "If we do not stand upon the science of history and the logic of history, we cannot understand what? Any other science.",
+   "text": "“I am capable of understanding” — this is Marx speaking — “I am capable of understanding the laws of mathematics. But when confronted with the simplest historical facts that require intuition (hads), I find myself in a difficult position, like the stupidest of fools.”",
+   "terms": [
+    "ماركس",
+    "قوانين الرياضيات",
+    "الوقائع التاريخية",
+    "الحدس"
+   ]
+  },
+  {
+   "start": 1371.85,
+   "end": 1388.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, I can understand the most intricate mathematical problems. But when I come to historical events, how do I find myself? Incapable. I cannot analyze them. I shall now explain the reason for this inability, my dear friends.",
+   "terms": [
+    "المسائل الرياضية",
+    "الحوادث التاريخية",
+    "العجز"
+   ]
+  },
+  {
+   "start": 1388.85,
+   "end": 1403.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was on page eleven. Turn with me to page sixteen, my dear sir. Pay close attention. This is the most important question in historical understanding.",
+   "terms": [
+    "الفهم التاريخي"
+   ]
+  },
+  {
+   "start": 1403.85,
+   "end": 1422.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it possible for the historian who lives in the fourteenth century, or now in the fifteenth century of the Hijra — and when did the event of Karbala take place, my dear sir? Let us go beyond the event of Karbala to the earliest days of Islam. We said that we must understand this event together with what led up to it, meaning those fifty years. How much time separates us from it, my dear sir? Well?",
+   "terms": [
+    "المؤرخ",
+    "الهجري",
+    "حادثة كربلاء",
+    "صدر الإسلام"
+   ]
+  },
+  {
+   "start": 1422.85,
+   "end": 1439.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fifteen centuries. Is it possible for the historian to set aside his own nature as a historical being and study the past objectively, or is that impossible?",
+   "terms": [
+    "المؤرخ",
+    "كائنا تاريخيا",
+    "الماضي",
+    "دراسة موضوعية"
+   ]
+  },
+  {
+   "start": 1439.01,
+   "end": 1465.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? There is an issue here, my dear friends. Allow me a few minutes to explain it to you. You and I, do we exist within history or outside history? Which of the two?",
    "terms": [
     "التاريخ"
    ]
   },
   {
-   "start": 1349.85,
-   "end": 1370.85,
+   "start": 1465.01,
+   "end": 1488.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I am able to understand--this is Marx who says--I am able to understand the laws of mathematics, but when it comes to the simplest historical facts that require sense, I find myself in a difficult position, like the most foolish of fools.",
+   "text": "You and I, my actual, ontological existence (wujud takwini), is it within the framework of history or outside history? Which of the two? There are two schools of thought. Let us speak in theoretical terms. One school says that the human being can stand above what? Above history.",
    "terms": [
-    "ماركس"
+    "وجودي التكويني",
+    "منظومة التاريخ",
+    "اتجاهين"
    ]
   },
   {
-   "start": 1370.85,
-   "end": 1384.85,
+   "start": 1488.01,
+   "end": 1507.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says: I master mathematical problems, I can understand them, but when I stand at historical accidents, I find myself that I am, what? Deficient, I cannot solve them. Now I will explain why the deficiency is, dear ones.",
-   "terms": []
-  },
-  {
-   "start": 1384.85,
-   "end": 1392.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is in page 11. Come with us in page 16, master.",
-   "terms": []
-  },
-  {
-   "start": 1392.85,
-   "end": 1402.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Pay attention well. This is the most important question in historical understanding.",
-   "terms": []
-  },
-  {
-   "start": 1402.85,
-   "end": 1419.85,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is it possible for the historian who lives in the 14th century now, the 15th century Hijri, and the tragedy of Karbala, master, when? The tragedy of Karbala. The beginning of Islam, we said, we must understand this tragedy with its introductions, meaning these 50 years.",
+   "text": "The present, then, has no influence on him whatsoever. Rather, he stands above what? He sees the past as it is, sees the present as it is, and can subsequently predict the future. That is one view.",
    "terms": [
-    "كربلاء"
+    "الحاضر",
+    "الماضي",
+    "المستقبل"
    ]
   },
   {
-   "start": 1419.85,
-   "end": 1423.85,
+   "start": 1507.01,
+   "end": 1536.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The gap between us and it is how much, master?",
-   "terms": []
+   "text": "The second view says that the human being is a historical being (ka'in tarikhi). That is, when he lives under particular cultural, intellectual, educational, seminary, Western or Eastern circumstances, his own outlook is also influenced by what? By the circumstances surrounding him.",
+   "terms": [
+    "كائن تاريخي",
+    "ظروف ثقافية",
+    "حوزوية",
+    "رؤيته"
+   ]
   },
   {
-   "start": 1423.85,
-   "end": 1439.01,
+   "start": 1536.01,
+   "end": 1558.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Huh? 15 centuries. Is it possible for the historian to leave aside his nature as a historical being and study the past objectively or not possible?",
-   "terms": []
+   "text": "Can he rise above them or can he not? In other words, when he wants to look at things, through what spectacles does he see them, my dear friends? Through spectacles that transcend his historical circumstances, or through spectacles situated within his historical circumstances? Which of the two?",
+   "terms": [
+    "ظروفه التاريخية"
+   ]
   },
   {
-   "start": 1439.01,
-   "end": 1458.78,
+   "start": 1558.01,
+   "end": 1568.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now, there is a discussion, my dear ones. Please, allow me a few minutes to explain it to you.",
-   "terms": []
+   "text": "This theory, in philosophical and ontological terms, means that my existence is of this very kind. Some might perhaps infer this from the following text.",
+   "terms": [
+    "النظرية",
+    "فلسفيا",
+    "وجوديا",
+    "النص"
+   ]
   },
   {
-   "start": 1458.78,
-   "end": 1470.81,
+   "start": 1568.01,
+   "end": 1574.01,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You and I, are we existing within history or outside of history? Which of the two?",
-   "terms": []
+   "kind": "hadith",
+   "text": "“Every child is born” upon what? “Upon the primordial disposition (fitra).”",
+   "terms": [
+    "كل مولود",
+    "الفطرة"
+   ]
   },
   {
-   "start": 1470.81,
-   "end": 1496.59,
+   "start": 1574.01,
+   "end": 1583.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "There are two perspectives, perhaps theoretically we can talk. One perspective says no, a human being can be above what? Above history. So the present does not affect him at all, rather he is above what? So he sees the past as it is, and he sees the present as it is, and he can predict the future after that.",
-   "terms": []
-  },
-  {
-   "start": 1496.59,
-   "end": 1522.38,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is one view. The second view says no, that the human being is a historical being. Meaning when he lives in cultural, intellectual, educational, seminary, Western, Eastern environments, his perception is also affected by what?",
-   "terms": []
-  },
-  {
-   "start": 1522.38,
-   "end": 1540.42,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "By what surrounds him of circumstances. So he can rise above them or he cannot. In other words, when he wants to see things, how does he see them, my dear ones?",
-   "terms": []
-  },
-  {
-   "start": 1540.42,
-   "end": 1547.3,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "With glasses above his historical circumstances, or within his historical circumstances? Which of the two?",
-   "terms": []
-  },
-  {
-   "start": 1547.3,
-   "end": 1577.38,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This second theory is philosophical, existential, meaning my existence is such an existence. And perhaps some benefit from this text: every newborn is born [what?] on the fitra (innate disposition), but this fitra remains or does not remain?",
+   "text": "But does this primordial disposition endure or does it not? What happens, then?",
    "terms": [
     "الفطرة"
    ]
   },
   {
-   "start": 1577.38,
-   "end": 1607.46,
+   "start": 1583.01,
+   "end": 1590.01,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So what happens? His parents make him a Jew, a Christian, or a Magian. Meaning that historical circumstances affect the fitra or do not affect it? They affect the fitra.",
-   "terms": []
-  },
-  {
-   "start": 1607.46,
-   "end": 1632.38,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I don't know, have I managed to convey the idea to you or not? So the human being is a historical being. Meaning what? Meaning when he wants to see things, he sees them stripped of the circumstances surrounding him, which constitute him intellectually, culturally, religiously, politically, and so on? Stripped of them or affected by them?",
-   "terms": []
-  },
-  {
-   "start": 1632.38,
-   "end": 1665.9,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? Affected by them. Well, if the matter is so, keep your mind with me. So you, when you want to read the past that is 1,500 years away from you, can you read it as it is, or do you read it through your own glasses?",
-   "terms": []
-  },
-  {
-   "start": 1665.9,
-   "end": 1680.51,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So you can read the accidents of the past history objectively, or you cannot? Huh? Can you, or not?",
-   "terms": []
-  },
-  {
-   "start": 1680.51,
-   "end": 1708.87,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Based on this theory that the human being is a historical being and a historical existence, can he or can he not? No. And therefore this raises this question in the introduction to these researches, saying: Is it possible for the historian to leave aside his nature as a historical being, meaning what? Meaning his existence as a historical being, and study the past with what kind of study?",
-   "terms": []
-  },
-  {
-   "start": 1708.87,
-   "end": 1727.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Objective study? And therefore he quotes from al-Rafi'i two couplets of poetry—these are important. He says: \"And whatever of history's books was written in all what was narrated to readers, except for fabricated reports.\"",
+   "kind": "hadith",
+   "text": "“Then his parents make him a Magian, a Jew or a Christian.”",
    "terms": [
-    "الرافعي"
+    "يمجسانه",
+    "يهودانه",
+    "ينصرانه"
    ]
   },
   {
-   "start": 1727.77,
-   "end": 1745.82,
+   "start": 1590.01,
+   "end": 1608.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "All books of history, concerning this, he says: Now look. We looked into the matter of the contemporaries, so how about the matters of those who are absent? How do we believe in things that passed and we know nothing about? How do we believe them?",
-   "terms": []
-  },
-  {
-   "start": 1745.82,
-   "end": 1759.57,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "These are also conclusions, Mawlana. Come to page 17, my dear ones.",
+   "text": "That is, do historical circumstances influence the primordial disposition or do they not? They do influence the primordial disposition. I wonder whether I have managed to convey the idea to you, my dear friends. So the human being is what kind of being?",
    "terms": [
-    "مولانا"
+    "الظروف التاريخية",
+    "الفطرة"
    ]
   },
   {
-   "start": 1759.57,
-   "end": 1777.62,
+   "start": 1608.01,
+   "end": 1635.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Is it important? The important thing is history... Now, let's keep this on page 17 because it takes time. Come to page 20, Mawlana.",
-   "terms": []
-  },
-  {
-   "start": 1777.62,
-   "end": 1793.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "On page 20, and how excellent is what the expert in this field said. What does the expert say? He says: As for certainty in historical and other matters—meaning in the human sciences in general and in religious sciences—as for certainty, it does not happen.",
-   "terms": []
-  },
-  {
-   "start": 1793.95,
-   "end": 1815.43,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Rather, my utmost effort is that I think and innovate. Yes, you can from a set of قرائن (qara'in - contextual clues) say: This happened, this did not happen.",
+   "text": "A historical being. What does that mean? It means that when he wants to look at things, does he see them in abstraction from the circumstances surrounding him, the circumstances that shape him intellectually, culturally, religiously, politically, and so on? In abstraction from them or under their influence? Well? Under their influence.",
    "terms": [
-    "قرائن"
+    "كائن تاريخي",
+    "الظروف المحيطة به",
+    "مجردا",
+    "متأثرا"
    ]
   },
   {
-   "start": 1815.43,
-   "end": 1830.04,
+   "start": 1635.01,
+   "end": 1657.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "After that, Mawlana, on page 21. Let's keep your mind with me. One of the basic researches in the science of history is that history repeats itself or does not repeat itself?",
-   "terms": []
-  },
-  {
-   "start": 1830.04,
-   "end": 1864.42,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do you say? Assume that, as a theory of a group or direction, it says that history does not repeat itself. Ever. Why? Now I don't want to speak philosophically because the examples do not repeat, or the manifestation does not repeat. Let's leave that aside.",
-   "terms": []
-  },
-  {
-   "start": 1864.42,
-   "end": 1880.75,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "That history, why? Because history is fixed or developing? Huh? Which of them? Meaning we live in a line like this, upwards, or straight, or do we live in a circular line like this?",
-   "terms": []
-  },
-  {
-   "start": 1880.75,
-   "end": 1907.39,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "How? So if we say we live in a circular line, then history does what? It repeats itself. But if we say we live in what?",
-   "terms": []
-  },
-  {
-   "start": 1907.39,
-   "end": 1934.03,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Tell me, what? In a straight and complementary line, until we reach the era we deserve or that provides the ground for the emergence of the Promised Mahdi.",
+   "text": "Well, if that is the case, follow me closely. When you want to read the past, from which you are separated by fifteen hundred years, can you read it as it is, or do you read it through the spectacles you are wearing now? Which of the two? Can you, then, read the events of past history objectively or can you not?",
    "terms": [
-    "المهدي"
+    "الماضي",
+    "حوادث التاريخ",
+    "بشكل موضوعي"
    ]
   },
   {
-   "start": 1934.03,
-   "end": 1964.11,
+   "start": 1657.01,
+   "end": 1664.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now, why does Imam al-Hujja (peace be upon him) not come out, my dear ones? Why doesn't he come out? Because of his inability to administer the universe, or because of our unreadiness to bear his leadership to administer the universe? Which of the two?",
+   "text": "Well? Is it possible or impossible?",
    "terms": []
   },
   {
-   "start": 1964.11,
-   "end": 1983.02,
-   "speaker": "al-Haydari",
+   "start": 1664.01,
+   "end": 1665.01,
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "What is the theory? What is it? What is our belief? He has not yet qualified for our leadership, or we have not yet reached a level to bear what? His leadership for divine justice and bringing us to divine justice—which of the two?",
+   "text": "Impossible.",
    "terms": []
   },
   {
-   "start": 1983.02,
-   "end": 2017.39,
+   "start": 1665.01,
+   "end": 1684.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So, humanity in its movement is circular or straight, or has a straightness? What? I don't know, I will see you repeat and ask you so that I see the vision has arrived, so that I can build upon it, place other stones, place a second, third, and fourth brick.",
-   "terms": []
-  },
-  {
-   "start": 2017.39,
-   "end": 2035.44,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So if we accept that history does not repeat itself, what? Itself. Then the incident that happened 1,400 years ago and had a solution, may an incident happen in our time that we imagine is similar to that incident, but is it similar to it or not similar?",
-   "terms": []
-  },
-  {
-   "start": 2035.44,
-   "end": 2057.78,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? We, according to a superficial view, imagine what? Similar, but in its reality and in its inner core, is it similar or not similar?",
-   "terms": []
-  },
-  {
-   "start": 2057.78,
-   "end": 2074.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Not similar. Therefore, what is the evidence that if the solution succeeded in that reality before 1,400 years, that same solution will be successful in this time?",
-   "terms": []
-  },
-  {
-   "start": 2074.97,
-   "end": 2100.75,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is one of the most important problems that some people raise concerning the Husayni Renaissance.",
+   "text": "According to this theory that the human being is a historical being, a historical existent, can he do so or can he not? He cannot. That is why he raises this question in the introduction to these studies. He says, “Can the historian set aside his own nature?”",
    "terms": [
-    "نهضة الحسينية"
+    "كائن تاريخي",
+    "موجود تاريخي",
+    "المؤرخ",
+    "طبيعته"
    ]
   },
   {
-   "start": 2100.75,
-   "end": 2127.4,
+   "start": 1684.01,
+   "end": 1703.01,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "They say: Yes, if we lived the circumstances of Imam al-Husayn (peace be upon him), then al-Husayn's solution, which is blood in the face of the sword, would be what?",
+   "text": "What does that mean? It means his existence “as a historical being, and undertake a study of the past” of what kind? “An objective study.” That is why he quotes two very important lines of poetry by Ma'ruf al-Rusafi.",
    "terms": [
-    "الحسين"
+    "كائنا تاريخيا",
+    "دراسة موضوعية",
+    "معروف الرصافي"
    ]
   },
   {
-   "start": 2127.4,
+   "start": 1703.01,
+   "end": 1716.01,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "He says, “The books of history, in all that they have related to their readers, are nothing but a fabricated tale.”",
+   "terms": [
+    "كتب التاريخ",
+    "حديث ملفق"
+   ]
+  },
+  {
+   "start": 1716.01,
+   "end": 1721.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All the books of history, as far as we are concerned, he says, are like that. Now pay attention.",
+   "terms": [
+    "كتب التاريخ"
+   ]
+  },
+  {
+   "start": 1721.01,
+   "end": 1726.01,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“We examined the affairs of our contemporaries, and they filled us with doubt.”",
+   "terms": [
+    "أمر الحاضرين",
+    "فرابنا"
+   ]
+  },
+  {
+   "start": 1726.01,
+   "end": 1740.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that even with matters present in our own time, we find that a Westerner reads them one way, whereas an Easterner does what? Well? He reads them another way. And these are matters that are what? Present before us. Pay attention.",
+   "terms": [
+    "غربي",
+    "شرقي",
+    "حاضرة"
+   ]
+  },
+  {
+   "start": 1740.01,
+   "end": 1748.01,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“We examined the affairs of our contemporaries, and they filled us with doubt. How, then, can we believe accounts of those long gone?”",
+   "terms": [
+    "الحاضرين",
+    "الغابرين"
+   ]
+  },
+  {
+   "start": 1748.01,
+   "end": 1767.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These things that have passed, about which we know nothing, how can we believe them? This, too, is a summary, my dear sir. Turn to page seventeen, my dear friends. This is important. The important point is history... Let us leave what is on page seventeen for now, because it would take time.",
+   "terms": [
+    "التاريخ"
+   ]
+  },
+  {
+   "start": 1767.01,
+   "end": 1778.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Turn to page twenty, my dear sir. On page twenty, “How admirably al-Ma'arri put it in this connection.” What does al-Ma'arri say? He says,",
+   "terms": [
+    "المعري"
+   ]
+  },
+  {
+   "start": 1778.01,
+   "end": 1780.01,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“As for certainty...”",
+   "terms": [
+    "اليقين"
+   ]
+  },
+  {
+   "start": 1780.01,
+   "end": 1784.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In historical questions and others, that is, in the humanities generally and in the religious sciences.",
+   "terms": [
+    "القضايا التاريخية",
+    "العلوم الإنسانية",
+    "العلوم الدينية"
+   ]
+  },
+  {
+   "start": 1784.01,
+   "end": 1794.01,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“As for certainty, there is no certainty. The utmost my efforts can attain is to form a probable judgment and to conjecture.”",
+   "terms": [
+    "اليقين",
+    "اجتهادي",
+    "أظن",
+    "أحدس"
+   ]
+  },
+  {
+   "start": 1794.01,
+   "end": 1812.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is as far as it goes. Yes, on the strength of all the circumstantial evidence (qara'in), you can say that this happened and that did what? Did not happen. Then, my dear sir, on page twenty-one. Follow me closely.",
+   "terms": [
+    "القرائن"
+   ]
+  },
+  {
+   "start": 1812.01,
+   "end": 1835.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the fundamental questions in the discipline of history is whether history repeats itself or does not repeat itself. What do you say? Suppose, as a number of scholars theorize, or as an existing school of thought maintains, that history never repeats itself. Never. Why?",
+   "terms": [
+    "علم التاريخ",
+    "التاريخ يعيد نفسه"
+   ]
+  },
+  {
+   "start": 1835.01,
+   "end": 1853.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to speak philosophically now, to say that likenesses do not recur, or that self-disclosure (tajalli) does not recur. Let us leave that aside. What about history? Why? Because is history static or does it evolve? Well? Which of the two?",
+   "terms": [
+    "الأمثال لا تتكرر",
+    "التجلي",
+    "ثابت",
+    "متطور"
+   ]
+  },
+  {
+   "start": 1853.01,
+   "end": 1875.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, are we living along a line like this, going upward or proceeding straight ahead, or are we living along a circular path like this? Which way? If we say that we live along a circular path, then what does history do? Well, it repeats itself.",
+   "terms": [
+    "خط دائري",
+    "يعيد نفسه"
+   ]
+  },
+  {
+   "start": 1875.01,
+   "end": 1880.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we say that we are living along what? Tell me, what?",
+   "terms": []
+  },
+  {
+   "start": 1880.01,
+   "end": 1881.01,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A straight line.",
+   "terms": [
+    "مستقيم"
+   ]
+  },
+  {
+   "start": 1881.01,
+   "end": 1906.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Along a straight line of progressive development toward perfection, until we reach the age in which we become worthy of, or have the conditions in place for, the appearance (zuhur) of the promised savior. Now, why does the Imam al-Hujja not come forth, my dear friends? Why does he not come forth? Is it because he lacks the competence to govern the world,",
+   "terms": [
+    "خط مستقيم وتكاملي",
+    "ظهور",
+    "المنجي الموعود",
+    "الإمام الحجة"
+   ]
+  },
+  {
+   "start": 1906.01,
+   "end": 1933.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or because we are unprepared to shoulder the responsibilities of his leadership in governing the world? Which of the two? What is the theory? What is it? What do we believe? Is he not yet qualified to lead us, or have we not yet reached a level at which we can bear what? His leadership in the cause of divine justice and his bringing us to divine justice. Which of the two?",
+   "terms": [
+    "قيادته",
+    "إدارة العالم",
+    "العدل الإلهي"
+   ]
+  },
+  {
+   "start": 1933.01,
+   "end": 1954.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? So is humanity's movement circular or straight? Which? I wonder. You see how I keep repeating myself and asking you questions to see whether you have grasped the idea, so that I can build on it, lay down further stones, lay a second brick, a third and a fourth.",
+   "terms": [
+    "البشرية",
+    "دائرية",
+    "مستقيمة"
+   ]
+  },
+  {
+   "start": 1954.01,
+   "end": 1979.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we accept that history does not repeat what? Itself. Then take an event that occurred fourteen hundred years ago and for which there was a solution. An event may occur in our own time that we imagine resembles that event.",
+   "terms": [
+    "التاريخ لا يعيد نفسه",
+    "الحادثة",
+    "حل"
+   ]
+  },
+  {
+   "start": 1979.01,
+   "end": 1997.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But does it resemble it or does it not? Well? On a superficial view, we might imagine that it is what? Similar. But in its reality, in its inner nature, is it similar or dissimilar? Which of the two? Dissimilar.",
+   "terms": [
+    "النظرة السطحية",
+    "واقعها",
+    "باطنها"
+   ]
+  },
+  {
+   "start": 1997.01,
+   "end": 2016.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what evidence is there that, if the solution succeeded in that particular event fourteen hundred years ago, that very same solution will be useful in our time? This is one of the most important objections (ishkalat) that some might raise concerning the cause of al-Husayn.",
+   "terms": [
+    "الدليل",
+    "الحل",
+    "الإشكالات",
+    "القضية الحسينية"
+   ]
+  },
+  {
+   "start": 2016.01,
+   "end": 2036.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone might say, “Yes, if we were living under the circumstances of Imam al-Husayn, then al-Husayn's solution, blood confronting the sword, would be what? What? Useful. But where did you get the idea that throughout history blood triumphs over the sword?",
+   "terms": [
+    "الإمام الحسين",
+    "الحل الحسيني",
+    "الدم في قبال السيف",
+    "الدم يغلب السيف"
+   ]
+  },
+  {
+   "start": 2036.01,
+   "end": 2051.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unless you accept that history repeats itself.” But because I have never studied the discipline of history, my dear sir, I just keep repeating these words from the pulpits, in books, in studies, and so on.",
+   "terms": [
+    "علم التاريخ",
+    "المنابر",
+    "الدراسات"
+   ]
+  },
+  {
+   "start": 2051.01,
+   "end": 2069.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when you put this to a philosopher of history and tell him that al-Husayn's solution is valid for every time and place, he says, “Go and read some history. You have not understood the philosophy of history. History does not repeat itself.”",
+   "terms": [
+    "فيلسوف التاريخ",
+    "الحل الحسيني",
+    "فلسفة التاريخ"
+   ]
+  },
+  {
+   "start": 2069.01,
+   "end": 2073.01,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2073.01,
+   "end": 2077.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a question, an objection (shubha). For the sake of argument, suppose it is what?",
+   "terms": [
+    "شبهة"
+   ]
+  },
+  {
+   "start": 2077.01,
+   "end": 2078.01,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "An objection.",
+   "terms": [
+    "شبهة"
+   ]
+  },
+  {
+   "start": 2078.01,
+   "end": 2092.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An objection! Who is going to answer it, my dear sir? Whom should we ask, my dear sir? Should we go to Chicago to ask? Where should we go to ask? Surely we must ask the seminary (hawza), and the seminary must answer.",
+   "terms": [
+    "شبهة",
+    "شيكاغو",
+    "الحوزة العلمية"
+   ]
+  },
+  {
+   "start": 2092.01,
+   "end": 2110.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I have made a comment here. Look, pay attention to my marginal note on page twenty-one. I would like you to read my marginal note. This is extremely consequential. “History does not repeat itself. Accordingly, solutions that succeeded in the past do not necessarily succeed” when?",
+   "terms": [
+    "الحاشية",
+    "التاريخ لا يعيد نفسه",
+    "الحلول",
+    "الماضي"
+   ]
+  },
+  {
+   "start": 2110.01,
+   "end": 2111.01,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In the present.",
+   "terms": [
+    "الحاضر"
+   ]
+  },
+  {
+   "start": 2111.01,
+   "end": 2113.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In the present.”",
+   "terms": [
+    "الحاضر"
+   ]
+  },
+  {
+   "start": 2113.01,
+   "end": 2118.01,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2118.01,
+   "end": 2135.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Give us an answer. Come on, go ahead. Today, as an act of devotion to God, take this question to the thinkers within the seminary in holy Qom, or in any other seminary. Say, “My dear sir, there is an objection of this kind.",
+   "terms": [
+    "قربة إلى الله",
+    "المفكرين",
+    "الحوزة العلمية",
+    "قم المقدسة"
+   ]
+  },
+  {
+   "start": 2135.01,
+   "end": 2149.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, history does not repeat itself. On this basis, the solution may have been successful and useful in that age, meaning the triumph of blood over what? Well?",
+   "terms": [
+    "التاريخ لا يعيد نفسه",
+    "غلبة الدم"
+   ]
+  },
+  {
+   "start": 2149.01,
    "end": 2157.48,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What? Successful. But on the scale of history, do we live the circumstances of al-Husayn or different circumstances?",
-   "terms": []
+   "text": "Over the sword. But does this succeed in the same way in every age and bear fruit, or does it not? For it may be that in our own time...",
+   "terms": [
+    "السيف"
+   ]
   },
   {
    "start": 2157.48,

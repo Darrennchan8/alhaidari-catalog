@@ -1,24 +1,72 @@
 {
  "id": "Gb5k3pHIkTw",
- "model": "gemini-3.5-flash",
- "created_at": "2026-10-06T06:01:05.279841Z",
- "source": "metadata",
+ "model": "gemini-3.8-flash",
+ "created_at": "2026-12-18T18:20:15.390143Z",
+ "source": "transcript",
  "title_en": "The Logic of Understanding the Husayni Uprising - Episode 1",
  "description_en": "",
- "summary": "The first episode in a series by Sayyid Kamal al-Haydari exploring the methodology and logic required to understand the uprising of Imam al-Husayn.",
- "key_points": [],
+ "summary": "In this inaugural lecture delivered in Muharram 1441 AH, Sayyid Kamal al-Haydari introduces the necessity of establishing a rigorous 'logic' or methodological framework to understand the historical uprising of Imam al-Husayn, moving beyond mere sentimental retellings and pulpit eulogies. Tracing the concept of logic from Ibn Sina's formal definition to discipline-specific logics such as the logic of jurisprudence, hadith criticism, and Qur'anic exegesis, al-Haydari stresses that historical occurrences must be evaluated through the philosophy and methodology of history. He explores critical historiographical questions, such as whether human beings are fundamentally shaped by historical conditioning, whether past history can ever be examined with complete objectivity, and whether historical patterns repeat. Highlighting how historical transmission is uniquely vulnerable to fabrication, he asserts that a sincere seeker of truth must place objective historical investigation above sectarian loyalty and confirmation bias. He concludes by urging Islamic seminaries to incorporate the philosophy and critical study of history into their formal curricula alongside traditional jurisprudence.",
+ "key_points": [
+  "Most studies of Imam al-Husayn's movement are purely narrative rather than analytical, failing to interrogate the underlying socio-historical causes of the community's rapid deviation just fifty years after the Prophet's death.",
+  "Beyond general Aristotelian logic, contemporary scholarship recognizes discipline-specific logics, such as the logic of Qur'anic exegesis, hadith criticism, and historical inquiry.",
+  "Understanding the Husayni uprising requires engaging with modern philosophies of history and critical methodologies rather than approaching it merely through mystical intuition or dogmatic assumptions.",
+  "A central question in historiography is whether human beings are historical beings constrained by their contextual horizons, which poses challenges to purely objective historical evaluation.",
+  "Philosophies of history diverge on whether history is cyclical or linear; if history does not repeat itself, past strategies and solutions cannot simply be mechanically reapplied to contemporary circumstances.",
+  "Seeking truth in historical texts must take precedence over sectarian affiliation, doctrinal bias, or efforts to retroactively justify partisan conclusions.",
+  "Because historical narratives are particularly prone to fabrication and distortion, seminaries (hawzat) must elevate the critical study of history to a core academic discipline alongside ritual law."
+ ],
  "topics": [
-  "Ashura",
-  "Husayni Uprising",
-  "Islamic History",
-  "Methodology"
+  "Imam Husayn's uprising",
+  "hadith criticism",
+  "historiography",
+  "logic",
+  "philosophy of history",
+  "seminary reform"
  ],
  "series_en": "The Logic of Understanding the Husayni Uprising",
  "episode": 1,
  "format": "lecture",
  "references": {
-  "quran": [],
-  "people": [],
-  "works": []
+  "quran": [
+   {
+    "surah": 20,
+    "ayah_start": 25,
+    "ayah_end": 28,
+    "note": "Recited by the speaker in the introductory invocation."
+   },
+   {
+    "surah": 14,
+    "ayah_start": 24,
+    "ayah_end": 25,
+    "note": "Cited as an analogy for enduring events that bear fruit when properly understood."
+   }
+  ],
+  "people": [
+   "Ibn Sina",
+   "Muhammad Baqir al-Sadr",
+   "Ahad Faramarz Qaramaliki",
+   "Sayyid Muhammad Kazim Tabataba'i",
+   "Ali Nasiri",
+   "Muhammad Ali Rida Isfahani",
+   "Haydar Hubb Allah",
+   "al-Hadi al-Taymumi",
+   "Georg Wilhelm Friedrich Hegel",
+   "Karl Marx",
+   "Friedrich Engels",
+   "Auguste Comte",
+   "Mohammed Arkoun",
+   "Ma'ruf al-Rusafi",
+   "Abu al-'Ala' al-Ma'arri"
+  ],
+  "works": [
+   "al-Isharat wa-l-Tanbihat",
+   "Ta'rif-e Mantiq",
+   "Mantiq Fahm al-Qur'an",
+   "Mantiq-e Fahm-e Hadith",
+   "Ravish-shinasi-ye Naqd-e Ahadith",
+   "Mantiq-e Tafsir-e Qur'an",
+   "Mantiq al-Naqd al-Sanadi",
+   "al-Madaris al-Tarikhiyya al-Haditha"
+  ]
  }
 }
