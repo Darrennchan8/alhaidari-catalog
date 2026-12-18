@@ -1,0 +1,23 @@
+# Transcription priority: which videos to translate first (highest first).
+#
+# Each entry selects videos. Selected videos are queued in entry order, after transcripts with
+# chunks that failed checks and before every other video. Within an entry, untranscribed videos
+# go before upgrades of existing transcripts; a playlist keeps its episode order, other entries
+# follow the run's --order. A video selected by several entries takes its earliest. Preview the
+# result with `uv run catalog queue`.
+#
+# Kinds:
+#   - video: <YouTube id>
+#   - playlist: <playlist id>            (ids and titles: data/catalog/playlists_en.json)
+#   - topic: <category>[/<subtopic>]     (slugs: data/catalog/taxonomy.json)
+#   - search: <text>                     (case-insensitive, in the Arabic or English title)
+#
+# Examples:
+#   - playlist: PLHASXv5O7U59WdS0lhYhpJBc_fx7NLxZd   # Dialogue with Atheists
+#   - topic: contemporary-thought-and-reform/religious-reform-and-renewal
+#   - search: Episode 1
+#   - video: 6dVRvuU6K5I
+
+priorities:
+  - topic: philosophy-and-mystical-gnosis
+  - topic: theology-and-creed

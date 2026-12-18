@@ -3,6 +3,7 @@ static site reads (data/site/). Offline and deterministic."""
 
 from __future__ import annotations
 
+import itertools
 import re
 import shutil
 import unicodedata
@@ -39,6 +40,34 @@ def episode_from_title(title_ar: str) -> int | None:
     return int(m.group(1)) if m and len(m.group(1)) <= 4 else None
 
 
+def episode_order(
+    video_ids: list[str], dates: dict[str, str | None], episodes: dict[str, int | None]
+) -> list[str]:
+    """A playlist's videos in episode order: by upload date, then episode number. Most of the
+    channel's playlists list the newest video first; ties (same-day uploads with no episode
+    number) keep the playlist's own direction."""
+    known = [d for v in video_ids if (d := dates.get(v))]
+    steps = list(itertools.pairwise(known))
+    descending = sum(b < a for a, b in steps) > sum(b > a for a, b in steps)
+    idx = {v: (-i if descending else i) for i, v in enumerate(video_ids)}
+    return sorted(
+        video_ids,
+        key=lambda v: (dates.get(v) or "9999-99-99", episodes.get(v) or 10**9, idx[v]),
+    )
+
+
+def playlist_orders(ch: Channel) -> dict[str, list[str]]:
+    """Every playlist's video ids in episode order (see episode_order)."""
+    dates: dict[str, str | None] = {}
+    episodes: dict[str, int | None] = {}
+    for v in ch.videos:
+        meta = store.maybe_model(config.META_DIR / f"{v.id}.json", VideoMeta)
+        enr = store.maybe_model(config.ENRICH_DIR / f"{v.id}.json", Enrichment)
+        dates[v.id] = meta.upload_date if meta else None
+        episodes[v.id] = (enr.episode if enr else None) or episode_from_title(v.title_ar)
+    return {p.id: episode_order(p.video_ids, dates, episodes) for p in ch.playlists}
+
+
 def _notices(tr: Transcript, decisions: dict[str, Decision]) -> list[Notice]:
     out = []
     for c in tr.chunk_info:
@@ -69,6 +98,7 @@ def export_site() -> dict[str, int]:
     # Playlists, with stable unique slugs.
     playlists: list[SitePlaylist] = []
     used: set[str] = set()
+    orders = playlist_orders(ch)
     for p in ch.playlists:
         en = pl_en.get(p.id, {})
         title_en = en.get("title_en") or ""
@@ -83,7 +113,7 @@ def export_site() -> dict[str, int]:
                 title_en=title_en,
                 title_ar=p.title_ar,
                 description_en=en.get("description_en", ""),
-                video_ids=[v for v in p.video_ids if any(s.id == v for s in ch.videos)],
+                video_ids=[v for v in orders[p.id] if any(s.id == v for s in ch.videos)],
             )
         )
     pl_slug = {p.id: p.slug for p in playlists}

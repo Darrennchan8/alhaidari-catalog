@@ -1,0 +1,148 @@
+// English voice-over: the browser's own text-to-speech reads each transcript segment as the
+// video reaches it, while the original audio is turned down underneath (interpreter style).
+// Nothing is pre-recorded, so it costs nothing to host; the voice depends on the device.
+
+export interface Line {
+  start: number;
+  end: number;
+  text: string;
+  speaker: string | null;
+  kind: string;
+}
+
+/** The parts of the YouTube player the voice-over needs. */
+export interface Video {
+  getVolume(): number;
+  setVolume(volume: number): void;
+  getPlaybackRate(): number;
+}
+
+/** The parts of window.speechSynthesis the voice-over needs (a fake in tests). */
+export interface Synth {
+  speaking: boolean;
+  speak(u: SpeechSynthesisUtterance): void;
+  cancel(): void;
+  getVoices(): SpeechSynthesisVoice[];
+}
+
+export const DUCKED_VOLUME = 15; // original audio level (0-100) while the voice-over plays
+const WORDS_PER_SECOND = 2.6; // a typical synthetic voice at rate 1
+const MIN_RATE = 0.95;
+const MAX_RATE = 1.7;
+const MAX_CHUNK = 220; // some engines cut off long utterances, so speak sentence by sentence
+
+/** Speaking rate that fits the line's words into its time slot (within a natural range). */
+export function rateFor(line: Line, playbackRate = 1): number {
+  const words = line.text.split(/\s+/).filter(Boolean).length;
+  const seconds = Math.max(line.end - line.start, 1) / (playbackRate || 1);
+  const rate = words / seconds / WORDS_PER_SECOND;
+  return Math.min(MAX_RATE, Math.max(MIN_RATE, rate));
+}
+
+/** Split text into sentence-sized pieces of at most MAX_CHUNK characters. */
+export function chunks(text: string): string[] {
+  const sentences = text.match(/[^.!?;:]+[.!?;:]*["”’)\]]*\s*/g) ?? [text];
+  const out: string[] = [];
+  let cur = "";
+  for (const s of sentences) {
+    if (cur && (cur + s).length > MAX_CHUNK) {
+      out.push(cur.trim());
+      cur = "";
+    }
+    if (s.length > MAX_CHUNK) {
+      // A very long sentence: break at commas or spaces.
+      for (const part of s.match(new RegExp(`.{1,${MAX_CHUNK}}(\\s|$)`, "g")) ?? [s]) out.push(part.trim());
+    } else cur += s;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out.filter(Boolean);
+}
+
+const PREFERRED = /natural|neural|online|premium|enhanced|google|siri|samantha|aria|jenny|guy/i;
+
+/** English voices, best guess first (the "natural"/network voices sound far better). */
+export function englishVoices(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice[] {
+  const en = voices.filter((v) => v.lang?.toLowerCase().startsWith("en"));
+  const score = (v: SpeechSynthesisVoice) =>
+    (PREFERRED.test(v.name) ? 0 : 2) + (v.lang?.toLowerCase().startsWith("en-us") ? 0 : 1);
+  return en.sort((a, b) => score(a) - score(b) || a.name.localeCompare(b.name));
+}
+
+export class VoiceOver {
+  enabled = false;
+  voice: SpeechSynthesisVoice | null = null;
+  private lastIdx = -1; // the segment most recently handed to the speech engine
+  private speakingIdx = -1; // the segment whose speech is playing
+  private savedVolume: number | null = null;
+  private mainSpeaker: string | null;
+
+  constructor(
+    private lines: Line[],
+    private synth: Synth,
+    private makeUtterance: (text: string) => SpeechSynthesisUtterance = (t) => new SpeechSynthesisUtterance(t),
+  ) {
+    const counts = new Map<string, number>();
+    for (const l of lines) if (l.speaker) counts.set(l.speaker, (counts.get(l.speaker) ?? 0) + l.text.length);
+    this.mainSpeaker = [...counts].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  }
+
+  enable(video: Video | null): void {
+    this.enabled = true;
+    this.lastIdx = -1;
+    // Speaking from the click that enabled it unlocks speech on iOS/Safari.
+    this.synth.speak(this.makeUtterance(""));
+    if (video) this.duck(video);
+  }
+
+  disable(video: Video | null): void {
+    this.enabled = false;
+    this.stop();
+    if (video) this.restore(video);
+  }
+
+  /** Turn the original audio down (once; remembers the level to restore). */
+  duck(video: Video): void {
+    if (!this.enabled || this.savedVolume !== null) return;
+    this.savedVolume = video.getVolume();
+    video.setVolume(Math.min(this.savedVolume, DUCKED_VOLUME));
+  }
+
+  restore(video: Video): void {
+    if (this.savedVolume === null) return;
+    video.setVolume(this.savedVolume);
+    this.savedVolume = null;
+  }
+
+  /** Stop speaking (video paused, seeking, or voice-over turned off). */
+  stop(): void {
+    this.synth.cancel();
+    this.lastIdx = -1;
+    this.speakingIdx = -1;
+  }
+
+  /** The video reached segment `idx`. Speaks it, after the previous segment if that is still
+   * finishing; anything older is dropped so the voice never falls more than a segment behind. */
+  reach(idx: number, video: Video): void {
+    if (!this.enabled || idx === this.lastIdx) return;
+    const sequential = idx === this.lastIdx + 1;
+    const behind = this.synth.speaking && this.speakingIdx >= 0 && this.speakingIdx < idx - 1;
+    if (!sequential || behind) this.synth.cancel();
+    this.lastIdx = idx;
+    this.duck(video);
+    const line = this.lines[idx];
+    if (!line || line.kind === "other" || !line.text.trim()) return;
+    const rate = rateFor(line, video.getPlaybackRate());
+    const pitch = line.speaker && this.mainSpeaker && line.speaker !== this.mainSpeaker ? 1.2 : 1;
+    for (const text of chunks(line.text)) {
+      const u = this.makeUtterance(text);
+      u.lang = this.voice?.lang ?? "en-US";
+      if (this.voice) u.voice = this.voice;
+      u.rate = rate;
+      u.pitch = pitch;
+      u.onstart = () => {
+        this.speakingIdx = idx;
+      };
+      this.synth.speak(u);
+    }
+  }
+}

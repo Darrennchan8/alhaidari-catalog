@@ -24,6 +24,12 @@ const kindLabel: Record<string, string> = { quran: "Qur'an", hadith: "Hadith", p
     <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
       <input type="checkbox" id="follow" class="accent-[var(--accent)]" checked /> Follow video
     </label>
+    <span id="vo-controls" class="hidden items-center gap-2 text-sm text-muted" data-pagefind-ignore>
+      <label class="flex items-center gap-2 cursor-pointer" title="Read aloud in English by your browser's own text-to-speech voice, with the original audio turned down. The voice is synthetic and the translation machine-generated.">
+        <input type="checkbox" id="voiceover" class="accent-[var(--accent)]" /> Voice-over
+      </label>
+      <select id="vo-voice" class="hidden max-w-40 rounded border border-line bg-surface px-1 py-0.5 text-xs" aria-label="Voice"></select>
+    </span>
     <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
       <input type="checkbox" id="show-terms" class="accent-[var(--accent)]" /> Arabic terms
     </label>
@@ -41,17 +47,17 @@ const kindLabel: Record<string, string> = { quran: "Qur'an", hadith: "Hadith", p
             <span>{notice.message} <span class="whitespace-nowrap">({timestamp(notice.start)}–{timestamp(notice.end)})</span></span>
           </li>
         )}
-        <li class="seg group grid grid-cols-[4.5rem_1fr] gap-3 px-4 py-3 scroll-mt-32" id={`t-${Math.floor(s.start)}`} data-start={s.start} data-end={s.end}>
+        <li class="seg group grid grid-cols-[4.5rem_1fr] gap-3 px-4 py-3 scroll-mt-32" id={`t-${Math.floor(s.start)}`} data-start={s.start} data-end={s.end} data-kind={s.kind} data-speaker={s.speaker ?? undefined}>
           <a href={`#t-${Math.floor(s.start)}`} class="seg-time pt-0.5 font-mono text-xs text-muted hover:text-accent tabular-nums" data-seek={s.start} aria-label={`Play from ${timestamp(s.start)}`}>{timestamp(s.start)}</a>
           <div>
             {showSpeaker && <p class="mb-1 text-xs font-semibold uppercase tracking-wide text-gold">{s.speaker}</p>}
             {s.kind !== "speech" && s.kind !== "other" ? (
               <blockquote class="border-l-2 border-gold pl-3 italic leading-relaxed">
                 <span class="not-italic mr-1 rounded bg-surface-2 px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-gold">{kindLabel[s.kind]}</span>
-                {s.text}
+                <span class="seg-text">{s.text}</span>
               </blockquote>
             ) : (
-              <p class:list={["leading-relaxed", s.kind === "other" && "text-muted italic"]}>{s.text}</p>
+              <p class:list={["seg-text leading-relaxed", s.kind === "other" && "text-muted italic"]}>{s.text}</p>
             )}
             {s.terms.length > 0 && (
               <p class="seg-terms mt-1.5 hidden flex-wrap gap-1.5" lang="ar" dir="rtl">

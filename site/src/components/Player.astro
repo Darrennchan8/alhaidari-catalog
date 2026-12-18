@@ -20,7 +20,17 @@ const { id, title } = Astro.props;
 </div>
 <script>
   // Lazily loads the YouTube IFrame API, then wires transcript timestamps to the player.
-  type YTPlayer = { seekTo(s: number, allow: boolean): void; playVideo(): void; getCurrentTime(): number; getPlayerState(): number };
+  import { VoiceOver, englishVoices, type Line } from "~/scripts/voiceover";
+
+  type YTPlayer = {
+    seekTo(s: number, allow: boolean): void;
+    playVideo(): void;
+    getCurrentTime(): number;
+    getPlayerState(): number;
+    getVolume(): number;
+    setVolume(v: number): void;
+    getPlaybackRate(): number;
+  };
   declare global {
     interface Window { YT?: any; onYouTubeIframeAPIReady?: () => void }
   }
@@ -77,12 +87,21 @@ const { id, title } = Astro.props;
     return m ? Number(m[1]) : 0;
   }
 
-  // Highlight (and optionally follow) the segment being played.
+  // Highlight (and optionally follow) the segment being played, and voice it over if asked.
   const segs = [...document.querySelectorAll<HTMLElement>(".seg")];
   const follow = document.getElementById("follow") as HTMLInputElement | null;
+  const voice = setUpVoiceOver();
   let current: HTMLElement | undefined;
+  let wasPlaying = false;
   setInterval(() => {
-    if (!player || player.getPlayerState() !== 1) return;
+    if (!player) return;
+    const playing = player.getPlayerState() === 1;
+    if (!playing) {
+      if (wasPlaying) voice?.stop();
+      wasPlaying = false;
+      return;
+    }
+    wasPlaying = true;
     const t = player.getCurrentTime();
     let lo = 0, hi = segs.length - 1, idx = -1;
     while (lo <= hi) {
@@ -90,12 +109,55 @@ const { id, title } = Astro.props;
       if (Number(segs[mid].dataset.start) <= t) { idx = mid; lo = mid + 1; } else hi = mid - 1;
     }
     const seg = segs[idx];
+    if (seg) voice?.reach(idx, player);
     if (!seg || seg === current) return;
     current?.removeAttribute("aria-current");
     seg.setAttribute("aria-current", "true");
     current = seg;
     if (follow?.checked) seg.scrollIntoView({ behavior: "smooth", block: "center" });
-  }, 500);
+  }, 300);
+
+  function setUpVoiceOver(): VoiceOver | null {
+    const controls = document.getElementById("vo-controls");
+    const toggle = document.getElementById("voiceover") as HTMLInputElement | null;
+    const picker = document.getElementById("vo-voice") as HTMLSelectElement | null;
+    if (!controls || !toggle || !picker || !("speechSynthesis" in window) || !segs.length) return null;
+    const lines: Line[] = segs.map((li) => ({
+      start: Number(li.dataset.start),
+      end: Number(li.dataset.end),
+      text: li.querySelector(".seg-text")?.textContent?.trim() ?? "",
+      speaker: li.dataset.speaker ?? null,
+      kind: li.dataset.kind ?? "speech",
+    }));
+    const vo = new VoiceOver(lines, window.speechSynthesis);
+    controls.classList.replace("hidden", "flex");
+
+    const showPicker = () => picker.classList.toggle("hidden", !toggle.checked || picker.options.length < 2);
+    const fillVoices = () => {
+      const voices = englishVoices(window.speechSynthesis.getVoices());
+      if (!voices.length) return;
+      const saved = localStorage.getItem("voiceover-voice");
+      picker.replaceChildren(...voices.map((v) => new Option(v.name.replace(/^Microsoft |^Google /, ""), v.name)));
+      picker.value = voices.some((v) => v.name === saved) ? saved! : voices[0].name;
+      vo.voice = voices.find((v) => v.name === picker.value) ?? null;
+      showPicker();
+    };
+    fillVoices();
+    window.speechSynthesis.addEventListener?.("voiceschanged", fillVoices);
+    picker.addEventListener("change", () => {
+      vo.voice = englishVoices(window.speechSynthesis.getVoices()).find((v) => v.name === picker.value) ?? null;
+      localStorage.setItem("voiceover-voice", picker.value);
+      vo.stop(); // the next poll re-speaks the current segment with the new voice
+    });
+    toggle.addEventListener("change", () => {
+      showPicker();
+      if (toggle.checked) {
+        vo.enable(player);
+        if (!player) void loadPlayer(startFromHash());
+      } else vo.disable(player);
+    });
+    return vo;
+  }
 
   // Deep link: highlight the linked segment on load.
   const linked = startFromHash();

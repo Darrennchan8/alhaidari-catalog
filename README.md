@@ -114,7 +114,13 @@ Otherwise the old result is kept. A first translation that still fails after 3 a
 recorded in `chunk_info`, so any better model's clean result replaces it later.
 
 Videos without a transcript are catalogued from their title and description, in batches of 30 per request.
-`--order playlist|views|newest|oldest|shortest` and `--limit` decide which videos get transcribed first;
+
+**Transcription order.** Transcripts with a chunk that failed checks go first. Then come the videos selected in
+`pipeline/catalog/priorities.yaml`, in entry order: a `playlist` (in episode order), a taxonomy `topic`
+(`category` or `category/subtopic`), a title `search`, or a single `video`. Within an entry, untranscribed videos
+go before upgrades. After that come all other untranscribed videos, then other upgrades. `catalog queue` shows the
+resulting order with what selected each video.
+`--order playlist|views|newest|oldest|shortest` (the order outside priorities.yaml) and `--limit` decide which videos get transcribed first;
 `transcribe --no-upgrade` only adds new transcripts; `--model M` (repeatable) runs drivers for just those models.
 
 ### Transcription with Codex
@@ -200,7 +206,8 @@ Pages:
 - `/series/…`: playlists, in episode order
 - `/videos/`: client-side filter and sort over all videos (topic, series, year, length, transcript)
 - `/v/<id>/`: video page with player, summary, references and the interactive transcript (click a timestamp to seek;
-  the current segment highlights; Arabic terms toggle; .txt download)
+  the current segment highlights; Arabic terms toggle; .txt download; an English voice-over read by the browser's
+  own text-to-speech in sync with the video, with the original audio turned down)
 - `/search/`: Pagefind full-text search
 
 SEO: sitemap, canonical URLs, OpenGraph, and `VideoObject` JSON-LD.

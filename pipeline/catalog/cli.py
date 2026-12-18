@@ -5,7 +5,9 @@ from __future__ import annotations
 import logging
 import time
 from collections import Counter
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass
 from enum import StrEnum
 
 import typer
@@ -53,9 +55,12 @@ def _meta(video_id: str) -> VideoMeta | None:
 def _ordered_ids(ch: Channel, order: Order) -> list[str]:
     vids = ch.videos
     if order is Order.playlist:
+        from .export import playlist_orders
+
+        orders = playlist_orders(ch)
         seen: dict[str, None] = {}
         for p in ch.playlists:
-            for vid in p.video_ids:
+            for vid in orders[p.id]:
                 seen.setdefault(vid, None)
         known = {v.id for v in vids}
         rest = sorted((v for v in vids if v.id not in seen), key=lambda v: -(v.view_count or 0))
@@ -121,6 +126,119 @@ def _transcripts() -> dict[str, Transcript]:
     }
 
 
+TIERS = ("with failed chunks", "prioritized", "new", "upgradable")
+
+
+@dataclass
+class QueuedVideo:
+    vid: str
+    tier: str
+    priority: tuple
+    eligible: Callable[[str], bool]
+    entry: str = ""  # the priorities.yaml entry that selected it
+
+
+def _transcription_queue(
+    ch: Channel,
+    existing: dict[str, Transcript],
+    ordered: list[str],
+    ranking: list[str],
+    max_hours: float = 0,
+    upgrade: bool = True,
+) -> list[QueuedVideo]:
+    """Every video transcription could work on, sorted by priority."""
+    from . import priorities, quality
+    from .taxonomy import load_assignments
+
+    entries = priorities.load()
+    selected: dict[str, tuple[int, int]] = {}
+    if entries:
+        titles: dict[str, list[str]] = {v.id: [v.title_ar] for v in ch.videos}
+        if any(e.kind == "search" for e in entries):
+            for vid, t in titles.items():
+                e = store.maybe_model(config.ENRICH_DIR / f"{vid}.json", Enrichment)
+                if e:
+                    t.append(e.title_en)
+        from .export import playlist_orders
+
+        selected = priorities.rank(
+            ordered,
+            entries,
+            playlist_orders(ch),
+            {k: a.topics for k, a in load_assignments().items()},
+            titles,
+        )
+    durations = {v.id: v.duration or 0 for v in ch.videos}
+    out: list[QueuedVideo] = []
+    for pos, vid in enumerate(ordered):
+        t = existing.get(vid)
+        if t is None:
+            if max_hours and durations.get(vid, 0) > max_hours * 3600:
+                continue
+            eligible: Callable[[str], bool] = lambda m: m in ranking  # noqa: E731
+            new = True
+        elif upgrade and not quality.is_best(t.model, ranking):
+            better = set(quality.better_models(t.model, ranking))
+            eligible = lambda m, b=better: m in b  # noqa: E731
+            new = False
+        else:
+            continue
+        sel = selected.get(vid)
+        entry = entries[sel[0]].label() if sel else ""
+        if t is not None and any(c.problem for c in t.chunk_info):
+            # Readers see a notice on these sections, so they go first.
+            job = QueuedVideo(vid, TIERS[0], (0, quality.rank(t.model, ranking), pos), eligible)
+        elif sel:
+            job = QueuedVideo(vid, TIERS[1], (1, sel[0], 0 if new else 1, sel[1]), eligible)
+        elif new:
+            job = QueuedVideo(vid, TIERS[2], (2, pos), eligible)
+        else:
+            job = QueuedVideo(vid, TIERS[3], (3, quality.rank(t.model, ranking), pos), eligible)
+        job.entry = entry
+        out.append(job)
+    out.sort(key=lambda j: j.priority)
+    return out
+
+
+@app.command()
+def queue(
+    order: Order = typer.Option(Order.playlist),
+    limit: int = typer.Option(25, help="rows to show (0 = all)"),
+    upgrade: bool = typer.Option(True),
+) -> None:
+    """Show what `catalog transcribe` would work on next, in order."""
+    ch = _channel()
+    existing = _transcripts()
+    jobs = _transcription_queue(
+        ch, existing, _ordered_ids(ch, order), list(config.TRANSCRIBE_RANKING), upgrade=upgrade
+    )
+    stubs = {v.id: v for v in ch.videos}
+    titles = {}
+    for j in jobs[: limit or None]:
+        e = store.maybe_model(config.ENRICH_DIR / f"{j.vid}.json", Enrichment)
+        titles[j.vid] = e.title_en if e else stubs[j.vid].title_ar
+    table = Table(title=f"Transcription queue ({len(jobs)} videos)")
+    for col in ("#", "video", "tier", "selected by", "now", "length", "title"):
+        table.add_column(col, justify="right" if col in ("#", "length") else "left")
+    for n, j in enumerate(jobs[: limit or None], 1):
+        t = existing.get(j.vid)
+        secs = stubs[j.vid].duration or 0
+        table.add_row(
+            str(n),
+            j.vid,
+            j.tier,
+            j.entry,
+            t.model if t else "",
+            f"{secs // 3600}:{secs % 3600 // 60:02d}",
+            titles[j.vid][:60],
+        )
+    console.print(table)
+    hours = Counter()
+    for j in jobs:
+        hours[j.tier] += (stubs[j.vid].duration or 0) / 3600
+    console.print(", ".join(f"{t}: {hours[t]:.0f} h" for t in TIERS if hours[t]))
+
+
 @app.command()
 def transcribe(
     ids: list[str] = typer.Argument(None, help="specific video ids (default: by --order)"),
@@ -137,12 +255,12 @@ def transcribe(
     enrich_after: bool = typer.Option(True, help="re-run enrichment from the new transcript"),
 ) -> None:
     """Translate audio into timestamped English transcripts, with one driver per model of
-    CATALOG_TRANSCRIBE_RANKING pulling from a shared queue: transcripts with chunks that failed
-    checks first, then untranscribed videos (in --order), then upgrades of the lowest-ranked
-    transcripts. Each driver takes only work its model would improve, backs off while its model
-    is overloaded, and stops when its model runs out of quota (for Codex models: when plan
-    usage passes CATALOG_CODEX_MAX_5H / CATALOG_CODEX_MAX_WEEK)."""
-    from . import quality
+    CATALOG_TRANSCRIBE_RANKING pulling from a shared queue (see `catalog queue`): transcripts
+    with chunks that failed checks first, then videos selected in priorities.yaml (new or
+    upgradable, in entry order), then other untranscribed videos (in --order), then upgrades of
+    the lowest-ranked transcripts. Each driver takes only work its model would improve, backs
+    off while its model is overloaded, and stops when its model runs out of quota (for Codex
+    models: while plan usage is above its cap, see CATALOG_CODEX_MAX_5H / _WEEK)."""
     from .drivers import WorkItem, WorkQueue, run_drivers
     from .enrich import enrich_video, plan_job
     from .gemini import Gemini, Overloaded, QuotaExhausted
@@ -160,26 +278,11 @@ def transcribe(
     ordered = ids or _ordered_ids(ch, order)
     ranking = list(config.TRANSCRIBE_RANKING)
     drivers = [m for m in ranking if not models or m in models]
-    items: list[WorkItem] = []
-    for pos, vid in enumerate(ordered):
-        t = existing.get(vid)
-        if t is None:
-            if max_hours and (stubs[vid].duration or 0) > max_hours * 3600:
-                continue
-            items.append(WorkItem((1, 0, pos), vid, lambda m: m in ranking))
-        elif upgrade and not quality.is_best(t.model, ranking):
-            better = set(quality.better_models(t.model, ranking))
-            # Transcripts with a chunk that failed checks go first: readers see a notice there.
-            tier = 0 if any(c.problem for c in t.chunk_info) else 2
-            items.append(
-                WorkItem(
-                    (tier, quality.rank(t.model, ranking), pos), vid, lambda m, b=better: m in b
-                )
-            )
-    tiers = Counter(i.priority[0] for i in items)
+    jobs = _transcription_queue(ch, existing, ordered, ranking, max_hours, upgrade)
+    items = [WorkItem(j.priority, j.vid, j.eligible) for j in jobs]
+    tiers = Counter(j.tier for j in jobs)
     console.print(
-        f"{tiers[1]} new, {tiers[0]} with failed chunks and {tiers[2]} other upgradable "
-        f"transcripts; drivers: {', '.join(drivers)}"
+        ", ".join(f"{tiers[t]} {t}" for t in TIERS if tiers[t]) + f"; drivers: {', '.join(drivers)}"
     )
     gem = Gemini()
 

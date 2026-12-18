@@ -24,6 +24,7 @@ ENRICH_DIR = CATALOG / "enrich"
 TAXONOMY_FILE = CATALOG / "taxonomy.json"
 ASSIGNMENTS_FILE = CATALOG / "topic_assignments.json"
 OVERRIDES_FILE = Path(__file__).parent / "overrides.yaml"
+PRIORITIES_FILE = Path(__file__).parent / "priorities.yaml"  # transcription order
 GLOSSARY_FILE = Path(__file__).parent / "glossary.yaml"
 AUDIO_DIR = RAW / "audio"
 CHUNK_DIR = RAW / "chunks"

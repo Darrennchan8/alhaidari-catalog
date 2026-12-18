@@ -150,3 +150,12 @@ def test_export_merges_all_sources(catalog_dir) -> None:
     assert playlists[0]["video_ids"] == ["a"]  # missing video filtered
     topics = json.loads((site / "topics.json").read_text())
     assert topics[0]["count"] == 2 and topics[0]["subtopics"][0]["count"] == 2
+
+
+def test_episode_order_reverses_newest_first_playlists() -> None:
+    dates = {"e3": "2020-03-01", "e2": "2020-02-01", "e1": "2020-01-01", "x": None}
+    assert export.episode_order(["e3", "e2", "e1", "x"], dates, {}) == ["e1", "e2", "e3", "x"]
+    # Same-day uploads: episode number first, else the playlist's own direction.
+    same = {"a": "2020-01-01", "b": "2020-01-01", "c": "2020-01-01", "z": "2019-12-01"}
+    assert export.episode_order(["b", "a"], same, {"a": 1, "b": 2}) == ["a", "b"]
+    assert export.episode_order(["c", "b", "a", "z"], same, {}) == ["z", "a", "b", "c"]
