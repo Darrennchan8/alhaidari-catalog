@@ -52,11 +52,17 @@ HOLD, DUCK, FADE_IN, FADE_OUT = 0.8, 0.12, 0.3, 0.6
 # Where finished dubs go (an rclone destination, e.g. "gdrive:Al-Haydari dubs"); each one is
 # moved there and deleted locally. Empty: keep them in DUB_DIR.
 REMOTE = os.getenv("CATALOG_DUB_REMOTE", "")
+# Dubbing can use its own Gemini API key (e.g. a project on the free tier); default: the main one.
+API_KEY = os.getenv("CATALOG_DUB_API_KEY") or config.GEMINI_API_KEY
 MIN_FREE_GB = float(os.getenv("CATALOG_DUB_MIN_FREE_GB", "2.0"))
 
 
 class DubQuota(RuntimeError):
     """The model refused for quota or rate reasons; try again later."""
+
+
+class DubBilling(RuntimeError):
+    """The project can't pay (e.g. prepaid credits used up): stop dubbing altogether."""
 
 
 @dataclass
@@ -302,6 +308,9 @@ async def translate(client, pcm: bytes) -> tuple[bytes, dict]:
             await asyncio.sleep(TAIL)
             listener.cancel()
     except errors.APIError as e:
+        text = str(e).lower()
+        if "credit" in text or "billing" in text or "prepayment" in text:
+            raise DubBilling(str(e)) from e
         if e.code == 429 or "RESOURCE_EXHAUSTED" in str(e) or "quota" in str(e).lower():
             raise DubQuota(str(e)) from e
         raise
@@ -462,9 +471,7 @@ async def dub_many(
         from google import genai
 
         def make_client():
-            return genai.Client(
-                api_key=config.GEMINI_API_KEY, http_options={"api_version": "v1beta"}
-            )
+            return genai.Client(api_key=API_KEY, http_options={"api_version": "v1beta"})
 
     client = make_client()
     await asyncio.to_thread(upload_pending)  # anything left from an earlier run
@@ -486,6 +493,10 @@ async def dub_many(
             vid = todo.get_nowait()
             try:
                 info = await dub_video(client, vid)
+            except DubBilling as e:
+                log.error("[dub %d] billing problem, stopping all dubbing: %s", w, str(e)[:300])
+                stop.set()
+                return
             except DubQuota as e:
                 todo.put_nowait(vid)
                 wait = backoff[0]
@@ -500,6 +511,8 @@ async def dub_many(
                 log.exception("[dub %d] %s failed (attempt %d)", w, vid, failures[vid])
                 if failures[vid] < 3:
                     todo.put_nowait(vid)
+                else:  # give up on it for this run; don't keep its download around
+                    shutil.rmtree(WORK_DIR / vid, ignore_errors=True)
                 continue
             backoff[0] = 300.0
             done += 1

@@ -5,6 +5,8 @@
 #   dub-loop stop     stop (a piece in progress is redone next time)
 #   dub-loop status   is it running, and how many videos are dubbed
 #   dub-loop log      follow the log
+#   dub-loop disable  stop it and keep it off (start, e.g. from a startup hook, does nothing)
+#   dub-loop enable   allow it to start again
 #
 # Runs `catalog dub` (priorities first, skipping videos already dubbed) with DUB_LOOP_WORKERS
 # real-time sessions (default 3), and starts it again DUB_LOOP_INTERVAL seconds
@@ -17,6 +19,7 @@ PIPELINE=$(dirname "$HERE")
 RAW=$(dirname "$PIPELINE")/data/raw
 LOG=$RAW/dub-loop.log
 PIDFILE=$RAW/dub-loop.pid
+DISABLED=$RAW/dub-loop.disabled
 INTERVAL=${DUB_LOOP_INTERVAL:-900}
 WORKERS=${DUB_LOOP_WORKERS:-3}
 export PATH="$HOME/.local/bin:$PATH"
@@ -28,6 +31,10 @@ running() {
 
 case "${1:-}" in
 start)
+    if [ -f "$DISABLED" ]; then
+        echo "disabled (run '$0 enable' to allow it to start)"
+        exit 0
+    fi
     if running; then
         echo "already running (pid $(cat "$PIDFILE")); log: $LOG"
         exit 0
@@ -67,16 +74,27 @@ stop)
         echo "not running"
     fi
     ;;
+disable)
+    touch "$DISABLED"
+    "$0" stop
+    echo "disabled"
+    ;;
+enable)
+    rm -f "$DISABLED"
+    echo "enabled; run '$0 start' to start it"
+    ;;
 status)
     if running; then echo "running (pid $(cat "$PIDFILE")); log: $LOG"; else echo "not running"; fi
-    n=$(ls "$RAW"/dubs/*.m4a 2>/dev/null | wc -l)
-    echo "$n videos dubbed ($(du -sh "$RAW/dubs" 2>/dev/null | cut -f1) in $RAW/dubs)"
+    [ -f "$DISABLED" ] && echo "disabled (won't start until '$0 enable')"
+    n=$(ls "$RAW"/dubs/*.json 2>/dev/null | wc -l)
+    local_n=$(ls "$RAW"/dubs/*.m4a 2>/dev/null | wc -l)
+    echo "$n videos dubbed ($local_n not yet uploaded, in $RAW/dubs)"
     ;;
 log)
     tail -n 50 -f "$LOG"
     ;;
 *)
-    sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '2,15p' "$0" | sed 's/^# \{0,1\}//'
     exit 2
     ;;
 esac

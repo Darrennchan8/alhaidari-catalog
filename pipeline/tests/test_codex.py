@@ -97,6 +97,7 @@ def test_codex_call_returns_result_and_records_usage(cli):
     assert call["prompt"].startswith("You translate.") and "clip.mp4" in call["prompt"]
     assert gem.codex.limits()["rate_limits"]["primary"]["used_percent"] == 10
     assert gem.available([ASTRA]) == [ASTRA]
+    assert not list(config.CODEX_HOME.glob("sessions/*/*/*/rollout-*.jsonl"))  # cleaned up
 
 
 # In _limits(), the 5-hour window started 4 h ago (cap now 80% of the ceiling) and the weekly

@@ -167,10 +167,19 @@ the timeline about 2 seconds before it arrives (the model's delay), mixed over t
 only while English is spoken, and saved as `data/raw/dubs/<id>.m4a` with `<id>.json` (transcripts, word counts,
 timing). Dubs are private: `data/raw` is not committed and the site does not use them.
 
-It runs on the same `GEMINI_API_KEY`. On the free tier Live Translate costs nothing and is limited to 20,000
-tokens a minute, about 6 real-time sessions; `--workers` (default 3) sets how many run at once. Videos selected in
-`priorities.yaml` go first. `pipeline/scripts/dub-loop start` keeps it running in the background (`stop`,
-`status`, `log`); it stops when less than `CATALOG_DUB_MIN_FREE_GB` (2 GB) of disk is free.
+It uses `CATALOG_DUB_API_KEY`, or `GEMINI_API_KEY` if that is unset. Live Translate is billed at about $0.037 per
+minute of audio (about $2.20 per hour of video) on a project with billing; on the free tier it costs nothing but is
+limited to 20,000 tokens a minute, about 6 real-time sessions. `--workers` (default 3) sets how many run at once.
+Dubbing stops altogether if the project can't pay (e.g. prepaid credits used up). Videos selected in
+`priorities.yaml` go first.
+
+With `CATALOG_DUB_REMOTE` set to an rclone destination (e.g. `gdrive:Al-Haydari dubs`, using a Drive remote limited
+to the `drive.file` scope), each finished dub is moved there as `<series>/<English title> [<id>].m4a` and deleted
+locally; its metadata stays in `data/raw/dubs` and marks it done.
+
+`pipeline/scripts/dub-loop start` keeps it running in the background (`stop`, `status`, `log`, and `disable` /
+`enable`, which keep it off even when a startup hook calls `start`); it stops when less than
+`CATALOG_DUB_MIN_FREE_GB` (2 GB) of disk is free.
 
 ### Attempt log and review queue
 

@@ -261,8 +261,8 @@ def dub(
 
     from . import dub as dubbing
 
-    if not config.GEMINI_API_KEY:
-        raise typer.BadParameter("GEMINI_API_KEY is not set")
+    if not dubbing.API_KEY:
+        raise typer.BadParameter("set CATALOG_DUB_API_KEY or GEMINI_API_KEY")
     ch = _channel()
     if ids:
         todo = list(ids)

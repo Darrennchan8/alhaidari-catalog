@@ -159,6 +159,14 @@ def _ramp(window: dict, ceiling: float, now: float) -> float:
     return ceiling * min(max(elapsed / length, 0.0), 1.0)
 
 
+def remove_rollouts(thread_id: str, home: Path | None = None) -> None:
+    """Delete a finished session's rollout files: they hold the whole conversation, including
+    every page of audio (tens of MB per chunk), and would fill the disk."""
+    home = home or config.CODEX_HOME
+    for f in (home / "sessions").glob(f"*/*/*/rollout-*{thread_id}.jsonl"):
+        f.unlink(missing_ok=True)
+
+
 def parse_answer[M: BaseModel](text: str, schema: type[M]) -> M:
     text = text.strip()
     fence = re.match(r"^```(?:json)?\s*(.*?)\s*```$", text, re.S)
@@ -287,8 +295,10 @@ class Codex:
             except subprocess.TimeoutExpired as e:
                 raise ValueError(f"codex exec timed out after {config.CODEX_TIMEOUT:.0f}s") from e
             thread, errors, usage = parse_events(proc.stdout or "")
-            if thread and (rl := read_rate_limits(thread)):
-                self.record_reading(rl)
+            if thread:
+                if rl := read_rate_limits(thread):
+                    self.record_reading(rl)
+                remove_rollouts(thread)
             message = " | ".join(errors) or (proc.stderr or "").strip()[-500:]
             if proc.returncode != 0 or errors:
                 lowered = message.lower()
