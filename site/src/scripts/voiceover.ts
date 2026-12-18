@@ -1,5 +1,6 @@
 // English voice-over: the browser's own text-to-speech reads each transcript segment as the
 // video reaches it, while the original audio is turned down underneath (interpreter style).
+// The original is only quieted while something is being said: music and silence stay as is.
 // Nothing is pre-recorded, so it costs nothing to host; the voice depends on the device.
 //
 // On iPhone and iPad the original is muted instead: iOS ignores volume changes from web pages,
@@ -80,6 +81,11 @@ export function englishVoices(voices: SpeechSynthesisVoice[]): SpeechSynthesisVo
   return en.sort((a, b) => score(a) - score(b) || a.name.localeCompare(b.name));
 }
 
+/** Whether a line gets read out (not music, silence or other non-speech). */
+export function isVoiced(line: Line | undefined): line is Line {
+  return !!line && line.kind !== "other" && !!line.text.trim();
+}
+
 export class VoiceOver {
   enabled = false;
   voice: SpeechSynthesisVoice | null = null;
@@ -148,6 +154,16 @@ export class VoiceOver {
     this.speakingIdx = -1;
   }
 
+  /** Called regularly while the video plays (not while it buffers) at segment `idx`: speaks
+   * the segment when the video reaches it, and keeps the original quiet only while a segment
+   * is being said, so music and silence play at full volume. */
+  tick(idx: number, video: Video): void {
+    if (!this.enabled) return;
+    this.reach(idx, video);
+    if (isVoiced(this.lines[idx])) this.duck(video);
+    else if (!this.synth.speaking) this.restore(video);
+  }
+
   /** The video reached segment `idx`. Speaks it, after the previous segment if that is still
    * finishing; anything older is dropped so the voice never falls more than a segment behind. */
   reach(idx: number, video: Video): void {
@@ -156,9 +172,9 @@ export class VoiceOver {
     const behind = this.synth.speaking && this.speakingIdx >= 0 && this.speakingIdx < idx - 1;
     if (!sequential || behind) this.synth.cancel();
     this.lastIdx = idx;
-    this.duck(video);
     const line = this.lines[idx];
-    if (!line || line.kind === "other" || !line.text.trim()) return;
+    if (!isVoiced(line)) return;
+    this.duck(video); // before speaking: on iOS, speech pauses a video that is playing sound
     const rate = rateFor(line, video.getPlaybackRate());
     const pitch = line.speaker && this.mainSpeaker && line.speaker !== this.mainSpeaker ? 1.2 : 1;
     for (const text of chunks(line.text)) {

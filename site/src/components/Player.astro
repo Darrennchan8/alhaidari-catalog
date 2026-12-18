@@ -43,7 +43,7 @@ const { id, title } = Astro.props;
   let player: YTPlayer | null = null;
   let ready: Promise<YTPlayer> | null = null;
 
-  function loadPlayer(start = 0): Promise<YTPlayer> {
+  function loadPlayer(start = 0, autoplay = true): Promise<YTPlayer> {
     ready ??= new Promise((resolve) => {
       const create = () => {
         document.getElementById("player-poster")?.remove();
@@ -51,7 +51,7 @@ const { id, title } = Astro.props;
           videoId,
           width: "100%",
           height: "100%",
-          playerVars: { autoplay: 1, start: Math.floor(start), rel: 0, modestbranding: 1, playsinline: 1 },
+          playerVars: { autoplay: autoplay ? 1 : 0, start: Math.floor(start), rel: 0, modestbranding: 1, playsinline: 1 },
           events: { onReady: () => { player = p; resolve(p); } },
         });
       };
@@ -74,6 +74,10 @@ const { id, title } = Astro.props;
   }
 
   document.getElementById("player-poster")?.addEventListener("click", () => loadPlayer(startFromHash()));
+  // iOS won't let a video start with sound unless the tap lands on the player itself, so a tap
+  // on our thumbnail would only load YouTube's (identical-looking) one. Load the player up front
+  // there, so the first tap is on YouTube's own play button.
+  if (isIOS()) void loadPlayer(startFromHash(), false);
 
   document.addEventListener("click", (e) => {
     const el = (e.target as HTMLElement).closest<HTMLElement>("[data-seek]");
@@ -95,16 +99,17 @@ const { id, title } = Astro.props;
   const follow = document.getElementById("follow") as HTMLInputElement | null;
   const voice = setUpVoiceOver();
   let current: HTMLElement | undefined;
-  let wasPlaying = false;
+  let active = false;
   setInterval(() => {
     if (!player) return;
-    const playing = player.getPlayerState() === 1;
-    if (!playing) {
-      if (wasPlaying) voice?.stop();
-      wasPlaying = false;
+    const state = player.getPlayerState();
+    if (state === 3) return; // buffering: leave the voice-over be, it carries on afterwards
+    if (state !== 1) {
+      if (active) voice?.stop(); // paused, ended or not started
+      active = false;
       return;
     }
-    wasPlaying = true;
+    active = true;
     const t = player.getCurrentTime();
     let lo = 0, hi = segs.length - 1, idx = -1;
     while (lo <= hi) {
@@ -112,7 +117,7 @@ const { id, title } = Astro.props;
       if (Number(segs[mid].dataset.start) <= t) { idx = mid; lo = mid + 1; } else hi = mid - 1;
     }
     const seg = segs[idx];
-    if (seg) voice?.reach(idx, player);
+    if (seg) voice?.tick(idx, player);
     if (!seg || seg === current) return;
     current?.removeAttribute("aria-current");
     seg.setAttribute("aria-current", "true");

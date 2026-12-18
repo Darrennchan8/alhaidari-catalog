@@ -1,19 +1,21 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 
 // The voice-over against a stand-in YouTube player and speech engine, so the test can drive
 // playback time and see exactly what is spoken. With `ios`, the stand-ins behave like iOS:
-// starting speech pauses the video unless it is muted.
+// a video can't start itself with sound, and starting speech pauses it unless it is muted.
 async function stubPlayerAndSpeech(page: Page, ios: boolean) {
   await page.addInitScript((ios) => {
     const w = window as any;
     w.YT = {
       Player: class {
         t = 0;
-        state = 1; // autoplay
+        state = -1; // unstarted
         vol = 100;
         muted = false;
         constructor(_el: string, opts: any) {
           w.__yt = this;
+          if (opts.playerVars.autoplay && !ios) this.state = 1;
           setTimeout(() => opts.events.onReady(), 0);
         }
         seekTo(s: number) { this.t = s; }
@@ -43,6 +45,16 @@ async function stubPlayerAndSpeech(page: Page, ios: boolean) {
     };
     Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
   }, ios);
+}
+
+/** A transcribed video with a non-speech segment (intro music, silence) after some speech. */
+function videoWithMusic(): string | undefined {
+  const dir = new URL("../../data/site/videos/", import.meta.url);
+  for (const f of readdirSync(dir)) {
+    const v = JSON.parse(readFileSync(new URL(f, dir), "utf8"));
+    const kinds: string[] = (v.segments ?? []).map((s: any) => s.kind);
+    if (kinds.filter((k) => k === "speech").length >= 3 && kinds.includes("other")) return v.id;
+  }
 }
 
 async function openTranscribedVideo(page: Page) {
@@ -86,6 +98,39 @@ test("voice-over reads the segment being played and ducks the original audio", a
   await expect.poll(async () => (await yt(page)).vol).toBe(100);
 });
 
+test("buffering doesn't restart the voice-over", async ({ page }) => {
+  await stubPlayerAndSpeech(page, false);
+  await openTranscribedVideo(page);
+  await page.locator("#voiceover").check();
+  const text = await playThirdSpeechSegment(page);
+  await expect.poll(() => spokenText(page)).toContain(text.slice(0, 40));
+  const counts = () =>
+    page.evaluate(() => {
+      const synth = (window as any).speechSynthesis;
+      return { cancels: synth.cancels, spoken: synth.spoken.length };
+    });
+  const before = await counts();
+  await page.evaluate(() => ((window as any).__yt.state = 3)); // buffering
+  await page.waitForTimeout(1000);
+  await page.evaluate(() => ((window as any).__yt.state = 1));
+  await page.waitForTimeout(1000);
+  expect(await counts()).toEqual(before);
+});
+
+test("the original plays at full volume during music and silence", async ({ page }) => {
+  const id = videoWithMusic();
+  test.skip(!id, "no transcribed video with a non-speech segment in this build");
+  await stubPlayerAndSpeech(page, false);
+  await page.goto(`/v/${id}/`);
+  const music = page.locator(".seg[data-kind=other]").first();
+  await page.locator("#voiceover").check();
+  await playThirdSpeechSegment(page);
+  await expect.poll(async () => (await yt(page)).vol).toBe(15);
+  const start = Number(await music.getAttribute("data-start"));
+  await page.evaluate((s) => ((window as any).__yt.t = s + 0.1), start);
+  await expect.poll(async () => (await yt(page)).vol).toBe(100);
+});
+
 test.describe("on iPhone", () => {
   test.use({
     userAgent:
@@ -95,6 +140,10 @@ test.describe("on iPhone", () => {
   test("voice-over mutes the original so speech doesn't pause the video", async ({ page }) => {
     await stubPlayerAndSpeech(page, true);
     await openTranscribedVideo(page);
+    // YouTube's player is there from the start, so the first tap plays the video itself.
+    await expect(page.locator("#player-poster")).toHaveCount(0);
+    expect((await yt(page)).state).toBe(-1);
+    await page.evaluate(() => (window as any).__yt.playVideo()); // the user's tap on play
     const toggle = page.locator("#voiceover");
     await toggle.check();
     await expect.poll(async () => (await yt(page))?.muted).toBe(true);
