@@ -20,7 +20,7 @@ const { id, title } = Astro.props;
 </div>
 <script>
   // Lazily loads the YouTube IFrame API, then wires transcript timestamps to the player.
-  import { VoiceOver, englishVoices, type Line } from "~/scripts/voiceover";
+  import { VoiceOver, englishVoices, isIOS, type Line } from "~/scripts/voiceover";
 
   type YTPlayer = {
     seekTo(s: number, allow: boolean): void;
@@ -30,6 +30,9 @@ const { id, title } = Astro.props;
     getVolume(): number;
     setVolume(v: number): void;
     getPlaybackRate(): number;
+    mute(): void;
+    unMute(): void;
+    isMuted(): boolean;
   };
   declare global {
     interface Window { YT?: any; onYouTubeIframeAPIReady?: () => void }
@@ -129,7 +132,7 @@ const { id, title } = Astro.props;
       speaker: li.dataset.speaker ?? null,
       kind: li.dataset.kind ?? "speech",
     }));
-    const vo = new VoiceOver(lines, window.speechSynthesis);
+    const vo = new VoiceOver(lines, window.speechSynthesis, undefined, isIOS());
     controls.classList.replace("hidden", "flex");
 
     const showPicker = () => picker.classList.toggle("hidden", !toggle.checked || picker.options.length < 2);

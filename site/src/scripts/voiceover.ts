@@ -1,6 +1,10 @@
 // English voice-over: the browser's own text-to-speech reads each transcript segment as the
 // video reaches it, while the original audio is turned down underneath (interpreter style).
 // Nothing is pre-recorded, so it costs nothing to host; the voice depends on the device.
+//
+// On iPhone and iPad the original is muted instead: iOS ignores volume changes from web pages,
+// and starting speech pauses any other media that is playing sound, which would stop the video.
+// A muted video is left alone.
 
 export interface Line {
   start: number;
@@ -15,6 +19,14 @@ export interface Video {
   getVolume(): number;
   setVolume(volume: number): void;
   getPlaybackRate(): number;
+  mute(): void;
+  unMute(): void;
+  isMuted(): boolean;
+}
+
+/** iPhone/iPad (iPadOS reports itself as a Mac with a touch screen). */
+export function isIOS(nav: Pick<Navigator, "userAgent" | "maxTouchPoints"> = navigator): boolean {
+  return /iPad|iPhone|iPod/.test(nav.userAgent) || (/Macintosh/.test(nav.userAgent) && nav.maxTouchPoints > 1);
 }
 
 /** The parts of window.speechSynthesis the voice-over needs (a fake in tests). */
@@ -74,12 +86,15 @@ export class VoiceOver {
   private lastIdx = -1; // the segment most recently handed to the speech engine
   private speakingIdx = -1; // the segment whose speech is playing
   private savedVolume: number | null = null;
+  private mutedByUs = false;
   private mainSpeaker: string | null;
 
   constructor(
     private lines: Line[],
     private synth: Synth,
     private makeUtterance: (text: string) => SpeechSynthesisUtterance = (t) => new SpeechSynthesisUtterance(t),
+    /** Mute the original instead of turning it down (iOS). */
+    private muteOriginal = false,
   ) {
     const counts = new Map<string, number>();
     for (const l of lines) if (l.speaker) counts.set(l.speaker, (counts.get(l.speaker) ?? 0) + l.text.length);
@@ -89,9 +104,10 @@ export class VoiceOver {
   enable(video: Video | null): void {
     this.enabled = true;
     this.lastIdx = -1;
+    // Quiet the original before any speech starts (on iOS, speech would pause it otherwise).
+    if (video) this.duck(video);
     // Speaking from the click that enabled it unlocks speech on iOS/Safari.
     this.synth.speak(this.makeUtterance(""));
-    if (video) this.duck(video);
   }
 
   disable(video: Video | null): void {
@@ -100,14 +116,26 @@ export class VoiceOver {
     if (video) this.restore(video);
   }
 
-  /** Turn the original audio down (once; remembers the level to restore). */
+  /** Turn the original audio down, or mute it on iOS (once; remembers what to restore). */
   duck(video: Video): void {
-    if (!this.enabled || this.savedVolume !== null) return;
+    if (!this.enabled) return;
+    if (this.muteOriginal) {
+      if (!this.mutedByUs && !video.isMuted()) {
+        video.mute();
+        this.mutedByUs = true;
+      }
+      return;
+    }
+    if (this.savedVolume !== null) return;
     this.savedVolume = video.getVolume();
     video.setVolume(Math.min(this.savedVolume, DUCKED_VOLUME));
   }
 
   restore(video: Video): void {
+    if (this.mutedByUs) {
+      video.unMute();
+      this.mutedByUs = false;
+    }
     if (this.savedVolume === null) return;
     video.setVolume(this.savedVolume);
     this.savedVolume = null;
