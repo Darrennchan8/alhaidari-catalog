@@ -79,3 +79,45 @@ def test_pieces_stay_under_the_session_limit():
 def test_system_instruction_carries_the_glossary():
     text = dub.system_instruction()
     assert "al-Haydari" in text and "ijtihad" in text
+
+
+def test_upload_moves_dubs_to_the_remote_with_readable_names(tmp_path, monkeypatch):
+    import json
+    import os
+
+    from catalog import config
+
+    monkeypatch.setattr(dub, "DUB_DIR", tmp_path / "dubs")
+    monkeypatch.setattr(config, "ENRICH_DIR", tmp_path / "enrich")
+    monkeypatch.setattr(dub, "REMOTE", "fake:Dubs")
+    (tmp_path / "dubs").mkdir()
+    (tmp_path / "enrich").mkdir()
+    (tmp_path / "enrich" / "abc.json").write_text(
+        json.dumps(
+            {
+                "id": "abc",
+                "model": "m",
+                "created_at": "2026-01-01T00:00:00Z",
+                "source": "transcript",
+                "title_en": 'What is "Being"? Part 1/2',
+                "series_en": "Dialogue with Atheists",
+            }
+        )
+    )
+    (tmp_path / "dubs" / "abc.m4a").write_bytes(b"audio")
+    (tmp_path / "dubs" / "abc.json").write_text("{}")
+    # A stand-in rclone that "uploads" by moving the file into a folder.
+    bin_dir = tmp_path / "bin"
+    bin_dir.mkdir()
+    remote = tmp_path / "remote"
+    (bin_dir / "rclone").write_text(
+        f'#!/bin/sh\nmkdir -p "{remote}"\nmv "$2" "{remote}/$(echo "$3" | tr / _)"\n'
+    )
+    (bin_dir / "rclone").chmod(0o755)
+    monkeypatch.setenv("PATH", f"{bin_dir}{os.pathsep}{os.environ['PATH']}")
+
+    assert dub.upload_pending() == 1
+    assert not (tmp_path / "dubs" / "abc.m4a").exists()
+    dest = "fake:Dubs/Dialogue with Atheists/What is Being Part 1 2 [abc].m4a"
+    assert json.loads((tmp_path / "dubs" / "abc.json").read_text())["remote"] == dest
+    assert dub.is_dubbed("abc") and not dub.is_dubbed("other")

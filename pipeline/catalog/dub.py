@@ -19,6 +19,7 @@ import itertools
 import json
 import logging
 import os
+import re
 import shutil
 import subprocess
 import time
@@ -48,6 +49,9 @@ TAIL = 10.0  # seconds to wait for the last translation after the audio ends
 LEVEL_RATE = 100  # envelope samples per second
 SPEECH_LEVEL = 0.006  # mean |amplitude| (full scale 1.0) above which the dub counts as speaking
 HOLD, DUCK, FADE_IN, FADE_OUT = 0.8, 0.12, 0.3, 0.6
+# Where finished dubs go (an rclone destination, e.g. "gdrive:Al-Haydari dubs"); each one is
+# moved there and deleted locally. Empty: keep them in DUB_DIR.
+REMOTE = os.getenv("CATALOG_DUB_REMOTE", "")
 MIN_FREE_GB = float(os.getenv("CATALOG_DUB_MIN_FREE_GB", "2.0"))
 
 
@@ -339,6 +343,55 @@ def dub_path(video_id: str) -> Path:
     return DUB_DIR / f"{video_id}.m4a"
 
 
+def is_dubbed(video_id: str) -> bool:
+    """Done when its metadata exists (the audio itself may have moved to REMOTE)."""
+    return (DUB_DIR / f"{video_id}.json").exists()
+
+
+def remote_name(video_id: str) -> str:
+    """Readable path on the remote: <series>/<English title> [<id>].m4a"""
+    from . import store
+    from .models import Enrichment
+
+    enr = store.maybe_model(config.ENRICH_DIR / f"{video_id}.json", Enrichment)
+    title = enr.title_en if enr and enr.title_en else video_id
+    series = enr.series_en if enr and enr.series_en else "Other lectures"
+
+    def clean(text: str) -> str:
+        text = re.sub(r'[\\/:*?"<>|]+', " ", text)
+        return re.sub(r"\s+", " ", text).strip()[:120] or video_id
+
+    return f"{clean(series)}/{clean(title)} [{video_id}].m4a"
+
+
+def upload_pending() -> int:
+    """Move finished dubs to REMOTE with rclone, deleting each local copy once it is uploaded.
+    Returns how many were moved; stops at the first failure (retried next time)."""
+    if not REMOTE:
+        return 0
+    moved = 0
+    for f in sorted(DUB_DIR.glob("*.m4a")):
+        if f.name.endswith(".tmp.m4a"):
+            continue
+        dest = f"{REMOTE.rstrip('/')}/{remote_name(f.stem)}"
+        try:
+            r = subprocess.run(["rclone", "moveto", str(f), dest], capture_output=True, text=True)
+        except FileNotFoundError:
+            log.warning("rclone is not installed; dubs stay in %s", DUB_DIR)
+            return moved
+        if r.returncode:
+            log.warning("upload of %s failed: %s", f.name, r.stderr.strip()[-300:])
+            return moved
+        meta = DUB_DIR / f"{f.stem}.json"
+        if meta.exists():
+            info = json.loads(meta.read_text())
+            info["remote"] = dest
+            meta.write_text(json.dumps(info, ensure_ascii=False, indent=1))
+        log.info("uploaded %s to %s", f.stem, dest)
+        moved += 1
+    return moved
+
+
 async def dub_video(client, video_id: str) -> dict:
     """Dub one video (resuming from cached pieces). Returns its metadata."""
     work = WORK_DIR / video_id
@@ -414,6 +467,7 @@ async def dub_many(
             )
 
     client = make_client()
+    await asyncio.to_thread(upload_pending)  # anything left from an earlier run
     todo = asyncio.Queue()
     for vid in video_ids:
         todo.put_nowait(vid)
@@ -449,6 +503,7 @@ async def dub_many(
                 continue
             backoff[0] = 300.0
             done += 1
+            await asyncio.to_thread(upload_pending)
             log.info("[dub %d] %s dubbed (%d English words for %d Arabic)%s; %d this run", w, vid,
                      info["words_out"], info["words_in"],
                      f" [{info['problem']}]" if info["problem"] else "", done)  # fmt: skip

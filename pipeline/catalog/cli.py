@@ -275,7 +275,7 @@ def dub(
             (v for v in ordered if v not in live),
             key=lambda v: (0, *selected[v]) if v in selected else (1, pos[v], 0),
         )
-    todo = [v for v in todo if not dubbing.dub_path(v).exists()]
+    todo = [v for v in todo if not dubbing.is_dubbed(v)]
     console.print(f"{len(todo)} videos to dub with {workers} sessions")
     done = asyncio.run(dubbing.dub_many(todo, workers=workers, limit=limit))
     console.print(f"dubbed {done} videos into {dubbing.DUB_DIR}")
