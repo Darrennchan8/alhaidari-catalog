@@ -155,6 +155,23 @@ Claude Code `SessionStart` hook can run `astra-loop start`, which does nothing i
 A failed or unparseable Codex answer is retried once. Chunks keep their boundaries, so Astra upgrades Gemini
 transcripts chunk by chunk and its results pass the same acceptance checks.
 
+### English dubs (private)
+
+`catalog dub` makes an English dub of each video by direct speech-to-speech translation with Gemini Live
+Translate (`gemini-4-live-translate`): the Arabic audio is streamed to the model in real time and it answers with
+English speech that follows the speaker's pacing and intonation, by default in a replica of the speaker's own voice
+(`CATALOG_DUB_VOICE` picks a preset voice instead). No transcript or text-to-speech is involved; a system
+instruction passes the glossary. Each video is cut at pauses into pieces of at most ~50 minutes (one session each,
+under the 60-minute limit); finished pieces are cached, so an interrupted video resumes. The English is placed on
+the timeline about 2 seconds before it arrives (the model's delay), mixed over the original, which is turned down
+only while English is spoken, and saved as `data/raw/dubs/<id>.m4a` with `<id>.json` (transcripts, word counts,
+timing). Dubs are private: `data/raw` is not committed and the site does not use them.
+
+It runs on the same `GEMINI_API_KEY`. On the free tier Live Translate costs nothing and is limited to 20,000
+tokens a minute, about 6 real-time sessions; `--workers` (default 3) sets how many run at once. Videos selected in
+`priorities.yaml` go first. `pipeline/scripts/dub-loop start` keeps it running in the background (`stop`,
+`status`, `log`); it stops when less than `CATALOG_DUB_MIN_FREE_GB` (1 GB) of disk is free.
+
 ### Attempt log and review queue
 
 Every chunk translation attempt is appended to `data/catalog/attempts.jsonl`: model, outcome (retry, accepted,

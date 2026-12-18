@@ -129,6 +129,32 @@ def _transcripts() -> dict[str, Transcript]:
 TIERS = ("with failed chunks", "prioritized", "new", "upgradable")
 
 
+def _priority_selection(ch: Channel, ordered: list[str]) -> tuple[list, dict[str, tuple[int, int]]]:
+    """priorities.yaml entries, and the videos they select: id -> (entry index, position)."""
+    from . import priorities
+    from .taxonomy import load_assignments
+
+    entries = priorities.load()
+    if not entries:
+        return entries, {}
+    titles: dict[str, list[str]] = {v.id: [v.title_ar] for v in ch.videos}
+    if any(e.kind == "search" for e in entries):
+        for vid, t in titles.items():
+            e = store.maybe_model(config.ENRICH_DIR / f"{vid}.json", Enrichment)
+            if e:
+                t.append(e.title_en)
+    from .export import playlist_orders
+
+    selected = priorities.rank(
+        ordered,
+        entries,
+        playlist_orders(ch),
+        {k: a.topics for k, a in load_assignments().items()},
+        titles,
+    )
+    return entries, selected
+
+
 @dataclass
 class QueuedVideo:
     vid: str
@@ -147,27 +173,9 @@ def _transcription_queue(
     upgrade: bool = True,
 ) -> list[QueuedVideo]:
     """Every video transcription could work on, sorted by priority."""
-    from . import priorities, quality
-    from .taxonomy import load_assignments
+    from . import quality
 
-    entries = priorities.load()
-    selected: dict[str, tuple[int, int]] = {}
-    if entries:
-        titles: dict[str, list[str]] = {v.id: [v.title_ar] for v in ch.videos}
-        if any(e.kind == "search" for e in entries):
-            for vid, t in titles.items():
-                e = store.maybe_model(config.ENRICH_DIR / f"{vid}.json", Enrichment)
-                if e:
-                    t.append(e.title_en)
-        from .export import playlist_orders
-
-        selected = priorities.rank(
-            ordered,
-            entries,
-            playlist_orders(ch),
-            {k: a.topics for k, a in load_assignments().items()},
-            titles,
-        )
+    entries, selected = _priority_selection(ch, ordered)
     durations = {v.id: v.duration or 0 for v in ch.videos}
     out: list[QueuedVideo] = []
     for pos, vid in enumerate(ordered):
@@ -237,6 +245,40 @@ def queue(
     for j in jobs:
         hours[j.tier] += (stubs[j.vid].duration or 0) / 3600
     console.print(", ".join(f"{t}: {hours[t]:.0f} h" for t in TIERS if hours[t]))
+
+
+@app.command()
+def dub(
+    ids: list[str] = typer.Argument(None, help="specific video ids (default: every video)"),
+    order: Order = typer.Option(Order.playlist),
+    workers: int = typer.Option(3, help="concurrent translation sessions (free tier: <= 6)"),
+    limit: int = typer.Option(0, help="max videos to dub this run (0 = no limit)"),
+) -> None:
+    """English dubs by direct speech-to-speech translation (Gemini Live Translate), in real
+    time, into data/raw/dubs/ (private, not committed). Videos selected in priorities.yaml go
+    first; videos already dubbed are skipped."""
+    import asyncio
+
+    from . import dub as dubbing
+
+    if not config.GEMINI_API_KEY:
+        raise typer.BadParameter("GEMINI_API_KEY is not set")
+    ch = _channel()
+    if ids:
+        todo = list(ids)
+    else:
+        ordered = _ordered_ids(ch, order)
+        _, selected = _priority_selection(ch, ordered)
+        pos = {v: i for i, v in enumerate(ordered)}
+        live = {v.id for v in ch.videos if v.live}
+        todo = sorted(
+            (v for v in ordered if v not in live),
+            key=lambda v: (0, *selected[v]) if v in selected else (1, pos[v], 0),
+        )
+    todo = [v for v in todo if not dubbing.dub_path(v).exists()]
+    console.print(f"{len(todo)} videos to dub with {workers} sessions")
+    done = asyncio.run(dubbing.dub_many(todo, workers=workers, limit=limit))
+    console.print(f"dubbed {done} videos into {dubbing.DUB_DIR}")
 
 
 @app.command()

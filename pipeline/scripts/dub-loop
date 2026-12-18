@@ -1,0 +1,82 @@
+#!/bin/sh
+# Keep dubbing videos into English (Gemini Live Translate) in the background.
+#
+#   dub-loop start    start (detached; survives the shell that started it)
+#   dub-loop stop     stop (a piece in progress is redone next time)
+#   dub-loop status   is it running, and how many videos are dubbed
+#   dub-loop log      follow the log
+#
+# Runs `catalog dub` (priorities first, skipping videos already dubbed) with DUB_LOOP_WORKERS
+# real-time sessions (default 3), and starts it again DUB_LOOP_INTERVAL seconds
+# (default 900) after it exits, e.g. when it ran out of work, quota or disk space. Dubs go to
+# data/raw/dubs/ (private, not committed). Output: data/raw/dub-loop.log.
+set -u
+
+HERE=$(cd "$(dirname "$0")" && pwd)
+PIPELINE=$(dirname "$HERE")
+RAW=$(dirname "$PIPELINE")/data/raw
+LOG=$RAW/dub-loop.log
+PIDFILE=$RAW/dub-loop.pid
+INTERVAL=${DUB_LOOP_INTERVAL:-900}
+WORKERS=${DUB_LOOP_WORKERS:-3}
+export PATH="$HOME/.local/bin:$PATH"
+export COLUMNS=120
+
+running() {
+    [ -f "$PIDFILE" ] && kill -0 "$(cat "$PIDFILE")" 2>/dev/null
+}
+
+case "${1:-}" in
+start)
+    if running; then
+        echo "already running (pid $(cat "$PIDFILE")); log: $LOG"
+        exit 0
+    fi
+    mkdir -p "$RAW"
+    setsid nohup "$0" loop >>"$LOG" 2>&1 </dev/null &
+    sleep 1
+    if running; then
+        echo "started (pid $(cat "$PIDFILE")); log: $LOG"
+    else
+        echo "failed to start; see $LOG" >&2
+        exit 1
+    fi
+    ;;
+loop)
+    echo $$ >"$PIDFILE"
+    trap 'rm -f "$PIDFILE"; exit 0' INT TERM
+    while :; do
+        if [ -f "$LOG" ] && [ "$(wc -c <"$LOG")" -gt 5000000 ]; then mv "$LOG" "$LOG.1"; fi
+        echo "=== $(date '+%Y-%m-%d %H:%M:%S') ==="
+        if command -v ffmpeg >/dev/null 2>&1; then
+            (cd "$PIPELINE" && uv run catalog dub --workers "$WORKERS")
+        else
+            echo "dub-loop: ffmpeg not found; skipping this run" >&2
+        fi
+        sleep "$INTERVAL" &
+        wait $!
+    done
+    ;;
+stop)
+    if running; then
+        pid=$(cat "$PIDFILE")
+        kill -TERM -- "-$pid" 2>/dev/null || kill -TERM "$pid"
+        rm -f "$PIDFILE"
+        echo "stopped (pid $pid)"
+    else
+        echo "not running"
+    fi
+    ;;
+status)
+    if running; then echo "running (pid $(cat "$PIDFILE")); log: $LOG"; else echo "not running"; fi
+    n=$(ls "$RAW"/dubs/*.m4a 2>/dev/null | wc -l)
+    echo "$n videos dubbed ($(du -sh "$RAW/dubs" 2>/dev/null | cut -f1) in $RAW/dubs)"
+    ;;
+log)
+    tail -n 50 -f "$LOG"
+    ;;
+*)
+    sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
+    exit 2
+    ;;
+esac
