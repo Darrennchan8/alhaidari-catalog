@@ -1,0 +1,102 @@
+#!/bin/sh
+# Keep transcribing with GPT-6.3 Astra (via the Codex CLI) in the background.
+#
+#   astra-loop start    start the loop (detached; survives the shell that started it)
+#   astra-loop stop     stop it (a chunk in progress is abandoned; it is redone next time)
+#   astra-loop status   is it running, and the plan usage / caps
+#   astra-loop once     one run in the foreground (extra args go to `catalog transcribe`)
+#   astra-loop log      follow the log
+#
+# Every ASTRA_LOOP_INTERVAL seconds (default 900) it runs `catalog transcribe --model
+# gpt-6.3-astra`. A run works until the plan's usage reaches its current cap
+# (CATALOG_CODEX_MAX_5H / CATALOG_CODEX_MAX_WEEK, ramping over each window) and exits at once
+# while paused, so frequent runs cost nothing. Output: data/raw/astra-loop.log.
+set -u
+
+HERE=$(cd "$(dirname "$0")" && pwd)
+PIPELINE=$(dirname "$HERE")
+RAW=$(dirname "$PIPELINE")/data/raw
+LOG=$RAW/astra-loop.log
+PIDFILE=$RAW/astra-loop.pid
+INTERVAL=${ASTRA_LOOP_INTERVAL:-900}
+MODEL=${ASTRA_LOOP_MODEL:-gpt-6.3-astra}
+export PATH="$HOME/.local/bin:$PATH"
+export COLUMNS=120
+
+running() {
+    [ -f "$PIDFILE" ] && kill -0 "$(cat "$PIDFILE")" 2>/dev/null
+}
+
+once() {
+    for tool in uv ffmpeg codex; do
+        if ! command -v "$tool" >/dev/null 2>&1; then
+            echo "astra-loop: $tool not found on PATH; skipping this run" >&2
+            return 1
+        fi
+    done
+    (cd "$PIPELINE" && uv run catalog transcribe --model "$MODEL" "$@")
+}
+
+rotate() {
+    if [ -f "$LOG" ] && [ "$(wc -c <"$LOG")" -gt 5000000 ]; then
+        mv "$LOG" "$LOG.1"
+    fi
+}
+
+case "${1:-}" in
+start)
+    if running; then
+        echo "already running (pid $(cat "$PIDFILE")); log: $LOG"
+        exit 0
+    fi
+    mkdir -p "$RAW"
+    setsid nohup "$0" loop >>"$LOG" 2>&1 </dev/null &
+    sleep 1
+    if running; then
+        echo "started (pid $(cat "$PIDFILE")); log: $LOG"
+    else
+        echo "failed to start; see $LOG" >&2
+        exit 1
+    fi
+    ;;
+loop)
+    echo $$ >"$PIDFILE"
+    trap 'rm -f "$PIDFILE"; exit 0' INT TERM
+    while :; do
+        rotate
+        echo "=== $(date '+%Y-%m-%d %H:%M:%S') ==="
+        once
+        sleep "$INTERVAL" &
+        wait $!
+    done
+    ;;
+stop)
+    if running; then
+        pid=$(cat "$PIDFILE")
+        kill -TERM -- "-$pid" 2>/dev/null || kill -TERM "$pid"
+        rm -f "$PIDFILE"
+        echo "stopped (pid $pid)"
+    else
+        echo "not running"
+    fi
+    ;;
+status)
+    if running; then
+        echo "running (pid $(cat "$PIDFILE")); log: $LOG"
+    else
+        echo "not running"
+    fi
+    (cd "$PIPELINE" && uv run catalog status 2>/dev/null | grep '^Codex')
+    ;;
+once)
+    shift
+    once "$@"
+    ;;
+log)
+    tail -n 50 -f "$LOG"
+    ;;
+*)
+    sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
+    exit 2
+    ;;
+esac

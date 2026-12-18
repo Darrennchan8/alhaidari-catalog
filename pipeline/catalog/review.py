@@ -64,7 +64,7 @@ def chunk_reasons(video: str, info: ChunkInfo, history: list[attempts.Attempt]) 
     """Why this chunk needs a person's attention (empty if it doesn't)."""
     reasons: list[str] = []
     failed = attempts.failed_models(history)
-    if info.problem and quality.is_best(info.model):
+    if info.problem and quality.is_best(info.model, config.TRANSCRIBE_RANKING):
         reasons.append(f"best model still fails checks: {info.problem}")
     elif info.problem and len(failed) >= FAILING_MODELS_FOR_REVIEW:
         reasons.append(f"fails checks with {len(failed)} models ({', '.join(sorted(failed))})")

@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import logging
+import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from enum import StrEnum
 
@@ -134,22 +136,29 @@ def transcribe(
     keep_audio: bool = typer.Option(False),
     enrich_after: bool = typer.Option(True, help="re-run enrichment from the new transcript"),
 ) -> None:
-    """Translate audio into timestamped English transcripts, with one driver per model pulling
-    from a shared queue: untranscribed videos first (in --order), then upgrades of the
-    lowest-ranked transcripts. Each driver takes only work its model would improve, backs off
-    while its model is overloaded, and stops when its model runs out of daily quota."""
+    """Translate audio into timestamped English transcripts, with one driver per model of
+    CATALOG_TRANSCRIBE_RANKING pulling from a shared queue: transcripts with chunks that failed
+    checks first, then untranscribed videos (in --order), then upgrades of the lowest-ranked
+    transcripts. Each driver takes only work its model would improve, backs off while its model
+    is overloaded, and stops when its model runs out of quota (for Codex models: when plan
+    usage passes CATALOG_CODEX_MAX_5H / CATALOG_CODEX_MAX_WEEK)."""
     from . import quality
     from .drivers import WorkItem, WorkQueue, run_drivers
     from .enrich import enrich_video, plan_job
     from .gemini import Gemini, Overloaded, QuotaExhausted
     from .transcribe import transcribe_video
 
+    if not config.GEMINI_API_KEY and (models is None or set(models) - set(config.CODEX_MODELS)):
+        raise typer.BadParameter(
+            "GEMINI_API_KEY is not set; set it, or pass --model for Codex models only"
+        )
+
     ch = _channel()
     pl_titles = {p.id: p.title_ar for p in ch.playlists}
     stubs = {v.id: v for v in ch.videos}
     existing = _transcripts()
     ordered = ids or _ordered_ids(ch, order)
-    ranking = list(config.MODEL_RANKING)
+    ranking = list(config.TRANSCRIBE_RANKING)
     drivers = [m for m in ranking if not models or m in models]
     items: list[WorkItem] = []
     for pos, vid in enumerate(ordered):
@@ -157,13 +166,20 @@ def transcribe(
         if t is None:
             if max_hours and (stubs[vid].duration or 0) > max_hours * 3600:
                 continue
-            items.append(WorkItem((0, pos), vid, lambda m: m in ranking))
-        elif upgrade and not quality.is_best(t.model):
-            better = set(quality.better_models(t.model))
-            items.append(WorkItem((1, quality.rank(t.model), pos), vid, lambda m, b=better: m in b))
-    new = sum(1 for i in items if i.priority[0] == 0)
+            items.append(WorkItem((1, 0, pos), vid, lambda m: m in ranking))
+        elif upgrade and not quality.is_best(t.model, ranking):
+            better = set(quality.better_models(t.model, ranking))
+            # Transcripts with a chunk that failed checks go first: readers see a notice there.
+            tier = 0 if any(c.problem for c in t.chunk_info) else 2
+            items.append(
+                WorkItem(
+                    (tier, quality.rank(t.model, ranking), pos), vid, lambda m, b=better: m in b
+                )
+            )
+    tiers = Counter(i.priority[0] for i in items)
     console.print(
-        f"{new} new and {len(items) - new} upgradable transcripts; drivers: {', '.join(drivers)}"
+        f"{tiers[1]} new, {tiers[0]} with failed chunks and {tiers[2]} other upgradable "
+        f"transcripts; drivers: {', '.join(drivers)}"
     )
     gem = Gemini()
 
@@ -398,10 +414,14 @@ def review(
 @app.command()
 def status() -> None:
     """Show coverage, and how much of each result type each model produced (best first)."""
-    from collections import Counter
-
     from . import quality
     from .taxonomy import load_assignments
+
+    # Every model any stage ranks, best first (Codex models only rank for transcription).
+    all_ranked = list(dict.fromkeys(config.TRANSCRIBE_RANKING + config.MODEL_RANKING))
+
+    def rank(m: str) -> int:
+        return quality.rank(m, all_ranked)
 
     ch = _channel()
     n = len(ch.videos)
@@ -445,13 +465,13 @@ def status() -> None:
         "topics (videos)": Counter(a.model for a in assigned.values()),
         "transcripts (hours)": chunk_hours,
     }
-    models = sorted({m for c in columns.values() for m in c}, key=lambda m: -quality.rank(m))
+    models = sorted({m for c in columns.values() for m in c}, key=lambda m: -rank(m))
     q = Table(title="Results by model (ranked best → worst; unranked last)")
     q.add_column("model")
     for name in columns:
         q.add_column(name, justify="right")
     for m in models:
-        label = m if quality.rank(m) > quality.UNRANKED else f"{m} (unranked)"
+        label = m if rank(m) > quality.UNRANKED else f"{m} (unranked)"
         q.add_row(
             label,
             *[
@@ -476,7 +496,7 @@ def status() -> None:
         by_model: dict[str, list] = {}
         for a in log_entries:
             by_model.setdefault(a.model, []).append(a)
-        for m in sorted(by_model, key=lambda m: -quality.rank(m)):
+        for m in sorted(by_model, key=lambda m: -rank(m)):
             rows = by_model[m]
             failed = sum(a.check is not None for a in rows)
             f.add_row(
@@ -504,7 +524,7 @@ def status() -> None:
             rq.add_column(col, justify="left" if col in ("day", "model") else "right")
         for day in days:
             todays = [r for r in requests if quota_day(r["at"]) == day]
-            for m in sorted({r["model"] for r in todays}, key=lambda m: -quality.rank(m)):
+            for m in sorted({r["model"] for r in todays}, key=lambda m: -rank(m)):
                 rows = [r for r in todays if r["model"] == m]
                 hit = next((i for i, r in enumerate(rows, 1) if r["outcome"] == "quota"), None)
                 ok = sum(r["outcome"] == "ok" for r in rows)
@@ -521,6 +541,19 @@ def status() -> None:
         console.print(rq)
     open_flags = rv.flags(transcripts, history=log_entries)
     console.print(f"chunks awaiting review: {len(open_flags)} (see `catalog review`)")
+    if config.CODEX_MODELS:
+        from .codex import Codex
+
+        codex = Codex()
+        blocked = codex.blocked_until()
+        state = (
+            f"paused until {time.strftime('%a %H:%M', time.localtime(blocked))}"
+            if blocked
+            else "available"
+        )
+        console.print(
+            f"Codex ({', '.join(config.CODEX_MODELS)}): {state}; plan usage {codex.usage_note()}"
+        )
 
 
 if __name__ == "__main__":

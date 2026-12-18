@@ -23,7 +23,9 @@ site/       Astro static site + Pagefind search
 ## Pipeline
 
 Requirements: Python 3.12+, [uv](https://docs.astral.sh/uv/), `ffmpeg`, Node.js (yt-dlp uses it to solve YouTube's JS
-challenges), and a Google AI Studio API key in `.env` (see `.env.example`).
+challenges), and a Google AI Studio API key in `.env` (see `.env.example`). Optional: the
+[Codex CLI](https://developers.openai.com/codex) signed in with a ChatGPT plan, for transcription with GPT-6.3 Astra
+(see [Transcription with Codex](#transcription-with-codex)).
 
 ```sh
 cd pipeline
@@ -71,9 +73,13 @@ Each stage works in priority order until no allowed model has quota:
    replace it. A transcript upgrade re-translates just the weaker chunks, at the original chunk boundaries, and
    splices them in place.
 
+Transcription has its own ranking, `CATALOG_TRANSCRIBE_RANKING`: by default the Codex models
+(`CATALOG_CODEX_MODELS`, default `gpt-6.3-astra`) followed by `CATALOG_MODEL_RANKING`. Codex models are used only
+for transcription, so they never re-do summaries, playlist titles or topics.
+
 Free-tier quota is per model (about 20 requests a day on this project's key), so `catalog transcribe` runs **one
-driver per model**, all pulling from a shared priority queue (new videos in `--order`, then upgrades from the lowest
-rank up). Each driver claims only work its own model would improve, so every model's quota is used in parallel and
+driver per model**, all pulling from a shared priority queue (transcripts with a chunk that failed checks first, then
+new videos in `--order`, then other upgrades from the lowest rank up). Each driver claims only work its own model would improve, so every model's quota is used in parallel and
 the best model always takes the most important work it can.
 
 Each model has its own state, shared by all drivers and stages:
@@ -110,6 +116,35 @@ recorded in `chunk_info`, so any better model's clean result replaces it later.
 Videos without a transcript are catalogued from their title and description, in batches of 30 per request.
 `--order playlist|views|newest|oldest|shortest` and `--limit` decide which videos get transcribed first;
 `transcribe --no-upgrade` only adds new transcripts; `--model M` (repeatable) runs drivers for just those models.
+
+### Transcription with Codex
+
+GPT-6.3 Astra hears audio natively, and is available through the Codex CLI on a ChatGPT plan (Plus and up). Install
+the CLI (`npm install -g @openai/codex`, 0.177.1 or later) and sign in once with `codex login --device-auth`. Then
+`catalog transcribe` runs an Astra driver alongside the Gemini ones; `catalog transcribe --model gpt-6.3-astra` runs
+it alone (no Gemini key needed, though enrichment after each transcript still uses Gemini when a key is set).
+
+Each chunk is one headless `codex exec` turn (read-only sandbox, no approvals). Codex has no audio input flag, but its
+video-understanding tool hears the audio track of an MP4, so the chunk is wrapped in an MP4 with a blank picture and
+the model is asked to listen to all of it and answer in the chunk JSON schema (`--output-schema`). A 12-minute chunk
+takes about 3 minutes and, on Plus in December 2026, about 1% of the 5-hour allowance.
+
+The plan's usage is shared with your own ChatGPT and Codex use, in a 5-hour window and a weekly window. After
+every chunk the pipeline saves the latest reading (from the Codex session log) to `data/raw/codex_limits.json`. Each
+window has a cap that ramps linearly from 0% when the window starts to its ceiling when it resets
+(`CATALOG_CODEX_MAX_5H` and `CATALOG_CODEX_MAX_WEEK`, both 95% by default; `CATALOG_CODEX_RAMP=0` makes the ceilings
+flat). While usage is above either cap, the Astra driver stops and is skipped until the cap catches up (or the
+window resets), so Astra's work is spread across each window: early on most of the allowance is left for you, and
+near the reset it uses what would otherwise expire unused. A reported usage-limit error also pauses it until the
+reset. `catalog status` shows the last reading and the current caps. Readings lag by about a percent and a chunk
+costs about 2.5% of the 5-hour window (about 0.5% of the week), so usage can overshoot a cap by a few percent.
+
+`pipeline/scripts/astra-loop start` runs `catalog transcribe --model gpt-6.3-astra` every 15 minutes in the
+background (`stop`, `status`, `once`, `log`; output in `data/raw/astra-loop.log`). Runs exit immediately while
+Astra is paused. The loop doesn't survive a restart of the machine or container, so start it again after one.
+
+A failed or unparseable Codex answer is retried once. Chunks keep their boundaries, so Astra upgrades Gemini
+transcripts chunk by chunk and its results pass the same acceptance checks.
 
 ### Attempt log and review queue
 

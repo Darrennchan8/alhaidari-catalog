@@ -1,4 +1,6 @@
-"""Stage: audio → timestamped English transcript, via Gemini, chunk by chunk."""
+"""Stage: audio → timestamped English transcript, chunk by chunk.
+
+Models are ranked by config.TRANSCRIBE_RANKING (Codex-served models, then Gemini)."""
 
 from __future__ import annotations
 
@@ -202,6 +204,11 @@ def _translate_chunk(
     return segs, model, problem
 
 
+def _ranking() -> list[str]:
+    """The transcription ranking, read at call time (tests and env can change it)."""
+    return config.TRANSCRIBE_RANKING
+
+
 def _allowed(chain: list[str], models: list[str] | None) -> list[str]:
     return chain if models is None else [m for m in chain if m in models]
 
@@ -219,7 +226,7 @@ def upgradable_chunks(
     return [
         i
         for i, c in enumerate(infos)
-        if gem.available(_allowed(quality.better_models(c.model), models))
+        if gem.available(_allowed(quality.better_models(c.model, _ranking()), models))
     ]
 
 
@@ -240,8 +247,8 @@ def transcribe_video(
     down; translated chunks stay cached, so whoever picks the video up next reuses them."""
     if existing is not None and not upgradable_chunks(gem, existing, models):
         return None
-    if existing is None and not _allowed(config.MODEL_RANKING, models):
-        raise ValueError(f"none of {models} is in CATALOG_MODEL_RANKING")
+    if existing is None and not _allowed(_ranking(), models):
+        raise ValueError(f"none of {models} is in CATALOG_TRANSCRIBE_RANKING")
     src = ytdlp.download_audio(meta.id, config.AUDIO_DIR)
     work = config.CHUNK_DIR / meta.id
     legacy = existing is not None and not existing.chunk_info
@@ -268,15 +275,17 @@ def transcribe_video(
         else:
             old_info = existing.chunk_info[ch.index]
             old_segs = existing.segments_by_chunk()[ch.index]
-        chain = _allowed(quality.better_models(old_info.model if old_info else None), models)
+        chain = _allowed(
+            quality.better_models(old_info.model if old_info else None, _ranking()), models
+        )
 
         cache = work / f"{ch.index:03d}.json"
         cached = store.read_json(cache) if cache.exists() else None
         result: tuple[list[Segment], str, str | None] | None = None
         kind: Literal["new", "upgrade"] = "new" if old_info is None else "upgrade"
         fresh = False  # translated in this run (vs. reused from the chunk cache)
-        if isinstance(cached, dict) and quality.rank(cached["model"]) > quality.rank(
-            old_info.model if old_info else None
+        if isinstance(cached, dict) and quality.rank(cached["model"], _ranking()) > quality.rank(
+            old_info.model if old_info else None, _ranking()
         ):
             result = (
                 [Segment.model_validate(x) for x in cached["segments"]],

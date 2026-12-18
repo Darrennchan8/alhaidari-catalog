@@ -96,7 +96,7 @@ def run_drivers(
     def driver(model: str) -> None:
         while not stop.is_set():
             if not gem.available([model]):
-                log.info("[%s] out of daily quota; driver stopping", model)
+                log.info("[%s] out of quota; driver stopping", model)
                 return
             if not gem.ready([model]):
                 pause_for(min(max(gem.ready_at([model]) - clock(), 0.1), MAX_SLEEP))

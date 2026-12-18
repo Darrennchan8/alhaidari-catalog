@@ -9,6 +9,8 @@ RANKING = ["best", "good", "ok", "lite"]
 def ranking(monkeypatch):
     """A fixed model ranking for every test, independent of env configuration."""
     monkeypatch.setattr(config, "MODEL_RANKING", list(RANKING))
+    monkeypatch.setattr(config, "TRANSCRIBE_RANKING", list(RANKING))
+    monkeypatch.setattr(config, "CODEX_MODELS", [])
     return RANKING
 
 
@@ -21,3 +23,6 @@ def isolated_logs(tmp_path, monkeypatch):
 
     monkeypatch.setattr(gemini, "REQUESTS_FILE", tmp_path / "requests.jsonl")
     monkeypatch.setattr(gemini, "QUOTA_FILE", tmp_path / "quota.json")
+    from catalog import codex
+
+    monkeypatch.setattr(codex, "LIMITS_FILE", tmp_path / "codex_limits.json")

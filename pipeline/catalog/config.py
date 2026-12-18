@@ -40,6 +40,28 @@ MODEL_RANKING = [
     ).split(",")
     if m.strip()
 ]
+# Models served through the Codex CLI (signed in with a ChatGPT plan) instead of the Gemini API.
+# They listen to audio natively but are only used for transcription, where they rank first.
+CODEX_MODELS = [
+    m.strip() for m in os.getenv("CATALOG_CODEX_MODELS", "gpt-6.3-astra").split(",") if m.strip()
+]
+# Ranking for transcription only (text stages keep MODEL_RANKING): Codex models, then Gemini.
+TRANSCRIBE_RANKING = [
+    m.strip()
+    for m in os.getenv(
+        "CATALOG_TRANSCRIBE_RANKING", ",".join(dict.fromkeys(CODEX_MODELS + MODEL_RANKING))
+    ).split(",")
+    if m.strip()
+]
+CODEX_BIN = os.getenv("CATALOG_CODEX_BIN", "codex")
+CODEX_HOME = Path(os.getenv("CODEX_HOME", Path.home() / ".codex"))
+# Caps on the plan's usage (shared with the user's own use) for Codex models, per window: the
+# 5-hour window and the weekly window. With the ramp (default) each cap rises linearly from 0%
+# at the window's start to this ceiling at its reset; without it the ceiling applies throughout.
+CODEX_MAX_5H = float(os.getenv("CATALOG_CODEX_MAX_5H", "95"))
+CODEX_MAX_WEEK = float(os.getenv("CATALOG_CODEX_MAX_WEEK", "95"))
+CODEX_RAMP = os.getenv("CATALOG_CODEX_RAMP", "1").lower() not in ("0", "false", "no", "")
+CODEX_TIMEOUT = float(os.getenv("CATALOG_CODEX_TIMEOUT", "1800"))  # seconds per chunk
 # Preferred for the one-off taxonomy design call; falls back along MODEL_RANKING.
 TAXONOMY_MODEL = os.getenv("CATALOG_TAXONOMY_MODEL", "gemini-3.1-pro-preview")
 

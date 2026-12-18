@@ -13,6 +13,10 @@ Each model has its own state, shared by every thread using the client:
 
 Every request's outcome is appended to data/raw/requests.jsonl; `catalog status` summarises
 it per model and (Pacific) quota day.
+
+Models in config.CODEX_MODELS are not Gemini models: their requests go to the Codex CLI
+(catalog.codex), with the same per-model state. Their "quota" is the ChatGPT plan's usage
+ceiling, exhausted until the over-ceiling window resets.
 """
 
 from __future__ import annotations
@@ -34,6 +38,7 @@ from google.genai import errors, types
 from pydantic import BaseModel, ValidationError
 
 from . import config
+from .codex import Codex, CodexLimited, CodexUnavailable
 
 log = logging.getLogger(__name__)
 M = TypeVar("M", bound=BaseModel)
@@ -71,12 +76,17 @@ class Gemini:
         api_key: str | None = None,
         clock: Callable[[], float] = time.time,
         sleep: Callable[[float], None] = time.sleep,
+        codex: Codex | None = None,
     ) -> None:
         key = api_key or config.GEMINI_API_KEY
-        if not key:
-            raise SystemExit("GEMINI_API_KEY is not set (put it in .env at the repo root)")
         # Generous timeout: a 12-minute audio chunk can take a few minutes to translate.
-        self.client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=900_000))
+        # Without a key only Codex models can be called.
+        self.client = (
+            genai.Client(api_key=key, http_options=types.HttpOptions(timeout=900_000))
+            if key
+            else None
+        )
+        self.codex = codex or Codex(clock=clock)
         self._now = clock
         self._sleep = sleep
         self._lock = threading.Lock()
@@ -84,6 +94,10 @@ class Gemini:
         self._states: dict[str, ModelState] = {}
         for model, until in _load_quota().items():
             self._state(model).exhausted_until = until
+        if blocked := self.codex.blocked_until():
+            for model in config.CODEX_MODELS:
+                st = self._state(model)
+                st.exhausted_until = max(st.exhausted_until, blocked)
         self.usage = {"requests": 0, "input_tokens": 0, "output_tokens": 0}
 
     # ---- model state -------------------------------------------------------------------------
@@ -136,15 +150,15 @@ class Gemini:
         if recovered:
             log.info("%s is responding again", model)
 
-    def _mark_exhausted(self, model: str) -> None:
-        until = next_quota_reset(self._now())
+    def _mark_exhausted(self, model: str, until: float | None = None) -> None:
+        until = until or next_quota_reset(self._now())
         with self._lock:
             self._state(model).exhausted_until = until
             _save_quota(
                 {m: s.exhausted_until for m, s in self._states.items() if s.exhausted_until}
             )
         log.warning(
-            "%s daily quota exhausted until %s",
+            "%s quota exhausted until %s",
             model,
             time.strftime("%Y-%m-%d %H:%M", time.localtime(until)),
         )
@@ -214,6 +228,22 @@ class Gemini:
         while True:
             current, waited = self._pick(chain, wait, waited)
             self._pace(current)
+            if current in config.CODEX_MODELS:
+                try:
+                    result = self._generate_codex(current, contents, schema, system)
+                except (ValidationError, ValueError) as e:
+                    self._log_request(current, "bad_response")
+                    log.warning("%s bad response: %s", current, str(e)[:300])
+                    failures += 1
+                    # Each Codex turn takes minutes and plan usage: retry only once.
+                    if failures >= min(max_attempts, CODEX_MAX_ATTEMPTS):
+                        raise RuntimeError(f"Codex call failed {failures} times") from e
+                    continue
+                if result is not None:
+                    return result
+                continue  # out of quota or unavailable: _pick moves on or raises
+            if self.client is None:
+                raise SystemExit("GEMINI_API_KEY is not set (put it in .env at the repo root)")
             try:
                 resp = self.client.models.generate_content(
                     model=current, contents=contents, config=cfg
@@ -265,6 +295,33 @@ class Gemini:
             self._sleep(delay)
             delay = min(delay * 2, 600)
 
+    def _generate_codex(
+        self, model: str, contents: list, schema: type[M], system: str | None
+    ) -> M | None:
+        """One Codex turn. Returns the result, or None after marking `model` out of quota or
+        unavailable. Raises ValueError/ValidationError for a failed or unusable answer."""
+        try:
+            result = self.codex.generate(model, contents, schema, system)
+        except CodexLimited as e:
+            self._log_request(model, "quota")
+            self._mark_exhausted(model, e.until)
+            return None
+        except CodexUnavailable as e:
+            self._log_request(model, "unavailable")
+            log.warning("%s unavailable: %s", model, e)
+            with self._lock:
+                self._state(model).exhausted_until = float("inf")
+            return None
+        self._log_request(model, "ok")
+        self._succeeded(model)
+        self._local.model = model
+        with self._lock:
+            self.usage["requests"] += 1
+        log.info("%s plan usage: %s", model, self.codex.usage_note())
+        if blocked := self.codex.blocked_until():
+            self._mark_exhausted(model, blocked)  # over the ceiling now: stop after this one
+        return result
+
     def _log_request(self, model: str, outcome: str) -> None:
         line = json.dumps({"at": self._now(), "model": model, "outcome": outcome})
         with self._lock:
@@ -288,6 +345,7 @@ class Gemini:
                 )
 
 
+CODEX_MAX_ATTEMPTS = 2
 QUOTA_FILE = config.RAW / "quota.json"
 REQUESTS_FILE = config.RAW / "requests.jsonl"
 QUOTA_TZ = ZoneInfo("America/Los_Angeles")
