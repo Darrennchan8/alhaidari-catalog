@@ -1,0 +1,2148 @@
+{
+ "id": "uzsIhIDwux8",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T19:56:12.363983Z",
+ "duration": 3158.05,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.05,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T19:56:12.363983Z",
+   "problem": null,
+   "segment_count": 58
+  },
+  {
+   "start": 721.05,
+   "end": 1441.7849999999999,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T19:56:12.363983Z",
+   "problem": null,
+   "segment_count": 33
+  },
+  {
+   "start": 1441.7849999999999,
+   "end": 2159.19,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T19:56:12.363983Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 2159.19,
+   "end": 2880.315,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T19:56:12.363983Z",
+   "problem": null,
+   "segment_count": 16
+  },
+  {
+   "start": 2880.315,
+   "end": 3158.05,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T19:56:12.363983Z",
+   "problem": null,
+   "segment_count": 45
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 29.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. And in Him we seek help, and prayers and peace be upon Muhammad and his pure and immaculate family. O God, send blessings upon Muhammad and the family of Muhammad and hasten their relief.",
+   "terms": [
+    "أهل البيت",
+    "محمد"
+   ]
+  },
+  {
+   "start": 29.0,
+   "end": 37.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion was concerning the historical methodology.",
+   "terms": [
+    "المنهج",
+    "التاريخي"
+   ]
+  },
+  {
+   "start": 37.0,
+   "end": 64.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This discussion, dear ones, is among the discussions if I wanted to compare it in contemporary human sciences, both Western and Islamic or Arab, it is from the category, dear ones, of the discussion of the evidentiary status of al-zuhur (the manifest meaning) in usul al-fiqh (principles of jurisprudence).",
+   "terms": [
+    "علم الأصول",
+    "أصول الفقه",
+    "الظهور",
+    "حجية"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 80.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You now cannot enter into the discussion of Qur'anic textual proofs or narrative texts except after concluding whether al-zuhur (manifest meaning) is a proof or not a proof.",
+   "terms": [
+    "الظهور",
+    "حجة",
+    "النص",
+    "القرآني"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 100.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In reality, if for man the evidentiary status of verbal al-zuhur (manifest meaning) is not established, can he then enter into the Qur'anic verses or can he not? He cannot. Why? Because the utmost that he reaches from the Qur'anic verses is al-zuhur (the manifest meaning), and al-zuhur is a proof, not a proof?",
+   "terms": [
+    "الظهور",
+    "حجية",
+    "القرآنية"
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 115.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not a proof. And therefore you find that a group of Shia scholars, among the Akhbaris, said that Qur'anic phenomena and the manifest meaning of the Qur'an is a proof and not a proof? It is not a proof, and from here they dropped it from the list of what? Sources for religious knowledge. That is dropped.",
+   "terms": [
+    "الإخبارية",
+    "الظواهر",
+    "القرآنية",
+    "الأصول"
+   ]
+  },
+  {
+   "start": 115.0,
+   "end": 130.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And similarly in the narrative texts, if a person says that all these texts present in our hands have manifestations, except that these manifestations have no value. Why?",
+   "terms": [
+    "النصوص",
+    "الروائية",
+    "الظواهر"
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 146.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because these manifestations are the understanding of the narrators, not the words of whom? Not the words of the Prophet or the infallible Imams. Therefore, they have manifestations, but do they have value or no value? No value, Molana.",
+   "terms": [
+    "الرواة",
+    "المعصومين",
+    "الظهور",
+    "قيمة"
+   ]
+  },
+  {
+   "start": 146.0,
+   "end": 166.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, look, that the issue of the evidentiary status of al-zuhur (manifest meaning) constitutes a jurisprudential pillar for the religious text. If the evidentiary status of al-zuhur or that the manifestation is a proof is not established, there is no value to the religious text.",
+   "terms": [
+    "حجية",
+    "الظهور",
+    "النص",
+    "الديني"
+   ]
+  },
+  {
+   "start": 166.0,
+   "end": 170.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That has become clear, clear.",
+   "terms": [
+    "واضح"
+   ]
+  },
+  {
+   "start": 170.0,
+   "end": 195.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The issue of the evidentiary status of khabar al-wahid (the single-narration report) or khabar al-wahid, Molana, in jurisprudential research or in narrative research, in narrative texts, if the evidentiary status of khabar al-wahid is not established for you, 80, 90%, nay 95% of narrative texts fall from what? From consideration. Why? Because khabar al-wahid is a proof or not a proof? Not a proof.",
+   "terms": [
+    "خبر الواحد",
+    "البحث",
+    "الفقهي",
+    "الروائي"
+   ]
+  },
+  {
+   "start": 195.0,
+   "end": 212.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dear ones, in my belief, in my theory of the new knowledge for knowing religious issues and religious knowledges, the historical methodology constitutes a structural pillar, concise and useful.",
+   "terms": [
+    "نظرية",
+    "المعرفة",
+    "الجديدة",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 212.0,
+   "end": 239.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to say that necessarily you must accept the historical methodology, but rather you must have what? A stance, either you accept so that we know how we speak with you, and either you reject so that we know what? How we speak with you.",
+   "terms": [
+    "المنهج",
+    "التاريخي",
+    "موقف",
+    "تقبل"
+   ]
+  },
+  {
+   "start": 239.0,
+   "end": 246.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, you are researching the issue of the historical methodology in a place where you accept, in a place where what? You reject. This is a contradiction, this is a contradiction in this methodology.",
+   "terms": [
+    "المنهج",
+    "التاريخي",
+    "تناقض"
+   ]
+  },
+  {
+   "start": 246.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Must in the end, you accept or not accept.",
+   "terms": [
+    "النتيجة",
+    "تقبل",
+    "لا تقبل"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 264.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dear ones, I told you that its history does not exceed a century and a half to two centuries in the West.",
+   "terms": [
+    "تاريخ",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 264.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I say it does not exceed, do not rush to your minds that before the two centuries there are no indications, no allusions, no words, no, no, no, as a theory, dear ones.",
+   "terms": [
+    "نظرية",
+    "عزيزي"
+   ]
+  },
+  {
+   "start": 277.0,
+   "end": 287.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me bring the matter closer to the minds of the dear ones. Look, dear ones, the theory of the absolute obedience and the theory of the ugliness of punishment without explanation.",
+   "terms": [
+    "نظرية",
+    "حق",
+    "الطاعة",
+    "قبح"
+   ]
+  },
+  {
+   "start": 287.0,
+   "end": 311.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The theory of absolute obedience by Muhammad Baqir al-Sadr, the martyr of the صدر, may God have mercy upon him, this does not mean that there are no words here and there that indicate what? To the theory. No, dear, it exists, it exists completely, exists.",
+   "terms": [
+    "حق",
+    "الطاعة",
+    "محمد",
+    "باقر"
+   ]
+  },
+  {
+   "start": 311.0,
+   "end": 323.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the words of the Iraqi, it exists, in the words of others, it exists, in the words of the Sayyid al-Ruhani, it exists, Molana, Sayyid Muhammad al-Ruhani, Molana, it exists word for word.",
+   "terms": [
+    "العرَاقي",
+    "السيد",
+    "الروحاني",
+    "محمد"
+   ]
+  },
+  {
+   "start": 323.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But as a theory upon which the science of usul and the science of fiqh are founded, these what? From innovations of whom? As a theory, not as words here and there.",
+   "terms": [
+    "نظرية",
+    "علم",
+    "الأصول",
+    "علم"
+   ]
+  },
+  {
+   "start": 341.0,
+   "end": 345.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Theory of simple the truth of all the things that Mulla Sadra issued.",
+   "terms": [
+    "بسيط",
+    "حقيقة",
+    "ملا",
+    "صدرا"
+   ]
+  },
+  {
+   "start": 345.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This does not mean it is not present in the words of the gnostics, no, it is present, but as a theory that has its principles and pillars and results and building results upon it, this does not exist except in the words of whom?",
+   "terms": [
+    "العرفاء",
+    "النظرية",
+    "الأصول",
+    "الاركان"
+   ]
+  },
+  {
+   "start": 353.0,
+   "end": 355.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mulla Sadra.",
+   "terms": [
+    "ملا",
+    "صدرا"
+   ]
+  },
+  {
+   "start": 355.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear, right? Clear.",
+   "terms": [
+    "واضح"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 376.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The historical methodology is from the most important Western scholars who theorized for that, Molana, in, from 1668 to 1704.",
+   "terms": [
+    "المنهج",
+    "التاريخي",
+    "الغربيين"
+   ]
+  },
+  {
+   "start": 376.0,
+   "end": 384.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The dear ones who want to follow this research, they can find it in The Crisis of Historical Knowledge, Fogo and the Revolution in the Methodology, dear ones.",
+   "terms": [
+    "أزمة",
+    "المعرفة",
+    "التاريخية",
+    "فوكو"
+   ]
+  },
+  {
+   "start": 384.0,
+   "end": 409.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This man was able, Molana, now I am giving examples, I am reading to you, Molana, come with us to the Qur'an, because we, the Western sources, we cannot review them because we do not know the language, we speak about translation, and the responsibility is upon whom? Ha, upon the translators, if some said, 'Sayyid, this is a mistake,' this is the difference of translators, after I cannot, or perhaps they reviewed the original text, the original text is not like that, this is after responsibility is upon their responsibility, not upon my responsibility.",
+   "terms": [
+    "القرآن",
+    "المصادر",
+    "الغربية",
+    "الترجمة"
+   ]
+  },
+  {
+   "start": 409.0,
+   "end": 435.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Qur'an from the inherited exegesis to the analysis of the religious discourse, Muhammad Argoun, and the translation of whom? Hashim Salih, who you know. Hashim Salih, dear ones, Hashim Salih, the original translator of Muhammad Argoun, a Syrian Molana, and now he is present, dear ones, and practically he has his own private views, and has a collection of private books.",
+   "terms": [
+    "التفسير",
+    "الموروث",
+    "الخطاب",
+    "الديني"
+   ]
+  },
+  {
+   "start": 435.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, yes, yes, approved in all translations, Molana, there is support and attestation to support this translation, yes, I have no objection.",
+   "terms": [
+    "التراجم",
+    "مؤيد",
+    "تأييد",
+    "ترجمة"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 454.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with us to this book, dear ones, in Dar al-Tali'a, Beirut, page 47 in the margin, pay attention to me well,",
+   "terms": [
+    "دار",
+    "الطليعة",
+    "بيروت",
+    "الصفحة"
+   ]
+  },
+  {
+   "start": 454.0,
+   "end": 463.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Figo, he is the first thinker in the West to conceptualize historical conceptualization.",
+   "terms": [
+    "مفكر",
+    "الغرب",
+    "يبلور",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 463.0,
+   "end": 474.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention well, pay attention to the expressions, not referred to historical conceptualization or to the historical methodology, no, no, no, rather formulated it as a theory, dear ones.",
+   "terms": [
+    "التاريخية",
+    "المنهج",
+    "التاريخي",
+    "النظرية"
+   ]
+  },
+  {
+   "start": 474.0,
+   "end": 484.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, it became clear? That it states that humans are the ones who make history.",
+   "terms": [
+    "البشر",
+    "صنعون",
+    "التاريخ"
+   ]
+  },
+  {
+   "start": 484.0,
+   "end": 487.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the religion, Molana?",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 487.0,
+   "end": 497.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention well, he says, and it is from part of history, what is it? Religion. So they make what? Religion, not religion.",
+   "terms": [
+    "التاريخ",
+    "الدين"
+   ]
+  },
+  {
+   "start": 497.0,
+   "end": 513.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And not the unseen forces, as they delude, and therefore history is all human from its extremities to its extremities.",
+   "terms": [
+    "القوى",
+    "الغيبية",
+    "التاريخ",
+    "بشري"
+   ]
+  },
+  {
+   "start": 513.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he has confessed to that in what follows, all of them Hegel, but his innovative originality, Figo, did not stop at this limit, rather he refused for the idea of civilization to be revealed to man.",
+   "terms": [
+    "هيكل",
+    "الابتكار",
+    "الحضارة",
+    "أوحيت"
+   ]
+  },
+  {
+   "start": 535.0,
+   "end": 552.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, the religious dimension is what? Inside what? In the civilization of man, and if religion enters and religion is divine, then the one who is building the civilization of man, is it man, or is religion also a part of it?",
+   "terms": [
+    "البعد",
+    "الديني",
+    "حضارة",
+    "الانسان"
+   ]
+  },
+  {
+   "start": 552.0,
+   "end": 561.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says no, no, no, never, religion has its role and has no role, has no role.",
+   "terms": [
+    "الدين",
+    "دور"
+   ]
+  },
+  {
+   "start": 561.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he has refused that the idea of civilization has been revealed to man, and he said that the best way to study history, etc.",
+   "terms": [
+    "الحضارة",
+    "أوحيت",
+    "الانسان",
+    "دراسة"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 577.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention well, and therefore a historical dictionary for language must be authored, now the discussion of language will come, God willing.",
+   "terms": [
+    "التأليف",
+    "قاموس",
+    "تاريخي",
+    "اللغة"
+   ]
+  },
+  {
+   "start": 577.0,
+   "end": 595.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But even, but even historical Vego had its limitations, pay attention well, why limited? He says because he says,",
+   "terms": [
+    "تاريخية",
+    "فيغو",
+    "محدوديتها"
+   ]
+  },
+  {
+   "start": 595.0,
+   "end": 604.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he says, for example, that religion, pay attention well, the Christian is the only one inspired divinely.",
+   "terms": [
+    "الدين",
+    "المسيحي",
+    "هو",
+    "وحده"
+   ]
+  },
+  {
+   "start": 604.0,
+   "end": 607.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So all religions have a role or have no role? This is from human creation, except what?",
+   "terms": [
+    "الأديان",
+    "دور",
+    "صنع",
+    "البشر"
+   ]
+  },
+  {
+   "start": 607.0,
+   "end": 614.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Except Christianity. This is a source, dear ones.",
+   "terms": [
+    "المسيحية",
+    "مورد"
+   ]
+  },
+  {
+   "start": 614.0,
+   "end": 628.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second source, dear ones, also in the same book, meaning this we read the footnote, as for the text of the book, the text of the book for whom? For Muhammad Argoun, now this is the expression of Hashim Salih, but Hashim Salih, the original translator for Muhammad Argoun, Syrian, Molana, and now present, dear ones, and approximately he has his own private views, and has a collection of private books.",
+   "terms": [
+    "متن",
+    "الكتاب",
+    "محمد",
+    "أركون"
+   ]
+  },
+  {
+   "start": 628.0,
+   "end": 634.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, and we mean by that its influence on Vego.",
+   "terms": [
+    "تأثيره",
+    "فيغو"
+   ]
+  },
+  {
+   "start": 634.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good, after this is the historical methodology, and on Herder, and on Dilthey, and Heidegger, these are all after that came and developed what?",
+   "terms": [
+    "المنهج",
+    "التاريخي",
+    "هيردير",
+    "ديلثي"
+   ]
+  },
+  {
+   "start": 646.0,
+   "end": 658.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The theory, so it does not come to your minds like now, you when you come to the primordial existence of Mulla Sadra, you find after Mulla Sadra until our day this, there are six to seven readings for primordial existence.",
+   "terms": [
+    "النظرية",
+    "أصالة",
+    "الوجود",
+    "لملا"
+   ]
+  },
+  {
+   "start": 658.0,
+   "end": 673.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This does not mean that after them all they were, yes, in the framework of who are moving? In the framework of Mulla Sadra. The first or the first unity of existence is Ibn Arabi, and until now there are tens of details for the unity of existence.",
+   "terms": [
+    "إطار",
+    "ملا",
+    "صدرة",
+    "وحدة"
+   ]
+  },
+  {
+   "start": 673.0,
+   "end": 689.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds with me, dear ones, let me read the expression, he says, and on Herder and on Dilthey and Heidegger, and others many, that the mere mention of this intellectual line represented by all these Europeans, etc.",
+   "terms": [
+    "هيردير",
+    "ديلثي",
+    "هايدغر",
+    "الخط"
+   ]
+  },
+  {
+   "start": 689.0,
+   "end": 692.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds with me, this is a source, dear ones.",
+   "terms": [
+    "مورد"
+   ]
+  },
+  {
+   "start": 692.0,
+   "end": 701.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "More detail, dear ones, in Islamic thought, page 139.",
+   "terms": [
+    "تفصيلاً",
+    "الفكر",
+    "الإسلامي",
+    "الصفحة"
+   ]
+  },
+  {
+   "start": 701.0,
+   "end": 705.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Also for Muhammad Argoun.",
+   "terms": [
+    "محمد",
+    "أركون"
+   ]
+  },
+  {
+   "start": 705.0,
+   "end": 716.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Islamic Thought, a scientific reading, Muhammad Argoun, also Molana, Center for Enlightenment, there page 139, dear ones.",
+   "terms": [
+    "الفكر",
+    "الإسلامي",
+    "قراءة",
+    "علمية"
+   ]
+  },
+  {
+   "start": 716.0,
+   "end": 721.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention well, he says, history is defined as...",
+   "terms": [
+    "التاريخ",
+    "تعرف"
+   ]
+  },
+  {
+   "start": 721.05,
+   "end": 735.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is history? Pay attention. Page 139. That the doctrine which says that every thing or every truth evolves with history.",
+   "terms": []
+  },
+  {
+   "start": 735.05,
+   "end": 758.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is also concerned with studying things and events through their connection to historical circumstances, and it is known that historicity, now, after that, if there is time today, I will clarify to you what the difference is between historicity and history.",
+   "terms": []
+  },
+  {
+   "start": 758.05,
+   "end": 774.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are among the specific terms of Muhammad Argoun, that he distinguishes between historicity, which is his methodology, and historicity, which is the methodology of Abdullah al-Arawi, which God willing, after that, I will refer to it.",
+   "terms": []
+  },
+  {
+   "start": 774.05,
+   "end": 798.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, and it is known that historicity, as a doctrine and as a methodology in historical study, what is the difference between historicity and what? Historicity, it comes, God willing.",
+   "terms": []
+  },
+  {
+   "start": 798.05,
+   "end": 808.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that its rise has been linked to philosophies such and such and such, the brothers can review them. Now I don't have time to return to them.",
+   "terms": []
+  },
+  {
+   "start": 808.05,
+   "end": 832.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From those who also stood at this issue in a more detailed way, Dr. Jamil Saliba in the Philosophical Dictionary, my dears. The Philosophical Dictionary in Arabic words, Dr. Jamil Saliba, part one, Global Book Company or Global Book Company, page 229, my dears.",
+   "terms": []
+  },
+  {
+   "start": 832.05,
+   "end": 852.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Page 229 says, pay attention well here, in what subject? In the subject of history, in the subject of history, page 227.",
+   "terms": []
+  },
+  {
+   "start": 852.05,
+   "end": 870.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "History in the language, such, and history is its time and end, and history is also a science that is researched, searches in past facts and events, and its truth as it is. Pay attention well.",
+   "terms": []
+  },
+  {
+   "start": 870.05,
+   "end": 873.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before the sentence, before I enter into it, my dears.",
+   "terms": []
+  },
+  {
+   "start": 873.05,
+   "end": 880.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do we prove history? Now we live in the 14th century.",
+   "terms": []
+  },
+  {
+   "start": 880.05,
+   "end": 884.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to talk about the seventh century, or the fourth century, or the ninth century.",
+   "terms": []
+  },
+  {
+   "start": 884.05,
+   "end": 891.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In Islamic history, how do we prove it? What is the way?",
+   "terms": []
+  },
+  {
+   "start": 891.05,
+   "end": 901.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, there are two basic methodologies here: an Islamic methodology and a Western methodology.",
+   "terms": []
+  },
+  {
+   "start": 901.05,
+   "end": 938.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Islamic methodology wants understanding history and proving the truths of history and events of history almost by the same methodology that they mentioned in proving the hadiths issued by the Prophet, meaning the sanadi methodology, Molana.",
+   "terms": [
+    "المنهج السنادي"
+   ]
+  },
+  {
+   "start": 938.05,
+   "end": 973.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you know the dangers of the sanadi methodology. The sanad might be authentic, but when you come to the transmitted matter itself, is it reasonable or unreasonable? Unreasonable, you say, overflowing reports.",
+   "terms": [
+    "المنهج السنادي"
+   ]
+  },
+  {
+   "start": 973.05,
+   "end": 991.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In fact, the transmutations are present in historical reports, and this is what Ibn Khaldun adopted in his introduction. Ibn Khaldun adopts the sanadi methodology.",
+   "terms": [
+    "ابن خلدون"
+   ]
+  },
+  {
+   "start": 991.05,
+   "end": 1018.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this, and this dispute you know is now present in the hadith, that is the focus on the sanad or the focus on what? On the text. Now, even between Shia scholars, between Sunni scholars, between Shia and Sunni, there is a dispute in what?",
+   "terms": [
+    "المنهج السنادي"
+   ]
+  },
+  {
+   "start": 1018.05,
+   "end": 1036.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the focus is on what? On the sanad or on the text? Which of them? Which one is more authentic, a sanad or what? Or a text?",
+   "terms": [
+    "السند",
+    "المتن"
+   ]
+  },
+  {
+   "start": 1036.05,
+   "end": 1048.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know if this meaning is clear. Pay attention well. He says, and its truth as Ibn Khaldun said, that it is a report about human society.",
+   "terms": [
+    "ابن خلدون"
+   ]
+  },
+  {
+   "start": 1048.05,
+   "end": 1060.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if it is a report, we apply the rules of what? Wounds and modifications. The matter is over.",
+   "terms": [
+    "الجرح والتعديل"
+   ]
+  },
+  {
+   "start": 1060.05,
+   "end": 1095.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The matter is over. And therefore he says, if it is authentic, it is not asked, and if it is like that, there is no evidence for it, so the evidence is asked about, and the matter is over. And what nature exhibits, such as monadism and fanaticisms and the classes of so-and-so, except that some of the latter, without mentioning their reasons, some of them then enter, Molana, pay attention well, until he comes to this.",
+   "terms": []
+  },
+  {
+   "start": 1095.05,
+   "end": 1128.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, and historicity in page 229, which is the historical methodology, and historicity is the saying that present matters originate from historical evolution, and this term is also applied to the school that says that language, pay attention, that language, truth, and differences, and morals originate from a collective, unconscious, and voluntary, and that these matters, etc.",
+   "terms": []
+  },
+  {
+   "start": 1128.05,
+   "end": 1161.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So every bundle or historical premise has what? Has its language, its morals, its religion, its criteria, its values, its laws, etc. This is what we referred to yesterday, and it is the philosophical historicity, not the classical historicity, Molana.",
+   "terms": []
+  },
+  {
+   "start": 1161.05,
+   "end": 1185.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he has a detailed search about al-Azb after that, if I want to read it all, Molana, it takes our time and we don't have time, Molana, review it and search. Qayyim, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 1185.05,
+   "end": 1219.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And from here, dear ones, come with us also to Nasr Hamid Abu Zayd. Now, God willing, if there is time, Molana, I smell or four lines, five lines, I speak about these people, these, what is their position in. My dear, you when you come to Shia theological science or fiqh and usul al-fiqi, there are flags, is it not so?",
+   "terms": []
+  },
+  {
+   "start": 1219.05,
+   "end": 1247.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, al-Tusi, the Sheikh of the Taifa, al-Mufid, founder of theological science, al-Saduq, I don't know, founder of the news methodology, al-Majlisi, I don't know, etc., is it not so? These, I mean, whom I refer to their names, these are the flags of thought, what? Modern in its various directions in the 100 years and 150 years, what?",
+   "terms": []
+  },
+  {
+   "start": 1247.05,
+   "end": 1263.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The last is Molana, and everyone has his methodology, Molana. God willing, if there is time, I don't know how much we need time so that we can refer to them.",
+   "terms": []
+  },
+  {
+   "start": 1263.05,
+   "end": 1293.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with us to Nasr Hamid Abu Zayd, problems of reading and mechanisms of interpretation in page 42.",
+   "terms": []
+  },
+  {
+   "start": 1293.05,
+   "end": 1328.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That history, as Gadamir sees it, is not an independent existence in the past from our current consciousness, it is the horizon of our present experience.",
+   "terms": []
+  },
+  {
+   "start": 1328.05,
+   "end": 1353.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How is that? For our present is not isolated from the traditions that have been transmitted to us through history.",
+   "terms": []
+  },
+  {
+   "start": 1353.05,
+   "end": 1383.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You didn't descend now, a unit has come to this circumstance. You are the product of what? Huh? From previous eras.",
+   "terms": []
+  },
+  {
+   "start": 1383.05,
+   "end": 1413.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the sum of its morals, customs, traditions, myths, values, its jurisprudence, its principles, transmitted to you and not transmitted? Yes, you knew or didn't know? Pay attention.",
+   "terms": []
+  },
+  {
+   "start": 1413.05,
+   "end": 1441.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That human existence is historical on the one hand, and contemporary at the same time, and man cannot transcend his current horizon in understanding the historical phenomenon.",
+   "terms": []
+  },
+  {
+   "start": 1441.78,
+   "end": 1456.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he also—you now find that Sayyid al-Sadr (may God sanctify his soul), when he has a discourse, he reads it with a probabilistic flavor, Your Eminence, with the theory of probability. Where does he derive the theory of probability? From here, Your Eminence.",
+   "terms": [
+    "السيد الصدر",
+    "احتمالية"
+   ]
+  },
+  {
+   "start": 1456.78,
+   "end": 1474.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a school, this is a school, so you must—not necessarily agree or disagree. Abdallah al-Aroui, this book I advise you, Your Eminence, truly, if you have time, to read it truly with precision, scrutiny, and scrutiny. Critique of Heritage,",
+   "terms": [
+    "عبد الله العروي",
+    "نقد التراث"
+   ]
+  },
+  {
+   "start": 1474.78,
+   "end": 1493.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Center for Unity Arab Studies, Dr. Abd al-Ilah Belqaziz, Your Eminence. And he has multiple studies. Basically, the general books of the Center for Unity Arab Studies are books, Your Eminence, important.",
+   "terms": [
+    "مركز دراسات الوحدة العربية",
+    "عبد الإله بلقزيز"
+   ]
+  },
+  {
+   "start": 1493.78,
+   "end": 1516.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And yet it requires the age of Noah, Your Eminence. Truly. Because now you have brought me a flash drive, Your Eminence, with 520 books from the Center for Unity Arab Studies, so that I can choose some of them. One of the Eminences told me, 'I know these that you are choosing, when will you catch up and read them?'",
+   "terms": [
+    "مركز دراسات الوحدة العربية",
+    "فلاش"
+   ]
+  },
+  {
+   "start": 1516.78,
+   "end": 1526.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I said to him, 'Between you and me, at least let me see the title, see the table of contents, see the introduction, see the conclusion. Is that enough for me? Is that enough?'",
+   "terms": [
+    "الفهرس",
+    "المقدمة",
+    "الخاتمة"
+   ]
+  },
+  {
+   "start": 1526.78,
+   "end": 1537.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Your Eminence, come with us to page 411, Chapter 14: \"Critique of Rational Reason in the Concept of Reason according to Abdallah al-Aroui.\"",
+   "terms": [
+    "نقد العقل المعقول"
+   ]
+  },
+  {
+   "start": 1537.78,
+   "end": 1564.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Professor al-Aroui is known among readers and researchers by his description as a premier intellectual thinker and its highest critic in the past fifty years from the history of Arab thought, and he has undertaken the broadest intellectual journey in the geography of cosmic thought, modernity, and has struggled for the values of this thought in all books, producing in his writings the necessary cognitive shock that Arab thought needed to emerge from the narrows of authenticity,",
+   "terms": [
+    "العروي",
+    "الفكر التاريخي"
+   ]
+  },
+  {
+   "start": 1564.78,
+   "end": 1576.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and the illusions of self-wealth, meaning what? Meaning what? Meaning the chapter—to express some of them—epistemological reason. You are in a world, and we are what?",
+   "terms": [
+    "العزل الابستمولوجي"
+   ]
+  },
+  {
+   "start": 1576.78,
+   "end": 1592.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, and researchers realize today that knowing al-Aroui with the heritage of Islam is a wide and deep knowledge of what his writings witness, and that his reading of that heritage is folded onto a novelty in vision and method, and it has reached its climax in his approach to the end...",
+   "terms": [
+    "تراث الإسلام",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 1592.78,
+   "end": 1612.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this man say, Abdallah al-Aroui, in his book Arabs and Historical Thought, among the pioneering founders of historical thought and historical method and the authenticity of history in the flags of the Arab world, who is he? Among the flags of Arab thinkers, Abdallah al-Aroui, dear.",
+   "terms": [
+    "العرب والفكر التاريخي",
+    "عبد الله العروي"
+   ]
+  },
+  {
+   "start": 1612.78,
+   "end": 1624.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Arabs and Historical Thought, Cultural Center, there in page 68, Your Eminence. Now turn to his expressions so that you know what I have said.",
+   "terms": [
+    "المركز الثقافي",
+    "العرب والفكر التاريخي"
+   ]
+  },
+  {
+   "start": 1624.78,
+   "end": 1637.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, \"And I am still convinced that the Arab nation now needs to apprentice itself to historical Marxism.\" This is what I said—",
+   "terms": [
+    "الماركسية التاريخية"
+   ]
+  },
+  {
+   "start": 1637.78,
+   "end": 1654.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "not Marxist! He does not say 'must'—he says 'No, no, no, this man established historical foundations, and we need a movement like a Marxist movement in its era, but with a flavor of what? A contemporary flavor.'",
+   "terms": [
+    "الماركسي",
+    "أسس تاريخية"
+   ]
+  },
+  {
+   "start": 1654.78,
+   "end": 1676.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear, or what do I say? That Marxism for the Arabs is basically a school of historical thought, and this latter is the measure of modernity; without it—without the historical element—every thought is drowned in the sea of the eternal present, meaning it returns to the bedrock of the Salafi thought,",
+   "terms": [
+    "الماركسية",
+    "الفكر السلفي"
+   ]
+  },
+  {
+   "start": 1676.78,
+   "end": 1692.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because it sees the best of ages, is it better than the ages? Centuries! So what must we do? Return! Return! Meaning that the Salafis—one of the characteristics of their present mind—swim in the present eternal, and this is the cause of their lack of interaction, etc.",
+   "terms": [
+    "السلفية",
+    "العصور"
+   ]
+  },
+  {
+   "start": 1692.78,
+   "end": 1710.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And also this same speech he says on page 176 and says it on page 196, Your Eminence, in this book. This is the first resource, dear. The second resource, dear, is this Abdallah al-Aroui and the historical method, and I will explain after that the difference, what is his method and what is the method of Argon.",
+   "terms": [
+    "المنهج التاريخي",
+    "أركون"
+   ]
+  },
+  {
+   "start": 1710.78,
+   "end": 1723.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for Muhammad Argon, dear, in the critique of heritage, dear, Muhammad Argon, these are his expressions. I say what he says about him, Belqaziz, Your Eminence, in the critique of heritage.",
+   "terms": [
+    "محمد أركون",
+    "نقد التراث"
+   ]
+  },
+  {
+   "start": 1723.78,
+   "end": 1739.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To date—pay attention to the expressions—our reality is an expert and knowledgeable man, and God knows this book I have read it with precision, meaning there is not a letter of it that I have not crossed over. Now, look.",
+   "terms": [
+    "خبير ومطلع",
+    "بدقة"
+   ]
+  },
+  {
+   "start": 1739.78,
+   "end": 1755.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at him. See him, watch him. Ah. Even its margins, its comments, its money, its expressions, ah, letter by letter.",
+   "terms": [
+    "الهوامش",
+    "التعليقات"
+   ]
+  },
+  {
+   "start": 1755.78,
+   "end": 1773.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And I advise the dear to read it, I advise the dear, but it is—if they fear for their souls, they should not read it, because it might come out of it—what? Marxist? No, no, not Marxist, it comes out—I don't know from what—because he is presenting this book, Your Eminence,",
+   "terms": [
+    "أنصح",
+    "الماركسي"
+   ]
+  },
+  {
+   "start": 1773.78,
+   "end": 1793.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Farah Antoun, George Zaidan, Taha Hussein, Ahmad Amin, Abd al-Rahman Badawi, Tayyib Tizini, Hussein Mرووة, Hasan Hanafi, Adis, Nasr Hamid Abu Zayd, Ali Oumlil, Abd al-Majid al-Sharfi, Nasif Nassar, Muhammad Abed al-Jabari, Muhammad Argon, Abdallah al-Aroui.",
+   "terms": [
+    "طه حسين",
+    "أحمد أمين",
+    "عبد الرحمن بدوي"
+   ]
+  },
+  {
+   "start": 1793.78,
+   "end": 1818.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All of them, Your Eminence, every 30 pages, 40 pages, 500 pages, summary of his project, the most important books, the most important funds that were brought upon him, gives you, Your Eminence, and I, these, all, all these names, either all their books are available with me, and either their most important books are what? Available with me.",
+   "terms": [
+    "مشروع",
+    "الكتب"
+   ]
+  },
+  {
+   "start": 1818.78,
+   "end": 1834.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when I refer—I am the source, what? Available with me, I can review it, I see that this what is transmitted, before what is found, after what is found, otherwise you—the same theory of cutting becomes, because the books transmitted are in agreement, before a book is found, after a book is found.",
+   "terms": [
+    "المصدر",
+    "تقطيع"
+   ]
+  },
+  {
+   "start": 1834.78,
+   "end": 1842.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what he says about Belqaziz. I say what he says about the West, Argon.",
+   "terms": [
+    "بلقزيز",
+    "أركون"
+   ]
+  },
+  {
+   "start": 1842.78,
+   "end": 1857.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Page 367, he says: \"To date the works of Muhammad Argon in the field of Islamic studies, pay attention to the expressions, for the birth of the moment of methodological turning point in the field of heritage studies.\"",
+   "terms": [
+    "محمد أركون",
+    "المنهجي"
+   ]
+  },
+  {
+   "start": 1857.78,
+   "end": 1868.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not necessarily what he said is correct, but it represents what? A turning—no, a turning, it represents a new phase in understanding heritage and critiquing heritage.",
+   "terms": [
+    "انعطافة",
+    "فهم التراث"
+   ]
+  },
+  {
+   "start": 1868.78,
+   "end": 1879.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Correct or what? Or incorrect. I am not beside this. As you, when you now come, now look at Sayyid Kazim al-Ha'iri, Your Eminence, in the preface of the Usul for Sayyid al-Sadr,",
+   "terms": [
+    "السيد كاظم الحائري",
+    "أصول"
+   ]
+  },
+  {
+   "start": 1879.78,
+   "end": 1896.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he says, 'Origins of the origins, or the stages, the first era, the second era, the third era.' He reaches Muhammad Baqir al-Sadr, saying, 'And he constitutes the fourth phase and the fourth era from the origins of Usul al-Fiqh.'",
+   "terms": [
+    "أصول الفقه",
+    "محمد باقر الصدر"
+   ]
+  },
+  {
+   "start": 1896.78,
+   "end": 1903.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, someone might come and say, 'We do not agree on what.' Do not agree, it's not important. The important thing is that you constitute what? Huh? A new page in the history of thought.",
+   "terms": [
+    "تاريخ الفكر",
+    "صفحة جديدة"
+   ]
+  },
+  {
+   "start": 1903.78,
+   "end": 1934.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, beginning from the decade of the seventies from the 20th century, which is deceased in 2010—about 40 years he writes—and it is the moment of great attention to the new cognitive revolution that the human and social sciences in the West have heralded since the sixties, and to its methodological acquisitions that some of its echoes have resonated in a little Arabic authorship at that time, and in the little of it in the field of heritage studies.",
+   "terms": [
+    "الثورة المعرفية",
+    "العلوم الإنسانية"
+   ]
+  },
+  {
+   "start": 1934.78,
+   "end": 1955.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Until, Your Eminence, it says, 'Important, and if we added to this that some of the studies were gathered in it, this man has a vast perspective.' Pay attention. 'A reader of Muhammad Argon notices the phenomenon of the immense diversity of...' This is the comprehensiveness that I say.",
+   "terms": [
+    "محمد أركون",
+    "التنوع"
+   ]
+  },
+  {
+   "start": 1955.78,
+   "end": 1975.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Justice and fairness, what from an intellectual door in the modern human sciences except what?' To the exit, to the opinion, to the opinion. This—and this I indicated to it yesterday. I said that specialization now is useful, but not at the expense of what?",
+   "terms": [
+    "العدل والإنصاف",
+    "التخصص"
+   ]
+  },
+  {
+   "start": 1975.78,
+   "end": 1983.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Diversity and comprehensiveness. It is definitely wrong if it becomes a separate specialization from what? From other doors of knowledge.",
+   "terms": [
+    "التنوع والشمولية",
+    "أبواب المعرفة"
+   ]
+  },
+  {
+   "start": 1983.78,
+   "end": 2012.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, 'A reader of Muhammad Argon notices the phenomenon of the immense diversity of the subjects and issues that his studies covered over a period of time approaching fifty, since the early sixties of the past century until the beginning of the second decade of this century, heritage of Islam, jurisprudence, theology, philosophy, ethics, and contemporary Islam, reformist, foundational, but with a special focus on the Quranic text.'",
+   "terms": [
+    "محمد أركون",
+    "النص القرآني"
+   ]
+  },
+  {
+   "start": 2012.78,
+   "end": 2025.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the most dangerous thing in any project of his. Muhammad Argon. Because he tries to say that this text is also a text, what? Historical.",
+   "terms": [
+    "مشروع",
+    "تاريخي"
+   ]
+  },
+  {
+   "start": 2025.78,
+   "end": 2040.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come to Argon, the Quran from the inherited tafsir to the analysis of the religious discourse, page 48—excuse me, I didn't mean to—let's see what he says.",
+   "terms": [
+    "القرآن من التفسير الموروث",
+    "تحليل الخطاب الديني"
+   ]
+  },
+  {
+   "start": 2040.78,
+   "end": 2057.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, 'Historicity is not a mere game invented by Westerners.' We immediately say, 'This is Western thought, this is alienated, this is a conspiracy against Islam.' He is attentive to this point.",
+   "terms": [
+    "التاريخية",
+    "الفكر الغربي"
+   ]
+  },
+  {
+   "start": 2057.78,
+   "end": 2076.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Historicity'—meaning the historical approach—'is not a mere game invented by Westerners for the sake of Westerners, but rather it is something that concerns the human being. You, once you become human, what is incumbent upon you? History.'",
+   "terms": [
+    "التاريخية",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 2076.78,
+   "end": 2097.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Since the human species appeared on the face of the earth, and there is no other way, absolutely restricted.' Thus he claims, and I say it, I said it, and I say it for the 50th time that I read it, not necessarily that I am in agreement with him. I am proposing. After that, if we have an event, we criticize it. What is your work in the Hawza?",
+   "terms": [
+    "الجنس البشري",
+    "الحوزة"
+   ]
+  },
+  {
+   "start": 2097.78,
+   "end": 2131.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, 'And there is no other way or tafsir of any kind from what we call it'—pay attention to this danger here—'And there is no other way or tafsir for any kind from what we call it—' What? 'Revelation, or any level from its levels outside the historicity of its emergence and its development or its growth across history, then the variables that befall it under the pressure of history.'",
+   "terms": [
+    "الوحي",
+    "التاريخية"
+   ]
+  },
+  {
+   "start": 2131.78,
+   "end": 2159.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is incumbent upon me to repeat here once again from the specific terminology of Argon: the unthought in it, not thought in it, to think in it—",
+   "terms": [
+    "اللامفكر فيه",
+    "أركون"
+   ]
+  },
+  {
+   "start": 2159.19,
+   "end": 2194.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "[...] or the impossible to think about, which in our terminology is expressed by the lines of what? Red. Not the red, no, error, repeatedly we say error and a fallacy. The red is singular, and the red are plural. The red are plural, so the lines are what? So the lines are the red, not the red lines. Pardon? [Audience member speaks] What? The red? Pardon, feminine, red? Pardon, red is masculine, red is feminine, and its plural is red. And therefore, what is translated in some books, Maulana, Dawkins, or, books, this, what is this called? The British physicist, Maulana, Stephen Hawking, Maulana, 'The Black Holes,' this what? Mistranslation, 'The Black Holes,' good.",
+   "terms": [
+    "الخطوط الحمر",
+    "ستيفن هوكينغ",
+    "الثقوب السوداء"
+   ]
+  },
+  {
+   "start": 2194.19,
+   "end": 2223.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says—pay attention well—he says, and here I repeat here once more, that historicity has become the most de-mortalized in it, the greatest with respect to Islamic thought. I warn you and you approach, what? Because as soon as historicity comes, it is accompanied by what? Relativism.",
+   "terms": [
+    "التاريخية",
+    "النسبية"
+   ]
+  },
+  {
+   "start": 2223.19,
+   "end": 2265.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you, all that you have, you do not have anything greater than what? From temporal and spatial absoluteness. So if you tie knowledge, what? It becomes relative. And if it becomes relative, then no consensus, no fame, no consensus, no, no necessity, all of that falls, Maulana, because it is associated with past eras. I don't know, is this clear or not?",
+   "terms": [
+    "الإطلاق الزماني",
+    "النسبية"
+   ]
+  },
+  {
+   "start": 2265.19,
+   "end": 2306.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says historicity has become the most de-mortalized in it, the greatest with respect to Islamic thought, for a very clear historical reason represented in responding to the reaction of the Sunni that occurred at the hands of the Mutawakkil, who wrote the creed, what? The Mutawakkiliyyah, and it was promulgated on what? On all the, huh? Muslims. Whoever goes out from it, he is a disbeliever, finished. This is during the time of Mutawakkil. And the one who established it for it is Ahmad ibn Hanbal, because he is the legal consultant for whom? For Mutawakkil.",
+   "terms": [
+    "التاريخية",
+    "المتوكل",
+    "العقيدة المتوكلية",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 2306.19,
+   "end": 2366.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore the Mu'tazilah were slaughtered in the era of whom? In the era of Mutawakkil. I mean, before about 1,200 years, then followed it and rooted it the response of the capable act,وثيقة القادرية (the Qadiriya Document), and it is the response of the act that led to the purification of philosophy which includes Islamic theology (kalam) of the Mu'tazilah, and especially to the end of it. He says all of it, and the same speech now you find it, Maulana, from the era of, from the Safavid era, Maulana, judged on what? On philosophy, on Sufism, on mysticism ('irfan), on theology (kalam), what must rule? The news of the narration.",
+   "terms": [
+    "المعتزلة",
+    "وثيقة القادرية",
+    "علم الكلام المعتزلي",
+    "أخبار الرواية"
+   ]
+  },
+  {
+   "start": 2366.19,
+   "end": 2394.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this clear, my dear? The dear review it. After, Maulana, the concept of historicity in Muhammad Arkoun. The concept of historicity, Islamic thought, a scientific reading, page 20, Maulana.",
+   "terms": [
+    "محمد أركون",
+    "التاريخية",
+    "الفكر الإسلامي"
+   ]
+  },
+  {
+   "start": 2394.19,
+   "end": 2438.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hashiyat Hashim Saleh: What is meant by historicity here and in every place is the historical origin for actions, data, and events that are presented as if they transcend all time and space and are difficult to apply to history. Historicity, what do you want to say? It says this temporal and spatial absoluteness must be dropped from consideration. Every jurisprudence based on absoluteness is what? What? On temporal and spatial absoluteness, and circumstances and individuals, this is your whole jurisprudence.",
+   "terms": [
+    "هاشم صالح",
+    "التاريخية",
+    "الإطلاق الزماني والمكاني"
+   ]
+  },
+  {
+   "start": 2438.19,
+   "end": 2483.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, God willing, our book, I ask God soon, 700-800 pages, and it is in what relates to legal rulings, the evidence for this absoluteness from where did it come? They mentioned 8 to 10 evidences, all of which I criticized. Were you present in the past months? He says, the mind of the traditional believer cannot comprehend the historicity of foundational events and the major personalities that are integrated because they fill the poles of his consciousness and he feels towards them a desire for sanctification.",
+   "terms": [
+    "الاحكام الفقهية",
+    "التاريخية",
+    "التقليدي",
+    "التاريخية الأحداث"
+   ]
+  },
+  {
+   "start": 2483.19,
+   "end": 2529.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it becomes historical after holiness remains or does not remain? Therefore, sanctification is a branch of what? A branch of the response of the historical method. So if historicity comes, how many privileges and how many shops fall at the level of history, let alone at the level of the contemporary era? Consequently, he cannot understand that it is conditioned by history or by a specific moment of the moments of history, and this is the meaning of imagination in Arkoun. He emphasizes imagination, he says it is a constrained reality, but you in your imagination made it... Huh? You expanded it, you made it absolute. This is my dear, dear ones.",
+   "terms": [
+    "القدسية",
+    "المنهج التاريخي",
+    "التاريخية",
+    "أركون"
+   ]
+  },
+  {
+   "start": 2529.19,
+   "end": 2563.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with us, my dears, to the Qur'an from the inherited exegesis to the analysis of discourse page 14, Maulana. The concept of historicity. He says this concept is not mentioned at all concerning traditional Islamic consciousness. Mind you, from the points of original separation between the traditional classical methodology and the modern methodology, what is it? Excellent. This, this is its key.",
+   "terms": [
+    "مفهوم التاريخية",
+    "الوعي الإسلامي التقليدي",
+    "المنهج التقليدي الكلاسيكي",
+    "المنهج الحديث"
+   ]
+  },
+  {
+   "start": 2563.19,
+   "end": 2592.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If someone says this is modern, this is what? Traditional. What is the criterion? The first, the first criterion is what? Historicity. If you find he believes in historicity, this is modern. Let him be a degree from the degrees of modernity. If you find he rejects historicity, this is what? Let him call himself the thinker, the contemporary, the whatever, the owner of the thought of the limit. What do you want to let him call himself? Look at what?",
+   "terms": [
+    "المعيار",
+    "التاريخية",
+    "الحداثي",
+    "التقليدي"
+   ]
+  },
+  {
+   "start": 2592.19,
+   "end": 2651.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To what he says in this matter. Religious texts transcend history in the traditional view, but modern historical research proves to us that the Qur'an—I told you, I told you that an axis of the Arqonian research, what is it? The Qur'an is associated with the conditions of its era and environment. Now you, Madhayet, raised, Abdul Karim Soroush, these theories, this is, Maulana, the preliminaries of Arqon, Maulana. But because those who do not have reading, especially here in reality here, they imagine all of these are what? Inventions.",
+   "terms": [
+    "النصوص الدينية",
+    "التاريخ",
+    "البحث التاريخي",
+    "عبد الكريم سروش"
+   ]
+  },
+  {
+   "start": 2651.19,
+   "end": 2732.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dr. Abdul Soroush, no, my dear, these are, these are issues from the sixties and seventies and before forty and fifty years. But because it is a Persian language, and there is a language what? Arabic, and usually they read Arabic or they do not read? They do not read. So everything that comes to them, to the one who reads it, what does it become to them? It becomes new, Maulana. In the likeness of historicity, but modern historical research, that it is associated with conditions, in the likeness of the Arabian Peninsula, its words, and its geographical and historical references indicate that. Added to that, that the life of the Prophet and his preaching through the advocacy and opposition of the people of Mecca to him, and what happened from events and wars, all of that we find its echoes clear where? In the Qur'an.",
+   "terms": [
+    "شبه التاريخ",
+    "البحث التاريخي الحديث",
+    "شبه الجزيرة العربية",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2732.19,
+   "end": 2771.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This does not deny, of course, that it is a book inspired by God or inspired... What? From. Here, my dears, here, this which he says, who? Who is saying it? Hashim Saleh, who is explaining the theory of who? Muhammad Arkoun. Huh? Here Ali Harb says to him, No, no, no, you are mistaken, you did not understand what? Muhammad Arkoun. Muhammad Arkoun, this is not what he said, that it is revelation and inspired by Him, these are you who believe, so you interpret what?",
+   "terms": [
+    "هاشم صالح",
+    "محمد أركون",
+    "علي حرب",
+    "الوحي"
+   ]
+  },
+  {
+   "start": 2771.19,
+   "end": 2839.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ali Harb, criticism of the text. Now let's see, I don't want to say anything else. Look at how much we are working on these, even to connect these discussions some of them with each other. Come to the criticism of the text, page 65, Maulana. He says, and in any case, this is not the important one, and rather the important that the exegesis of the righteous, for whom? For the theory of whom? Arkoun, demolishes the project of Arkoun from its foundations, between me and God, if you said historical, how do you say a divine revelation? Huh? And he abrogates his critical project, abrogates the project of what? That the stake is Arkoun's basis in what he expends of intellectual efforts, continuous, is the introduction of historicity into the arena of Arab-Islamic thought with all its phases and developments and with all its various texts and addresses, including in that the Qur'anic text itself. Hence, the place that Arkoun gives to historicity in explaining every period of revelation and prophetic practice, and historicity means that events, practices, and addresses and their temporal and spatial conditions and their material and worldly conditions, as well as their subjection to the development and change or their capability for conversion, and expenditure, and re-employment, so he does not exclude Arkoun the address of revelation from the scope of what?",
+   "terms": [
+    "نقد النص",
+    "نظرية أركون",
+    "التاريخية",
+    "النص القرآني"
+   ]
+  },
+  {
+   "start": 2839.19,
+   "end": 2880.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, who says it? Then now, look you, now Hashim Saleh says, while he says that Arkoun says that the Qur'anic text is historical, with that he believes that it is a divine revelation. Listen, listen, a little be patient, you, here a little be patient, my dear doctor. You know what? And Ali Harb says that these are consistent and do not harmonize, not harmonize. The answer: the right is with Hashim Saleh and not with Ali Harb. Why? Because it can be that the concept is non-historical, and the prophetic experience which is the application of the concept is what?",
+   "terms": [
+    "هاشم صالح",
+    "علي حرب",
+    "النص القرآني",
+    "التجربة النبوية"
+   ]
+  },
+  {
+   "start": 2880.32,
+   "end": 2887.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "history. And this is the theory of the unity of concept and multiplicity of...",
+   "terms": [
+    "وحدة المف مفهوم",
+    "تعدد المصداق"
+   ]
+  },
+  {
+   "start": 2887.32,
+   "end": 2897.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the referent. Yes. Of course, if we were able to prove that the Qur'an is—what is proven regarding the Qur'an, I want to say, can get rid of this paradox, and ambiguity, and problem,",
+   "terms": [
+    "القرآن وحي"
+   ]
+  },
+  {
+   "start": 2897.32,
+   "end": 2907.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which is that the concept remains what? General? Ever? General? Justice...",
+   "terms": [
+    "العدل"
+   ]
+  },
+  {
+   "start": 2907.32,
+   "end": 2912.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is in front of you, humanity, 3,000 years, from the republic of Plato to your day this.",
+   "terms": [
+    "أفلاطون"
+   ]
+  },
+  {
+   "start": 2912.32,
+   "end": 2916.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do they want a virtuous city or do they not want? Huh?",
+   "terms": [
+    "المدينة الفاضلة"
+   ]
+  },
+  {
+   "start": 2916.32,
+   "end": 2923.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Everyone wants—how is it applied?",
+   "terms": [
+    "الكل يريد مدينة فاضلة"
+   ]
+  },
+  {
+   "start": 2923.32,
+   "end": 2927.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one or variable? Then, the unity of concept and multiplicity of what?",
+   "terms": [
+    "وحدة المفهوم"
+   ]
+  },
+  {
+   "start": 2927.32,
+   "end": 2933.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The referent. And therefore, now you find the West, Mulla, believes in human rights or not believes?",
+   "terms": [
+    "حقوق الإنسان"
+   ]
+  },
+  {
+   "start": 2933.32,
+   "end": 2937.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, it believes. And we believe—Islam believes in human rights.",
+   "terms": [
+    "حقوق الإنسان"
+   ]
+  },
+  {
+   "start": 2937.32,
+   "end": 2948.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, the difference is where? That the woman, when—if you want to go out to the Islamic street unveiled, is this within her rights or is not what?",
+   "terms": [
+    "الحجاب",
+    "حقوق المرأة"
+   ]
+  },
+  {
+   "start": 2948.32,
+   "end": 2954.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That, within his vision, says this is from her right to go out naked into the street.",
+   "terms": [
+    "حقها أن تخرج"
+   ]
+  },
+  {
+   "start": 2954.32,
+   "end": 2957.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say no.",
+   "terms": [
+    "أنت تقول لا"
+   ]
+  },
+  {
+   "start": 2957.32,
+   "end": 2965.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as it is her right, I am from my right, I am, I am the Islamic, or I am the religious, or I am the majority,",
+   "terms": [
+    "أنا المسلم"
+   ]
+  },
+  {
+   "start": 2965.32,
+   "end": 2970.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "does this manifestation hurt me or not hurt me?",
+   "terms": [
+    "هذا المظهر"
+   ]
+  },
+  {
+   "start": 2970.32,
+   "end": 2977.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It hurts me, and distorts my morals, and leads to the corruption of morals, just as it is his right—I am what?",
+   "terms": [
+    "فساد الأخلاق"
+   ]
+  },
+  {
+   "start": 2977.32,
+   "end": 2981.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, upon the crowding of the two rights, what must we do?",
+   "terms": [
+    "تزاحم الحقين"
+   ]
+  },
+  {
+   "start": 2981.32,
+   "end": 2985.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? What do we do? What do we do? What shall we do?",
+   "terms": [
+    "ماذا نفعل"
+   ]
+  },
+  {
+   "start": 2985.32,
+   "end": 2992.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or that we leave it to the majority and election, do you have another way, guide us to it?",
+   "terms": [
+    "الأكثرية والانتخاب"
+   ]
+  },
+  {
+   "start": 2992.32,
+   "end": 2997.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must find a mechanism. And now this mechanism, now it is not present only with us, even in the West, Mulla.",
+   "terms": [
+    "آلية"
+   ]
+  },
+  {
+   "start": 2997.32,
+   "end": 3004.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why is it not allowed for the Salafi and terrorist movements, Mulla, to convey in the West? Allowed or not allowed?",
+   "terms": [
+    "الحركات السلفية والإرهابية"
+   ]
+  },
+  {
+   "start": 3004.32,
+   "end": 3008.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? There are human rights, even marriage to a match is allowed with them.",
+   "terms": [
+    "حقوق إنسان"
+   ]
+  },
+  {
+   "start": 3008.32,
+   "end": 3018.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is also, you immunize your Western societies, even your daughters, Mulla, do not go, their age is 15 years, they go, married women, who do they show up?",
+   "terms": [
+    "مجتمعاتكم الغربية"
+   ]
+  },
+  {
+   "start": 3018.32,
+   "end": 3025.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Married to Daesh. Is there anyone telling you, immunize them? He says, no, no, no, no, we must, the foundation and the intellectual space, we must what?",
+   "terms": [
+    "داعش",
+    "الفضاء الفكري"
+   ]
+  },
+  {
+   "start": 3025.32,
+   "end": 3030.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And they strike the example, the owners of this opposite direction, they strike the example,",
+   "terms": [
+    "أصحاب هذا الاتجاه"
+   ]
+  },
+  {
+   "start": 3030.32,
+   "end": 3037.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "they say, look, now we, do we allow them to bring poisoned and polluted and epidemic food",
+   "terms": [
+    "غذاء مسموم"
+   ]
+  },
+  {
+   "start": 3037.32,
+   "end": 3044.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to the market, then only warn the people, or must we stop in front of the poisoned food so that it does not enter the market? Which of them?",
+   "terms": [
+    "الغذاء المسموم"
+   ]
+  },
+  {
+   "start": 3044.32,
+   "end": 3045.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which?",
+   "terms": [
+    "أي منهم"
+   ]
+  },
+  {
+   "start": 3045.32,
+   "end": 3048.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, why do you do that? This is free, he wants to bring food what?",
+   "terms": [
+    "لماذا أنت تفعل ذلك"
+   ]
+  },
+  {
+   "start": 3048.32,
+   "end": 3054.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Material, and his history is finished, Mulla.",
+   "terms": [
+    "تاريخه منتهي"
+   ]
+  },
+  {
+   "start": 3054.32,
+   "end": 3061.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You are supposed, Mulla, to have awareness, when you go, you must read what?",
+   "terms": [
+    "يكون عندك وعي"
+   ]
+  },
+  {
+   "start": 3061.32,
+   "end": 3064.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "History is finished, do not buy.",
+   "terms": [
+    "تاريخه منتهي"
+   ]
+  },
+  {
+   "start": 3064.32,
+   "end": 3071.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a social reality, there is a intellectual reality, there is a general public interest, the interest overcomes what?",
+   "terms": [
+    "واقع اجتماعي",
+    "واقع فكري",
+    "مصلحة عامة"
+   ]
+  },
+  {
+   "start": 3071.32,
+   "end": 3077.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As you apply it in material food, apply it where?",
+   "terms": [
+    "الغذاء المادي"
+   ]
+  },
+  {
+   "start": 3077.32,
+   "end": 3079.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In intellectual food.",
+   "terms": [
+    "الغذاء الفكري"
+   ]
+  },
+  {
+   "start": 3079.32,
+   "end": 3087.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, can I convey the idea, so I am conveying these so they interchange these, the master, yes, just conveys the suspicions and does not answer them.",
+   "terms": [
+    "الشبهات"
+   ]
+  },
+  {
+   "start": 3087.32,
+   "end": 3092.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we are in a concise, useful, at least this is like a theory I am proposing now.",
+   "terms": [
+    "نظرية"
+   ]
+  },
+  {
+   "start": 3092.32,
+   "end": 3098.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, maybe you accept, and the brother, what? Disagrees, may agree and you disagree, it is your right this.",
+   "terms": [
+    "تقبل"
+   ]
+  },
+  {
+   "start": 3098.32,
+   "end": 3101.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May you say no, not acceptable, what?",
+   "terms": [
+    "غير مقبولة"
+   ]
+  },
+  {
+   "start": 3101.32,
+   "end": 3109.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Now, the other theories say essentially religion is not acceptable for society with freedom and democracy.",
+   "terms": [
+    "الدين غير قابل للاجتماع مع الحرية والديمقراطية"
+   ]
+  },
+  {
+   "start": 3109.32,
+   "end": 3112.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are there theories or are there not theories? Yes.",
+   "terms": [
+    "نظريات"
+   ]
+  },
+  {
+   "start": 3112.32,
+   "end": 3119.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say why? Says because there are religious doctrines, and if religious doctrines, is man free in them, or must he accept?",
+   "terms": [
+    "مسلمات دينية"
+   ]
+  },
+  {
+   "start": 3119.32,
+   "end": 3126.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other says no, essentially the reality of freedom, the reality of democracy, where is it present, Mulla?",
+   "terms": [
+    "حقيقة الحرية",
+    "حقيقة الديمقراطية"
+   ]
+  },
+  {
+   "start": 3126.32,
+   "end": 3129.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In religion, and so on, and so on, and so on.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 3129.32,
+   "end": 3134.32,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the—and this is the judgmental reason in man.",
+   "terms": [
+    "العقل الاجتهادي"
+   ]
+  },
+  {
+   "start": 3134.32,
+   "end": 3158.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Other researches, I had the difference between 'Arrawi and Arkoun, the difference between the historicist and the historical, I hope, very, very, very, I hope to next week, and praise be to God, Lord of the Worlds.",
+   "terms": [
+    "عروي",
+    "أركون",
+    "التاريخانية",
+    "التاريخية"
+   ]
+  }
+ ]
+}

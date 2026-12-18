@@ -1,0 +1,351 @@
+{"video":"CH7V4MD6Z7M","chunk":0,"start":0.0,"end":720.43,"model":"gemini-3.5-flash","at":"2026-10-06T14:52:46.861897Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SZZtLxZ7IVE","chunk":0,"start":0.0,"end":719.93,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:55:57.124562Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SZZtLxZ7IVE","chunk":1,"start":719.93,"end":1436.6,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:56:16.992936Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SZZtLxZ7IVE","chunk":2,"start":1436.6,"end":2158.69,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:56:53.321555Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SZZtLxZ7IVE","chunk":3,"start":2158.69,"end":2915.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:57:27.805255Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"CH7V4MD6Z7M","chunk":1,"start":720.43,"end":1437.13,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:59:18.122055Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"CH7V4MD6Z7M","chunk":2,"start":1437.13,"end":2154.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:59:35.137028Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 37% (rescaled)"}
+{"video":"CH7V4MD6Z7M","chunk":2,"start":1437.13,"end":2154.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:59:43.140448Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 460s of 718s"}
+{"video":"CH7V4MD6Z7M","chunk":2,"start":1437.13,"end":2154.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T14:59:57.484106Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"CH7V4MD6Z7M","chunk":3,"start":2154.64,"end":2887.03,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:00:05.270439Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 146s of 732s"}
+{"video":"CH7V4MD6Z7M","chunk":3,"start":2154.64,"end":2887.03,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:00:21.740015Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RSuOLfSyA0w","chunk":0,"start":0.0,"end":725.71,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:02:36.639402Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RSuOLfSyA0w","chunk":1,"start":725.71,"end":1445.6,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:04:40.814513Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 285s of 720s"}
+{"video":"RSuOLfSyA0w","chunk":1,"start":725.71,"end":1445.6,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:07:00.010349Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RSuOLfSyA0w","chunk":2,"start":1445.6,"end":2162.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:07:24.099182Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 58% (rescaled)"}
+{"video":"RSuOLfSyA0w","chunk":2,"start":1445.6,"end":2162.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:07:45.330557Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 10% (rescaled)"}
+{"video":"RSuOLfSyA0w","chunk":2,"start":1445.6,"end":2162.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:08:08.418287Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RSuOLfSyA0w","chunk":3,"start":2162.99,"end":2655.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:08:13.924732Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 255s of 492s"}
+{"video":"RSuOLfSyA0w","chunk":3,"start":2162.99,"end":2655.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:08:18.579576Z","kind":"new","outcome":"retry","check":"words","problem":"only 284 words for 492s"}
+{"video":"RSuOLfSyA0w","chunk":3,"start":2162.99,"end":2655.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:08:25.210585Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"xhXjDOs3-6Q","chunk":0,"start":0.0,"end":721.1,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:09:30.648314Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"xhXjDOs3-6Q","chunk":1,"start":721.1,"end":1441.37,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:09:49.154052Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"xhXjDOs3-6Q","chunk":2,"start":1441.37,"end":2162.02,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:10:07.329930Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 18% (rescaled)"}
+{"video":"xhXjDOs3-6Q","chunk":2,"start":1441.37,"end":2162.02,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:10:16.327069Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"xhXjDOs3-6Q","chunk":3,"start":2162.02,"end":2461.08,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:10:21.115429Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 157s of 299s"}
+{"video":"xhXjDOs3-6Q","chunk":3,"start":2162.02,"end":2461.08,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:10:26.821914Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"b5ZQOr4bObA","chunk":0,"start":0.0,"end":716.75,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:11:37.918818Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"b5ZQOr4bObA","chunk":1,"start":716.75,"end":1437.17,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:11:58.305445Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"b5ZQOr4bObA","chunk":2,"start":1437.17,"end":2157.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:12:13.672600Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 33% (rescaled)"}
+{"video":"b5ZQOr4bObA","chunk":2,"start":1437.17,"end":2157.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:12:25.675291Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 392s of 720s"}
+{"video":"b5ZQOr4bObA","chunk":2,"start":1437.17,"end":2157.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:12:48.730106Z","kind":"new","outcome":"accepted_with_problem","check":"timing","problem":"11 segments have no duration (timestamps out of order or past the clip)"}
+{"video":"b5ZQOr4bObA","chunk":3,"start":2157.15,"end":2881.13,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:12:56.856051Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jt-Apcp5n3w","chunk":0,"start":0.0,"end":719.9,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:19:19.261047Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jt-Apcp5n3w","chunk":1,"start":719.9,"end":1440.12,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:19:27.157059Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 199s of 720s"}
+{"video":"jt-Apcp5n3w","chunk":1,"start":719.9,"end":1440.12,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:19:46.775167Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jt-Apcp5n3w","chunk":2,"start":1440.12,"end":2159.71,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:20:10.209098Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jt-Apcp5n3w","chunk":3,"start":2159.71,"end":2879.65,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:20:30.777903Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 480s of 720s"}
+{"video":"jt-Apcp5n3w","chunk":3,"start":2159.71,"end":2879.65,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:20:48.193246Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 284s of 720s"}
+{"video":"jt-Apcp5n3w","chunk":3,"start":2159.71,"end":2879.65,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:21:14.179763Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jt-Apcp5n3w","chunk":4,"start":2879.65,"end":3113.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:21:21.570783Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 197s of 234s"}
+{"video":"jt-Apcp5n3w","chunk":4,"start":2879.65,"end":3113.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:21:28.468686Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pKa1i2KaLtc","chunk":0,"start":0.0,"end":718.41,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:22:45.352120Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pKa1i2KaLtc","chunk":1,"start":718.41,"end":1436.92,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:23:01.214121Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pKa1i2KaLtc","chunk":2,"start":1436.92,"end":2161.69,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:23:09.866690Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-dKukEXakME","chunk":0,"start":0.0,"end":719.8,"model":"gemini-3.5-flash","at":"2026-10-06T15:23:43.188785Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pKa1i2KaLtc","chunk":3,"start":2161.69,"end":3015.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:26:54.843838Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OU-3KKikXrc","chunk":0,"start":0.0,"end":718.79,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:32:30.583073Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OU-3KKikXrc","chunk":1,"start":718.79,"end":1438.31,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:32:48.181842Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OU-3KKikXrc","chunk":2,"start":1438.31,"end":2158.45,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:33:04.164199Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OU-3KKikXrc","chunk":3,"start":2158.45,"end":2885.62,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:33:17.442115Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OU-3KKikXrc","chunk":4,"start":2885.62,"end":3110.78,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:33:24.301786Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-dKukEXakME","chunk":1,"start":719.8,"end":1434.74,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:34:33.123686Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-dKukEXakME","chunk":2,"start":1434.74,"end":2157.39,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:34:47.887170Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-dKukEXakME","chunk":3,"start":2157.39,"end":2628.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:34:56.884678Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"GxoDxXQzBHY","chunk":0,"start":0.0,"end":717.49,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:40:14.048676Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"GxoDxXQzBHY","chunk":1,"start":717.49,"end":1447.49,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:40:30.696992Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"GxoDxXQzBHY","chunk":2,"start":1447.49,"end":2167.55,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:40:40.009525Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 340s of 720s"}
+{"video":"GxoDxXQzBHY","chunk":2,"start":1447.49,"end":2167.55,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:40:56.612490Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"GxoDxXQzBHY","chunk":3,"start":2167.55,"end":2819.69,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:41:55.594760Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"525dtOC_tfo","chunk":0,"start":0.0,"end":715.95,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:42:59.009248Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"525dtOC_tfo","chunk":1,"start":715.95,"end":1434.61,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:43:12.191659Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 551s of 719s"}
+{"video":"525dtOC_tfo","chunk":1,"start":715.95,"end":1434.61,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:43:25.669529Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"525dtOC_tfo","chunk":2,"start":1434.61,"end":2155.62,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:43:40.459320Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"525dtOC_tfo","chunk":3,"start":2155.62,"end":2560.79,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:43:44.270710Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 110s of 405s"}
+{"video":"525dtOC_tfo","chunk":3,"start":2155.62,"end":2560.79,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:43:46.808647Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 30s of 405s"}
+{"video":"525dtOC_tfo","chunk":3,"start":2155.62,"end":2560.79,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:43:51.261569Z","kind":"new","outcome":"accepted_with_problem","check":"coverage","problem":"covers only 63s of 405s"}
+{"video":"Jhpu4ywnGW0","chunk":0,"start":0.0,"end":714.42,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:48:42.926350Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Jhpu4ywnGW0","chunk":1,"start":714.42,"end":1434.24,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:49:04.932721Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Jhpu4ywnGW0","chunk":2,"start":1434.24,"end":2153.71,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:49:24.906406Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Jhpu4ywnGW0","chunk":3,"start":2153.71,"end":2727.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:49:43.309824Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"dnmUMnZL2o0","chunk":0,"start":0.0,"end":725.03,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:55:26.975584Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"dnmUMnZL2o0","chunk":1,"start":725.03,"end":1453.51,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:56:36.794410Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 554s of 728s"}
+{"video":"dnmUMnZL2o0","chunk":1,"start":725.03,"end":1453.51,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:58:03.118397Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"dnmUMnZL2o0","chunk":2,"start":1453.51,"end":2169.97,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:58:22.716828Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"dnmUMnZL2o0","chunk":3,"start":2169.97,"end":2817.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T15:58:33.974064Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MWnFxQ2Z4lE","chunk":0,"start":0.0,"end":721.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:03:59.829351Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MWnFxQ2Z4lE","chunk":1,"start":721.64,"end":1439.37,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:06:12.552971Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MWnFxQ2Z4lE","chunk":2,"start":1439.37,"end":2158.89,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:06:27.814415Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MWnFxQ2Z4lE","chunk":3,"start":2158.89,"end":2787.18,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:08:19.385476Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"whWg8CtlLNw","chunk":0,"start":0.0,"end":716.09,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:10:44.795175Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"whWg8CtlLNw","chunk":1,"start":716.09,"end":1436.45,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:11:12.784004Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"whWg8CtlLNw","chunk":2,"start":1436.45,"end":2155.08,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:11:26.254902Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 17% (rescaled)"}
+{"video":"whWg8CtlLNw","chunk":2,"start":1436.45,"end":2155.08,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:11:38.500523Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"whWg8CtlLNw","chunk":3,"start":2155.08,"end":2983.72,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:11:56.888822Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pNnTucaa0FY","chunk":0,"start":0.0,"end":714.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:17:15.545298Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pNnTucaa0FY","chunk":1,"start":714.7,"end":1431.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:17:20.602821Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 60s of 717s"}
+{"video":"pNnTucaa0FY","chunk":1,"start":714.7,"end":1431.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:17:41.990762Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pNnTucaa0FY","chunk":2,"start":1431.7,"end":2152.08,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:17:55.918629Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"pNnTucaa0FY","chunk":3,"start":2152.08,"end":2758.11,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:18:10.467259Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"sEf47oNgoGA","chunk":0,"start":0.0,"end":720.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:24:31.884078Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"sEf47oNgoGA","chunk":1,"start":720.38,"end":1436.17,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:24:46.823721Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"sEf47oNgoGA","chunk":2,"start":1436.17,"end":2151.07,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:25:07.102590Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"sEf47oNgoGA","chunk":3,"start":2151.07,"end":2869.75,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:25:22.438345Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"sEf47oNgoGA","chunk":4,"start":2869.75,"end":3501.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:25:27.420391Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 240s of 632s"}
+{"video":"sEf47oNgoGA","chunk":4,"start":2869.75,"end":3501.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:25:38.898064Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OsX4iip1eP0","chunk":0,"start":0.0,"end":716.47,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:27:04.761332Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OsX4iip1eP0","chunk":1,"start":716.47,"end":1436.44,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:27:15.988915Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OsX4iip1eP0","chunk":2,"start":1436.44,"end":2157.34,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:27:25.394757Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OsX4iip1eP0","chunk":3,"start":2157.34,"end":2878.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:27:42.198542Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OsX4iip1eP0","chunk":4,"start":2878.38,"end":3604.51,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:27:57.219457Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"OsX4iip1eP0","chunk":5,"start":3604.51,"end":3890.55,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:28:03.841929Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"XvW5ilTrvqE","chunk":0,"start":0.0,"end":722.5,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:34:38.398150Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"XvW5ilTrvqE","chunk":1,"start":722.5,"end":1442.45,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:34:58.246796Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"XvW5ilTrvqE","chunk":2,"start":1442.45,"end":2162.95,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:35:16.310817Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"XvW5ilTrvqE","chunk":3,"start":2162.95,"end":2882.29,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:35:29.333436Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"XvW5ilTrvqE","chunk":4,"start":2882.29,"end":3629.84,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:35:47.676587Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 624s of 748s"}
+{"video":"XvW5ilTrvqE","chunk":4,"start":2882.29,"end":3629.84,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:36:00.617532Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"39n5Ezn50Lo","chunk":0,"start":0.0,"end":720.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:41:09.262167Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"39n5Ezn50Lo","chunk":1,"start":720.16,"end":1441.0,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:41:16.394460Z","kind":"new","outcome":"retry","check":"words","problem":"only 368 words for 721s"}
+{"video":"39n5Ezn50Lo","chunk":1,"start":720.16,"end":1441.0,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:41:38.819581Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"39n5Ezn50Lo","chunk":2,"start":1441.0,"end":2164.12,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:41:59.073192Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"39n5Ezn50Lo","chunk":3,"start":2164.12,"end":2746.18,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:42:06.117699Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"gyI_1sLVhvk","chunk":0,"start":0.0,"end":719.98,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:43:16.999104Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"gyI_1sLVhvk","chunk":1,"start":719.98,"end":1438.95,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:43:34.304288Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"gyI_1sLVhvk","chunk":2,"start":1438.95,"end":2159.39,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:43:53.165322Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"gyI_1sLVhvk","chunk":3,"start":2159.39,"end":2826.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:44:10.785651Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 39% (rescaled)"}
+{"video":"gyI_1sLVhvk","chunk":3,"start":2159.39,"end":2826.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:44:27.032856Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 36% (rescaled)"}
+{"video":"gyI_1sLVhvk","chunk":3,"start":2159.39,"end":2826.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:44:38.803513Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Bz6N9XLYttk","chunk":0,"start":0.0,"end":724.22,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:49:33.816203Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Bz6N9XLYttk","chunk":1,"start":724.22,"end":1444.13,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:49:48.633572Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Bz6N9XLYttk","chunk":2,"start":1444.13,"end":2162.31,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:50:13.154159Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Bz6N9XLYttk","chunk":3,"start":2162.31,"end":2851.46,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:52:02.449422Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"m3ZKRSwkQNo","chunk":0,"start":0.0,"end":721.93,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:57:45.583586Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"m3ZKRSwkQNo","chunk":1,"start":721.93,"end":1443.26,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:57:59.594822Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"m3ZKRSwkQNo","chunk":2,"start":1443.26,"end":2166.22,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:58:18.114056Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"m3ZKRSwkQNo","chunk":3,"start":2166.22,"end":2829.07,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:58:26.835244Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"loq7YQh1gKs","chunk":0,"start":0.0,"end":717.52,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:59:30.734134Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"loq7YQh1gKs","chunk":1,"start":717.52,"end":1435.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T16:59:48.527080Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"loq7YQh1gKs","chunk":2,"start":1435.59,"end":2156.57,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:00:05.045680Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 24% (rescaled)"}
+{"video":"loq7YQh1gKs","chunk":2,"start":1435.59,"end":2156.57,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:00:22.167089Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"loq7YQh1gKs","chunk":3,"start":2156.57,"end":2500.19,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:00:30.413755Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Gb5k3pHIkTw","chunk":0,"start":0.0,"end":718.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:05:10.308156Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Gb5k3pHIkTw","chunk":1,"start":718.85,"end":1439.01,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:05:31.606614Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Gb5k3pHIkTw","chunk":2,"start":1439.01,"end":2157.48,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:05:37.035392Z","kind":"new","outcome":"retry","check":"words","problem":"only 408 words for 718s"}
+{"video":"Gb5k3pHIkTw","chunk":2,"start":1439.01,"end":2157.48,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:05:40.317677Z","kind":"new","outcome":"retry","check":"words","problem":"only 292 words for 718s"}
+{"video":"Gb5k3pHIkTw","chunk":2,"start":1439.01,"end":2157.48,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:05:52.239712Z","kind":"new","outcome":"accepted_with_problem","check":"overrun","problem":"timestamps overran the clip by 16% (rescaled)"}
+{"video":"Gb5k3pHIkTw","chunk":3,"start":2157.48,"end":2914.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:06:04.701258Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HgPh0Y1dsGc","chunk":0,"start":0.0,"end":717.42,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:10:48.056048Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HgPh0Y1dsGc","chunk":1,"start":717.42,"end":1442.22,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:11:02.110175Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HgPh0Y1dsGc","chunk":2,"start":1442.22,"end":2161.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:11:19.994736Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HgPh0Y1dsGc","chunk":3,"start":2161.16,"end":2536.28,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:11:28.184285Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RL6HeoQKJl8","chunk":0,"start":0.0,"end":724.05,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:16:24.661960Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RL6HeoQKJl8","chunk":1,"start":724.05,"end":1445.87,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:16:45.514354Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RL6HeoQKJl8","chunk":2,"start":1445.87,"end":2165.24,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:16:59.198495Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RL6HeoQKJl8","chunk":3,"start":2165.24,"end":2600.78,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:17:08.595689Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Nyfb7HPTJxk","chunk":0,"start":0.0,"end":721.22,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:18:10.039013Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Nyfb7HPTJxk","chunk":1,"start":721.22,"end":1439.88,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:18:29.978308Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Nyfb7HPTJxk","chunk":2,"start":1439.88,"end":2157.93,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:18:42.373233Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Nyfb7HPTJxk","chunk":3,"start":2157.93,"end":2814.04,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:18:56.029446Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Cv-ESXnq4Fc","chunk":0,"start":0.0,"end":723.34,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:23:14.489101Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 591s of 723s"}
+{"video":"Cv-ESXnq4Fc","chunk":0,"start":0.0,"end":723.34,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:23:26.802954Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Cv-ESXnq4Fc","chunk":1,"start":723.34,"end":1442.67,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:23:45.116602Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Cv-ESXnq4Fc","chunk":2,"start":1442.67,"end":2160.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:24:00.584380Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Cv-ESXnq4Fc","chunk":3,"start":2160.99,"end":2656.14,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:24:10.433071Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u08QIu4kqqk","chunk":0,"start":0.0,"end":716.88,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:29:14.472090Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u08QIu4kqqk","chunk":1,"start":716.88,"end":1441.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:29:33.554270Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 553s of 725s"}
+{"video":"u08QIu4kqqk","chunk":1,"start":716.88,"end":1441.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:29:49.933085Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u08QIu4kqqk","chunk":2,"start":1441.59,"end":2155.89,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:30:10.971145Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u08QIu4kqqk","chunk":3,"start":2155.89,"end":2902.1,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:30:46.514555Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"a5AUzl99mO4","chunk":0,"start":0.0,"end":718.3,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:35:11.639902Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"a5AUzl99mO4","chunk":1,"start":718.3,"end":1438.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:36:49.776603Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"a5AUzl99mO4","chunk":2,"start":1438.85,"end":2156.95,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:36:59.866937Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 330s of 718s"}
+{"video":"a5AUzl99mO4","chunk":2,"start":1438.85,"end":2156.95,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:37:16.642801Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 10% (rescaled)"}
+{"video":"a5AUzl99mO4","chunk":2,"start":1438.85,"end":2156.95,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:37:37.853686Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"a5AUzl99mO4","chunk":3,"start":2156.95,"end":2356.16,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:37:43.093798Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YGpz8bT2c90","chunk":0,"start":0.0,"end":727.41,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:42:08.515250Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YGpz8bT2c90","chunk":1,"start":727.41,"end":1454.55,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:42:21.969075Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YGpz8bT2c90","chunk":2,"start":1454.55,"end":2174.93,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:42:35.204980Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YGpz8bT2c90","chunk":3,"start":2174.93,"end":2584.64,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:42:43.389670Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vgrlAMyQZ24","chunk":0,"start":0.0,"end":721.43,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:47:25.924687Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vgrlAMyQZ24","chunk":1,"start":721.43,"end":1440.17,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:47:48.112032Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vgrlAMyQZ24","chunk":2,"start":1440.17,"end":2159.65,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:48:00.489799Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 524s of 719s"}
+{"video":"vgrlAMyQZ24","chunk":2,"start":1440.17,"end":2159.65,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:48:16.638820Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 568s of 719s"}
+{"video":"vgrlAMyQZ24","chunk":2,"start":1440.17,"end":2159.65,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:48:35.917701Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vgrlAMyQZ24","chunk":3,"start":2159.65,"end":2655.96,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:48:50.412254Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RTeAe-XDstY","chunk":0,"start":0.0,"end":720.25,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:53:41.499323Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RTeAe-XDstY","chunk":1,"start":720.25,"end":1439.76,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:53:56.166204Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RTeAe-XDstY","chunk":2,"start":1439.76,"end":2159.97,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:54:06.988414Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 307s of 720s"}
+{"video":"RTeAe-XDstY","chunk":2,"start":1439.76,"end":2159.97,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:54:26.087588Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"RTeAe-XDstY","chunk":3,"start":2159.97,"end":2682.0,"model":"gemini-3.5-flash-lite","at":"2026-10-06T17:54:35.241576Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uYQ0qBdWQAc","chunk":0,"start":0.0,"end":720.37,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:00:03.580564Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uYQ0qBdWQAc","chunk":1,"start":720.37,"end":1438.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:00:23.883461Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uYQ0qBdWQAc","chunk":2,"start":1438.15,"end":2158.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:00:49.470624Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uYQ0qBdWQAc","chunk":3,"start":2158.38,"end":2925.9,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:00:56.355907Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"KlDz_owIngM","chunk":0,"start":0.0,"end":720.27,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:06:39.534901Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"KlDz_owIngM","chunk":1,"start":720.27,"end":1440.94,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:06:59.873172Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"KlDz_owIngM","chunk":2,"start":1440.94,"end":2162.71,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:07:11.239158Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"KlDz_owIngM","chunk":3,"start":2162.71,"end":2929.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:07:30.396255Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zWT48Kr5i1I","chunk":0,"start":0.0,"end":722.76,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:13:16.800397Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zWT48Kr5i1I","chunk":1,"start":722.76,"end":1443.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:13:38.663540Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zWT48Kr5i1I","chunk":2,"start":1443.99,"end":2163.01,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:14:04.064121Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zWT48Kr5i1I","chunk":3,"start":2163.01,"end":2884.4,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:14:29.863252Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zWT48Kr5i1I","chunk":4,"start":2884.4,"end":3117.84,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:14:39.754085Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Id32wnL4Xss","chunk":0,"start":0.0,"end":719.54,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:20:02.209195Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Id32wnL4Xss","chunk":1,"start":719.54,"end":1441.76,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:20:22.182012Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Id32wnL4Xss","chunk":2,"start":1441.76,"end":2162.19,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:20:40.692692Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Id32wnL4Xss","chunk":3,"start":2162.19,"end":2931.47,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:20:55.657023Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HQ9RaCFYBUE","chunk":0,"start":0.0,"end":724.88,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:26:14.372592Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HQ9RaCFYBUE","chunk":1,"start":724.88,"end":1446.62,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:26:35.673472Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HQ9RaCFYBUE","chunk":2,"start":1446.62,"end":2167.61,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:26:55.547098Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"HQ9RaCFYBUE","chunk":3,"start":2167.61,"end":2840.82,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:27:14.042664Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"TdEAN4wfrpg","chunk":0,"start":0.0,"end":717.4,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:31:35.066185Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"TdEAN4wfrpg","chunk":1,"start":717.4,"end":1437.88,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:31:54.188440Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"TdEAN4wfrpg","chunk":2,"start":1437.88,"end":2322.0,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:32:14.907976Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"icIy49HPH88","chunk":0,"start":0.0,"end":718.04,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:37:35.412384Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"icIy49HPH88","chunk":1,"start":718.04,"end":1438.72,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:37:52.890593Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"icIy49HPH88","chunk":2,"start":1438.72,"end":2159.77,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:38:04.820940Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 491s of 721s"}
+{"video":"icIy49HPH88","chunk":2,"start":1438.72,"end":2159.77,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:38:23.897231Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"icIy49HPH88","chunk":3,"start":2159.77,"end":2850.25,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:38:30.603674Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 285s of 690s"}
+{"video":"icIy49HPH88","chunk":3,"start":2159.77,"end":2850.25,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:38:32.804192Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 23s of 690s"}
+{"video":"icIy49HPH88","chunk":3,"start":2159.77,"end":2850.25,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:38:49.788692Z","kind":"new","outcome":"accepted_with_problem","check":"timing","problem":"14 segments have no duration (timestamps out of order or past the clip)"}
+{"video":"SLfa42VsRtk","chunk":0,"start":0.0,"end":720.3,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:44:00.628010Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SLfa42VsRtk","chunk":1,"start":720.3,"end":1437.36,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:44:10.400156Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 385s of 717s"}
+{"video":"SLfa42VsRtk","chunk":1,"start":720.3,"end":1437.36,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:44:18.023627Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SLfa42VsRtk","chunk":2,"start":1437.36,"end":2157.1,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:44:29.423349Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"SLfa42VsRtk","chunk":3,"start":2157.1,"end":2827.35,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:44:47.235396Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"ehXqKMVDiYI","chunk":0,"start":0.0,"end":720.82,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:50:05.795006Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 535s of 721s"}
+{"video":"ehXqKMVDiYI","chunk":0,"start":0.0,"end":720.82,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:50:15.161693Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"ehXqKMVDiYI","chunk":1,"start":720.82,"end":1443.69,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:50:34.710545Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 586s of 723s"}
+{"video":"ehXqKMVDiYI","chunk":1,"start":720.82,"end":1443.69,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:50:49.316633Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"ehXqKMVDiYI","chunk":2,"start":1443.69,"end":2162.4,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:51:09.149267Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"ehXqKMVDiYI","chunk":3,"start":2162.4,"end":2950.79,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:51:29.938154Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zipGnpOejDE","chunk":0,"start":0.0,"end":718.68,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:58:13.690845Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zipGnpOejDE","chunk":1,"start":718.68,"end":1438.96,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:58:39.498195Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"zipGnpOejDE","chunk":2,"start":1438.96,"end":2160.8,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:58:46.572861Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 177s of 722s"}
+{"video":"zipGnpOejDE","chunk":2,"start":1438.96,"end":2160.8,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:59:02.845016Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 14% (rescaled)"}
+{"video":"zipGnpOejDE","chunk":2,"start":1438.96,"end":2160.8,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:59:07.343922Z","kind":"new","outcome":"accepted_with_problem","check":"coverage","problem":"covers only 177s of 722s"}
+{"video":"zipGnpOejDE","chunk":3,"start":2160.8,"end":2880.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:59:27.328605Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 8% (rescaled)"}
+{"video":"zipGnpOejDE","chunk":3,"start":2160.8,"end":2880.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:59:33.376004Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 250s of 720s"}
+{"video":"zipGnpOejDE","chunk":3,"start":2160.8,"end":2880.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:59:38.284244Z","kind":"new","outcome":"accepted_with_problem","check":"coverage","problem":"covers only 243s of 720s"}
+{"video":"zipGnpOejDE","chunk":4,"start":2880.85,"end":3668.06,"model":"gemini-3.5-flash-lite","at":"2026-10-06T18:59:45.091957Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 187s of 787s"}
+{"video":"zipGnpOejDE","chunk":4,"start":2880.85,"end":3668.06,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:00:04.265832Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"DP1AyxWocOE","chunk":0,"start":0.0,"end":719.04,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:06:04.306457Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"DP1AyxWocOE","chunk":1,"start":719.04,"end":1439.78,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:06:14.556902Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 244s of 721s"}
+{"video":"DP1AyxWocOE","chunk":1,"start":719.04,"end":1439.78,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:06:28.950218Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"DP1AyxWocOE","chunk":2,"start":1439.78,"end":2157.81,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:06:40.974303Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"DP1AyxWocOE","chunk":3,"start":2157.81,"end":2879.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:06:55.822765Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 8% (rescaled)"}
+{"video":"DP1AyxWocOE","chunk":3,"start":2157.81,"end":2879.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:07:01.282578Z","kind":"new","outcome":"retry","check":"words","problem":"only 374 words for 721s"}
+{"video":"DP1AyxWocOE","chunk":3,"start":2157.81,"end":2879.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:07:08.424578Z","kind":"new","outcome":"accepted_with_problem","check":"coverage","problem":"covers only 234s of 721s"}
+{"video":"DP1AyxWocOE","chunk":4,"start":2879.23,"end":3268.86,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:07:11.984632Z","kind":"new","outcome":"retry","check":"words","problem":"only 125 words for 390s"}
+{"video":"DP1AyxWocOE","chunk":4,"start":2879.23,"end":3268.86,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:07:18.886074Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YO6eLM2VBTU","chunk":0,"start":0.0,"end":720.45,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:12:53.583186Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YO6eLM2VBTU","chunk":1,"start":720.45,"end":1436.96,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:13:09.415895Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YO6eLM2VBTU","chunk":2,"start":1436.96,"end":2157.39,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:13:22.165756Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YO6eLM2VBTU","chunk":3,"start":2157.39,"end":3009.96,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:13:40.958380Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 7% (rescaled)"}
+{"video":"YO6eLM2VBTU","chunk":3,"start":2157.39,"end":3009.96,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:13:54.049963Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Im7YmhLxqwU","chunk":0,"start":0.0,"end":726.73,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:19:33.451086Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Im7YmhLxqwU","chunk":1,"start":726.73,"end":1449.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:19:55.210104Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Im7YmhLxqwU","chunk":2,"start":1449.85,"end":2175.28,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:20:03.665758Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 224s of 725s"}
+{"video":"Im7YmhLxqwU","chunk":2,"start":1449.85,"end":2175.28,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:20:17.253358Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Im7YmhLxqwU","chunk":3,"start":2175.28,"end":2904.14,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:20:45.089618Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"Im7YmhLxqwU","chunk":4,"start":2904.14,"end":3124.43,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:20:52.411862Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"hkKvgFW3kXA","chunk":0,"start":0.0,"end":721.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:25:59.088349Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 335s of 722s"}
+{"video":"hkKvgFW3kXA","chunk":0,"start":0.0,"end":721.85,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:26:14.817598Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"hkKvgFW3kXA","chunk":1,"start":721.85,"end":1441.67,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:26:36.049822Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"hkKvgFW3kXA","chunk":2,"start":1441.67,"end":2162.06,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:26:54.389321Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"hkKvgFW3kXA","chunk":3,"start":2162.06,"end":2898.73,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:27:06.756751Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MmqoLgVjuRk","chunk":0,"start":0.0,"end":717.47,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:33:21.615619Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 574s of 717s"}
+{"video":"MmqoLgVjuRk","chunk":0,"start":0.0,"end":717.47,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:33:33.622026Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MmqoLgVjuRk","chunk":1,"start":717.47,"end":1452.14,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:33:49.336219Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MmqoLgVjuRk","chunk":2,"start":1452.14,"end":2174.1,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:34:03.664283Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MmqoLgVjuRk","chunk":3,"start":2174.1,"end":2897.76,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:34:25.645846Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"MmqoLgVjuRk","chunk":4,"start":2897.76,"end":3400.14,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:34:28.442376Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 15s of 502s"}
+{"video":"MmqoLgVjuRk","chunk":4,"start":2897.76,"end":3400.14,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:34:37.538419Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vt4BeddRKHo","chunk":0,"start":0.0,"end":723.96,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:40:47.882560Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vt4BeddRKHo","chunk":1,"start":723.96,"end":1445.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:41:11.414842Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vt4BeddRKHo","chunk":2,"start":1445.38,"end":2170.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:41:29.982558Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vt4BeddRKHo","chunk":3,"start":2170.59,"end":2890.11,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:41:45.064330Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vt4BeddRKHo","chunk":4,"start":2890.11,"end":3315.35,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:41:49.317352Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 315s of 425s"}
+{"video":"vt4BeddRKHo","chunk":4,"start":2890.11,"end":3315.35,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:41:54.473207Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YZaCXj0AqmI","chunk":0,"start":0.0,"end":728.4,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:49:22.905132Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YZaCXj0AqmI","chunk":1,"start":728.4,"end":1448.28,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:49:40.914160Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YZaCXj0AqmI","chunk":2,"start":1448.28,"end":2167.13,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:49:55.672005Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YZaCXj0AqmI","chunk":3,"start":2167.13,"end":2886.78,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:50:08.889279Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YZaCXj0AqmI","chunk":4,"start":2886.78,"end":3605.37,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:50:29.026673Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YZaCXj0AqmI","chunk":5,"start":3605.37,"end":4261.05,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:50:38.098720Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uzsIhIDwux8","chunk":0,"start":0.0,"end":721.05,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:56:30.867010Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uzsIhIDwux8","chunk":1,"start":721.05,"end":1441.78,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:56:41.811621Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uzsIhIDwux8","chunk":2,"start":1441.78,"end":2159.19,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:56:59.870094Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uzsIhIDwux8","chunk":3,"start":2159.19,"end":2880.32,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:57:05.489344Z","kind":"new","outcome":"retry","check":"words","problem":"only 271 words for 721s"}
+{"video":"uzsIhIDwux8","chunk":3,"start":2159.19,"end":2880.32,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:57:09.196903Z","kind":"new","outcome":"retry","check":"words","problem":"only 140 words for 721s"}
+{"video":"uzsIhIDwux8","chunk":3,"start":2159.19,"end":2880.32,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:57:21.178568Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"uzsIhIDwux8","chunk":4,"start":2880.32,"end":3158.05,"model":"gemini-3.5-flash-lite","at":"2026-10-06T19:57:31.291647Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"wfAG9JV-uKM","chunk":0,"start":0.0,"end":724.89,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:02:48.514953Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"wfAG9JV-uKM","chunk":1,"start":724.89,"end":1439.66,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:03:12.465227Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"wfAG9JV-uKM","chunk":2,"start":1439.66,"end":2159.5,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:03:32.573674Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 26% (rescaled)"}
+{"video":"wfAG9JV-uKM","chunk":2,"start":1439.66,"end":2159.5,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:03:43.889381Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 552s of 720s"}
+{"video":"wfAG9JV-uKM","chunk":2,"start":1439.66,"end":2159.5,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:04:03.995218Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"wfAG9JV-uKM","chunk":3,"start":2159.5,"end":3031.46,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:04:27.720943Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eKcPG_e5Z_8","chunk":0,"start":0.0,"end":729.03,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:09:22.756003Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eKcPG_e5Z_8","chunk":1,"start":729.03,"end":1442.19,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:09:34.546085Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eKcPG_e5Z_8","chunk":2,"start":1442.19,"end":2161.98,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:09:45.710776Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eKcPG_e5Z_8","chunk":3,"start":2161.98,"end":2727.51,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:09:53.404923Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 431s of 566s"}
+{"video":"eKcPG_e5Z_8","chunk":3,"start":2161.98,"end":2727.51,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:10:01.363838Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jtCJS9h300c","chunk":0,"start":0.0,"end":718.49,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:15:00.805038Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jtCJS9h300c","chunk":1,"start":718.49,"end":1440.2,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:15:21.100274Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jtCJS9h300c","chunk":2,"start":1440.2,"end":2160.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:15:28.758675Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 379s of 720s"}
+{"video":"jtCJS9h300c","chunk":2,"start":1440.2,"end":2160.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:15:46.919860Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jtCJS9h300c","chunk":3,"start":2160.59,"end":2829.72,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:15:55.554642Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 345s of 669s"}
+{"video":"jtCJS9h300c","chunk":3,"start":2160.59,"end":2829.72,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:16:05.662068Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"EtlA7rl2w-s","chunk":0,"start":0.0,"end":720.11,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:21:56.363095Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"EtlA7rl2w-s","chunk":1,"start":720.11,"end":1441.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:22:01.951496Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 137s of 721s"}
+{"video":"EtlA7rl2w-s","chunk":1,"start":720.11,"end":1441.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:22:12.942156Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 549s of 721s"}
+{"video":"EtlA7rl2w-s","chunk":1,"start":720.11,"end":1441.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:22:28.588798Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"EtlA7rl2w-s","chunk":2,"start":1441.38,"end":2160.99,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:22:37.991537Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"EtlA7rl2w-s","chunk":3,"start":2160.99,"end":2878.61,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:23:01.241894Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"EtlA7rl2w-s","chunk":4,"start":2878.61,"end":3216.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:23:10.776574Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"4G6diRn3Vqw","chunk":0,"start":0.0,"end":718.71,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:25:56.634521Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"4G6diRn3Vqw","chunk":1,"start":718.71,"end":1437.45,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:26:15.013242Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jzYt0ba7Ixo","chunk":0,"start":0.0,"end":716.88,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:28:34.406279Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"jzYt0ba7Ixo","chunk":1,"start":716.88,"end":1217.46,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:28:46.597033Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"8AHDyKAxb_c","chunk":0,"start":0.0,"end":719.63,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:33:19.874554Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 454s of 720s"}
+{"video":"8AHDyKAxb_c","chunk":0,"start":0.0,"end":719.63,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:33:31.736907Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"8AHDyKAxb_c","chunk":1,"start":719.63,"end":1440.66,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:33:56.692579Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"8AHDyKAxb_c","chunk":2,"start":1440.66,"end":2161.35,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:34:11.478535Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"8AHDyKAxb_c","chunk":3,"start":2161.35,"end":2530.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:34:14.900256Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 36s of 369s"}
+{"video":"8AHDyKAxb_c","chunk":3,"start":2161.35,"end":2530.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:34:22.390893Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"nJhuyo-GYg4","chunk":0,"start":0.0,"end":717.23,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:38:11.518874Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"nJhuyo-GYg4","chunk":1,"start":717.23,"end":1438.82,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:38:18.966353Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"nJhuyo-GYg4","chunk":2,"start":1438.82,"end":1890.94,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:38:32.064219Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eIxYhc3bPLI","chunk":0,"start":0.0,"end":721.97,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:42:22.869944Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eIxYhc3bPLI","chunk":1,"start":721.97,"end":1440.81,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:42:38.378938Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"eIxYhc3bPLI","chunk":2,"start":1440.81,"end":1944.9,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:42:42.896552Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 48s of 504s"}
+{"video":"eIxYhc3bPLI","chunk":2,"start":1440.81,"end":1944.9,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:42:45.429176Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 39s of 504s"}
+{"video":"eIxYhc3bPLI","chunk":2,"start":1440.81,"end":1944.9,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:42:49.587251Z","kind":"new","outcome":"accepted_with_problem","check":"coverage","problem":"covers only 91s of 504s"}
+{"video":"3d1dHIL67t4","chunk":0,"start":0.0,"end":726.54,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:48:40.391612Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"3d1dHIL67t4","chunk":1,"start":726.54,"end":1449.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:48:50.248347Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 549s of 723s"}
+{"video":"3d1dHIL67t4","chunk":1,"start":726.54,"end":1449.59,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:49:11.468227Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"3d1dHIL67t4","chunk":2,"start":1449.59,"end":2170.15,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:49:46.367033Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"3d1dHIL67t4","chunk":3,"start":2170.15,"end":3064.11,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:50:09.526125Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"k6_DjCycRJs","chunk":0,"start":0.0,"end":721.75,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:55:46.567457Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"k6_DjCycRJs","chunk":1,"start":721.75,"end":1443.1,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:56:12.654795Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"k6_DjCycRJs","chunk":2,"start":1443.1,"end":2162.32,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:56:29.576699Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 509s of 719s"}
+{"video":"k6_DjCycRJs","chunk":2,"start":1443.1,"end":2162.32,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:56:49.327013Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"k6_DjCycRJs","chunk":3,"start":2162.32,"end":2933.38,"model":"gemini-3.5-flash-lite","at":"2026-10-06T20:57:03.116987Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"lBpuOPYWyPU","chunk":0,"start":0.0,"end":720.08,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:01:29.625343Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"lBpuOPYWyPU","chunk":1,"start":720.08,"end":1438.55,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:01:47.938183Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"lBpuOPYWyPU","chunk":2,"start":1438.55,"end":2289.81,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:02:04.216687Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u5CuNyMdMPg","chunk":0,"start":0.0,"end":716.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:07:21.298777Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u5CuNyMdMPg","chunk":1,"start":716.7,"end":1441.43,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:07:38.593708Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u5CuNyMdMPg","chunk":2,"start":1441.43,"end":2158.63,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:07:51.640173Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 599s of 717s"}
+{"video":"u5CuNyMdMPg","chunk":2,"start":1441.43,"end":2158.63,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:08:02.171396Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"u5CuNyMdMPg","chunk":3,"start":2158.63,"end":2949.26,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:08:17.426813Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"qlbkhLK-h88","chunk":0,"start":0.0,"end":729.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:14:09.376610Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 316s of 730s"}
+{"video":"qlbkhLK-h88","chunk":0,"start":0.0,"end":729.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:14:11.746322Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 52s of 730s"}
+{"video":"qlbkhLK-h88","chunk":0,"start":0.0,"end":729.7,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:14:18.885808Z","kind":"new","outcome":"accepted_with_problem","check":"coverage","problem":"covers only 298s of 730s"}
+{"video":"qlbkhLK-h88","chunk":1,"start":729.7,"end":1449.86,"model":"gemini-3.5-flash-lite","at":"2026-10-06T21:14:26.517435Z","kind":"new","outcome":"retry","check":"coverage","problem":"covers only 528s of 720s"}
+{"video":"b5ZQOr4bObA","chunk":0,"start":0.0,"end":716.75,"model":"gpt-6.3-astra","at":"2026-12-18T17:07:12.435295Z","kind":"upgrade","outcome":"accepted","check":null,"problem":null}
+{"video":"b5ZQOr4bObA","chunk":1,"start":716.75,"end":1437.17,"model":"gpt-6.3-astra","at":"2026-12-18T17:10:20.136030Z","kind":"upgrade","outcome":"accepted","check":null,"problem":null}
+{"video":"b5ZQOr4bObA","chunk":2,"start":1437.17,"end":2157.15,"model":"gpt-6.3-astra","at":"2026-12-18T17:13:47.519231Z","kind":"upgrade","outcome":"accepted","check":null,"problem":null}
+{"video":"b5ZQOr4bObA","chunk":3,"start":2157.15,"end":2881.13,"model":"gpt-6.3-astra","at":"2026-12-18T17:17:06.200976Z","kind":"upgrade","outcome":"accepted","check":null,"problem":null}

@@ -1,0 +1,700 @@
+{
+ "id": "eIxYhc3bPLI",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T20:42:07.936727Z",
+ "duration": 1944.9,
+ "chunks": 3,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.9749999999999,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:42:07.936727Z",
+   "problem": null,
+   "segment_count": 33
+  },
+  {
+   "start": 721.9749999999999,
+   "end": 1440.81,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:42:07.936727Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 1440.81,
+   "end": 1944.9,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:42:07.936727Z",
+   "problem": "covers only 91s of 504s",
+   "segment_count": 2
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 31.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. And by Him we seek help, and peace and blessings be upon Muhammad and his pure and immaculate family. O God, send blessings upon Muhammad and the family of Muhammad and hasten their relief.",
+   "terms": []
+  },
+  {
+   "start": 31.0,
+   "end": 64.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The discussion was concerning the foundational factors that lead to a lack of trust in the transmitted religious heritage (al-mawroth al-riwa'i), regardless of whether that transmitted religious heritage is found within Sunni compendia or Shi'i compendia. There is no difference between the two groups, or between these various groups, and the sources of narrations from these quarters—meaning the quarter we wish to search for.",
+   "terms": []
+  },
+  {
+   "start": 64.0,
+   "end": 101.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as in the first factor, which is fabrication (dass), lying, forgery, and tampering, there was also no difference [here]. Just as there is fabrication, lying, forgery, and tampering in the transmitted religious heritage among the people of the Sunna, it is equally present in the transmitted religious heritage of the Shi'a, as the luminaries of both schools have stated. And we have read—yes, they may differ, supposing in the breadth of fabrication: this one [says] more, this one less, this one less, that one more. But the core of the issue is shared between the two schools in the narrated compendia.",
+   "terms": []
+  },
+  {
+   "start": 101.0,
+   "end": 119.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second factor that we alluded to in the previous discussion, we said after establishing issuance—meaning it has been established to us that this text is issued from the Imam, from the Prophet, or from the Imam according to the school of the Ahl al-Bayt.",
+   "terms": []
+  },
+  {
+   "start": 119.0,
+   "end": 147.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We transition to the second stage, or the second factor, which is: Is the narration conveyed to us the wording of the Prophet and the wording of the Imam, or is what is conveyed to us what the narrator understood from the Companion or the companions of the words of the Prophet and the Imam, and he titled it in his words through transmission by meaning?",
+   "terms": []
+  },
+  {
+   "start": 147.0,
+   "end": 164.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Transmission by meaning, dear beloved, is equivalent to the narrator's understanding. Let no one try to say that transmission by meaning is one thing and the narrator's understanding is another—no, no, absolutely not. There is no difference between them whatsoever.",
+   "terms": []
+  },
+  {
+   "start": 164.0,
+   "end": 181.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the one who wants to transmit by meaning must first understand, and after that, what? He is not a recorder such that he records the words, otherwise it would not be transmission by meaning, but rather transmission by wording.",
+   "terms": []
+  },
+  {
+   "start": 181.0,
+   "end": 206.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if he enters—if the words and all the contexts enter his understanding and he alters what? And alters those words, then it is transmission, ha, by meaning, on the basis of what? On the basis of his understanding of the narration issued from the Prophet and the Imams, peace be upon them and best of prayers and peace.",
+   "terms": []
+  },
+  {
+   "start": 206.0,
+   "end": 227.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, beloved, we must pause a little at some words, otherwise the details—I do not want to enter into them. And they are statements, just as we did where? In the issue of setting down narrations. We read the statements of the scholars of the people of the Sunna and the statements of whom? The scholars of the school of the Ahl al-Bayt.",
+   "terms": []
+  },
+  {
+   "start": 227.0,
+   "end": 254.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we convey, beloved, the statements of the investigators from the scholars of the Sunna regarding what they stated on this matter, and it is transmission, what? And it is transmission by meaning. And I try, beloved, as much as I can, to return to the primary sources, not the sources—the later sources, basically, in which treatises and books are written, and so forth, not the primary sources.",
+   "terms": []
+  },
+  {
+   "start": 254.0,
+   "end": 292.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first source, beloved, is what al-Hakim al-Nisaburi mentioned in al-Mustadrak, beloved. And you know that al-Hakim al-Nisaburi is an authority from the authorities of what? An authority from the authorities of hadith knowledge, transmission, and narration, and such, and his books in the rules of hadith, al-Mustadrak, and such, are actually one of the authorities. And the deceased, beloved, al-Hakim al-Nisaburi, beloved—those brothers who want to stand upon his history, important this, the deceased 405 of the Hijra, beloved.",
+   "terms": []
+  },
+  {
+   "start": 292.0,
+   "end": 316.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Mustadrak, part four, page 742, narration number 6,480, and he says that al-Tirmidhi extracted it in al-Ilal, and so on and so forth, and this is a sound isnad, as is clear.",
+   "terms": []
+  },
+  {
+   "start": 316.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says there in narration number 6,480, the narration, beloved, says: O Abu Asqaj, narrate to us a hadith you heard from the Messenger of God in which there is no illusion, nor addition, nor forgetfulness.",
+   "terms": []
+  },
+  {
+   "start": 336.0,
+   "end": 358.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It appears that the issue was very important, that he transmits the narrator in wording or transmits what? In what has in it addition and deficiency. Narrate to us [something] you heard from the Messenger of God in which there is no illusion, nor addition, nor forgetfulness. So he said, attend, that Abu Asqaj deduces upon this matter, attend well.",
+   "terms": []
+  },
+  {
+   "start": 358.0,
+   "end": 379.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Said Abu Asqaj in answer to this, which he said: Give us then a narration whose words are the words of the Messenger of God without addition or deficiency. So he said: Did anyone of you read anything of the Qur'an tonight? Yesterday you, or this night, have you read something from the Qur'an? We said: Yes.",
+   "terms": []
+  },
+  {
+   "start": 379.0,
+   "end": 396.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we are not its preservers. We read. So if I ask you, what did you read? You say, we are not preservers of what? The Qur'an. And between you and reading the Qur'an, how much, Mawlana? A night or hours?",
+   "terms": []
+  },
+  {
+   "start": 396.0,
+   "end": 427.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said: So this Qur'an, now he answers Abu Asqaj, so this Qur'an is written between your covers, you do not recite its preservation, and you claim that you increase and decrease. How do you increase and decrease? Considering what? Multiplicity of recitations, beloved, in it addition and deficiency? Yes, in it addition and deficiency. Letters, words, jars, and so forth.",
+   "terms": []
+  },
+  {
+   "start": 427.0,
+   "end": 455.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Increase and decrease. So how with traditions we heard them from the Messenger of God, peace be upon him and his family, may we not have heard them except once? So how do we preserve them? And there was no one among us, Mawlana, like the tradition of Mawlana, the word 'There is no god but Allah' 400 instruments, and the pen, Mawlana, they write what?",
+   "terms": []
+  },
+  {
+   "start": 455.0,
+   "end": 474.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They write the hadith, beloved. It suffices you if we bring you the hadith according to its meaning. Accept from us this much, do not ask from us, Mawlana, this—this is an obligation in what? Cannot be tolerated, beloved. Why are you demanding this? This is the speech of whom? The speech of the Hakim al-Nisaburi in this hadith.",
+   "terms": []
+  },
+  {
+   "start": 474.0,
+   "end": 505.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first narration. The second narration, beloved, Sharh al-Sunna by Imam al-Baghawi, beloved. Sharh al-Sunna by Imam al-Baghawi, verification of Shu'ayb al-Arna'ut, who told us before before a day or two that he died before a month or a month and a half, this man, from 90,000 investigative books, actually. Only the isnad of Ahmad, Mawlana, 55 volumes under his supervision. A huge institution he had, you know, in verifying books. Anyway.",
+   "terms": []
+  },
+  {
+   "start": 505.0,
+   "end": 516.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, beloved, in the first part, page 237, beloved, who died 516 of the Hijra, beloved.",
+   "terms": []
+  },
+  {
+   "start": 516.0,
+   "end": 556.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narrations there are multiple. He says: And the people of knowledge differed in transmitting hadith by meaning, so he permitted it in a group. Now, the words in the issue come to indication upon it. Said Wasil ibn al-Asqa': If we narrated to you the hadith according to its meaning, then suffice you, and to him went al-Hasan, al-Sha'bi, and al-Nakh'i. Said Ayyub: I used to hear the hadith—attend well—I used to hear the hadith from 10, the wording is different, and the meaning what? And the meaning is one.",
+   "terms": []
+  },
+  {
+   "start": 556.0,
+   "end": 557.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this, God willing, in the evidence we will point to it.",
+   "terms": []
+  },
+  {
+   "start": 557.0,
+   "end": 574.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Said Sufyan al-Thawri, attend well, keep this: these are the authorities of Imami—you know, Sufyan from the authorities of what? The followers.",
+   "terms": []
+  },
+  {
+   "start": 574.0,
+   "end": 589.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Said Sufyan al-Thawri: If I said, 'I narrated to you as I heard,' do not believe me.",
+   "terms": []
+  },
+  {
+   "start": 589.0,
+   "end": 613.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between Allah, after testimony better than this testimony: If I said, 'I narrated to you hadith by wording,' what? Do not believe me, because there is no hadith I have with me except what? By meaning. Then he says: He said, and said Waqi': If the meaning is wide, the people perish—meaning there will remain no hadith.",
+   "terms": []
+  },
+  {
+   "start": 613.0,
+   "end": 629.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And went a people to—and so forth, Mawlana, the words you can review: the first part, page 236, 237, and 238, verification of Sharh al-Sunna for al-Baghawi, verification of Shu'ayb al-Arna'ut, the Islamic Office.",
+   "terms": []
+  },
+  {
+   "start": 629.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third source, beloved, Al-Kifayah fi Ma'rifat Usul Ilm al-Riwayah, which is for al-Khatib al-Baghdadi, the owner of the history of Dar al-Salam, or known by the history of what? The history of Baghdad, beloved.",
+   "terms": []
+  },
+  {
+   "start": 646.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is from the authorities of the jarh, from the authorities of—knowledge, Mawlana, and hadith, Mawlana, and he is in his book, it is considered this from among the most important sources of hadith, according to the Sunna, the book: Al-Kifayah fi Usul Ilm al-Riwayah.",
+   "terms": []
+  },
+  {
+   "start": 663.0,
+   "end": 692.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Verification, beloved, Maher Yasin al-Fahl, Dar ibn al-Jawzi, the first part, beloved, the first part, and he transmits dozens of narrations from the authorities of the Followers and the Followers of the Followers, and after that.",
+   "terms": []
+  },
+  {
+   "start": 692.0,
+   "end": 714.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narration—this: I heard Sufyan says: If we wanted to narrate to you the hadith as we heard it, the first part, page 449, paragraph 644, and beyond. He says: I heard Sufyan saying: If we wanted to narrate to you the hadith as we heard",
+   "terms": []
+  },
+  {
+   "start": 714.0,
+   "end": 721.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "it, attend well: We never narrated to you a single hadith, nor a single hadith, Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 721.97,
+   "end": 727.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because according to your understanding, depth, and intellectual backgrounds, it is influenced. This is one narration, or rather, a statement.",
+   "terms": []
+  },
+  {
+   "start": 727.97,
+   "end": 761.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second statement, dear ones: So-and-so told us, saying: I heard al-Shori—or Sufyan al-Shori—Sufyan al-Shori, who said: I heard him say, our companion said to Sufyan al-Shori, and it is nothing but its meaning. He said: I heard Ibn Bukayr: Perhaps I heard Malik—pay close attention, Malik ibn Anas—perhaps I heard Malik speaking to us in the hadith, so its phrasing differs completely between the morning and the evening.",
+   "terms": []
+  },
+  {
+   "start": 761.97,
+   "end": 774.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Not six months later so he forgets! In the morning he tells us, saying: The Messenger of God said such-and-such, and the wording is so-and-so. And in the morning—in the evening he tells us what? With another wording.",
+   "terms": []
+  },
+  {
+   "start": 774.97,
+   "end": 785.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said: I heard it differently in meaning. So when he said: So-and-so said, so-and-so said, so-and-so said, and so on—the brothers can refer back, because if we want to read it all, Mawlana, it takes a lot of time. This is the third source, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 785.97,
+   "end": 814.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth source, dear ones, is what is found with Imam al-Razi, the author of the exegesis, dear ones. Imam al-Razi has a reality of a collection of books, dear ones, which are fundamental. One of them is his exegesis. One of the most important books is his book on the principles of jurisprudence, dear ones, which is considered one of the foundational sources for the principles of Sunni jurisprudence, [in parentheses] and Shi'i, Mawlana.",
+   "terms": [
+    "أصول الفقه",
+    "الرازي"
+   ]
+  },
+  {
+   "start": 814.97,
+   "end": 838.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if you want to understand the principles of Shi'i jurisprudence as well in a good way, if you read al-Mahsul, you understand that whatever amount of these principles' investigations are related to the scholars of the Shi'a, and whatever amount came to us, what? From the Sunnis.",
+   "terms": [
+    "المحصول"
+   ]
+  },
+  {
+   "start": 838.97,
+   "end": 863.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But after you scrutinize well, after you read well, this, dear ones, is in his famous book al-Mahsul fi 'Ilm Usul al-Fiqh. The good edition of it, dear ones, is the edition verified by Dr. Taha Jabir Fayyad al-Alwani, dear ones, and the International Institute of Islamic Thought, dear ones, and the book is in six volumes. The brothers can obtain it from the website, because I took this book from the website of the Aziz printing press. You know how?",
+   "terms": [
+    "المهدي"
+   ]
+  },
+  {
+   "start": 863.97,
+   "end": 899.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, dear ones, this book is considered—whoever has the time reviews all these sources and thanks God. Whoever doesn't have the time, Mawlana, reviews this book. This book is the summary of the book al-Mu'tamad by Abu al-Husayn al-Basri, who died in 436 AH, and Kitab al-Burhan for Imam al-Juwayni, who died in 478, and Kitab al-Mustasfa for al-Ghazali, who died in 505 AH.",
+   "terms": []
+  },
+  {
+   "start": 899.97,
+   "end": 924.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Along with the additions that you find with whom? You find them with al-Razi. So the book is actually a collection of foundational sources in the science of jurisprudence with Ahl al-Sunna. A collection where, dear ones? In this book, which is al-Mahsul fi 'Ilm Usul al-Fiqh. There, in the fourth volume, page 348.",
+   "terms": []
+  },
+  {
+   "start": 924.97,
+   "end": 933.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. I am reading the phrase in its entirety, as they say. Why? For its importance. Keep this in your minds.",
+   "terms": []
+  },
+  {
+   "start": 933.97,
+   "end": 954.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: We know with certainty—let me give you explicit questions. Why explicit? Because there is no evidence with us on the contrary of this, rather all evidence is on proving this claim. Therefore he says: We know what? With certainty.",
+   "terms": []
+  },
+  {
+   "start": 954.97,
+   "end": 965.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The issue is necessary and clear. What is it? That the Messenger of God (peace be upon him and his family), whenever he legislated in speech, the Companions did not used to write his speech.",
+   "terms": []
+  },
+  {
+   "start": 965.97,
+   "end": 978.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you have a single source that it is proven from the books of the Sunna or the Shi'a that whenever the Messenger of God spoke, someone would write what? Hadith? If you guide us to a source, we have the right, dear ones. There are no such sources.",
+   "terms": []
+  },
+  {
+   "start": 978.97,
+   "end": 990.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nay, even in the writing of the Qur'an, there was a group to write what? To write the revelation. Otherwise, all the Companions used to write the divine revelation? No, they do not write, Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 990.97,
+   "end": 1002.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And from here, the difference also came in the readings because of one of its reasons, what is it? Writing the revelation. Every one, Mawlana, used to hear in a certain way, or listen, or so on, so he writes the Qur'an in a certain way.",
+   "terms": []
+  },
+  {
+   "start": 1002.97,
+   "end": 1019.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said: So the Companions were not used to writing his speech from beginning to end verbatim, and rather they used to hear it—pay close attention—then they go out from him, Mawlana. A pulpit, just like now some some pulpits or some scientific lessons.",
+   "terms": []
+  },
+  {
+   "start": 1019.97,
+   "end": 1031.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A student comes and sits, Mawlana, with no paper, no pen, no anything. He listens and leaves, just like a pulpit, Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 1031.97,
+   "end": 1041.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said: Then they go out from him, and perhaps they narrated that speech after 30 years.",
+   "terms": []
+  },
+  {
+   "start": 1041.97,
+   "end": 1064.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the Companions! Nay, some of them narrated what? Some after what? After 50 years. And if their age reached 100 years, huh? They transmit the narration after what? After 100 years. Do we have it from the Companions or not? Yes, dear ones, we have it from the Companions. Their age reached the century, the early first century, early second century, Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 1064.97,
+   "end": 1074.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now this is the small scale, as they say, which is that the Companions used to write or not write? They do not write. Now, let's look at the second introduction.",
+   "terms": []
+  },
+  {
+   "start": 1074.97,
+   "end": 1095.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is known that the scholars who used to get used to receiving speech, practicing it, and training themselves on it—let's assume they are memorizers, in our expression, Mawlana—meaning they hear the speech once, what? They can repeat it, repeat it to you in its words.",
+   "terms": []
+  },
+  {
+   "start": 1095.97,
+   "end": 1114.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: Those who trained themselves, if they heard a speech a little, just once, and wanted to repeat it in that hour, with those words, without introduction or delay, they would fail to do so.",
+   "terms": []
+  },
+  {
+   "start": 1114.97,
+   "end": 1118.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is clear or not clear? Yes, clear, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 1118.97,
+   "end": 1126.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So how about long speech after a prolonged period without repetition or writing?",
+   "terms": []
+  },
+  {
+   "start": 1126.97,
+   "end": 1152.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And whoever is fair-minded, cut off that these news that they narrated—who? The Companions—and the companions from the companions, because you know that the narrations, some of them are transmitted directly from whom? From the Messenger of God from the Companions, and some of them are directly transmitted from whom? A companion does not narrate from the Messenger of God, but rather he intermediates what? Another companion.",
+   "terms": []
+  },
+  {
+   "start": 1152.97,
+   "end": 1166.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And how many similar examples: repeatedly, that Abu Hurayra used to say: I heard the Messenger of God, so they tell him: Father, this is the Messenger of God? Not like this he said: I didn't hear it from the Messenger of God. A certain companion narrated to me from the Messenger of God, like this.",
+   "terms": []
+  },
+  {
+   "start": 1166.97,
+   "end": 1174.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So companion from companion, and companion from companion from companion, also. Then come to the Tabi'un (followers), and Tabi'un what?",
+   "terms": [
+    "التابعين"
+   ]
+  },
+  {
+   "start": 1174.97,
+   "end": 1190.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Tabi'un to three, four intermediaries, five intermediaries. As for when we reach al-Bukhari, after intermediaries, how much does it become, Mawlana? Five, six, some of them eight, to the end, Mawlana.",
+   "terms": [
+    "البخاري"
+   ]
+  },
+  {
+   "start": 1190.97,
+   "end": 1219.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And beyond that. Good. He says: And whoever is fair, cuts off that these news that they narrated are not—pay close attention—totally negative, dear ones, not partial, it is not something from the words of the Messenger of God.",
+   "terms": []
+  },
+  {
+   "start": 1219.97,
+   "end": 1228.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you say: Well, praise be to God, Lord of the Worlds, it transmits the meaning.",
+   "terms": []
+  },
+  {
+   "start": 1228.97,
+   "end": 1239.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: Then whoever re-narrates speech after this period, cannot ever re-narrate its meaning completely.",
+   "terms": []
+  },
+  {
+   "start": 1239.97,
+   "end": 1256.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How can he get between me and God if he is holding all the words? What, is he a madman, God protect you, that he transmits what? By meaning? So he is something related to memory, so is he holding the words or not holding?",
+   "terms": []
+  },
+  {
+   "start": 1256.97,
+   "end": 1273.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? If he is holding, why does he narrate by meaning? Then he is not holding. So it may increase and may what? And he is a supreme trust between me and God, a trust, justice, eye, eye, up to 77 times, Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 1273.97,
+   "end": 1289.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this does not negate his slip, his mistake, his error, his delusion, etc. Is it possible or not possible? Well, the narrators are not infallible anymore. Are they infallible or not infallible? They are not infallible.",
+   "terms": []
+  },
+  {
+   "start": 1289.97,
+   "end": 1314.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, one of the problems of the Sunni school against the Shi'a is that they say: You say to us we cannot take from the Companions because the Companions are not infallible, and therefore the hadith of the Messenger of God reached us through an infallible and non-infallible? Non-infallible. Therefore, is it possible to rely on the Companions or not possible?",
+   "terms": []
+  },
+  {
+   "start": 1314.97,
+   "end": 1328.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whereas we, we took the hadith from whom? Meaning the school of the Ahl al-Bayt, from whom? From the infallible. Now, the problem is raised, dear ones. What? You hear the infallible?",
+   "terms": [
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 1328.97,
+   "end": 1334.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, you are also with five, six, seven intermediaries. You hear from whom? Now, this infallible, not the Messenger, but who is he? Imam al-Sadiq. Then the same problem.",
+   "terms": [
+    "الإمام الصادق"
+   ]
+  },
+  {
+   "start": 1334.97,
+   "end": 1338.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is this clear or not? This is a shared problem.",
+   "terms": []
+  },
+  {
+   "start": 1338.97,
+   "end": 1357.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a shared problem, and upon us and—yes, if we were in the era of al-Sadiq, and we hear from him, we say with certainty, if the Tabi'i and Tabi' al-Tabi'i, the argument is or is not an argument? No, not an argument. Why? Because he transmits to us either infallible or an emblem of the Islamic banners, Shia and Sunni.",
+   "terms": []
+  },
+  {
+   "start": 1357.97,
+   "end": 1372.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: It is not possible for him to re-narrate its meaning completely, because the human being is the disease of forgetfulness, rather he only re-narrates some of it.",
+   "terms": []
+  },
+  {
+   "start": 1372.97,
+   "end": 1395.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if this is so, what is the result that al-Razi wants to take after these detailed introductions? Your mind is what? And if this is so, cutting is necessary by dropping the argument from these words.",
+   "terms": []
+  },
+  {
+   "start": 1395.97,
+   "end": 1403.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the words are not a proof. These narrations are proof or not proof?",
+   "terms": []
+  },
+  {
+   "start": 1403.97,
+   "end": 1415.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Proof or not proof? Why? Because the evidence said: The saying of the Prophet is a proof, and this is the saying of the Prophet or not the saying of the Prophet?",
+   "terms": []
+  },
+  {
+   "start": 1415.97,
+   "end": 1422.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not his saying. It is not his saying.",
+   "terms": []
+  },
+  {
+   "start": 1422.97,
+   "end": 1440.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is this clear, dear ones? This is the first original. Now, someone might come and say: No, sir, we have evidence for the answer. I say: This is evidence for what? The original that the evidence of argument is comprehensive or not comprehensive? Not comprehensive.",
+   "terms": []
+  },
+  {
+   "start": 1440.81,
+   "end": 1486.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, but it says: The evidence proves its comprehensiveness, and the other evidence says: No, it is not comprehensive, so the two evidences contradict. What is the solution? The solution is to halt and not act upon either of them, or to take the precautionary view, or to seek a way out. But to say that we act upon both of them or that we consider both of them as proof—this is methodologically impossible.",
+   "terms": [
+    "الدليل",
+    "التعارض",
+    "الاحتياط",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 1486.81,
+   "end": 1531.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, the problem of the traditionalist school is precisely this: they treat all these narrations as definitive and decisive proofs, without applying any critical methodology to distinguish between what is authentic and what is not, or between what has a reliable chain of transmission and what does not. And this is a massive methodological flaw.",
+   "terms": [
+    "المدرسة الأخباريّة",
+    "الأخبار",
+    "القرائن",
+    "السند"
+   ]
+  }
+ ]
+}

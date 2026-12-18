@@ -1,0 +1,2012 @@
+{
+ "id": "b5ZQOr4bObA",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-18T17:04:23.936047Z",
+ "duration": 2881.13,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 716.7525,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:04:23.936047Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 716.7525,
+   "end": 1437.175,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:04:23.936047Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 1437.175,
+   "end": 2157.1549999999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:04:23.936047Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 2157.1549999999997,
+   "end": 2881.13,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:04:23.936047Z",
+   "problem": null,
+   "segment_count": 41
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 34.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 34.0,
+   "end": 50.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Compassionate, the All-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 50.0,
+   "end": 73.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The starting point of these discussions was the fact that there is a movement demanding women's rights, the original seed of which was sown in Western thought.",
+   "terms": [
+    "حقوق المرأة",
+    "الفكر الغربي"
+   ]
+  },
+  {
+   "start": 73.0,
+   "end": 100.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether we call it the feminist movement (al-haraka al-niswiyya), the movement of female-centeredness (al-tamarkuz hawla al-untha), or give it any other designation, the important point is that this movement began within the intellectual and cultural environment of the West.",
+   "terms": [
+    "الحركة النسوية",
+    "التمركز حول الأنثى",
+    "البيئة الفكرية والثقافية",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was the starting point of the discussions that led us to the conclusions we have reached. From here the following question arose. Can this movement be replicated in another cultural environment, or can it not?",
+   "terms": [
+    "استنساخ",
+    "بيئة ثقافية"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 145.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, our discussion at present concerns women's rights. But what is the scope of the inquiry? It is broader than that. It applies equally to the philosophies that have been put forward, the human sciences that have been put forward, and the epistemological methodologies that have been put forward. This is a vast field.",
+   "terms": [
+    "حقوق المرأة",
+    "الفلسفات",
+    "العلوم الإنسانية",
+    "المناهج المعرفية"
+   ]
+  },
+  {
+   "start": 145.0,
+   "end": 160.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Granted, we are discussing one particular case within this inquiry, one concrete instance of it, insofar as it relates to our jurisprudence concerning women (fiqh al-mar'a).",
+   "terms": [
+    "مصداق",
+    "فقه المرأة"
+   ]
+  },
+  {
+   "start": 160.0,
+   "end": 186.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here we said that there are two readings, or two positions, regarding what has taken place in the West. The first position holds that these theories, these movements, and these methodologies are by their very nature universal, human, and general in scope.",
+   "terms": [
+    "الغرب",
+    "النظريات",
+    "المناهج",
+    "كونية"
+   ]
+  },
+  {
+   "start": 186.0,
+   "end": 200.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are not tied to any one cultural environment to the exclusion of another. Hence, what can be done with them? They can be replicated.",
+   "terms": [
+    "البيئة الثقافية",
+    "استنساخها"
+   ]
+  },
+  {
+   "start": 200.0,
+   "end": 216.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why these theories have emerged that seek to import this merchandise, if I may use that expression, to import this culture, these rights.",
+   "terms": [
+    "النظريات",
+    "الثقافة",
+    "الحقوق"
+   ]
+  },
+  {
+   "start": 216.0,
+   "end": 237.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As you know, when people speak of human rights today, they do not say, 'Western human rights.' They do not put it that way. They speak of human rights without qualification. No distinction is made between environment A, environment B, and environment C.",
+   "terms": [
+    "حقوق الإنسان",
+    "مطلقا"
+   ]
+  },
+  {
+   "start": 237.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why they insist, they insist on this point, that humanity must benefit from this experience in everything we have arrived at. Indeed, this experience is the very center and foundation, and everyone else must follow their lead. That is one position.",
+   "terms": [
+    "البشرية",
+    "التجربة",
+    "المحور",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 275.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other position says no. Every cultural environment has a distinctive character of its own. We must take that intellectual, cultural, and other distinctiveness into consideration.",
+   "terms": [
+    "البيئة الثقافية",
+    "الخصوصية الفكرية والثقافية"
+   ]
+  },
+  {
+   "start": 275.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our view, and the supporting evidence establishes this, as do the arguments, whether they come from within the West, from Western thought itself, or from outside it, when we speak of Western modernity (al-hadatha al-gharbiyya) or European modernity (al-hadatha al-urubbiyya), this qualification...",
+   "terms": [
+    "الفكر الغربي",
+    "الحداثة الغربية",
+    "الحداثة الأوروبية",
+    "قيد"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 312.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The qualification 'Western' or 'European' is not an explanatory qualification (qayd tawdihi). What kind of qualification is it? A restrictive one (qayd ihtirazi).",
+   "terms": [
+    "قيد توضيحي",
+    "قيد احترازي"
+   ]
+  },
+  {
+   "start": 312.0,
+   "end": 334.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone who does not accept this distinctiveness says that this qualification is what? Explanatory, since the place of origin of this modernity and this thought is the West, Europe. Otherwise, it does not mean that it is confined to the intellectual, cultural, religious, and social environment of Europe, of Europe.",
+   "terms": [
+    "الخصوصية",
+    "قيد توضيحي",
+    "الحداثة",
+    "أوروبا"
+   ]
+  },
+  {
+   "start": 334.0,
+   "end": 349.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is an important issue, my dear friends, not only here but in everything we wish to adopt from the other. In everything we wish to adopt from the other, this must be taken into consideration.",
+   "terms": [
+    "الآخر"
+   ]
+  },
+  {
+   "start": 349.0,
+   "end": 365.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, what I am saying is a weapon of what kind? A double-edged sword. That is, it may be turned against us. When we invite the West to Islam, what can the West in turn say to us?",
+   "terms": [
+    "الغرب",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 365.0,
+   "end": 384.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It can say, 'What you have is tied to your Eastern environment, tied to your culture. It is not necessarily applicable to what? To our environment, to our culture, and to our societies. It is not applicable to them.'",
+   "terms": [
+    "بيئتكم الشرقية",
+    "ثقافتكم",
+    "مجتمعاتنا"
+   ]
+  },
+  {
+   "start": 384.0,
+   "end": 398.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Granted, if we wish to import Islam from you, we must give it what distinctive character? The distinctive character of our societies, a Western distinctive character.",
+   "terms": [
+    "الإسلام",
+    "خصوصية مجتمعاتنا",
+    "خصوصية غربية"
+   ]
+  },
+  {
+   "start": 398.0,
+   "end": 415.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, just as there is an Eastern Islam, there is what kind of Islam? A Western Islam. Just as there is an Eastern reading of this divine religious text (nass), what kind of reading is there? A Western reading of this text.",
+   "terms": [
+    "إسلام شرقي",
+    "إسلام غربي",
+    "النص الديني الإلهي",
+    "قراءة غربية"
+   ]
+  },
+  {
+   "start": 415.0,
+   "end": 432.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We cannot impose our reading on them if we accept this historicity (al-tarikhiyya), whether it be epistemological historicity or philosophical historicity, as we explained in detail in our previous discussions.",
+   "terms": [
+    "التاريخية",
+    "تاريخية معرفية",
+    "تاريخية فلسفية"
+   ]
+  },
+  {
+   "start": 432.0,
+   "end": 436.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then we can no longer impose it. 'And We have not sent you...' When you invoke as proof the verse,",
+   "terms": []
+  },
+  {
+   "start": 436.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“We have sent you only as a mercy to all the worlds.” [al-Anbiya 21:107]",
+   "terms": [
+    "رحمة للعالمين"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "It must be, “We have sent you to all humankind.” [Saba 34:28]",
+   "terms": [
+    "للناس كافة"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 460.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for this expression, 'to all humankind,' there is a shared element, namely, the foundation of Islam. But what does each environment have? Its own particular reading of this religious text, of the Qur'an.",
+   "terms": [
+    "للناس كافة",
+    "أصل الإسلام",
+    "النص الديني",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 460.0,
+   "end": 483.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why an exegete (mufassir) may come from the West, my dear sir, and such people do exist, my dear friends. You read some Western studies by people who have embraced Islam or who have not embraced it. Such a person may offer a reading of the Qur'anic text and an exegesis (tafsir) of the entire Qur'anic text that differs from the exegesis you offer.",
+   "terms": [
+    "مفسر",
+    "الدراسات الغربية",
+    "النص القرآني",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 483.0,
+   "end": 496.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That remains a human understanding, the understanding of a human being. And what is it that we possess as well? Another understanding, another human understanding, my dear friends.",
+   "terms": [
+    "فهم إنساني بشري"
+   ]
+  },
+  {
+   "start": 496.0,
+   "end": 519.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is the evidence for this historicity, for this relativity (al-nisbiyya)? If you recall, we referred to this previously. We said that the most important evidence for it, my dear friends, is that we now find theories and ideas of postmodernity (ma ba'd al-hadatha).",
+   "terms": [
+    "التاريخية",
+    "النسبية",
+    "ما بعد الحداثة"
+   ]
+  },
+  {
+   "start": 519.0,
+   "end": 543.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If modernity were absolute and nonrelative, then why, a hundred years or fifty years later, would it be subjected to criticism? What does this mean modernity was? Absolute or relative? Historical or ahistorical? It was historical, as evidenced by the theories of postmodernity.",
+   "terms": [
+    "الحداثة",
+    "مطلقة",
+    "نسبية",
+    "نظريات ما بعد الحداثة"
+   ]
+  },
+  {
+   "start": 543.0,
+   "end": 557.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This comes from within their own ranks. 'Out of your own mouth I condemn you.' You yourselves say that the theories of postmodernity constitute a critique of modernity. What are the theories of postmodernity?",
+   "terms": [
+    "نظريات ما بعد الحداثة",
+    "نقد الحداثة"
+   ]
+  },
+  {
+   "start": 557.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, some say they are a critique of modernity. Others say they are another reading of what? Of modernity. It makes little difference, very little difference. Ultimately, whether it is a critique of modernity, a critique of the foundations of modernity, or another reading of modernity, what does this ultimately tell us? Is modernity absolute or relative?",
+   "terms": [
+    "نقد الحداثة",
+    "أسس الحداثة",
+    "قراءة أخرى للحداثة"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 590.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Relative. Historical or ahistorical? Historical. So, my dear friends, this is an issue to which very close attention must be paid.",
+   "terms": [
+    "نسبية",
+    "تاريخية"
+   ]
+  },
+  {
+   "start": 590.0,
+   "end": 609.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Min al-Nahda ila al-Hadatha. These are the four books we referred to in our previous discussion, my dear friends, by Dr. 'Abd al-Ilah Balqaziz. In Min al-Nahda ila al-Hadatha, on page eleven of the introduction, my dear friends, pay close attention to what I am saying.",
+   "terms": [
+    "من النهضة إلى الحداثة",
+    "عبد الإله بلقزيز"
+   ]
+  },
+  {
+   "start": 609.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This much is established, my dear friends. There is no question about it. 'It is established that every modernity' — in whatever society it may be, a Muslim society, a Hindu society, a Zoroastrian society, whatever society it may be, whatever it may be, it makes no difference —",
+   "terms": [
+    "الحداثة",
+    "مجتمع إسلامي",
+    "مجتمع هندوسي",
+    "مجتمع زرادشتي"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'that every modernity necessarily draws upon European modernity.' Why? Why? Because where does modernity originate? It is like the fact that every form of Islam that now comes to any other place with a different reading — where does Islam originate?",
+   "terms": [
+    "الحداثة الأوروبية",
+    "مصدر الحداثة",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 650.0,
+   "end": 665.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Its origin is the Arabian Peninsula. Whichever way we look at it, where does Islam originate? Where was its first seed, my dear friends? Where was its first seed? In the Arabian Peninsula.",
+   "terms": [
+    "أصل الإسلام",
+    "الجزيرة العربية"
+   ]
+  },
+  {
+   "start": 665.0,
+   "end": 685.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You cannot separate Islam from the first seeds and the original setting in which it arose. It is impossible, impossible. That is to say, the culture of the Arabian Peninsula is part of the very identity of Islam. It cannot be otherwise.",
+   "terms": [
+    "الإسلام",
+    "هوية الإسلام",
+    "ثقافة الجزيرة العربية"
+   ]
+  },
+  {
+   "start": 685.0,
+   "end": 700.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Modernity, my dear friends, whether it began in the sixteenth century or later, where was its original seed? In Europe, in the West, as its source and origin. But pay close attention. This is important.",
+   "terms": [
+    "الحداثة",
+    "القرن السادس عشر",
+    "أوروبا",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 700.0,
+   "end": 716.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'But any one of them,' meaning any modernity, 'takes on the particular color of the society from which the ideas of modernity spring.' Now, why is that? I will address that later.",
+   "terms": [
+    "الحداثة",
+    "المجتمع",
+    "أفكار الحداثة"
+   ]
+  },
+  {
+   "start": 716.75,
+   "end": 745.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it adapts itself to the circumstances of its history and the inherited traditions of that society. Anyone who wants modernity (hadatha) anywhere in the world, in any culture, to be modeled on European modernity or to be a copy of it,” meaning that he wants to replicate it, “disregards history.”",
+   "terms": [
+    "الحداثة",
+    "الحداثة الأوروبية",
+    "مواريث",
+    "التاريخ"
+   ]
+  },
+  {
+   "start": 745.75,
+   "end": 766.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Such a person really does not know the laws of what? Of history, and the regular patterns of history (sunan al-tarikh). “He disregards history and imagines existing ideas floating in space.” In other words, does history have any influence or does it have none? These are the absolutes.",
+   "terms": [
+    "قوانين التاريخ",
+    "سنن التاريخ",
+    "المطلقات"
+   ]
+  },
+  {
+   "start": 766.75,
+   "end": 785.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so they transcend place, time and actual circumstances. “In my view, this betrays a considerable degree of superficiality in understanding intellectual and cultural phenomena, coupled with an idealist tendency.” That is one point. As for the second, pay close attention.",
+   "terms": [
+    "ظواهر الفكر والثقافة",
+    "نزعة مثالية"
+   ]
+  },
+  {
+   "start": 785.75,
+   "end": 806.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds focused on what I am saying. A question. Concentrate on this question. Why? Why does modernity, any modernity in any society, take on the particular characteristics of what? The particular characteristics of its environment. The answer is that modernity, my dear friends, pay close attention,",
+   "terms": [
+    "الحداثة",
+    "خصوصيات البيئة"
+   ]
+  },
+  {
+   "start": 806.75,
+   "end": 822.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because modernity is not a finished process that you take from one group or another. It is a historical process of becoming (sayrura tarikhiyya) within society. It is a movement within what? Within society.",
+   "terms": [
+    "الحداثة",
+    "صيرورة تاريخية",
+    "المجتمع"
+   ]
+  },
+  {
+   "start": 822.75,
+   "end": 846.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When modernity comes to a cultural environment, what does that cultural environment, in its movement and its own process of cultural becoming, create? It creates a modernity in harmony with what? With its own environment. It cannot be otherwise, my dear friends.",
+   "terms": [
+    "بيئة ثقافية",
+    "صيرورتها الثقافية",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 846.75,
+   "end": 867.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take even the society of the early days of Islam. I am applying this to that case because it is clear. I ask you, in all honesty before God, what was the origin of these deviations and these upheavals that occurred after the passing of the most noble Messenger?",
+   "terms": [
+    "صدر الإسلام",
+    "الانحرافات",
+    "الانقلابات",
+    "الرسول الأعظم"
+   ]
+  },
+  {
+   "start": 867.75,
+   "end": 885.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was their origin? Their origin was that Islam came with fundamental principles, rules, a culture, a creed, an ethic and a way of conducting oneself. But was it able to change those things in ten or twenty years, or was it unable to do so?",
+   "terms": [
+    "أصول",
+    "قواعد",
+    "عقيدة",
+    "أخلاق"
+   ]
+  },
+  {
+   "start": 885.75,
+   "end": 902.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It was impossible for it to do so, because these intellectual, cultural and doctrinal phenomena require a process of becoming over what? Time. All the time that the Messenger of God (peace be upon him and his family) had, my dear friend, was ten years in Medina, no more than that.",
+   "terms": [
+    "الظواهر الفكرية",
+    "العقدية",
+    "صيرورة",
+    "المدينة"
+   ]
+  },
+  {
+   "start": 902.75,
+   "end": 911.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, as soon as the most noble Messenger passed away, the people went back to what? What? The very words of the Qur'an are,",
+   "terms": [
+    "الرسول الأعظم",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 911.75,
+   "end": 917.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“You turned back on your heels.” “If he were to die or be killed …” [Al 'Imran 3:144]",
+   "terms": [
+    "انقلبتم على أعقابكم",
+    "أفإن مات أو قتل"
+   ]
+  },
+  {
+   "start": 917.75,
+   "end": 935.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, turning back on their heels does not necessarily mean that they became unbelievers and hypocrites. That is the ideological reading found among the Shi'a and among … No, no, no, that is not it. What do I understand from this blessed verse? That these are the resurgences of your own cultural and doctrinal environment.",
+   "terms": [
+    "الانقلاب على الأعقاب",
+    "كفاراً",
+    "منافقين",
+    "القراءة الأيديولوجية"
+   ]
+  },
+  {
+   "start": 935.75,
+   "end": 942.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was the Prophet able to eliminate them in a single decade, or was he unable to do so? He was unable to. That is why he said to the Commander of the Faithful,",
+   "terms": [
+    "النبي",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 942.75,
+   "end": 946.75,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The revelation (tanzil) is my responsibility, and yours is”—what?—“the esoteric interpretation (ta'wil).”",
+   "terms": [
+    "التنزيل",
+    "التأويل"
+   ]
+  },
+  {
+   "start": 946.75,
+   "end": 961.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I explained this in detail, my dear friend, in the book al-Tadabir al-Nabawiyya. What was the responsibility placed on whose shoulders? On the shoulders of the Commander of the Faithful. What had to happen to this undertaking? It had to continue.",
+   "terms": [
+    "التدابير النبوية",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 961.75,
+   "end": 985.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, pay close attention, these are now questions of doctrine and theology (kalam). Indeed, the Qur'an knew, and knew very well, that intellectual, doctrinal and cultural matters could not be set right in one decade, or two, or three, or even in a century or two.",
+   "terms": [
+    "عقائدية",
+    "كلامية",
+    "القرآن",
+    "المسائل الفكرية"
+   ]
+  },
+  {
+   "start": 985.75,
+   "end": 1003.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why twelve successors (khalifas) were prepared for this task. They had to transform the actual state of Islamic society. But were they given the opportunity or were they not? They were not. And whenever the opportunity did arise, within what limits did it arise? Within very narrow limits indeed, my dear friend. Otherwise, why twelve Imams?",
+   "terms": [
+    "اثنا عشر خليفة",
+    "الواقع الإسلامي",
+    "اثنا عشر إمام"
+   ]
+  },
+  {
+   "start": 1003.75,
+   "end": 1023.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have absolutely no wish to give this a reading in terms of the unseen or metaphysics. Because, my dear friend, the Messenger (peace be upon him and his family) had a project. This project was not a political project. What kind of project was it? A cultural, doctrinal, educational and ethical project, a project concerned with values.",
+   "terms": [
+    "قراءة غيبية",
+    "ميتافيزيقية",
+    "مشروع سياسي",
+    "عقائدي"
+   ]
+  },
+  {
+   "start": 1023.75,
+   "end": 1041.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And how quickly can you change all this? You cannot do it in a decade or two, or a century or two. That is why he devoted the equivalent of 250 years of unremitting activity to it. I do not know whether I have managed to convey this idea.",
+   "terms": [
+    "الحركة الدؤوبة"
+   ]
+  },
+  {
+   "start": 1041.75,
+   "end": 1063.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So naturally, whenever any modernity comes to a society with the aim of changing it, it will mingle with the cultural environment. Once it mingles with it, it will both influence it and be influenced by it. This is a principle of human thought, my dear friend, from which no one can escape.",
+   "terms": [
+    "الحداثة",
+    "البيئة الثقافية",
+    "معادلة فكرية"
+   ]
+  },
+  {
+   "start": 1063.75,
+   "end": 1081.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find the following. Pay close attention to me. Come along with me, my dear friends. Turn with me to Naqd al-Thaqafa al-Gharbiyya, to page eleven of Naqd al-Thaqafa al-Gharbiyya, also by Balqaziz. These are the four books I referred to.",
+   "terms": [
+    "نقد الثقافة الغربية",
+    "بلقزيز"
+   ]
+  },
+  {
+   "start": 1081.75,
+   "end": 1097.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dr. 'Abd al-Ilah, Naqd al-Thaqafa al-Gharbiyya. Pay close attention. I will simply read a few passages, and the brothers can consult the work themselves. He says, “What unites both groups is their participation in a single cultural project, namely modernity.” What does everyone want? They want modernity. But,",
+   "terms": [
+    "عبد الإله",
+    "نقد الثقافة الغربية",
+    "مشروع ثقافي",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 1097.75,
+   "end": 1116.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Modernity is not a ready-made model for replication.” Even when you import a car, my dear friend, do not imagine that when you import a car from over there and bring it here … The culture of the car must come with it.",
+   "terms": [
+    "الحداثة",
+    "الاستنساخ",
+    "ثقافة السيارة"
+   ]
+  },
+  {
+   "start": 1116.75,
+   "end": 1133.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, whatever you want to bring in from the other, how must you bring it in? With its culture. I mentioned this in the previous discussion. I said that when architecture came from the West, that architecture in the West",
+   "terms": [
+    "الآخر",
+    "ثقافته",
+    "الهندسة المعمارية",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 1133.75,
+   "end": 1151.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "was not based on considerations of veiling (hijab), keeping males and females from mingling, and distinguishing between relatives whom one is forbidden to marry (maharim) and others. That is why you find now, in all honesty before God, that it is all over. Even in our religious societies, what culture has begun to enter, my dear friend? Western culture.",
+   "terms": [
+    "الحجاب",
+    "محارم",
+    "غير محارم",
+    "الثقافة الغربية"
+   ]
+  },
+  {
+   "start": 1151.75,
+   "end": 1167.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether we like it or not. Why? Because that architecture rests on certain intellectual, cultural and religious foundations, and you do not share those foundations. You have a different culture. This is an important point, my dear friends. Pay close attention to me. Pay attention.",
+   "terms": [
+    "أسس فكرية",
+    "ثقافية",
+    "دينية"
+   ]
+  },
+  {
+   "start": 1167.75,
+   "end": 1181.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Modernity is a historical project that cultures and societies construct, drawing on the experiences of all cultures and societies.”",
+   "terms": [
+    "الحداثة",
+    "مشروع تاريخي",
+    "الثقافات",
+    "المجتمعات"
+   ]
+  },
+  {
+   "start": 1181.75,
+   "end": 1205.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For any modernity, any progress, any renaissance (nahda), what must you take into consideration? What? Social identity, cultural identity. The cultural identity of the nation (umma) in which you wish to bring about modernity.",
+   "terms": [
+    "نهضة",
+    "الهوية الاجتماعية",
+    "الهوية الثقافية",
+    "الأمة"
+   ]
+  },
+  {
+   "start": 1205.75,
+   "end": 1222.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, pay close attention to just one sentence I want to say. God willing, I will explain it on another occasion. When I say “nation,” do not think of a “people” (sha'b). A nation is one thing and a people is something else.",
+   "terms": [
+    "أمة",
+    "شعب"
+   ]
+  },
+  {
+   "start": 1222.75,
+   "end": 1240.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A nation means the sum total of its heritage (turath) and its culture over a thousand or two thousand years, the sum total of its identity. What, then, is a people? What? It is this group belonging to the age in which you live.",
+   "terms": [
+    "الأمة",
+    "تراثها",
+    "هويتها",
+    "الشعب"
+   ]
+  },
+  {
+   "start": 1240.75,
+   "end": 1256.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when you speak of sovereignty (siyada), are peoples the source of the powers of government, or are nations the source of those powers? Which of the two? This is an instance of the widespread confusion in political philosophy.",
+   "terms": [
+    "السيادة",
+    "الشعوب مصدر السلطات",
+    "الأمم مصدر السلطات",
+    "الفلسفة السياسية"
+   ]
+  },
+  {
+   "start": 1256.75,
+   "end": 1275.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They imagine that when we say the nation is the source of authority, what do they understand by the nation? They mean this group of us living here with our present culture and circumstances. No, no, no, that is not what is meant. The nation means the sum total of whose identity? The nation's. You cannot step outside the identity of the nation.",
+   "terms": [
+    "الأمة مصدر السلطة",
+    "هوية الأمة"
+   ]
+  },
+  {
+   "start": 1275.75,
+   "end": 1292.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take elections, then. If a people votes and wants a law that runs counter to the identity of the nation, should it be granted that law or should it not? What do you say? Well?",
+   "terms": [
+    "الانتخاب",
+    "شعب",
+    "قانون",
+    "هوية الأمة"
+   ]
+  },
+  {
+   "start": 1292.75,
+   "end": 1305.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we say that sovereignty belongs to the nation, we tell this people, “You are mistaken.” It is denied what it wants, and it is fought against. But suppose we say sovereignty belongs to whom? To the peoples.",
+   "terms": [
+    "السيادة للأمة",
+    "الشعوب"
+   ]
+  },
+  {
+   "start": 1305.75,
+   "end": 1323.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now it wants same-sex marriage. What do you do for it, my dear friend? Well? You legalize same-sex marriage for it, and it comes to have representatives, schools and what else? Universities, my dear friend. Do not imagine otherwise. Why? Because what does it want? It wants same-sex marriage. You have to do it.",
+   "terms": [
+    "زواج مثلي",
+    "الزواج المثلي"
+   ]
+  },
+  {
+   "start": 1323.75,
+   "end": 1336.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is this compatible with the culture of the nation or is it not? If you uphold the sovereignty of the nation, you must stand against this phenomenon. But if you uphold the sovereignty of peoples, what must you do?",
+   "terms": [
+    "ثقافة الأمة",
+    "سيادة الأمة",
+    "سيادة الشعوب"
+   ]
+  },
+  {
+   "start": 1336.75,
+   "end": 1354.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And poor Jean-Jacques Rousseau upheld the sovereignty of the nation, not the sovereignty of peoples. Yet by a fallacious argument they say it was the sovereignty of peoples. Rousseau did not uphold the sovereignty of what? Of peoples. What sovereignty did he uphold? That of nations. And what does the nation mean? It means identity.",
+   "terms": [
+    "جان جاك روسو",
+    "سيادة الأمة",
+    "سيادة الشعوب",
+    "الهوية"
+   ]
+  },
+  {
+   "start": 1354.75,
+   "end": 1372.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what the Holy Qur'an expressed. It used the word “nation.” What word did it refrain from using? A nation means an entity with a distinctive identity, a purpose, morals and values. That is a nation. That is a nation. I do not know whether I have managed to convey the point.",
+   "terms": [
+    "القرآن الكريم",
+    "أمة",
+    "هوية مشخصة",
+    "أخلاق"
+   ]
+  },
+  {
+   "start": 1372.75,
+   "end": 1389.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why his wording here is good. He says, “Drawing on … That is why we have spoken on several occasions of modernity as”—what? A single modernity? No, a plurality of modernities. Modernities, even in the West!",
+   "terms": [
+    "الحداثة",
+    "حداثات",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 1389.75,
+   "end": 1406.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even in the West, what is it that we do not have? A single modernity. Do you imagine that Japan's modernity is like that of America and France? No. It has a modernity, but a modernity within what framework?",
+   "terms": [
+    "حداثة واحدة",
+    "اليابان",
+    "أمريكا",
+    "فرنسا"
+   ]
+  },
+  {
+   "start": 1406.75,
+   "end": 1426.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Within the framework of its own thought and its intellectual and cultural environment. And to this day, what has it preserved? Its identity, its very existence as a nation. It preserves that. But does this conflict with modernity? No. It reads modernity in a way that accords with its culture, its environment and its thought.",
+   "terms": [
+    "بيئتها الفكرية والثقافية",
+    "هويتها",
+    "أمة",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 1426.75,
+   "end": 1437.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether I have managed to get the point across to you, my dear friends. Look, take a look, my dear friends.",
+   "terms": []
+  },
+  {
+   "start": 1437.17,
+   "end": 1441.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Papers rustling]",
+   "terms": []
+  },
+  {
+   "start": 1441.17,
+   "end": 1462.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is in the book Min al-Nahda ila al-Hadatha. Pay close attention. He says, come with me to the very West that claims to possess modernity (hadatha). I will not dwell on this at length. He says, let us apply this and see whether the West has a single modernity or what? A single reading of modernity or multiple readings of modernity?",
+   "terms": [
+    "من النهضة إلى الحداثة",
+    "الغرب",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 1462.17,
+   "end": 1491.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am addressing these remarks to those who want to replicate Western modernity in our societies. What societies? Our religious societies. Ultimately, I am not opposed to it. I am among the advocates of modernity. I certainly advocate modernity, but I advocate modernity within the framework of our culture, our identity, our customs and our values, within the framework of our values as a community (umma).",
+   "terms": [
+    "الحداثة الغربية",
+    "مجتمعاتنا الدينية",
+    "هويتنا",
+    "أمة"
+   ]
+  },
+  {
+   "start": 1491.17,
+   "end": 1515.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. He says, let us apply this to modernity. Which modernity? Western modernity. Descartes's rationalism ('aqlaniyya) differs from Hegel's rationalism. I do not know whether that is clear. In other words, when Descartes speaks of rationalism and Hegel likewise speaks of rationalism, let us see what they mean by this rationalism.",
+   "terms": [
+    "العقلانية",
+    "ديكارت",
+    "هيغل",
+    "الحداثة الغربية"
+   ]
+  },
+  {
+   "start": 1515.17,
+   "end": 1540.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Bacon's empiricism (tajribiyya) differs from David Hume's empiricism. The liberalism (liberaliyya) of Hobbes and Locke differs from the liberalism of Rousseau and Montesquieu, which in turn differs from Tocqueville's liberalism. The critical philosophy (naqdiyya) of Descartes and Spinoza differs from the critical philosophy of Immanuel Kant.",
+   "terms": [
+    "تجريبية",
+    "ليبرالية",
+    "نقدية",
+    "إيمانويل كانت"
+   ]
+  },
+  {
+   "start": 1540.17,
+   "end": 1560.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Comte's sociology differs from Max Weber's sociology. The historicism (tarikhaniyya) of Theodor Nöldeke and Julius Wellhausen—these are eminent Orientalists—differs from the historicism of Georg Lukács, and so on, my dear friends. We must take these things into account. You say we must bring in Western modernity. Which of these modernities?",
+   "terms": [
+    "ماكس فيبر",
+    "تاريخانية",
+    "تيودور نولدكه",
+    "يوليوس فلهاوزن"
+   ]
+  },
+  {
+   "start": 1560.17,
+   "end": 1583.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which reading of modernity do you want to bring into our societies? First establish that there is a single modernity in the West so that we can do what? So that we can replicate it. What do we actually find? Multiple modernities, multiple readings. But what do they have in common? Let me give you an example, my dear friends.",
+   "terms": [
+    "الحداثة",
+    "حداثات متعددة",
+    "قراءات متعددة"
+   ]
+  },
+  {
+   "start": 1583.17,
+   "end": 1602.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do all Islamic thinkers, from the far right to the far left, profess divine unity (tawhid) or do they profess associating partners with God (shirk), my friend? Divine unity. Everyone says, “There is no god but Allah.” And say, “Know that there is no god but Allah.” There is no god but Allah.",
+   "terms": [
+    "الإسلاميين",
+    "التوحيد",
+    "الشرك",
+    "لا إله إلا الله"
+   ]
+  },
+  {
+   "start": 1602.17,
+   "end": 1627.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in all honesty before God, explain to me what divine unity means. What is divine unity? How many theories of divine unity are there? A single theory? They range from the far right to the far left. They range from an absolute distinction (tabayun tamm) between the Creator and the created to what?",
+   "terms": [
+    "التوحيد",
+    "التباين التام",
+    "الخالق",
+    "المخلوق"
+   ]
+  },
+  {
+   "start": 1627.17,
+   "end": 1628.17,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The unity of existence.",
+   "terms": [
+    "وحدة الوجود"
+   ]
+  },
+  {
+   "start": 1628.17,
+   "end": 1634.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the unity of existence (wahdat al-wujud). And everyone says, “What am I? A believer in divine unity.”",
+   "terms": [
+    "وحدة الوجود",
+    "موحد"
+   ]
+  },
+  {
+   "start": 1634.17,
+   "end": 1635.17,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Only the expression is shared.",
+   "terms": [
+    "اللفظ"
+   ]
+  },
+  {
+   "start": 1635.17,
+   "end": 1651.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Only that. Hence, as Sayyid al-Tabataba'i puts it in the introduction to al-Mizan, he says, “There is nothing common to them except the wording ‘There is no god but Allah.’” The wording! Even the concept differs. The wording “There is no god but Allah” is the same.",
+   "terms": [
+    "السيد الطباطبائي",
+    "الميزان",
+    "اللفظ",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 1651.17,
+   "end": 1671.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is modernity like, my dear friends? Just the same! But because you have not studied the West, you imagine that there is something ready-made over there, like a car. You buy it and bring it where? Into our societies. Take women's rights in the West. You simply bring their constitution, my friend, and apply it where?",
+   "terms": [
+    "الحداثة",
+    "الغرب",
+    "حقوق المرأة",
+    "الدستور"
+   ]
+  },
+  {
+   "start": 1671.17,
+   "end": 1692.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our countries. That is impossible. It is impossible, my dear friends. Yes, learn from the experience. That is why, in all honesty, I have advised you, my dear friends, that you must read these four books by this man very carefully, very carefully, because they will genuinely be of great benefit to you. He says, look. Pay close attention.",
+   "terms": [
+    "التجربة",
+    "الأربع كتب"
+   ]
+  },
+  {
+   "start": 1692.17,
+   "end": 1696.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages turning]",
+   "terms": []
+  },
+  {
+   "start": 1696.17,
+   "end": 1715.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, where was the cradle of this system, the cradle of civilization? I mean the cradle of modernity, not civilization. The cradle of modernity. As for civilizations, my friend, we have twenty-six or twenty-eight civilizations. Go and read Toynbee and see how many civilizations there are. He says that to this day there are eight civilizations in the world. In any case,",
+   "terms": [
+    "المنظومة",
+    "الحضارة",
+    "الحداثة",
+    "توينبي"
+   ]
+  },
+  {
+   "start": 1715.17,
+   "end": 1736.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And that it imposed itself upon the world.” What did? This modernity. “But they differ in defining what its universality (kawniyya) means.” Eventually he comes to the point where he says, “Its meaning is reconstructed and a degree of relativity (nisbiyya) is introduced into it.” You must understand this.",
+   "terms": [
+    "الحداثة",
+    "كونيتها",
+    "النسبية"
+   ]
+  },
+  {
+   "start": 1736.17,
+   "end": 1757.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did it produce? “Japan produced its modernity in its own way.” Modernity, but with a particular reading, with the flavor of what? With the flavor of which culture? Japanese culture. Because they have a civilization.",
+   "terms": [
+    "اليابان",
+    "الحداثة",
+    "الثقافة اليابانية",
+    "حضارة"
+   ]
+  },
+  {
+   "start": 1757.17,
+   "end": 1778.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Who doubts that the meaning of modernity there is distinct from its meaning in the European and American West?” There is no question that this modernity differs from that modernity, even though they have things in common. What else? “The same can be said of China's modernity.”",
+   "terms": [
+    "الحداثة",
+    "الغرب الأوروبي الأمريكي",
+    "مشتركات",
+    "الصين"
+   ]
+  },
+  {
+   "start": 1778.17,
+   "end": 1797.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has China now entered the world of modernity? Yes. Whom is it competing with now? It is competing with America. Some say it is already the world's leading economy. Others say that within ten years it will be the leading economy where? In the world. So has it entered modernity or not?",
+   "terms": [
+    "الصين",
+    "الحداثة",
+    "أمريكا",
+    "الاقتصاد"
+   ]
+  },
+  {
+   "start": 1797.17,
+   "end": 1817.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because what is one of the most important dimensions of modernity? Do you remember what we said when discussing the spheres of modernity? We said the economy. And China today, my friend, if it is not the world's leading country economically, then what is it? It is the world's second-ranking country economically.",
+   "terms": [
+    "محاور الحداثة",
+    "مدارات الحداثة",
+    "الاقتصاد",
+    "الصين"
+   ]
+  },
+  {
+   "start": 1817.17,
+   "end": 1840.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this is within the framework of its own identity, because the Chinese too have a civilization thousands of years old, their own culture. What else? “Ideas, too, acquire other, different meanings when they travel from one discursive context (majal tadawuli) to another.”",
+   "terms": [
+    "هويتها",
+    "حضارة",
+    "ثقافتهم",
+    "مجال تداولي"
+   ]
+  },
+  {
+   "start": 1840.17,
+   "end": 1860.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Until we come, my friend, to where he speaks of Lenin. Pay close attention. For so-and-so's purposes, “It became, in the hands of Lenin and the People's Republic of China, an instrument for building capitalism in a backward society.” For the Vietnamese and Cubans it became such and such, and for Marx it was such and such, and so on and so forth.",
+   "terms": [
+    "لينين",
+    "الصين الشعبية",
+    "رأسمالية",
+    "ماركس"
+   ]
+  },
+  {
+   "start": 1860.17,
+   "end": 1880.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But most regrettably, in our societies today, we do not know the conditions of our own society. Nor do we know which appropriate reading of that modernity would benefit our societies. So what is happening among us now?",
+   "terms": [
+    "شرائط مجتمعنا",
+    "القراءة المناسبة",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 1880.17,
+   "end": 1898.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are taking only the outward appearances and superficial forms of Western modernity. How do they cut their hair? These are the things that reach us. I do not know whether that is clear. I do not want to give examples. You know them well.",
+   "terms": [
+    "مظاهر",
+    "شكليات",
+    "الحداثة الغربية"
+   ]
+  },
+  {
+   "start": 1898.17,
+   "end": 1917.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The street here in Qom is right outside your door. Go and see what is happening in the street. Go and look, my friend. Go out into the street and see what you find in the streets of Qom, in the streets of Najaf and in the streets of Mashhad. What sort of cities am I talking about? The holy cities. And they are more than merely holy.",
+   "terms": [
+    "قم",
+    "النجف",
+    "مشهد",
+    "البلاد المقدسة"
+   ]
+  },
+  {
+   "start": 1917.17,
+   "end": 1938.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Each of them has twenty thousand turbaned clerics, thirty thousand turbaned clerics, fifty thousand turbaned clerics, a hundred thousand turbaned clerics. Are they able to exert an influence, or have they failed to do so? Where does the problem lie? Surely, at the very least, a city with fifty thousand or twenty thousand turbaned clerics ought to do what?",
+   "terms": [
+    "معمم",
+    "الإشكالية"
+   ]
+  },
+  {
+   "start": 1938.17,
+   "end": 1957.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In all honesty before God, twenty thousand means that wherever you put your finger on the map, you will find a turbaned cleric, my friend. Instead of being a role model (uswa) for whom? For the neighborhood and the district, he has become the object of such and such in the district. Look at this, my friend.",
+   "terms": [
+    "معمم",
+    "أسوة",
+    "المحلة",
+    "المنطقة"
+   ]
+  },
+  {
+   "start": 1957.17,
+   "end": 1976.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because do you and I, you and I and others like us, actually embody the true culture of Islam, or do we fail to embody it, my dear friends? A person says, “If this is Islam, then really, how does it differ from anything else?”",
+   "terms": [
+    "ثقافة الإسلام الحقيقية",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 1976.17,
+   "end": 1996.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether I can get the idea across to you, my dear friends, because some people, in the comments I receive, really do ask, “Sayyid, ultimately, what are we to do?” Ultimately, this is what we do. Someone said to me, “Sayyid, this project you are talking about will take two hundred years.” I told him, “It will take more than that. It will take five hundred years. But we must take the first step.”",
+   "terms": [
+    "سيدنا",
+    "المشروع",
+    "الخطوة الأولى"
+   ]
+  },
+  {
+   "start": 1996.17,
+   "end": 2016.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must identify the disease so that we can do what? So that we can prescribe the remedy. Otherwise, if we do not begin, a hundred years from now we will come back and say what? The very same thing. “How do we begin?” If you do not begin, two hundred years from now you will still come back and say what? “How do we begin?” So the problem will remain unresolved. We must begin.",
+   "terms": [
+    "الداء",
+    "الدواء",
+    "المشكلة"
+   ]
+  },
+  {
+   "start": 2016.17,
+   "end": 2037.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear, my dear friends? So, having come this far, what is actually to be done? You have two paths, with no third alternative, if you remember the four positions we mentioned.",
+   "terms": [
+    "طريقان",
+    "المواقف الأربعة"
+   ]
+  },
+  {
+   "start": 2037.17,
+   "end": 2060.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either you erect a wall around yourself. What sort of wall? An intellectual wall, thereby preventing the other from reaching you. Or you erase your identity and put on another identity, another garment, which is the garment of Western culture.",
+   "terms": [
+    "جدارا فكريا",
+    "الآخر",
+    "هويتك",
+    "الثقافة الغربية"
+   ]
+  },
+  {
+   "start": 2060.18,
+   "end": 2079.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are advocates of this approach. Qasim Amin advocates it in his book Tahrir al-Mar'a. He says, “Set aside the entire culture relating to women in the whole of our heritage (turath), from veiling (hijab) to the question of marriage and the marriage contract (nikah).”",
+   "terms": [
+    "قاسم أمين",
+    "تحرير المرأة",
+    "حجاب",
+    "النكاح"
+   ]
+  },
+  {
+   "start": 2079.18,
+   "end": 2097.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You should know that theories are now being put forward in Iran. Who said in the first place, where do you get the idea that marriage and the marriage contract must take this particular form, that when someone marries it must be permanent? No, my friend. Now, he does not say temporary marriage either. He says temporary marriage is no better. They must sit down together and reach an agreement.",
+   "terms": [
+    "إيران",
+    "الزواج",
+    "النكاح",
+    "مؤقت"
+   ]
+  },
+  {
+   "start": 2097.18,
+   "end": 2114.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They live together for six months, for eight months, for a year. Then they go off and change partners, and so on, just as you would exchange one room for another, my friend, and that is the end of the matter. And this is not just a matter of what the man feels like. What about what the woman feels like, they say? That is how it is, and that is the end of the matter.",
+   "terms": [
+    "مزاج الرجل",
+    "مزاج المرأة"
+   ]
+  },
+  {
+   "start": 2114.18,
+   "end": 2132.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This cultural notion that she entered her home in a white dress and must leave it only in a white shroud—what culture does that belong to? The culture of the Middle Ages! What have we to do with it? And these ideas are being put forward by Islamic thinkers, mind you. Do not imagine that they come from non-Islamic thinkers. They come from Islamic thinkers.",
+   "terms": [
+    "الكفن الأبيض",
+    "القرون الوسطى",
+    "مفكرين إسلاميين"
+   ]
+  },
+  {
+   "start": 2132.18,
+   "end": 2137.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what the gentlemen here know about. What do they call it?",
+   "terms": []
+  },
+  {
+   "start": 2137.18,
+   "end": 2138.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "White marriage.",
+   "terms": [
+    "ازدواج سفید"
+   ]
+  },
+  {
+   "start": 2138.18,
+   "end": 2141.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? White, white.",
+   "terms": [
+    "سفيد"
+   ]
+  },
+  {
+   "start": 2141.18,
+   "end": 2142.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "White marriage.",
+   "terms": [
+    "ازدواج سفید"
+   ]
+  },
+  {
+   "start": 2142.18,
+   "end": 2157.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "White marriage (ezdevaj-e sefid). Go and read about white marriage and see how widespread this culture has become today, my friend. Where? In the major cities. Go and read about it. First find out what the culture of white marriage is so that you understand.",
+   "terms": [
+    "ازدواج سفيد",
+    "المدن الكبيرة",
+    "ثقافة الزواج السفيد"
+   ]
+  },
+  {
+   "start": 2157.15,
+   "end": 2174.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is after forty years of what? Of the Islamic Republic's system of government. This is where we have arrived today. Go and read about it.",
+   "terms": [
+    "نظام الجمهورية الإسلامية"
+   ]
+  },
+  {
+   "start": 2174.15,
+   "end": 2197.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where is the problem, my dear friends? Either you accept that Islam is not suited to every time and place, which contradicts our convictions and beliefs, or you accept that the reading of Islam that we have presented—does it accord with our intellectual and cultural reality or does it not? Then we need another reading.",
+   "terms": [
+    "الإسلام",
+    "عقائدنا",
+    "القراءة",
+    "واقعنا الفكري والثقافي"
+   ]
+  },
+  {
+   "start": 2197.15,
+   "end": 2217.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a reality we are living through, whether you like it or not, my dear friends. So the other, meaning the other way of thinking, has begun knocking on our doors. What sort of knocking? A gentle knock or a forceful one?",
+   "terms": [
+    "الآخر",
+    "الفكر الآخر"
+   ]
+  },
+  {
+   "start": 2217.15,
+   "end": 2240.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By God, in pounding on our doors, it seeks to tear out all our roots and take away our entire identity, our customs, our culture, our values, our morals, our religion. What does it want to do with all of this? Strip us of it.",
+   "terms": [
+    "هويتنا",
+    "ثقافتنا",
+    "قيمنا",
+    "أخلاقنا"
+   ]
+  },
+  {
+   "start": 2240.15,
+   "end": 2265.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because it has realized that our strength lies in this identity. So what must it do? What? Destroy it. Hence, my dear friends, as a result of this pounding on its doors, the Islamic world experienced an awakening (yaqza) and a revival (sahwa).",
+   "terms": [
+    "الهوية",
+    "العالم الإسلامي",
+    "يقظة",
+    "الصحوة"
+   ]
+  },
+  {
+   "start": 2265.15,
+   "end": 2289.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. An awakening and a revival. As for the awakening, the Islamic world had been asleep, oblivious to history. Suddenly, when this pounding came upon it, it opened its eyes and saw how far the world had advanced. And where was it? Where did it stand?",
+   "terms": [
+    "اليقظة",
+    "الصحوة",
+    "التأريخ"
+   ]
+  },
+  {
+   "start": 2289.15,
+   "end": 2309.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the revival, what is now called the Islamic revival (al-sahwa al-Islamiyya), they say that following the victory of the Islamic Revolution in Iran, an Islamic revival took place. What does it mean to say that an Islamic revival took place? It means that the Muslim community (umma), or the Islamists,",
+   "terms": [
+    "الصحوة الإسلامية",
+    "الثورة الإسلامية",
+    "إيران",
+    "الأمة المسلمة"
+   ]
+  },
+  {
+   "start": 2309.15,
+   "end": 2333.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "felt that their identity was under threat. So what did they have to return to? To their religious heritage (turath), to what they had inherited, in order to regain their strength in the face of this intellectual onslaught.",
+   "terms": [
+    "هويتهم",
+    "التراث",
+    "الموروث",
+    "الهجوم الفكري"
+   ]
+  },
+  {
+   "start": 2333.15,
+   "end": 2350.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Min al-Islah ila al-Nahda. Pay close attention to this. I have a few minutes left. Keep your minds focused on what I am saying. Min al-Islah ila al-Nahda, page twenty-two. He says,",
+   "terms": [
+    "من الإصلاح إلى النهضة"
+   ]
+  },
+  {
+   "start": 2350.15,
+   "end": 2366.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Awakening is the emergence from a chronic slumber during which the Arabs and Muslims missed their appointment with history.” They were asleep. They were in a state of slumber. Asleep! What kind of sleep was this?",
+   "terms": [
+    "اليقظة",
+    "سبات مزمن",
+    "العرب والمسلمون",
+    "التأريخ"
+   ]
+  },
+  {
+   "start": 2366.15,
+   "end": 2383.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This cultural slumber, this intellectual slumber, this slumber of creativity, this slumber of inventiveness, this slumber of independent juristic reasoning (ijtihad). And what occupied us instead? Commentaries and annotations. I wonder whether that is clear now.",
+   "terms": [
+    "النوم الثقافي",
+    "النوم الفكري",
+    "النوم الاجتهادي",
+    "الشروح والتعليقات"
+   ]
+  },
+  {
+   "start": 2383.15,
+   "end": 2405.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When did we say this began, approximately? In the sixth or seventh century, continuing to this very day. Seven centuries! “And the stunned discovery of the civilizational gulf separating them from the nations of the modern age and its rising, advancing civilization,”",
+   "terms": [
+    "القرن السادس",
+    "القرن السابع",
+    "الفارق الحضاري",
+    "العصر الحديث"
+   ]
+  },
+  {
+   "start": 2405.15,
+   "end": 2424.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "indeed, its what? Its attacking civilization! It is attacking your thought and your culture. This invasion of thought, culture, beliefs and values is accompanied by what? Accompanied by what? Accompanied by economic and technological progress.",
+   "terms": [
+    "الغزو الفكري",
+    "الثقافي",
+    "العقائدي",
+    "التقدم الاقتصادي والتكنولوجي"
+   ]
+  },
+  {
+   "start": 2424.15,
+   "end": 2446.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what speaks in their favor. When someone wants to give you his way of thinking, what does he give you first? He gives you his technology. What else does he give you? His car. He gives you his comforts, his prosperity. You say, “So what has this way of thinking produced!” Do you still need proof or do you not? No, you go panting after it.",
+   "terms": [
+    "الفكر",
+    "التكنولوجيا",
+    "الرفاه",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2446.15,
+   "end": 2465.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What else? And what about the revival? “Revival meant that Muslims emerged from their heedlessness of their religion and their cultural and civilizational heritage.” And in fact, this is one of the most important achievements",
+   "terms": [
+    "الصحوة",
+    "غفلة المسلمين",
+    "دينهم",
+    "موروثهم الثقافي والحضاري"
+   ]
+  },
+  {
+   "start": 2465.15,
+   "end": 2482.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "of the movement of Sayyid Imam al-Khomeini (may God sanctify his soul). What did he bring about? A revival throughout the world. Not only in the Islamic world, but throughout the world. That this Islam is capable of taking action, provided, however, that all its requisite conditions are met.",
+   "terms": [
+    "الإمام الخميني",
+    "الصحوة",
+    "العالم الإسلامي",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 2482.15,
+   "end": 2499.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It was as though they had been oblivious to it in the midst of their immersion in the civilizations of others, or as though they suffered from an acute deficiency in it.” Now, what did the elites do?",
+   "terms": [
+    "مدنيات غيرهم",
+    "النخب"
+   ]
+  },
+  {
+   "start": 2499.15,
+   "end": 2518.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I say elites, I mean elites in the broader sense, whether intellectual and cultural elites or what other elites? Seminary and scholarly elites, and so forth. What did they do? Two tendencies emerged. One tendency said, “Everything that comes to us from the West is a pervasive evil.”",
+   "terms": [
+    "النخب",
+    "فكرية ثقافية",
+    "حوزوية علمية",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 2518.15,
+   "end": 2536.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What must we do, then? Make a complete break with the West. Another tendency said, “No, that is not the case.” Pay close attention, my dear friends. “We are thus confronted with two radically divergent positions.”",
+   "terms": [
+    "القطيعة الكاملة",
+    "الغرب",
+    "مقالتين"
+   ]
+  },
+  {
+   "start": 2536.15,
+   "end": 2558.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“One presses toward reconciling Islam with the age, giving free rein to the authority of reason ('aql), and opening the doors to the cultures of others in order to draw upon what is beneficial in them.” Whose culture is this? The culture of the reformers.",
+   "terms": [
+    "مصالحة الإسلام مع العصر",
+    "سلطان العقل",
+    "ثقافات الآخرين",
+    "المصلحين"
+   ]
+  },
+  {
+   "start": 2558.15,
+   "end": 2577.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if we actually get the opportunity tomorrow, we shall discuss how the process of reform (islah) and modernity (hadatha) in the Arab and Islamic world began, why it faltered, and why we have ended up here after two or three centuries, my dear friend.",
+   "terms": [
+    "الإصلاح",
+    "الحداثة",
+    "العالم العربي والإسلامي"
+   ]
+  },
+  {
+   "start": 2577.15,
+   "end": 2599.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because many of the religious and nonreligious elites became aware of what kind of gulf? The gulf in material and cultural civilization between us and the West. This gulf had to be bridged. So what did they call for? They called for reform. They called for a renaissance (nahda). They called for what? For modernity. They called for this and that, and so forth.",
+   "terms": [
+    "النخب الدينية وغير الدينية",
+    "الإصلاح",
+    "النهضة",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 2599.15,
+   "end": 2618.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the other position, pay close attention. “The other seeks to drive wedges between Islam and progress and to entrench the authority”—what authority? What?—“the authority of the scriptural text (nass).”",
+   "terms": [
+    "الإسلام",
+    "التقدم",
+    "سلطة النص"
+   ]
+  },
+  {
+   "start": 2618.15,
+   "end": 2621.15,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“What he declared lawful remains lawful until the Day of Resurrection.”",
+   "terms": [
+    "حلاله",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 2621.15,
+   "end": 2641.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles it. That is what the text says. You tell him, “My dear fellow, this text may admit of different readings. It may admit of…” He says, “Absolutely not! Just as the righteous predecessors (al-salaf al-salih) interpreted it,” seeking thereby to draw near to God Most High. Yes, so that he can establish what? The sanctity of whom? The sanctity of the predecessors.",
+   "terms": [
+    "النص",
+    "قراءات",
+    "السلف الصالح",
+    "قدسية السلف"
+   ]
+  },
+  {
+   "start": 2641.15,
+   "end": 2661.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is precisely what governs us today. We have repeatedly asked, what governs our thinking? What? Our own thinking or the thinking of the righteous predecessors? The thinking of the righteous predecessors. And anyone who wishes to depart from their views is thereby departing from what? From religion, from sacred things, from values, and so on.",
+   "terms": [
+    "فكر السلف الصالح",
+    "الدين",
+    "المقدسات",
+    "القيم"
+   ]
+  },
+  {
+   "start": 2661.15,
+   "end": 2682.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, go into any of our religious institutions today. Is there anyone who can criticize al-Kulayni? I do not mean criticize al-Tusi. No, criticize al-Kulayni and say, “My dear fellow, who was al-Kulayni in the first place? Where did he come from? Where did he get these hadiths? What were his sources?”",
+   "terms": [
+    "مؤسساتنا الدينية",
+    "الكليني",
+    "الطوسي",
+    "الأحاديث"
+   ]
+  },
+  {
+   "start": 2682.15,
+   "end": 2701.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Why must I trust him?” Can you raise these issues and speak in these terms? They say, “What is this fellow trying to destroy? He wants to destroy the school of thought (madhhab).” Yet are these questions valid or invalid, my dear friend? Surely you are entitled to ask. Who was Thiqat al-Islam al-Kulayni in the first place? Who was he?",
+   "terms": [
+    "المذهب",
+    "ثقة الإسلام الكليني"
+   ]
+  },
+  {
+   "start": 2701.15,
+   "end": 2719.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, the historical record says this, that and the other. What about these sources he had at his disposal in the fourth century? If he is transmitting to me material from three centuries earlier, what books did this man have at his disposal? Where are his sources? Do you have his sources? Do you have them or not?",
+   "terms": [
+    "التأريخ",
+    "المصادر",
+    "القرن الرابع"
+   ]
+  },
+  {
+   "start": 2719.15,
+   "end": 2720.15,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "No.",
+   "terms": []
+  },
+  {
+   "start": 2720.15,
+   "end": 2737.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, why must you rely on him? Because he is what, my dear friend? Because he was one of the righteous predecessors. End of discussion. There is nothing more to it. Shaykh al-Saduq—why must I rely on him? He lived in the late fourth century, my dear friend.",
+   "terms": [
+    "سلف صالح",
+    "الشيخ الصدوق",
+    "القرن الرابع"
+   ]
+  },
+  {
+   "start": 2737.15,
+   "end": 2748.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Shaykh al-Tusi lived in the fifth century. Now, are not two of the most important books of the Imami Shi'a (Imamiyya) by whom?",
+   "terms": [
+    "الشيخ الطوسي",
+    "القرن الخامس",
+    "الإمامية"
+   ]
+  },
+  {
+   "start": 2748.15,
+   "end": 2749.15,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Al-Tusi.",
+   "terms": [
+    "الطوسي"
+   ]
+  },
+  {
+   "start": 2749.15,
+   "end": 2770.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, where are his sources? Where did he get these narrations (riwayat)? Is that right or not? Are these questions academically legitimate or illegitimate? Can anyone raise them in the seminaries (hawzat), or can he not? He cannot. Why? Because he falls under what heading? The righteous predecessors.",
+   "terms": [
+    "الروايات",
+    "الحوزات",
+    "السلف الصالح"
+   ]
+  },
+  {
+   "start": 2770.15,
+   "end": 2788.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The first belongs to an era in which the Arabs aspired to participate in the work of civilization.” This first group, poor souls, say, “My dear fellow, by God, we have fallen behind in contributing to the onward movement of humanity. Come, let us catch up with this procession. Perhaps we can do what? Bring about change.”",
+   "terms": [
+    "العرب",
+    "العمل الحضاري",
+    "الحركة الإنسانية"
+   ]
+  },
+  {
+   "start": 2788.15,
+   "end": 2808.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And belonging… The second is associated with the moment of defeat and frustration that followed the fall of their countries into the grip of occupation. Accordingly, the thinking of the first group was characterized by bold initiative, reexamination, criticism, reform and renaissance,",
+   "terms": [
+    "الانكسار والإحباط",
+    "الاحتلال",
+    "مراجعة ونقد",
+    "إصلاح ونهضة"
+   ]
+  },
+  {
+   "start": 2808.15,
+   "end": 2826.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "while the second was characterized by retreat and resistance.” Is that clear now, my dear friends? Now, if we are granted the opportunity—our time is up, my dear friend—if we have the opportunity tomorrow, I shall devote just one more lecture to this, God willing.",
+   "terms": [
+    "إدبار",
+    "ممانعة"
+   ]
+  },
+  {
+   "start": 2826.15,
+   "end": 2845.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what happened in the Islamic world, among both Sunnis and Shi'a. As for the Shi'a, there has not been a great deal of research on them either, but there are studies. I shall refer to them so that my dear friends can read them and see, over these two or three centuries, when the West knocked on our door",
+   "terms": [
+    "العالم الإسلامي",
+    "سنة",
+    "شيعة",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 2845.15,
+   "end": 2861.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and invaded us with its thought, its industry and its culture, what did we do? And God willing, I shall return to my own subject, my dear friend, embarking on the Qur'anic theory.",
+   "terms": [
+    "فكره",
+    "صناعته",
+    "ثقافته",
+    "النظرية القرآنية"
+   ]
+  },
+  {
+   "start": 2861.15,
+   "end": 2863.15,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2863.15,
+   "end": 2881.13,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Sound of water lapping and splashing]",
+   "terms": []
+  }
+ ]
+}

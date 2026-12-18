@@ -1,24 +1,89 @@
 {
  "id": "b5ZQOr4bObA",
- "model": "gemini-3.5-flash",
- "created_at": "2026-10-06T06:00:07.714813Z",
- "source": "metadata",
- "title_en": "Reflections on Modernity and Postmodernity (5)",
+ "model": "gemini-3.8-flash",
+ "created_at": "2026-12-18T17:17:15.966036Z",
+ "source": "transcript",
+ "title_en": "Reflections on Modernity and Postmodernity - Episode 5",
  "description_en": "",
- "summary": "In this lesson, His Eminence Sayyid Kamal al-Haydari continues his series of reflections on modernity and postmodernity.",
- "key_points": [],
+ "summary": "In this lecture, Sayyid Kamal al-Haydari examines whether modernity, and by extension concepts such as feminism and human rights, can be directly transplanted from the West into Muslim societies. Drawing on the works of Moroccan thinker 'Abd al-Ilah Balqaziz, he argues that modernity is not a finished universal commodity but a historical, contextual process of becoming shaped by specific cultural and intellectual environments. Just as Western modernity itself exhibits internal pluralism across different philosophical traditions, non-Western societies like Japan and China developed distinctive modernities rooted in their own civilizational identities. Turning to the Muslim world, al-Haydari contrasts two divergent responses to the Western encounter: reformist attempts to integrate reason and renew thought, and traditionalist retreats that entrench textual literalism and sanctify the righteous predecessors (al-salaf al-salih). He criticizes the intellectual stagnation in the seminaries that forbids critical historical inquiry into early hadith compilers such as al-Kulayni, al-Saduq, and al-Tusi, urging Muslims to formulate an authentic modernity anchored in the Qur'an and communal identity rather than superficial imitation.",
+ "key_points": [
+  "The feminist movement and human rights discourse originated in the specific cultural and intellectual milieu of the West, raising the question of their transferability.",
+  "The designation 'Western modernity' is a restrictive qualification (qayd ihtirazi), indicating that modernity is historically conditioned and relative rather than universal and absolute.",
+  "Modernity is not a ready-made product to be mechanically copied, but an ongoing historical process (sayrura tarikhiyya) shaped by each society's cultural identity.",
+  "Internal diversity within Western thought—such as differences between Descartes and Kant, or Locke and Rousseau—shows that there is no singular modernity even within the West.",
+  "Non-Western civilizations like Japan and China integrated modern elements while preserving their distinctive cultural and historical identities.",
+  "Muslim responses to the civilizational encounter with the West split between reformist openness to rational renewal and conservative retreat into textual rigidity.",
+  "Traditionalist trends entrench uncritical reverence for early scholars (al-salaf al-salih), suppressing legitimate historical-critical questioning of classical hadith collectors like al-Kulayni, al-Saduq, and al-Tusi."
+ ],
  "topics": [
-  "contemporary thought",
-  "modernity",
-  "philosophy",
-  "postmodernity"
+  "Islamic reform",
+  "critique of modernity",
+  "cultural identity",
+  "feminism",
+  "hadith criticism",
+  "postmodernity",
+  "seminary critique"
  ],
  "series_en": "Reflections on Modernity and Postmodernity",
  "episode": 5,
- "format": "lesson",
+ "format": "lecture",
  "references": {
-  "quran": [],
-  "people": [],
-  "works": []
+  "quran": [
+   {
+    "surah": 21,
+    "ayah_start": 107,
+    "ayah_end": 107,
+    "note": "Mentioned regarding the universal scope of the Prophet's mission."
+   },
+   {
+    "surah": 34,
+    "ayah_start": 28,
+    "ayah_end": 28,
+    "note": "Cited regarding the sending of the Prophet to all humankind."
+   },
+   {
+    "surah": 3,
+    "ayah_start": 144,
+    "ayah_end": 144,
+    "note": "Quoted on turning back on one's heels after the Prophet's demise."
+   }
+  ],
+  "people": [
+   "'Abd al-Ilah Balqaziz",
+   "Jean-Jacques Rousseau",
+   "Rene Descartes",
+   "G. W. F. Hegel",
+   "Francis Bacon",
+   "David Hume",
+   "Thomas Hobbes",
+   "John Locke",
+   "Montesquieu",
+   "Alexis de Tocqueville",
+   "Baruch Spinoza",
+   "Immanuel Kant",
+   "Auguste Comte",
+   "Max Weber",
+   "Theodor Noldeke",
+   "Julius Wellhausen",
+   "Gyorgy Lukacs",
+   "Muhammad Husayn Tabataba'i",
+   "Arnold J. Toynbee",
+   "Vladimir Lenin",
+   "Karl Marx",
+   "Qasim Amin",
+   "Ruhollah Khomeini",
+   "Muhammad ibn Ya'qub al-Kulayni",
+   "al-Shaykh al-Saduq",
+   "al-Shaykh al-Tusi",
+   "'Ali ibn Abi Talib"
+  ],
+  "works": [
+   "Min al-Nahda ila al-Hadatha",
+   "Naqd al-Thaqafa al-Gharbiyya",
+   "Min al-Islah ila al-Nahda",
+   "al-Mizan fi Tafsir al-Qur'an",
+   "Tahrir al-Mar'a",
+   "al-Tadabir al-Nabawiyya"
+  ]
  }
 }

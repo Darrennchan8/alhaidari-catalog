@@ -1,0 +1,2304 @@
+{
+ "id": "gyI_1sLVhvk",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T16:43:02.877544Z",
+ "duration": 2826.15,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 719.977,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T16:43:02.877544Z",
+   "problem": null,
+   "segment_count": 60
+  },
+  {
+   "start": 719.977,
+   "end": 1438.955,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T16:43:02.877544Z",
+   "problem": null,
+   "segment_count": 77
+  },
+  {
+   "start": 1438.955,
+   "end": 2159.395,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T16:43:02.877544Z",
+   "problem": null,
+   "segment_count": 86
+  },
+  {
+   "start": 2159.395,
+   "end": 2826.15,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T16:43:02.877544Z",
+   "problem": null,
+   "segment_count": 39
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 33.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 33.0,
+   "end": 43.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Compassionate, the Merciful. In Him we seek aid, and blessings and peace be upon Muhammad and his pure and immaculate family.",
+   "terms": []
+  },
+  {
+   "start": 43.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God send blessings upon Muhammad and the family of Muhammad and hasten their relief. Among the most important topics related to the traditional approach, my dear, is the discussion of the sources of knowledge.",
+   "terms": []
+  },
+  {
+   "start": 58.0,
+   "end": 87.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no doubt that if a human being wants to come to know a truth from among the truths and to know something from the world of existence, there must be a path for him to knowledge, a source for knowledge.",
+   "terms": []
+  },
+  {
+   "start": 87.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has advanced in the modern approach that the modern human being relies on two basic sources for discovering knowledge and for understanding truths.",
+   "terms": []
+  },
+  {
+   "start": 103.0,
+   "end": 109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these are, first, the senses and the sensible things.",
+   "terms": []
+  },
+  {
+   "start": 109.0,
+   "end": 117.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is shared by everyone, and therefore even in the logic of Aristotle you read that whoever loses a sense, loses knowledge.",
+   "terms": []
+  },
+  {
+   "start": 117.0,
+   "end": 131.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not possible for those who lack the sense of perception to obtain knowledge, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 131.0,
+   "end": 144.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, on the level of colors, on the level of sounds, on the level of tastes, on the level of smells, if a human being does not possess these senses, can he distinguish sounds or not?",
+   "terms": []
+  },
+  {
+   "start": 144.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he does not possess sight, can he distinguish colors or not?",
+   "terms": []
+  },
+  {
+   "start": 150.0,
+   "end": 162.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, the first source is the senses through which he reaches the empirical methodology, so he experiments.",
+   "terms": []
+  },
+  {
+   "start": 162.0,
+   "end": 167.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then the process of what begins? The process of experimentation.",
+   "terms": []
+  },
+  {
+   "start": 167.0,
+   "end": 178.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, the first source in the modern approach to knowledge is the senses and experimentation.",
+   "terms": []
+  },
+  {
+   "start": 178.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a clear origin, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 180.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second source is reason ('aql) and rational argumentation.",
+   "terms": []
+  },
+  {
+   "start": 187.0,
+   "end": 219.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But how? Meaning after the modern approach or the modern human being attains what he wants of truths through the senses and experimentation, he gives this which he arrived at, he gives it to whom? He gives it to reason in order to reason and discover from it matters that he could not reach through the senses and experimentation.",
+   "terms": []
+  },
+  {
+   "start": 219.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, what is the second source? It is reason, but in this way, which is that this which he reached through the senses and experimentation, he gives it as raw materials to whom?",
+   "terms": []
+  },
+  {
+   "start": 235.0,
+   "end": 250.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To reason, and reason with its logical methodology—whatever methodology it is and whatever logic it possesses—can through it discover what?",
+   "terms": []
+  },
+  {
+   "start": 250.0,
+   "end": 264.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "New truths and new knowledge, and not at the modern approach other than these two sources.",
+   "terms": []
+  },
+  {
+   "start": 264.0,
+   "end": 271.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The senses and experimentation and reason. Yes, they tried in the end to introduce new sources for knowledge.",
+   "terms": []
+  },
+  {
+   "start": 271.0,
+   "end": 274.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the category of what? From the category of the science of history.",
+   "terms": []
+  },
+  {
+   "start": 274.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is history rational or empirical?",
+   "terms": []
+  },
+  {
+   "start": 277.0,
+   "end": 284.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is neither rational—meaning neither rational nor empirical.",
+   "terms": []
+  },
+  {
+   "start": 284.0,
+   "end": 314.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or existential matters, neither rational, and although some of them also return these also to what? Either returning them to empirical matters, but psychological experience, meaning existential matters, it is true that the establishment of the experiment cannot be done on them, but they are matters that are what? Psychological, so an experiment is conducted on them, psychological.",
+   "terms": []
+  },
+  {
+   "start": 314.0,
+   "end": 324.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So also its destination is to experimentation, and similarly regarding the science of history, it can also be returned to reason and rational argumentation.",
+   "terms": []
+  },
+  {
+   "start": 324.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, there are two basic sources for the modern approach, which are the senses and experimentation first, and reason second.",
+   "terms": []
+  },
+  {
+   "start": 336.0,
+   "end": 351.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if this becomes clear, dear ones, when we come to the traditional approach, what are the sources of knowledge in the traditional approach?",
+   "terms": []
+  },
+  {
+   "start": 351.0,
+   "end": 357.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, the senses and experimentation, second, rational argumentation.",
+   "terms": []
+  },
+  {
+   "start": 357.0,
+   "end": 363.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But does the traditional approach suffice with them? Or no? The answer is no.",
+   "terms": []
+  },
+  {
+   "start": 363.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, dear ones, enters a third fundamental source in the sources of knowledge in the traditional approach, which is what?",
+   "terms": []
+  },
+  {
+   "start": 377.0,
+   "end": 379.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is revelation (wahy).",
+   "terms": []
+  },
+  {
+   "start": 379.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Revelation. And therefore, if the dear ones remember in what preceded, we said when we summarize the modern approach,",
+   "terms": []
+  },
+  {
+   "start": 387.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We say what do we say? We say the pivotality of the traditional approach is revelation, but the pivotality of the modern approach is reason ('aql).",
+   "terms": []
+  },
+  {
+   "start": 400.0,
+   "end": 413.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The pivotality of the traditional approach is God, because He is the one who inspires to whom?",
+   "terms": []
+  },
+  {
+   "start": 413.0,
+   "end": 427.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As we said yesterday, we said principle, extremity, and... [ha?] Alright? So the pivotality there is to whom? In the traditional approach, God or the deities.",
+   "terms": []
+  },
+  {
+   "start": 427.0,
+   "end": 439.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, the pivotality is to what? To the animism, to the human.",
+   "terms": []
+  },
+  {
+   "start": 439.0,
+   "end": 455.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And in the modern approach, the primordiality is for the hereafter or for this world? For this world, but in the traditional approach, the primordiality is for what thing?",
+   "terms": []
+  },
+  {
+   "start": 455.0,
+   "end": 473.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the hereafter. So look, in the modern approach, the human, the reason, this world, but in the traditional approach, what? God, revelation, the hereafter.",
+   "terms": []
+  },
+  {
+   "start": 473.0,
+   "end": 483.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Completely two different systems in all their dimensions.",
+   "terms": []
+  },
+  {
+   "start": 483.0,
+   "end": 503.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear? Now, what is revelation? It can be said, in revelation there are two interpretations, two testimonies, in which there are commonalities, and in which there are what?",
+   "terms": []
+  },
+  {
+   "start": 503.0,
+   "end": 514.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Specialties. As for the commonalities, dear ones, which is that there is a human—listen, I restrict,",
+   "terms": []
+  },
+  {
+   "start": 514.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "ha? From you, sends to them a messenger, what? From you, from you, it must be a human being like you.",
+   "terms": []
+  },
+  {
+   "start": 524.0,
+   "end": 553.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he is a human, a human who says to the rest of the people, \"I see what you do not see, and I hear what you do not hear, and I am able to take your hands to your perfections that you cannot.\"",
+   "terms": []
+  },
+  {
+   "start": 553.0,
+   "end": 583.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, in other words, any human, any human whatever, any human, with whatever you possess of theoretical powers, and from reason, and from capabilities, and from and from, and with whatever you possess of practical powers, from will, and so on, you cannot, you cannot diagnose where your perfection is to walk to it.",
+   "terms": []
+  },
+  {
+   "start": 583.0,
+   "end": 588.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There must be someone who takes what? By your hand.",
+   "terms": []
+  },
+  {
+   "start": 588.0,
+   "end": 599.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not that he does not possess a mind, he doesn't possess a mind. Not that you do not possess hearing and sight and will and—you possess all that.",
+   "terms": []
+  },
+  {
+   "start": 599.0,
+   "end": 607.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is this sufficient to reach you to the goal or not sufficient? Let me bring the matter to mind, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 607.0,
+   "end": 620.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The child when born from his mother's womb, now or the first years, he is in need of everything.",
+   "terms": []
+  },
+  {
+   "start": 620.0,
+   "end": 628.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when his age is five years, six years, seven years, ten years, 15 years, 20 years, a mind you have, powers of hearing, senses you have, like that.",
+   "terms": []
+  },
+  {
+   "start": 628.0,
+   "end": 638.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can he say after that, \"I do not need any guidance for my parents, a mentored upbringing,\" or can he not? He cannot.",
+   "terms": []
+  },
+  {
+   "start": 638.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps he diagnoses what does not increase the speed of walking except distance.",
+   "terms": []
+  },
+  {
+   "start": 650.0,
+   "end": 655.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why, dear ones? Why?",
+   "terms": []
+  },
+  {
+   "start": 655.0,
+   "end": 660.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds with me, dear ones. Why? Considering that its goal is not here, its goal is beyond.",
+   "terms": []
+  },
+  {
+   "start": 660.0,
+   "end": 667.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is its goal? In the world or in the hereafter? And he knows the hereafter or does not know it?",
+   "terms": []
+  },
+  {
+   "start": 667.0,
+   "end": 676.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He does not know the hereafter. So if he does not know the hereafter, then he can diagnose what benefits him and what harms him or he cannot?",
+   "terms": []
+  },
+  {
+   "start": 676.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If matters were connected to the world, he could through experience and through right and wrong and through benefit from others, diagnose what benefits him and what harms him.",
+   "terms": []
+  },
+  {
+   "start": 690.0,
+   "end": 696.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what benefits and harms in the hereafter, can he experience or not?",
+   "terms": []
+  },
+  {
+   "start": 696.0,
+   "end": 706.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, it must be that there is someone who knows here what benefits and what harms.",
+   "terms": []
+  },
+  {
+   "start": 706.0,
+   "end": 717.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And after that, we proved in the lesson, in the previous research, which is that the world is the farm of the hereafter.",
+   "terms": []
+  },
+  {
+   "start": 717.0,
+   "end": 719.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do I sow so that I may harvest there?",
+   "terms": []
+  },
+  {
+   "start": 719.98,
+   "end": 735.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might sow. Huh? You might believe that you are sowing a rose, while it is, in reality, what? A thorn. So what will you harvest there?",
+   "terms": []
+  },
+  {
+   "start": 735.98,
+   "end": 745.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is how the system is. Now, is this realistic, Sayyid? I say, I do not know. We said, does evidence exist or not? Huh?",
+   "terms": []
+  },
+  {
+   "start": 745.98,
+   "end": 758.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In reality, elimination is impossible. But fear of the possible makes you what?",
+   "terms": []
+  },
+  {
+   "start": 758.98,
+   "end": 769.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not look at the strength of the probability and the weakness of the probability. Look at the hazard of the possible.",
+   "terms": []
+  },
+  {
+   "start": 769.98,
+   "end": 779.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is one in a million, though all of it is truth. Truth, Mawla. What are you doing here?",
+   "terms": []
+  },
+  {
+   "start": 779.98,
+   "end": 791.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is possible to return, or it is not possible to return? Huh? It is possible to rectify, or it is not possible to rectify? It is possible to repent, or it is not possible to repent?",
+   "terms": []
+  },
+  {
+   "start": 791.98,
+   "end": 802.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, then, this is Pascal's wager, which is mentioned in the words of the Commander of the Faithful (peace be upon him) and is mentioned in the words of Imam al-Rida and Imam al-Sadiq (peace be upon them).",
+   "terms": []
+  },
+  {
+   "start": 802.98,
+   "end": 810.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is it? And it is that if the matter is as you say—meaning the deniers of the Return—then we became and we lost.",
+   "terms": []
+  },
+  {
+   "start": 810.98,
+   "end": 816.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This wager, what do we do with it?",
+   "terms": []
+  },
+  {
+   "start": 816.98,
+   "end": 826.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the most hazardous wagers, Mawla. One of the most hazardous wagers in which there is no evidence negating it.",
+   "terms": []
+  },
+  {
+   "start": 826.98,
+   "end": 833.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Be it known to you, there may not be evidence for you to prove the Return, but it is impossible to establish evidence for the negation of the Return.",
+   "terms": []
+  },
+  {
+   "start": 833.98,
+   "end": 849.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know. To connect the matter, then, reflect well upon it; reflect upon this point. Then, there is a person—reflect upon it—there is a person who says:",
+   "terms": []
+  },
+  {
+   "start": 849.98,
+   "end": 865.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "\"It is imperative that you place your hand in my hand in order to reach what? To tranquility, to happiness, to the perfection for which you were created.\"",
+   "terms": []
+  },
+  {
+   "start": 865.98,
+   "end": 874.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there is no path for you other than this. It is not that you have multiple choices; this is one of the choices.",
+   "terms": []
+  },
+  {
+   "start": 874.98,
+   "end": 891.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, the Glorious Qur'an, on—on our foundations, I am speaking, because the search is general—but look at the Qur'an when it speaks with the Messenger, it says: \"And he taught you what you did not use to know\" [al-Baqara 2:151].",
+   "terms": []
+  },
+  {
+   "start": 891.98,
+   "end": 902.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not: \"He taught you what you did not know.\" Meaning, if we had not taught you, could you have known, or could you not?",
+   "terms": []
+  },
+  {
+   "start": 902.98,
+   "end": 916.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, we are not closed. A single path, and what is it? That news comes from revelation, from the unseen, from beyond this universe, as we mentioned yesterday, from beyond nature.",
+   "terms": []
+  },
+  {
+   "start": 916.98,
+   "end": 920.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds with me, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 920.98,
+   "end": 940.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, he is a human who claims mediation between the initial and between the ultimate, and says, \"I am an ambassador concerning the one who sent me to you.\" This is what you say is what? A messenger sent.",
+   "terms": []
+  },
+  {
+   "start": 940.98,
+   "end": 944.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know. Is this clear? This is the first proof, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 944.98,
+   "end": 970.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is that he is moving by the logic of the vicariate, by the logic of the embassy, by the logic of the mediation between the origin, the principle, and between what? And between this human who wants to guide him to the way to reach his perfection.",
+   "terms": []
+  },
+  {
+   "start": 970.98,
+   "end": 977.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a proof, dear ones. But there is—this—this—this which we read in Islam and read in Judaism as well, likewise.",
+   "terms": []
+  },
+  {
+   "start": 977.98,
+   "end": 987.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, a large segment of Christianity does not accept this meaning: Jesus is a prophet?",
+   "terms": []
+  },
+  {
+   "start": 987.98,
+   "end": 998.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not in the Qur'anic logic. In the vision— Jesus is who?",
+   "terms": []
+  },
+  {
+   "start": 998.98,
+   "end": 1003.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is God.",
+   "terms": []
+  },
+  {
+   "start": 1003.98,
+   "end": 1018.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, is there a meaning to revelation after, or is there no meaning? Not you, when you suppose that the prophet is a person other than—other than God, so you say: \"God revealed to whom?\"",
+   "terms": []
+  },
+  {
+   "start": 1018.98,
+   "end": 1020.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the prophet. Is that not so?",
+   "terms": []
+  },
+  {
+   "start": 1020.98,
+   "end": 1029.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if he says: \"The Messiah is from...\" Huh? From God.",
+   "terms": []
+  },
+  {
+   "start": 1029.98,
+   "end": 1036.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is He is God, not from God.",
+   "terms": []
+  },
+  {
+   "start": 1036.98,
+   "end": 1047.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, in what sense, dear ones, is it that God imagined Himself in the form of a human?",
+   "terms": []
+  },
+  {
+   "start": 1047.98,
+   "end": 1058.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God is capable of all things, or not capable? So, He wanted to image Himself in the form of what?",
+   "terms": []
+  },
+  {
+   "start": 1058.98,
+   "end": 1065.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In a human form. So, then, after that, does revelation have a meaning or not have a meaning?",
+   "terms": []
+  },
+  {
+   "start": 1065.98,
+   "end": 1068.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Revelation has a meaning or no meaning to it?",
+   "terms": []
+  },
+  {
+   "start": 1068.98,
+   "end": 1076.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Revelation is a branch of what? A branch of the duality between the revealer and the revealed to.",
+   "terms": []
+  },
+  {
+   "start": 1076.98,
+   "end": 1080.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And here there are two or there are not two?",
+   "terms": []
+  },
+  {
+   "start": 1080.98,
+   "end": 1101.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, this—this present, which is God, but in a human form, also performs the role of what? The role of guidance, the role of glad tidings, the role of warning, the role of what? The role of taking me by the hand to—",
+   "terms": []
+  },
+  {
+   "start": 1101.98,
+   "end": 1104.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the common part.",
+   "terms": []
+  },
+  {
+   "start": 1104.98,
+   "end": 1108.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he is a human also.",
+   "terms": []
+  },
+  {
+   "start": 1108.98,
+   "end": 1112.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are commonalities, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 1112.98,
+   "end": 1122.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is he a human or not a human? Jesus? Yes, human. He eats and drinks.",
+   "terms": []
+  },
+  {
+   "start": 1122.98,
+   "end": 1132.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does he guide or not guide? Yes, his function is guidance, glad tidings, warning, and taking the human by the hand to reach perfection.",
+   "terms": []
+  },
+  {
+   "start": 1132.98,
+   "end": 1135.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, what is the difference between this theory and the previous theory?",
+   "terms": []
+  },
+  {
+   "start": 1135.98,
+   "end": 1146.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is—actually, there is a meaning for revelation, but here, after that, there is no meaning, what? For revelation.",
+   "terms": []
+  },
+  {
+   "start": 1146.98,
+   "end": 1151.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, what do we express about it?",
+   "terms": []
+  },
+  {
+   "start": 1151.98,
+   "end": 1161.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We express about it that God manifested Himself to people in a human form.",
+   "terms": []
+  },
+  {
+   "start": 1161.98,
+   "end": 1170.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Revealed Himself in a human form, because here, He revealed Himself or did not reveal Himself?",
+   "terms": []
+  },
+  {
+   "start": 1170.98,
+   "end": 1175.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds with me a bit more precisely, to bring the point closer to the dears' minds, more.",
+   "terms": []
+  },
+  {
+   "start": 1175.98,
+   "end": 1197.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dears, if a matter becomes important, needing a solution, suppose, on the example, suppose a major incident, but this incident, the manager of that town cannot solve the problem of that incident.",
+   "terms": []
+  },
+  {
+   "start": 1197.98,
+   "end": 1209.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The minister sitting in the center, what does he do? He sends a special representative to solve the problems of that—",
+   "terms": []
+  },
+  {
+   "start": 1209.98,
+   "end": 1221.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? The town, right? Meaning, a mayor or the governor, or any—any administrative personality there, says, \"My capabilities do not allow me to solve your problems.\"",
+   "terms": []
+  },
+  {
+   "start": 1221.98,
+   "end": 1224.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does the minister do?",
+   "terms": []
+  },
+  {
+   "start": 1224.98,
+   "end": 1235.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? He sends a special representative to him, who says, \"Look, because any problem there, try what?\"",
+   "terms": []
+  },
+  {
+   "start": 1235.98,
+   "end": 1246.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some times, you find even the special representative can solve the problem or cannot? So, what does he do?",
+   "terms": []
+  },
+  {
+   "start": 1246.98,
+   "end": 1249.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He must attend what? In reality.",
+   "terms": []
+  },
+  {
+   "start": 1249.98,
+   "end": 1255.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some times, the minister himself attends, saying, \"By God, my capability is at this amount. Who must come to solve the problem?\"",
+   "terms": []
+  },
+  {
+   "start": 1255.98,
+   "end": 1257.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The President of the Republic.",
+   "terms": []
+  },
+  {
+   "start": 1257.98,
+   "end": 1263.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says to him, \"This is my competence?\" He says, \"Yes, this is my competency. I don't have competency more than this. So, can I solve the problem or not?\"",
+   "terms": []
+  },
+  {
+   "start": 1263.98,
+   "end": 1272.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "\"I cannot.\" Huh? \"I cannot. Who must come? The one who has the competence.\"",
+   "terms": []
+  },
+  {
+   "start": 1272.98,
+   "end": 1276.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He might go to the President of the Republic, and he goes to this.",
+   "terms": []
+  },
+  {
+   "start": 1276.98,
+   "end": 1280.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it solved or not? Some times they say, \"By God, this is beyond my competence. The ruler must come himself and solve it.\"",
+   "terms": []
+  },
+  {
+   "start": 1280.98,
+   "end": 1288.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not that he sends someone, but rather, what? He himself, the ruler, attends and presides.",
+   "terms": []
+  },
+  {
+   "start": 1288.98,
+   "end": 1301.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose the administrative group until he solves it. The Christian theory thinks like this.",
+   "terms": []
+  },
+  {
+   "start": 1301.98,
+   "end": 1305.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say, \"Why do the prophets not send?\" He says, \"Ah, human corruption reached a stage where God Himself must come to solve the problem.\"",
+   "terms": []
+  },
+  {
+   "start": 1305.98,
+   "end": 1314.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, did I manage to get the idea across to the dears or not?",
+   "terms": []
+  },
+  {
+   "start": 1314.98,
+   "end": 1326.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Corruption appeared in the land and sea [al-Rum 30:41]. Well, Allah Almighty has several ways to solve the problem.",
+   "terms": []
+  },
+  {
+   "start": 1326.98,
+   "end": 1336.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first way is to send a special representative, who is whom? The prophets.",
+   "terms": []
+  },
+  {
+   "start": 1336.98,
+   "end": 1346.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the belief of Christianity and—sorry, the belief of Islam and Judaism. Not Judaism.",
+   "terms": []
+  },
+  {
+   "start": 1346.98,
+   "end": 1356.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in a general way, Christianity, what does it think? It says, \"No, this issue cannot be solved through an ambassador and a prophet. No, someone must come.\"",
+   "terms": []
+  },
+  {
+   "start": 1356.98,
+   "end": 1369.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? He is by himself, but he wants to address them, so he must appear in any form? In a human form. Otherwise, if he does not appear in a form, can he speak with them or not?",
+   "terms": []
+  },
+  {
+   "start": 1369.98,
+   "end": 1380.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, he cannot. Is the Christian theory clear now, which we are discussing, and this has philosophy? Meaning, it has philosophical research and theological research.",
+   "terms": []
+  },
+  {
+   "start": 1380.98,
+   "end": 1392.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you say that, \"What is the evidence? That is another research, but I am trying to bring you—\" It is said, listen to me well, and this is a subtle example.",
+   "terms": []
+  },
+  {
+   "start": 1392.98,
+   "end": 1408.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is said that one of the deniers of the issue of the incarnation of God, of the incarnation of God in a human form, as you Christians believe,",
+   "terms": []
+  },
+  {
+   "start": 1408.98,
+   "end": 1413.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "denier, says, \"There is no necessity for that.\"",
+   "terms": []
+  },
+  {
+   "start": 1413.98,
+   "end": 1420.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "\"No, the intermediary also can solve the problem, and he is the prophet.\"",
+   "terms": []
+  },
+  {
+   "start": 1420.98,
+   "end": 1426.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, who can answer you from among the Christian scholars?",
+   "terms": []
+  },
+  {
+   "start": 1426.98,
+   "end": 1438.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, it must be in your mind, the Hindus also, like this, believe that the—what is his name?",
+   "terms": []
+  },
+  {
+   "start": 1438.95,
+   "end": 1438.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Vishnu?",
+   "terms": []
+  },
+  {
+   "start": 1438.95,
+   "end": 1443.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "embodied, yes? The Buddha?",
+   "terms": []
+  },
+  {
+   "start": 1443.95,
+   "end": 1456.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, my point is that this is not specific to Christianity, in Hinduism also, and in some other beliefs like this, that incarnation... so you know, the theory of the manifestations of the mystics is close to this. Anyway, I do not want to go into the mystics.",
+   "terms": []
+  },
+  {
+   "start": 1456.95,
+   "end": 1462.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "\"And for God is a greater sign than you.\" [Al-Baqara 2:164]",
+   "terms": []
+  },
+  {
+   "start": 1462.95,
+   "end": 1471.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, \"And for God...\" rather—now I do not want to enter this research in this context, because it will branch out now, it is not our research, as we are not talking about that.",
+   "terms": []
+  },
+  {
+   "start": 1471.95,
+   "end": 1481.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is said that they asked him, and he did not answer, but they found that he strikes for him, and does an action that embodies this meaning for him.",
+   "terms": []
+  },
+  {
+   "start": 1481.95,
+   "end": 1493.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This person was an emperor, and he was an important personality, and he had a small son whom he loved with an intense love.",
+   "terms": []
+  },
+  {
+   "start": 1493.95,
+   "end": 1496.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So they rode the sea.",
+   "terms": []
+  },
+  {
+   "start": 1496.95,
+   "end": 1501.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This group wanted to answer him.",
+   "terms": []
+  },
+  {
+   "start": 1501.95,
+   "end": 1511.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So from afar, they also rode what resembles his son in the vessel.",
+   "terms": []
+  },
+  {
+   "start": 1511.95,
+   "end": 1523.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not his son. So from afar this emperor, or the president, or the leader, when he saw—saw it imagined as whom? His son.",
+   "terms": []
+  },
+  {
+   "start": 1523.95,
+   "end": 1525.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he walks with him.",
+   "terms": []
+  },
+  {
+   "start": 1525.95,
+   "end": 1535.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the way, those who want to bring this emperor, what did they do? They pushed this child into what? Into the water.",
+   "terms": []
+  },
+  {
+   "start": 1535.95,
+   "end": 1544.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That person, the emperor, sees that who fell in the water?",
+   "terms": []
+  },
+  {
+   "start": 1544.95,
+   "end": 1555.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His son. So without thinking and without looking at his position, he threw himself into what?",
+   "terms": []
+  },
+  {
+   "start": 1555.95,
+   "end": 1557.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Into the water to save whom?",
+   "terms": []
+  },
+  {
+   "start": 1557.95,
+   "end": 1564.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To save his son. So when he reached there, he found that this is not his son, but rather he is...",
+   "terms": []
+  },
+  {
+   "start": 1564.95,
+   "end": 1568.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "similar. So he wanted to object to them, and they said: Do not object.",
+   "terms": []
+  },
+  {
+   "start": 1568.95,
+   "end": 1573.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We ask you this question, and it is that...",
+   "terms": []
+  },
+  {
+   "start": 1573.95,
+   "end": 1583.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "if he was not your son, and he fell from the ship, would you throw yourself, or would you tell your aides to save him? Which of them?",
+   "terms": []
+  },
+  {
+   "start": 1583.95,
+   "end": 1586.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": []
+  },
+  {
+   "start": 1586.95,
+   "end": 1591.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Certainly, you were not the one throwing yourself. Why did you throw yourself?",
+   "terms": []
+  },
+  {
+   "start": 1591.95,
+   "end": 1603.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because, relatively to you, this child is important to the degree that you throw yourself in the waves of the sea to save him.",
+   "terms": []
+  },
+  {
+   "start": 1603.95,
+   "end": 1610.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God found that He cannot save humans except by throwing Himself in the middle of humans.",
+   "terms": []
+  },
+  {
+   "start": 1610.95,
+   "end": 1621.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This theory, I told you, now the theory is one, and application is another. I am not talking about that.",
+   "terms": []
+  },
+  {
+   "start": 1621.95,
+   "end": 1635.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this is the theory, do not imagine that it is a theory—what nonsense! A man has several imaginations, building on specific imaginations, and he has a claim, he has evidence, and that is the end of the matter.",
+   "terms": []
+  },
+  {
+   "start": 1635.95,
+   "end": 1648.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my beloved, from the most, rather the most important source among the traditional approach, what is it?",
+   "terms": []
+  },
+  {
+   "start": 1648.95,
+   "end": 1659.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tell me, what is it? It is revelation, and he is the ruler over sensory and...",
+   "terms": []
+  },
+  {
+   "start": 1659.95,
+   "end": 1661.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "reason.",
+   "terms": [
+    "العقل"
+   ]
+  },
+  {
+   "start": 1661.95,
+   "end": 1675.95,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Silence]",
+   "terms": []
+  },
+  {
+   "start": 1675.95,
+   "end": 1684.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear? And from here, my beloved, we must know...",
+   "terms": []
+  },
+  {
+   "start": 1684.95,
+   "end": 1688.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, there are other sources, I will clarify now.",
+   "terms": []
+  },
+  {
+   "start": 1688.95,
+   "end": 1704.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, the third source in the traditional approach, what is it? Revelation. But know, neither revelation in the sense—or the first source, nor revelation—let me express, or manifestation, the manifestation of the Truth, or He manifested Himself, what? To the—by the second source—",
+   "terms": []
+  },
+  {
+   "start": 1704.95,
+   "end": 1711.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "this is not for anyone to appoint his time, his place, his person.",
+   "terms": []
+  },
+  {
+   "start": 1711.95,
+   "end": 1715.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is from the most important characteristics of prophethood.",
+   "terms": []
+  },
+  {
+   "start": 1715.95,
+   "end": 1720.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, now we speak about the first source of prophecy. Keep your mind with me—for the third source.",
+   "terms": []
+  },
+  {
+   "start": 1720.95,
+   "end": 1727.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that the person says, \"I want to be a prophet,\" or God makes him a prophet?",
+   "terms": []
+  },
+  {
+   "start": 1727.95,
+   "end": 1731.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, is it connected to the recipient or the agent?",
+   "terms": []
+  },
+  {
+   "start": 1731.95,
+   "end": 1737.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Prophethood: \"God knows best where He places His message.\" [Al-An'am 6:124]",
+   "terms": []
+  },
+  {
+   "start": 1737.95,
+   "end": 1745.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Personally. After? Times. What time does God send a prophet, and what time does He not send? This is subordinate to Him.",
+   "terms": []
+  },
+  {
+   "start": 1745.95,
+   "end": 1750.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can anyone interfere in this? No, they cannot. No, they cannot.",
+   "terms": []
+  },
+  {
+   "start": 1750.95,
+   "end": 1756.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Places. What place does He send a prophet in, what place does He not send?",
+   "terms": []
+  },
+  {
+   "start": 1756.95,
+   "end": 1764.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All these characteristics are outside that specific person,",
+   "terms": []
+  },
+  {
+   "start": 1764.95,
+   "end": 1773.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or the one who appeared, God—the one who appeared in His form...",
+   "terms": []
+  },
+  {
+   "start": 1773.95,
+   "end": 1779.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All of it is connected to me. I appoint the time, I appoint the place, I appoint the person, I appoint, I appoint.",
+   "terms": []
+  },
+  {
+   "start": 1779.95,
+   "end": 1790.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, that person, what is—did he take this behavior, knows, does not know, went—ever, every entry, all of them from where? From Him.",
+   "terms": []
+  },
+  {
+   "start": 1790.95,
+   "end": 1799.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am clarifying these particularities so that when I move to the fourth source, it will be clear to you, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 1799.95,
+   "end": 1805.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, is the third source clear? What about the fourth source?",
+   "terms": []
+  },
+  {
+   "start": 1805.95,
+   "end": 1816.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we said the senses and experience first, the reason second, revelation third. Now either by the first source, or by the source—",
+   "terms": []
+  },
+  {
+   "start": 1816.95,
+   "end": 1818.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "pay close attention.",
+   "terms": []
+  },
+  {
+   "start": 1818.95,
+   "end": 1824.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth source, and it is the unveiling and witnessing of the gnostic.",
+   "terms": []
+  },
+  {
+   "start": 1824.95,
+   "end": 1831.95,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Silence]",
+   "terms": []
+  },
+  {
+   "start": 1831.95,
+   "end": 1844.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostic claims, regardless of whether he is truthful or what? That is, true or false, matching the reality or not matching the reality? I am not talking about this.",
+   "terms": []
+  },
+  {
+   "start": 1844.95,
+   "end": 1855.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He claims, and in him is the truth of the informants, meaning he is truthful,",
+   "terms": []
+  },
+  {
+   "start": 1855.95,
+   "end": 1874.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "saying: I see what you do not see, and I hear what you do not. As we believe in the Commander of the Faithful (peace be upon him), what did he say? As the Messenger of God said to him, as in Nahj al-Balagha: \"Indeed, you see what I see, and you hear what I hear, except that you are not a prophet.\" End of quote.",
+   "terms": []
+  },
+  {
+   "start": 1874.95,
+   "end": 1898.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Question: When he sees and hears what we do not see, can he also—what?—inform us about matters that we can see or cannot see? We can, through the first source and the second source, reach them, or we cannot? We cannot.",
+   "terms": []
+  },
+  {
+   "start": 1898.95,
+   "end": 1903.95,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Silence]",
+   "terms": []
+  },
+  {
+   "start": 1903.95,
+   "end": 1929.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, dear ones, researches were raised that we used to expect—that is, we are successful, and with great sorrow, we are not successful to speak in the philosophy of the gnostic methodology, which is: That the source of gnostic observations, the source, which is the truth, with the observation of the prophet, is one or different?",
+   "terms": []
+  },
+  {
+   "start": 1929.95,
+   "end": 1936.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which of them? Two directions exist.",
+   "terms": []
+  },
+  {
+   "start": 1936.95,
+   "end": 1942.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Like Otto, the Molana believes that they are two truths. This experience is other than that experience; this witnessing is other than that—",
+   "terms": []
+  },
+  {
+   "start": 1942.95,
+   "end": 1945.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "witnessing. Of course, I do not accept this. In any case, it is in its place.",
+   "terms": []
+  },
+  {
+   "start": 1945.95,
+   "end": 1951.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, pay attention to me well, they are two different, and the other says no, from the point of view of truth, they are one.",
+   "terms": []
+  },
+  {
+   "start": 1951.95,
+   "end": 1956.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One. Yes, the difference between them is that he may be infallible, and he may not be infallible.",
+   "terms": []
+  },
+  {
+   "start": 1956.95,
+   "end": 1961.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he is infallible, then what he informs of is matching to reality.",
+   "terms": []
+  },
+  {
+   "start": 1961.95,
+   "end": 1970.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he is not infallible, then perhaps what he informs of is not matching to reality.",
+   "terms": []
+  },
+  {
+   "start": 1970.95,
+   "end": 1977.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, what is the truth? The truth of revelation and the truth of unveiling and gnostic witnessing, what is it?",
+   "terms": []
+  },
+  {
+   "start": 1977.95,
+   "end": 1983.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One.",
+   "terms": []
+  },
+  {
+   "start": 1983.95,
+   "end": 1986.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, what is the difference between them and prophethood?",
+   "terms": []
+  },
+  {
+   "start": 1986.95,
+   "end": 1994.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first difference I referred to: that prophecy, we say, what is it? Infallible, whereas the gnostic is infallible and not infallible? Not infallible.",
+   "terms": []
+  },
+  {
+   "start": 1994.95,
+   "end": 1997.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A more important difference, pay attention well.",
+   "terms": []
+  },
+  {
+   "start": 1997.95,
+   "end": 2020.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is: so that it is revealed to a person other than a prophet, to be revealed to him and he hears what other people do not hear and see what other people do not see, must there be behavior, athleticism, and preliminaries, or not?",
+   "terms": []
+  },
+  {
+   "start": 2020.95,
+   "end": 2039.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, dear ones, directions are found. The first direction says, \"Yes, the gnostic does not happen, witnessing does not happen for the gnostic except if what? Behavior, athleticism, and—and—and—what a great deal until he reaches.\"",
+   "terms": []
+  },
+  {
+   "start": 2039.95,
+   "end": 2046.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And they express about that that it is a necessary condition for unveiling.",
+   "terms": []
+  },
+  {
+   "start": 2046.95,
+   "end": 2054.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And some say—pay attention!—says it is a necessary condition, but it is not sufficient.",
+   "terms": []
+  },
+  {
+   "start": 2054.95,
+   "end": 2067.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And some say, the theory says, \"No, the behavior and athleticism are a necessary and sufficient condition for the unveiling of what? Realms of the malakut.",
+   "terms": []
+  },
+  {
+   "start": 2067.95,
+   "end": 2076.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, the realms that you, you can see them, you can by force see them, indeed you see them or do not see them?",
+   "terms": []
+  },
+  {
+   "start": 2076.95,
+   "end": 2087.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for unlike the senses and experience, you, by force, I mean, you have a sense and experience. As for, by force, you have a malakuti unveiling, or not found?",
+   "terms": []
+  },
+  {
+   "start": 2087.95,
+   "end": 2094.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? You by force can, when can you convert the force into actuality?",
+   "terms": []
+  },
+  {
+   "start": 2094.95,
+   "end": 2102.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By behavior and athleticism. And by this, prophethood is distinguished from what?",
+   "terms": []
+  },
+  {
+   "start": 2102.95,
+   "end": 2112.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the unveiling of the gnostic, which is that the unveiling of the gnostic is connected to the behavior of whom? So it is in his hand, not in the hand of what? In the hand of God.",
+   "terms": []
+  },
+  {
+   "start": 2112.95,
+   "end": 2116.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a divine Sunna.",
+   "terms": []
+  },
+  {
+   "start": 2116.95,
+   "end": 2121.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, \"You, if you come in this path, it is revealed to you.\"",
+   "terms": []
+  },
+  {
+   "start": 2121.95,
+   "end": 2130.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You—pay attention well!—you, if you walk in this path, you reach from Karbala to Najaf, you reach.",
+   "terms": []
+  },
+  {
+   "start": 2130.95,
+   "end": 2141.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this behavior is a necessary and sufficient condition for reaching what? To the goal, to the target.",
+   "terms": []
+  },
+  {
+   "start": 2141.95,
+   "end": 2145.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Prophethood was in his hand or in the hand of God?",
+   "terms": []
+  },
+  {
+   "start": 2145.95,
+   "end": 2151.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for here, the unveiling of truths and the unveiling of witnessing is in the hand of the gnostic, or is it not in his hand?",
+   "terms": []
+  },
+  {
+   "start": 2151.95,
+   "end": 2159.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the original difference between the third source and the gnostic source, what?",
+   "terms": []
+  },
+  {
+   "start": 2159.39,
+   "end": 2166.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Between the third source and the fourth source?",
+   "terms": [
+    "المنبع الثالث",
+    "المنبع الرابع"
+   ]
+  },
+  {
+   "start": 2166.39,
+   "end": 2176.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because for the third source, we said, there is no time, no place, no person in the hand of—",
+   "terms": [
+    "المنبع الثالث",
+    "القاضي"
+   ]
+  },
+  {
+   "start": 2176.39,
+   "end": 2186.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the hand of the judge. Whereas here, time, place, person, all of them in the hand of whom?",
+   "terms": [
+    "الزمان",
+    "المكان",
+    "الشخص"
+   ]
+  },
+  {
+   "start": 2186.39,
+   "end": 2196.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the hand of the gnostic.",
+   "terms": [
+    "العارف"
+   ]
+  },
+  {
+   "start": 2196.39,
+   "end": 2214.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, you want to make, if you looked—listen to me well—if you looked into the identity of unveiling, you have a single source, whether it is for the Prophet or for whom?",
+   "terms": [
+    "هوية",
+    "الانكشاف",
+    "النبي",
+    "العارف"
+   ]
+  },
+  {
+   "start": 2214.39,
+   "end": 2232.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the gnostic. And from here, some mentioned that we do not suffice with sensory and intellectual [faculties]; we say what?",
+   "terms": [
+    "الحس",
+    "العقل",
+    "الكشف"
+   ]
+  },
+  {
+   "start": 2232.39,
+   "end": 2248.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, is that clear? This is if we look at what? At the reality of unveiling. But if we look at the path to reach it, there cannot be two sources: the third source from the [divine] agent, and the fourth source from whom?",
+   "terms": [
+    "حقيقة",
+    "الانكشاف",
+    "الفاعل",
+    "القاضي"
+   ]
+  },
+  {
+   "start": 2248.39,
+   "end": 2266.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the judge. And from here you find in the words of these people, when they come to the traditionalist approach, some say that the traditionalist approach has four sources; some say its sources have what?",
+   "terms": [
+    "الاتجاه التقليدي",
+    "المصادر"
+   ]
+  },
+  {
+   "start": 2266.39,
+   "end": 2290.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Three. Why the difference? The difference is with regard to these two matters. The conclusion we arrive at, dear ones—keep your minds with me, dear ones—",
+   "terms": [
+    "النتيجة",
+    "الانسان",
+    "الحديثي"
+   ]
+  },
+  {
+   "start": 2290.39,
+   "end": 2304.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The conclusion we arrive at is that the modern human being does not accept except what he has reached through sense or intellect.",
+   "terms": [
+    "الانسان",
+    "الحداثي",
+    "حسا",
+    "عقلا"
+   ]
+  },
+  {
+   "start": 2304.39,
+   "end": 2326.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the traditional human being—what?—sensation, intellect, and تقليد (following a jurist) – he follows someone; he follows him. Meaning, you, when you say, if you do such and such, then your reward is such and such; if you do such and such, then your punishment is such and such—",
+   "terms": [
+    "التقليد",
+    "حسا",
+    "عقلا",
+    "ثوابك"
+   ]
+  },
+  {
+   "start": 2326.39,
+   "end": 2338.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This can you sense? You can or cannot? Can you infer it intellectually?",
+   "terms": [
+    "الأعمى",
+    "البصير"
+   ]
+  },
+  {
+   "start": 2338.39,
+   "end": 2346.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The blind—if he wants to walk, who takes him by the hand? And goes with him wherever he wants.",
+   "terms": [
+    "الأعمى",
+    "بيده"
+   ]
+  },
+  {
+   "start": 2346.39,
+   "end": 2364.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says to him, \"No, do not stumble here, because here there is a pit you will fall into.\" And he accepts, or does not accept?",
+   "terms": [
+    "تأخذ",
+    "حفرة",
+    "يتقبل"
+   ]
+  },
+  {
+   "start": 2364.39,
+   "end": 2386.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He cannot object and say, \"And who said that there is a pit?\" He says, \"I see a pit; you see it or do not see it?\" And he accepts from him.",
+   "terms": [
+    "يعترض",
+    "حفرة"
+   ]
+  },
+  {
+   "start": 2386.39,
+   "end": 2404.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is a traditionalist following a follower. And therefore, if you remember, as we previously said about the modern human being, the distance of traditionalism is present or not present?",
+   "terms": [
+    "التقليد",
+    "الحداثي",
+    "الاتجاه"
+   ]
+  },
+  {
+   "start": 2404.39,
+   "end": 2417.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not present. And this is in contrast to the traditional human being and in the traditional approach.",
+   "terms": [
+    "التقليدي",
+    "الاتجاه"
+   ]
+  },
+  {
+   "start": 2417.39,
+   "end": 2430.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the strange thing is that the more imitation increases for him, the more he believes this direction that he is what? Most perfect.",
+   "terms": [
+    "تقليد",
+    "أكثر",
+    "كمالا"
+   ]
+  },
+  {
+   "start": 2430.39,
+   "end": 2446.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Without—ah, excellent—it is in his knowledge as well. Of course, many of the issues are like this; many of the issues are not substantiated; rather, you follow them.",
+   "terms": [
+    "الحرام",
+    "القضايا",
+    "مستدلة",
+    "تتبعه"
+   ]
+  },
+  {
+   "start": 2446.39,
+   "end": 2460.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By whatever proof it is. Can the Prophet be able to say to him, \"I am receiving revelation, what is the reality of the revelation that I receive?\" Or can he not?",
+   "terms": [
+    "النبي",
+    "يوحى",
+    "حقيقة",
+    "الوحي"
+   ]
+  },
+  {
+   "start": 2460.39,
+   "end": 2471.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can he or can he not? Ha? What is the state in which the modality of revelation happens? Can he convey it to you or not?",
+   "terms": [
+    "الحالة",
+    "كيفية",
+    "الوحي"
+   ]
+  },
+  {
+   "start": 2471.39,
+   "end": 2481.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a sentence of the instances, dear ones, that the claimant claims and cannot establish to you proof of the claim.",
+   "terms": [
+    "المعي",
+    "يدعي",
+    "يستطيع",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2481.39,
+   "end": 2505.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Except the interpretation of the dream as a dream. That—that after this, after this, it is indeed—I am speaking of power—ah, this, after, what is it? Is he a traditionalist or not a traditionalist?",
+   "terms": [
+    "تأويل",
+    "بالفعل",
+    "القوة",
+    "مقلد"
+   ]
+  },
+  {
+   "start": 2505.39,
+   "end": 2531.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not a traditionalist, because he sees what he sees. So, the vision of the malakut (heavenly realm) relative to him—is it by power or by deed?",
+   "terms": [
+    "مقلد",
+    "يرى",
+    "الملكوت",
+    "بالقوة"
+   ]
+  },
+  {
+   "start": 2531.39,
+   "end": 2540.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is by deed! Therefore, does he imitate or not imitate?",
+   "terms": [
+    "بالفعل",
+    "يقلد"
+   ]
+  },
+  {
+   "start": 2540.39,
+   "end": 2559.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When is imitation? When he does not see the pit; the seer says, \"Do not go to the straight, go to the right.\" Why? He says, \"Straight, there is a pit you will fall into.\"",
+   "terms": [
+    "التقليد",
+    "الحفرة",
+    "المستقيم",
+    "اليمين"
+   ]
+  },
+  {
+   "start": 2559.39,
+   "end": 2574.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you are between two things: either you say, \"No, I do not trust you, I have no proof of what you are saying.\"",
+   "terms": [
+    "أثق",
+    "دليل",
+    "ماتقول"
+   ]
+  },
+  {
+   "start": 2574.39,
+   "end": 2590.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, \"Establish a proof for me.\" He says, \"I cannot establish a proof for you. Your proof is this: walk, O my lord, and when you fall in the pit, you will understand that I am what?",
+   "terms": [
+    "أقم",
+    "الدليل",
+    "تمشي",
+    "الحفرة"
+   ]
+  },
+  {
+   "start": 2590.39,
+   "end": 2612.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Honest.\" This is a major disaster, because in the hereafter we will understand that this what we did was where? In hellfire? We say, \"Now we have known that it was a right.\" What is the use after that?",
+   "terms": [
+    "صادق",
+    "طامة",
+    "الآخرة",
+    "جهنم"
+   ]
+  },
+  {
+   "start": 2612.39,
+   "end": 2623.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, you from now on must, what? Believe and imitate. Finished.",
+   "terms": [
+    "تصدق",
+    "تقلل"
+   ]
+  },
+  {
+   "start": 2623.39,
+   "end": 2650.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you ask, \"Why?\" He says, \"Do not. What do you want from me?\" I am telling you, I am the one who—I say, I am a prophet—I am telling you, this what?",
+   "terms": [
+    "تسال",
+    "لماذا",
+    "تطلب"
+   ]
+  },
+  {
+   "start": 2650.39,
+   "end": 2672.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Leads you to what? To the pit of Hell, to the fire of Hell.",
+   "terms": [
+    "يودي بك",
+    "حفرة",
+    "جهنم",
+    "نار"
+   ]
+  },
+  {
+   "start": 2672.39,
+   "end": 2691.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know if I can convey ideas to the dear ones or not. And therefore, from the most important characteristics of the traditional human being, or the traditional approach, is what?",
+   "terms": [
+    "أوصل",
+    "الأفكار",
+    "الخصائص",
+    "التقليدي"
+   ]
+  },
+  {
+   "start": 2691.39,
+   "end": 2706.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? It is reliance upon what he cannot prove that he is truthful, or is not truthful.",
+   "terms": [
+    "الاعتماد",
+    "يثبت",
+    "صادق"
+   ]
+  },
+  {
+   "start": 2706.39,
+   "end": 2726.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you accept it. And the source of guidance—who? The Prophet, the Ahl al-Bayt, and so on—you accept.",
+   "terms": [
+    "تقبل",
+    "الهدى",
+    "النبي",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2726.39,
+   "end": 2746.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, is it clear, dear ones? The traditional direction—where does it go? So that you find another system, other, dear ones? No. A question: Can the modern [human] be traditional or not? Religious or not? Can he?",
+   "terms": [
+    "الاتجاه",
+    "التقليدي",
+    "النظام",
+    "الحداثي"
+   ]
+  },
+  {
+   "start": 2746.39,
+   "end": 2773.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, no. And therefore, enlightened religious thought, modern religious thought—now, these are what? Contradictory, Maulana, because when it becomes modern, can it be of this meaning religiously or not? No, cannot.",
+   "terms": [
+    "التنويري",
+    "الديني",
+    "الحداثي",
+    "المتناقض"
+   ]
+  },
+  {
+   "start": 2773.39,
+   "end": 2788.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God reward you, thank you very much. Ah, thank you, this is what I said in what—in what preceded. I said, except if you change the content of what?",
+   "terms": [
+    "جزاك الله",
+    "الخير",
+    "المحتوى"
+   ]
+  },
+  {
+   "start": 2788.39,
+   "end": 2826.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Religion. This is what some of the contemporaries did, who said that, no, do not say religion, say spiritual values. Modern spiritual, not modern what? Religious. Religion invites to meaning.",
+   "terms": [
+    "الدين",
+    "المعاصرين",
+    "الروحية",
+    "الحداثوي"
+   ]
+  }
+ ]
+}

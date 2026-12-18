@@ -1,0 +1,3045 @@
+{
+ "id": "zWT48Kr5i1I",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T18:13:03.753916Z",
+ "duration": 3117.84,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 722.762,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T18:13:03.753916Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 722.762,
+   "end": 1443.9850000000001,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T18:13:03.753916Z",
+   "problem": null,
+   "segment_count": 110
+  },
+  {
+   "start": 1443.9850000000001,
+   "end": 2163.01,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T18:13:03.753916Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 2163.01,
+   "end": 2884.4,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T18:13:03.753916Z",
+   "problem": null,
+   "segment_count": 92
+  },
+  {
+   "start": 2884.4,
+   "end": 3117.84,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T18:13:03.753916Z",
+   "problem": null,
+   "segment_count": 33
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 30.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Compassionate, the Merciful. In Him we seek aid, and peace and blessings be upon Muhammad and his pure and immaculate family.",
+   "terms": []
+  },
+  {
+   "start": 30.0,
+   "end": 43.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God send blessings upon Muhammad and the family of Muhammad, and hasten their relief. The sixth question:",
+   "terms": []
+  },
+  {
+   "start": 43.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do we read the scriptural text (nass) dini? We have before us a scriptural text (nass dini)—most commonly this text is the Noble Qur'an or the narrational texts (al-nusus al-riwa'iyya).",
+   "terms": []
+  },
+  {
+   "start": 58.0,
+   "end": 85.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no other religious scriptural text behind the Noble Qur'an and the narrational texts. Yes, behind these two there exists religious thought, and religious thought is human thought, conditioned, non-sacred, mutable, and so on.",
+   "terms": []
+  },
+  {
+   "start": 85.0,
+   "end": 104.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are not speaking now about how we read the thought of others. Perhaps if it becomes appropriate we will point to that, but now we are concerned with what? With how we read the scriptural religious text (al-nass al-dini).",
+   "terms": []
+  },
+  {
+   "start": 104.0,
+   "end": 116.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the reading that we believe to be correct in our era for the scriptural religious text (al-nass al-dini)?",
+   "terms": []
+  },
+  {
+   "start": 116.0,
+   "end": 132.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You may remember that in the introduction to these debates—we said it like this: We said in Mafasil Islah al-Fikr al-Shi'i (The Joints of Reforming Shi'i Thought), in the book Mafasil Islah al-Fikr al-Shi'i, there, on page six, we said this:",
+   "terms": []
+  },
+  {
+   "start": 132.0,
+   "end": 158.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said, and therefore we emphasized in various occasions that we do not need a new Sacred Law (Shari'a), we do not need a new religion. Why do not we need? Because of the invalidity of the subject, because this is the final Sacred Law (Shari'a) according to what is established among us in theology (kalam), that there is a Sacred Law (Shari'a) after this Sacred Law (Shari'a) or not?",
+   "terms": []
+  },
+  {
+   "start": 158.0,
+   "end": 174.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if your Excellency believed that there is another Sacred Law (Shari'a), that is another discussion. But we are starting from this fundamental subject, that there is another Sacred Law (Shari'a) or this Sacred Law (Shari'a) is the final Sacred Law (Shari'a), dear ones?",
+   "terms": []
+  },
+  {
+   "start": 174.0,
+   "end": 190.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now this question comes: How do we read this Sacred Law (Shari'a) and these religious sources of knowledge? Because, once again, I am not saying how we read this religion, we read this Sacred Law (Shari'a) because religion what is it?",
+   "terms": []
+  },
+  {
+   "start": 190.0,
+   "end": 211.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Religion is one, and religion with God is Islam. We do not need a new Sacred Law (Shari'a), rather we need a new reading of the religious sources of knowledge, not the words of the scholars. The words of the scholars are actually stripped of our calculations.",
+   "terms": []
+  },
+  {
+   "start": 211.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does",
+   "terms": []
+  },
+  {
+   "start": 235.0,
+   "end": 254.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fame is an argument—successful, God willing. But this has no relation to my research. They said we need a new reading of the religious texts and new applications (the theory of the unity of meaning and the multiplicity of truth).",
+   "terms": []
+  },
+  {
+   "start": 254.0,
+   "end": 274.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, the location of my research on this day is in this issue and the mechanisms for developing the hermeneutic, rational process of independent juristic reasoning (ijtihad). So what are the sciences that we need?",
+   "terms": []
+  },
+  {
+   "start": 274.0,
+   "end": 318.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have positions, an official position. What is the official position? That this knowledge which is called by the term principles of jurisprudence (usul al-fiqh), according to the rules that were refined from the fourth and fifth centuries until our day this, these are the tools we need in the process of hermeneutics in all religious knowledge. This is an opinion, and a respectable opinion, but it is sacred or not sacred? No, brother, it is not sacred; it is an opinion among opinions, we may agree with it and we may disagree with it.",
+   "terms": []
+  },
+  {
+   "start": 318.0,
+   "end": 337.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our belief, if we want to understand what the sciences that we need are, we must return with our memory to the first four centuries.",
+   "terms": []
+  },
+  {
+   "start": 337.0,
+   "end": 347.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we came to the first contracts in the dawn of Islam,",
+   "terms": []
+  },
+  {
+   "start": 347.0,
+   "end": 358.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what was there among the Muslims and the scholars of the Muslims? What was there between them?",
+   "terms": []
+  },
+  {
+   "start": 358.0,
+   "end": 366.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a Qur'an between them, and there is a group of narrations between them, and they act upon them.",
+   "terms": []
+  },
+  {
+   "start": 366.0,
+   "end": 382.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there anything else? Meaning in the first contract, the second contract, the third contract, the limits of these, the fourth contract, there is nothing more than that.",
+   "terms": []
+  },
+  {
+   "start": 382.0,
+   "end": 396.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you, when you return now to the first contracts from the dawn of Islam, you actually do not find a book of any value from that time. You find a book, you find a compilation, you find a codification, absolutely, absolutely you do not find.",
+   "terms": []
+  },
+  {
+   "start": 396.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But from the beginning of the first half, or after the first half of the first century, to the what century? The fourth and fifth.",
+   "terms": []
+  },
+  {
+   "start": 411.0,
+   "end": 426.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was found, dear ones? Meaning now the compilations found among us, let me count them for you.",
+   "terms": []
+  },
+  {
+   "start": 426.0,
+   "end": 433.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sciences of language: How many branches are there under the sciences of language?",
+   "terms": []
+  },
+  {
+   "start": 433.0,
+   "end": 453.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? From grammar, morphology, rhetoric, eloquence, eloquence, and what you will of the sciences, Maulana. Do these have an effect in the first contracts from the dawn of Islam or do they not have an effect?",
+   "terms": []
+  },
+  {
+   "start": 453.0,
+   "end": 466.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Even the Qur'an, Maulana, its punctuation, its movement, etc., it only started after what? After the first half.",
+   "terms": []
+  },
+  {
+   "start": 466.0,
+   "end": 479.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it not like that? You say that Ali asked Imam Amir al-Mu'minin, this is the year 60 and 70 of the Hijra.",
+   "terms": []
+  },
+  {
+   "start": 479.0,
+   "end": 496.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After he asked, applied it, Maulana. Come with us to the sciences of Shari'a: Sciences of Shari'a. Come to the sciences of sciences of what? Hadith.",
+   "terms": []
+  },
+  {
+   "start": 496.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Men, narrators, the science of narrators ('ilm al-rijal), harmonization, wounding and modifying, and dozens of sciences.",
+   "terms": []
+  },
+  {
+   "start": 509.0,
+   "end": 523.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do these have an effect, Maulana, in the dawn of Islam or do they not exist?",
+   "terms": []
+  },
+  {
+   "start": 523.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there an effect? There is no effect. Neither a scholar nor a book, and rather they began after the first century, the second century, the third century, the fourth century, the fifth century, and dozens, nay, hundreds of",
+   "terms": []
+  },
+  {
+   "start": 535.0,
+   "end": 556.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "sciences of hadith. Actually, the sources of hadith, the sources of hadith, when did they form, dear? From the beginning of the first, from the middle of the second century and after that.",
+   "terms": []
+  },
+  {
+   "start": 556.0,
+   "end": 574.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Philosophies, Maulana, philosophical research, theological research, philosophical research, logical research. All these foundations, they were found through the scholars of the Muslims.",
+   "terms": []
+  },
+  {
+   "start": 574.0,
+   "end": 596.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But look carefully at this point. But do not let it go from your mind that these were found and developed by the blessing of translating the sciences of the nations",
+   "terms": []
+  },
+  {
+   "start": 596.0,
+   "end": 611.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "previous. Meaning, books of the Greeks were translated into Arabic or not translated? Books of the Persians were translated into Greek or not translated?",
+   "terms": []
+  },
+  {
+   "start": 611.0,
+   "end": 627.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these entered into the depth of the thought of the scholars of what? The Muslims. And these when they wrote these sciences, meaning the science of principles, the science of hadith, the science of wounding and modifying, the science of exegesis, the science of the Qur'an, philosophy,",
+   "terms": []
+  },
+  {
+   "start": 627.0,
+   "end": 652.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "theology, language, to dozens of the first sciences, all of them were from the creations of their thoughts without them reading anything other than the religious sources, or there were books translated to them that they read them too, either of them?",
+   "terms": []
+  },
+  {
+   "start": 652.0,
+   "end": 666.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is enough for you to know, dear, the logic that now is in our hands is the logic of who, dear?",
+   "terms": []
+  },
+  {
+   "start": 666.0,
+   "end": 677.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Logic of Aristotle, dear. The philosophy that is in our hands now, Sayyid al-Tabataba'i says, not less,",
+   "terms": []
+  },
+  {
+   "start": 677.0,
+   "end": 701.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "now we have 700 philosophical issues, but that which was translated to us from Greece is 200 philosophies, philosophy. So it is very good, scholars of the Muslims, meaning likes of al-Kindi, al-Farabi, and Ibn Sina and those, when they",
+   "terms": []
+  },
+  {
+   "start": 701.0,
+   "end": 713.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "began the philosophical researches, they began it on what foundation, Maulana?",
+   "terms": []
+  },
+  {
+   "start": 713.0,
+   "end": 722.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On an Islamic foundation or a Greek foundation? Greek foundation.",
+   "terms": []
+  },
+  {
+   "start": 722.76,
+   "end": 727.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that not so? We are quoting historical evidence.",
+   "terms": []
+  },
+  {
+   "start": 727.76,
+   "end": 735.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is firstly. Secondly, not only these sciences, what are their sources? Their sources are two.",
+   "terms": []
+  },
+  {
+   "start": 735.76,
+   "end": 750.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first source is the sciences that were translated to us. The second source is the independent juristic reasoning (ijtihad) of the Muslim scholars, which may hit the mark and may miss it.",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 750.76,
+   "end": 759.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By what evidence? By the evidence of this intense divergence among them, otherwise, is the scriptural text (nass) of the religion one or multiple?",
+   "terms": [
+    "nass"
+   ]
+  },
+  {
+   "start": 759.76,
+   "end": 768.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The scriptural text of the religion is one. Why do these people, when they want to understand the scriptural text of the religion, fall into this intense divergence?",
+   "terms": [
+    "nass"
+   ]
+  },
+  {
+   "start": 768.76,
+   "end": 778.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is its origin? Its origin is their independent juristic reasoning (ijtihad), and the origin of these sciences that came to us.",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 778.76,
+   "end": 780.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know if this is clear now, my dear ones.",
+   "terms": []
+  },
+  {
+   "start": 780.76,
+   "end": 788.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the dear ones who want this for reading, I only point to some sources, my dear ones, so that they may review them.",
+   "terms": []
+  },
+  {
+   "start": 793.76,
+   "end": 805.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, my dear ones, this book is entitled Tarikh al-Turath al-'Arabi (History of the Arabic Heritage)",
+   "terms": []
+  },
+  {
+   "start": 805.76,
+   "end": 810.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "by Fuat Sezgin, O our Master (mawlana).",
+   "terms": []
+  },
+  {
+   "start": 810.76,
+   "end": 825.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is in 12 volumes. This researched the history of the sciences: when did they begin, how did they take shape, and to where did they end? To the fourth and fifth centuries AH.",
+   "terms": []
+  },
+  {
+   "start": 825.76,
+   "end": 829.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In 12 volumes, Maulana.",
+   "terms": []
+  },
+  {
+   "start": 829.76,
+   "end": 842.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, I said to you, is related to what, Maulana? History of the Islamic Heritage, related to what?",
+   "terms": []
+  },
+  {
+   "start": 842.76,
+   "end": 851.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is related to what? How did the linguistic sciences take shape?",
+   "terms": []
+  },
+  {
+   "start": 851.76,
+   "end": 862.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is related to the natural sciences, the history of Islamic heritage: alchemy, chemistry, botany, agriculture, Maulana.",
+   "terms": []
+  },
+  {
+   "start": 862.76,
+   "end": 871.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These four parts, Maulana, or five parts, Maulana, are related to poetry, Maulana.",
+   "terms": []
+  },
+  {
+   "start": 871.76,
+   "end": 881.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Poetry, how was it found? This is what Taha Husayn ended up with, that much of this poetry that is in our hands is jahili (pre-Islamic) poetry and poetry that is not.",
+   "terms": []
+  },
+  {
+   "start": 881.76,
+   "end": 884.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Invented, who put it? Who?",
+   "terms": []
+  },
+  {
+   "start": 884.76,
+   "end": 895.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people, but because they used to know that, for example, Imru' al-Qays was such and such, in the house, if it is attributed to Imru' al-Qays, does he walk or not walk, Maulana?",
+   "terms": []
+  },
+  {
+   "start": 895.76,
+   "end": 907.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As they did in Ibn Arabi, as they did in others and others, and now it is present, Maulana, and it is that the book was attributed to other authors until it spread in the sources.",
+   "terms": []
+  },
+  {
+   "start": 907.76,
+   "end": 916.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is also, the dear ones can review these five parts, Maulana, ah, five parts.",
+   "terms": []
+  },
+  {
+   "start": 916.76,
+   "end": 925.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, Maulana, in jurisprudence (fiqh), Maulana, how jurisprudence was formed, and all of it after the first century, huh?",
+   "terms": [
+    "fiqh"
+   ]
+  },
+  {
+   "start": 925.76,
+   "end": 931.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, Maulana, in historical codification, books of history, Maulana.",
+   "terms": []
+  },
+  {
+   "start": 931.76,
+   "end": 935.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Especially what relates to the history of the Prophetic Sunna.",
+   "terms": [
+    "Sunna"
+   ]
+  },
+  {
+   "start": 935.76,
+   "end": 948.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I would like you to go there and read it. There are valuable studies in this field that 80%, 90% of this that is written in the prophetic history, the prophetic biography, what is it?",
+   "terms": []
+  },
+  {
+   "start": 948.76,
+   "end": 959.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Invented, dear ones, a subject with no origin, because it is written in the early second century, no origin for it, no source for it.",
+   "terms": []
+  },
+  {
+   "start": 959.76,
+   "end": 964.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But because he is Ibn Hisham, then what is Ibn Hisham?",
+   "terms": []
+  },
+  {
+   "start": 964.76,
+   "end": 967.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he is al-Ya'qubi, then what is al-Ya'qubi?",
+   "terms": []
+  },
+  {
+   "start": 967.76,
+   "end": 971.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he is al-Tabari, then what is al-Tabari?",
+   "terms": []
+  },
+  {
+   "start": 971.76,
+   "end": 976.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is, Maulana, in historical codification.",
+   "terms": []
+  },
+  {
+   "start": 976.76,
+   "end": 981.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is, Maulana, in the sciences of the Quran and hadith.",
+   "terms": [
+    "hadith"
+   ]
+  },
+  {
+   "start": 981.76,
+   "end": 991.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, the Muslim scholars, may God reward them a thousand, a thousand, actually a million, a million good, Maulana,",
+   "terms": []
+  },
+  {
+   "start": 991.76,
+   "end": 997.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "when they wanted to read the scriptural text (nass) of the religion, what did they do?",
+   "terms": [
+    "nass"
+   ]
+  },
+  {
+   "start": 997.76,
+   "end": 1004.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Firstly, turn to this corner, firstly,",
+   "terms": []
+  },
+  {
+   "start": 1004.76,
+   "end": 1013.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "they relied on their independent juristic reasoning (ijtihad), so they founded the rules and sciences for understanding the scriptural text (nass) of the religion.",
+   "terms": [
+    "ijtihad",
+    "nass"
+   ]
+  },
+  {
+   "start": 1013.76,
+   "end": 1021.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And secondly, they did not depend on the human heritage of others, or did they depend?",
+   "terms": []
+  },
+  {
+   "start": 1021.76,
+   "end": 1022.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": []
+  },
+  {
+   "start": 1022.76,
+   "end": 1026.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They did not depend, Maulana.",
+   "terms": []
+  },
+  {
+   "start": 1026.76,
+   "end": 1034.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To here, is it clear, my dear ones? Question: Now I came, I want to read this scriptural text (nass) of the religion,",
+   "terms": [
+    "nass"
+   ]
+  },
+  {
+   "start": 1034.76,
+   "end": 1042.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Am I supposed to harm myself by reading these in the first, second, third, and fourth centuries and read the scriptural text (nass) of the religion,",
+   "terms": [
+    "nass"
+   ]
+  },
+  {
+   "start": 1042.76,
+   "end": 1048.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or do I need another mechanism?",
+   "terms": []
+  },
+  {
+   "start": 1048.76,
+   "end": 1052.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this mechanism also must be based on two dear things. What are they? Tell me.",
+   "terms": []
+  },
+  {
+   "start": 1052.76,
+   "end": 1055.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 1055.76,
+   "end": 1058.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Firstly, our independent juristic reasoning (ijtihad),",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 1058.76,
+   "end": 1062.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "secondly, the heritage,",
+   "terms": []
+  },
+  {
+   "start": 1062.76,
+   "end": 1065.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "huh? Do not say the West, human heritage.",
+   "terms": []
+  },
+  {
+   "start": 1065.76,
+   "end": 1073.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, let it come from the West or come from the East, or come from India, or come from China, or come from any state, from Africa, it is not important.",
+   "terms": []
+  },
+  {
+   "start": 1073.76,
+   "end": 1077.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The heritage is human.",
+   "terms": []
+  },
+  {
+   "start": 1077.76,
+   "end": 1084.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not say this is a heresy (bid'a), you have not read history.",
+   "terms": [
+    "bid'a"
+   ]
+  },
+  {
+   "start": 1084.76,
+   "end": 1090.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This existing reading also stood upon these two corners.",
+   "terms": []
+  },
+  {
+   "start": 1090.76,
+   "end": 1098.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which corner, my dear ones? Firstly, they founded a set of rules with their independent juristic reasoning (ijtihad),",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 1098.76,
+   "end": 1105.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and according to the requirements of their principles, they founded.",
+   "terms": []
+  },
+  {
+   "start": 1105.76,
+   "end": 1116.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And secondly, did they separate themselves from the human heritage, or did they benefit from the human heritage?",
+   "terms": []
+  },
+  {
+   "start": 1116.76,
+   "end": 1122.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dears, by God, if you were a follower (muqallid) as well, you must do this work.",
+   "terms": [
+    "taqlid"
+   ]
+  },
+  {
+   "start": 1122.76,
+   "end": 1133.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Firstly, you must found, found a set of rules that suit your era.",
+   "terms": []
+  },
+  {
+   "start": 1133.76,
+   "end": 1136.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And secondly, what?",
+   "terms": []
+  },
+  {
+   "start": 1136.76,
+   "end": 1143.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You examine the human heritage, you examine, I do not say follow, you examine,",
+   "terms": []
+  },
+  {
+   "start": 1143.76,
+   "end": 1148.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and on its basis, you choose. Is this good or what?",
+   "terms": []
+  },
+  {
+   "start": 1148.76,
+   "end": 1151.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you in the natural sciences, you do that.",
+   "terms": []
+  },
+  {
+   "start": 1151.76,
+   "end": 1161.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now when in the technology, Maulana, in technology and in the modern technological sciences, you benefit from its heritage or not benefit from its heritage?",
+   "terms": []
+  },
+  {
+   "start": 1161.76,
+   "end": 1164.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is your life, look at it.",
+   "terms": []
+  },
+  {
+   "start": 1164.76,
+   "end": 1170.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why in the human sciences do you want to close the door?",
+   "terms": []
+  },
+  {
+   "start": 1170.76,
+   "end": 1181.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you claim, you say, I want to do Islamic-human sciences, good, no problem, and you could not, and you will not be able.",
+   "terms": []
+  },
+  {
+   "start": 1181.76,
+   "end": 1190.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because these sciences are not generated by a day and night, with the grain of something, with a grain found, with a capsule you swallow it, no,",
+   "terms": []
+  },
+  {
+   "start": 1190.76,
+   "end": 1194.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "this needs a historical historical process.",
+   "terms": []
+  },
+  {
+   "start": 1199.76,
+   "end": 1203.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you understand the phrase once again.",
+   "terms": []
+  },
+  {
+   "start": 1203.76,
+   "end": 1209.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In because some, this phrase, if you had noticed, you would have known our methodology, what it is.",
+   "terms": [
+    "methodology"
+   ]
+  },
+  {
+   "start": 1209.76,
+   "end": 1215.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said, we need a new reading of the texts.",
+   "terms": []
+  },
+  {
+   "start": 1215.76,
+   "end": 1224.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To what else? And mechanisms for the development of the jurisprudential, independent juristic reasoning (ijtihad), and inferential process.",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 1224.76,
+   "end": 1227.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now is it clear to you or not?",
+   "terms": []
+  },
+  {
+   "start": 1227.76,
+   "end": 1230.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is this mechanism?",
+   "terms": []
+  },
+  {
+   "start": 1230.76,
+   "end": 1238.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Until now, the poor students of the seminary (hawza) in the scientific seminary, read what mechanisms, Maulana?",
+   "terms": [
+    "hawza"
+   ]
+  },
+  {
+   "start": 1238.76,
+   "end": 1239.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": []
+  },
+  {
+   "start": 1239.76,
+   "end": 1244.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mechanisms, who reads them?",
+   "terms": []
+  },
+  {
+   "start": 1244.76,
+   "end": 1247.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mechanisms of the third, fourth, and fifth centuries, that's all.",
+   "terms": []
+  },
+  {
+   "start": 1247.76,
+   "end": 1259.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They read mechanisms, al-Shafi'i, al-Ghazali, al-Tusi, al-Mufid, and al-Murtada, and other than that.",
+   "terms": []
+  },
+  {
+   "start": 1259.76,
+   "end": 1261.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are your mechanisms you?",
+   "terms": []
+  },
+  {
+   "start": 1261.76,
+   "end": 1264.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you have something or not, and this?",
+   "terms": []
+  },
+  {
+   "start": 1264.76,
+   "end": 1271.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not in jurisprudence (fiqh), not in language, not in theology (kalam), not in exegesis (tafsir), no, no, no, and other than that.",
+   "terms": [
+    "fiqh",
+    "kalam",
+    "tafsir"
+   ]
+  },
+  {
+   "start": 1271.76,
+   "end": 1274.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a clear example, my dear.",
+   "terms": []
+  },
+  {
+   "start": 1274.76,
+   "end": 1276.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a clear example.",
+   "terms": []
+  },
+  {
+   "start": 1276.76,
+   "end": 1279.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the sciences of the Quran,",
+   "terms": []
+  },
+  {
+   "start": 1279.76,
+   "end": 1282.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "between me and God, the ancients worked.",
+   "terms": []
+  },
+  {
+   "start": 1282.76,
+   "end": 1289.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a book, Al-Ziyada wa al-Ihsan fi Ulum al-Quran (The Addition and Benevolence in the Sciences of the Quran).",
+   "terms": []
+  },
+  {
+   "start": 1289.76,
+   "end": 1296.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To whom? To Aqila bin Aqila al-Makki, who died 1150.",
+   "terms": []
+  },
+  {
+   "start": 1296.76,
+   "end": 1300.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is in 10 volumes, my dear.",
+   "terms": []
+  },
+  {
+   "start": 1300.76,
+   "end": 1306.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, between me and God, our previous scholars worked or did not work? They worked very well,",
+   "terms": []
+  },
+  {
+   "start": 1306.76,
+   "end": 1309.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but according to the requirements",
+   "terms": []
+  },
+  {
+   "start": 1309.76,
+   "end": 1310.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "of their principles.",
+   "terms": []
+  },
+  {
+   "start": 1310.76,
+   "end": 1318.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I now want to read this Quranic text, what are the sciences of the Quran I have?",
+   "terms": []
+  },
+  {
+   "start": 1318.76,
+   "end": 1322.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you teach me in the scientific seminaries (hawza) what sciences of the Quran?",
+   "terms": [
+    "hawza"
+   ]
+  },
+  {
+   "start": 1322.76,
+   "end": 1327.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of the previous centuries, and it was in its time modern,",
+   "terms": []
+  },
+  {
+   "start": 1327.76,
+   "end": 1330.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "am in its time it became what?",
+   "terms": []
+  },
+  {
+   "start": 1330.76,
+   "end": 1331.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": []
+  },
+  {
+   "start": 1331.76,
+   "end": 1337.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ended, the history of benefiting from it.",
+   "terms": []
+  },
+  {
+   "start": 1337.76,
+   "end": 1343.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because these sciences are divine sciences, absolute or human restricted?",
+   "terms": []
+  },
+  {
+   "start": 1343.76,
+   "end": 1353.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Human sciences restricted by their time, by their circumstances, by their culture, and like that.",
+   "terms": []
+  },
+  {
+   "start": 1353.76,
+   "end": 1360.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the claim that I want to claim, what is it?",
+   "terms": []
+  },
+  {
+   "start": 1360.76,
+   "end": 1377.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dears, this is the science of usul (principles of jurisprudence) the one present in our hands, the science of rijal (narrators) present in our hands, the science of kalam (theology) present in our hands, the philosophy present in our hands, the mysticism ('irfan) present in our hands,",
+   "terms": [
+    "usul al-fiqh",
+    "'ilm al-rijal",
+    "kalam",
+    "'irfan"
+   ]
+  },
+  {
+   "start": 1377.76,
+   "end": 1379.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and count what you wish.",
+   "terms": []
+  },
+  {
+   "start": 1379.76,
+   "end": 1388.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These, we read and say: Yes, but is it sufficient, is it sufficient or not sufficient?",
+   "terms": []
+  },
+  {
+   "start": 1388.76,
+   "end": 1390.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not sufficient.",
+   "terms": []
+  },
+  {
+   "start": 1390.76,
+   "end": 1395.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You read it, understand it, but do not restrict yourself to it. Why do we not restrict ourselves to it?",
+   "terms": []
+  },
+  {
+   "start": 1395.76,
+   "end": 1401.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Firstly, because we have our contemporary independent juristic reasoning (ijtihad),",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 1401.76,
+   "end": 1413.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and secondly, we need to know what is the heritage of the other, the human heritage, what did they do?",
+   "terms": []
+  },
+  {
+   "start": 1413.76,
+   "end": 1419.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I found that this point, if it was not in this capacity, but rather, maybe established or something else.",
+   "terms": []
+  },
+  {
+   "start": 1419.76,
+   "end": 1426.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This point, of those who turned to it, Sayyid al-Sistani, Maulana, in his book al-Rafid.",
+   "terms": []
+  },
+  {
+   "start": 1426.76,
+   "end": 1431.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because we, when we find something good, Maulana, be assured, what?",
+   "terms": []
+  },
+  {
+   "start": 1431.76,
+   "end": 1437.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We mention it, with all due respect, only looking at that negative dimension and not looking at the positive dimension.",
+   "terms": []
+  },
+  {
+   "start": 1437.76,
+   "end": 1443.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you look now in all our books, Maulana, we are not quoting and quoting some words of Sayyid al-Sistani.",
+   "terms": []
+  },
+  {
+   "start": 1443.99,
+   "end": 1448.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And do not let anyone say—rather, when we criticize something else, the world stands and does not sit.",
+   "terms": []
+  },
+  {
+   "start": 1448.99,
+   "end": 1464.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at this man in his book al-Rafid, al-Rafid fi 'ilm al-Usul by Sayyid Muneer al-Qatify.",
+   "terms": [
+    "الرافد",
+    "سعيد منير القطيفي"
+   ]
+  },
+  {
+   "start": 1464.99,
+   "end": 1485.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, on page 20, 15, Maulana, he says, \"The roles of foundational thought: the first role, which is the stance of Shi'i scholars from the other intellectual schools...\"",
+   "terms": [
+    "أدوار الفكر الأصولي"
+   ]
+  },
+  {
+   "start": 1485.99,
+   "end": 1503.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...and from the Shi'i scholars influenced by these schools—meaning the third and fourth centuries. The second role, which is about the intellectual conflict between the Usuli school and the Akhbari school.",
+   "terms": [
+    "المدرسة الأصولية",
+    "المدرسة الأخبارية"
+   ]
+  },
+  {
+   "start": 1503.99,
+   "end": 1522.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between you and God, are you in the second century? Shi'i scholars exist, or do they not exist? Shi'i scholars exist. Even in the time of the Prophet and the time of the Commander of the Faithful, are there Usuli Akhbari scholars, Maulana? Where did our Usulism and Akhbarism come from?",
+   "terms": []
+  },
+  {
+   "start": 1522.99,
+   "end": 1536.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third role, which I am adding, Maulana, is the actual stage that we live in: that the period we live in now, based on economic factors—",
+   "terms": []
+  },
+  {
+   "start": 1536.99,
+   "end": 1552.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does he believe in historicality, Sayyid Sistani, or does he not believe? Here it is before you, and the political, it represents the acute conflict between Islamic culture and other cultures on various levels.",
+   "terms": []
+  },
+  {
+   "start": 1552.99,
+   "end": 1568.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, there is no escape from developing the science of jurisprudence (fiqh) and formulating the science of jurisprudence at a level appropriate for contemporary life.",
+   "terms": [
+    "علم الأصول",
+    "صياغة علم الأصول"
+   ]
+  },
+  {
+   "start": 1568.99,
+   "end": 1588.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Amazing! And we have focused in our research on some intellectual sparks that intersect with the movement of developing the science of jurisprudence, how Sayyid—I developed—from benefiting from different sciences, its oldest and...",
+   "terms": []
+  },
+  {
+   "start": 1588.99,
+   "end": 1597.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...meaning the human sciences, like philosophy, the science of law, the science of psychology, and the science of sociology. Then he mentions the philosophical field first.",
+   "terms": [
+    "الفلسفة",
+    "علم القانون",
+    "علم النفس",
+    "علم الاجتماع"
+   ]
+  },
+  {
+   "start": 1597.99,
+   "end": 1609.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, Maulana, the sociological field and social sciences second; then the logical field; then the linguistic field; then the narrative field; then the field, and so on.",
+   "terms": [
+    "الحقل الاجتماعي",
+    "الحقل المنطقي",
+    "الحقل اللغوي",
+    "الحقل الروائي"
+   ]
+  },
+  {
+   "start": 1609.99,
+   "end": 1625.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fields, Maulana, he says, \"Whoever wants to now read the religious text, must be armed with what?\" Huh? And are these sciences of Muslims or of Westerners, Maulana?",
+   "terms": []
+  },
+  {
+   "start": 1625.99,
+   "end": 1639.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And here, practically, I direct my speech to the students of Najaf, Maulana. I say, \"This man, you have him, Maulana, and this is his opinion.\"",
+   "terms": [
+    "طلبة النجف"
+   ]
+  },
+  {
+   "start": 1639.99,
+   "end": 1656.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where are the modern human sciences in the Najaf seminary? Where? Guide us, Maulana, the lesson! Professor—not that he teaches, he is not even acquainted with them!",
+   "terms": [
+    "حوزة النجف"
+   ]
+  },
+  {
+   "start": 1656.99,
+   "end": 1677.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He knows nothing about them! He does not even know their names! This is after between me and God. Do not say that Najaf is run by the marja'iyya of Sayyid al-Sistani?",
+   "terms": [
+    "المرجعية",
+    "السيد السيستاني"
+   ]
+  },
+  {
+   "start": 1677.99,
+   "end": 1701.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why in the Najaf seminary until now is there no trace—not trace of modern human sciences, basically no scope for Qur'anic sciences in the seminary, even old Qur'anic sciences, Maulana? No scope for mysticism ('irfan) in the seminary of Najaf, no scope for theology (kalam) in the seminary of Najaf, no scope for linguistic sciences in the seminary of Najaf, nothing!",
+   "terms": [
+    "علوم القرآن",
+    "العرفان",
+    "علم الكلام"
+   ]
+  },
+  {
+   "start": 1701.99,
+   "end": 1716.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All that exists, what exists? Huh? Huh? You read jurisprudence (fiqh) of principles (usul), my dear! You read jurisprudence existing—you do not find in jurisprudence except the book of purification and the book of Hajj, finished!",
+   "terms": [
+    "الفقه",
+    "أصول الفقه"
+   ]
+  },
+  {
+   "start": 1716.99,
+   "end": 1736.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The book of prayer, the book of Hajj, the book of earnings, as if jurisprudence is what? Just the book of Hajj, Maulana! Just the book of Hajj, so that the professor and the student remain twenty years poor, Maulana!",
+   "terms": []
+  },
+  {
+   "start": 1736.99,
+   "end": 1755.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, my dear, practically, I only raised this—because these discussions, I used to raise them in formal lessons. Sayyid, what do these discussions have to do with it? Therefore, we gave them a title in \"Renewing Religious Thought\": O my dears, these are your banners!",
+   "terms": [
+    "تجديد الفكر الديني"
+   ]
+  },
+  {
+   "start": 1755.99,
+   "end": 1770.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is how they say that the science of principles (usul) must be contemporary—this existing science of principles no longer suffices with contemporary reading.",
+   "terms": [
+    "علم الأصول"
+   ]
+  },
+  {
+   "start": 1770.99,
+   "end": 1789.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now I have a quarter of an hour or twenty minutes, I just want to show you now, basically, there is no trace of these matters in the ancient sciences until a century or two ago, my dears. Let your mind be with me, my dears. Let your mind be practically with me.",
+   "terms": []
+  },
+  {
+   "start": 1789.99,
+   "end": 1801.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the pillars of the religious text (al-nass al-dini)?",
+   "terms": [
+    "النص الديني"
+   ]
+  },
+  {
+   "start": 1801.99,
+   "end": 1815.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The religious text is based on three pillars, my dears: First, the text. The written text.",
+   "terms": []
+  },
+  {
+   "start": 1815.99,
+   "end": 1824.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you have books of hadith, text, what? Written. This is the first pillar.",
+   "terms": [
+    "كتب الحديث"
+   ]
+  },
+  {
+   "start": 1824.99,
+   "end": 1836.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now here we must search: This which was documented as a Qur'anic text or a narrative text, how was it collected?",
+   "terms": []
+  },
+  {
+   "start": 1836.99,
+   "end": 1851.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How was it collected? What are the factors that entered, what? In collecting it? As a Qur'anic text, as what? Narrative, because all of them have an impact in understanding the text.",
+   "terms": []
+  },
+  {
+   "start": 1851.99,
+   "end": 1858.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when we will apply, you will find—now I will not enter—when we will touch the second pillar.",
+   "terms": []
+  },
+  {
+   "start": 1858.99,
+   "end": 1881.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The author, this speaker or author of the text—Quranic was it, or what? Hadithian? Is he an absolute, encompassing existence of everything, or a human like you and me?",
+   "terms": [
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 1881.99,
+   "end": 1900.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, after that, I will explain what the impact is. And if we assumed that he is human, as in the narrative text, is he a sinless human, or a human what?",
+   "terms": []
+  },
+  {
+   "start": 1900.99,
+   "end": 1914.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not sinless. Even with the Qur'anic text as well. Meaning, is this Qur'anic text, are its words from Allah, or are its words from whom?",
+   "terms": []
+  },
+  {
+   "start": 1914.99,
+   "end": 1938.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the Prophet? Did he receive it in a state of wakefulness, or did he see it, what? In a state of sleep? Let me not say wakefulness because he transcended this. And when he returned to his natural state, he explained what he saw, or he expressed what he saw?",
+   "terms": []
+  },
+  {
+   "start": 1938.99,
+   "end": 1959.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is safer? Because if we said he met with a person or a being, then now he explains what? What he heard from the trustworthy spirit. But if he saw a vision—",
+   "terms": []
+  },
+  {
+   "start": 1959.99,
+   "end": 1983.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mean like my vision of Joseph or my vision of Abraham, when he comes—listen well—when he comes to explain and interpret his speech, or expresses his speech, does his speech, does his visionary speech need expression or interpretation? Expression needs it.",
+   "terms": []
+  },
+  {
+   "start": 1983.99,
+   "end": 1999.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the expression may not correspond with what? Huh? With the vision. For the vision, what? In Surah Yusuf, visions cross!",
+   "terms": []
+  },
+  {
+   "start": 1999.99,
+   "end": 2012.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this that came out from the mouth of the Prophet, this is an interpretation of my vision!",
+   "terms": []
+  },
+  {
+   "start": 2012.99,
+   "end": 2030.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is it clear or not? So the Qur'anic text must be understood, the reality of the second pillar. Is it absolute, or is it conditioned? And if it is conditioned, conditioned, sinless, or conditioned, not sinless?",
+   "terms": []
+  },
+  {
+   "start": 2030.99,
+   "end": 2052.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, Sayyid, what is the impact? I say if it was sinless, then every word he says corresponds to what? To reality. But if not sinless, it is influenced by what?",
+   "terms": []
+  },
+  {
+   "start": 2052.99,
+   "end": 2067.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By his circumstances, the culture of his era, his society, and the sciences of his society. It might correspond to reality, and it might be what? Contrary to it.",
+   "terms": []
+  },
+  {
+   "start": 2067.99,
+   "end": 2084.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the second pillar, my dear. The third pillar is the recipient of the text. I and you, because this, this Quranic text addresses me, or does it not address me?",
+   "terms": []
+  },
+  {
+   "start": 2084.99,
+   "end": 2094.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "\"O you people!\" So it addresses me or does it not address me? Therefore, what are the conditions of the recipient?",
+   "terms": [
+    "المتلقي"
+   ]
+  },
+  {
+   "start": 2094.99,
+   "end": 2118.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The recipient to whom? To the text. The reader to whom? To the text. Question: Does he need to arm himself with sciences to read the text, or does he not need any historical science? What happened to the Muslims? They armed themselves with dozens of sciences to understand this textual, Quranic text...",
+   "terms": []
+  },
+  {
+   "start": 2118.99,
+   "end": 2130.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...or to understand the prophetic or Alawi hadiths? Why did they need sciences for any religious text?",
+   "terms": []
+  },
+  {
+   "start": 2130.99,
+   "end": 2141.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The text, the author, the recipient, or the reader for that text.",
+   "terms": []
+  },
+  {
+   "start": 2141.99,
+   "end": 2150.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The relation. What is the relation between these three pillars?",
+   "terms": []
+  },
+  {
+   "start": 2150.99,
+   "end": 2163.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The text, the author, the reader.",
+   "terms": []
+  },
+  {
+   "start": 2163.01,
+   "end": 2180.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For every single utterance and for every single sentence and for every single verse of its verses, has a single meaning, or does it have tens of meanings, rather hundreds of meanings by the Day of Judgment?",
+   "terms": [
+    "القرآن",
+    "آيات",
+    "معنى",
+    "القيامة"
+   ]
+  },
+  {
+   "start": 2180.01,
+   "end": 2188.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who? What do you say?",
+   "terms": []
+  },
+  {
+   "start": 2188.01,
+   "end": 2197.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, this is not the official view. The official view says what?",
+   "terms": [
+    "الرأي الرسمي"
+   ]
+  },
+  {
+   "start": 2197.01,
+   "end": 2203.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has a single meaning, either it hits it or either what? Misses it.",
+   "terms": [
+    "تخطئه"
+   ]
+  },
+  {
+   "start": 2203.01,
+   "end": 2213.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must, in these modern theories, dear, this has nothing to do with usul, words of the ancients do not exist.",
+   "terms": [
+    "النظريات الحديثة",
+    "أصول",
+    "القدمائ"
+   ]
+  },
+  {
+   "start": 2213.01,
+   "end": 2221.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the Qur'anic text a text open to multiple significations, or is it closed to what?",
+   "terms": [
+    "النص القراني",
+    "الدلالة",
+    "منغلق"
+   ]
+  },
+  {
+   "start": 2221.01,
+   "end": 2228.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Signification, which one? This is where it is found in the book of Usul al-Fiqh, Maulana?",
+   "terms": [
+    "كتاب علم الأصول"
+   ]
+  },
+  {
+   "start": 2228.01,
+   "end": 2235.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not exist at all, rather there is insistence that it has what?",
+   "terms": [
+    "إصرار"
+   ]
+  },
+  {
+   "start": 2235.01,
+   "end": 2244.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A single meaning, either you hit it or either... This multiplicity of signification closes this door.",
+   "terms": [
+    "تعدد الدلالة"
+   ]
+  },
+  {
+   "start": 2244.01,
+   "end": 2250.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is connected to the text, to the author.",
+   "terms": [
+    "النص",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2250.01,
+   "end": 2257.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the knowledge of the author have an effect on understanding the text, or does it not have an effect?",
+   "terms": [
+    "معرفة المؤلف",
+    "فهم الناس"
+   ]
+  },
+  {
+   "start": 2257.01,
+   "end": 2262.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this which is known by the author's authority or the author's death.",
+   "terms": [
+    "سلطة المؤلف",
+    "موت المؤلف"
+   ]
+  },
+  {
+   "start": 2262.01,
+   "end": 2270.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, I, when I want to read the text, do I look at the author as a connected clue, or do I turn a blind eye to the author, which one?",
+   "terms": [
+    "قرينة متصلة",
+    "أغض الطرف"
+   ]
+  },
+  {
+   "start": 2270.01,
+   "end": 2273.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say?",
+   "terms": []
+  },
+  {
+   "start": 2273.01,
+   "end": 2282.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you turn a blind eye to the author, you say this verse here contradicts what?",
+   "terms": [
+    "أغضضت الطرف",
+    "مناقضة"
+   ]
+  },
+  {
+   "start": 2282.01,
+   "end": 2290.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? To the verse here, because the Qur'an once again says: \"The Angel of Death who has been charged with you will take you in full\" [al-Sajda 32:11].",
+   "terms": [
+    "القرآن",
+    "ملك الموت",
+    "السجدة"
+   ]
+  },
+  {
+   "start": 2290.01,
+   "end": 2305.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And in another verse it says what? \"God takes souls at the time of their death\" [al-Zumar 39:42]. There is a contradiction, or there is none.",
+   "terms": [
+    "الله يتوفى الأنفس",
+    "تضاد",
+    "الزمر"
+   ]
+  },
+  {
+   "start": 2305.01,
+   "end": 2313.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So God takes souls, and the Angel of Death? You say it is impossible for God to be the Angel of Death.",
+   "terms": [
+    "الله",
+    "ملك الموت",
+    "تناقض"
+   ]
+  },
+  {
+   "start": 2313.01,
+   "end": 2316.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Correct? So, if you turn a blind eye to the author",
+   "terms": [
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2316.01,
+   "end": 2323.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say exists in the Qur'an? Contradiction.",
+   "terms": [
+    "تناقض",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2323.01,
+   "end": 2326.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whereas if you look at the author, who is he?",
+   "terms": [
+    "المؤلف",
+    "الله"
+   ]
+  },
+  {
+   "start": 2326.01,
+   "end": 2330.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is God, you say there must be a comprehensive face between what?",
+   "terms": [
+    "الله",
+    "وجه جمع"
+   ]
+  },
+  {
+   "start": 2330.01,
+   "end": 2334.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between this verse and between that verse.",
+   "terms": [
+    "هذه الآية",
+    "تلك الآية"
+   ]
+  },
+  {
+   "start": 2334.01,
+   "end": 2337.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And for this, you in the chapter of contradiction in the science of usul, do you say Imam al-Sadiq contradicted Imam al-Jawad, or do you not say?",
+   "terms": [
+    "باب التعارض",
+    "علم الأصول",
+    "الإمام الصادق",
+    "الإمام الجواد"
+   ]
+  },
+  {
+   "start": 2337.01,
+   "end": 2339.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you say or do you not say?",
+   "terms": []
+  },
+  {
+   "start": 2339.01,
+   "end": 2345.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why do you not say? Because it is believed that the author is infallible and does not contradict.",
+   "terms": [
+    "معتقد",
+    "المؤلف",
+    "معصوم",
+    "يتناقض"
+   ]
+  },
+  {
+   "start": 2345.01,
+   "end": 2348.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So I must gather between their words.",
+   "terms": [
+    "أجمع بين كلماتهم"
+   ]
+  },
+  {
+   "start": 2348.01,
+   "end": 2355.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if the author becomes uninfalible, this is the fatwa of Imam al-Sadiq and that is the fatwa of Imam al-Jawad.",
+   "terms": [
+    "المؤلف",
+    "معصوم",
+    "فتوى الإمام الصادق",
+    "فتوى الإمام الجواد"
+   ]
+  },
+  {
+   "start": 2355.01,
+   "end": 2361.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is known by the theory of the authority of the author or the death of the author.",
+   "terms": [
+    "نظرية",
+    "سلطة المؤلف",
+    "موت المؤلف"
+   ]
+  },
+  {
+   "start": 2361.01,
+   "end": 2369.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, when you want to read the text, do you look at the author, or do you not look at the author?",
+   "terms": [
+    "تقرأ النص",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2369.01,
+   "end": 2379.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another research, these are all new discussions that were raised in or expanded in these past 100 or 200 years.",
+   "terms": [
+    "أبحاث جديدة",
+    "طرحت"
+   ]
+  },
+  {
+   "start": 2379.01,
+   "end": 2384.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it the authority of the reader or the authority of the text, which of them?",
+   "terms": [
+    "سلطة القارئ",
+    "سلطة النص"
+   ]
+  },
+  {
+   "start": 2384.01,
+   "end": 2388.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or the authority of the author?",
+   "terms": [
+    "سلطة المؤلف"
+   ]
+  },
+  {
+   "start": 2388.01,
+   "end": 2394.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look now, we have the understanding of the reader,",
+   "terms": [
+    "فهم القارئ"
+   ]
+  },
+  {
+   "start": 2394.01,
+   "end": 2398.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we have the text, and we have what? The author.",
+   "terms": [
+    "النص",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2398.01,
+   "end": 2404.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which of them is the criterion? The understanding of the reader, or the text, or the author? Which one?",
+   "terms": [
+    "المعيار",
+    "فهم القارئ",
+    "النص",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2404.01,
+   "end": 2421.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is known as the authority of the text over itself, or the authority of the reader, or the authority of whom? The author, which one?",
+   "terms": [
+    "سلطة النص",
+    "سلطة القارئ",
+    "سلطة المؤلف"
+   ]
+  },
+  {
+   "start": 2421.01,
+   "end": 2437.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before all of this, and this is all we are speaking about how we understand the text.",
+   "terms": [
+    "كيف نفهم النص",
+    "فهم النص"
+   ]
+  },
+  {
+   "start": 2437.01,
+   "end": 2448.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the same understanding, meaning, understanding, look, sometimes it is made a means to understand the religious text.",
+   "terms": [
+    "الفهم",
+    "وسيلة",
+    "النص الديني"
+   ]
+  },
+  {
+   "start": 2448.01,
+   "end": 2454.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So understanding, what does it become? An object or a means?",
+   "terms": [
+    "الفهم",
+    "موضوع",
+    "وسيلة"
+   ]
+  },
+  {
+   "start": 2454.01,
+   "end": 2467.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which one? You, when you read the Qur'an, you say: \"I want to understand the Qur'anic text.\" So your intellect and your understanding, what do they become? Your tool for understanding the text.",
+   "terms": [
+    "تقرأ القرآن",
+    "فهم النص القراني",
+    "عقلك وفهمك",
+    "وسيلتك"
+   ]
+  },
+  {
+   "start": 2467.01,
+   "end": 2475.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, sometimes you make the same understanding an object for understanding it.",
+   "terms": [
+    "الفهم",
+    "موضوعا"
+   ]
+  },
+  {
+   "start": 2475.01,
+   "end": 2479.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the laws of human understanding?",
+   "terms": [
+    "قوانين الفهم الانساني"
+   ]
+  },
+  {
+   "start": 2479.01,
+   "end": 2490.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is human understanding a subject, not human understanding as what? As a tool and means to understand others?",
+   "terms": [
+    "الفهم الانساني",
+    "موضوع",
+    "كوسيلة"
+   ]
+  },
+  {
+   "start": 2490.01,
+   "end": 2497.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Human understanding as a subject for research.",
+   "terms": [
+    "الفهم الانساني",
+    "موضوع للبحث"
+   ]
+  },
+  {
+   "start": 2497.01,
+   "end": 2509.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can the human understand, pay attention, from the laws of human understanding, understand the absolute, or is his understanding always restricted? Which of them?",
+   "terms": [
+    "الانسان",
+    "يفهم",
+    "قوانين الفهم الانساني",
+    "المطلق"
+   ]
+  },
+  {
+   "start": 2509.01,
+   "end": 2521.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say? I do not know, is it clear? Well, if it must be this way, how can the opposites become restricted?",
+   "terms": [
+    "واضح",
+    "النقضين",
+    "مقيد"
+   ]
+  },
+  {
+   "start": 2521.01,
+   "end": 2535.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So fifty epistemological problems exist, and therefore before, before everything, you must search for laws of what? Not laws of understanding the Qur'anic text, laws of understanding itself.",
+   "terms": [
+    "مشكلة معرفية",
+    "قوانين",
+    "فهم النص القراني",
+    "فهم نفسه"
+   ]
+  },
+  {
+   "start": 2535.01,
+   "end": 2540.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that through the laws you understand what? The Qur'anic text.",
+   "terms": [
+    "القوانين",
+    "تَفهم",
+    "النص القراني"
+   ]
+  },
+  {
+   "start": 2540.01,
+   "end": 2557.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is it clear or not, dear? Therefore, you find in good books in this field, look, its title is very nice, what is the name of the book?",
+   "terms": [
+    "واضح",
+    "كتب",
+    "الفهم",
+    "فهم القرآن"
+   ]
+  },
+  {
+   "start": 2557.01,
+   "end": 2573.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fahm... Understanding is the understanding of the Qur'an. Not Qur'anic exegesis, not Qur'anic ta'wil. Understanding, understanding, ta'wil, understanding, tafsir, the process of understanding.",
+   "terms": [
+    "فهم",
+    "تفسير القرآن",
+    "تأويل القرآن",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 2573.01,
+   "end": 2579.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where are these present, Maulana, in the books of usul?",
+   "terms": [
+    "مولانا",
+    "كتب علم الأصول"
+   ]
+  },
+  {
+   "start": 2579.01,
+   "end": 2582.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Present and not present.",
+   "terms": [
+    "موجودة وغير موجودة"
+   ]
+  },
+  {
+   "start": 2582.01,
+   "end": 2587.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say: Why didn't they present it? The answer is because this is a requisite of human nature.",
+   "terms": [
+    "مقتضى بشرية الإنسان"
+   ]
+  },
+  {
+   "start": 2587.01,
+   "end": 2594.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a requisite of human nature, dear.",
+   "terms": [
+    "مقتضى بشرية الإنسان"
+   ]
+  },
+  {
+   "start": 2594.01,
+   "end": 2599.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it not like this? This is a requisite of human nature, it is not more than that.",
+   "terms": [
+    "مقتضى بشرية الإنسان"
+   ]
+  },
+  {
+   "start": 2599.01,
+   "end": 2609.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not expect from Shaykh al-Mufid, not Shaykh al-Mufid, do not expect from Shaykh al-Ansari, do not expect from Sayyid al-Khoei, do not expect from Sayyid al-Sadr, what more should I say?",
+   "terms": [
+    "الشيخ المفيد",
+    "الشيخ الأنصاري",
+    "السيد الخوئي",
+    "السيد الصدر"
+   ]
+  },
+  {
+   "start": 2609.01,
+   "end": 2618.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even though Sayyid al-Sadr before now does not exceed, how much Maulana? 40 years, 50 years.",
+   "terms": [
+    "السيد الصدر"
+   ]
+  },
+  {
+   "start": 2618.01,
+   "end": 2626.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these sciences were raised in the West, but they were reaching us, or had they not reached yet?",
+   "terms": [
+    "العلوم",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 2626.01,
+   "end": 2631.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if they reached, did we study them or did we not study them?",
+   "terms": [
+    "ندرسها",
+    "لا ندرسها"
+   ]
+  },
+  {
+   "start": 2631.01,
+   "end": 2637.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They did not study. And that is why you find, dear, pay attention carefully.",
+   "terms": [
+    "لا يطالعون",
+    "التفتوا"
+   ]
+  },
+  {
+   "start": 2637.01,
+   "end": 2646.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I only point to some books, Maulana. Look, dear, critique of the text.",
+   "terms": [
+    "الكتب",
+    "نقد النص"
+   ]
+  },
+  {
+   "start": 2646.01,
+   "end": 2650.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Critique of what? The text.",
+   "terms": [
+    "نقد النص"
+   ]
+  },
+  {
+   "start": 2650.01,
+   "end": 2658.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does critique of the text mean? Meaning, what are the modalities through which we can understand what? Any text? Ali Harb, Maulana.",
+   "terms": [
+    "نقد النص",
+    "علي حرب"
+   ]
+  },
+  {
+   "start": 2658.01,
+   "end": 2666.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Understanding the text.",
+   "terms": [
+    "فهوم النص"
+   ]
+  },
+  {
+   "start": 2666.01,
+   "end": 2674.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is he? Nasr Hamid Abu Zayd. Now I concentrated on three or four, not more, meaning: Ali Zayd and Ali Argun and al-Jabiri and Ahmad Muhammad Khalfallah.",
+   "terms": [
+    "نصر حامد أبو زيد",
+    "علي حرب",
+    "الجابري",
+    "أحمد خلف الله"
+   ]
+  },
+  {
+   "start": 2674.01,
+   "end": 2680.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to say correct, never.",
+   "terms": [
+    "صحيحة"
+   ]
+  },
+  {
+   "start": 2680.01,
+   "end": 2684.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to say, we must take a stance of hesitation.",
+   "terms": [
+    "موقف ازاء"
+   ]
+  },
+  {
+   "start": 2684.01,
+   "end": 2693.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As it is in the discussion of the ethics of women, we, what did we say? We said we must take a stance regarding the theory of Darwinian evolution.",
+   "terms": [
+    "فقه المرأة",
+    "نظرية التطور",
+    "الداروينية"
+   ]
+  },
+  {
+   "start": 2693.01,
+   "end": 2700.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The text, the authority, the truth.",
+   "terms": [
+    "النص",
+    "السلطة",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 2700.01,
+   "end": 2708.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is important. Can we reach the truth or not?",
+   "terms": [
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 2708.01,
+   "end": 2715.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The authority of the text, for the reader, for the author, for whom?",
+   "terms": [
+    "السلطة",
+    "النص",
+    "القارئ",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2715.01,
+   "end": 2723.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And for this, now some theories, what do they say? They say the death of the author, I have no relation with the author, me and the text.",
+   "terms": [
+    "النظريات",
+    "موت المؤلف",
+    "المؤلف",
+    "النص"
+   ]
+  },
+  {
+   "start": 2723.01,
+   "end": 2734.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Actually, some reached a result, saying that any text after it is authored by its author, has no meaning to it, I give it what? Meaning.",
+   "terms": [
+    "النص",
+    "المؤلف",
+    "معنى"
+   ]
+  },
+  {
+   "start": 2734.01,
+   "end": 2747.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I create meaning, not that it has a meaning that I discover, what? Meaning.",
+   "terms": [
+    "معنى",
+    "اكتشف"
+   ]
+  },
+  {
+   "start": 2747.01,
+   "end": 2757.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Am I able to reach the goal, O my dears? Come with us, my dears. This now, in studies, and I advise you, dears, if you don't have it, you might study it, this book must be studied.",
+   "terms": [
+    "الدراسات",
+    "الكتاب",
+    "نظرية النص"
+   ]
+  },
+  {
+   "start": 2757.01,
+   "end": 2765.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Theory of the text. Actually, now there is a theory that the text, how is it understood, by what modality?",
+   "terms": [
+    "نظرية النص",
+    "النص"
+   ]
+  },
+  {
+   "start": 2765.01,
+   "end": 2777.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By deconstructive theory, by ta'wili theory, by symbolic theory, semiology.",
+   "terms": [
+    "النظرية التفكيكية",
+    "النظرية التأويلية",
+    "النظرية الرمزية",
+    "سيميولوجي"
+   ]
+  },
+  {
+   "start": 2777.01,
+   "end": 2783.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That our foundation is the text, is it talking about symbols or talking about realities, which of them?",
+   "terms": [
+    "أساسنا النص",
+    "الرموز",
+    "الحقائق"
+   ]
+  },
+  {
+   "start": 2783.01,
+   "end": 2799.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Critique of religious discourse, the authority of the text, not the authority of whom? Not the authority of the author, nor the authority of the reader.",
+   "terms": [
+    "نقد الخطاب الديني",
+    "سلطة النص",
+    "سلطة المؤلف",
+    "سلطة القارئ"
+   ]
+  },
+  {
+   "start": 2799.01,
+   "end": 2811.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You, my dears, when you enter into the Qur'anic text, you must take what? A stance saying: I am proceeding in this direction.",
+   "terms": [
+    "النص القراني",
+    "موقف",
+    "اتجاه"
+   ]
+  },
+  {
+   "start": 2811.01,
+   "end": 2829.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As it is now in traditional classical usul, you can enter into the Qur'anic text, and you after have not researched that the appearance of the Qur'an is a proof or not a proof, can or cannot, can, not can.",
+   "terms": [
+    "علم الأصول التقليدي",
+    "النص القراني",
+    "ظهور القرآن",
+    "حجة"
+   ]
+  },
+  {
+   "start": 2829.01,
+   "end": 2836.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Cannot, because it cannot, in the result, is the appearance of the Qur'an a proof or not a proof? If it is a proof, we can rely.",
+   "terms": [
+    "ظهور القرآن",
+    "حجة"
+   ]
+  },
+  {
+   "start": 2836.01,
+   "end": 2844.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is not a proof, single report is a proof or not a proof?",
+   "terms": [
+    "خبر الواحد",
+    "حجة"
+   ]
+  },
+  {
+   "start": 2844.01,
+   "end": 2855.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consensus is a proof, and so on. Maulana, the authority for whom? For the author of the text?",
+   "terms": [
+    "إجماع",
+    "السلطة",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2855.01,
+   "end": 2862.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So all your knowledge must be anchored on whom? On whom?",
+   "terms": [
+    "معرفتك"
+   ]
+  },
+  {
+   "start": 2862.01,
+   "end": 2868.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On whom? On the author or on the text?",
+   "terms": [
+    "المؤلف",
+    "النص"
+   ]
+  },
+  {
+   "start": 2868.01,
+   "end": 2874.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tell me, on whom? On the author.",
+   "terms": [
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2874.01,
+   "end": 2878.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that you can understand the text.",
+   "terms": [
+    "تفهم النص"
+   ]
+  },
+  {
+   "start": 2878.01,
+   "end": 2883.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These narrations that are in our hands, Maulana, who is the author of them?",
+   "terms": [
+    "الروايات",
+    "المؤلف"
+   ]
+  },
+  {
+   "start": 2883.01,
+   "end": 2884.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": [
+    "الروّاة"
+   ]
+  },
+  {
+   "start": 2884.01,
+   "end": 2884.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Imams, Imams. See how much difference that you say this text that is in al-Kafi, the author is the infallible Imam?",
+   "terms": [
+    "الأئمة",
+    "الكافي",
+    "الإمام المعصوم"
+   ]
+  },
+  {
+   "start": 2884.4,
+   "end": 2888.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is the author of al-Kafi? The narrators.",
+   "terms": [
+    "الكافي"
+   ]
+  },
+  {
+   "start": 2888.4,
+   "end": 2895.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are the narrators in principles of jurisprudence (usul al-fiqh) considered infallible or not? Absolutely not! The noble narrations...",
+   "terms": [
+    "أصول الفقه"
+   ]
+  },
+  {
+   "start": 2895.4,
+   "end": 2901.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even though they are not noble narrations. Never, Maulana! Who is the author of this, Maulana?",
+   "terms": []
+  },
+  {
+   "start": 2901.4,
+   "end": 2908.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The author is al-Jammali, al-Tahani, al-Baqali, and so on, Maulana.",
+   "terms": []
+  },
+  {
+   "start": 2908.4,
+   "end": 2912.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read, Maulana, how many narrations you have from Ahmad?",
+   "terms": []
+  },
+  {
+   "start": 2912.4,
+   "end": 2917.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": []
+  },
+  {
+   "start": 2917.4,
+   "end": 2932.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Safwan al-Jammali... What else? Except that you prove to me that Safwan al-Jammali narrated textually, word for word, and by expression without advancing or delaying the text...",
+   "terms": [
+    "صفوان الجمال"
+   ]
+  },
+  {
+   "start": 2932.4,
+   "end": 2938.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...the Imam (peace be upon him) forbade it. If that is established, then who is its author? The infallible Imam.",
+   "terms": [
+    "الإمام المعصوم"
+   ]
+  },
+  {
+   "start": 2938.4,
+   "end": 2952.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whereas now I deal with it under the title: who is its author? Huh? Safwan al-Jammali. Now I must go to Safwan al-Jammali to know what his scholarly level is, and how much he understands this man.",
+   "terms": []
+  },
+  {
+   "start": 2952.4,
+   "end": 2959.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it turns out he is a scholar, I say with certainty that 60-70% of what he narrated... What does narration mean here? It is considered credible.",
+   "terms": []
+  },
+  {
+   "start": 2959.4,
+   "end": 2971.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whereas if it turns out he is an ordinary person, Maulana, like our deep research outside [the seminary], Maulana, in any science of knowledge: gnosis ('irfan), philosophy, exegesis (tafsir), jurisprudence, principles of jurisprudence (usul al-fiqh) in the seminary...",
+   "terms": [
+    "العرفان",
+    "التفسير",
+    "أصول الفقه"
+   ]
+  },
+  {
+   "start": 2971.4,
+   "end": 2979.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...one Maulana, a taxi driver, Maulana—with all due respect to them—comes and says, \"Thank you, can I sit here?\"",
+   "terms": []
+  },
+  {
+   "start": 2979.4,
+   "end": 2991.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when he leaves, he says, \"Do you know what the master said today?\" They ask, \"What did he say?\" He says, \"He said that everything is God, Maulana.\"",
+   "terms": []
+  },
+  {
+   "start": 2991.4,
+   "end": 2995.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says it, that's what he said! He says, \"Yes, he said the unity of existence and personality, everything is nothing except God, Maulana.\"",
+   "terms": []
+  },
+  {
+   "start": 2995.4,
+   "end": 2996.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That's it. So what do I make of this?",
+   "terms": []
+  },
+  {
+   "start": 2996.4,
+   "end": 3000.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Actually, God is transcendent above that.",
+   "terms": []
+  },
+  {
+   "start": 3000.4,
+   "end": 3003.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whereas ask a student who has attended for 20 years in the research of the unity of existence...",
+   "terms": []
+  },
+  {
+   "start": 3003.4,
+   "end": 3008.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...he says, \"It is never like that,\" as the master said.",
+   "terms": []
+  },
+  {
+   "start": 3008.4,
+   "end": 3014.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, because he heard this from here and that from there, where is the speech coming from? It is coming from al-Kafi al-Sharif.",
+   "terms": [
+    "الكافي الشريف"
+   ]
+  },
+  {
+   "start": 3014.4,
+   "end": 3017.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if it comes from al-Kafi al-Sharif, what is it then?",
+   "terms": []
+  },
+  {
+   "start": 3017.4,
+   "end": 3022.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A sacred text! So he looks at it as a sacred author.",
+   "terms": []
+  },
+  {
+   "start": 3022.4,
+   "end": 3029.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Neither is the methodology clear, nor this—I am not saying I reject the modern text definitively.",
+   "terms": []
+  },
+  {
+   "start": 3029.4,
+   "end": 3031.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, I accept it, but what I have in hand has what kind of credibility?",
+   "terms": []
+  },
+  {
+   "start": 3031.4,
+   "end": 3037.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is not a textual modern text! This is authored by whom?",
+   "terms": []
+  },
+  {
+   "start": 3037.4,
+   "end": 3041.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Authored by the narrator.",
+   "terms": []
+  },
+  {
+   "start": 3041.4,
+   "end": 3050.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if the narrator is of dubious truthfulness and lying—in fact, I do not know whether he speaks the truth or lies, not that he speaks the truth, but he narrated by meaning...",
+   "terms": []
+  },
+  {
+   "start": 3050.4,
+   "end": 3055.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...and likewise the hadiths of the Prophet, how many scholars among the Companions were there?",
+   "terms": [
+    "الصحابة"
+   ]
+  },
+  {
+   "start": 3055.4,
+   "end": 3060.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? They do not exceed 10 or 15 scholars from the Companions.",
+   "terms": []
+  },
+  {
+   "start": 3060.4,
+   "end": 3067.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the rest are the general Companions, who exceed 1,250 Companions who narrated the traditions.",
+   "terms": []
+  },
+  {
+   "start": 3067.4,
+   "end": 3071.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those were the general people, the general Companions.",
+   "terms": []
+  },
+  {
+   "start": 3071.4,
+   "end": 3077.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is this a prophetic tradition authored by the Prophet, or authored by the Companion?",
+   "terms": []
+  },
+  {
+   "start": 3077.4,
+   "end": 3081.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether it is clear or not.",
+   "terms": []
+  },
+  {
+   "start": 3081.4,
+   "end": 3117.84,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These discussions, dear ones—tens of books I am mentioning here so that I may point to some of their notes—will, God willing, be until Saturday coming, because during the week there were two episodes, and Monday, Maulana, will be, God willing, these discussions with some additions or so in the Persian language, for those who wish to benefit from the Persian language, tomorrow, God willing, in the Persian language, and praise be to God, Lord of the Worlds.",
+   "terms": []
+  }
+ ]
+}

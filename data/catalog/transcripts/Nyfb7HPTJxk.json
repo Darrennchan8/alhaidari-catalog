@@ -1,0 +1,1597 @@
+{
+ "id": "Nyfb7HPTJxk",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T17:17:56.283395Z",
+ "duration": 2814.04,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.22,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:17:56.283395Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 721.22,
+   "end": 1439.88,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:17:56.283395Z",
+   "problem": null,
+   "segment_count": 73
+  },
+  {
+   "start": 1439.88,
+   "end": 2157.935,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:17:56.283395Z",
+   "problem": null,
+   "segment_count": 14
+  },
+  {
+   "start": 2157.935,
+   "end": 2814.04,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:17:56.283395Z",
+   "problem": null,
+   "segment_count": 47
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 32.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 32.0,
+   "end": 44.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. In Him we seek help, and peace and blessings be upon Muhammad and his pure and immaculate family.",
+   "terms": []
+  },
+  {
+   "start": 44.0,
+   "end": 51.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, send blessings upon Muhammad and the family of Muhammad, and hasten their relief.",
+   "terms": []
+  },
+  {
+   "start": 51.0,
+   "end": 64.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the previous discussion, we concluded that there is a necessity to know and discover the logic of the science of history.",
+   "terms": [
+    "علم التاريخ"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as there is a general logic for human thought, there is for every branch of human and natural knowledge a specific logic corresponding to that branch of knowledge.",
+   "terms": []
+  },
+  {
+   "start": 84.0,
+   "end": 110.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there is no difference whether this knowledge is considered human knowledge—or what is termed human and social sciences, depending on the difference in terminology between the French and the Americans (human sciences are social sciences, and social sciences are human sciences, though with a difference in terminology)—",
+   "terms": [
+    "العلوم الإنسانية"
+   ]
+  },
+  {
+   "start": 110.0,
+   "end": 136.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and between the natural sciences. Natural sciences also have their own specific logic and rules, and indeed, all scientific discoveries are realized on the basis of the existence of that logic. Otherwise, if you do not discover the logic, you cannot realize or investigate any truth from the truths of the natural sciences.",
+   "terms": [
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 136.0,
+   "end": 140.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And likewise, dear ones, in the human sciences:",
+   "terms": []
+  },
+  {
+   "start": 140.0,
+   "end": 172.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, the scientific hawzas (hawzat), Sunni and Shi'i, in the vast majority of cases, their work was preoccupied with the logic of the minor jurisprudence (fiqh). And therefore you find that the science of principles of jurisprudence (usul al-fiqh) not only expanded and expanded, but swelled and swelled to whatever God wills, to the extent that we said yesterday that now courses of thirty volumes, forty volumes in the science of principles of jurisprudence are being written,",
+   "terms": [
+    "الحوزات العلمية",
+    "علم الفقہ الاصغر",
+    "علم الأصول"
+   ]
+  },
+  {
+   "start": 172.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "while it is nothing but the logic of what? The logic of minor jurisprudence! It is of no use in the science of history—of course, some rules may be utilized from it, but in the end, we also need the logic of what for the Qur'an? The logic of understanding the Qur'an, the logic of exegesis (tafsir) of the Qur'an. In hadith, we need the logic of understanding hadith, the logic of exegesis of hadith. And likewise in history, we need what? The logic of understanding history.",
+   "terms": [
+    "علم الفقه الاصغر",
+    "علم التفسير"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 231.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is this logic? This goes by the title of 'the general logic of history', and there is a specific logic, which is the logic of understanding this historical event in particular, which is the event that took place in the year 61 AH in Karbala.",
+   "terms": [
+    "التاريخ",
+    "كربلاء"
+   ]
+  },
+  {
+   "start": 231.0,
+   "end": 267.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why do we place our hand on this event? Why does this event have epistemological foundations—I am not speaking now according to narrative texts that it is present until the establishment of the Proof (al-hujja), no, according to the texts, according to history, now 1380 years this event has occupied Islamic thought or not, occupied it, dear ones?",
+   "terms": [
+    "الحجة"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 272.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It constitutes one of the most important axes of the history of Islam, which is what event?",
+   "terms": []
+  },
+  {
+   "start": 272.0,
+   "end": 287.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the event of Husayn, the Husayni reality. Therefore, between me and God, must it be investigated in its logic, or does it not deserve? Yes, it deserves.",
+   "terms": [
+    "الحسين"
+   ]
+  },
+  {
+   "start": 287.0,
+   "end": 302.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because many historical events came and were forgotten after what? After an era of time, two eras of time, three, three eras, or a century of time, two centuries, but this event not only is not forgotten, but we find that it increases in brilliance and impact every passing year.",
+   "terms": []
+  },
+  {
+   "start": 302.0,
+   "end": 318.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do we need, dear ones? We need to discover the laws, rules, and logic of this epic and this rule,",
+   "terms": []
+  },
+  {
+   "start": 318.0,
+   "end": 330.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and this, and this event. What happened so that it deserves what? Or to give these effects to our day?",
+   "terms": []
+  },
+  {
+   "start": 330.0,
+   "end": 343.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for if we entered into the narrative logic, it says that this event will remain alive until the establishment of what?",
+   "terms": []
+  },
+  {
+   "start": 343.0,
+   "end": 351.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Until the establishment of the promised saviour (al-munji al-maw'ud).",
+   "terms": [
+    "المنجي الموعود"
+   ]
+  },
+  {
+   "start": 351.0,
+   "end": 367.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, it will be what? Continuous, unbroken, or unbroken historically? No, unbroken.",
+   "terms": []
+  },
+  {
+   "start": 367.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And God willing, if we are able to discover some of its rules, it will become clear that it is what prepares for the appearance of the promised saviour.",
+   "terms": []
+  },
+  {
+   "start": 387.0,
+   "end": 395.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we make the best use of it, and we cannot make use of it and give its fruits every time except if we discover its rules.",
+   "terms": []
+  },
+  {
+   "start": 395.0,
+   "end": 423.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if we deviate from it, what happens? Dear ones, does it give its fruits or not? It does not give. And this is what I call to and speak about and cry out, and say that the Husayni rituals, dear ones, are not what everyone who wants to bring a ritual—",
+   "terms": []
+  },
+  {
+   "start": 423.0,
+   "end": 425.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Must be within the Husayni objectives",
+   "terms": []
+  },
+  {
+   "start": 425.0,
+   "end": 436.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "so that it gives its fruits and gives its food. Otherwise, it may impede the movement for the appearance of the Imam, peace be upon him.",
+   "terms": []
+  },
+  {
+   "start": 436.0,
+   "end": 442.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear now, dear ones, well. Now, our master, from where do you say this?",
+   "terms": []
+  },
+  {
+   "start": 442.0,
+   "end": 457.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first answer, the first indicator of the importance of this reality, look closely, dear ones, the first indicator of the importance of this reality: we find historical, now 1380 years have passed since this event,",
+   "terms": []
+  },
+  {
+   "start": 457.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but it has not faded, nor has it faded, dear ones, never! Rather, it shines day after day.",
+   "terms": []
+  },
+  {
+   "start": 469.0,
+   "end": 478.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other indicator. Look at me closely. This indicator, dear ones, I want to start it with some introductions or verbal principles.",
+   "terms": []
+  },
+  {
+   "start": 478.0,
+   "end": 492.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This which I say, that this issue deserves, as I indicated yesterday, that it be a lesson in our scientific hawzas. How is it that certainty is not undermined by doubt, and it is investigated in our scientific hawzas for five years and ten years?",
+   "terms": [
+    "الحوزة العلمية"
+   ]
+  },
+  {
+   "start": 492.0,
+   "end": 513.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the Husayni event does not deserve that a student study it scientifically for one year in the scientific hawza? Is this fair from you, from fairness? Every clean thing you have, the suspected dress, you study it for 35 years, master,",
+   "terms": []
+  },
+  {
+   "start": 513.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and you write tens of treatises, rather tens of books, and this event does not deserve to be studied in our scientific hawzas? This, this cruelty that I speak of.",
+   "terms": []
+  },
+  {
+   "start": 528.0,
+   "end": 537.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not only for the Husayni issue, ha? For all our history, for all the biography of our Imams, peace be upon them, best of blessings, for the biography of the Prophet, peace be upon him and his family.",
+   "terms": []
+  },
+  {
+   "start": 537.0,
+   "end": 543.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what do we have from the biography of the Prophet? Not research, dear ones, but I want you to be in the picture.",
+   "terms": []
+  },
+  {
+   "start": 543.0,
+   "end": 556.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The most important book in the Prophetic biography: which book, dear ones? Ha? Sirat Ibn Hisham after, do you have another book more important and older than Sirat Ibn Hisham?",
+   "terms": [
+    "سيرة ابن هشام"
+   ]
+  },
+  {
+   "start": 556.0,
+   "end": 562.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And not everyone who wrote, his axis is the biography of what? The biography of Ibn Hisham.",
+   "terms": []
+  },
+  {
+   "start": 562.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear, dear ones, this introduction, memorize it for me. Biography of what? Ibn Hisham.",
+   "terms": []
+  },
+  {
+   "start": 570.0,
+   "end": 577.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ibn Hisham, master, this his sirah, he authored it and classified it. The answer: No, dear ones.",
+   "terms": []
+  },
+  {
+   "start": 577.0,
+   "end": 582.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the compilations of Ibn Ishaq.",
+   "terms": [
+    "ابن إسحاق"
+   ]
+  },
+  {
+   "start": 582.0,
+   "end": 596.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dear ones, this terminology, memorize it for me. In the first century to the middle of the second century, there are two terminologies:",
+   "terms": []
+  },
+  {
+   "start": 596.0,
+   "end": 602.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The terminology of compilation and the terminology of classification (al-tadwin wa al-tasnif).",
+   "terms": [
+    "التدوين",
+    "التصنيف"
+   ]
+  },
+  {
+   "start": 602.0,
+   "end": 624.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Compilation is other than what? Classification. What is compilation? Compilation, according to the previous terminology, that the scholar would sit, whatever he hears, whatever is transmitted to him, whatever comes to his mind, he records it as memorandums with him, master.",
+   "terms": [
+    "التدوين"
+   ]
+  },
+  {
+   "start": 624.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not for a book he authors so that he publishes it—no, no, no, never! Memorandums like these are present.",
+   "terms": []
+  },
+  {
+   "start": 630.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now I sit when I come to research, I sit and what do I do? I write what I want to throw to my students and disciples. This, what was it termed there, in that time?",
+   "terms": []
+  },
+  {
+   "start": 646.0,
+   "end": 653.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By compilation, by compilation. And therefore, there is no introduction, no afterword, no chapters, no—never! A collection of memorandums.",
+   "terms": [
+    "التدوين"
+   ]
+  },
+  {
+   "start": 721.22,
+   "end": 731.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ibn Ishaq, what was found with him? Memorandums concerning the history of whom?",
+   "terms": [
+    "ابن إسحاق"
+   ]
+  },
+  {
+   "start": 731.22,
+   "end": 747.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The history of the Prophet, the Prophet's biography, the Prophet's wars. Ibn Hisham took these memorandums, added and subtracted, and authored what?",
+   "terms": [
+    "ابن هشام"
+   ]
+  },
+  {
+   "start": 747.22,
+   "end": 754.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The biography of what? The biography of Ibn Hisham. Keep this firmly in mind. Question:",
+   "terms": []
+  },
+  {
+   "start": 754.22,
+   "end": 767.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where did Ibn Ishaq get these memorandums from? I mean, did he—did he not live during the time of the Prophet and the Prophet's history so that he might write what he witnessed?",
+   "terms": []
+  },
+  {
+   "start": 767.22,
+   "end": 771.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Respected, he took them from al-Zuhri.",
+   "terms": [
+    "الزهري"
+   ]
+  },
+  {
+   "start": 771.22,
+   "end": 779.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is al-Zuhri? Do you know him or not? One of the greatest figures among the Umayyads in conceptualising and founding the Umayyad methodology.",
+   "terms": []
+  },
+  {
+   "start": 779.22,
+   "end": 793.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, the prophetic biography in our hands is based on what? Ha? Based on a purely Umayyad reading.",
+   "terms": []
+  },
+  {
+   "start": 793.22,
+   "end": 802.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if this is the case, Your Eminence, bring us the sources for this speech.",
+   "terms": []
+  },
+  {
+   "start": 802.22,
+   "end": 819.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say, \"We—between me and God, Sayyid, you say the biography of the Prophet, then what was that?\" I say, \"By God, God willing, this we must sit in the scholarly seminaries and learn that, through the Qur'an, through some testimonies of the words of the Ahl al-Bayt (peace be upon them), through other sources, and so on.\"",
+   "terms": []
+  },
+  {
+   "start": 819.22,
+   "end": 831.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say, \"Our master, a note: Our master, look, you did not bring the book of Sulaym ibn Qays.\" I answer because I do not believe in the existence of your book, what?",
+   "terms": [
+    "سليم بن قيس"
+   ]
+  },
+  {
+   "start": 831.22,
+   "end": 837.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Book of Sulaym ibn Qays al-Hilali.",
+   "terms": []
+  },
+  {
+   "start": 837.22,
+   "end": 848.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because I do not believe in the existence of a book named what? The Book of Sulaym. Now some, recently in recent times, some even doubt the very—what?—personality of Sulaym ibn Qays, saying he is an imaginary personality, there is no reality to him.",
+   "terms": []
+  },
+  {
+   "start": 848.22,
+   "end": 855.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is another discussion, not this discussion. It is clear now, my respected. So, respected,",
+   "terms": []
+  },
+  {
+   "start": 855.22,
+   "end": 877.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "now we have reached this conclusion, which is that the Husayni issue—no less than these fourteen centuries, مولانا (our master) has established that it considers this event among the most—if not the most—important historical event, shall we say, at the inception of Islam.",
+   "terms": []
+  },
+  {
+   "start": 877.22,
+   "end": 882.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that not so? What is it that has preserved it?",
+   "terms": []
+  },
+  {
+   "start": 882.22,
+   "end": 886.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this question deserve or not deserve [to be asked]?",
+   "terms": []
+  },
+  {
+   "start": 886.22,
+   "end": 892.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is it that happened in Karbala so that it remains?",
+   "terms": []
+  },
+  {
+   "start": 892.22,
+   "end": 903.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was an infant child slaughtered? By God between me and God, what? Now, how many of the wars—in how many wars were they killed, what?",
+   "terms": []
+  },
+  {
+   "start": 903.22,
+   "end": 912.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ha? Now, look at these wars existing now, in Yemen, in Syria, in Iraq, in Iraq now, if not, مولانا (our master),",
+   "terms": []
+  },
+  {
+   "start": 912.22,
+   "end": 921.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "statistics say at least there are one million widowers—one million widows, five million orphans.",
+   "terms": []
+  },
+  {
+   "start": 921.22,
+   "end": 930.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are all killed, what? Some of them were children being roasted, مولانا, and presented to their families—Da'ish and non-Da'ish.",
+   "terms": []
+  },
+  {
+   "start": 930.22,
+   "end": 937.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is it? A youth named al-Qasim was killed.",
+   "terms": []
+  },
+  {
+   "start": 937.22,
+   "end": 948.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is it that happened in Karbala so that it deserves, what? That it remained and deserves eternity? What is it that happened in Karbala?",
+   "terms": []
+  },
+  {
+   "start": 948.22,
+   "end": 973.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we now have only learned from Karbala, what? This tragic dimension: So-and-so was killed, so-and-so died of thirst, so-and-so did not eat, so-and-so did not drink, so-and-so's hand was cut off. All of this is true, and all of these are tragedies. But what? History has none other than these.",
+   "terms": []
+  },
+  {
+   "start": 973.22,
+   "end": 984.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what has made the Husayni issue and the Husayni Renaissance lose its other traces. Why? Because we focused only on what?",
+   "terms": []
+  },
+  {
+   "start": 984.22,
+   "end": 990.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ha? On the—no, no—on the physical and bodily dimension of the event.",
+   "terms": []
+  },
+  {
+   "start": 990.22,
+   "end": 996.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, you now when you hear the pulpits, hear the preachers, what do you hear from beginning to end?",
+   "terms": []
+  },
+  {
+   "start": 996.22,
+   "end": 999.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You hear moral values? There is none.",
+   "terms": []
+  },
+  {
+   "start": 999.22,
+   "end": 1002.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You hear human values? There is none.",
+   "terms": []
+  },
+  {
+   "start": 1002.22,
+   "end": 1006.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You hear doctrinal structures? There is none.",
+   "terms": []
+  },
+  {
+   "start": 1006.22,
+   "end": 1014.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You hear speeches and analysis of the speeches of Imam al-Husayn, our master, from when he started from Medina until he arrived at Karbala? There is none.",
+   "terms": []
+  },
+  {
+   "start": 1014.22,
+   "end": 1017.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is there, respected, in all our pulpits?",
+   "terms": []
+  },
+  {
+   "start": 1017.22,
+   "end": 1020.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ha?",
+   "terms": []
+  },
+  {
+   "start": 1020.22,
+   "end": 1027.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is there? Killed, killed, crucified, cut, mutilated, died of thirst—and so on. That's it.",
+   "terms": []
+  },
+  {
+   "start": 1027.22,
+   "end": 1044.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is not—I do not mean to say this is without importance, but this is not the whole issue, rather it might not even represent the original issue that preserved the Husayni issue—it does not represent even five percent of this reality.",
+   "terms": []
+  },
+  {
+   "start": 1044.22,
+   "end": 1052.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reality is much greater than this.",
+   "terms": []
+  },
+  {
+   "start": 1052.22,
+   "end": 1059.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Greater and greater and greater—I express it as this being part of the divine engineering, our master, of this reality.",
+   "terms": []
+  },
+  {
+   "start": 1059.22,
+   "end": 1067.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God engineered what? Because in some narrative texts, God is expressed as being what?",
+   "terms": []
+  },
+  {
+   "start": 1067.22,
+   "end": 1072.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An engineer. He is the one who estimated, he is the one who engineered this issue.",
+   "terms": []
+  },
+  {
+   "start": 1072.22,
+   "end": 1075.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is this issue?",
+   "terms": []
+  },
+  {
+   "start": 1075.22,
+   "end": 1085.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Witness another indicator, another major, major, major indicator to explain the greatness of this event. Let us keep this in mind, my respected.",
+   "terms": []
+  },
+  {
+   "start": 1085.22,
+   "end": 1091.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, for this to become clear, I need to explain some theological principles.",
+   "terms": []
+  },
+  {
+   "start": 1091.22,
+   "end": 1098.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first principle—keep this in mind well, because these researches are fundamental, my respected.",
+   "terms": []
+  },
+  {
+   "start": 1098.22,
+   "end": 1110.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first principle: from among the faces—if not the most important face—of the miraculous nature of the Qur'an,",
+   "terms": []
+  },
+  {
+   "start": 1110.22,
+   "end": 1127.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from among the most—this is the lower limit—from among the faces of the miraculous nature of the Qur'an, and its challenge to others, is its informing about the unseen.",
+   "terms": []
+  },
+  {
+   "start": 1127.22,
+   "end": 1132.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This man—",
+   "terms": []
+  },
+  {
+   "start": 1132.22,
+   "end": 1145.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and he is Muhammad ibn Abdillah (peace be upon him and his family)—said, \"I came with this book from whom? Ha? From the unseen, from God.\"",
+   "terms": []
+  },
+  {
+   "start": 1145.22,
+   "end": 1147.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say to him, \"By what proof?\"",
+   "terms": []
+  },
+  {
+   "start": 1147.22,
+   "end": 1157.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the aspects of the miracle: some are linguistic, some are rhetorical, some are—however you want to name them, whatever you wish.",
+   "terms": []
+  },
+  {
+   "start": 1157.22,
+   "end": 1170.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, one of the most important aspects of the miracle is that it informed about unseen matters, and those things it informed about, were they true or false?",
+   "terms": []
+  },
+  {
+   "start": 1170.22,
+   "end": 1174.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If they were false, they have no value.",
+   "terms": []
+  },
+  {
+   "start": 1174.22,
+   "end": 1177.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, if they were true,",
+   "terms": []
+  },
+  {
+   "start": 1177.22,
+   "end": 1190.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then it is not possible for a human to inform about the unseen except if he was connected to the unseen.",
+   "terms": []
+  },
+  {
+   "start": 1190.22,
+   "end": 1194.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you find—keep this in mind, my respected—",
+   "terms": []
+  },
+  {
+   "start": 1194.22,
+   "end": 1216.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and therefore you find al-Sayyid al-Tabataba'i in the Mizan, my respected, in the first volume, page 100—al-Mizan, volume 1, page 100, sorry, page 64, my respected.",
+   "terms": [
+    "طباطبائي",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 1216.22,
+   "end": 1217.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what he says.",
+   "terms": []
+  },
+  {
+   "start": 1217.22,
+   "end": 1223.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: \"The challenge of the Qur'an by informing about the unseen.\"",
+   "terms": []
+  },
+  {
+   "start": 1223.22,
+   "end": 1237.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this informing about the unseen—sometimes, informing about the unseen in what has passed—this we cannot verify.",
+   "terms": []
+  },
+  {
+   "start": 1237.22,
+   "end": 1242.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This needs history, that when he said, \"Moses happened thus, Jesus happened thus, Noah happened thus,",
+   "terms": []
+  },
+  {
+   "start": 1242.22,
+   "end": 1247.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the flood happened thus,\" this has research, that we can verify it or not, not in our hands.",
+   "terms": []
+  },
+  {
+   "start": 1247.22,
+   "end": 1258.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the other issue: informing about the unseen in the future. And you can—what? What?",
+   "terms": []
+  },
+  {
+   "start": 1258.22,
+   "end": 1269.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says after 50 years, this happens; after 20 years, this happens; after 100 years, this happens.",
+   "terms": []
+  },
+  {
+   "start": 1269.22,
+   "end": 1278.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, you and I can test, or we cannot test—we can test, and therefore he says, \"And from it is informing about coming future events,",
+   "terms": []
+  },
+  {
+   "start": 1278.22,
+   "end": 1283.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "as His Almighty saying in the return of the Prophet to Makkah after the Hijra:",
+   "terms": []
+  },
+  {
+   "start": 1283.22,
+   "end": 1289.22,
+   "speaker": "al-quran",
+   "kind": "quran",
+   "text": "\"Indeed, He who imposed upon you the Qur'an will take you back to a destination\" [al-Qasas 28:85],",
+   "terms": []
+  },
+  {
+   "start": 1289.22,
+   "end": 1291.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and His saying:",
+   "terms": []
+  },
+  {
+   "start": 1291.22,
+   "end": 1302.22,
+   "speaker": "al-quran",
+   "kind": "quran",
+   "text": "\"You will surely enter the Sacred Mosque, if God wills, in safety...\" [al-Fath 48:27] and so on.",
+   "terms": []
+  },
+  {
+   "start": 1302.22,
+   "end": 1304.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are verses that were revealed before",
+   "terms": []
+  },
+  {
+   "start": 1304.22,
+   "end": 1306.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the occurrence, not after the occurrence.",
+   "terms": []
+  },
+  {
+   "start": 1306.22,
+   "end": 1323.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is this clear? And from here, my respected—and from here, look at me well—and from here—let those who want to review the Farsi, let those read the Farsi, my respected, this is my translation—",
+   "terms": []
+  },
+  {
+   "start": 1323.22,
+   "end": 1328.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "there, let them look, they want to review the Farsi, let them read the Farsi, my respected, this is my translation—",
+   "terms": []
+  },
+  {
+   "start": 1328.22,
+   "end": 1338.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "there, let them look, they want to review the Farsi, let them read the Farsi, my respected, this is my translation—",
+   "terms": []
+  },
+  {
+   "start": 1338.22,
+   "end": 1348.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "there, let them look, they want to review the Farsi, let them read the Farsi, my respected, this is my translation—",
+   "terms": []
+  },
+  {
+   "start": 1439.88,
+   "end": 1485.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the second principle, please pay attention. The second principle is that the informant sometimes informs about a general comprehensive proposition, and other times informs about a proposition with its details. For example, a person comes now and says, \"I am confident that after 30 years a very great event will occur, and hundreds of thousands, millions of people will be killed on its basis.\"",
+   "terms": [
+    "الأصل الثاني",
+    "المخبر"
+   ]
+  },
+  {
+   "start": 1485.88,
+   "end": 1520.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask him, \"Where?\" He says, \"I don't know.\" You ask him, \"By what method does it happen? Why? How does the war happen?\" He says, \"I don't know. But I know that it will happen—what? Ha? A very great event, and its victim will be such and such.\" Sometimes he speaks like this.",
+   "terms": [
+    "حدث عظيم"
+   ]
+  },
+  {
+   "start": 1520.88,
+   "end": 1563.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And sometimes he says: \"No, in so-and-so place\"—specifying the place—\"and he specifies what? The person, and he specifies the time, and he specifies the details.\" Which of them has more indication of the connection to the unseen, the first or the second?",
+   "terms": [
+    "الغيب",
+    "التفاصيل"
+   ]
+  },
+  {
+   "start": 1563.88,
+   "end": 1626.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? According to the theory of probability, which of them is more precise, my masters? Huh? It is clear that the second has more indication than the—or, the first has indication, but perhaps he—what?—reads the accidents of history, suppose, reads, for example, such, so he says that: \"I found that every 100 years this happens, so he says after 30 or 40 years this happens.\" And by way of coincidence—what?—it happens. This has no great indication. But for a person to specify the person, and to specify the place, and to specify the time, and to specify the details—then can it be an agreement, or not possible? Can it be a coincidence, or not possible? Can it be an accident, or not possible? Not possible, it must be what? Information from someone who knows the future.",
+   "terms": [
+    "نظرية الاحتمال",
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1626.88,
+   "end": 1709.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the second principle, my respected, memorize it for me. The third principle—please pay attention—especially if that event that he informs about, while in this time the requirement of the flow of affairs is that they happen or do not happen—not to happen—once that the circumstances—now look at now, the state of the logic now, look at the state of the logic, meaning the logic of East, West Asia, or the Middle East by their expression, huh?—you find that the events are intertwined, and the portents of war—what?—are established or not established? Established, established, and indeed. And therefore, all the political and military analysts now say, \"We do not say the war happens, but its preludes—what?—now exist in the region.\" So if an analyst human comes and says, \"After 20 years a war will happen, or 10 years a war will happen,\" and it happens, this does not indicate anything, why? Because its portents—what?—what? Were prepared. But if everything is quiet and peace is established, and peace is established, then he says, \"You do not know that he is upon an intuition and a vision, the whole region is turned upside down.\" This—this—this second information differs from the first information, and this is the—what?—third in the science of kalam.",
+   "terms": [
+    "الأصل الثالث",
+    "المنطقة"
+   ]
+  },
+  {
+   "start": 1709.88,
+   "end": 1760.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These three principles are among the most important principles of the science of kalam for proving the truth of the claim of a person to prophethood. Meaning you now, when you say that this Qur'an is miraculous— what does miraculous mean? Not only can no one come with the like of it, not only this— no, no. This is the measure. A certain person, my master, lifts weights on his head—how much?",
+   "terms": [
+    "أصول علم الكلام",
+    "معجزة"
+   ]
+  },
+  {
+   "start": 1760.88,
+   "end": 1818.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? How much, my master? This—in Iran, my master, wasn't it 400 kilos or 500 kilos, something on his head? So, can someone lift this much or not? He says, \"Then I am a prophet.\" Why? He says, \"Bring the like of it.\" If—if I am not a prophet, then we say, \"Father, what is the relation? What is this?\" This man who says, \"Bring the like of it, and if you do not bring the like of it, then you must accept that I am—what? What? I am a messenger. Right or not?\" No, is this the claim? Says to him, \"You are who?\" He says, \"I am a prophet sent to you from God, revealed to me, revealed to me, meaning connected to God.\" Let's say it's direct or indirect, it doesn't matter. Says to him, \"By what?\" Is he right or not? We say, \"By what?\"",
+   "terms": [
+    "نبي",
+    "رسول"
+   ]
+  },
+  {
+   "start": 1818.88,
+   "end": 1881.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does he say to us? He says, \"I have brought you a matter that you are not able to bring the like of it. So accept from me that I am—what?\" Look at this verbal discussion stopping here. The philosophical discussion begins from here, which is now not my work—we must look into the hawza: And it is that what is the intellectual entailment if a person comes with a matter that others are not able to bring the like of it? So if he claims that I am a prophet, then there must be—what? What is the intellectual entailment? Today, go and think. Certainty I have, you will not reach the answer: Go and let him claim that he answers. Let him answer.",
+   "terms": [
+    "الملازمة العقلية",
+    "الحوزة"
+   ]
+  },
+  {
+   "start": 1881.88,
+   "end": 1933.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the intellectual entailment between a person coming with a matter that the others are not able to bring the like of it, so if he claims that I am a truthful prophet— does entailment exist? If there is entailment, clarify the entailment. This is a philosophical research, not a verbal research. The verbal research is what I pointed to. I am not satisfied now with the verbal research, which is the basis of proving the truth of the prophethood of any prophet—Jesus, upon our Prophet and upon him be thousands of greetings and praise. Jesus—he lived—what? What? Not he lived, our master, he was the—the most prominent.",
+   "terms": [
+    "ملازمة",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 1933.88,
+   "end": 1982.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that not so? Meaning he performed an action in his time, is the performance of it possible or not possible in his time? Not possible. He said, \"So accept from me that I am—what?\" Kalimullah—excuse me, that I am—what? Ruhullah, and that I am a prophet from the prophets and ulul al-`azm. Question: What is the entailment? He could, in that time, have been knowledgeable of matters after 1,000 years—what? We discovered it.",
+   "terms": [
+    "كليم الله",
+    "روح الله"
+   ]
+  },
+  {
+   "start": 1982.88,
+   "end": 2038.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you do? If I objected to you with this objection. This is a research, not a verbal research, a—huh? A philosophical research. Who must answer these questions, my masters? Who? We go to the teachers of the Easterners, we ask them, huh? Or we go to the Westerners, we ask them? We go to the effendis in the universities, we ask them—must someone answer them? My imamate and your imamate must answer, because you are the one who claims: I represent who? I represent the religion. So if the question—must someone answer it? Actually, I do not say \"problem,\" I do not say \"interrogation,\" absolutely, I express it as what? A harmonious question, my master. What is the entailment? And now this is presented, my masters, in your science, presented with power.",
+   "terms": [
+    "المستشرقين",
+    "الإمامة"
+   ]
+  },
+  {
+   "start": 2038.88,
+   "end": 2086.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear now? Now let us be in the research—where? Huh? In the Kalam research. Application of these Kalam principles—advanced. Come to the event of what? Huh? The event of Karbala.",
+   "terms": [
+    "البحث الكلامي",
+    "حادثة كربلاء"
+   ]
+  },
+  {
+   "start": 2086.88,
+   "end": 2153.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We want to apply these three principles to what? To the event of Karbala. The first principle: That this event occurred in history, or did not occur? Occurred. Huh? What do you say? Open to questioning. May there be some events that the historian proves, you as a historian, second, you come—what? You deny it, and you say—no. It has not fallen in history. As now in Noah's Flood, some doubt it. You say the Qur'an says, I say, the one who believes in the Qur'an establishes it, but the one who does not believe in the Qur'an establishes or does not establish? And like this, many events, my master, many events. The event that—how the human race multiplied? You have narrations that the brothers and sisters—what? Married and reproduced, my master. Then another comes and says, \"No, this is not true.\" And like this.",
+   "terms": [
+    "التاريخ",
+    "الشكيك"
+   ]
+  },
+  {
+   "start": 2153.88,
+   "end": 2157.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The event of Karbala—the original event of Karbala has no relation—what? With its details.",
+   "terms": [
+    "حادثة كربلاء"
+   ]
+  },
+  {
+   "start": 2157.93,
+   "end": 2177.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "nor Muslims, nor non-Muslims, nor supporters, nor detractors. Everyone who came, rather, it is found in previous books as well—these are historical reports, and now books have been written about these reports.",
+   "terms": []
+  },
+  {
+   "start": 2177.93,
+   "end": 2198.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The origin of the report is a certainty in the most specific sense—meaning, a certainty that aligns with reality. Not that it is an ijtihad (independent juristic reasoning) that might hit reality and might not hit it. No, no, no, no, absolutely, absolutely opposite.",
+   "terms": [
+    "ijtihad"
+   ]
+  },
+  {
+   "start": 2198.93,
+   "end": 2218.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to this fact: the first principle, the second principle, that a person whose name is Muhammad ibn 'Abdullah (peace be upon him and his family)—",
+   "terms": []
+  },
+  {
+   "start": 2218.93,
+   "end": 2241.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "informed about this event before it occurred, fifty years at least. Because the migration of the Greatest Messenger was in year 11 of the Hijra, and this event was in year 61 of the Hijra. So the gap is how much? Fifty.",
+   "terms": [
+    "Hijra"
+   ]
+  },
+  {
+   "start": 2241.93,
+   "end": 2257.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if in the seventh, eighth, before it, after it, then more than 50—at least the bare minimum, what? Huh? Before 50 years.",
+   "terms": []
+  },
+  {
+   "start": 2257.93,
+   "end": 2268.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other principle is that he did not inform about the occurrence of an event after 50 years.",
+   "terms": []
+  },
+  {
+   "start": 2268.93,
+   "end": 2285.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He informed about what? About the details of this event. Meaning what? Meaning he informed about the person who is he, and he informed about who the killer is, and he informed about the place, and he informed about the time, and he informed about the companions—his companions, and, and, and, and.",
+   "terms": []
+  },
+  {
+   "start": 2285.93,
+   "end": 2296.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because we said, the more the details increase, the significance becomes what?",
+   "terms": []
+  },
+  {
+   "start": 2296.93,
+   "end": 2311.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Correct, isn't it? If someone says that after 50 years, one of my children will be killed—well, this has significance, but not the significance that he places his hand on al-Husayn and says, 'This, this, this is the one who is killed.'",
+   "terms": []
+  },
+  {
+   "start": 2311.93,
+   "end": 2323.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And says, 'How is he killed? And where is he killed? And who kills him?' And says, and says, and says, until—mashallah.",
+   "terms": []
+  },
+  {
+   "start": 2323.93,
+   "end": 2332.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These—whenever the details increased, the power of significance increased, as we explained in the law of probability.",
+   "terms": []
+  },
+  {
+   "start": 2332.93,
+   "end": 2337.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the third principle, my dears. The fourth principle—let's keep in mind:",
+   "terms": []
+  },
+  {
+   "start": 2337.93,
+   "end": 2364.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that in these years that the Prophet lived in Medina, and he formed an Islamic state, would anyone expect that after five decades the Umma would turn against its religion and kill his grandson? Or do such historical reports not exist?",
+   "terms": [
+    "Umma"
+   ]
+  },
+  {
+   "start": 2364.93,
+   "end": 2392.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Absolute not—no, if someone says, 'Are you reasonable? Because of this, you find that a group of the companions were astonished: 'Is it reasonable that those who killed him are from your umma?' He says, 'Yes, from my umma!' He says, 'O Messenger of Allah, from my umma?' They believe it? They believe it? Why?",
+   "terms": [
+    "sahaba"
+   ]
+  },
+  {
+   "start": 2392.93,
+   "end": 2403.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because are there signs for the occurrence of this event, or do they not exist? Huh? They do not exist, absolutely not.",
+   "terms": []
+  },
+  {
+   "start": 2403.93,
+   "end": 2417.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it is not the case that the historical reports—that the Prophet informed with the title that he is a leader who will distort history—no doubt.",
+   "terms": []
+  },
+  {
+   "start": 2417.93,
+   "end": 2427.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not that the historical reports will lead to what? To this? Absolutely not, rather, all the premises are the opposite of this result.",
+   "terms": []
+  },
+  {
+   "start": 2427.93,
+   "end": 2447.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Especially if we look at the biography of this person with this, huh? Martyr, with this killed, with this slain, who is Imam al-Husayn. His biography—what is it? Huh? His biography is that he is the master of the youth of the people of Paradise, two sweet basil plants from the world, that he is the fruit—amazing! All of this, all of this—does anyone accept that this umma that believes in him is the one that slaughters him?",
+   "terms": [
+    "Ahl al-Bayt"
+   ]
+  },
+  {
+   "start": 2447.93,
+   "end": 2454.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So are the historical reports agreeable or contrary? Entirely contrary.",
+   "terms": []
+  },
+  {
+   "start": 2454.93,
+   "end": 2462.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps a speaker says—the time is up, Mawlana, hopefully to—I was imagining today we would reach it, you saw that now we didn't set the sources.",
+   "terms": []
+  },
+  {
+   "start": 2462.93,
+   "end": 2481.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps a speaker says, 'Our master, you do not have good conjecture regarding the narrations, so perhaps these are from the narrations—' Follow with me, what? The subject is after the event.",
+   "terms": []
+  },
+  {
+   "start": 2481.93,
+   "end": 2495.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, if you remember, in the texts of the twelve successors after the twelve, we tried to prove that these texts were present before the completion of the number in the school of the Ahl al-Bayt.",
+   "terms": []
+  },
+  {
+   "start": 2495.93,
+   "end": 2505.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because if these narrations came after the completion of the number, then perhaps they what? Huh?",
+   "terms": []
+  },
+  {
+   "start": 2505.93,
+   "end": 2529.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps those who believed in this school made up narrations, so they are narrations after the event, not narrations before the event. And this is a fundamental issue, my dears.",
+   "terms": []
+  },
+  {
+   "start": 2529.93,
+   "end": 2556.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, we must not suffice with a narration or two in this source or that concerning the Prophet who informed about these incidents; rather, it must happen to us—not less than—certainty in the chests of these narrations.",
+   "terms": []
+  },
+  {
+   "start": 2556.93,
+   "end": 2567.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the report of the single authority suffice, or does it not suffice? Why does it not suffice? I am not speaking about the proof, so that you say that the report of the single authority is a proof—I say the report of the single authority is a proof in acts of worship.",
+   "terms": []
+  },
+  {
+   "start": 2567.93,
+   "end": 2593.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am speaking about a historical issue, first, and that it can be a subject for anything, huh? For legislation, secondly. Therefore, what must happen, my dears? Huh?",
+   "terms": []
+  },
+  {
+   "start": 2593.93,
+   "end": 2604.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the narrations that we transmit are from the perspective of a sanad (chain of transmission) and from the perspective of a source—because a narration may have a good sanad, but in another unconsidered book, does it have value or no value?",
+   "terms": [
+    "sanad"
+   ]
+  },
+  {
+   "start": 2604.93,
+   "end": 2609.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And how much have I mentioned to you?",
+   "terms": []
+  },
+  {
+   "start": 2609.93,
+   "end": 2625.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The proofs of Imam al-Tabarsi—there is a narration in it that indicates that so-and-so did such-and-such, so it dropped what? Authentic, or excellent.",
+   "terms": [
+    "al-Tabarsi"
+   ]
+  },
+  {
+   "start": 2625.93,
+   "end": 2649.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the proofs of the Imamate for al-Tabarsi, and the narration from the perspective of the sanad—what is it? Huh? Tell me. Correct, because it is not so-and-so, but rather 'Abdullah ibn Sinan, not Muhammad ibn Sinan.",
+   "terms": [
+    "al-Tabarsi"
+   ]
+  },
+  {
+   "start": 2649.93,
+   "end": 2659.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And although it was narrated from here and there under the title of Ibn Sinan, we mentioned that this is not Muhammad ibn Sinan, but rather who is it? 'Abdullah ibn Sinan. Good.",
+   "terms": []
+  },
+  {
+   "start": 2659.93,
+   "end": 2671.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But my dears, the book is unconsidered! The proofs of the Imamate—is it established that al-Tabarsi the Shi'i has a book named what?",
+   "terms": [
+    "al-Tabarsi"
+   ]
+  },
+  {
+   "start": 2671.93,
+   "end": 2679.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say to me, 'Our master, you last year and so on proved it.' I said, 'Yes, we must establish the correctness of what?'",
+   "terms": []
+  },
+  {
+   "start": 2679.93,
+   "end": 2684.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Attributing this book to whom? To al-Tabarsi.",
+   "terms": [
+    "al-Tabarsi"
+   ]
+  },
+  {
+   "start": 2684.93,
+   "end": 2693.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it does not suffice that the narration has an authentic sanad; rather, the source must be considered.",
+   "terms": [
+    "sanad"
+   ]
+  },
+  {
+   "start": 2693.93,
+   "end": 2711.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Three, and it does not suffice that the sanad is considered and the source is considered, but the author of that book—what? Huh?",
+   "terms": [
+    "sanad"
+   ]
+  },
+  {
+   "start": 2711.93,
+   "end": 2720.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Considered! All of this we clarified in a book, Mizan al-TashiH al-Mawrooth al-Riwa'i (The Criterion for Correcting Inherited Narrations).",
+   "terms": []
+  },
+  {
+   "start": 2720.93,
+   "end": 2729.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said, it does not suffice that you transmit a narration with an authentic sanad; bring me a narration with an authentic sanad, but who narrates it? The Master of the Seas [al-Majlisi]! And then what?",
+   "terms": [
+    "sanad",
+    "al-Majlisi"
+   ]
+  },
+  {
+   "start": 2729.93,
+   "end": 2736.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But al-Bahhar, from where did he bring it? He is in the 11th century. The narration—its sanad is connected to the 3rd century!",
+   "terms": [
+    "Bihar al-Anwar",
+    "sanad"
+   ]
+  },
+  {
+   "start": 2736.93,
+   "end": 2740.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where is the middle? He says, 'He transmits it with a considered sanad.' Say, 'Where is the middle?'",
+   "terms": [
+    "sanad"
+   ]
+  },
+  {
+   "start": 2740.93,
+   "end": 2761.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is it clear? So my dears, tomorrow—meaning tomorrow, Saturday—tomorrow, my dears, we will enter this research, which is that there are among us narrations—",
+   "terms": []
+  },
+  {
+   "start": 2761.93,
+   "end": 2774.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that do not even inherit certainty from a sanad, a source, an author, and an indication that the Prophet was issued these reports concerning the occurrence of Karbala, or do they not exist?",
+   "terms": [
+    "sanad"
+   ]
+  },
+  {
+   "start": 2774.93,
+   "end": 2781.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it clear or not? This, after your debt to us, God willing, on Saturday.",
+   "terms": []
+  },
+  {
+   "start": 2781.93,
+   "end": 2792.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because at that time, I want to take a kalam-based (theological) result from the occurrence of Karbala, my dears.",
+   "terms": [
+    "kalam"
+   ]
+  },
+  {
+   "start": 2792.93,
+   "end": 2801.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not a tragic and calamitous event in Karbala.",
+   "terms": []
+  },
+  {
+   "start": 2801.93,
+   "end": 2814.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, God willing, on Saturday, and praise be to God, Lord of the Worlds.",
+   "terms": []
+  }
+ ]
+}

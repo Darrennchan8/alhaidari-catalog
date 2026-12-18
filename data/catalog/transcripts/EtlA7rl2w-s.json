@@ -1,0 +1,2318 @@
+{
+ "id": "EtlA7rl2w-s",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T20:21:42.788497Z",
+ "duration": 3216.38,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.1055,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:21:42.788497Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 720.1055,
+   "end": 1441.375,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:21:42.788497Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 1441.375,
+   "end": 2160.995,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:21:42.788497Z",
+   "problem": null,
+   "segment_count": 32
+  },
+  {
+   "start": 2160.995,
+   "end": 2878.6099999999997,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:21:42.788497Z",
+   "problem": null,
+   "segment_count": 104
+  },
+  {
+   "start": 2878.6099999999997,
+   "end": 3216.38,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T20:21:42.788497Z",
+   "problem": null,
+   "segment_count": 42
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 30.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. And in Him we seek help, and prayers and peace be upon Muhammad and his pure and immaculate family. O God, send blessings upon Muhammad and the family of Muhammad and hasten their relief.",
+   "terms": []
+  },
+  {
+   "start": 30.0,
+   "end": 81.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the introduction, I must point out, according to the seminary's lessons and its suspensions, this is the last lesson in the discussions on renewing religious thought. Considering that next week, on Saturday and Sunday, the seminary is suspended. And after that, the official suspensions within the scholarly seminary begin, meaning from 22 Sha'ban, because it suspends the seminary, and next week coincides with mid-Sha'ban, and the day before is suspended. Therefore, we try, to the extent that we can, that this title with which we began, \"Man and Religion in the Historical Methodology,\" we at least conclude this file, even if roughly or summarily, to the extent that we can.",
+   "terms": []
+  },
+  {
+   "start": 81.0,
+   "end": 88.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, we may delay a few minutes after the adhan as well, even so that I may finish this discussion.",
+   "terms": []
+  },
+  {
+   "start": 88.0,
+   "end": 110.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Beloved, religion, as we indicated yesterday, is a human phenomenon. And this does not differ by anyone who studied religion, whether his position on religion is positive or negative.",
+   "terms": []
+  },
+  {
+   "start": 110.0,
+   "end": 123.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All believe that the human being necessitates religion, and religion necessitates the human being.",
+   "terms": []
+  },
+  {
+   "start": 123.0,
+   "end": 138.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And by the expression that we indicated yesterday: the human being is that religious creature. It is impossible to separate from religion and to separate from it religion.",
+   "terms": []
+  },
+  {
+   "start": 138.0,
+   "end": 157.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whatever religion it may be, whether divine or human, real or mythical and legendary—no, no, I am not talking now about the specificities of religions, never—rather, it needs to live with the sacred.",
+   "terms": []
+  },
+  {
+   "start": 157.0,
+   "end": 172.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, there are detailed studies now: \"The Human and the Sacred.\" Finished, the matter is over. It is impossible for the human being to live in this origin without consecrating something sacred.",
+   "terms": []
+  },
+  {
+   "start": 172.0,
+   "end": 186.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And on this basis, beloved, in the science of religions, there are multiple branches that wanted to read this human phenomenon.",
+   "terms": []
+  },
+  {
+   "start": 186.0,
+   "end": 197.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the most important sciences that read this human phenomenon are the social sciences: the science of sociology—what?—the religious.",
+   "terms": []
+  },
+  {
+   "start": 197.0,
+   "end": 208.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The role of religion through the science of sociology. And therefore, for those dear ones who want to read, my dear: the sociology of religion.",
+   "terms": []
+  },
+  {
+   "start": 208.0,
+   "end": 217.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning that what is the role of religion in human social life?",
+   "terms": []
+  },
+  {
+   "start": 217.0,
+   "end": 232.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The criticisms, the sociology of religion, criticisms, and contexts, translated, translated Dr. Izz al-Din Inaya, my dears, I wish that the dears review this book.",
+   "terms": []
+  },
+  {
+   "start": 232.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And to the flags of the sociology of religion, if possible, that my dear ones return.",
+   "terms": []
+  },
+  {
+   "start": 255.0,
+   "end": 276.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sociology of religion.",
+   "terms": []
+  },
+  {
+   "start": 276.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes. A page in the book of the Science of Religions, my dears, Science of Religions, its history, Khaz'al al-Majidi, my dears, pay attention well, sociology of religions or the sociology of religion.",
+   "terms": []
+  },
+  {
+   "start": 294.0,
+   "end": 315.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says the sociology of religion, the sociology of religion appeared by appearance, the sociology of religion had been founded and began to study the relationship of society with religion and the social phenomena that have a role for religion, like religious institutions, and so on, my dears.",
+   "terms": []
+  },
+  {
+   "start": 315.0,
+   "end": 324.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now this is not my topic.",
+   "terms": []
+  },
+  {
+   "start": 324.0,
+   "end": 331.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there is another science that I care about, and I want to stop at it generally: the religious psychology.",
+   "terms": []
+  },
+  {
+   "start": 331.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is from the most important branches of the science of religions.",
+   "terms": []
+  },
+  {
+   "start": 341.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And why do I want to stop? Because religion is connected with whom? With the spiritual dimension in the human, with the psychological dimension in the human.",
+   "terms": []
+  },
+  {
+   "start": 353.0,
+   "end": 355.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with us to a page from the book of the Science of Religions.",
+   "terms": []
+  },
+  {
+   "start": 355.0,
+   "end": 378.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with us, my dears, to page 174: psychology of religions or religious psychology, pay attention well. He says: and if we assumed that the soul from the specialization of religion, and the reality also, we sent down from the Qur'an what is healing, healing.",
+   "terms": []
+  },
+  {
+   "start": 378.0,
+   "end": 398.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Healing what? Not for the bodies, of course, it could be also beneficial for the bodies, but its first effect, what is it? \"Verily, in the remembrance of God do hearts find rest\" [al-Ra'd 13:28].",
+   "terms": []
+  },
+  {
+   "start": 398.0,
+   "end": 401.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the soul is from the specializations of the science of the soul, psychology.",
+   "terms": []
+  },
+  {
+   "start": 401.0,
+   "end": 418.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So there is no doubt that we will find that religion and the science of the soul approach each other and intertwine to a great degree, and as if they are two faces of a single coin.",
+   "terms": []
+  },
+  {
+   "start": 418.0,
+   "end": 439.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, he says since the 19th century, there were serious attempts to shed light on religious problems, but from the perspective of what? Not from the perspective of the science of society, from the perspective of the science of the soul, religion.",
+   "terms": []
+  },
+  {
+   "start": 439.0,
+   "end": 455.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday I stopped at this person, I said that he wants to point to what this thinker, this philosopher, this researcher says, about the role of religion and the function of religion in the life of whom? In the life of the individual, huh?",
+   "terms": []
+  },
+  {
+   "start": 455.0,
+   "end": 466.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not to talk now in society, no, no, no. And therefore, those theories that say religion for society, no, this error is this.",
+   "terms": []
+  },
+  {
+   "start": 466.0,
+   "end": 470.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The individual also needs what? Needs religion.",
+   "terms": []
+  },
+  {
+   "start": 470.0,
+   "end": 498.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dears, this man points to functions, three, my dears, and it is important, points to functions three according to the science of the soul for religion, my dears.",
+   "terms": []
+  },
+  {
+   "start": 498.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you remember, yesterday we said the most important problem facing Western man, what is it?",
+   "terms": []
+  },
+  {
+   "start": 509.0,
+   "end": 515.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tyranny of the material dimension over the spiritual and psychological dimension.",
+   "terms": []
+  },
+  {
+   "start": 515.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first function: it is impossible for other than religion to find this balance in the human.",
+   "terms": []
+  },
+  {
+   "start": 524.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What religion? I am not talking about Islam, about Christianity, no, no.",
+   "terms": []
+  },
+  {
+   "start": 535.0,
+   "end": 558.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That religion is the best means to provide protection for the human in this field, what field? Field that the human gets rid of psychological disorders.",
+   "terms": []
+  },
+  {
+   "start": 558.0,
+   "end": 571.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it achieves satisfaction and balance, not the way to find balance, why? Because human constitution, this human, as there are material dimensions in it, there are dimensions, what?",
+   "terms": []
+  },
+  {
+   "start": 571.0,
+   "end": 581.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Evaluative, human, spiritual, psychological, and mental.",
+   "terms": []
+  },
+  {
+   "start": 581.0,
+   "end": 599.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And science has reached what it has reached, it cannot secure its needs, what? Huh? Spiritual, ethical, evaluative, and human. This is the first function.",
+   "terms": []
+  },
+  {
+   "start": 599.0,
+   "end": 619.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second function: I will pass over them generally, otherwise, it takes a lot of time if I want to stop, but according to the science of the soul.",
+   "terms": []
+  },
+  {
+   "start": 619.0,
+   "end": 642.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: the human has two stages in his life: childhood and adolescence and youth, until he reaches the age of 35 to 40.",
+   "terms": []
+  },
+  {
+   "start": 642.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is the stage of what? The stage of maturity and perfection or integration, he reaches his peak and reaches 40, huh, a year, then it begins what? Huh? And whoever we age him, we reverse him, he begins with regression.",
+   "terms": []
+  },
+  {
+   "start": 669.0,
+   "end": 695.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says from the most important, from the psychological aspect, from the most important roles that religion plays in human life in the second half of his life, which is that he passes through the stage of what? Approaching what? Huh? Death.",
+   "terms": []
+  },
+  {
+   "start": 695.0,
+   "end": 720.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No solution for him except with what? Because religion says to him, after this life, what? Another life, so you can live, not this life live it with dignity, but rather make this life a beginning to live to eternity, what? With happiness, dignity, and what? And joy, etc.",
+   "terms": []
+  },
+  {
+   "start": 720.11,
+   "end": 729.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if you bury the barzakh, its fruits will come to you, and it will come continuously, continuously.",
+   "terms": [
+    "البرزخ"
+   ]
+  },
+  {
+   "start": 729.11,
+   "end": 741.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Continuously! And likewise the opposite: whoever establishes a bad sunna, upon him is its burden and the burden of whoever acts upon it until the Day of Resurrection.",
+   "terms": [
+    "السنة"
+   ]
+  },
+  {
+   "start": 741.11,
+   "end": 755.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who said that our reckoning, our accounts, our rewards, our punishment, our reward, our Paradise, our Fire, O Mawlana, how long is its lifespan?",
+   "terms": []
+  },
+  {
+   "start": 755.11,
+   "end": 765.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fifty or seventy? No. Let us give an example. The Messenger of Allah (peace be upon him and his family) lived in this world, how long, O Mawlana?",
+   "terms": []
+  },
+  {
+   "start": 765.11,
+   "end": 776.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Six decades, no more, O Mawlana. But after 1400 years, O Mawlana, has his work been cut off or not?",
+   "terms": []
+  },
+  {
+   "start": 776.11,
+   "end": 784.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: here religion enters as a study to give hope to the human being.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 784.11,
+   "end": 797.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, there is no solution, because he feels himself in ascent and then in descent, O Mawlana! And whoever we grant long life, We reverse him in creation [Ya Sin 36:68]—he goes to annihilation!",
+   "terms": []
+  },
+  {
+   "start": 797.11,
+   "end": 811.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second function of religion in the middle of life, which is that when a human being reaches the middle of life, he feels that his psychological edifice has descended downwards,",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 811.11,
+   "end": 822.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "towards death, and thus life becomes meaningful in a single state, suffice!",
+   "terms": []
+  },
+  {
+   "start": 822.11,
+   "end": 831.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you want to give this amount of life meaning, there must be hope. Otherwise, if there is no hope, huh?",
+   "terms": []
+  },
+  {
+   "start": 831.11,
+   "end": 839.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: which is that the human being feels the presence of life after death.",
+   "terms": []
+  },
+  {
+   "start": 839.11,
+   "end": 845.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And who gives this hope? Huh? This is the function of religion.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 845.11,
+   "end": 857.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you find—we in the book Ma'ad Ru'ya Qur'aniyyah explained it in detail—we said perhaps one-third of the verses, if not one-quarter of the verses, spoke about the hereafter, Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 857.11,
+   "end": 874.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because the building of the human being is only accomplished by what? By his psychological, spiritual, moral, and human edifice—it is not except by what? Except with the genesis of the hereafter.",
+   "terms": []
+  },
+  {
+   "start": 874.11,
+   "end": 884.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore he says, when people reach the middle of life in our days, they are not prepared for what awaits them.",
+   "terms": []
+  },
+  {
+   "start": 884.11,
+   "end": 902.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you find now one of the most important problems of the West, they say these ones who reach the fifties and sixties, Mawlana, how? How must we prepare them, what? To live a natural life, because he feels that hour after hour he is approaching what? To annihilation.",
+   "terms": []
+  },
+  {
+   "start": 902.11,
+   "end": 915.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A very valuable expression. He says: and religion was perpetually the second school. The first school for the first thirty years, the first.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 915.11,
+   "end": 934.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second school, he says, and unfortunately, we now in the West have schools for the first stage of human life, and we do not have schools for the second stage, what? Preparing him for the life of...",
+   "terms": []
+  },
+  {
+   "start": 934.11,
+   "end": 948.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Until he is able to live with all optimism, with all hope, with all activity, he can.",
+   "terms": []
+  },
+  {
+   "start": 948.11,
+   "end": 959.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, look well, that we have schools for the youth, not for the fourtysomethings, in order to prepare them for the examinations of the second middle.",
+   "terms": []
+  },
+  {
+   "start": 959.11,
+   "end": 970.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And religion was perpetually this second school, so he is preparing people on understanding the secret of the second middle of life.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 970.11,
+   "end": 997.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And today also young people cannot lead to the outside, and thereby Jung determines the nature of the human umma and determines its time, and he endures its depth and sees that the psychological problem in the human being is what kind of problem? Psychological, mental, and he strives to make the psychoanalytic science a twin to religion, where religion is, etc.",
+   "terms": [
+    "الأمة",
+    "الدين"
+   ]
+  },
+  {
+   "start": 997.11,
+   "end": 1007.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the second function, dear ones. The third function, huh?",
+   "terms": []
+  },
+  {
+   "start": 1007.11,
+   "end": 1016.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which is consequential to the function, page 200 of the book. The third function of religion:",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1016.11,
+   "end": 1023.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that it grants us. He says there are two births for the human being.",
+   "terms": []
+  },
+  {
+   "start": 1023.11,
+   "end": 1033.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first birth, which he obtains in it upon what? Upon all his perfections.",
+   "terms": []
+  },
+  {
+   "start": 1033.11,
+   "end": 1038.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second birth, which begins after the fourtysomethings.",
+   "terms": []
+  },
+  {
+   "start": 1038.11,
+   "end": 1054.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This second birth cannot give a program for it except who? Except religion. It sets for it a complete program.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1054.11,
+   "end": 1066.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You, if you were and there is no hope for you in the other life, really you find yourself to transance, to death, to annihilation, then you plan or you don't plan?",
+   "terms": []
+  },
+  {
+   "start": 1066.11,
+   "end": 1072.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why do you plan? You are finished!",
+   "terms": []
+  },
+  {
+   "start": 1072.11,
+   "end": 1085.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, if you found there is what? And therefore his expression is very accurate: he says the third function is that it grants us the second birth after the middle of life.",
+   "terms": []
+  },
+  {
+   "start": 1085.11,
+   "end": 1098.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And whoever does not live this second birth, then he remains a prisoner in the womb of the first birth.",
+   "terms": []
+  },
+  {
+   "start": 1098.11,
+   "end": 1116.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He remains what? Huh? He grieves and laments upon—if only youth would return one day. He says he remains a prisoner in the womb of the first birth, which would have been about to end upon reaching the middle of life.",
+   "terms": []
+  },
+  {
+   "start": 1116.11,
+   "end": 1140.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At that time, there must be a new birth with the second half of life, carried out not by the material womb for the first birth, but the spiritual womb that is produced by whom?",
+   "terms": []
+  },
+  {
+   "start": 1140.11,
+   "end": 1160.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "religion in the life of the human being, carried out by the spiritual womb generally, and religion specifically, and in it the human reconciles with his feelings, and tastes his treasures, and is blessed by his life, and feels the meaning of life and the eternity of life.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1160.11,
+   "end": 1178.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says on the middle—attend well, I will conclude this third function—upon a human of the middle of life to consecrate himself with all his spiritual powers for the sake of his becoming, and this is a function we cannot accomplish relying upon our personal powers,",
+   "terms": []
+  },
+  {
+   "start": 1178.11,
+   "end": 1193.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "rather we succeed in completing it only through one way: if we trust in God and if we believe the promise, what?",
+   "terms": []
+  },
+  {
+   "start": 1193.11,
+   "end": 1210.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? The divine, that after this genesis, what, dear ones? Huh? Other geneses. Then, which we previously referred to,",
+   "terms": []
+  },
+  {
+   "start": 1210.11,
+   "end": 1235.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and now from the most important duties that religion performs, or religious psychology performs, is to produce a reconciliation between religion and between what? Between the material dimension and between the—",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1235.11,
+   "end": 1252.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "spiritual. And therefore he says, Jung arrives in in page 205, in the last of his rounds, that Western culture has produced in its long history three patterns.",
+   "terms": []
+  },
+  {
+   "start": 1252.11,
+   "end": 1272.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are they? The religious, the scientific, what? The psychological. The function of religious psychology is to produce the link between the scientific and between the—",
+   "terms": []
+  },
+  {
+   "start": 1272.11,
+   "end": 1292.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? religious, and sees that analytical psychology specifically, and psychology generally, can reconcile between religion and between science, between meaning and between—",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1292.11,
+   "end": 1307.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the matter, between the spirit and between the body, and present to humanity a grand transference, because any loss for science or for religion means destroying humanity.",
+   "terms": []
+  },
+  {
+   "start": 1307.11,
+   "end": 1324.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And indeed, science cannot dispense with religion, and religion cannot dispense with science.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1324.11,
+   "end": 1344.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, our research, this title, what is the title that today we are in the sixth lecture, the human being, religion in the historical methodology.",
+   "terms": [
+    "الدين",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 1344.11,
+   "end": 1360.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Isn't that so? We spoke about the human being in the previous research, now we want to talk about religion, dear ones.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1360.11,
+   "end": 1377.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have time not exceeding 30-35 minutes, Mawlana, I try to make the research clear. What are the most important axes that enter the historical methodology,",
+   "terms": []
+  },
+  {
+   "start": 1377.11,
+   "end": 1405.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "making the absolute what? What? Absolute or relative? Relative. Because if the historical methodology comes, what comes?",
+   "terms": []
+  },
+  {
+   "start": 1405.11,
+   "end": 1423.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the historical methodology, we said? What is the historical methodology? Culture of human, education of human, knowledge of human, time of human, place of human, geography of human,",
+   "terms": []
+  },
+  {
+   "start": 1423.11,
+   "end": 1439.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "all these affect what? Affect... affect what from religion?",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1439.11,
+   "end": 1441.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are we not saying the historical methodology and religion, upon what do they affect? We knew how the historical methodology affects human being.",
+   "terms": [
+    "الدين"
+   ]
+  },
+  {
+   "start": 1441.38,
+   "end": 1450.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or the economic reality spoken of by Marx, Mulla, or or and so on; there are multiple theories.",
+   "terms": []
+  },
+  {
+   "start": 1450.38,
+   "end": 1462.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: Religion in... and though it is a companion to human life, who made this companionship?",
+   "terms": []
+  },
+  {
+   "start": 1462.38,
+   "end": 1476.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, these--pay attention, these are in two directions. One direction believes in the existence of God,",
+   "terms": []
+  },
+  {
+   "start": 1476.38,
+   "end": 1491.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but does not accept that Allah sent a religion to humanity. He says: Religion is from the fabrications of whom? Human.",
+   "terms": []
+  },
+  {
+   "start": 1491.38,
+   "end": 1505.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the materialist theory. What does the materialist theory say? Does it accept the existence of God? No.",
+   "terms": []
+  },
+  {
+   "start": 1505.38,
+   "end": 1520.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But Aristotle accepts the existence of God, but does not accept the existence of religion.",
+   "terms": []
+  },
+  {
+   "start": 1520.38,
+   "end": 1536.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear, my dear. And we mentioned a set of figures, and in the Arab world, in the Arab and Islamic world, in the Arab world, my dear,",
+   "terms": []
+  },
+  {
+   "start": 1536.38,
+   "end": 1555.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from the figures of this trend, my dear, is Husayn Muruwwa, Mawlana. Husayn Muruwwa, Mawlana.",
+   "terms": [
+    "حسين مروة"
+   ]
+  },
+  {
+   "start": 1555.38,
+   "end": 1574.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These two volumes, Mawlana, each volume 1,000 pages, and the printings, look at them, Mawlana. Look at them, you all.",
+   "terms": []
+  },
+  {
+   "start": 1574.38,
+   "end": 1595.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, if printed by modern printings, it becomes like seven volumes, these. This attempted the materialist currents in Arab-Islamic philosophy, attempted to read all Islamic religion as what? Materialist, materialist.",
+   "terms": []
+  },
+  {
+   "start": 1595.38,
+   "end": 1613.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Husayn Muruwwa. And from the figures of this trend, al-Tayyib Tizini, Mawlana Syria.",
+   "terms": [
+    "الطيب تيزيني"
+   ]
+  },
+  {
+   "start": 1613.38,
+   "end": 1633.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Also attempted to read religion in what? Materialist, Marxist way. Clear, my dear? The dear who want to review, the summary of these--I discount one who checks them, but their summary,",
+   "terms": []
+  },
+  {
+   "start": 1633.38,
+   "end": 1648.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "summary of the project and critique of the project, by the possibility of returning to a book Naqd al-Turath by Dr. Abd al-Ilah Balqaziz, my dear.",
+   "terms": []
+  },
+  {
+   "start": 1648.38,
+   "end": 1671.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There it says, the materialist historical approach--طيب Tizini, Tizini, and Husayn Muruwwa--refers to the project and critique of what? This project. This is Mawlana.",
+   "terms": []
+  },
+  {
+   "start": 1671.38,
+   "end": 1694.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, the historical methodology when Sayyid al-Haydari says, \"historicity in religion,\" what is it not meant to be?",
+   "terms": []
+  },
+  {
+   "start": 1694.38,
+   "end": 1711.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the origin of religion, what is it? This--this is the understanding that I said, that if one does not pay attention to it, I might say \"historicity,\" and someone says, \"This is what Husayn Muruwwa says! This is what...\" No, my dear! This one says that the origin of religion was complete, whatever religion it was.",
+   "terms": []
+  },
+  {
+   "start": 1711.38,
+   "end": 1735.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, what is it? It has no divine origin, rather, it is from human products. The second axis in historicity.",
+   "terms": []
+  },
+  {
+   "start": 1735.38,
+   "end": 1757.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the origin of religion is divine. We accept: Allah sent what? Sent a religion to humanity.",
+   "terms": []
+  },
+  {
+   "start": 1757.38,
+   "end": 1780.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, whether He sent Christianity, whether He sent Judaism, whether He sent Islam. But the Book that clarifies the matters of that religion is historical, tied to a specific time.",
+   "terms": []
+  },
+  {
+   "start": 1780.38,
+   "end": 1798.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, if we want to speak about Islam, this Qur'an, what is it? For every time? Ha? No, no, no, no, no.",
+   "terms": []
+  },
+  {
+   "start": 1798.38,
+   "end": 1822.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is tied to... What? A specific time. And if that time ends, that time's era ends, its role ends. Meaning it has history and what ends is its... history.",
+   "terms": []
+  },
+  {
+   "start": 1822.38,
+   "end": 1857.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see some of the merchants writing on it, what? square, ha? Square, meaning what? Meaning, date of expiration of... ha? Solvency.",
+   "terms": []
+  },
+  {
+   "start": 1857.38,
+   "end": 1890.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This has a history in the seventh century, eighth, ninth, doesn't matter. But after that, what? Ended the date of its solvency.",
+   "terms": []
+  },
+  {
+   "start": 1890.38,
+   "end": 1914.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know if it's clear or not, yea? So, the historical methodology when Sayyid al-Haydari says, \"historicity in religion,\" what is it not meant to be?",
+   "terms": []
+  },
+  {
+   "start": 1914.38,
+   "end": 1937.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the origin of religion, what is it? This--this is the understanding that I said, that if one does not pay attention to it, I might say \"historicity,\" and someone says, \"This is what Husayn Muruwwa says! This is what...\" No, my dear! This one says that the origin of religion was complete, whatever religion it was.",
+   "terms": []
+  },
+  {
+   "start": 1937.38,
+   "end": 1965.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, what is it? It has no divine origin, rather, it is from human products. The second axis in historicity.",
+   "terms": []
+  },
+  {
+   "start": 1965.38,
+   "end": 1993.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the origin of religion is divine. We accept: Allah sent what? Sent a religion to humanity.",
+   "terms": []
+  },
+  {
+   "start": 1993.38,
+   "end": 2021.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, whether He sent Christianity, whether He sent Judaism, whether He sent Islam. But the Book that clarifies the matters of that religion is historical, tied to a specific time.",
+   "terms": []
+  },
+  {
+   "start": 2021.38,
+   "end": 2055.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, if we want to speak about Islam, this Qur'an, what is it? For every time? Ha? No, no, no, no, no.",
+   "terms": []
+  },
+  {
+   "start": 2055.38,
+   "end": 2080.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is tied to... What? A specific time. And if that time ends, that time's era ends, its role ends. Meaning it has history and what ends is its... history.",
+   "terms": []
+  },
+  {
+   "start": 2080.38,
+   "end": 2107.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see some of the merchants writing on it, what? square, ha? Square, meaning what? Meaning, date of expiration of... ha? Solvency.",
+   "terms": []
+  },
+  {
+   "start": 2107.38,
+   "end": 2160.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This has a history in the seventh century, eighth, ninth, doesn't matter. But after that, what? Ended the date of its solvency.",
+   "terms": []
+  },
+  {
+   "start": 2160.99,
+   "end": 2165.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The one who is qualified, not the agent. The agent of the Quran, what is it?",
+   "terms": []
+  },
+  {
+   "start": 2165.99,
+   "end": 2168.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ha? Absolute.",
+   "terms": []
+  },
+  {
+   "start": 2168.99,
+   "end": 2169.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, the qualified is what?",
+   "terms": []
+  },
+  {
+   "start": 2169.99,
+   "end": 2171.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Restricted.",
+   "terms": []
+  },
+  {
+   "start": 2171.99,
+   "end": 2176.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is a human being, his experience is human.",
+   "terms": []
+  },
+  {
+   "start": 2176.99,
+   "end": 2182.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is human, so he is subject to laws of... rather, I am human.",
+   "terms": []
+  },
+  {
+   "start": 2182.99,
+   "end": 2187.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And his experience is also an experience that is what? Huh? Human.",
+   "terms": []
+  },
+  {
+   "start": 2187.99,
+   "end": 2195.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the sides surrounding him, what? Huh?",
+   "terms": []
+  },
+  {
+   "start": 2195.99,
+   "end": 2198.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Human elements.",
+   "terms": []
+  },
+  {
+   "start": 2198.99,
+   "end": 2203.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So from these three elements, all of which are human,",
+   "terms": []
+  },
+  {
+   "start": 2203.99,
+   "end": 2212.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then do not expect that something will be produced above what? Above history.",
+   "terms": []
+  },
+  {
+   "start": 2212.99,
+   "end": 2216.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, is this clear to you?",
+   "terms": []
+  },
+  {
+   "start": 2216.99,
+   "end": 2221.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This theory, or the third axis.",
+   "terms": []
+  },
+  {
+   "start": 2221.99,
+   "end": 2228.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our Sayyid, what do you say? The answer: Also, I do not agree with historicity in this sense.",
+   "terms": []
+  },
+  {
+   "start": 2228.99,
+   "end": 2233.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that you know that the axis of research is that I have a book, praise be to Allah, Almighty, now complete.",
+   "terms": []
+  },
+  {
+   "start": 2233.99,
+   "end": 2238.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, only its introduction remains, which I will write, God willing, which is Historicity of Legal Rulings.",
+   "terms": []
+  },
+  {
+   "start": 2238.99,
+   "end": 2244.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A book that spans around 700 pages, very detailed.",
+   "terms": []
+  },
+  {
+   "start": 2244.99,
+   "end": 2254.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, some might lead you to historicity in the first sense, or historicity in the second axis, or historicity in the third axis.",
+   "terms": []
+  },
+  {
+   "start": 2254.99,
+   "end": 2257.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer: Never, never, never.",
+   "terms": []
+  },
+  {
+   "start": 2257.99,
+   "end": 2265.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not agree, neither with historicity in the first axis, nor with historicity in the second, nor with historicity in the third axis.",
+   "terms": []
+  },
+  {
+   "start": 2265.99,
+   "end": 2267.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth axis.",
+   "terms": []
+  },
+  {
+   "start": 2267.99,
+   "end": 2274.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your minds with me.",
+   "terms": []
+  },
+  {
+   "start": 2274.99,
+   "end": 2277.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The origin of religion is divine.",
+   "terms": []
+  },
+  {
+   "start": 2277.99,
+   "end": 2286.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second axis: And the Quran is what? Divine, historical or not historical? Not historical.",
+   "terms": []
+  },
+  {
+   "start": 2286.99,
+   "end": 2289.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the recipient, historical or not historical? Not historical.",
+   "terms": []
+  },
+  {
+   "start": 2289.99,
+   "end": 2298.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what is the... He says the problem is in the language in which the Quran was written.",
+   "terms": []
+  },
+  {
+   "start": 2298.99,
+   "end": 2307.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we stopped at where? In the jurisprudence lesson. By the way, I wish our dear ones today would review the jurisprudence lesson, i.e., today they must review it.",
+   "terms": []
+  },
+  {
+   "start": 2307.99,
+   "end": 2317.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That language, that language, has the ability to transcend history and historical language, or not?",
+   "terms": []
+  },
+  {
+   "start": 2317.99,
+   "end": 2318.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh?",
+   "terms": []
+  },
+  {
+   "start": 2318.99,
+   "end": 2326.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, it does not. And this comes, and this is what we referred to in the jurisprudence lesson, and it is the dilemma of the Arabic language between al-Jabiri and al-Tarabishi.",
+   "terms": []
+  },
+  {
+   "start": 2326.99,
+   "end": 2335.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, al-Jabiri emphasizes that the Quran is historical in the fourth axis.",
+   "terms": []
+  },
+  {
+   "start": 2335.99,
+   "end": 2341.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it clear up to here? The fifth axis.",
+   "terms": []
+  },
+  {
+   "start": 2341.99,
+   "end": 2347.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, let me present my view, because I told you fatwas or I cannot. The answer: I also do not agree with this axis.",
+   "terms": []
+  },
+  {
+   "start": 2347.99,
+   "end": 2351.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why?",
+   "terms": []
+  },
+  {
+   "start": 2351.99,
+   "end": 2370.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Because the Quran hasability, but through the theory of the unity of concept and multiplicity and al-al-al-Jabiri mixed between the concept and between the... truth.",
+   "terms": []
+  },
+  {
+   "start": 2370.99,
+   "end": 2385.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, the Quran will remain in it, but it is with the renewal of what? The concept or the truth? It renews the modalities and continues.",
+   "terms": []
+  },
+  {
+   "start": 2385.99,
+   "end": 2392.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, historicity in the fourth axis also, what? I do not accept it, rather I believe that the Arabic language",
+   "terms": []
+  },
+  {
+   "start": 2392.99,
+   "end": 2400.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is the best language that can what? Convey to us those concepts which are above time and space.",
+   "terms": []
+  },
+  {
+   "start": 2400.99,
+   "end": 2407.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Historicity in this sense, also I do not agree to it.",
+   "terms": []
+  },
+  {
+   "start": 2407.99,
+   "end": 2410.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth axis of historicity.",
+   "terms": []
+  },
+  {
+   "start": 2410.99,
+   "end": 2421.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now it is clear, we in our lessons say historical, historical, after your minds, I imagine, from this lecture, where I am setting my hand will become clear.",
+   "terms": []
+  },
+  {
+   "start": 2421.99,
+   "end": 2431.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth axis, my dear, and it is from the most dangerous axes in historicity.",
+   "terms": []
+  },
+  {
+   "start": 2431.99,
+   "end": 2445.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is that neither the first axis is historical, nor the second axis is historical, nor the third axis is historical, nor the fourth axis, what? Historical.",
+   "terms": []
+  },
+  {
+   "start": 2445.99,
+   "end": 2453.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then where is historicity? The answer in the prophetic applications, historical.",
+   "terms": []
+  },
+  {
+   "start": 2453.99,
+   "end": 2461.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning that the Prophet, peace be upon him and his family, in the civil era, what did he do?",
+   "terms": []
+  },
+  {
+   "start": 2461.99,
+   "end": 2469.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, there were general statements, but 80-90% of them for what?",
+   "terms": []
+  },
+  {
+   "start": 2469.99,
+   "end": 2474.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To apply them in people's lives.",
+   "terms": []
+  },
+  {
+   "start": 2474.99,
+   "end": 2480.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These applications, are they historical or not historical?",
+   "terms": []
+  },
+  {
+   "start": 2480.99,
+   "end": 2493.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer here, I say that many of the Prophetic and Alid applications are linked to what? History.",
+   "terms": []
+  },
+  {
+   "start": 2493.99,
+   "end": 2503.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, I do not accept the theory that his statement is absolute, what? Argument, no.",
+   "terms": []
+  },
+  {
+   "start": 2503.99,
+   "end": 2508.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His statement, if it was for explaining the whole, the universal concept, then it is an argument.",
+   "terms": []
+  },
+  {
+   "start": 2508.99,
+   "end": 2519.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if his statement was for explaining the statement, the statement of the truth and application, then it is related, what? Argument, but related to time and place.",
+   "terms": []
+  },
+  {
+   "start": 2519.99,
+   "end": 2523.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does that appear? From my sources, look closely.",
+   "terms": []
+  },
+  {
+   "start": 2523.99,
+   "end": 2526.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where? Our Sayyid, apply, the answer.",
+   "terms": []
+  },
+  {
+   "start": 2526.99,
+   "end": 2534.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the chapter of judiciary, was the Messenger of Allah a judge or not? He was the pillar of the judiciary. Was the Commander of the Faithful a judge or not?",
+   "terms": []
+  },
+  {
+   "start": 2534.99,
+   "end": 2542.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These matters in which he used to judge and give his judgment in the two disputants, disputants, historical or absolute?",
+   "terms": []
+  },
+  {
+   "start": 2542.99,
+   "end": 2550.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, my dear, it is historical, except if we benefit from it, what? Particulars, the absolute, we accept it.",
+   "terms": []
+  },
+  {
+   "start": 2550.99,
+   "end": 2553.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear to you?",
+   "terms": []
+  },
+  {
+   "start": 2553.99,
+   "end": 2557.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The rulings of the Prophet's wilaya,",
+   "terms": []
+  },
+  {
+   "start": 2557.99,
+   "end": 2560.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "was he a ruler or not?",
+   "terms": []
+  },
+  {
+   "start": 2560.99,
+   "end": 2569.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The rulings that came from him under the title that he rules, under the title that he is the master of the affair, under the title of those in authority among you,",
+   "terms": []
+  },
+  {
+   "start": 2569.99,
+   "end": 2572.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "are these historical or not historical?",
+   "terms": []
+  },
+  {
+   "start": 2572.99,
+   "end": 2574.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Historical.",
+   "terms": []
+  },
+  {
+   "start": 2574.99,
+   "end": 2579.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How he manages, how he manages wars,",
+   "terms": []
+  },
+  {
+   "start": 2579.99,
+   "end": 2584.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is this historical or absolute?",
+   "terms": []
+  },
+  {
+   "start": 2584.99,
+   "end": 2587.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear to you?",
+   "terms": []
+  },
+  {
+   "start": 2587.99,
+   "end": 2594.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How he applies many of the primary rulings, take from their wealth in sadaqah.",
+   "terms": []
+  },
+  {
+   "start": 2594.99,
+   "end": 2600.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How did he take the sadaqah?",
+   "terms": []
+  },
+  {
+   "start": 2600.99,
+   "end": 2611.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? And he placed it, the Messenger, the Messenger of Allah [peace be upon him and his family] placed it in barley, wheat, dates, raisins, and other things.",
+   "terms": []
+  },
+  {
+   "start": 2611.99,
+   "end": 2613.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this historical or absolute?",
+   "terms": []
+  },
+  {
+   "start": 2613.99,
+   "end": 2617.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Historical.",
+   "terms": []
+  },
+  {
+   "start": 2617.99,
+   "end": 2624.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now our jurisprudence, what does it say? Absolute.",
+   "terms": []
+  },
+  {
+   "start": 2624.99,
+   "end": 2627.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, even if you live in a place where these things do not exist, the nine for zakat, he still writes you a book, what?",
+   "terms": []
+  },
+  {
+   "start": 2627.99,
+   "end": 2635.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Book of Zakat must be written, but its sources, what? Not what the Messenger of Allah said.",
+   "terms": []
+  },
+  {
+   "start": 2635.99,
+   "end": 2651.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are connected to the era of whom? The era of the Messenger of Allah. And like this, the doors of blood-money, and the doors of borders, and the doors of, and the doors of transactions, these are all",
+   "terms": []
+  },
+  {
+   "start": 2651.99,
+   "end": 2657.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "maybe some of it is general, it continues, and some of it is what? Application, this is historical.",
+   "terms": []
+  },
+  {
+   "start": 2657.99,
+   "end": 2666.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the historicity that I insist on.",
+   "terms": []
+  },
+  {
+   "start": 2666.99,
+   "end": 2673.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is that what is connected to application, what is connected to the statement of truth,",
+   "terms": []
+  },
+  {
+   "start": 2673.99,
+   "end": 2678.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "this is the historicity that I state.",
+   "terms": []
+  },
+  {
+   "start": 2678.99,
+   "end": 2684.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, fulfill the contracts.",
+   "terms": []
+  },
+  {
+   "start": 2684.99,
+   "end": 2686.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the sources of contracts?",
+   "terms": []
+  },
+  {
+   "start": 2686.99,
+   "end": 2695.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here there are two directions, if you remember. One direction says only those contracts that were in the era of the Messenger of Allah and in the era of the Imams,",
+   "terms": []
+  },
+  {
+   "start": 2695.99,
+   "end": 2702.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and what contracts came after that must be referred back to what? To the previous contracts.",
+   "terms": []
+  },
+  {
+   "start": 2702.99,
+   "end": 2706.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what you now find in the bank, what? In Islamic banks.",
+   "terms": []
+  },
+  {
+   "start": 2706.99,
+   "end": 2715.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now when they write, any contract you want to make with the bank, you return it to one of the contracts previous.",
+   "terms": []
+  },
+  {
+   "start": 2715.99,
+   "end": 2727.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who said that? No, any contract from the contracts, even if it had no effect in the past history, and in the time of the Prophet and Imams,",
+   "terms": []
+  },
+  {
+   "start": 2727.99,
+   "end": 2737.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "if it is not contrary to the general principles of religion, then what? Fulfill the contracts.",
+   "terms": []
+  },
+  {
+   "start": 2737.99,
+   "end": 2743.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know if that is clear to you, my dear.",
+   "terms": []
+  },
+  {
+   "start": 2743.99,
+   "end": 2761.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, the fifth axis of historicity, concerning anything, huh? In sources and applications, which I believe that the Meccan covenant in general, mostly, was for stating the generalities,",
+   "terms": []
+  },
+  {
+   "start": 2761.99,
+   "end": 2768.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and in the civil covenant, the most, in general, was for what? Applications.",
+   "terms": []
+  },
+  {
+   "start": 2768.99,
+   "end": 2775.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is another distinction, other than what they said in distinguishing between the Meccan and the Madinan.",
+   "terms": []
+  },
+  {
+   "start": 2775.99,
+   "end": 2784.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, you know that there are multiple theories in distinguishing between the Meccan and the Madinan, and one of the most important theories that I believe is this theory.",
+   "terms": []
+  },
+  {
+   "start": 2784.99,
+   "end": 2800.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The sixth axis in historicity: All these five axes that we referred to are linked to the rank of stability.",
+   "terms": []
+  },
+  {
+   "start": 2800.99,
+   "end": 2813.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Quran, the religion, is stability, not the religion that I understand, no, religion is stability, historical or not historical?",
+   "terms": []
+  },
+  {
+   "start": 2813.99,
+   "end": 2818.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Quran is stability, historical or not historical? So all the five axes were talking about the rank of stability and reality.",
+   "terms": []
+  },
+  {
+   "start": 2818.99,
+   "end": 2822.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The sixth axis is linked to the rank of proof.",
+   "terms": []
+  },
+  {
+   "start": 2822.99,
+   "end": 2828.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, what does it mean? My knowledge of religion, is it historical or not historical?",
+   "terms": []
+  },
+  {
+   "start": 2828.99,
+   "end": 2833.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know if that is clear to you.",
+   "terms": []
+  },
+  {
+   "start": 2833.99,
+   "end": 2841.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the book, Qabd wa Bast fi al-Shari'ah, of Dr. Soroush, is related to the sixth axis.",
+   "terms": []
+  },
+  {
+   "start": 2841.99,
+   "end": 2846.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know if I managed to reach the point for you.",
+   "terms": []
+  },
+  {
+   "start": 2846.99,
+   "end": 2854.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unlike the book, Bast al-Tajriba al-Nabawiyyah, which is related to what? The third axis.",
+   "terms": []
+  },
+  {
+   "start": 2854.99,
+   "end": 2865.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unlike his theory, Maulana, in the vision, that the Prophet's vision is not a revelation, but rather it is a vision related to the third axis.",
+   "terms": []
+  },
+  {
+   "start": 2865.99,
+   "end": 2873.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the intellectual stages that Dr. Abdolkarim Soroush went through.",
+   "terms": []
+  },
+  {
+   "start": 2873.99,
+   "end": 2878.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His books, Maulana, are classified actually.",
+   "terms": []
+  },
+  {
+   "start": 2878.61,
+   "end": 2888.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, books, all, some books are connected to what?",
+   "terms": []
+  },
+  {
+   "start": 2888.61,
+   "end": 2894.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To a historical phase? And this is very natural in any thinker.",
+   "terms": []
+  },
+  {
+   "start": 2894.61,
+   "end": 2908.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any thinker, this is natural. You come to al-Mulla Sadra. al-Mulla Sadra between him and Allah in two eras, he says, until this time I used to say, I speak by the theory of the primacy of...",
+   "terms": [
+    "أصالة الوجود",
+    "الملا صدرا"
+   ]
+  },
+  {
+   "start": 2908.61,
+   "end": 2912.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "existence. Did the whole system change or not?",
+   "terms": []
+  },
+  {
+   "start": 2912.61,
+   "end": 2916.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is not a defect in the thinker; this is perfection, what?",
+   "terms": []
+  },
+  {
+   "start": 2916.61,
+   "end": 2924.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the thinker. This means that he stopped like stagnant water from which you smell the scent of putridity,",
+   "terms": []
+  },
+  {
+   "start": 2924.61,
+   "end": 2931.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or what? In continuous movement, which of them?",
+   "terms": []
+  },
+  {
+   "start": 2931.61,
+   "end": 2939.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I say this because some say, \"By God, we did not understand, ten years ago, Sayyid al-Haydari was saying something, now he says what?",
+   "terms": []
+  },
+  {
+   "start": 2939.61,
+   "end": 2948.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, my dear, this is the nature of that I think,",
+   "terms": []
+  },
+  {
+   "start": 2948.61,
+   "end": 2954.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and fundamentally, the life of the Qur'an in ijtihad is this.",
+   "terms": [
+    "القرآن",
+    "لاجتهاد"
+   ]
+  },
+  {
+   "start": 2954.61,
+   "end": 2959.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you stop ijtihad, meaning what dies?",
+   "terms": [
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 2959.61,
+   "end": 2964.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Qur'an dies. After that, he has no ability to answer questions,",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2964.61,
+   "end": 2971.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because for every era, what is there? Its needs, its questions, its inquiries,",
+   "terms": []
+  },
+  {
+   "start": 2971.61,
+   "end": 2976.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "its problems. So if you do not think, you can extract it from the Qur'an or not?",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2976.61,
+   "end": 2982.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, the Commander of the Faithful said, \"Speak out!\"",
+   "terms": [
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 2982.61,
+   "end": 2988.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let him speak! Speak out, meaning: pose questions to him,",
+   "terms": []
+  },
+  {
+   "start": 2988.61,
+   "end": 2992.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "pose what? Huh? Inquiries,",
+   "terms": []
+  },
+  {
+   "start": 2992.61,
+   "end": 2997.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "so that they answer you. If you are not prepared, can you answer or not?",
+   "terms": []
+  },
+  {
+   "start": 2997.61,
+   "end": 3000.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You cannot.",
+   "terms": []
+  },
+  {
+   "start": 3000.61,
+   "end": 3011.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, the sixth axis: historicity is related to religious knowledge, not related to what?",
+   "terms": []
+  },
+  {
+   "start": 3011.61,
+   "end": 3020.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the origin of religion. In the previous four or five axes, it is related to the position of stability and to the origin of religion.",
+   "terms": []
+  },
+  {
+   "start": 3020.61,
+   "end": 3027.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the sixth axis, the issue is related to religious knowledge.",
+   "terms": []
+  },
+  {
+   "start": 3027.61,
+   "end": 3035.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sayyid, what do you say? I say here also, religious knowledge, what is it? Historical by excellence.",
+   "terms": []
+  },
+  {
+   "start": 3035.61,
+   "end": 3046.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No one can say that \"I reached and achieved what is without excess upon it.\"",
+   "terms": []
+  },
+  {
+   "start": 3046.61,
+   "end": 3049.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, with what is without excess upon it for you,",
+   "terms": []
+  },
+  {
+   "start": 3049.61,
+   "end": 3054.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "not with what is without excess upon it what? Huh? In the Qur'an.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 3054.61,
+   "end": 3058.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ah, excellent, excellent.",
+   "terms": []
+  },
+  {
+   "start": 3058.61,
+   "end": 3069.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, you, in this era and in this... Or after five years, you, you say you were with the jurisprudence of Ahl al-Kitab, you say with the purity of Ahl al-Kitab.",
+   "terms": [
+    "أهل الكتاب"
+   ]
+  },
+  {
+   "start": 3069.61,
+   "end": 3076.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You used to deny the guardianship of the jurist (wilayat al-faqih), now what? You affirm it. You used to prove the guardianship of the jurist, now what?",
+   "terms": [
+    "ولاية الفقيه"
+   ]
+  },
+  {
+   "start": 3076.61,
+   "end": 3084.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You deny? al-Shaykh al-Muntazari, may God, in other periods of his life, raised his hand against the theory of guardianship of the jurist or did not raise it? Yes, raised it. Go read it.",
+   "terms": [
+    "ولاية الفقيه",
+    "المنتظري"
+   ]
+  },
+  {
+   "start": 3084.61,
+   "end": 3094.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, \"Then I wrote, I am so and so.\" Now no, I found, when this theory came, it generated so many problems, Maulana. No, I do not accept those texts from its right, from its right.",
+   "terms": []
+  },
+  {
+   "start": 3094.61,
+   "end": 3103.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From its right as a jurist? And al-Sayyid al-Imam [Khomeini] repeatedly said, \"He is a jurist.\" So let him sit and speak. He is to speak, anyway.",
+   "terms": [
+    "الإمام الخميني"
+   ]
+  },
+  {
+   "start": 3103.61,
+   "end": 3115.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is not a defect in the thinker, but rather it is perfection and the life of the thinker by what? By continuing in ijtihad.",
+   "terms": [
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 3115.61,
+   "end": 3128.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we arrive here, my dear: when we say the historicity, the axes that we speak about in historicity, one or multiple?",
+   "terms": []
+  },
+  {
+   "start": 3128.61,
+   "end": 3131.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? What? Multiple. Six.",
+   "terms": []
+  },
+  {
+   "start": 3131.61,
+   "end": 3141.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first axis: the origin of religion is historical or not? The answer: We say some say historical, and we do not say historicity in the origin of religion.",
+   "terms": []
+  },
+  {
+   "start": 3141.61,
+   "end": 3150.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second axis: the Qur'an is historical or not historical? Some say historical, and we say it is not historical.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 3150.61,
+   "end": 3160.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third axis: that the recipient, which is the Prophet, is historical or not historical? Some say historical, and we do not say it is historical.",
+   "terms": []
+  },
+  {
+   "start": 3160.61,
+   "end": 3173.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth axis: that the knowledge that he referred to, huh, and even if the recipient is not affected by time and space, but the language of the Qur'an, what is it?",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 3173.61,
+   "end": 3182.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Historical. The fifth axis: that the historicity in terms of application, not in terms of theory, the concept and the reality.",
+   "terms": []
+  },
+  {
+   "start": 3182.61,
+   "end": 3191.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The sixth axis: our understanding and our knowledge of religion is historical or not historical?",
+   "terms": []
+  },
+  {
+   "start": 3191.61,
+   "end": 3216.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the complete speech, my dear, in this title that we began it from several lectures: \"Human – Religion in the Historical Methodology.\" And we ask you for dua, and praise be to God, Lord of the Worlds.",
+   "terms": [
+    "المنهج التاريخي"
+   ]
+  }
+ ]
+}

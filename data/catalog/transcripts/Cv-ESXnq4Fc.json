@@ -1,0 +1,1787 @@
+{
+ "id": "Cv-ESXnq4Fc",
+ "model": "gemini-3.5-flash-lite",
+ "created_at": "2026-10-06T17:23:03.496059Z",
+ "duration": 2656.14,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 723.337,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:23:03.496059Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 723.337,
+   "end": 1442.67,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:23:03.496059Z",
+   "problem": null,
+   "segment_count": 77
+  },
+  {
+   "start": 1442.67,
+   "end": 2160.99,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:23:03.496059Z",
+   "problem": null,
+   "segment_count": 28
+  },
+  {
+   "start": 2160.99,
+   "end": 2656.14,
+   "model": "gemini-3.5-flash-lite",
+   "translated_at": "2026-10-06T17:23:03.496059Z",
+   "problem": null,
+   "segment_count": 10
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 33.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 33.0,
+   "end": 50.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Compassionate, the Merciful. In Him we seek aid. Peace and blessings be upon Muhammad and his pure and immaculate family. O God, send blessings upon Muhammad and the family of Muhammad, and hasten their relief.",
+   "terms": [
+    "أهل البيت",
+    "اللهم صل على محمد وال محمد"
+   ]
+  },
+  {
+   "start": 50.0,
+   "end": 76.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The discussion was concerning the Musnad of the Imam Ahmad ibn Hanbal. We said that we stopped at this book to know a model for knowing the origin of the attribution of the book to its author. What is the method for that?",
+   "terms": [
+    "مسند الإمام أحمد بن حنبل",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 76.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It became clear to us in what preceded that this Musnad which is in our hands, and known by the Musnad of the Imam Ahmad ibn Hanbal, and which is considered the widest collection of hadiths among Ahl al-Sunna in general, and in a way that includes thirty thousand narrations with the removal of repetitions, otherwise with the repetitions it exceeds that by much.",
+   "terms": [
+    "مسند الإمام أحمد بن حنبل",
+    "أهل السنة",
+    "حديث"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 144.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning perhaps by itself it equals all the narrations of the four books we have. And therefore it took a special position in the system of religious knowledge among Muslims. The truth and fairness is that this book is what shaped the mentality of the Islamic world since it was found and to this day.",
+   "terms": [
+    "المعارف الدينية",
+    "السنة"
+   ]
+  },
+  {
+   "start": 144.0,
+   "end": 166.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning when we ask the Islamic world about the beliefs, about the biography, about jurisprudence, about ethics, about and so on, the primary and basic reference for this system is the Musnad of Imam Ahmad.",
+   "terms": [
+    "مسند الإمام أحمد",
+    "العقائد",
+    "الفقه"
+   ]
+  },
+  {
+   "start": 166.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As we pointed out in the past, perhaps after Sahib al-Bihaar, that the Shi'i intellect also revolves in the orbit of Bihar al-Anwar for the Allamah al-Majlisi.",
+   "terms": [
+    "بحار الأنوار",
+    "العقل الشيعي",
+    "المجلسي"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 216.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether we liked it or not. And therefore you find in many of the books and in many of the references they return to al-Bihaar, with that al-Bihaar is not a source, it cannot be relied upon. Why? Because al-Bihaar in the twelfth century, so we must return the reference to be books of Sheikh al-Saduq, al-Mufid, al-Qummi, al-Saffar and the like.",
+   "terms": [
+    "الصدوق",
+    "المفيد",
+    "القمي",
+    "الصفار"
+   ]
+  },
+  {
+   "start": 216.0,
+   "end": 237.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We explained in what preceded that the Musnad of Imam Ahmad was not written and was not classified personally by Ahmad ibn Hanbal, and rather the one who gathered this book is who? Is his son Abdullah ibn Ahmad ibn Hanbal.",
+   "terms": [
+    "أحمد بن حنبل",
+    "عبد الله بن أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 237.0,
+   "end": 250.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that the one who narrated this book from Abdullah ibn Ahmad is who? Is al-Qati'i.",
+   "terms": [
+    "القطيعي",
+    "عبد الله بن أحمد"
+   ]
+  },
+  {
+   "start": 250.0,
+   "end": 267.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So in order to get acquainted with the authenticity of this book, we must make sure that what did al-Qati'i do in this book? And what did and what did and what did do who? Abdullah in this book.",
+   "terms": [
+    "القطيعي",
+    "عبد الله"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 279.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Agreed upon that the Musnad is not arranged on the basis of jurisprudential chapters.",
+   "terms": [
+    "الأبواب الفقهية",
+    "المسند"
+   ]
+  },
+  {
+   "start": 279.0,
+   "end": 306.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now when you return to our jurisprudential books or to our hadith books you find that they are classified on the basis of what? On the basis of the jurisprudential chapters, the book of prayer, the book of fasting, the book of Hajj, then it comes in the book of prayer with the narrated reports.",
+   "terms": [
+    "الفقه",
+    "الصلاة",
+    "الصوم",
+    "الحج"
+   ]
+  },
+  {
+   "start": 306.0,
+   "end": 322.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the first, perhaps before it exists, but the book of the Musnad for Ahmad ibn Hanbal was classified and ordered on the basis of the Companions, not on the basis of what? Not on the basis of jurisprudential books.",
+   "terms": [
+    "أحمد بن حنبل",
+    "الصحابة"
+   ]
+  },
+  {
+   "start": 322.0,
+   "end": 346.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you find that everything that was narrated about the first Caliph Abu Bakr, not gathered in one place in various chapters, and likewise whenever narrated from the Imam Amir al-Mu'minin, and likewise remaining the Companions.",
+   "terms": [
+    "أبو بكر",
+    "أمير المؤمنين",
+    "الصحابة"
+   ]
+  },
+  {
+   "start": 346.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he is a Musnad, the Companion so-and-so Musnad, so-and-so Musnad, so-and-so Musnad, Musnad Abu Hurayrah.",
+   "terms": [
+    "أبو هريرة",
+    "المسند"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 371.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the widest perhaps, pay attention well, perhaps the widest Musnad in the Musnad of Imam Ahmad is the Musnad of Abu Hurayrah.",
+   "terms": [
+    "أبو هريرة",
+    "مسند أحمد"
+   ]
+  },
+  {
+   "start": 371.0,
+   "end": 381.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there is also a book for Ibn Kathir, and it is known by Jami' al-Masanid.",
+   "terms": [
+    "ابن كثير",
+    "جامع المسانيد"
+   ]
+  },
+  {
+   "start": 381.0,
+   "end": 397.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The book is in 33 volumes, also useful to those who want to read. This man Ibn Kathir, Mawlana, tried all the Companions, all the Companions and the female companions, whatever was narrated from them, gathered them what? In one place, anyway.",
+   "terms": [
+    "ابن كثير",
+    "الصحابة"
+   ]
+  },
+  {
+   "start": 397.0,
+   "end": 417.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, who is al-Qati'i, my dear? al-Qati'i, as al-Dhahabi says, and this is history of Islam for al-Dhahabi, my dear, history of Islam and deaths of famous flags for the Imam al-Hafiz al-Dhahabi, died 748, accidents",
+   "terms": [
+    "القطيعي",
+    "الذهبي",
+    "تاريخ الإسلام",
+    "الحافظ الذهبي"
+   ]
+  },
+  {
+   "start": 417.0,
+   "end": 443.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and deaths 351 to 380, investigation of Dr. Umar Abd al-Salam Tadmuri, the publisher Dar al-Kitab al-Arabi, my dear, death year 368 and 300, who is al-Qati'i, Mawlana?",
+   "terms": [
+    "عمر عبد السلام تدموري",
+    "دار الكتاب العربي",
+    "القطيعي"
+   ]
+  },
+  {
+   "start": 443.0,
+   "end": 457.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ahmad ibn Ja'far ibn Hamdan ibn Malik ibn Shabib Abu Bakr al-Qati'i al-Baghdadi, was living in Qati'at al-Daqiq, good.",
+   "terms": [
+    "أحمد بن جعفر بن حمدان",
+    "أبو بكر القطيعي",
+    "قطيعة الدقيق"
+   ]
+  },
+  {
+   "start": 457.0,
+   "end": 474.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is al-Qati'i, my dear? This. He says, and Abu al-Hasan said in page 390, and said Abu al-Hasan Muhammad ibn al-Abbas ibn al-Furat:",
+   "terms": [
+    "أبو الحسن",
+    "محمد بن العباس بن الفرات"
+   ]
+  },
+  {
+   "start": 474.0,
+   "end": 491.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can al-Qati'i have much hearing from Abdullah ibn Ahmad? Because he is the one who narrated what? He is the one who narrated to us the Musnad of Ahmad ibn Hanbal.",
+   "terms": [
+    "القطيعي",
+    "عبد الله بن أحمد",
+    "مسند أحمد"
+   ]
+  },
+  {
+   "start": 491.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Except that he mixed in the end of his life, became mixed, Mawlana, you know, even does not know anything from what is read.",
+   "terms": [
+    "القطيعي"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 518.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, is it clear now, dear? This is the narrator of the book of the Musnad.",
+   "terms": [
+    "المسند"
+   ]
+  },
+  {
+   "start": 518.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore you find that al-Albani, Mawlana, when he wrote the book, wants to correct who? Ha? wants to preserve for us the Qati'i, because he knows if it is doubted in the Qati'i, the Musnad is under question and interrogation.",
+   "terms": [
+    "الألباني",
+    "القطيعي",
+    "المسند"
+   ]
+  },
+  {
+   "start": 535.0,
+   "end": 559.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, additions of Abdullah ibn Ahmad, and we said before yesterday, if you remember, Ibn Taymiyya, what did he say? He said if there are narrated reports placed and placed in the Musnad of Ahmad, the clear to it who? Is the Qati'i.",
+   "terms": [
+    "عبد الله بن أحمد",
+    "ابن تيمية",
+    "مسند أحمد",
+    "القطيعي"
+   ]
+  },
+  {
+   "start": 559.0,
+   "end": 580.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, al-Allama Shu'ayb al-Arna'ut, who is another corrector for the book of the Musnad of the Imam Ahmad ibn Hanbal, is attentive to this issue. Of course, he did not expose to the Qati'i in the introduction of the book at all.",
+   "terms": [
+    "شعيب الأرناؤوط",
+    "مسند الإمام أحمد بن حنبل",
+    "القطيعي"
+   ]
+  },
+  {
+   "start": 580.0,
+   "end": 591.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And rather, he put his hand on who? Ha? On Abdullah and additions of Abdullah ibn Ahmad, that how do we distinguish the narrations of Ahmad ibn Hanbal that he narrated from his sheikhs,",
+   "terms": [
+    "عبد الله بن أحمد",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 591.0,
+   "end": 622.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from the narrations of his son? Come with us to the Musnad of Imam Ahmad ibn Hanbal, which is by the investigation of Shu'ayb al-Arna'ut, the encyclopedic hadith, Musnad of the Imam Ahmad ibn Hanbal, and the born 164 and the dead 241.",
+   "terms": [
+    "مسند الإمام أحمد بن حنبل",
+    "شعيب الأرناؤوط",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 622.0,
+   "end": 643.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear, look at you, meaning contemporary Mawlana, for the Imam, al-Khadim and al-Rida, and al-Jawad, and al-Hadi, and so on. Four or five of the Imams he is contemporary to them, dear.",
+   "terms": [
+    "الإمام الكاظم",
+    "الرضا",
+    "الجواد",
+    "الهادي"
+   ]
+  },
+  {
+   "start": 643.0,
+   "end": 661.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There in the introduction, the first volume page 147, says in paragraph nine, warned us to the additions, page 147,",
+   "terms": [
+    "المسند"
+   ]
+  },
+  {
+   "start": 661.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "warned us to the additions of Abdullah ibn the Imam Ahmad and his additions, now I will explain the meaning of the addition, dear, and what he narrated from his father and from the sheikh of his father, how?",
+   "terms": [
+    "عبد الله بن الإمام أحمد",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 685.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Says, look at the حديث, any حديث, if, if it was a narration from Abdullah ibn, we put a mark, what?",
+   "terms": [
+    "حديث",
+    "عبد الله"
+   ]
+  },
+  {
+   "start": 685.0,
+   "end": 697.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This black circle, so beware and beware, your mind, if you quote a narration from Musnad Ahmad, if it found in its introduction or in its first a black circle, you know this is not what?",
+   "terms": [
+    "مسند أحمد"
+   ]
+  },
+  {
+   "start": 697.0,
+   "end": 712.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For Ahmad ibn Hanbal, this is for who? For Abdullah. Now you, if you are not from the people of specialization, you transfer the narration, the other party says to you ignorant, you do not know, Ahmad did not narrate it.",
+   "terms": [
+    "أحمد بن حنبل",
+    "عبد الله",
+    "أحمد"
+   ]
+  },
+  {
+   "start": 712.0,
+   "end": 723.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, is it clear to you, dear? Either you do not enter with them in a search, and if you want to enter with the other in a search, Mawlana, you must study its rules.",
+   "terms": []
+  },
+  {
+   "start": 723.34,
+   "end": 739.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, let us not get into the science of hadith with him. My dear, from the most or from the weakest books or narrations, the books or narrations transmitted by sole narration (wijada).",
+   "terms": [
+    "علم الحديث",
+    "الوجادة"
+   ]
+  },
+  {
+   "start": 739.34,
+   "end": 753.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, after that, we come to see whether the books that reached us, reached us through sole narration (wijada) or through other than sole narration? What is sole narration (wijada), my dears?",
+   "terms": [
+    "الوجادة"
+   ]
+  },
+  {
+   "start": 753.34,
+   "end": 766.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me to al-Allama Shaykh Shu'ayb al-Arna'ut in Siyar A'lam al-Nubala, volume eleven, page 329 in the footnote.",
+   "terms": [
+    "شعيب الأرناؤوط",
+    "سير أعلام النبلاء"
+   ]
+  },
+  {
+   "start": 766.34,
+   "end": 774.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sole narration (wijada). What is the meaning of sole narration (wijada)? Transmitting a hadith by sole narration (wijada), what does it mean? Pay attention.",
+   "terms": [
+    "الوجادة"
+   ]
+  },
+  {
+   "start": 774.34,
+   "end": 784.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is that a person finds hadiths in the handwriting of their narrator.",
+   "terms": [
+    "خط راويها"
+   ]
+  },
+  {
+   "start": 784.34,
+   "end": 798.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, we go, for example, to the library of al-Mar'ashi and find a manuscript copy of al-Kulayni, Mawlana. So it is written in whose handwriting? Al-Kafi? In the handwriting of al-Kulayni.",
+   "terms": [
+    "مكتبة المرعشي",
+    "الكافي",
+    "الكليني"
+   ]
+  },
+  {
+   "start": 798.34,
+   "end": 814.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But you, have you seen al-Kulayni? Huh? Have you seen al-Kulayni writing? No, no. And all Have you heard al-Kulayni? Huh?",
+   "terms": [
+    "الكليني"
+   ]
+  },
+  {
+   "start": 814.34,
+   "end": 821.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, it is written on it that this is a copy of whom? The handwriting of al-Kulayni. This is called transmission by what?",
+   "terms": [
+    "نسخة",
+    "خط الكليني",
+    "الوجادة"
+   ]
+  },
+  {
+   "start": 821.34,
+   "end": 825.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Huh? Sole narration (wijada), and it is the weakest degree of narrations.",
+   "terms": [
+    "الوجادة",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 825.34,
+   "end": 836.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because the possibility that the one who wrote it, just as, just as he lied in another place, lied that he the writer of the copy is not al-Kulayni, another person, but attributed it to whom?",
+   "terms": [
+    "الكافي",
+    "الكليني"
+   ]
+  },
+  {
+   "start": 836.34,
+   "end": 841.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Possible or not possible? Possible.",
+   "terms": []
+  },
+  {
+   "start": 841.34,
+   "end": 847.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because you do not know al-Kulayni so that you say, 'This is the handwriting of al-Kulayni, I know it.'",
+   "terms": [
+    "الكليني",
+    "خط الكليني"
+   ]
+  },
+  {
+   "start": 847.34,
+   "end": 850.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you know the handwriting of al-Kulayni? Well, you do not know it.",
+   "terms": [
+    "الكليني",
+    "خط الكليني"
+   ]
+  },
+  {
+   "start": 850.34,
+   "end": 855.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Did he write it before you? No. Did you hear it from him? No.",
+   "terms": []
+  },
+  {
+   "start": 855.34,
+   "end": 867.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore he says, 'It is for a person to find hadiths in the handwriting of their narrator, whether he met him or heard from him, or did not meet him and did not hear from him.'",
+   "terms": [
+    "حديث",
+    "راويها"
+   ]
+  },
+  {
+   "start": 867.34,
+   "end": 875.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narrator did not hear it from him, and did not cast it upon him, or that he finds hadiths in the books of famous authors.",
+   "terms": [
+    "رواية",
+    "كتب المؤلفين"
+   ]
+  },
+  {
+   "start": 875.34,
+   "end": 887.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So in all these types, it is not permissible for him to narrate it from its companions by sole narration (wijada). It is not your right to say, 'So-and-so said.' It is not your right to do this.",
+   "terms": [
+    "الأنواع",
+    "الوجادة",
+    "أصحابها"
+   ]
+  },
+  {
+   "start": 887.34,
+   "end": 893.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, it is your right to say, 'I found in a book attributed to what?' To so-and-so.",
+   "terms": [
+    "كتاب منسوب"
+   ]
+  },
+  {
+   "start": 893.34,
+   "end": 900.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now our modern books, what are they, Mawlana?",
+   "terms": [
+    "كتبنا الحديثية"
+   ]
+  },
+  {
+   "start": 900.34,
+   "end": 909.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "[Silence]",
+   "terms": []
+  },
+  {
+   "start": 909.34,
+   "end": 919.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I am saying. Therefore, these narrated licenses are even for ennoblement, otherwise, no one has heard them at all.",
+   "terms": [
+    "الإجازات الرواية",
+    "التشريف"
+   ]
+  },
+  {
+   "start": 919.34,
+   "end": 927.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, let me not enter into that discussion, as I said, this is in science so that you know why Sayyid al-Haydari goes to the centrality of what?",
+   "terms": [
+    "السيد الحيدري",
+    "محورية القرآن"
+   ]
+  },
+  {
+   "start": 927.34,
+   "end": 934.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Qur'an.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 934.34,
+   "end": 943.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because these hadiths all have this problem, anyway. Rather, he says, 'I found in the handwriting of so-and-so,'",
+   "terms": [
+    "الاحاديث",
+    "وجد بخط فلان"
+   ]
+  },
+  {
+   "start": 943.34,
+   "end": 960.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'If he recognized the handwriting first and trusted it, secondly,' at that time, it is not his right to say, 'So-and-so said,' but rather he says what? 'I found in the handwriting of so-and-so.'",
+   "terms": [
+    "عرف الخط",
+    "وثق منه",
+    "وجد بخط فلان"
+   ]
+  },
+  {
+   "start": 960.34,
+   "end": 968.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, footnote, this, Imam Shaykh Shu'ayb al-Arna'ut entered a footnote, right? He entered a footnote.",
+   "terms": [
+    "حاشية",
+    "شعيب الأرناؤوط"
+   ]
+  },
+  {
+   "start": 968.34,
+   "end": 972.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You also put for us a footnote, Mawlana.",
+   "terms": [
+    "حاشية"
+   ]
+  },
+  {
+   "start": 972.34,
+   "end": 981.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The treatises that came out from the sacred side, Mawlana, who knows the handwriting of the Imam so that he says that this is correct or not correct?",
+   "terms": [
+    "الرسائل",
+    "الناحية المقدسة",
+    "خط الإمام"
+   ]
+  },
+  {
+   "start": 981.34,
+   "end": 987.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there anyone who knows the handwriting of the awaited Imam?",
+   "terms": [
+    "خط الإمام الحجة"
+   ]
+  },
+  {
+   "start": 987.34,
+   "end": 991.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who knows the handwriting of the Imam?",
+   "terms": [
+    "خط الإمام"
+   ]
+  },
+  {
+   "start": 991.34,
+   "end": 998.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Shaykh al-Mufid, messages come to him, are you not saying from the sacred side? Shaykh al-Mufid, from where does he know the handwriting of the Imam?",
+   "terms": [
+    "الشيخ المفيد",
+    "رسالة",
+    "الناحية المقدسة",
+    "خط الإمام"
+   ]
+  },
+  {
+   "start": 998.34,
+   "end": 1009.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that he is certain that this handwriting is the handwriting of whom? Huh? The handwriting of the Imam al-Hujjah. From where?",
+   "terms": [
+    "خط الإمام الحجة"
+   ]
+  },
+  {
+   "start": 1009.34,
+   "end": 1017.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The deputies come with messages from the Imam, peace be upon him. Except that you say, 'I trust the deputies.'",
+   "terms": [
+    "النواب",
+    "رسائل",
+    "الإمام سلام الله عليه"
+   ]
+  },
+  {
+   "start": 1017.34,
+   "end": 1020.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, are the deputies infallible or not infallible, Aziz?",
+   "terms": [
+    "النواب",
+    "معصومين"
+   ]
+  },
+  {
+   "start": 1020.34,
+   "end": 1029.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They might make a mistake. They might err. I do not say they might deliberately falsify, never.",
+   "terms": [
+    "يشتبه",
+    "يسهو",
+    "يتعمدون"
+   ]
+  },
+  {
+   "start": 1029.34,
+   "end": 1036.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, trust might make a mistake or might not make a mistake, even if it was in the highest degrees of reliability?",
+   "terms": [
+    "الثقة",
+    "يشتبه",
+    "أعلى درجات الوثاقة"
+   ]
+  },
+  {
+   "start": 1036.34,
+   "end": 1045.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So there remains for us a fundamental question: all the treatises issued from the sacred side in the Minor Occultation,",
+   "terms": [
+    "سؤال أساسي",
+    "الرسائل الصادرة",
+    "الغيبة الصغرى"
+   ]
+  },
+  {
+   "start": 1045.34,
+   "end": 1054.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from where do we ascertain that these treatises are the handwriting of whom?",
+   "terms": [
+    "نتثبت",
+    "الرسائل",
+    "خط من"
+   ]
+  },
+  {
+   "start": 1054.34,
+   "end": 1062.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The handwriting of the Imam? Yes, it is your right to say that the so-and-so deputy or the so-and-so ambassador says that they are what?",
+   "terms": [
+    "خط الإمام",
+    "النائب",
+    "السفير"
+   ]
+  },
+  {
+   "start": 1062.34,
+   "end": 1065.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The handwriting of the Imam. This is indisputable.",
+   "terms": [
+    "خط الإمام",
+    "لا محالة"
+   ]
+  },
+  {
+   "start": 1065.34,
+   "end": 1091.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore he says, 'A small white circle for his sole narrations (wijadatehi).' What is the meaning of his sole narrations (wijadatehi)? It is that Abdullah ibn Ahmad ibn Hanbal did not hear it from his father, but when the father died and went to his Lord, he went to his notebooks and found written what?",
+   "terms": [
+    "دائرة صغيرة بيضاء",
+    "لِوِجَادَاتِهِ",
+    "عبد الله بن أحمد بن حنبل",
+    "مذكراته"
+   ]
+  },
+  {
+   "start": 1091.34,
+   "end": 1101.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In his father's handwriting. This is sole narration (wijada). He says, 'This we must distinguish, these narrations,'",
+   "terms": [
+    "الوجادة",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1101.34,
+   "end": 1108.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'distinguish them from the narrations that he heard, what? Another consideration.'",
+   "terms": [
+    "اعتبار",
+    "اعتبار آخر"
+   ]
+  },
+  {
+   "start": 1108.34,
+   "end": 1114.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are researches, my dears. Of course, in all the books, we have this issue.",
+   "terms": [
+    "أبحاث",
+    "الكتب",
+    "القضية"
+   ]
+  },
+  {
+   "start": 1114.34,
+   "end": 1129.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And therefore, now when we come to al-Kafi of al-Kulayni, we must examine, what is the copy that, through it, we can say 100% there exists a person whose name is al-Kulayni,",
+   "terms": [
+    "الكافي",
+    "الكليني",
+    "نسخة"
+   ]
+  },
+  {
+   "start": 1129.34,
+   "end": 1139.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and that he has a book whose name is what? Al-Kafi.",
+   "terms": [
+    "الكافي"
+   ]
+  },
+  {
+   "start": 1139.34,
+   "end": 1150.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But who said that the one in our hands is the copy that who authored it? Al-Kulayni. This is from where?",
+   "terms": [
+    "الكليني"
+   ]
+  },
+  {
+   "start": 1150.34,
+   "end": 1156.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From where I do not want to say it does not prove, no, I want to say what?",
+   "terms": [
+    "يثبت"
+   ]
+  },
+  {
+   "start": 1156.34,
+   "end": 1159.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Scientific research dictates that you prove it first.",
+   "terms": [
+    "البحث العلمي",
+    "تثبت"
+   ]
+  },
+  {
+   "start": 1159.34,
+   "end": 1166.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because you want to swear allegiance to God by it.",
+   "terms": [
+    "تدين الله به"
+   ]
+  },
+  {
+   "start": 1166.34,
+   "end": 1177.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You want to say, 'The truthful said.' Between you and God, if the truthful between Him and God on the Day of Judgment said, 'On what basis were you in the study circle saying the truthful said?'",
+   "terms": [
+    "قال الصادق",
+    "يوم القيامة",
+    "مجلس الدرس"
+   ]
+  },
+  {
+   "start": 1177.34,
+   "end": 1185.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say to him, 'O Messenger of Allah, oh, this was printed, the book al-Kafi.'",
+   "terms": [
+    "يا رسول الله",
+    "الكتاب الكافي"
+   ]
+  },
+  {
+   "start": 1185.34,
+   "end": 1194.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, 'How many are the granted books upon us, how many were lied against us in our time? What about after that?'",
+   "terms": [
+    "منحول",
+    "كذب علينا"
+   ]
+  },
+  {
+   "start": 1194.34,
+   "end": 1200.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You established that we said this? What do you answer between you and your Lord?",
+   "terms": [
+    "أثبتّت"
+   ]
+  },
+  {
+   "start": 1200.34,
+   "end": 1207.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have an argument, especially those matters that are contrary to what?",
+   "terms": [
+    "حجة",
+    "خلافة"
+   ]
+  },
+  {
+   "start": 1207.34,
+   "end": 1215.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? To the Qur'an.",
+   "terms": [
+    "للقرآن"
+   ]
+  },
+  {
+   "start": 1215.34,
+   "end": 1224.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, 'Did We not say to you that whenever [a matter] comes to you from Us, then present it to what?'",
+   "terms": [
+    "ألم نقتل لكم",
+    "عرضوه"
+   ]
+  },
+  {
+   "start": 1224.34,
+   "end": 1236.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the Book of our Lord? We said to you, 'So why did you not present it to the Book of our Lord?' Between you and God, now you ascend the minbar,",
+   "terms": [
+    "كتاب ربنا",
+    "المنبر"
+   ]
+  },
+  {
+   "start": 1236.34,
+   "end": 1245.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "especially the people of the minbar, Mawlana. These narrations that they read to the people, between you and God, you present them to the Qur'an and read them to the people.",
+   "terms": [
+    "المنبر",
+    "الروايات",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 1245.34,
+   "end": 1254.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has the ability, the speaker, the ability to present it to the Qur'an, why? Because he must be an interpreter, encompassing what?",
+   "terms": [
+    "القائل",
+    "القرآن",
+    "مفسرا محيطا"
+   ]
+  },
+  {
+   "start": 1254.34,
+   "end": 1264.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By the Qur'an before being what? Encompassing the narrative texts.",
+   "terms": [
+    "القرآن",
+    "النصوص الروائية"
+   ]
+  },
+  {
+   "start": 1264.34,
+   "end": 1274.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And who among us in the scientific seminaries spends his life in understanding the Qur'an, Mawlana?",
+   "terms": [
+    "الحوزات العلمية",
+    "فهم القرآن"
+   ]
+  },
+  {
+   "start": 1274.34,
+   "end": 1287.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Present it whenever, pay attention, whenever it comes to you from Us, then present it to the Book of our Lord. And the narrations in this field are mutawatir (recurrently transmitted) in Sunna and Shi'a.",
+   "terms": [
+    "عرضوه",
+    "كتاب ربنا",
+    "الروايات",
+    "متواترة"
+   ]
+  },
+  {
+   "start": 1287.34,
+   "end": 1294.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the point of cutting (qat'), it is mutawatir.",
+   "terms": [
+    "القطع",
+    "متواتر"
+   ]
+  },
+  {
+   "start": 1294.34,
+   "end": 1301.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, some say it is mustafid (widespread), but my master al-Khu'i says it is mutawatir.",
+   "terms": [
+    "مستفيض",
+    "الخوئي",
+    "متواتر"
+   ]
+  },
+  {
+   "start": 1301.34,
+   "end": 1310.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Narrations of exposition are mutawatir.",
+   "terms": [
+    "روايات العرض",
+    "متواترة"
+   ]
+  },
+  {
+   "start": 1310.34,
+   "end": 1322.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you accept that the mutawatir reveals reality, are you not reading in the science of logic that the mutawatir yields certainty?",
+   "terms": [
+    "التواتر",
+    "الواقع",
+    "علم المنطق",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 1322.34,
+   "end": 1337.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And certainty, what is it? The revealer of reality, so it reveals reality.",
+   "terms": [
+    "اليقين",
+    "كاشف عن الواقع"
+   ]
+  },
+  {
+   "start": 1337.34,
+   "end": 1352.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know if it has become clear, my dears. Therefore, it is not your right to transmit a narration unless you ascertain that it is what?",
+   "terms": [
+    "واضح",
+    "تتثبت",
+    "رواية"
+   ]
+  },
+  {
+   "start": 1352.34,
+   "end": 1362.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Issued by the Imam.",
+   "terms": [
+    "صدرت من الإمام"
+   ]
+  },
+  {
+   "start": 1362.34,
+   "end": 1371.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And do not tell me that it has a sound chain of transmission. Putting a text upon the Imam, it is difficult for you to put a chain of transmission upon the Imam.",
+   "terms": [
+    "سند صحيح",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 1371.34,
+   "end": 1383.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is much easier, Mawlana! Especially in those times, in the time of the Imams, printing existed or did not exist?",
+   "terms": [
+    "الطباعة"
+   ]
+  },
+  {
+   "start": 1383.34,
+   "end": 1398.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, all of it was by handwriting, and therefore the predecessors, to rid themselves of forgery and placement in their narrations, in the end of your book you should say that this book contains 250 narrations.",
+   "terms": [
+    "خط اليد",
+    "التزوير",
+    "الوضْع",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1398.34,
+   "end": 1410.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You imagine that solves the problem. Well, that clever one, what does he do? He deletes four and leaves four in their place.",
+   "terms": [
+    "المشكلة",
+    "الذكي"
+   ]
+  },
+  {
+   "start": 1410.34,
+   "end": 1422.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The number does not change.",
+   "terms": [
+    "العدد لا يتغير"
+   ]
+  },
+  {
+   "start": 1422.34,
+   "end": 1434.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, there was no path, what is the path? There is no real path in the position of proof, no path except what? Except presenting it to the Qur'an, no path.",
+   "terms": [
+    "الطريق",
+    "مقام الإثبات",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 1434.34,
+   "end": 1442.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, my dears, I have cast the proof upon you, and upon everyone who listens to this hadith.",
+   "terms": [
+    "الحجة",
+    "الحديث"
+   ]
+  },
+  {
+   "start": 1442.67,
+   "end": 1476.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In which narration? The Qur'anic narration. Hence, Shaykh al-Qummi—see, this is the cautious approach in religion—says: \"The utmost hopes regarding the historical accounts of the Prophet and his family, part one: Shaykh Abbas al-Qummi, may God's mercy be upon him, says: 'Advice and warning to the noble lineage from the people of the pulpit.' I wish that those honorable ones who ascend the pulpit would read this passage, this specific chapter. From the words of whom? From the words of Shaykh Abbas.",
+   "terms": [
+    "عباس القمي",
+    "المنبر",
+    "النبي",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 1476.67,
+   "end": 1496.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what he says. He says: \"Unfortunately, this—he says the people of the pulpit in his time—so let him raise his head now from his grave to look at what the people say now. What do the flatterers say, Maulana? And",
+   "terms": [
+    "المنبر",
+    "القبر",
+    "المداحون"
+   ]
+  },
+  {
+   "start": 1496.67,
+   "end": 1536.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the denigration of the status of the great prophets and the noble awliya'! By God, Zaynab is better than so-and-so, Abu al-Fadl al-Abbas is better than the previous prophets—after all, listen to what they say, listen! He says: \"What will you answer your Lord on the Day of Judgment? And the denigration of the status of the great prophets and the noble awliya' due to the magnification and exaltation of the stations of the Imams—not the stations of the companions of al-Husayn! He says: \"It is not your right to do such a thing. You lessen the status of the prophets in order to elevate what?",
+   "terms": [
+    "الأنبياء",
+    "الأولياء",
+    "زينب",
+    "أبو الفضل العباس"
+   ]
+  },
+  {
+   "start": 1536.67,
+   "end": 1570.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, and the recourse to embellishing speech until he says, and correcting false historical accounts under the title of \"the tongue of state.\" How much now on the pulpit, Maulana? They read poetry while it is a blatant lie against the Imams of the Ahl al-Bayt! But under what title?",
+   "terms": [
+    "الشعر",
+    "أهل البيت",
+    "لسان الحال"
+   ]
+  },
+  {
+   "start": 1570.67,
+   "end": 1596.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Doesn't it say under what title? Tongue of State! Ah, go ahead, this is Shaykh Abbas. Hence, he says to us, Maulana, and the mention of doubts, and Maulana begins—read, Maulana, all that has preceded: an explanation, a commentary, an explanation, an explanation for the obligation of the people of the pulpit, and granting towards them... to the end, Maulana.",
+   "terms": [
+    "الشبهات",
+    "المنبر",
+    "المقامات"
+   ]
+  },
+  {
+   "start": 1596.67,
+   "end": 1624.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for Ibn Hanbal—listen carefully—as for Ibn Hanbal, I told you yesterday that these people elevated his rank to the levels of the prophets. The honorable ones who have a conscience and read this, this is Tabaqat al-Hanabila, from the foundational books in the biographies of the Hanabila: Tabaqat al-Hanabila for Qadi Abu Ya'la al-Farra' al-Baghdadi al-Hanbali, who died in 526, part one. Listen carefully, only this is enough.",
+   "terms": [
+    "ابن حنبل",
+    "طبقات الحنابلة",
+    "القاضي أبو يعلى الفراء"
+   ]
+  },
+  {
+   "start": 1624.67,
+   "end": 1654.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I read to you a single statement on page 10, he says: \"Al-Nasa'i said: 'Ahmad is an Imam in eight characteristics: an Imam in hadith, an Imam in jurisprudence, an Imam in language, an Imam in the Qur'an, an Imam in poverty, an Imam in asceticism, an Imam in scrupulosity, an Imam in the Sunna.' And al-Shafi'i verified this description.",
+   "terms": [
+    "النسائي",
+    "أحمد",
+    "الشافعي",
+    "السنة"
+   ]
+  },
+  {
+   "start": 1654.67,
+   "end": 1669.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he begins his saying: 'An Imam in hadith, an Imam in jurisprudence...' Maulana, 50 pages, Maulana! In the eight characteristics, Maulana! It is as if he is speaking about whom, Maulana? A prophet, about an infallible Imam. This exists, it exists.",
+   "terms": [
+    "الإمام",
+    "الحديث",
+    "الفقه",
+    "المعصوم"
+   ]
+  },
+  {
+   "start": 1669.67,
+   "end": 1687.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is during his life. As for after his life, Maulana, these are the miracles of the awliya'. Al-Abi, or Abbi, of Dar al-Asima, Abu Aliqa al-Abbi, Maulana.",
+   "terms": [
+    "الكرامات",
+    "الأولياء",
+    "دار العاصمة"
+   ]
+  },
+  {
+   "start": 1687.67,
+   "end": 1712.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ah, look, Maulana, he says, Imam al-Dhahabi, page 559, he says, Imam al-Dhahabi in Siyar A'lam al-Nubala', part 11, page 231, exists: \"It overflowed—listen carefully—it overflowed and it was established that the great flood after 700 at Baghdad",
+   "terms": [
+    "الذهبي",
+    "سير أعلام النبلاء",
+    "بغداد",
+    "الغرقى"
+   ]
+  },
+  {
+   "start": 1712.67,
+   "end": 1755.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: \"A flood happened, Maulana, and it drowned what? All of Baghdad, in the year 720 of the Hijra. He performed... performed—meaning what? A pilgrimage. He performed [a pilgrimage] to the graves of the cemetery of whom? Ahmad. And that the water entered into the threshold to the height of a forearm\"—40, 50 centimeters, Maulana—\"and it stopped by the power of God.\" After he approached the tomb of Ahmad, did he not approach? By the way. You imagine, just you have al-Ha'ir al-Husayni, and he has al-Ha'ir what? al-Ahmadi, Maulana, you accept.",
+   "terms": [
+    "بغداد",
+    "الهجرة",
+    "أحمد",
+    "الحائر الحسيني"
+   ]
+  },
+  {
+   "start": 1755.67,
+   "end": 1772.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tell me, why is your daring a transgression, and his daring what? Not a transgression. You say: \"Texts are narration.\" He says: \"Texts are what?\" Narration. Meaning, you want to accept your narrative texts while you are—you are doubting the narrative texts?",
+   "terms": [
+    "النصوص",
+    "الرواية",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1772.67,
+   "end": 1794.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, \"And it stopped by the power of God.\" Listen. \"And the gravel—the mat—the straw, the carpet that was spread there around the grave, and the gravel remained around the grave of the Imam with its dust, even its dust, Maulana, did not move.\" And that was a sign.",
+   "terms": [
+    "قدرة الله",
+    "الحصر",
+    "القبر",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 1794.67,
+   "end": 1815.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And I do not want now—the time, unfortunately, has ended, almost. And I do not want now to enter into the chapter of miracles. This is before you, Maulana. The book falls into 650 pages, Maulana. Ah, ah, Maulana.",
+   "terms": [
+    "الكرامات",
+    "الكتاب",
+    "الصفحة"
+   ]
+  },
+  {
+   "start": 1815.67,
+   "end": 1848.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unfortunately, not the traditions and the vestiges, these, Maulana, are the caliphs, Maulana, index. He begins, Maulana—read, Maulana: \"Miracles of the Companions, Abu Bakr al-Siddiq, al-Faruq, Dhu al-Nurayn...\"",
+   "terms": [
+    "الخلفاء",
+    "الفهرس",
+    "كرامات الصحابة",
+    "أبو بكر الصديق"
+   ]
+  },
+  {
+   "start": 1848.67,
+   "end": 1877.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ali ibn Abi Talib, poor man, does not have one, poor. Ah, there is none, there is none, facing you. Abd al-Rahman ibn Talha ibn Ubayd Allah, Abd al-Rahman ibn Awf, Abu Ishaq, Sa'd ibn Abi Waqqas. Walk, Maulana! He begins, Maulana, from number 20, ah, excellent.",
+   "terms": [
+    "علي بن أبي طالب",
+    "عبد الرحمن بن عوف",
+    "سعد بن أبي وقاص",
+    "رقم"
+   ]
+  },
+  {
+   "start": 1877.67,
+   "end": 1901.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From number 20 to number 309, Maulana. All of these have what? Meaning, incapacities, huh? Because you know there is no difference between the miracle and the—miracle, except in that the miracle has a challenge, and the miracle what? Does not have a challenge.",
+   "terms": [
+    "المعاجز",
+    "الكرامة",
+    "المعجزة",
+    "التحدي"
+   ]
+  },
+  {
+   "start": 1901.67,
+   "end": 1933.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, there is a book that I recently showed to the dear ones—I would like the dear ones to read it—The Miracle or the Sleep of Reason in Islam. This book is very nice, and the one who wrote it is a Shia Maulana. He has no relation with the Sunna nor does he have enmity with the Shia, nor does he have love for the Shia and enmity with the Sunna. This is what exists, he presents it.",
+   "terms": [
+    "المعجزة",
+    "العقل",
+    "الإسلام",
+    "الكتاب"
+   ]
+  },
+  {
+   "start": 1933.67,
+   "end": 1948.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says: \"When I reviewed the miracles of the Prophet, I found them in the Sirah of Ibn Hisham.\" How much, Maulana? Read it. \"Not mentioned for the Messenger from miracles except ten exclusively, the dawn of the third—",
+   "terms": [
+    "النبي",
+    "السيرة",
+    "ابن هشام",
+    "القرن"
+   ]
+  },
+  {
+   "start": 1948.67,
+   "end": 1968.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "tenth.\" Until we reach, dears, the eleventh century, Maulana. The Aleppo Sirah became ten to three thousand miracles. That's facing you.",
+   "terms": [
+    "القرن",
+    "السيرة الحلبية",
+    "المعجزات"
+   ]
+  },
+  {
+   "start": 1968.67,
+   "end": 1996.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And in the sources, huh? Smell, smell, doubled, Maulana. Ten became how much? Huh? How much? Three hundred times, Maulana. Without sources, ever, everyone—everyone claims, and no one can deny, just deny, he says: \"No, you are an enemy to the Prophet, you!\" O dear, I am asking for the source, no.",
+   "terms": [
+    "المصادر",
+    "المعادي",
+    "النبي",
+    "المصدر"
+   ]
+  },
+  {
+   "start": 1996.67,
+   "end": 2012.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has there research he presents, I would like the dears [to read]. He has research: The Path of Inflation for Imamite Miracles. He says: \"When the Shia saw this, the Sunna, they found they had what? Huh?",
+   "terms": [
+    "المسار",
+    "التضخم",
+    "المعجزات الامامية",
+    "الشيعة"
+   ]
+  },
+  {
+   "start": 2012.67,
+   "end": 2043.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Miracles for whom? For the Prophet and his companions.\" Well, between you and God, Ali and the Ahl al-Bayt are 20 zeros? Huh? He says: \"It began, Maulana, and hence we reach—\" Ah, a group, Maulana. Encompassed, Maulana, the limits of 2,063 miracles for the Imams.",
+   "terms": [
+    "المعاجز",
+    "النبي",
+    "أصحاب",
+    "علي وأهل البيت"
+   ]
+  },
+  {
+   "start": 2043.67,
+   "end": 2075.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And all of them also have a basis or no basis for them? Meaning, they have a respected source or no respected source for them? Whoever says they have respected sources, let them bring them to us. Good. Dears, I was wishing to enter today into buildings of whom? Buildings of Ahmad ibn Hanbal, who established them in the middle of the second century—",
+   "terms": [
+    "المصادر",
+    "أحمد بن الحنبل",
+    "القرن الثاني"
+   ]
+  },
+  {
+   "start": 2075.67,
+   "end": 2094.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes? They were fatwas in the matters of contradiction. Not fatwas, they are narrative, dear, عزيز. Not fatwas, rather, fatwas are something else. Narrative, and the narration, if it becomes famous, then it is what?",
+   "terms": [
+    "الفتوى",
+    "الرواية",
+    "العزيز",
+    "المشهورة"
+   ]
+  },
+  {
+   "start": 2094.67,
+   "end": 2115.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An argument, on condition that it does not have an opposing stronger. If it does not have an opposing in the narration, what? Acceptable. Yaba, what is this? He says, \"Let the famous be between...\" This is the one who does not attend, the jurist. Let me not hasten, let me not go right.",
+   "terms": [
+    "حجة",
+    "معارض",
+    "الرواية",
+    "الفقيه"
+   ]
+  },
+  {
+   "start": 2115.67,
+   "end": 2151.67,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says to him, \"Yaba, these books that convey from them, you, from where did you bring them to us?\" Read, Maulana. \"Whoever does not attend it, the jurist for Shaykh al-Saduq, Maulana, says: \"I believe that it is a proof between me and—is not important—and everything in it is extracted from famous books between you and God, meaning if it is famous, it is famous, it is an argument, take them and they are famous.\" How much of the false is what? Is famous?",
+   "terms": [
+    "الفقيه",
+    "الشيخ الصدوق",
+    "الكتب",
+    "المشهور"
+   ]
+  },
+  {
+   "start": 2151.67,
+   "end": 2160.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to say that it is, for me, it is a proof, I have no problem. But for you, it is an argument, what is my relation, I?",
+   "terms": [
+    "حجة",
+    "مشكلة"
+   ]
+  },
+  {
+   "start": 2160.99,
+   "end": 2212.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is your method regarding these books? These books, what is the path to what? To their authors? You are in the fourth century, Maulana, the end of the fourth century, and these authored principles are in the first and second. What is your method? From where did you verify that this which occurred by your hand is the origin of—is the origin of Zurara? From where did you verify, O Shaykh al-Saduq? You say, \"I am confident.\" Well, you are confident, what do I care about your confidence?",
+   "terms": [
+    "الصدوق",
+    "زرارة"
+   ]
+  },
+  {
+   "start": 2212.99,
+   "end": 2256.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first origin. Of course, after that, read the expressions so that the time does not pass me. The second origin, listen carefully: The consideration of the reliance on the sanad, whatever its content may be, even if it were contrary to reason. This is the methodology of whom, dear ones? Ha? No, the methodology of the traditionalists (akhbariyyin)? No, al-Sayyid al-Khu'i and those are not from their methodology at all. The methodology of the traditionalists (akhbariyyin), you say to them, \"Wait, this is contrary to the rational evidence.\" They say, \"Reason does not understand, afterwards it understands.\"",
+   "terms": [
+    "السند",
+    "الأخباريين"
+   ]
+  },
+  {
+   "start": 2256.99,
+   "end": 2298.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The consideration of what? Of the sanad, and there is no value for what? For the text. And therefore, dear ones, listen to this origin: If they say, \"Its sanad is authentic,\" then their purpose is that the sanad is authentic, and perhaps the text is munkar (rejected), strange, and bizarre. But if they said, \"The narration is authentic,\" then their purpose is a sanad and a text. This terminology, memorize it. Do not look at the book saying, \"He said its sanad is authentic.\" This is speaking about the sanad only. So perhaps the text, what? Contains denial by their expression, or it contains aberration, or it contains a contradiction. This is the second origin, keep it in mind.",
+   "terms": [
+    "السند",
+    "المتن",
+    "منكر"
+   ]
+  },
+  {
+   "start": 2298.99,
+   "end": 2360.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third origin, which is the one that destroyed everything, and it is that the Sunna is a ruler over the Qur'an, not the Qur'an a ruler over the Sunna. The Sunna judges over the Qur'an, not the Qur'an judges over the Sunna. Meaning, is the centrality of the Sunna or the centrality of the Qur'an? The centrality of the Sunna. And this began on the hand of whom? On the hand of Ahmad ibn Hanbal in the late second century, Maulana. So understanding religion shifted from the Qur'an to what? And continued to our day this. You will find that I make an effort upon—I want—I return centrality to the Qur'an. This is what our imams said, \"Whenever we tell you something, ask us, 'Where is it in the book of God?' These are our imams.\"",
+   "terms": [
+    "السنة",
+    "القرآن",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 2360.99,
+   "end": 2430.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Three or four minutes, time, Maulana. As for the third building, because these are important, Maulana. Pull them out for me, Maulana. As for the third building, I do not have the book, as I said to the dear ones: This transmits it from whom, Maulana? It transmits it from Imam Muhammad Abu Zuhra in his book Ahmad ibn Hanbal to the end, by the allusion we mentioned: \"And it is the truth upon us while we are studying the imamate of the Sunna,\" number the paragraph 110, in \"And whoever held fast, indeed Ahmad established in many—in the talk of many of the traditions about it, that seeking knowledge of the book happens through the way of the Sunna.\" So the Qur'an has a proof in itself or does not have a proof? It does not have a proof. And this is the traditional (akhbari) methodology. What is the traditional methodology? It says that the proof is for any—for the Sunna, I read to you. And that seeking this religion happens through the way of the Sunna, and that the permanent path for seeking jurisprudence of Islam happens through the way of the Sunna, etc.",
+   "terms": [
+    "أبو زهرة",
+    "أحمد بن حنبل",
+    "الأخباري"
+   ]
+  },
+  {
+   "start": 2430.99,
+   "end": 2462.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is in page—how much, dear ones? In page 202 of the book. Come with us to page 195, Maulana, of the book. In page 195 of the book—aha, listen carefully. \"From for this—from for this view, considered the Sunna with Ahmad as a ruler over what? Over the Qur'an.\"",
+   "terms": [
+    "السنة",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2462.99,
+   "end": 2542.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The civil benefits for the modernist al-Istirabadi, the founder of the traditional (akhbari) methodology: in explaining—listen, the second chapter—in explaining the limitation of what is not from the necessities of religion, meaning all the religious systems, fundamentally and derivatively, from the shari'i matters, whether they were original or derivative, where, dear ones? In the heaven of the Imam al-Sadiq. Meaning what? You, you do not hear Imam al-Sadiq? You hear—you read what? You read a narration. Meaning his proof is what? The Qur'an or the hadith? The hadith. And therefore, Maulana, he says, and the evidence upon that, firstly, secondly—ten evidence. He says, \"The mutawatir hadith between the two parties, 'Verily, I am leaving among you the two heavy things, as long as you hold onto them,' and the meaning of the hadith.\" The Qur'an says, \"What you held onto what? With them or with it, which one? If the Imam wants to say that the legacy—no, what must he say? With it, meaning the Qur'an. What does the hadith say? I say the narration, what does it say? \"What you held onto with them, not with it.\" Listen.",
+   "terms": [
+    "الأسترابادي",
+    "المنهج الأخباري",
+    "الحديث المتواتر",
+    "الثقلين"
+   ]
+  },
+  {
+   "start": 2542.99,
+   "end": 2573.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the meaning of the hadith, as it is understood from the mutawatir reports, is that it is obligatory to hold onto their words, not the Qur'an. At that time, then, the adherence is achieved by gathering the two matters. And the secret in it is that there is no way to understand the intent of God except from this side. Between you and me, what is the difference between this and the Hanbali methodology?",
+   "terms": [
+    "الأخبار المتواترة",
+    "الحنبلي"
+   ]
+  },
+  {
+   "start": 2573.99,
+   "end": 2631.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Answer me, what is the difference? Who is the founder? Shaykh al-Saduq? We are saying the first akhbariyya in the time of who? Shaykh al-Saduq? No, dear! The first founder of the akhbari methodology is Ahmad ibn Hanbal. Here, the door was opened for inflation in the hadith. Why? Because any problem you have now, after—put to it what? Hadith. So the hadith inflated with us to our day. This inflation of the hadith, from where did it come? It came because of closing the door of the Qur'an. Otherwise, if the pivot for the Qur'an was the hadith inflated or not—because for the marja'iyya for the Qur'an, any hadith that is placed directly is presented to the Qur'an, so it falls from consideration.",
+   "terms": [
+    "الصدوق",
+    "الأخباري",
+    "أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 2631.99,
+   "end": 2656.14,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear, dear ones? Now, now,, God willing, on Saturday, other expressions also we will read them to Ahmad ibn Hanbal and we return to our original research, and praise be to God, Lord of the Worlds.",
+   "terms": [
+    "أحمد بن حنبل"
+   ]
+  }
+ ]
+}
