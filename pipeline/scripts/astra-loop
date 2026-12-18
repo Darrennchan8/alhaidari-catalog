@@ -6,11 +6,14 @@
 #   astra-loop status   is it running, and the plan usage / caps
 #   astra-loop once     one run in the foreground (extra args go to `catalog transcribe`)
 #   astra-loop log      follow the log
+#   astra-loop publish  commit and push new results in data/catalog now
 #
 # Every ASTRA_LOOP_INTERVAL seconds (default 900) it runs `catalog transcribe --model
 # gpt-6.3-astra`. A run works until the plan's usage reaches its current cap
 # (CATALOG_CODEX_MAX_5H / CATALOG_CODEX_MAX_WEEK, ramping over each window) and exits at once
-# while paused, so frequent runs cost nothing. Output: data/raw/astra-loop.log.
+# while paused, so frequent runs cost nothing. Every ASTRA_LOOP_PUBLISH_HOURS (default 24;
+# 0 = never) it commits whatever changed in data/catalog and pushes main, which redeploys the
+# site. It only publishes from main. Output: data/raw/astra-loop.log.
 set -u
 
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -20,6 +23,9 @@ LOG=$RAW/astra-loop.log
 PIDFILE=$RAW/astra-loop.pid
 INTERVAL=${ASTRA_LOOP_INTERVAL:-900}
 MODEL=${ASTRA_LOOP_MODEL:-gpt-6.3-astra}
+PUBLISH_HOURS=${ASTRA_LOOP_PUBLISH_HOURS:-24}
+STAMP=$RAW/astra-loop.published
+REPO=$(dirname "$PIPELINE")
 export PATH="$HOME/.local/bin:$PATH"
 export COLUMNS=120
 
@@ -36,6 +42,38 @@ once() {
     done
     (cd "$PIPELINE" && uv run catalog transcribe --model "$MODEL" "$@")
 }
+
+publish_due() {
+    [ "$PUBLISH_HOURS" != 0 ] || return 1
+    [ -f "$STAMP" ] || return 0
+    [ $(($(date +%s) - $(cat "$STAMP"))) -ge $((PUBLISH_HOURS * 3600)) ]
+}
+
+# Commit what changed under data/catalog and push main (rebasing onto it if it moved).
+publish() (
+    cd "$REPO" || exit 1
+    if [ "$(git rev-parse --abbrev-ref HEAD)" != main ]; then
+        echo "astra-loop: not on main; not publishing" >&2
+        exit 0
+    fi
+    date +%s >"$STAMP"
+    [ -n "$(git status --porcelain -- data/catalog)" ] || exit 0
+    git add -A -- data/catalog || exit 1
+    changes=$(git diff --cached --name-status -- data/catalog/transcripts)
+    added=$(printf '%s\n' "$changes" | grep -c '^A')
+    updated=$(printf '%s\n' "$changes" | grep -c '^M')
+    git commit -q -m "Add $added and update $updated transcripts" \
+        -m "Committed automatically by pipeline/scripts/astra-loop." -- data/catalog || exit 1
+    if ! git push -q origin main 2>/dev/null; then
+        if ! { git pull -q --rebase --autostash origin main && git push -q origin main; }; then
+            git rebase --abort 2>/dev/null
+            echo "astra-loop: push failed; the commit stays local and is pushed next time" >&2
+            rm -f "$STAMP"
+            exit 1
+        fi
+    fi
+    echo "published: $added new and $updated updated transcripts"
+)
 
 rotate() {
     if [ -f "$LOG" ] && [ "$(wc -c <"$LOG")" -gt 5000000 ]; then
@@ -66,6 +104,7 @@ loop)
         rotate
         echo "=== $(date '+%Y-%m-%d %H:%M:%S') ==="
         once
+        if publish_due; then publish; fi
         sleep "$INTERVAL" &
         wait $!
     done
@@ -95,8 +134,11 @@ once)
 log)
     tail -n 50 -f "$LOG"
     ;;
+publish)
+    publish
+    ;;
 *)
-    sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'
     exit 2
     ;;
 esac

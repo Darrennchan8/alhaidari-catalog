@@ -146,8 +146,11 @@ reset. `catalog status` shows the last reading and the current caps. Readings la
 costs about 2.5% of the 5-hour window (about 0.5% of the week), so usage can overshoot a cap by a few percent.
 
 `pipeline/scripts/astra-loop start` runs `catalog transcribe --model gpt-6.3-astra` every 15 minutes in the
-background (`stop`, `status`, `once`, `log`; output in `data/raw/astra-loop.log`). Runs exit immediately while
-Astra is paused. The loop doesn't survive a restart of the machine or container, so start it again after one.
+background (`stop`, `status`, `once`, `log`, `publish`; output in `data/raw/astra-loop.log`). Runs exit
+immediately while Astra is paused. Once a day (`ASTRA_LOOP_PUBLISH_HOURS`, 0 to turn off) it commits whatever changed
+in `data/catalog` and pushes `main`, which redeploys the site; it publishes only from `main` and leaves other local
+changes alone. The loop doesn't survive a restart of the machine or container, so start it again after one (a
+Claude Code `SessionStart` hook can run `astra-loop start`, which does nothing if it is already running).
 
 A failed or unparseable Codex answer is retried once. Chunks keep their boundaries, so Astra upgrades Gemini
 transcripts chunk by chunk and its results pass the same acceptance checks.
