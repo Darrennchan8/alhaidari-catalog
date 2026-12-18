@@ -1,794 +1,1140 @@
 {
  "id": "525dtOC_tfo",
- "model": "gemini-3.5-flash-lite",
- "created_at": "2026-10-06T15:42:46.287595Z",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-18T17:45:08.156900Z",
  "duration": 2560.79,
  "chunks": 4,
  "chunk_info": [
   {
    "start": 0.0,
    "end": 715.9465,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T15:42:46.287595Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:45:08.156900Z",
    "problem": null,
-   "segment_count": 22
+   "segment_count": 33
   },
   {
    "start": 715.9465,
    "end": 1434.605,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T15:42:46.287595Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:45:08.156900Z",
    "problem": null,
    "segment_count": 51
   },
   {
    "start": 1434.605,
    "end": 2155.62,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T15:42:46.287595Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:45:08.156900Z",
    "problem": null,
    "segment_count": 41
   },
   {
    "start": 2155.62,
    "end": 2560.79,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T15:42:46.287595Z",
-   "problem": "covers only 63s of 405s",
-   "segment_count": 8
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T17:45:08.156900Z",
+   "problem": null,
+   "segment_count": 39
   }
  ],
  "segments": [
   {
    "start": 0.0,
-   "end": 33.0,
-   "speaker": "al-Haydari",
+   "end": 34.0,
+   "speaker": null,
    "kind": "other",
    "text": "[Intro music]",
    "terms": []
   },
   {
-   "start": 33.0,
-   "end": 49.0,
+   "start": 34.0,
+   "end": 50.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. And in Him we seek help, and peace and blessings be upon Muhammad and his pure and immaculate family. O God, send blessings upon Muhammad and the family of Muhammad, and expedite their relief.",
-   "terms": []
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. From Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "فرجهم"
+   ]
   },
   {
-   "start": 49.0,
-   "end": 67.0,
+   "start": 50.0,
+   "end": 70.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Yesterday we stopped at this issue—and even though it is an epistemological issue, it has many implications in our theological, ethical, and jurisprudential frameworks.",
-   "terms": []
+   "text": "Yesterday we stopped at this question. Although it is an epistemological question, it has numerous implications for our system of religious doctrines, ethics and jurisprudence (fiqh).",
+   "terms": [
+    "مسألة معرفية",
+    "العقائدية",
+    "الأخلاقية",
+    "الفقهية"
+   ]
   },
   {
-   "start": 67.0,
-   "end": 104.0,
+   "start": 70.0,
+   "end": 107.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Namely, that inference falls into two directions and categories: Inference that is necessitated by the premises. Meaning, if these premises were made, then this inference and conclusion would be logical, natural, and objective.",
-   "terms": []
+   "text": "The question is that inference (istintaj) takes two forms, falls into two categories. One is an inference entailed by the premises (muqaddimat). That is, if these premises were established, the inference drawn and the conclusion reached would be logical, natural and objective. This is the first form, or the first category.",
+   "terms": [
+    "الاستنتاج",
+    "المقدمات",
+    "منطقية",
+    "موضوعية"
+   ]
   },
   {
-   "start": 104.0,
+   "start": 107.0,
    "end": 130.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is the first approach or the first category. The second category is that if we measure between these premises and these results, we do not find that the implication of these premises is these—what? These results.",
-   "terms": []
+   "text": "The second category is where, if we compare these premises with these conclusions, we find that what these premises entail is not—what? These conclusions.",
+   "terms": [
+    "المقدمات",
+    "النتائج",
+    "مقتضى"
+   ]
   },
   {
    "start": 130.0,
-   "end": 171.0,
+   "end": 150.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Express this as the implication of the psychological dimension in the human being, the implication of the emotional dimension in the human being, the implication of the environmental dimension in the human being. From its clear examples are claims of having visions of the Hujja (proof of God). This man, say, forty days, he goes to what? To Masjid al-Sahla, or he goes to Jamkaran.",
-   "terms": []
+   "text": "You may describe this as something dictated by the psychological dimension of the human being, something dictated by the emotional dimension of the human being, something dictated by the environmental dimension of the human being.",
+   "terms": [
+    "البعد النفسي",
+    "البعد العاطفي",
+    "البعد البيئي"
+   ]
   },
   {
-   "start": 171.0,
+   "start": 150.0,
+   "end": 179.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One clear example is the claims people make to have seen al-Hujja. This man, my dear fellow, spends forty days going to which mosque? To the Mosque of al-Sahla. Or here he goes to Jamkaran. He is psychologically predisposed. Whatever he sees, who does he say it is? Al-Hujja, my dear fellow. And if you look at all the stories and accounts that have been transmitted, they are of this kind.",
+   "terms": [
+    "الرؤية",
+    "الحجة",
+    "مسجد السهلة",
+    "جمكران"
+   ]
+  },
+  {
+   "start": 179.0,
    "end": 203.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He is psychologically prepared; whatever he sees, he says, \"Who is this?\" The Hujja! And you, if you look at all the narrated stories and tales of this kind: \"I took a, say, forty days, ten days, and I entered and saw someone reading the Quran; I never heard a recitation like it, so who is he?\" Well, it is al-Hujja ibn al-Hasan. Now, between you and God, is there a entailment or is there no entailment? Of course, there is no entailment.",
-   "terms": []
+   "text": "“I spent, say, forty days or ten days, my dear fellow, and then I went in and saw someone reciting the Qur'an the like of whose recitation I had never heard. So who was he? He was al-Hujja ibn al-Hasan.” Now, in all honesty before God, is there a necessary connection (mulazama) or is there none? Obviously there is none. It just so happened, quite by chance, that a good Qur'an reciter was there that night.",
+   "terms": [
+    "القرآن",
+    "الحجة بن الحسن",
+    "ملازمة",
+    "الصدفة والاتفاق"
+   ]
   },
   {
    "start": 203.0,
-   "end": 235.0,
+   "end": 228.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Because this is from the psychological side, it prepares the self that it—what? Meets the Hujja. There was a person who says, he says that, \"I, for a period, lived in these atmospheres, so when I used to enter in the morning to my library for night prayer, I say, now when I enter, I see the Hujja.\"",
-   "terms": []
+   "text": "I don't know whether that is clear. Why? Because psychologically he has prepared himself for what? To meet al-Hujja. There was someone who used to say, “For a time, my dear fellow, I lived in this atmosphere. When I would go into my library early in the morning to perform the night prayer (salat al-layl), I would say to myself, ‘Now, as soon as I enter, I shall see al-Hujja.’”",
+   "terms": [
+    "الحجة",
+    "صلاة الليل",
+    "الناحية النفسية"
+   ]
   },
   {
-   "start": 235.0,
-   "end": 251.0,
+   "start": 228.0,
+   "end": 252.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Psychologically—what?—prepared. And perhaps he—what?—may imagine something, but he says, \"I saw the cloud, like this, I saw it afterwards—afterwards it is the Hujja, who else is there?\"",
-   "terms": []
+   "text": "Psychologically, what is he? Predisposed. And perhaps he might do what? He might imagine something. But he says, “He passed by like the passing of clouds. I saw him just like that, and then he was gone.” Ah, then it must have been al-Hujja! Who else could it have been? I don't know whether I am managing to convey the idea to you, my dear friends.",
+   "terms": [
+    "نفسياً",
+    "يتخيل",
+    "الحجة"
+   ]
   },
   {
-   "start": 251.0,
-   "end": 286.0,
+   "start": 252.0,
+   "end": 273.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I don't know, can I convey the idea to you, my dears? These inferences, what are these inferences? Psychological, psychological inferences, not epistemological inferences, not logical inferences, not inferences... And much of our dealings with others are based on this basis.",
-   "terms": []
+   "text": "What kind of inferences are these? They are psychological inferences, psychological in the scientific sense of the word. They are not epistemic inferences. They are not logical inferences. They are not inferences… And much of our dealings with others rests on this very basis.",
+   "terms": [
+    "استنتاجات نفسية",
+    "سيكولوجية",
+    "استنتاجات معرفية",
+    "استنتاجات منطقية"
+   ]
   },
   {
-   "start": 286.0,
+   "start": 273.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “This man has been my friend for thirty years. I trusted him. Now what has he done to me? What has he done? He robbed me. He betrayed me. He did such and such to me.” Now you ask him, “Well, why did you trust him?” He says, “Hadn't he been that way for thirty years?”",
+   "terms": [
+    "وثقت به",
+    "خانني"
+   ]
+  },
+  {
+   "start": 294.0,
    "end": 318.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You say to him, \"Why did you trust him?\" He says, \"For thirty years it was this way, even though the implication of premises of thirty years does not say to you, then in the thirty-first year also—what?—also trustworthy and truthful, absolutely.\" I do not want to deny his truthfulness, but I say this is not enough to prove—ha?—unless you are saying it means it is beneficial, yes, beneficial regarding the previous case.",
-   "terms": []
+   "text": "Yet the premises furnished by thirty years do not tell you that in the thirty-first year he will also be what? Trustworthy and truthful. Certainly not. I do not wish to deny his truthfulness. What I am saying is that this is insufficient to establish it. Unless you adopt the position that, no, there is the presumption of continuity (istishab). Yes, indeed, the presumption of continuity is useful here, the presumption that the previous state continues.",
+   "terms": [
+    "المقدمات",
+    "ثقة",
+    "استصحاب",
+    "الحالة السابقة"
+   ]
   },
   {
    "start": 318.0,
-   "end": 346.0,
+   "end": 336.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, the martyred Sayyid—may God have mercy upon him—I, rather, I read to you or mentioned this meaning to you, even that—of course, in the historical research, it is like this. In historical research, it is also—what?—like this.",
-   "terms": []
+   "text": "Hence the martyred Sayyid (may God Most High have mercy on him)… I read this to you, or mentioned this point to you, so that we might… Of course, the same applies to research into transmitted sources (naql). In historical research too, what is it like? It is the same.",
+   "terms": [
+    "السيد الشهيد",
+    "البحث النقلي",
+    "البحث التاريخي"
+   ]
   },
   {
-   "start": 346.0,
-   "end": 382.0,
+   "start": 336.0,
+   "end": 357.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Meaning you, in historical research, when you come to read a collection of letters and introductions, you immediately end up at—what?—some results, even though these introductions do not entail these results logically and objectively, or do not entail them. They do not entail.",
-   "terms": []
+   "text": "That is, in historical research, when you come to read a set of conditions and premises, what do you immediately arrive at? Certain conclusions. Yet do these premises logically and objectively entail these conclusions, or do they not? They do not.",
+   "terms": [
+    "البحث التاريخي",
+    "الشرائط",
+    "المقدمات",
+    "النتائج"
+   ]
   },
   {
-   "start": 382.0,
-   "end": 401.0,
+   "start": 357.0,
+   "end": 383.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Rather, because you are psychologically, doctrinally, emotionally prepared for—what?—for a reason: because of the appropriate occasion to move from these introductions to those results.",
-   "terms": []
+   "text": "Many of our positions vis-à-vis this person or that person, this party or that party, this regime or that regime, this group or that group, are based on a set of what? They are based on a set of premises that do not necessarily entail those conclusions.",
+   "terms": [
+    "مواقفنا",
+    "النظام",
+    "المقدمات",
+    "النتائج"
+   ]
   },
   {
-   "start": 401.0,
-   "end": 446.0,
+   "start": 383.0,
+   "end": 402.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "One of the most important—listen to me—one of the most important inferences that exist in Twelver Shi'i theological thought concerning the hypocrisy of the Companions, or the disbelief of the Companions, and having a bad opinion of the Companions is built upon—what?—upon this second type of inference, not upon the first type. You say, \"So-and-so's position,\"—my dear—\"So-and-so's position, so-and-so companion said to the Messenger, like this.\" His wife, one of his wives, said to him, like this. So she is—what?—ha? So she is what? Say with me. So she is a hypocrite.",
-   "terms": []
+   "text": "But because you are psychologically, doctrinally and emotionally predisposed to do what? At the slightest opportunity, you move from these premises to those conclusions.",
+   "terms": [
+    "نفسياً",
+    "عقائدياً",
+    "عاطفياً",
+    "المقدمات"
+   ]
   },
   {
-   "start": 446.0,
+   "start": 402.0,
+   "end": 427.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the most important—pay attention to what I am saying—one of the most important inferences found in Twelver Imami Shi'i thought, concerning the hypocrisy of the Companions (sahaba), the unbelief of the Companions and thinking ill of the Companions, is based on what? On this second kind of inference, not the first.",
+   "terms": [
+    "الفكر الإمامي الشيعي الاثني عشري",
+    "نفاق الصحابة",
+    "كفر الصحابة",
+    "سوء الظن بالصحابة"
+   ]
+  },
+  {
+   "start": 427.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “On such and such an occasion, my dear friend, such and such a Companion said this to the Messenger. One of his wives said such and such to him.” So what does that make her? Well? What follows? Say it with me. A hypocrite, then. I don't know whether that is clear. So what does that make her? She never believed at all.",
+   "terms": [
+    "صحابي",
+    "الرسول",
+    "أزواجه",
+    "منافقة"
+   ]
+  },
+  {
+   "start": 449.0,
    "end": 471.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Well, is that clear or not? So she is what? You do not believe her at all. Even though there is no entailment, because you and I, between us and God, do we disobey the Messenger of God or do not disobey, Molana? We disobey the Messenger of God. Does our disobedience to him prove our hypocrisy, or does it not? Suppose that Molana, the man—what?",
-   "terms": []
+   "text": "Yet there is no necessary connection. Because you and I, in all honesty before God, do we disobey the Messenger of God or do we not, my dear fellow? Of course we disobey the Messenger of God. Is our disobedience to him evidence of our hypocrisy, or does it not indicate that? Well, suppose that there, too, the man did what? He disobeyed the Messenger. Agreed?",
+   "terms": [
+    "ملازمة",
+    "رسول الله",
+    "عصياننا",
+    "نفاقنا"
+   ]
   },
   {
    "start": 471.0,
-   "end": 515.0,
+   "end": 490.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Disobeyed the Messenger of God, that happens. Why does disobedience indicate hypocrisy and lack of faith? Well, make it in the jurisprudential dimension that it is—what?—that it is a sin. This is what the martyred al-Khoei said—al-Khoei, Sayyid al-Khoei, may God have mercy upon him, our master Sayyid al-Khoei, says himself that his standing up to the caliphate, the first and the second, this by itself does not indicate—what?—on hypocrisy.",
-   "terms": []
+   "text": "Why should disobedience indicate hypocrisy (nifaq) and an absence of faith (iman)? Well, place it within the sphere of jurisprudence and say that it is what? An act of disobedience. This is what Sayyid al-Khu'i said. Sayyid al-Khu'i (may God Most High have mercy on him), our teacher Sayyid al-Khu'i, says…",
+   "terms": [
+    "العصيان",
+    "النفاق",
+    "عدم الإيمان",
+    "السيد الخوئي"
+   ]
   },
   {
-   "start": 515.0,
+   "start": 490.0,
+   "end": 517.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The very fact that the first and second caliphs assumed the caliphate (khilafa) does not in itself indicate what? Hypocrisy. Why, he asks? He says it may have been love of leadership, love of this world, even though he knew to whom the right belonged. But what did he do? He disobeyed. Agreed?",
+   "terms": [
+    "الخلافة",
+    "الخليفة الأول والثاني",
+    "حب الرئاسة",
+    "حب الدنيا"
+   ]
+  },
+  {
+   "start": 517.0,
    "end": 538.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says, \"Why?\" He says, \"Perhaps he loved the—loved the presidency, loved the world, even though he knew that the right is for who?\" But what did he do? He disobeyed, that happens. Does this indicate his hypocrisy? No, not necessarily.",
-   "terms": []
+   "text": "Does that indicate his hypocrisy? No. It is a more general concomitant (lazim a'amm). He states explicitly, “I am not setting out to say that he was not a hypocrite. No, no. But you say that this is evidence of his hypocrisy.” He says, “This is no evidence of his hypocrisy. It is a more general concomitant, my dear fellow.”",
+   "terms": [
+    "نفاقه",
+    "منافق",
+    "لازم أعم"
+   ]
   },
   {
    "start": 538.0,
-   "end": 574.0,
+   "end": 558.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He states, he says, \"I am not about to say that he is not a hypocrite, no, no, but you say, 'This and that, this is a proof on his hypocrisy,' say, 'This is not proof of hypocrisy, this is—what?—general and broad.' All enters in—what?—ha? What in—what? In this second type of inference, which is that the implication of these introductions is not—its implication is the proof of these—what?—results in a objective way.",
-   "terms": []
-  },
-  {
-   "start": 574.0,
-   "end": 612.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What is meant in an objective way? Not corresponding to reality, according to the theory of knowledge, regardless of whether it is corresponding to reality or not corresponding to reality. Remember this principle. And therefore, our master Sayyid al-Shahid, may God sanctify his soul, in the logical foundations, in page 414—here, listen to me well—Logical Foundations for Induction.",
-   "terms": []
-  },
-  {
-   "start": 612.0,
-   "end": 655.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In page 414, my dears, says—listen well—says, \"The objective certainty and—must make a distinction between two matters, listen well, to which we referred yesterday: the matter to which certainty is attached—meaning, with regards to the related, connected belief, is it matching or not matching? And the second, the other, the degree of certitude which that certainty represents, because the very certainty, the very degree, I have certainty, I have reassurance, I have a guess, and so on.\"",
-   "terms": []
-  },
-  {
-   "start": 655.0,
-   "end": 715.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And if we distinguish between the matter to which the certainty is attached, and the degree of certitude represented by that certainty, we are able to note that there are two possible realities and errors in human knowledge: the first type is matching and non-matching; the second type—even you have the right for certainty to happen to you from these introductions, or not from your right? Regardless of whether what you reached is matching or not matching. As I said, perhaps from your blind grief, you are depressed, so you don't go out, and your not going out actually saved you—what?—saved you from death, ha? Based on the matches. It's true, correct? Meaning you, if you were today going out, Molana, you would have—what?—been afflicted with a calamity. So there is a match or there is no match? Yes, match was that not going out was—what?—saved you from the calamity, but is the rational person that not going out causes them to have certainty about the occurrence of calamity? This is not logical or non-logical? This is not logical. So it is an error in terms of—what?—in terms of the premises and belief, not in terms of the matches. My dears, this is a very fundamental issue.",
-   "terms": []
-  },
-  {
-   "start": 715.95,
-   "end": 732.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And therefore, in many cases, we—as we said repeatedly—take the issue of correspondence and non-correspondence, there is no way for us to prove it and negate it, because there is no one who has the reality in their hand until they say it corresponded or what?",
+   "text": "All of this falls under what? Well? Under what? Under this second kind of inference, namely, where what these premises entail does not amount to establishing these conclusions objectively.",
    "terms": [
+    "الاستنتاج",
+    "المقدمات",
+    "النتائج",
+    "بنحو موضوعي"
+   ]
+  },
+  {
+   "start": 558.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “objectively” mean? Does it mean corresponding to reality? I mean in the epistemological sense, irrespective of whether it corresponds to reality or fails to correspond to reality. Remember this principle.",
+   "terms": [
+    "مطابق للواقع",
+    "نظرية المعرفة",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 570.0,
+   "end": 590.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence our teacher, the martyred Sayyid (may God sanctify his soul), in al-Usus al-Mantiqiyya, on page 414—there, pay close attention to me—in al-Usus al-Mantiqiyya lil-Istiqra', on page 414, my dear friends, says… Pay close attention.",
+   "terms": [
+    "السيد الشهيد",
+    "الأسس المنطقية للاستقراء"
+   ]
+  },
+  {
+   "start": 590.0,
+   "end": 613.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Objective certainty (al-yaqin al-mawdu'i)… We must distinguish between two things.” Pay close attention. We referred to them yesterday. “The proposition (qadiyya) to which certainty relates,” meaning, as regards the object of belief (i'tiqad), does it correspond to reality or does it not?",
+   "terms": [
+    "اليقين الموضوعي",
+    "القضية",
+    "متعلق الاعتقاد",
+    "مطابق"
+   ]
+  },
+  {
+   "start": 613.0,
+   "end": 624.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the other is the degree of assent (tasdiq) that it represents.” Here it is certainty itself, the degree itself. I have certainty (yaqin), I have assurance (itmi'nan), I have probable belief (zann), and so on.",
+   "terms": [
+    "التصديق",
+    "يقين",
+    "اطمئنان",
+    "ظن"
+   ]
+  },
+  {
+   "start": 624.0,
+   "end": 643.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If we distinguish between the proposition to which certainty relates and the degree of assent that this certainty represents, we can observe that there are two possible kinds of truth and error in human knowledge.”",
+   "terms": [
+    "القضية",
+    "درجة التصديق",
+    "الحقيقة والخطأ",
+    "المعرفة البشرية"
+   ]
+  },
+  {
+   "start": 643.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first kind concerns correspondence and noncorrespondence. The second kind concerns whether you are entitled in the first place to arrive at certainty on the basis of these premises, irrespective of whether what you have arrived at corresponds to reality or does not correspond to it.",
+   "terms": [
+    "المطابق",
+    "غير المطابق",
+    "اليقين",
+    "المقدمات"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 683.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As I said, perhaps you take the cawing of a crow as a bad omen and so you do not go out. And in fact, staying in saved you from what? It saved you from death. In terms of correspondence, it was indeed correct. That is, had you gone out that day, my dear fellow, what would have happened to you?",
+   "terms": [
+    "نعاق الغراب",
+    "تتشاءم",
     "المطابقة"
    ]
   },
   {
-   "start": 732.95,
-   "end": 747.95,
+   "start": 683.0,
+   "end": 702.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Or they erred. This door of his is closed. So which door remains open? That these premises, do they give you the right that certainty occurs to you, or do they not give you the right?",
-   "terms": []
+   "text": "You would have suffered a calamity. So is there correspondence or is there none? Yes, there was correspondence. It was very good that you did not go out. It saved you from the calamity. But for the cawing of a crow to make you certain that a calamity will occur, is that logical or illogical? Illogical!",
+   "terms": [
+    "المطابقة",
+    "نعاق الغراب",
+    "اليقين",
+    "غير منطقي"
+   ]
   },
   {
-   "start": 747.95,
+   "start": 702.0,
+   "end": 715.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, it is an error in what respect? In respect of the premises and the belief, not in respect of correspondence and noncorrespondence. My dear friends, this is a very fundamental issue.",
+   "terms": [
+    "المقدمات",
+    "الاعتقاد",
+    "المطابقة",
+    "عدم المطابقة"
+   ]
+  },
+  {
+   "start": 715.95,
+   "end": 737.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, on so many occasions, as we have repeatedly said, we have no way whatsoever of establishing or denying correspondence (mutabaqa) or noncorrespondence. For no one has reality itself at his disposal so that he can say, “It corresponded,” or what? “It was mistaken.” That avenue is closed. Which avenue, then, remains open?",
+   "terms": [
+    "المطابقة",
+    "عدم المطابقة",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 737.95,
    "end": 761.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Do they give you the right to say, I am certain of such and such, or does it not give you what? You to be certain? Does it give you the right to say, I am reassured, or does it not give you the right in that?",
+   "text": "Do these premises (muqaddimat) entitle you to attain certainty (yaqin), or do they not? Do they entitle you to say, “I am firmly convinced of such and such,” or are you not entitled to be firmly convinced? Do they entitle you to say, “I feel assured,” or do they not entitle you to do so?",
    "terms": [
-    "اليقين"
+    "المقدمات",
+    "اليقين",
+    "أجزم",
+    "أطمئن"
    ]
   },
   {
    "start": 761.95,
-   "end": 774.95,
+   "end": 785.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, he says, error regarding correspondence and non-correspondence, this is the first, truth and error, from the perspective of what? Correspondence with reality and non-correspondence.",
+   "text": "That is why he speaks of error in respect of correspondence and noncorrespondence. This is the first consideration. Truth and error from what standpoint? That of correspondence with reality or noncorrespondence. As for the second, from what standpoint do we consider truth and error? From the standpoint of the degree it represents among the various degrees of assent (tasdiq).",
    "terms": [
-    "المطابقة",
-    "الواقع"
+    "الحقيقة",
+    "الخطأ",
+    "المطابقة مع الواقع",
+    "درجات التصديق"
    ]
   },
   {
-   "start": 774.95,
-   "end": 796.95,
+   "start": 785.95,
+   "end": 804.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "As for the second: truth and error from which perspective? From the perspective of the degree it represents from degrees of assent. For the certainty might be a disaster and a revealer of truth from the first perspective, but it is mistaken in the degree of what?",
+   "text": "Certainty may therefore be correct and disclose the truth in the first respect, yet be mistaken in the degree of what? In the degree of assent, in the second respect. I wonder whether that has become clear. And which consideration is decisive? The first or the second? Well?",
    "terms": [
-    "التصديق",
-    "اليقين"
+    "اليقين",
+    "الحقيقة",
+    "درجة التصديق"
    ]
   },
   {
-   "start": 796.95,
-   "end": 803.95,
+   "start": 804.95,
+   "end": 807.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In the degree of assent from the second perspective.",
+   "text": "In other words, is it the first or the second that you are duty-bound to observe?",
    "terms": [
-    "التصديق"
+    "مكلف"
    ]
   },
   {
-   "start": 803.95,
-   "end": 809.95,
-   "speaker": "al-Haydari",
+   "start": 807.95,
+   "end": 808.95,
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "Huh? Meaning, are you obligated by the first or by the second?",
+   "text": "The second.",
    "terms": []
   },
   {
-   "start": 809.95,
-   "end": 815.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "By the second? Because the first, its path is closed.",
-   "terms": []
-  },
-  {
-   "start": 815.95,
+   "start": 808.95,
    "end": 830.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I am correspondent or not correspondent? This is a legal assignment beyond possibility. Meaning, if the street demands from you, says, I call you to account upon the certainty corresponding to reality, you say, from where do I know that it is a certainty corresponding or other?",
+   "text": "The second! Because the avenue to the first is closed. Does my judgment correspond to reality or does it not? That would be imposing an impossible obligation (taklif bi-ma la yutaq). Suppose the Lawgiver (al-Shari') demanded this of you and said, “I shall hold you accountable for certainty that corresponds to reality.” You would say, “But how am I to know whether my certainty corresponds or does not correspond?” That would be imposing an impossible obligation.",
    "terms": [
-    "المطابقة",
-    "الواقع"
+    "تكليف بما لا يطاق",
+    "الشارع",
+    "اليقين المطابق للواقع"
    ]
   },
   {
    "start": 830.95,
-   "end": 842.95,
+   "end": 849.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Correspondent. This is a legal assignment beyond possibility. So, what does he hold me accountable for?",
+   "text": "What, then, does He hold me accountable for? Well? He holds me accountable as follows. “You are the one who said, ‘I am certain that so-and-so is an unbeliever (kafir).’ What are the premises for your assertion that he is an unbeliever? On the basis of what evidence did you arrive at the conclusion that he is what? An unbeliever.”",
    "terms": [
-    "التكليف"
+    "اليقين",
+    "كافر",
+    "مقدمات",
+    "دليل"
    ]
   },
   {
-   "start": 842.95,
+   "start": 849.95,
    "end": 864.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Huh? He holds you accountable: You who said, \"I have certainty that so-and-so is a disbeliever.\" What are the premises of your saying that he is a disbeliever? By what—by what proof did you reach that he is what? Disbeliever?",
+   "text": "If your premises entail this conclusion, then where do you stand? You have a valid justification (hujja). But if the premises do not entail this conclusion, does your assertion that he is an unbeliever carry probative force or does it not?",
    "terms": [
-    "الكافر"
+    "المقدمات",
+    "النتيجة",
+    "الحجة",
+    "كافر"
    ]
   },
   {
    "start": 864.95,
-   "end": 878.95,
-   "speaker": "al-Haydari",
+   "end": 865.95,
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "I don't know if I managed to convey the point to the dears. And from here, you always must—and this is the—and this is the root of the theory of the permissibility of worshiping through all religions and schools of thought.",
-   "terms": [
-    "العبادة"
-   ]
-  },
-  {
-   "start": 878.95,
-   "end": 887.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Which is that this human, according to these premises, ends up with this result. There is no other way for him. What does he do?",
+   "text": "It does not.",
    "terms": []
   },
   {
-   "start": 887.95,
-   "end": 899.95,
+   "start": 865.95,
+   "end": 884.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You tell him, no, because the result you reached does not conform with what I say, so it is not a proof. Is this possible, this and not possible? This is not possible, dears.",
+   "text": "I wonder whether I have managed to convey the point to you, my dear friends. Hence you must always bear this in mind. And this is the very foundation of the theory of the permissibility of worshipping God in accordance with all religions and schools of thought (jawaz al-ta'abbud bi-jami' al-adyan wa-l-madhahib). Given these premises, this person arrives at this conclusion.",
    "terms": [
-    "المطابقة",
+    "جواز التعبد",
+    "الأديان والمذاهب",
+    "المقدمات",
+    "النتيجة"
+   ]
+  },
+  {
+   "start": 884.95,
+   "end": 901.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has no other avenue available to him. What is he to do? You tell him, “No! Since the conclusion you have reached does not agree with what I say, it therefore has no probative force.” Is that possible or impossible? It is impossible, my dear friends. Is that clear?",
+   "terms": [
+    "النتيجة",
     "حجة"
    ]
   },
   {
-   "start": 899.95,
-   "end": 917.95,
+   "start": 901.95,
+   "end": 919.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Clear? And therefore, the martyr Sayyid, may God the Most High have mercy on him, this is his statement. He says, then there are two correspondences in every certainty:",
+   "text": "That is why the martyred Sayyid (may God Most High have mercy on him) puts it in these words. He says, “There are, then, two correspondences in every instance of certainty. The correspondence of the proposition to which certainty attaches with reality,” which is the first consideration,",
    "terms": [
+    "السيد الشهيد",
+    "تطابقان",
+    "القضية",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 919.95,
+   "end": 936.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“and the correspondence of the degree of assent represented by certainty with the degree determined by the objective grounds for justification (al-mubarrirat al-mawdu'iyya).” In other words, do these premises yield these conclusions or do they not?",
+   "terms": [
+    "درجة التصديق",
     "اليقين",
-    "المطابقة"
+    "المبررات الموضوعية",
+    "المقدمات"
    ]
   },
   {
-   "start": 917.95,
-   "end": 935.95,
+   "start": 936.95,
+   "end": 954.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "correspondence of the issue to which certainty relates with reality—which is the first perspective—and correspondence of the degree of assent that certainty represents with the degree determined by what?",
-   "terms": [
-    "اليقين",
-    "المطابقة"
-   ]
-  },
-  {
-   "start": 935.95,
-   "end": 947.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Objective justifications—meaning do these premises produce these results or not?",
-   "terms": [
-    "الموضوعية"
-   ]
-  },
-  {
-   "start": 947.95,
-   "end": 970.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And from here, we reach the idea of distinction between subjective certainty and what kind of certainty? This is where? This is in the theory of knowledge, not in correspondence and non-correspondence. If the premises entail the result, then the resulting certainty is what? Objective, logical, cognitive.",
+   "text": "“From here we arrive at the idea of distinguishing between subjective certainty (al-yaqin al-dhati) and” what kind of certainty? Where does this distinction belong? It belongs to epistemology (nazariyyat al-ma'rifa), not to the question of correspondence and noncorrespondence. If the premises warrant the conclusion, what kind of certainty have you attained?",
    "terms": [
     "اليقين الذاتي",
-    "اليقين",
-    "المعرفة"
+    "نظرية المعرفة",
+    "المطابقة",
+    "المقدمات"
    ]
   },
   {
-   "start": 970.95,
-   "end": 980.95,
+   "start": 954.95,
+   "end": 971.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now, is there another research—now, not my research now, I won't prolong it—in usul al-fiqh?",
+   "text": "Objective certainty (al-yaqin al-mawdu'i), logical, epistemic certainty. But suppose these premises do what? Suppose they do not entail this conclusion. What kind of certainty is it then? It is psychological, bound up with your thinking, your culture, and so on.",
    "terms": [
-    "أصول الفقه"
+    "موضوعي",
+    "منطقي",
+    "معرفي",
+    "نفسي سيكولوجي"
    ]
   },
   {
-   "start": 980.95,
-   "end": 986.95,
+   "start": 971.95,
+   "end": 984.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Only the objective is a proof, or is the subjective also a proof, which one?",
+   "text": "Now there is another issue here. It is not my subject at present, so I shall not go into it. In the principles of jurisprudence (usul al-fiqh), does only objective certainty have probative force, or does subjective certainty also have probative force? Which is it? What do you say?",
    "terms": [
-    "أصول الفقه",
+    "علم الأصول",
+    "الموضوعي",
+    "الذاتي",
     "حجة"
    ]
   },
   {
-   "start": 986.95,
-   "end": 997.95,
+   "start": 984.95,
+   "end": 985.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Both.",
+   "terms": []
+  },
+  {
+   "start": 985.95,
+   "end": 996.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What do you say?",
-   "terms": []
+   "text": "It has to be so! Why? Because everyone believes that whatever certainty, assurance (itmi'nan), or firm conviction (jazm) he has attained rests on what kind of foundations?",
+   "terms": [
+    "اليقين",
+    "الاطمئنان",
+    "الجزم",
+    "أسس"
+   ]
+  },
+  {
+   "start": 996.95,
+   "end": 997.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Objective ones.",
+   "terms": [
+    "موضوعية"
+   ]
   },
   {
    "start": 997.95,
-   "end": 1003.95,
+   "end": 1013.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "No. Why? Because every human believes that whoever reached certainty, reassurance, or conviction, is based on what?",
+   "text": "Objective ones. He does not see these foundations as being what? Subjective and psychological. That is why you find that, in the principles of jurisprudence, what did they say? They said that conclusive conviction (qat') has probative force even if it arises from two stones striking together.",
    "terms": [
-    "اليقين"
+    "ذاتية نفسية",
+    "علم الأصول",
+    "القطع حجة",
+    "اصطكاك حجرين"
    ]
   },
   {
-   "start": 1003.95,
-   "end": 1012.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Objective bases. He does not see that these bases are what? Subjective and psychological.",
-   "terms": [
-    "الموضوعية",
-    "الذاتية"
-   ]
-  },
-  {
-   "start": 1012.95,
+   "start": 1013.95,
    "end": 1028.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, you find in usul al-fiqh, what did they say? They said that definitive proof (qat') is a proof even if it were from the scratching of a stone.",
+   "text": "Yet does the striking together of two stones objectively entail that a person should attain firm and conclusive conviction, or does it not? But you, my dear fellow, have become such that the slightest thing gives rise to what in you? Conclusive conviction. Pay close attention.",
    "terms": [
-    "أصول الفقه",
+    "اصطكاك الحجرين",
+    "الجزم",
     "القطع",
-    "حجة"
+    "موضوعيا"
    ]
   },
   {
    "start": 1028.95,
-   "end": 1048.95,
+   "end": 1045.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "With the scratching of two stones, it necessitates that the human achieves judgment and definitive proof, and it does not necessitate objectivity. But you, in form, have become, Molana, from the lowest issue that happens to you—what?",
+   "text": "That is why you have studied the question of the conviction of a person excessively prone to certainty (qat' al-qatta'). Does it have probative force or not? Indeed it does, my dear fellow. We studied this in our discussion of conclusive conviction and indicated the evidence for it. Why? Because he does not conceive of himself as someone who is quick to reach certainty. Does he imagine himself to be balanced or unbalanced?",
    "terms": [
-    "القطع",
-    "موضوعياً"
+    "قطع القطاع",
+    "حجة",
+    "بحث القطع",
+    "سريع القطع"
    ]
   },
   {
-   "start": 1048.95,
-   "end": 1055.95,
-   "speaker": "al-Haydari",
+   "start": 1045.95,
+   "end": 1046.95,
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "Definitive proof. Look at the al-Jarid. And therefore, I read them in \"Definitive Proof and Cutting Proof,\" is it a proof or not a proof? Rather, it is a proof, Molana.",
+   "text": "Balanced.",
    "terms": [
-    "القطع",
-    "حجة"
+    "متعادل"
    ]
   },
   {
-   "start": 1055.95,
-   "end": 1069.95,
+   "start": 1046.95,
+   "end": 1063.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "We read in the research of cutting, we pointed to the proofs of cutting. Why? Because he does not imagine that he is a fast cutter; he imagines that he is moderate, balanced, or non-balanced, balanced, he considers.",
+   "text": "He believes himself to be balanced. Now, my subject is not the principles of jurisprudence. My subject at present is epistemology, my dear friends. So what does the conclusion turn out to be? What is the conclusion? I had not intended to open up this discussion today, but, between you and me, my dear friends…",
    "terms": [
-    "القطع"
+    "علم الأصول",
+    "نظرية المعرفة"
    ]
   },
   {
-   "start": 1069.95,
-   "end": 1087.95,
+   "start": 1063.95,
+   "end": 1080.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now, my research is not in the science—in the science of usul; my research is now in the theory of knowledge, my dears.",
+   "text": "That is why, at the slightest connection you find in a verse, you say, “It indicates the Imamate (imama).” Why? Why is that? Because your psychological, intellectual, ideological, and doctrinal disposition is such that you are searching for a straw to grasp at to establish what? To establish the Imamate.",
    "terms": [
-    "أصول الفقه",
-    "المعرفة"
+    "الآية",
+    "الإمامة",
+    "الأيديولوجي",
+    "العقائدي"
    ]
   },
   {
-   "start": 1087.95,
-   "end": 1092.95,
+   "start": 1080.95,
+   "end": 1096.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And the result, what happens?",
-   "terms": []
-  },
-  {
-   "start": 1092.95,
-   "end": 1094.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What happens to the result?",
-   "terms": []
-  },
-  {
-   "start": 1094.95,
-   "end": 1101.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I didn't want to open this research today, but it is between me and you, dears. And therefore, after you—from the lowest occasion in the verse, you say it indicates the Imam.",
+   "text": "Anything at all! And what happens as a result, my dear fellow? Al-'Allama al-Hilli writes me a book called al-Alfayn to establish the Imamate. Can you believe it? Two thousand proofs, my dear fellow, for the Imamate! Why? Where does this come from?",
    "terms": [
-    "الإمام"
+    "كتاب الألفين",
+    "العلامة الحلي",
+    "الإمامة",
+    "دليل"
    ]
   },
   {
-   "start": 1101.95,
-   "end": 1108.95,
+   "start": 1096.95,
+   "end": 1115.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Why? Because you—your psychological, intellectual, ideological, and dogmatic standing—search for peel to prove what?",
-   "terms": []
-  },
-  {
-   "start": 1108.95,
-   "end": 1114.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "To prove the Imam.",
+   "text": "It comes from that subjective, psychological, intellectual, cultural, and doctrinal dimension. At the slightest connection he says, “Look! The verse clearly indicates the Imamate.” The fellow on the other side says, “No, there is absolutely nothing there! Where is it? Where? Where? There is nothing, nothing whatsoever!” Why?",
    "terms": [
-    "الإمام"
+    "البعد الذاتي",
+    "النفسي",
+    "العقدي",
+    "الإمامة"
    ]
   },
   {
-   "start": 1114.95,
-   "end": 1117.95,
+   "start": 1115.95,
+   "end": 1132.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Any thing! And therefore, what happens, Molana? He writes a book of 2,000, Molana, to prove the illustrious Imam, al-Hali, 2,000.",
-   "terms": [
-    "الإمام"
-   ]
-  },
-  {
-   "start": 1117.95,
-   "end": 1126.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "2,000 proofs, Molana, on the Imam.",
-   "terms": [
-    "الإمام"
-   ]
-  },
-  {
-   "start": 1126.95,
-   "end": 1133.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why? From where does this come? It comes from that dimensional, subjective, psychological, intellectual, cultural, and dogmatic level.",
-   "terms": []
-  },
-  {
-   "start": 1133.95,
-   "end": 1142.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "At the slightest occasion, he says, Look! The verse clearly indicates God on the Imam.",
-   "terms": [
-    "الإمام"
-   ]
-  },
-  {
-   "start": 1142.95,
-   "end": 1146.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "That one from the other side says, No, absolutely not. And where? Where? Nothing, everything is nothing.",
-   "terms": []
-  },
-  {
-   "start": 1146.95,
-   "end": 1162.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why? Because this—from its childhood, no, from its childhood, when they entered the hawza, they were told that there are certain verses in the Qur'an to prove the Imam, certain narrations to prove.",
+   "text": "Because ever since this fellow was little, or rather, ever since he entered the seminary (hawza), he has been told, “There are so many verses in the Qur'an establishing the Imamate, so many narrations (riwayat) establishing it.” So psychologically he is predisposed, at the slightest connection, to establish what?",
    "terms": [
     "الحوزة",
     "القرآن",
-    "الإمام"
+    "الإمامة",
+    "رواية"
+   ]
+  },
+  {
+   "start": 1132.95,
+   "end": 1145.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And yet, is the Imamate a clear, self-evident matter, or a theoretical question subject to independent reasoning (ijtihad)? It is a theoretical question subject to independent reasoning. One man exercised independent reasoning and arrived at the Imamate. Another exercised independent reasoning and did not arrive at the Imamate. That is the end of the matter.",
+   "terms": [
+    "الإمامة",
+    "بديهي",
+    "نظري اجتهادي",
+    "اجتهد"
+   ]
+  },
+  {
+   "start": 1145.95,
+   "end": 1147.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Trinity?",
+   "terms": [
+    "التثليث"
+   ]
+  },
+  {
+   "start": 1147.95,
+   "end": 1162.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The discussion of the Trinity (tathlith), the discussion of attributing corporeality to God (tajsim) — the door is now open to all of it through this explanation, this distinction, and this inference. Is it a logical inference or an illogical inference? An illogical inference.",
+   "terms": [
+    "التثليث",
+    "التجسيم",
+    "الاستنتاج المنطقي",
+    "الاستنتاج غير المنطقي"
    ]
   },
   {
    "start": 1162.95,
    "end": 1169.95,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So, he, from the psychological perspective, is prepared to prove what?",
+   "kind": "other",
+   "text": "[Pause, with faint handling noises]",
    "terms": []
   },
   {
    "start": 1169.95,
-   "end": 1179.95,
+   "end": 1184.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "To prove the Imam.",
+   "text": "What else, my dear fellow? He says, “Thus we know that objective certainty has an objective character independent of the mental state and the psychological content that the individual experiences.”",
    "terms": [
-    "الإمام"
+    "اليقين الموضوعي",
+    "طابع موضوعي",
+    "الحالة النفسية",
+    "المحتوى السيكولوجي"
    ]
   },
   {
-   "start": 1179.95,
-   "end": 1209.95,
+   "start": 1184.95,
+   "end": 1205.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, speech in the triad, speech in the—the embodiment, all of this after the door opens with this statement, with this division, and this logical or non-logical deduction, the non-logical deduction.",
-   "terms": []
+   "text": "Now, does such certainty actually exist or does it not? I swear by you, it is impossible for it to exist! Why? Because ultimately every individual has his own what? What does he have? His own psychological and intellectual circumstances, his seminary background, his environment, his parental upbringing, and his education. All of these constitute whose identity? The individual's identity.",
+   "terms": [
+    "اليقين",
+    "وضعه النفسي",
+    "الحوزوي",
+    "هوية الإنسان"
+   ]
   },
   {
-   "start": 1209.95,
+   "start": 1205.95,
    "end": 1228.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "After months? He says, And thus we know that subjective certainty has an independent subjective stamp on the psychological and psychological content that man lives.",
+   "text": "That is why, just as you live in the seminary of Qom, or the seminary of Najaf, or within a Shi'i milieu, and for you the question of the Imamate is among the most obvious of all truths, admitting of no doubt whatsoever, rest assured that someone living in a Druze milieu is, if anything, even more firmly convinced than you are, and certainly no less so.",
    "terms": [
-    "اليقين"
+    "الحوزة القمية",
+    "الحوزة النجفية",
+    "الواقع الشيعي",
+    "الواقع الدرزي"
    ]
   },
   {
    "start": 1228.95,
-   "end": 1237.95,
+   "end": 1233.95,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 1233.95,
+   "end": 1236.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Of course, does such certainty exist or not? It exists. And for you, it is impossible to exist. Why? Because, in the end, every human has what?",
+   "text": "Why, then, does your preposition ba' govern the genitive, while his does what?",
    "terms": [
-    "اليقين"
+    "باءك تجر"
+   ]
+  },
+  {
+   "start": 1236.95,
+   "end": 1237.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It does not.",
+   "terms": [
+    "لا تجر"
    ]
   },
   {
    "start": 1237.95,
-   "end": 1247.95,
+   "end": 1248.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What?",
-   "terms": []
-  },
-  {
-   "start": 1247.95,
-   "end": 1265.95,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He has his psychological, intellectual, doctrinal, hawzawai, environmental, parental, and educational states, all of which constitute the identity of what? The identity of the human.",
+   "text": "It does not govern the genitive! Why is it that when your psychology leads you to certain conclusions, they have probative force, whereas when his psychology leads him to conclusions, they are what?",
    "terms": [
-    "الحوزة"
+    "سيكولوجيتك",
+    "حجة",
+    "نتائج"
    ]
   },
   {
-   "start": 1265.95,
-   "end": 1286.95,
+   "start": 1248.95,
+   "end": 1249.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "They have none.",
+   "terms": []
+  },
+  {
+   "start": 1249.95,
+   "end": 1269.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, just as you live in the Qummi hawza or in the Najafi hawza or in the Shi'i reality, and for you, the issue of the Imamate is one of the clearest clear things that has no—",
+   "text": "Praise be to God, the Lord of all worlds. We have a Lord of all worlds who, as God is my witness, stands in exactly the same relation to all His creatures, my dear fellow. He has no friendship with these people and no enmity toward those. Otherwise, if God, glorified and exalted is He, had decided to befriend these people and be hostile to those, He too would have acted this way.",
    "terms": [
-    "الحوزة"
+    "رب العالمين",
+    "خلقه",
+    "الله سبحانه وتعالى"
    ]
   },
   {
-   "start": 1286.95,
-   "end": 1295.95,
+   "start": 1269.95,
+   "end": 1287.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Because your psychological, intellectual, and cultural formation is prepared for this.",
-   "terms": []
+   "text": "I wonder whether that is clear, my dear friends. Hence, do not look down on the other person from above, thinking that you embody truth and he embodies falsehood, but that we must nevertheless make allowances for him. No, no, no! Absolutely not! Look at him as someone on the same level as yourself, not as someone below you.",
+   "terms": [
+    "الآخر",
+    "الحق",
+    "الباطل",
+    "عرضا لا طولا"
+   ]
   },
   {
-   "start": 1295.95,
-   "end": 1317.95,
+   "start": 1287.95,
+   "end": 1306.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, when you come to the text, you see the text through these lenses, not through naked lenses. The naked lens doesn't exist.",
-   "terms": []
+   "text": "Just as your premises brought you to this conclusion, look at him from precisely the same perspective. And his premises brought him to what? This is what we laid the groundwork for, if you remember. We said that one of the most important pillars of postmodernity (ma ba'd al-hadatha) is accepting the other as he is.",
+   "terms": [
+    "المقدمات",
+    "ما بعد الحداثة",
+    "قبول الآخر"
+   ]
   },
   {
-   "start": 1317.95,
-   "end": 1328.95,
+   "start": 1306.95,
+   "end": 1323.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, when you come to the text, you see it through these lenses. This is what we call the ideological or psychological or cultural pre-understanding.",
-   "terms": []
+   "text": "Accept the other as he is, not as you want him to be! Yes, you believe that the position you occupy is better. Very well indeed. Bring him up to where you are, gently!",
+   "terms": [
+    "الآخر",
+    "برفق"
+   ]
   },
   {
-   "start": 1328.95,
-   "end": 1348.95,
+   "start": 1323.95,
+   "end": 1343.95,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And peace be upon you.",
-   "terms": []
+   "text": "Not by issuing a legal opinion (fatwa), not by excommunication (takfir), not by cutting off heads, not by declaring people apostates! Is this the logic of scholarship or the logic of force, the logic of despotism? This is the logic of intellectual terrorism (al-irhab al-fikri),",
+   "terms": [
+    "الفتوى",
+    "التكفير",
+    "الارتداد",
+    "الإرهاب الفكري"
+   ]
+  },
+  {
+   "start": 1343.95,
+   "end": 1361.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which is a million times worse, my dear fellow, than the terrorism of the knife, the sword, and the slaughter of people. And this is what we ourselves live with, whether we like it or not, though each of us experiences it to his own degree.",
+   "terms": [
+    "الإرهاب",
+    "السكين",
+    "القامة",
+    "الذبح"
+   ]
+  },
+  {
+   "start": 1361.95,
+   "end": 1378.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God have mercy on the martyred Sayyid. He says, “As for subjective certainty, it represents the psychological aspect of” what? “Of knowledge.” Whether one likes it or not.",
+   "terms": [
+    "السيد الشهيد",
+    "اليقين الذاتي",
+    "الجانب السيكولوجي",
+    "المعرفة"
+   ]
+  },
+  {
+   "start": 1378.95,
+   "end": 1396.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What else, my dear fellow? Since we have reached this point, very good, let us continue. Sayyid, does induction (istiqra') lead to a conclusion and to certainty, or does it not?",
+   "terms": [
+    "الاستقراء",
+    "النتيجة",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 1396.95,
+   "end": 1415.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The martyred Sayyid (may God Most High have mercy on him) maintains that induction, too, yields what? It yields certainty, contrary to Aristotelian logic (al-mantiq al-Aristi) or some other system of logic. He believes that it yields what? Certainty.",
+   "terms": [
+    "السيد الشهيد",
+    "الاستقراء",
+    "اليقين",
+    "المنطق الأرسطي"
+   ]
+  },
+  {
+   "start": 1415.95,
+   "end": 1434.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this certainty is subjective certainty. And he says that it is this that has probative force. That is why we wrote the book al-Mantiq al-Dhati, my dear fellow. This is what the martyred Sayyid believes.",
+   "terms": [
+    "يقين ذاتي",
+    "الحجة",
+    "المنطق الذاتي",
+    "السيد الشهيد"
+   ]
   },
   {
    "start": 1434.61,
    "end": 1454.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "However, he says, it is not a psychological issue that one can get rid of. A little, keep your minds with me, though today we have a theory of knowledge, but be assured that this is a door that opens up a thousand doors, a million doors.",
+   "text": "But he says that this is not a psychological matter that one can rid oneself of. Stay with me for a moment. Although today's discussion has turned into epistemology (nazariyyat al-ma'rifa), rest assured that this is a door through which a thousand doors open, a million doors, if you can grasp thoroughly what I want to say today.",
    "terms": [
     "نظرية معرفة",
-    "باب"
+    "قضية نفسية"
    ]
   },
   {
    "start": 1454.61,
-   "end": 1471.61,
+   "end": 1472.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Some friends call me and say, By God, I know, Sayyid, the lecture, I listened to it three times, yet I want to listen to it twice. I said, Why? He says, because every time I hear it, I find a point that I did not pay attention to, because you speak quickly, Sayyid, so we cannot take all the ideas in one go.",
+   "text": "Some dear friends call me and say, “God knows, Sayyid, I've listened to the lecture three times, and I still want to listen to it twice more.” I asked, “Why?” He said, “Every time I listen to it, I find a point I hadn't noticed, because you speak quickly, Sayyid, and we can't absorb all the ideas at once.”",
    "terms": []
   },
   {
-   "start": 1471.61,
-   "end": 1490.61,
+   "start": 1472.61,
+   "end": 1497.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Especially the friends whose tongue is not Arabic, some of them, perhaps the idea, and therefore, my advice to the friends is to return once again, because I from my research, my friends, because my time is tight, so I am forced that a set of ideas I present in 50 minutes or in 45 minutes.",
-   "terms": [
-    "اللغة العربية"
-   ]
+   "text": "Especially those dear friends whose language is not Arabic. Some of them may find that the idea... That is why I advise my dear friends to go back over it again. When I discuss these matters, my dear friends, because my time is limited, I have to present a whole collection of ideas in how long? In fifty minutes, or forty-five minutes. Otherwise, what does each idea require? Examples and explanations, so that... Do you follow?",
+   "terms": []
   },
   {
-   "start": 1490.61,
-   "end": 1519.61,
+   "start": 1497.61,
+   "end": 1508.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Otherwise, each idea needs what? Examples and clarifications so that Pay attention! He says, the personal, intellectual, cultural, and environmental dimension, they judaize him, Christianize him, sanctify him, deify him, this personal dimension in two ways.",
+   "text": "He says that the subjective, intellectual, cultural and environmental dimensions...",
    "terms": [
     "البعد الذاتي",
-    "البعد الفكري",
+    "الفكري",
     "الثقافي",
     "البيئي"
    ]
   },
   {
-   "start": 1519.61,
-   "end": 1527.61,
+   "start": 1508.61,
+   "end": 1516.61,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Keep your minds with me, examine carefully in this, I swear to you by God you will not find it in another place.",
-   "terms": []
-  },
-  {
-   "start": 1527.61,
-   "end": 1538.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Pay attention! A section of psychological matters is open to modification and reform.",
+   "kind": "hadith",
+   "text": "“It is his parents who make him a Jew, a Christian or a Magian.”",
    "terms": [
-    "الامور النفسية",
-    "التعديل",
-    "والاصلاح"
+    "يهوّدانه",
+    "ينصّرانه",
+    "يمجّسانه"
    ]
   },
   {
-   "start": 1538.61,
-   "end": 1565.61,
+   "start": 1516.61,
+   "end": 1536.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Meaning, you can through what? Education, teaching, studying, with the professor, with conditioning, modify from the dimension what? Like cutting like obsessive-compulsive disorder. Obsessive-compulsive, if I go to a specialist, he tells him, do this, do that, he can eliminate what? From this disease that he is afflicted with, or reduce from his extremism and fanaticism.",
+   "text": "This subjective dimension is of two kinds. Stay with me. Pay close attention to this, my dear friends. I swear to you by God, you will not find it anywhere else. Pay attention. One category of psychological phenomena is amenable to modification and correction.",
+   "terms": [
+    "البعد الذاتي",
+    "الأمور النفسية",
+    "التعديل والإصلاح"
+   ]
+  },
+  {
+   "start": 1536.61,
+   "end": 1557.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, what can you do? Through upbringing, education, study, a teacher and inculcation, you can modify which dimension? Take obsessive doubt (waswas), for instance. In all honesty, if someone suffering from obsessive doubt goes to a specialist who tells him, “Do such and such, do this and that,”",
    "terms": [
     "التربية",
     "التعليم",
-    "الدراسة",
+    "التلقين",
     "الوسواس"
    ]
   },
   {
-   "start": 1565.61,
-   "end": 1578.61,
+   "start": 1557.61,
+   "end": 1579.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Is it possible or not possible? Just as in moral issues, a person you find between me and God from the psychological aspect, envious, Maulana, from the psychological aspect, quick-tempered. This can be modified or not? Yes, it can.",
+   "text": "the specialist can rid him of what? Of this illness that afflicts him, or at least reduce its excesses and severity. Is that possible or impossible? The same applies to moral matters. You find someone who, in all honesty, is psychologically disposed to envy, my dear fellow, or psychologically disposed to lose his temper quickly. Can this be modified or not? Yes, it can. Is that clear?",
    "terms": [
     "القضايا الأخلاقية",
     "حسود",
@@ -796,157 +1142,138 @@
    ]
   },
   {
-   "start": 1578.61,
-   "end": 1589.61,
+   "start": 1579.61,
+   "end": 1601.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Clear, right? You say, if the empirical inquiry is guarded by my self, not my subject?",
+   "text": "You might say, “Well then, if the certainty yielded by induction (istiqra') is subjective certainty (yaqin dhati), not objective certainty (yaqin mawdu'i), it has no...” He says, “No, no, no. This belongs to the second category of the subjective, namely that which is intrinsic to one's constitution (takwini) and which one cannot rid oneself of.”",
    "terms": [
     "الاستقراء",
-    "ذاتي",
-    "موضوعي"
-   ]
-  },
-  {
-   "start": 1589.61,
-   "end": 1599.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "No, it is not, he says, No, no, no. This is from the second division of the self, which is the formative one, which cannot be gotten rid of.",
-   "terms": [
-    "القسم الثاني",
+    "يقينه ذاتي",
+    "موضوعي",
     "التكويني"
    ]
   },
   {
-   "start": 1599.61,
-   "end": 1617.61,
+   "start": 1601.61,
+   "end": 1619.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Do you remember Kant? What did he say? He says that a man sees things like mirrors, or if through glasses? Glasses, pay attention! He can raise this pair of glasses from his existence, or he cannot?",
+   "text": "Do you remember what Kant used to say? He says that human beings see things as a mirror would, or through a pair of spectacles? Spectacles. Now pay attention. Can a person remove these spectacles from his very being, or can he not? Why? Because this is intrinsic to his constitution.",
    "terms": [
     "كانت",
-    "المرآة",
-    "النظارة"
+    "مرآة",
+    "نظارة",
+    "أمر تكويني"
    ]
   },
   {
-   "start": 1617.61,
+   "start": 1619.61,
    "end": 1637.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Meaning, it is a formative order. The esteemed martyr says, how do you get certainty or reassurance or conviction, while the probability of the opposite, what did you do in the empirical inquiry? The probability of the opposite ends or does not end?",
+   "text": "The martyred Sayyid says, “How do you acquire certainty (yaqin), assurance (itmi'nan) or firm conviction (jazm), given that the contrary possibility...” Whatever you do in induction, does the contrary possibility disappear or does it persist?",
    "terms": [
-    "امر تكويني",
-    "الشهيد",
+    "السيد الشهيد",
     "اليقين",
-    "الاطمئنان"
+    "الاطمئنان",
+    "الجزم"
    ]
   },
   {
    "start": 1637.61,
-   "end": 1665.61,
+   "end": 1657.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It is impossible, he says, from the realistic and psychological-amrid perspective, what? Ends forever, because you say in the first experiment 50-50, in the second experiment 70-30, in the third, fourth, fifth, tenth, hundred, thousand, remains a very small fraction of probability, what? Opposite to this that you ended up with.",
+   "text": "He says that, in terms of objective reality and the actual state of affairs (nafs al-amr), it is impossible for it to do what? To disappear. Never! Because you say that in the first experiment it is fifty-fifty, in the second experiment seventy-thirty, in the third experiment, the fourth, the fifth, the tenth, the hundredth, the thousandth...",
    "terms": [
-    "الناحية الواقعية",
-    "النفس الامرية",
+    "الواقعية",
+    "النفس الأمرية",
     "التجربة الأولى",
     "التجربة الثانية"
    ]
   },
   {
-   "start": 1665.61,
-   "end": 1686.61,
+   "start": 1657.61,
+   "end": 1675.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says God created man in a way that cannot preserve those very small fractions, so the body gets it. Meaning, he can get rid of this formative system, or he cannot? He cannot.",
+   "text": "There remains a tiny fraction, a probability of what? Of the contrary of the conclusion you have reached. He says that God created human beings in such a way that they cannot retain those tiny fractions, and so they acquire firm conviction.",
    "terms": [
-    "خلق الإنسان",
-    "النظام التكويني"
+    "كسر ضئيل",
+    "احتمال",
+    "الكسور الضئيلة",
+    "الجزم"
    ]
   },
   {
-   "start": 1686.61,
+   "start": 1675.61,
    "end": 1693.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This theory, the summary of the core of the depth of the theory of our esteemed martyr in this sentence, let me read to you some of his passages, dear ones.",
+   "text": "In other words, can one rid oneself of this system inherent in one's constitution or not? One cannot. This one sentence encapsulates the essence, the very depths of the theory of our martyred teacher. Let me read you a few passages, my dear friends.",
    "terms": [
-    "خلاصة",
-    "جوهر عمق نظرية",
-    "أستاذنا الشهيد"
+    "النظام التكويني",
+    "نظرية أستاذنا الشهيد"
    ]
   },
   {
    "start": 1693.61,
-   "end": 1709.61,
+   "end": 1711.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says whenever they gather, this is expressed as reconciliation. He says that the empirical inquiry that I say leads to certainty with the existence of God, because he believes that basically proving the existence of God on what basis?",
+   "text": "He says, “Whenever there accumulate...” This is why he calls it a postulate (musadara). He says that the induction he is proposing leads to certainty of God's existence (wujud Allah). For he believes that the proof of God's existence fundamentally rests on what basis? Pay close attention.",
    "terms": [
     "المصادرة",
     "الاستقراء",
     "اليقين",
-    "بوجود الله"
+    "إثبات وجود الله"
    ]
   },
   {
-   "start": 1709.61,
-   "end": 1734.61,
+   "start": 1711.61,
+   "end": 1735.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Pay attention well. Ah. He says the argument, the logical correlation, so-and-so, the methodology that the argument adopts to prove the creator with the manifestations of wisdom, that it relies on the, on the basis of science and experience, because he believes I can prove the existence of God through the empirical methodology.",
+   "text": "He speaks of inference (istidlal), logical connection and so forth. “The methodology followed by the argument that establishes the existence of the Maker (al-Sani') through manifestations of wisdom rests on the basis of science and experiment.” For he believes, “I can establish God's existence through the empirical methodology (al-manhaj al-tajribi).”",
    "terms": [
     "الاستدلال",
     "الارتباط المنطقي",
-    "المنهج",
-    "العلم"
+    "إثبات الصانع",
+    "المنهج التجريبي"
    ]
   },
   {
-   "start": 1734.61,
+   "start": 1735.61,
    "end": 1756.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Look, look at this empirical methodology, you remember how much it affected even the esteemed martyr in this book, but he turned to it in the sixties, that the West turned to what?",
+   "text": "Look at this empirical methodology. Do you remember how great an influence it had? Even the martyred Sayyid, in this book of his, had already realized in the 1960s what direction the West was taking. It was moving toward the view that the empirical methodology would be the methodology that would eliminate all the others.",
    "terms": [
     "المنهج التجريبي",
-    "الشهيد",
-    "كتابه",
-    "الستينيات"
+    "السيد الشهيد",
+    "الغرب",
+    "المناهج"
    ]
   },
   {
    "start": 1756.61,
-   "end": 1769.61,
+   "end": 1772.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "To the fact that the empirical methodology is the methodological, huh? That will eliminate the rest of the methodologies. He said, therefore, we must use this same methodology to prove what? Doctrines.",
+   "text": "He said, “Then we must employ this very methodology to establish what? Our doctrines ('aqa'id).” And that is the inductive methodology (al-manhaj al-istiqra'i). What dimension does the inductive methodology have? What dimension? An empirical dimension. All right? He says, and pay attention,",
    "terms": [
-    "المنهج التجريبي",
+    "عقائدنا",
     "المنهج الاستقرائي",
-    "عقائد"
+    "بعد تجريبي"
    ]
   },
   {
-   "start": 1769.61,
-   "end": 1783.61,
+   "start": 1772.61,
+   "end": 1796.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And it is the empirical methodology. Empirical methodology with what dimension? With what dimension? With an empirical dimension. Right? He says, pay attention.",
-   "terms": [
-    "المنهج الاستقرائي",
-    "ببعد تجريبي"
-   ]
-  },
-  {
-   "start": 1783.61,
-   "end": 1816.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Whenever a large number of probabilistic values gather in one axis to prove the existence of God or unify what? Existence, this axis results from that, the result of probabilistic values and experiences, on a large probabilistic value.",
+   "text": "“Whenever a large number of probability values (al-qiyam al-ihtimaliyya) accumulate around a single proposition,” such as establishing God's existence or the unity of what? Of existence (wujud), “and that proposition consequently acquires,” as a result of the probability values and the experiments, “a high probability value...”",
    "terms": [
     "القيم الاحتمالية",
     "محور واحد",
@@ -955,301 +1282,662 @@
    ]
   },
   {
-   "start": 1816.61,
-   "end": 1834.61,
+   "start": 1796.61,
+   "end": 1817.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Suppose you entered a library with 30 million books, 50 million books, but there is a book in it that is missing in terms of the number of pages. Let your mind be.",
+   "text": "Suppose you have reached the point where the probability of the contrary is one in a hundred thousand. One in what? In a million. One in what? In a billion! But what remains? This fraction. Can it disappear, or does it persist? It persists. It persists.",
+   "terms": [
+    "القيمة المخالفة",
+    "الكسر"
+   ]
+  },
+  {
+   "start": 1817.61,
+   "end": 1836.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you enter a library containing thirty million books, fifty million books, but there is one book in it with pages missing. Keep this in mind. When you put your hand on any book, what probability do you assign to its being the incomplete book?",
    "terms": [
     "مكتبة",
-    "ملايين الكتب",
-    "كتاب ناقص"
+    "الكتاب الناقص"
    ]
   },
   {
-   "start": 1834.61,
-   "end": 1844.61,
+   "start": 1836.61,
+   "end": 1854.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You, when you place your hand on any book, how much do you expect it to be the incomplete book?",
+   "text": "How much? One in fifty million. Is that a strong probability or a weak one? You pay it no attention whatsoever. You immediately say, “I'm certain this isn't the one.” What sort of certainty is this? Is it a hundred percent certainty or less than a hundred percent?",
    "terms": [
-    "كتاب ناقص"
+    "احتمال",
+    "اليقين",
+    "يقين المئة بالمئة"
    ]
   },
   {
-   "start": 1844.61,
-   "end": 1848.61,
+   "start": 1854.61,
+   "end": 1870.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "How much? One out of 50 million.",
-   "terms": []
-  },
-  {
-   "start": 1848.61,
-   "end": 1850.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Probability is strong or weak?",
+   "text": "Because if it were a hundred percent, a contradiction would follow. Put your hand on the second book. What would you say about it? You would say, “This isn't the one.” The third? And so on to the very last. If at some point you said, “No, this is the one,” someone would ask you, “Well, what distinguishes it from the one before it?”",
    "terms": [
-    "احتمال قوي",
-    "ضعيف"
-   ]
-  },
-  {
-   "start": 1850.61,
-   "end": 1865.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Basically, do not care about it. Directly you say, you say I have a certainty, not this. This is what certainty? Certainty of a hundred percent?",
-   "terms": [
-    "يقين",
-    "مائة بالمائة"
-   ]
-  },
-  {
-   "start": 1865.61,
-   "end": 1869.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Or not a hundred percent? Because if it were a hundred percent, it demands contradiction.",
-   "terms": [
-    "مائة بالمائة",
     "تناقض"
    ]
   },
   {
-   "start": 1869.61,
-   "end": 1883.61,
+   "start": 1870.61,
+   "end": 1886.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Because you put your hand on the second book, what do you say about it? You say this is not it. The third. Well, in the end, if you reach a place and say, No, this. He tells you, What is the difference between it and the previous ones?",
+   "text": "But when the probabilities reach one in a million, one in ten million, one in a hundred million, do you still pay attention to them or not? In fact, by God, if you paid attention to them, you would be mad. Ask why. Pay close attention.",
    "terms": [
-    "الكتاب الثاني",
-    "الثالث"
+    "الاحتمالات"
    ]
   },
   {
-   "start": 1883.61,
-   "end": 1910.61,
+   "start": 1886.61,
+   "end": 1904.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "However, you, when the probabilities reach to one out of a million, one out of ten million, one out of a hundred million, do you care about it or not? Actually, if you cared about it, by God, you would be insane. Tell me why, pay attention well.",
-   "terms": [
-    "الاحتمالات",
-    "مليون",
-    "عشرة مليون",
-    "مائة مليون"
-   ]
-  },
-  {
-   "start": 1910.61,
-   "end": 1930.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now the statistics, what do they say, that every 10,000 planes, how many planes fall? Huh? Such a plane falls, huh?",
+   "text": "Now, what do the statistics say? Out of every ten thousand airplanes, how many crash? Hmm? A certain number of airplanes crash, right? If you took that possibility seriously, the moment you boarded an airplane, even if the airplane didn't crash, you would have a heart attack and die on board.",
    "terms": [
     "الإحصائيات",
-    "طائرة",
-    "تسقط"
+    "الاحتمال"
    ]
   },
   {
-   "start": 1930.61,
-   "end": 1945.61,
+   "start": 1904.61,
+   "end": 1923.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So you, if you carry this probability by simply riding the plane, basically, even if the plane does not fall, you will be paralyzed and die on the plane.",
+   "text": "Why? Because every moment you would be saying, “It's going to crash now! It's going to crash now! It's going to crash now!” Until you died right there. How many, my dear fellow? Especially in certain countries like Iran, my dear fellow, where they say, in all honesty, how many people die annually in road traffic accidents?",
    "terms": [
-    "احتمال",
-    "ركوب الطائرة"
+    "إيران",
+    "حوادث السير والمرور"
    ]
   },
   {
-   "start": 1945.61,
-   "end": 1969.61,
+   "start": 1923.61,
+   "end": 1938.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Because on the hour, you say, now it falls, now it falls, now it falls until you die there. How much, especially, for example, in some countries like, like Iran, Maulana, who say that between me and God, annually, Maulana, how many Maulana die in traffic accidents and road accidents?",
-   "terms": [
-    "حوادث السير",
-    "إيران"
-   ]
-  },
-  {
-   "start": 1969.61,
-   "end": 1999.61,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says 17,000, 20,000. But you go to, like Iraq, perhaps I do not know, 100,000, 200,000. Do you ride a car or not? How do you ride a car?",
+   "text": "They say seventeen thousand, twenty thousand. If you go somewhere like Iraq, perhaps, I don't know, a hundred thousand, two hundred thousand. Do you get into a car or not? How can you get into a car? There's a one-in-ten-thousand chance that what? What might happen?",
    "terms": [
     "العراق",
-    "سيارة"
+    "احتمال"
    ]
   },
   {
-   "start": 1999.61,
-   "end": 2022.61,
+   "start": 1938.61,
+   "end": 1940.61,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "We shouldn't do anything at all.",
+   "terms": []
+  },
+  {
+   "start": 1940.61,
+   "end": 1957.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "There is a probability of one in 10,000 that it will happen, what? So it happens. So you say, in all things, in all things, in all things, your son is a mess, how much are the sons of Maulana? The child is crossing the street, and a car does what? Hits him.",
+   "text": "Indeed, I say that you would really be paralyzed. You would sit at home. In everything, you see? In everything. In everything! You send your son out and think, “I'm afraid...” How many children, my dear fellow, are crossing the street when a car does what? Hits them.",
+   "terms": []
+  },
+  {
+   "start": 1957.61,
+   "end": 1970.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So consider it in terms of probability. You say, “There's a one-in-thirty-five-thousand chance that my son today might...” Then, as you sit at home, my dear fellow, what happens? By God, you would go mad. Would you go out? Would you go out?",
    "terms": [
-    "احتمال",
-    "الشارع",
-    "سيارة"
+    "الاحتمال"
    ]
   },
   {
-   "start": 2022.61,
+   "start": 1970.61,
+   "end": 1973.61,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Partly inaudible] We wanted to go to class... the danger...",
+   "terms": []
+  },
+  {
+   "start": 1973.61,
+   "end": 1989.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, there's the possibility of an earthquake right now. Take Tehran in particular, for example. They say that every hundred and eighty to two hundred years there is an earthquake measuring what? Seven on the Richter scale, eight on the Richter scale, nine on the Richter scale. Well then, should you go to Tehran or not?",
+   "terms": [
+    "الزلزلة",
+    "طهران",
+    "ريشتر"
+   ]
+  },
+  {
+   "start": 1989.61,
+   "end": 2004.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Especially since that interval has already elapsed. They say it has now been a hundred and eighty years, and the great earthquake is coming. So they consider it possible. Every now and then rumors circulate in Tehran that what is going to happen? An earthquake, my dear fellow. So do you still go or not? And so on, in everything.",
+   "terms": [
+    "طهران",
+    "الزلزلة الكبيرة",
+    "شائعات"
+   ]
+  },
+  {
+   "start": 2004.61,
+   "end": 2023.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why the martyred Sayyid, look at this law which he says, “I discovered myself.” Pay attention. He says, “This high probability value turns into” what? Into firm conviction. And when firm conviction arises, assurance arises. Psychological tranquility (al-sukun al-nafsi) arises.",
+   "terms": [
+    "السيد الشهيد",
+    "القيمة الاحتمالية الكبيرة",
+    "الجزم",
+    "السكون النفسي"
+   ]
+  },
+  {
+   "start": 2023.61,
    "end": 2044.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So you take it according to probability, you say there is a probability of one in 35,000 that my son today, what? So you when you sit at home, Maulana, what? Wallah, you are afflicted with madness. You stay, you stay.",
+   "text": "Pay attention. Where, then, does that fraction on the other side go? He says, “It is as though human cognition were designed in such a way that it cannot retain very small probability values.”",
    "terms": [
-    "احتمال",
-    "البيت"
+    "الكسر المقابل",
+    "المعرفة البشرية",
+    "القيم الاحتمالية الصغيرة"
    ]
   },
   {
    "start": 2044.61,
-   "end": 2066.61,
+   "end": 2064.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "No, there is now an earthquake, especially, for example, suppose now, suppose Tehran, they say every 180 years to 200 years an earthquake comes seven richters, eight richters, nine richters.",
+   "text": "Human beings were created this way in their very constitution. Or nature, if you don't accept God, then what? Nature. Nature created human beings how? Or God created them in this fashion, namely, that when the probability values increase, does the human mind still retain the small probability?",
    "terms": [
-    "الزلزال",
-    "طهران",
-    "ريختر"
+    "تكويناً",
+    "الطبيعة",
+    "قيم الاحتمالات",
+    "الاحتمال الصغير"
    ]
   },
   {
-   "start": 2066.61,
-   "end": 2089.61,
+   "start": 2064.61,
+   "end": 2080.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Well, this is after, you must go to Tehran or not go to Tehran? Especially that the period has also become now 180 years, meaning the great earthquake that is coming, so we are accepting, and between a period and a period, they become rumors in Tehran that it is going to happen, what?",
+   "text": "I mean, is it capable of retaining it or incapable of doing so? The question isn't whether it retains it or doesn't retain it. It is incapable of retaining it. So immediately, for that person, the high probability value turns into what?",
    "terms": [
-    "طهران",
-    "زلزال"
+    "القيمة الاحتمالية الكبيرة"
    ]
   },
   {
-   "start": 2089.61,
-   "end": 2111.61,
+   "start": 2080.61,
+   "end": 2096.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Earthquake, Maulana. So you go or you don't go? And so on, and in everything, and therefore, the esteemed martyr, see, this is the law that he says I discovered it, I, pay attention.",
+   "text": "And this, most regrettably, is something that many eminent scholars who criticized Sayyid Muhammad Baqir al-Sadr failed to notice. I don't want to name names. They overlooked this postulate. They said, “Ultimately, probabilistic and inductive experiments do not lead to certainty. So how can he claim certainty?”",
    "terms": [
-    "الزلزال",
-    "الشهيد",
-    "القانون"
+    "السيد محمد باقر الصدر",
+    "المصادرة",
+    "التجارب الاحتمالية والاستقرائية",
+    "اليقين"
    ]
   },
   {
-   "start": 2111.61,
-   "end": 2135.61,
+   "start": 2096.61,
+   "end": 2113.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says that these major probabilistic values transform into what? Into certainty, and if certainty happens, certainty happens, reassurance happens.",
+   "text": "My dear fellow, pay attention to the postulate on which he builds his argument, and look within yourselves to see whether the postulate is correct or incorrect. He himself says, “This is a postulate. I do not claim to have a demonstration (burhan) of it.” Because this is not a demonstrated proposition. What is it, then?",
    "terms": [
-    "القيم الاحتمالية",
-    "اليقين",
-    "الاطمئنان"
+    "المصادرة",
+    "برهان",
+    "مبرهنة"
    ]
   },
   {
-   "start": 2135.61,
-   "end": 2152.61,
+   "start": 2113.61,
+   "end": 2134.61,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Reassurance happens. Okay. So this, this counter-fracture, where does it go?",
+   "text": "What is it? It is inductive. It is empirical. That is, look at what? At the propositions you hold to be knowledge in your own field. Look. In your case, a great many propositions, ninety-nine percent of your beliefs...",
    "terms": [
-    "الاطمئنان",
-    "الكسر المعاكس"
+    "استقرائية",
+    "تجريبية",
+    "قضاياك المعرفية",
+    "اعتقاداتك"
    ]
   },
   {
-   "start": 2152.61,
+   "start": 2134.61,
    "end": 2155.62,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says, it seems that human knowledge is designed in a way that does not allow it to hold onto those very small probabilistic fractions, etc.",
+   "text": "What do you mean by your beliefs? He says, “Well, you put forward arguments to establish God's existence. You put forward arguments to establish what? Prophethood (nubuwwa). You put forward arguments to establish the Resurrection (ma'ad). But under the law of probability values, does the possibility of the opposite exist or not? Does it exist or not?”",
    "terms": [
-    "المعرفة البشرية",
-    "القيم الاحتمالية"
+    "إثبات وجود الله",
+    "النبوة",
+    "المعاد",
+    "قانون القيم الاحتمالية"
    ]
   },
   {
    "start": 2155.62,
+   "end": 2161.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does exist. But do you believe in God's existence (wujud) one hundred percent, or do you believe in God's existence ninety-nine percent?",
+   "terms": [
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2161.62,
    "end": 2162.62,
-   "speaker": "al-Haydari",
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "What about those who raise objections regarding the empirical methodology?",
-   "terms": [
-    "المنهج التجريبي"
-   ]
-  },
-  {
-   "start": 2162.62,
-   "end": 2170.62,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Who told you that the empirical methodology is correct?",
-   "terms": [
-    "المنهج التجريبي"
-   ]
-  },
-  {
-   "start": 2170.62,
-   "end": 2178.62,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Do you mean correct in the sense of being what?",
+   "text": "One hundred percent.",
    "terms": []
   },
   {
-   "start": 2178.62,
-   "end": 2187.62,
+   "start": 2162.62,
+   "end": 2176.62,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Isn't one of the problems raised against the empirical methodology what? Look at all the contemporary scholars, all of them—from Sayyid al-Tabataba'i to so-and-so—I don't want to mention their names, you know them.",
+   "text": "Why? Because that small probability value… At the very least, do you not entertain the possibility that you made a mistake in the premises of your deduction (istinbat) and independent juristic reasoning (ijtihad)? Is that a possibility or not? Yet you pay it no heed. What do you thereby attain?",
    "terms": [
-    "الطباطبائي"
+    "القيمة الاحتمالية",
+    "مقدمات الاستنباط",
+    "الاجتهاد"
    ]
   },
   {
-   "start": 2187.62,
+   "start": 2176.62,
+   "end": 2178.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Certainty.",
+   "terms": [
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2178.62,
    "end": 2194.62,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "They say that everything needs the empirical methodology, and the empirical methodology is proven through the empirical methodology?",
+   "text": "I told you, if we are fortunate enough to discuss this theory of knowledge (nazariyyat al-ma'rifa) one day, its very foundations are quite different from the commonly accepted foundations, different from the prevailing foundationalist position, my dear friends. This foundationalism, too, is a lie that people have come to believe.",
    "terms": [
-    "المنهج التجريبي"
+    "نظرية المعرفة",
+    "المباني المتعارفة",
+    "مبنى گروي"
    ]
   },
   {
    "start": 2194.62,
-   "end": 2201.62,
+   "end": 2216.62,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "That is circular reasoning!",
+   "text": "What do you mean, there are self-evident propositions (qadaya badihiyya)? Where are these self-evident truths? Where are these unquestioned assumptions? What are these a collection of? Say it with me. A collection of what? Probability values that grow stronger and stronger and stronger and stronger and stronger and stronger, until through them you attain what? Well? Assent, certainty (yaqin), and firm conviction (jazm).",
+   "terms": [
+    "قضايا بديهية",
+    "مسلمات",
+    "قيم احتمالية",
+    "يقين وجزم"
+   ]
+  },
+  {
+   "start": 2216.62,
+   "end": 2239.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that this value is transformed into certainty and firm conviction. And the disappearance of the small probability value is not the result of the intervention of factors that one could overcome and free oneself from. For what are these factors?",
+   "terms": [
+    "فناء القيمة الاحتمالية الصغيرة",
+    "اليقين",
+    "الجزم"
+   ]
+  },
+  {
+   "start": 2239.62,
+   "end": 2256.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are they? They are inherent in our constitution (takwiniyya), inherent in our constitution! You cannot do otherwise. It is different with moral matters, with matters of conduct, with obsessive doubts (waswas). What can you do with these? You can modify them. In this case, you absolutely cannot.",
+   "terms": [
+    "تكوينية",
+    "القضايا الأخلاقية",
+    "القضايا السلوكية",
+    "الوسواس"
+   ]
+  },
+  {
+   "start": 2256.62,
+   "end": 2277.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might delay it. That is, instead of conducting a thousand experiments and attaining certainty, what might you do? You might say, “No, how many do I need? Five thousand experiments.” That is possible. Someone else says, “No, for me to attain certainty, five thousand experiments are what? Insufficient. How many do I need? Ten thousand.”",
+   "terms": [
+    "تجربة",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2277.62,
+   "end": 2292.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But at a certain point, what does the mind (nafs) do? It says, “Enough.” It is not that you verbally tell your mind, “Enough.” No, the mind itself tells you, “We no longer need any more.”",
+   "terms": [
+    "النفس"
+   ]
+  },
+  {
+   "start": 2292.62,
+   "end": 2293.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "One becomes convinced.",
    "terms": []
   },
   {
-   "start": 2201.62,
-   "end": 2209.62,
+   "start": 2293.62,
+   "end": 2296.62,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So, how can you rely on an empirical methodology when its very validity is established through circular reasoning?",
+   "text": "One becomes convinced. Very good. One becomes firmly convinced. Firm conviction arises within one.",
+   "terms": [
+    "الجزم"
+   ]
+  },
+  {
+   "start": 2296.62,
+   "end": 2298.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It depends on the individual.",
+   "terms": []
+  },
+  {
+   "start": 2298.62,
+   "end": 2314.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find that the attainment of definitive certainty (qat') and firm conviction differs from one person to another. In any case, he says, “Indeed, the postulate (musadara) assumes that the disappearance of the small value and the transformation of the large probability value into certainty…” What does it assume?",
+   "terms": [
+    "القطع",
+    "الجزم",
+    "المصادرة",
+    "القيمة الاحتمالية"
+   ]
+  },
+  {
+   "start": 2314.62,
+   "end": 2334.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…are necessitated by the natural movement of human knowledge.” What sort of movement is it? It is inherent in our constitution. This is how the human being was created. “As a result of the accumulation of probability values along a single axis, such that it is impossible to avoid it or free oneself from it,",
+   "terms": [
+    "التحرك الطبيعي",
+    "المعرفة البشرية",
+    "تكويني",
+    "تراكم القيم الاحتمالية"
+   ]
+  },
+  {
+   "start": 2334.62,
+   "end": 2348.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "just as it is impossible to free oneself from any of the directly given, self-evident degrees of assent (tasdiq), except in cases of intellectual deviation.”",
+   "terms": [
+    "الدرجات البديهية",
+    "التصديق",
+    "الانحراف الفكري"
+   ]
+  },
+  {
+   "start": 2348.62,
+   "end": 2364.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when it comes to two plus two, or the impossibility of the conjunction of contradictories (ijtima' al-naqidayn), the ordinary person accepts it as soon as you state it. Why? Because it is clear to him. He says that the results of the theory of induction (istiqra') in its first stage, when you reach…",
+   "terms": [
+    "اجتماع النقيضين",
+    "نظرية الاستقراء",
+    "المرحلة الأولى"
+   ]
+  },
+  {
+   "start": 2364.62,
+   "end": 2380.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the first stage, that fraction never disappears in any way whatsoever. As for the second stage, which the Sayyid calls subjective generation (al-tawalud al-dhati), he says that this probabilistic knowledge, however great its probability, generates what?",
+   "terms": [
+    "المرحلة الثانية",
+    "التوالد الذاتي",
+    "المعرفة الاحتمالية"
+   ]
+  },
+  {
+   "start": 2380.62,
+   "end": 2382.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Certainty.",
+   "terms": [
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2382.62,
+   "end": 2397.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It generates certainty. And rest assured that, if I do not say one hundred percent of our knowledge, then ninety-nine percent of our knowledge is of what kind? It is of this kind. Is that clear now, my dear friends?",
+   "terms": [
+    "اليقين",
+    "معارفنا"
+   ]
+  },
+  {
+   "start": 2397.62,
+   "end": 2402.62,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, with rustling sounds]",
+   "terms": []
+  },
+  {
+   "start": 2402.62,
+   "end": 2420.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So… To sum up, give me just one minute to finish. Now, those who raise objections to the empirical methodology (al-manhaj al-tajribi) ask, “Who told you that the empirical methodology is valid?” What do you mean by “valid”?",
    "terms": [
     "المنهج التجريبي"
    ]
   },
   {
-   "start": 2209.62,
-   "end": 2218.62,
+   "start": 2420.62,
+   "end": 2434.62,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, my dear brothers, the matter is not as some imagine.",
+   "text": "Is this not one of the objections they raise against the empirical methodology? Look now at the books of contemporary scholars, all of them, from Sayyid al-Tabataba'i to so-and-so and so forth. I do not want to mention names. You know them.",
+   "terms": [
+    "المنهج التجريبي",
+    "العلماء المعاصرين",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 2434.62,
+   "end": 2447.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say, “Everything requires the empirical methodology. But was the empirical methodology itself established by the empirical methodology? Surely that would entail circular reasoning (dawr) or an infinite regress (tasalsul).” The answer is no!",
+   "terms": [
+    "المنهج التجريبي",
+    "الدور",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 2447.62,
+   "end": 2466.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as your self-evident propositions require no proof, since they are their own proof, so the empirical methodology is the proof of what? It is its own proof. On what evidence? It says, “On the evidence that, look, I have provided you with findings, progress, and development that you were unable to provide.”",
+   "terms": [
+    "القضايا البديهية",
+    "الدليل",
+    "المنهج التجريبي"
+   ]
+  },
+  {
+   "start": 2466.62,
+   "end": 2478.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether you remember. What is their objection to the empirical methodology? They say, “What proof is there that the empirical methodology can be relied upon?” What is its proof?",
+   "terms": [
+    "المنهج التجريبي",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2478.62,
+   "end": 2479.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Itself.",
+   "terms": []
+  },
+  {
+   "start": 2479.62,
+   "end": 2497.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is its own proof. In what respect is it its own proof? It says, “Look, when you applied the empirical methodology, I brought you progress, development, and advancement toward perfection in the various dimensions of your being and in your life. I changed things for you that no other methodology was able to…” So it is the proof of what?",
+   "terms": [
+    "المنهج التجريبي",
+    "التقدم",
+    "التطور",
+    "التكامل"
+   ]
+  },
+  {
+   "start": 2497.62,
+   "end": 2498.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Itself.",
+   "terms": []
+  },
+  {
+   "start": 2498.62,
+   "end": 2500.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? What is it you say?",
+   "terms": []
+  },
+  {
+   "start": 2500.62,
+   "end": 2502.62,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“The sun has come…” What comes next?",
+   "terms": [
+    "آفتاب آمد"
+   ]
+  },
+  {
+   "start": 2502.62,
+   "end": 2503.62,
+   "speaker": "Audience",
+   "kind": "poetry",
+   "text": "“As proof of the sun.”",
+   "terms": [
+    "دلیل آفتاب"
+   ]
+  },
+  {
+   "start": 2503.62,
+   "end": 2519.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles the matter. How extraordinary! When you ask him, “What is the proof of the validity of the proposition that the conjunction of contradictories is impossible?” he says, “It is its own proof.” So why, when he comes to the empirical methodology, does your Arabic preposition ba' govern the genitive, while theirs does what? It does not govern the genitive!",
+   "terms": [
+    "اجتماع النقيضين ممتنع",
+    "المنهج التجريبي",
+    "باءك تجر"
+   ]
+  },
+  {
+   "start": 2519.62,
+   "end": 2533.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. If you say, “We concede to you the empirical methodology in material and natural matters. Why did they extend it to other matters?” Subjective inference (al-istintaj al-dhati).",
+   "terms": [
+    "الأمور المادية والطبيعية",
+    "المنهج التجريبي",
+    "الاستنتاج الذاتي"
+   ]
+  },
+  {
+   "start": 2533.62,
+   "end": 2542.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. In your own case, do ninety-nine percent of your ideas fall within objective inference (al-istintaj al-mawdu'i) or within subjective inference?",
+   "terms": [
+    "الاستنتاج الموضوعي",
+    "الاستنتاج الذاتي"
+   ]
+  },
+  {
+   "start": 2542.62,
+   "end": 2543.62,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Subjective.",
+   "terms": [
+    "الذاتي"
+   ]
+  },
+  {
+   "start": 2543.62,
+   "end": 2550.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The empirical methodology has done that as well. God willing, tomorrow I will explain this point to you in greater detail.",
+   "terms": [
+    "المنهج التجريبي"
+   ]
+  },
+  {
+   "start": 2550.62,
+   "end": 2552.62,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise is due to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2552.62,
+   "end": 2560.79,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
    "terms": []
   }
  ]

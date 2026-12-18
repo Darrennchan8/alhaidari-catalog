@@ -1,24 +1,46 @@
 {
  "id": "525dtOC_tfo",
- "model": "gemini-3.5-flash",
- "created_at": "2026-10-06T06:00:07.702845Z",
- "source": "metadata",
- "title_en": "Reflections on Modernity and Postmodernity (11)",
+ "model": "gemini-3.8-flash",
+ "created_at": "2026-12-18T17:57:03.664012Z",
+ "source": "transcript",
+ "title_en": "Reflections on Modernity and Postmodernity - Episode 11",
  "description_en": "",
- "summary": "In this lesson, His Eminence Sayyid Kamal al-Haydari continues his series of reflections on modernity and postmodernity.",
- "key_points": [],
+ "summary": "In this lecture, Sayyid Kamal al-Haydari delves into epistemological distinctions between objective inference (where premises logically entail conclusions) and subjective inference (where conclusions are propelled by psychological, environmental, or cultural predispositions). Drawing heavily on Sayyid Muhammad Baqir al-Sadr's seminal work al-Usus al-Mantiqiyya lil-Istiqra' (The Logical Foundations of Induction), he distinguishes between objective certainty and subjective certainty. He examines how dogmatic and sectarian convictions—such as claims regarding seeing the Hidden Imam, accusations of hypocrisy leveled at the Prophet's Companions, or theological proofs for the Imamate—frequently stem from subjective psychological predispositions rather than strict objective entailment. Al-Haydari explains Sadr's epistemological postulate of subjective generation (al-tawalud al-dhati), whereby accumulated inductive probabilities cause negligible contrary chances to vanish naturally in the human constitution, producing firm certainty. He argues that recognizing the subjective dimension in belief formation fosters epistemological humility, underscoring postmodernity's core imperative to accept the other rather than adopting intellectual terrorism or sectarian bigotry.",
+ "key_points": [
+  "Distinction between objective inference, where premises logically require the conclusion, and subjective inference, which is driven by psychological, cultural, or emotional states.",
+  "Many historical, doctrinal, and sectarian judgments (such as accusations of hypocrisy against Companions or expansive proofs for the Imamate) rely on subjective rather than objective inference.",
+  "Sayyid al-Khu'i's critique noted that disobedience or seeking political authority is a more general concomitant (lazim a'amm) and does not inherently prove religious hypocrisy.",
+  "Following Sayyid Muhammad Baqir al-Sadr, a distinction must be made between the correspondence of a proposition to reality and the legitimate epistemic degree of assent justified by the premises.",
+  "Human beings cannot independently verify direct correspondence with reality itself; accountability before God rests on whether one's conclusions logically follow from one's accessible premises.",
+  "In al-Sadr's inductive theory, accumulated probability values transform into subjective certainty because human cognition constitutionally discards minute contrary probabilities (subjective generation).",
+  "Acknowledging that the majority of human beliefs rely on this innate cognitive apparatus undercuts foundationalist dogmatism and demands mutual tolerance and acceptance of the other."
+ ],
  "topics": [
-  "contemporary thought",
-  "modernity",
-  "philosophy",
-  "postmodernity"
+  "Imamate",
+  "Muhammad Baqir al-Sadr",
+  "epistemology",
+  "logic of induction",
+  "modernity and postmodernity",
+  "religious pluralism",
+  "sectarianism",
+  "subjective and objective certainty"
  ],
  "series_en": "Reflections on Modernity and Postmodernity",
  "episode": 11,
- "format": "lesson",
+ "format": "lecture",
  "references": {
   "quran": [],
-  "people": [],
-  "works": []
+  "people": [
+   "Muhammad Baqir al-Sadr",
+   "Abu al-Qasim al-Khu'i",
+   "al-'Allama al-Hilli",
+   "Immanuel Kant",
+   "Muhammad Husayn Tabataba'i"
+  ],
+  "works": [
+   "al-Usus al-Mantiqiyya lil-Istiqra'",
+   "al-Alfayn",
+   "al-Mantiq al-Dhati"
+  ]
  }
 }
