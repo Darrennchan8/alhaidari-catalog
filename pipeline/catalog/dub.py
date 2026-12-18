@@ -48,7 +48,7 @@ TAIL = 10.0  # seconds to wait for the last translation after the audio ends
 LEVEL_RATE = 100  # envelope samples per second
 SPEECH_LEVEL = 0.006  # mean |amplitude| (full scale 1.0) above which the dub counts as speaking
 HOLD, DUCK, FADE_IN, FADE_OUT = 0.8, 0.12, 0.3, 0.6
-MIN_FREE_GB = float(os.getenv("CATALOG_DUB_MIN_FREE_GB", "1.0"))
+MIN_FREE_GB = float(os.getenv("CATALOG_DUB_MIN_FREE_GB", "2.0"))
 
 
 class DubQuota(RuntimeError):

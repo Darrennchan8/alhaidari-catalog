@@ -170,7 +170,7 @@ timing). Dubs are private: `data/raw` is not committed and the site does not use
 It runs on the same `GEMINI_API_KEY`. On the free tier Live Translate costs nothing and is limited to 20,000
 tokens a minute, about 6 real-time sessions; `--workers` (default 3) sets how many run at once. Videos selected in
 `priorities.yaml` go first. `pipeline/scripts/dub-loop start` keeps it running in the background (`stop`,
-`status`, `log`); it stops when less than `CATALOG_DUB_MIN_FREE_GB` (1 GB) of disk is free.
+`status`, `log`); it stops when less than `CATALOG_DUB_MIN_FREE_GB` (2 GB) of disk is free.
 
 ### Attempt log and review queue
 
