@@ -114,6 +114,21 @@ def test_daily_quota_marks_model_until_midnight_pacific(client) -> None:
         client.gem.generate(["best", "good"], [], Out)
 
 
+def test_out_of_credits_pauses_every_model_without_retrying(client) -> None:
+    msg = "Your prepayment credits are depleted. Please go to AI Studio..."
+    client.script["best"] = [
+        errors.ClientError(
+            402, {"error": {"code": 402, "message": msg, "status": "RESOURCE_EXHAUSTED"}}
+        )
+    ]
+    with pytest.raises(QuotaExhausted):
+        client.gem.generate(["best", "good"], [], Out)
+    assert client.calls == ["best"]  # no retries, and "good" (same project) isn't tried
+    assert client.gem.available(["best", "good"]) == []
+    client.clock.sleep(gemini.BILLING_PAUSE + 1)
+    assert client.gem.available(["best", "good"]) == ["best", "good"]
+
+
 # ---- work queue -------------------------------------------------------------------------
 
 

@@ -271,6 +271,14 @@ class Gemini:
                 if e.code in (400, 403, 404) and "thinking" in str(e).lower():
                     cfg.thinking_config = None  # model doesn't support thinking_level
                     continue
+                if e.code == 402 or "prepayment credits" in str(e).lower():
+                    # The project can't pay: no Gemini model will answer until it is topped
+                    # up. Treat them all as out of quota for an hour instead of retrying.
+                    log.warning("Gemini project out of credits; pausing Gemini models for 1 h")
+                    for m in chain:
+                        if m not in config.CODEX_MODELS:
+                            self._mark_exhausted(m, self._now() + BILLING_PAUSE)
+                    continue
                 if e.code == 404:
                     # Retired/unknown model: skip it for the rest of this process.
                     log.warning("%s unavailable (404)", current)
@@ -346,6 +354,7 @@ class Gemini:
 
 
 CODEX_MAX_ATTEMPTS = 2
+BILLING_PAUSE = 3600.0  # how long to stop calling Gemini after a "credits depleted" (402)
 QUOTA_FILE = config.RAW / "quota.json"
 REQUESTS_FILE = config.RAW / "requests.jsonl"
 QUOTA_TZ = ZoneInfo("America/Los_Angeles")
