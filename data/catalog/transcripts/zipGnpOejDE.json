@@ -1,41 +1,41 @@
 {
  "id": "zipGnpOejDE",
- "model": "gemini-3.5-flash-lite",
- "created_at": "2026-10-06T18:57:58.150660Z",
+ "model": "gpt-6.3-astra, gemini-3.5-flash-lite",
+ "created_at": "2026-12-18T19:16:41.807497Z",
  "duration": 3668.06,
  "chunks": 5,
  "chunk_info": [
   {
    "start": 0.0,
    "end": 718.6790000000001,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:57:58.150660Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:16:41.807497Z",
    "problem": null,
-   "segment_count": 50
+   "segment_count": 47
   },
   {
    "start": 718.6790000000001,
    "end": 1438.96,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:57:58.150660Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:16:41.807497Z",
    "problem": null,
-   "segment_count": 97
+   "segment_count": 55
   },
   {
    "start": 1438.96,
    "end": 2160.795,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:57:58.150660Z",
-   "problem": "covers only 177s of 722s",
-   "segment_count": 10
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:16:41.807497Z",
+   "problem": null,
+   "segment_count": 57
   },
   {
    "start": 2160.795,
    "end": 2880.8500000000004,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:57:58.150660Z",
-   "problem": "covers only 243s of 720s",
-   "segment_count": 9
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:16:41.807497Z",
+   "problem": null,
+   "segment_count": 44
   },
   {
    "start": 2880.8500000000004,
@@ -48,1781 +48,2382 @@
  ],
  "segments": [
   {
-   "start": 15.0,
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
    "end": 26.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I seek refuge in God from the accursed Satan, in the name of God, the Compassionate, the Merciful, and by Him we seek aid. Blessings and peace be upon Muhammad and his pure, immaculate family.",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
    "terms": [
-    "محمد وآله"
+    "محمد",
+    "آله الطيبين الطاهرين"
    ]
   },
   {
    "start": 26.0,
-   "end": 41.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "O God, send blessings upon Muhammad and the family of Muhammad, and hasten their relief. Discourse was centered on the third axis in clarifying this thesis, which is the Mahdist thesis and the theory of the promised savior.",
+   "end": 30.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
    "terms": [
-    "المهدوية"
+    "آل محمد",
+    "فرجهم"
    ]
   },
   {
-   "start": 41.0,
+   "start": 30.0,
    "end": 51.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "We stated that this this axis depends on distinguishing well between the Meccan covenant and the civil covenant.",
+   "text": "We were discussing the third aspect of our exposition of this thesis, namely, the doctrine of the Mahdi (al-mahdawiyya) and the theory of the promised savior (al-munji al-maw'ud). We said that this aspect hinges on drawing a careful distinction between the Meccan period and the Medinan period.",
    "terms": [
+    "المهدوية",
+    "المنجي الموعود",
     "العهد المكي",
     "العهد المدني"
    ]
   },
   {
    "start": 51.0,
-   "end": 65.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And we explained that the Meccan covenant is for the foundation of the religious cognitive system in Islam.",
-   "terms": [
-    "المنظومة المعرفية"
-   ]
-  },
-  {
-   "start": 65.0,
    "end": 78.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And generally this foundation and these theories or these references were generally revelatory.",
+   "text": "We explained that the Meccan period was devoted to laying out the foundations of the system of religious knowledge in Islam. Generally speaking, this laying of foundations, these theories or these teachings, were, by and large, matters of revelation (wahy).",
    "terms": [
     "التأسيس",
-    "وحياني"
+    "المنظومة المعرفية الدينية",
+    "المعارف",
+    "وحيانية"
    ]
   },
   {
    "start": 78.0,
-   "end": 92.0,
+   "end": 99.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Meaning that the Prophet (peace be upon him and his family) in terms of it is elucidating, not founding, legislating, or juristically reasoning.",
+   "text": "That is to say, with respect to these matters, the Prophet (peace be upon him and his family) was an expounder (mubayyin), neither a founder, nor a legislator (musharri'), nor one exercising independent juristic reasoning (mujtahid).",
    "terms": [
-    "النبي",
+    "مبين",
+    "مؤسس",
+    "مشرع",
     "مجتهد"
    ]
   },
   {
    "start": 99.0,
-   "end": 110.0,
+   "end": 118.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And as for the specificity of the civil covenant, it is the specificity of application and practice.",
+   "text": "As for the distinctive feature of the Medinan period, it was application and actual practice. The fundamental question that arises, one that has a considerable bearing on our understanding of the thesis of the Mahdi, is this.",
    "terms": [
     "العهد المدني",
-    "التطبيق والممارسة"
+    "التطبيق",
+    "الممارسة",
+    "أطروحة المهدوية"
    ]
   },
   {
-   "start": 110.0,
-   "end": 137.0,
+   "start": 118.0,
+   "end": 141.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The fundamental question that is posed and has a major influence in understanding the thesis of the Mahdiyya is the question of whether this prophetic application and this prophetic practice in the civil covenant is likewise revelatory, or is it ijtihadic?",
+   "text": "Was this application by the Prophet, this Prophetic practice during the Medinan period, likewise a matter of revelation, or was it a matter of independent juristic reasoning (ijtihad)?",
    "terms": [
-    "المهدوية",
+    "التطبيق النبوي",
+    "الممارسة النبوية",
+    "وحيانية",
     "اجتهادية"
    ]
   },
   {
-   "start": 142.0,
-   "end": 168.0,
+   "start": 141.0,
+   "end": 163.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And this is a fundamental research, why? Because if it is proven that the applied version is an ijtihadic version, then when the Imam appears, or the Mahdi appears, or the Savior appears, also he is what? He exercises ijtihad.",
+   "text": "This is a fundamental inquiry. Why? Because if it is established that the form in which the teachings were put into practice was a product of independent juristic reasoning, then when the Imam appears, or when the Mahdi appears, or when the savior appears, what will he too do? Well?",
    "terms": [
     "النسخة التطبيقية",
-    "نسخة اجتهادية"
+    "اجتهادية",
+    "المهدي",
+    "المنجي"
    ]
   },
   {
-   "start": 168.0,
-   "end": 182.0,
+   "start": 163.0,
+   "end": 164.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Exercise independent juristic reasoning.",
+   "terms": [
+    "يجتهد"
+   ]
+  },
+  {
+   "start": 164.0,
+   "end": 189.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And this is a fundamental issue that we must understand from the Qur'anic texts, from historical evidence, from narrative texts, and others, my dear ones.",
+   "text": "He will exercise independent juristic reasoning. This is a fundamental issue that we must come to understand through the Qur'anic texts, through historical evidence, through the texts of the narrations (riwayat), and through other sources, my dear friends.",
    "terms": [
+    "يجتهد",
     "النصوص القرآنية",
     "الشواهد التاريخية",
-    "النصوص الرواية"
+    "النصوص الروائية"
    ]
   },
   {
    "start": 189.0,
-   "end": 198.0,
+   "end": 212.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In my belief, broadly speaking, dear ones, in the issue of the Prophet's ijtihad, there are two directions.",
+   "text": "In my view, broadly speaking, my dear friends, there are two approaches to the question of the Prophet's exercise of independent juristic reasoning. The first approach, which is the prevalent one among the Imami Shi'a (al-Imamiyya), holds that the Prophet (peace be upon him and his family)...",
    "terms": [
-    "اجتهاد النبي"
+    "اجتهاد النبي",
+    "الإمامية"
    ]
   },
   {
-   "start": 198.0,
+   "start": 212.0,
    "end": 217.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The first direction, which is the direction famous among the Imami school, is that the Prophet (peace be upon him and his family) does not speak out of desire; \"it is naught but a revelation revealed\" [al-Najm 53:3-4].",
+   "kind": "quran",
+   "text": "“Nor does he speak out of his own desire. It is nothing but a revelation revealed.” [al-Najm 53:3–4]",
    "terms": [
-    "الإمامية",
-    "ما ينطق عن الهوى"
+    "الهوى",
+    "وحي يوحى"
    ]
   },
   {
    "start": 217.0,
-   "end": 246.0,
+   "end": 245.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, the Prophet in all his statements, in all his actions, whether they were statements, actions, and general directives related to the Umma, or private directives related to his personal relations, related to his marriage, related to his marriage all of it, from where did it come, dear ones? From the divine revelation, my lord.",
+   "text": "Thus, everything the Prophet said, everything he did, whether these were public statements, acts and tacit approvals (taqrirat) concerning the Muslim community (umma), or private ones concerning his personal relationships, concerning his marriage, concerning his marital relations and so forth, where did all these come from, my dear friends? Well? From revelation, my dear fellow.",
    "terms": [
-    "الأمة",
-    "الوحي"
+    "أقوال",
+    "أفعال",
+    "تقارير",
+    "الأمة"
    ]
   },
   {
-   "start": 246.0,
-   "end": 272.0,
+   "start": 245.0,
+   "end": 262.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Meaning, the Messenger of Allah (peace be upon him and his family) when he wanted to marry, first he must submit a report to whom? To Gabriel, the trustworthy of revelation, saying, \"I want to marry, O my master, so consult God whether I should marry or not marry,\" or without saying it, the trustworthy of revelation comes and brings a book from Allah today, what? Marry so-and-so.",
+   "text": "That would mean that when the Messenger of God (peace be upon him and his family) wanted to marry, he first had to submit a report to whom? To the trustee of revelation, Gabriel, saying to him, “I want to get married, my dear fellow. Consult God as to whether I should marry or not.”",
    "terms": [
     "رسول الله",
-    "جبرائيل",
-    "أمين الوحي"
-   ]
-  },
-  {
-   "start": 272.0,
-   "end": 282.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And today, what? Divorce so-and-so. And today, bring him near. And today, what? Distance him.",
-   "terms": [
-    "طلق فلان",
-    "قربه",
-    "بعده"
-   ]
-  },
-  {
-   "start": 282.0,
-   "end": 305.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Of course, this theory, if you commit to it, you must commit to what? To its requirements. Meaning, if the successors Abu Bakr and Umar approached, what was it? What was it? From Gabriel. Allah said these should be in the inner circle.",
-   "terms": [
-    "الخلفاء",
-    "أبو بكر وعمر",
+    "أمين الوحي",
     "جبرائيل"
    ]
   },
   {
-   "start": 305.0,
-   "end": 314.0,
+   "start": 262.0,
+   "end": 282.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You must commit to this afterwards; you do not say that the place you like, you call it divine revelation, the place here you call it what? Not divine revelation, no, it cannot be.",
+   "text": "Or, without his saying anything, the trustee of revelation would come bearing a written communication from God. Today, what? “Marry such-and-such a woman.” And today, what? “Divorce such-and-such a woman.” And today, “Bring him close to you.” And today, what? “Keep him at a distance.”",
    "terms": [
+    "أمين الوحي",
+    "كتاب من الله"
+   ]
+  },
+  {
+   "start": 282.0,
+   "end": 296.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, if you subscribe to this theory, what else must you subscribe to? Well? Its necessary implications (lawazim). That is, if he brought the caliphs Abu Bakr and Umar close to him, then what was that?",
+   "terms": [
+    "لوازمها",
+    "الخلفاء",
+    "أبو بكر",
+    "عمر"
+   ]
+  },
+  {
+   "start": 296.0,
+   "end": 297.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply]",
+   "terms": []
+  },
+  {
+   "start": 297.0,
+   "end": 298.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was it?",
+   "terms": []
+  },
+  {
+   "start": 298.0,
+   "end": 300.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "From God. From Gabriel.",
+   "terms": [
+    "الله",
+    "جبرائيل"
+   ]
+  },
+  {
+   "start": 300.0,
+   "end": 313.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From Gabriel. God said, “Let these men be among your entourage.” You have to accept that, then. You cannot say that wherever it suits you, it is divine revelation, but here you say, what? “No, it is not divine revelation.” No, that will not do.",
+   "terms": [
+    "جبرائيل",
     "وحي إلهي"
    ]
   },
   {
-   "start": 314.0,
-   "end": 323.0,
+   "start": 313.0,
+   "end": 316.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Nor does he speak out of his own desire.” [al-Najm 53:3]",
+   "terms": [
+    "الهوى"
+   ]
+  },
+  {
+   "start": 316.0,
+   "end": 331.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "\"He does not speak out of [his own] desire\" [al-Najm 53:3], and you say it is spoken truly, as a report, all of it what? Divine revelation.",
+   "text": "And you maintain that his speech, his actions and his tacit approvals are all what? Divine revelation. So when he married the daughter of the first caliph and married the daughter of the second caliph, who commanded him to marry them? Well?",
    "terms": [
-    "ما ينطق عن الهوى",
+    "نطقاً",
+    "فعلاً",
+    "تقريراً",
     "وحي إلهي"
    ]
   },
   {
-   "start": 323.0,
-   "end": 332.0,
-   "speaker": "al-Haydari",
+   "start": 331.0,
+   "end": 333.0,
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "So when he marries the daughter of the first Caliph and marries the daughter of the second Caliph, then who commanded him to marry?",
-   "terms": [
-    "بنت الخليفة الأول",
-    "بنت الخليفة الثاني"
-   ]
-  },
-  {
-   "start": 332.0,
-   "end": 337.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "God. Commit, yes, to the end, commit.",
+   "text": "God Most High.",
    "terms": [
     "الله تعالى"
    ]
   },
   {
-   "start": 337.0,
-   "end": 346.0,
+   "start": 333.0,
+   "end": 356.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And after that, does it remain a specificity that God married Fatimah to Ali, and married Ali to Fatimah, or does no specificity remain, my lord?",
+   "text": "Accept the implications. Yes, follow them through to the very end. In that case, does any special distinction remain in God's having married Fatima to Ali and married Ali to Fatima, or does no special distinction remain, my dear fellow? Yes, indeed, follow it through to the very end. But you really do not know what you are saying.",
    "terms": [
-    "فاطمة من علي",
-    "علي من فاطمة",
+    "فاطمة",
+    "علي",
     "خصوصية"
    ]
   },
   {
-   "start": 346.0,
-   "end": 351.0,
+   "start": 356.0,
+   "end": 376.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Yes, indeed, commit to the end, but you do not know what you are actually saying.",
+   "text": "That is the theory. And this theory, my dear fellow, I reject in its entirety and in every detail. Absolutely. I am not among those who believe that everything the Prophet said, everything he did, everything he approved, whether public or private, was by way of what kind of revelation?",
    "terms": [
-    "التزموا"
-   ]
-  },
-  {
-   "start": 357.0,
-   "end": 385.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is the theory, and this theory, my lord, in its entirety and details, I do not agree with at all. I am not one of those who believe that every prophet, every prophet, whatever he said, whatever he did, whatever he decided generally or specifically, was by what kind of revelation? It was a revelatory, divine command like the Qur'an. No, the matter is not like that. The matter is not like that. This is the first direction.",
-   "terms": [
-    "النظرية",
     "النبي",
-    "وحي إلهي",
-    "القرآن"
+    "وحي",
+    "عاماً",
+    "خاصاً"
    ]
   },
   {
-   "start": 385.0,
-   "end": 404.0,
+   "start": 376.0,
+   "end": 394.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The second direction, my dear ones, is that fundamentally Now someone might say, O Sayyid, why do you not agree? Firstly, it requires it, and secondly, between me and God, is there a role for the Prophet in something, or does he not have a role?",
+   "text": "That it was a matter of divine revelation, just like the Qur'an. No, that is not the case. That is not the case. This is the first approach. The second approach, my dear friends, is that, fundamentally...",
    "terms": [
-    "الاتجاه الثاني",
-    "دور للنبي"
+    "وحيانياً إلهياً",
+    "القرآن",
+    "الاتجاه الأول",
+    "الاتجاه الثاني"
    ]
   },
   {
-   "start": 404.0,
-   "end": 419.0,
+   "start": 394.0,
+   "end": 411.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "No, my dear, every morning the angel of revelation, the trustworthy of revelation, descends and gives him what? A paper saying, today go to such-and-such a place, today eat food, today drink milk, and so on.",
+   "text": "Now someone might say, “Sayyid, why do you disagree?” First, because of its necessary implications. Second, in all honesty before God, would the Prophet then have any role in anything at all, or would he have no role? No, my dear friend. Every morning the angel of revelation, the trustee of revelation, would descend and give him what?",
    "terms": [
-    "الملك الواحي",
-    "أمين الوحي",
-    "ورقة"
+    "لوازمه",
+    "ملك الوحي",
+    "أمين الوحي"
    ]
   },
   {
-   "start": 419.0,
-   "end": 424.0,
+   "start": 411.0,
+   "end": 425.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Because this is an action, what is it? Revelatory.",
+   "text": "A sheet of paper telling him, “Today, go to such-and-such a place. Today, eat rice. Today, drink milk,” and so on. Why? Because this is an act, and what is it? A matter of revelation.",
    "terms": [
     "فعل",
     "وحياني"
    ]
   },
   {
-   "start": 424.0,
-   "end": 435.0,
+   "start": 425.0,
+   "end": 444.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So then after that, is there a personality, or is there no personality for him at all? He only transmits and implements, absolutely no, no role exists for him.",
+   "text": "So would he still have a personality of his own, or would he have no personality? None whatsoever! He would merely transmit and carry out instructions. Well then, he would have absolutely no role. In other words, the Prophet's role would shift from one state to a passive state.",
    "terms": [
     "شخصية",
-    "ينقل وينفذ"
-   ]
-  },
-  {
-   "start": 435.0,
-   "end": 450.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In other words, the role of the Prophet shifts from a positive reality to a negative reality, absolutely, he has a role or has no role? Absolutely, he has no role.",
-   "terms": [
-    "دور النبي",
-    "واقع إيجابي",
+    "ينقل",
+    "ينفذ",
     "واقع سلبي"
    ]
   },
   {
-   "start": 450.0,
-   "end": 465.0,
+   "start": 444.0,
+   "end": 466.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Any position whatsoever, my lord, in revelation and in the mission. As for the second theory, or the second direction, says no.",
+   "text": "None whatsoever! Would he have a role or would he have no role? He would have absolutely no role. He would have no place whatsoever, my dear fellow, in revelation and in the divine message. As for the second theory, or the second approach, it says, “No. There is a sphere within which authority was delegated to him.”",
    "terms": [
-    "النظرية الثانية",
-    "الاتجاه الثاني"
-   ]
-  },
-  {
-   "start": 465.0,
-   "end": 470.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "There is entrustment to him in it.",
-   "terms": [
+    "الوحي",
+    "الرسالة",
+    "الاتجاه الثاني",
     "فوض إليه"
    ]
   },
   {
-   "start": 470.0,
-   "end": 481.0,
+   "start": 466.0,
+   "end": 487.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why do I express \"entrusted\"? Because these narrative texts expressed what? Expressed \"entrusted\".",
-   "terms": [
-    "فوض",
-    "نصوص روائية"
-   ]
-  },
-  {
-   "start": 481.0,
-   "end": 492.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now we do not express it by \"ijtihad\" so that you what? So that you do not have confusion in the mind, meaning ijtihad that hits and misses.",
+   "text": "Why do I use the expression “was delegated”? Because what expression do these narrations use? They use the expression “delegation” (tafwid). For now, we shall avoid the expression “independent juristic reasoning,” lest you become confused and think of the kind of independent juristic reasoning that may be right or wrong. No, no, no. What expression shall we use? Delegation. And these are reliable narrations in our books of hadith, my dear fellow.",
    "terms": [
     "التفويض",
-    "اجتهاد",
-    "يصيب ويخطئ"
+    "الاجتهاد",
+    "نصوص روائية معتبرة",
+    "كتبنا الحديثية"
    ]
   },
   {
-   "start": 492.0,
-   "end": 495.0,
+   "start": 487.0,
+   "end": 494.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "No, no, we express it by what?",
+   "kind": "hadith",
+   "text": "“Authority over the affairs of religion was delegated to him.”",
    "terms": [
-    "نعبر"
+    "فوض إليه أمر الدين"
    ]
   },
   {
-   "start": 495.0,
-   "end": 509.0,
+   "start": 494.0,
+   "end": 510.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Entrustment, and these are narrative texts considered in our modern books: \"Entrusted to him is the matter of religion.\" Listen well.",
-   "terms": [
-    "التفويض",
-    "أمر الدين"
-   ]
-  },
-  {
-   "start": 509.0,
-   "end": 518.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What does \"entrusted to him is the matter of religion\" mean? Meaning not less in the status of applying religion in the lives of people, entrusted to whom?",
+   "text": "Pay close attention. What does “Authority over the affairs of religion was delegated to him” mean? It means that, at the very least, when it came to applying religion in people's lives, to whom was authority delegated? To the Messenger of God (peace be upon him and his family). That means the Medinan period, not the Meccan period.",
    "terms": [
     "أمر الدين",
-    "تطبيق الدين"
-   ]
-  },
-  {
-   "start": 518.0,
-   "end": 525.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "To the Messenger of Allah (peace be upon him and his family). Meaning the civil covenant, not the Meccan covenant.",
-   "terms": [
-    "رسول الله",
+    "تطبيق الدين",
     "العهد المدني",
     "العهد المكي"
    ]
   },
   {
-   "start": 525.0,
-   "end": 533.0,
+   "start": 510.0,
+   "end": 535.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The Meccan covenant was the exposition of religion, exposition of religion, it was revelatory in general.",
+   "text": "The Meccan period was one of expounding religion, expounding religion. This was a matter of revelation, generally speaking, of course. As for the Medinan period, we said yesterday, was the general pattern one of expounding religion or of applying religion? Applying religion. Thus, “Authority was delegated to him in matters of religion” means that authority to apply what was delegated to him? To apply religion.",
    "terms": [
-    "العهد المكي",
     "بيان الدين",
-    "وحياني"
+    "تطبيق الدين",
+    "وحيانياً",
+    "فوض إليه في الدين"
    ]
   },
   {
-   "start": 533.0,
-   "end": 540.0,
+   "start": 535.0,
+   "end": 555.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "As for in the civil covenant, we said just now, the general state is the exposition of religion or the application of religion?",
-   "terms": [
-    "العهد المدني",
-    "تطبيق الدين"
-   ]
-  },
-  {
-   "start": 540.0,
-   "end": 552.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Application of religion. So \"entrusted to him in religion\" means entrusted to him the application of what? Application of religion.",
-   "terms": [
-    "فوض إليه في الدين",
-    "تطبيق الدين"
-   ]
-  },
-  {
-   "start": 552.0,
-   "end": 562.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Here, my dear ones, in the issue of application, theories exist.",
+   "text": "Here, my dear friends, on the question of application, there are two theories. The first theory says that when he applies religion, he may be right, and he may do what? He may be wrong.",
    "terms": [
     "التطبيق",
-    "نظريات"
-   ]
-  },
-  {
-   "start": 562.0,
-   "end": 570.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The first theory says when he applies, he might hit and might what?",
-   "terms": [
     "النظرية الأولى",
-    "يصيب ويخطئ"
-   ]
-  },
-  {
-   "start": 570.0,
-   "end": 580.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And might err.",
-   "terms": [
+    "يصيب",
     "يخطئ"
    ]
   },
   {
-   "start": 580.0,
-   "end": 607.0,
+   "start": 555.0,
+   "end": 571.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And well-known scholars of Ahl al-Sunnah go to this opinion, and Shaykh al-Saduq also goes to this opinion, not least in the issue of prayer. Shaykh al-Saduq what does he say? He errs. Meaning what? This application, this meaning he wanted to pray, Allah commanded him to pray the morning prayer, what? Two units, when he came to pray it two units, he prayed it three.",
+   "text": "The prevailing view among Sunni scholars is this very view. And Shaykh al-Saduq also subscribes to this view, at least on the question of ritual prayer (salat). What does Shaykh al-Saduq say? The Prophet may suffer a lapse of attention. What does that mean?",
    "terms": [
-    "أهل السنة",
+    "علماء أهل السنة",
     "الشيخ الصدوق",
-    "صلاة الصبح"
+    "الصلاة",
+    "يسهو"
    ]
   },
   {
-   "start": 607.0,
-   "end": 620.0,
+   "start": 571.0,
+   "end": 589.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is not in the exposition of religion, rather it is in application. For whatever interest, now whether it was an oversight or whether it was an omission as it is said, no difference in that.",
+   "text": "This is precisely the question of application. That is, he intended to pray. God commanded him to perform the dawn prayer in how many units (rak'at)? Two units. When he came to perform the two units, he performed three. This does not concern the exposition of religion. It concerns its application.",
    "terms": [
+    "صلاة الصبح",
+    "ركعتين",
     "بيان الدين",
-    "التطبيق",
-    "سهو",
-    "إسهام"
+    "التطبيق"
    ]
   },
   {
-   "start": 620.0,
-   "end": 639.0,
+   "start": 589.0,
+   "end": 609.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In the end, Shaykh al-Saduq in a certain circle accepts that when we reach application, the Prophet might err. This is one opinion.",
+   "text": "Whatever purpose it served, whether it was a lapse of attention (sahw) or, as some put it, a divinely induced lapse (isha'), makes no difference in this respect. Ultimately, Shaykh al-Saduq accepts, within a certain sphere, that when we come to application, who may suffer a lapse? The Prophet. That is his position.",
    "terms": [
+    "سهواً",
+    "إسهاءً",
     "الشيخ الصدوق",
-    "التطبيق",
-    "النبي يخطئ"
+    "التطبيق"
    ]
   },
   {
-   "start": 639.0,
-   "end": 651.0,
+   "start": 609.0,
+   "end": 622.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The second theory listen to me well the second theory: ijtihad and entrustment, but it is supported and confirmed by God the Exalted.",
+   "text": "Thus, the first theory says that in the sphere of application, he may be right and he may be wrong.",
    "terms": [
-    "النظرية الثانية",
+    "النظرية الأولى",
+    "مقام التطبيق",
+    "يصيب",
+    "يخطئ"
+   ]
+  },
+  {
+   "start": 622.0,
+   "end": 645.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second theory, and please pay close attention to me, the second theory holds that there is independent juristic reasoning and delegated authority, but that he is guided aright (musaddad) and supported (mu'ayyad) by God Most High.",
+   "terms": [
     "اجتهاد",
     "تفويض",
-    "مسدد ومؤيد"
+    "مسدد",
+    "مؤيد"
    ]
   },
   {
-   "start": 651.0,
-   "end": 661.0,
+   "start": 645.0,
+   "end": 660.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now, do you want to call it supported ijtihad, or do you want to call it entrustment what? Supported and confirmed? The matter is yours.",
+   "text": "Now, whether you wish to call it divinely supported independent juristic reasoning or delegated authority accompanied by divine support and guidance, the choice is yours. As for me, the evidence found in the Noble Qur'an...",
    "terms": [
     "اجتهاد مؤيد",
-    "تفويض مسدد ومؤيد"
+    "تفويض",
+    "مؤيد ومسدد",
+    "القرآن الكريم"
    ]
   },
   {
-   "start": 661.0,
-   "end": 684.0,
+   "start": 660.0,
+   "end": 677.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And I, the evidences present in the Glorious Qur'an, and the evidences present in narrative texts, and the evidences present in historical reality, support this direction or the second theory in the second direction.",
+   "text": "The evidence found in the texts of the narrations, and the evidence found in historical reality, support this approach, or the second theory within the second approach.",
    "terms": [
-    "القرآن الكريم",
     "النصوص الروائية",
-    "الواقع التاريخي"
+    "الواقع التاريخي",
+    "النظرية الثانية",
+    "الاتجاه الثاني"
    ]
   },
   {
-   "start": 684.0,
-   "end": 701.0,
+   "start": 677.0,
+   "end": 692.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Come with me, my dear ones, to the Qur'an. Of course, the evidences for that, my lord, are many. Let us first read the Qur'an, so that no one says, our Sayyid, why are you referring to the narrations?",
+   "text": "Come with me, my dear friends, to al-Kafi. Of course, there is a great deal of evidence for this, my dear fellow. Let us read the Qur'an first, so that people will not say, “Sayyid, why do you turn to the narration?” The first verse, my dear fellow, is in Surat al-Tawba.",
    "terms": [
+    "الكافي",
     "القرآن",
-    "روايات"
+    "الرواية",
+    "سورة التوبة"
    ]
   },
   {
-   "start": 701.0,
+   "start": 692.0,
+   "end": 707.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In Surat al-Tawba, verse 194, my dear fellow. Pardon me, verse 43 of Surat al-Tawba. God Most High says, and pay close attention. Focus your minds carefully on the verse.",
+   "terms": [
+    "سورة التوبة",
+    "الآية ثلاثة وأربعين"
+   ]
+  },
+  {
+   "start": 707.0,
+   "end": 717.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“May God pardon you! Why did you give them permission?” [al-Tawba 9:43]",
+   "terms": [
+    "عفا الله عنك",
+    "لم أذنت لهم"
+   ]
+  },
+  {
+   "start": 717.0,
    "end": 718.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The first verse, my lord, in Surah al-Tawba, in Surah al-Tawba, verse 43, my lord, pardon, verse 43 from Surah al-Tawba.",
-   "terms": [
-    "سورة التوبة",
-    "آية 43"
-   ]
+   "text": "In all honesty before God...",
+   "terms": []
   },
   {
    "start": 718.68,
-   "end": 726.68,
+   "end": 737.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "If every action of the Prophet is divine revelation, then Allah says in the morning, 'Pardon them.'",
+   "text": "If every act of the Prophet is divine revelation (wahy), God tells him in the morning, “Pardon them.” Now, when he pardoned them, was it through his own independent juristic reasoning (ijtihad), or with God's permission and at God's command? Which was it? What does the first theory, the first approach, say?",
    "terms": [
     "النبي",
-    "وحي"
+    "وحي إلهي",
+    "الاجتهاد",
+    "إذن من الله"
    ]
   },
   {
-   "start": 726.68,
-   "end": 733.68,
+   "start": 737.68,
+   "end": 757.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Did He pardon them through his own independent juristic reasoning (ijtihad) or by permission from Allah and by command from Allah? Which of them?",
-   "terms": [
-    "اجتهاد",
-    "بأمر من الله"
-   ]
-  },
-  {
-   "start": 733.68,
-   "end": 738.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What does the first theory and the first direction say?",
-   "terms": [
-    "النظرية الأولى",
-    "الاتجاه الأول"
-   ]
-  },
-  {
-   "start": 738.68,
-   "end": 742.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "With it. Then after a meaning, after an hour, he says to him, 'Why did you make a mistake?'",
-   "terms": []
-  },
-  {
-   "start": 742.68,
-   "end": 750.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "To a meaning? I, in the morning, say to you, 'Between me and Allah, go to so-and-so place.' Then when you return, I say to you, 'Who told you to go?'",
-   "terms": []
-  },
-  {
-   "start": 750.68,
-   "end": 753.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You say, 'You told me to go to so-and-so place.'",
-   "terms": []
-  },
-  {
-   "start": 753.68,
-   "end": 762.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You told me what? 'Pardon them.' Now, now, you pardoned them, you say, 'Why did you pardon them? Why did you permit them?'",
+   "text": "Then does it make any sense for Him to say to him an hour later, “Why did you do that?” Does that make sense? In all honesty, suppose I tell you in the morning, “Go to such-and-such a place.” When you return, I ask you, “Who told you to go?” You would say, “Why, you told me to go to such-and-such a place!” What did You tell me? “Pardon them!”",
    "terms": [
     "اعف عنهم"
    ]
   },
   {
-   "start": 762.68,
-   "end": 765.68,
+   "start": 757.68,
+   "end": 777.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is a contradiction and counter-contradiction.",
+   "text": "Now that I have pardoned them, You ask me, “Why did you pardon them? Why did you give them permission?” Is this a contradiction or isn't it? So this act on his part, namely granting them permission, was it the result of his own independent reasoning or a command from God? Which of the two?",
    "terms": [
-    "تناقض"
-   ]
-  },
-  {
-   "start": 765.68,
-   "end": 776.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So, this that emanated from him, and which is permission for them, was by independent juristic reasoning (ijtihad) from him, or by command from Allah?",
-   "terms": [
+    "التناقض",
+    "الإذن",
     "اجتهاد",
-    "بأمر من الله"
+    "أمر من الله"
    ]
   },
   {
-   "start": 776.68,
-   "end": 787.68,
+   "start": 777.68,
+   "end": 795.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Which of them? It cannot be by command from Allah, otherwise there is no meaning for Him to say, 'Pardon. May God forgive you.'",
+   "text": "It cannot have been at God's command. Otherwise, it would make no sense for Him to say, “May God pardon you.” It is as though he had done something. Was it something he ought to have done or ought not to have done? He ought not to have done it. Otherwise, pardon would be meaningless.",
    "terms": [
-    "عفا الله عنك"
+    "عفا الله عنك",
+    "العفو"
    ]
   },
   {
-   "start": 787.68,
-   "end": 794.68,
+   "start": 795.68,
+   "end": 807.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "It is as if he performed an action that he ought to perform or ought not? He ought not, otherwise there is no meaning for the pardon.",
+   "kind": "quran",
+   "text": "“May God pardon you! Why did you give them permission before it became clear to you who spoke the truth and you came to know the liars?” [al-Tawba 9:43] “They do not ask your permission…” [al-Tawba 9:44]",
    "terms": [
-    "للعفو"
+    "سورة التوبة",
+    "الذين صدقوا",
+    "الكاذبين"
    ]
   },
   {
-   "start": 794.68,
-   "end": 806.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "[\"May Allah pardon you [O Muhammad], why did you permit them [to remain behind] before it had become evident to you who were truthful and [until] you knew the liars?\"] [al-Tawba 9:43].",
-   "terms": [
-    "عفا الله عنك"
-   ]
-  },
-  {
-   "start": 806.68,
-   "end": 808.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He does not ask your permission, etc. This is a source, dear ones.",
-   "terms": [
-    "مورد"
-   ]
-  },
-  {
-   "start": 808.68,
-   "end": 814.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Of course, dozens of sources, but not my research. I do not want to refer to all sources, two or three are enough, Mawlana.",
-   "terms": [
-    "الموارد"
-   ]
-  },
-  {
-   "start": 814.68,
-   "end": 819.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The second source, dear ones, is in the beginning of Surah al-Tahrim.",
-   "terms": [
-    "سورة التحريم"
-   ]
-  },
-  {
-   "start": 819.68,
+   "start": 807.68,
    "end": 823.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In the beginning of Surah al-Tahrim, pay close attention.",
+   "text": "And so on. This is one instance, my dear friends. There are, of course, dozens of instances, but that is not my subject. I do not wish to point out every instance. Two or three will suffice, my dear fellow. The second instance, my dear friends, is at the beginning of Surat al-Tahrim. At the beginning of Surat al-Tahrim. Pay close attention.",
    "terms": [
     "سورة التحريم"
    ]
   },
   {
    "start": 823.68,
-   "end": 832.68,
+   "end": 831.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "[\"O Prophet, why do you prohibit [yourself from] what Allah has made lawful for you?\" [al-Tahrim 66:1].",
+   "kind": "quran",
+   "text": "“O Prophet! Why do you forbid what God has made lawful for you?” [al-Tahrim 66:1]",
    "terms": [
-    "ايها النبي",
-    "تحرم ما احل الله لك"
+    "النبي",
+    "تحرم",
+    "أحل الله"
    ]
   },
   {
-   "start": 832.68,
-   "end": 836.68,
+   "start": 831.68,
+   "end": 845.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Is this prohibition revelation or not revelation?",
+   "text": "Was this prohibition revelation or was it not revelation? What do you say? If it was revelation, why does God reproach him?",
    "terms": [
     "التحريم",
-    "وحي"
+    "وحي",
+    "يعاتبه الله"
    ]
   },
   {
-   "start": 836.68,
-   "end": 844.68,
+   "start": 845.68,
+   "end": 853.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do you say? If it was revelation, then why does Allah rebuke him?",
+   "kind": "quran",
+   "text": "“Why do you forbid what God has made lawful for you, seeking,” through this prohibition, “to please your wives?” [al-Tahrim 66:1]",
    "terms": [
-    "يعاتبه"
+    "التحريم",
+    "مرضات أزواجك"
    ]
   },
   {
-   "start": 844.68,
-   "end": 852.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "\"Why do you prohibit what Allah has made lawful for you, seeking [thereby] the approval of your wives?\" [al-Tahrim 66:1] If it became clear that the Prophet (peace be upon him and his family)",
-   "terms": [
-    "تحرم ما احل الله لك",
-    "ابتغاء مرضاة ازواجك"
-   ]
-  },
-  {
-   "start": 852.68,
-   "end": 860.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Even so that he satisfies his wives and doesn't make problems for them at home, he said after what?",
-   "terms": [
-    "ترضي ازواجك",
-    "مشاكل"
-   ]
-  },
-  {
-   "start": 860.68,
-   "end": 865.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Ha? \"I prohibit upon myself marriage.\" Allah says to him, 'It's not up to you.'",
-   "terms": [
-    "احرم"
-   ]
-  },
-  {
-   "start": 865.68,
+   "start": 853.68,
    "end": 870.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The matter is not in your hand.",
-   "terms": []
+   "text": "So it becomes clear that the Prophet (peace be upon him and his family), in order to please his wives and prevent them from causing him problems at home, said what? “I shall forbid myself to marry.” God tells him, “It is not for you to decide. The matter is not in your hands.”",
+   "terms": [
+    "النبي",
+    "أزواجه",
+    "الزواج"
+   ]
   },
   {
    "start": 870.68,
-   "end": 878.68,
+   "end": 887.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And dozens of Qur'anic verses point to this truth, which is that an action was issued by the Prophet (peace be upon him and his family),",
+   "text": "Dozens of Qur'anic verses point to this fact, namely that the Prophet (peace be upon him and his family) performed an act which, in my view, constitutes what kind of independent reasoning? Prophetic independent reasoning. Or what else? It falls within the sphere of delegated authority (tafwid).",
    "terms": [
-    "الايات القرانيه",
-    "النبي"
+    "الآيات القرآنية",
+    "اجتهاد نبوي",
+    "التفويض"
    ]
   },
   {
-   "start": 878.68,
-   "end": 883.68,
+   "start": 887.68,
+   "end": 908.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "which, according to my belief, is independent juristic reasoning, what? Prophetic independent juristic reasoning.",
+   "text": "To whom was that authority delegated? To the Prophet (peace be upon him and his family). Yet divine oversight remains above him and encompasses him. If God finds that in exercising his independent reasoning he has not been guided aright, what does He do? He guides him aright, supports him and corrects him.",
    "terms": [
-    "اجتهاد",
-    "اجتهاد نبوي"
-   ]
-  },
-  {
-   "start": 883.68,
-   "end": 893.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Or what? It is within the circle of delegation that was delegated to whom? To the Prophet (peace be upon him and his family),",
-   "terms": [
-    "دائرة التفويض",
-    "النبي"
-   ]
-  },
-  {
-   "start": 893.68,
-   "end": 910.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "while the divine oversight from after, from above him and encompassing him, if it found that this independent juristic reasoning of his was not supported, what does it do? It corrects, supports, and amends it.",
-   "terms": [
-    "الرقابة الالهية",
+    "التفويض",
+    "الرقابة الإلهية",
     "اجتهاده",
     "يسدده"
    ]
   },
   {
-   "start": 910.68,
-   "end": 914.68,
+   "start": 908.68,
+   "end": 929.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The meaning is clear, dear ones. Let us come to the narrative texts.",
-   "terms": [
-    "النصوص الروائية"
-   ]
-  },
-  {
-   "start": 914.68,
-   "end": 919.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In the narrative texts, come with us to al-Kafi, dear ones.",
+   "text": "Is the meaning clear, my dear friends? Let us turn to the texts of the narrations. Among the texts of the narrations, turn with me to al-Kafi, my dear friends. In the first volume of al-Kafi there is a chapter, my dear friends, or, to put it another way, it comes under the heading…",
    "terms": [
     "النصوص الروائية",
     "الكافي"
    ]
   },
   {
-   "start": 919.68,
+   "start": 929.68,
    "end": 947.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In al-Kafi, there is a chapter in the first part, dear ones, meaning in other words, under the title, Book of Legal Authority, Bab al-Tafwid ila Rasul Allah [The Chapter of Delegation to the Messenger of Allah] and to the Imams in the matter of, what? Read it, in the matter of religion, in the matter of religion.",
+   "text": "Kitab al-Hujja, “Chapter on the Delegation of Authority to the Messenger of God.” “Chapter on the Delegation of Authority to the Messenger of God and the Imams concerning…” What? Read it. “Concerning the affairs of religion.” The affairs of religion.",
    "terms": [
-    "الكافي",
     "كتاب الحجة",
-    "باب التفويض إلى رسول الله",
-    "في أمر الدين"
+    "باب التفويض",
+    "رسول الله",
+    "الأئمة"
    ]
   },
   {
    "start": 947.68,
-   "end": 951.68,
+   "end": 963.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And there are several narrations, what are they? Considered as to chain of transmission (sanad).",
+   "text": "There are several narrations (riwayat) here. What is their status? Their chains of transmission (sanad) are reliable. In other words, even for those concerned with examining chains of transmission, what is the status of these narrations? Their chains are reliable. Among the most important is this narration, my dear friends. This is one of the most important.",
    "terms": [
     "روايات",
-    "معتبرة سنداً"
+    "معتبرة سنداً",
+    "البحث السندي"
    ]
   },
   {
-   "start": 951.68,
-   "end": 957.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning even those who search for the research of chain of transmission (sanad), the narrations, what are they? Considered as to chain of transmission (sanad).",
-   "terms": [
-    "السندي",
-    "روايات",
-    "معتبرة سنداً"
-   ]
-  },
-  {
-   "start": 957.68,
-   "end": 962.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Among the most important of these narrations, dear ones, among the most important of these narrations.",
-   "terms": [
-    "رواية"
-   ]
-  },
-  {
-   "start": 962.68,
-   "end": 970.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I heard Abu Abdillah [saying it], and it is narration 697, and it is considered as it came in Mir'at al-'Uqul, volume 3, page 150.",
-   "terms": [
-    "ابو عبد الله",
-    "الرواية",
-    "مرآة العقول"
-   ]
-  },
-  {
-   "start": 970.68,
+   "start": 963.68,
    "end": 983.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And similarly, Asif Mohseni, Mawlana, corrected it in Mashra'at al-Bihar, part, page 311, Mawlana, and it is mentioned in al-Bihar, part 17, page 3, Mawlana.",
+   "text": "“I heard Abu…” This is narration number 697. It is reliable, as stated in Mir'at al-'Uqul, volume three, page 150. Asif Muhsini likewise authenticated it, my dear fellow, in Mashra'at al-Bihar, page 311. It is also found in al-Bihar, volume seventeen, page three, my dear fellow.",
    "terms": [
+    "مرآة العقول",
     "آصف محسني",
-    "مشعة البحار",
-    "بحار الأنوار"
+    "مشرعة البحار",
+    "البحار"
    ]
   },
   {
    "start": 983.68,
    "end": 997.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The narration, I heard Abu Abdallah al-Sadiq saying to some of the companions of Qays al-Masir, \"Verily, Allah has disciplined His Prophet.\"",
+   "kind": "hadith",
+   "text": "The narration reads, “I heard Abu 'Abd Allah al-Sadiq say to one of the companions of Qays al-Masir, ‘God, Mighty and Majestic, educated His Prophet.’”",
    "terms": [
     "أبو عبد الله الصادق",
     "قيس الماصر",
-    "ادب نبيه"
+    "أدب نبيه"
    ]
   },
   {
    "start": 997.68,
-   "end": 1005.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This adab is not just the ethical dimension; the adab in what preceded includes what? General teaching.",
-   "terms": [
-    "البعد الأخلاقي",
-    "الأدب",
-    "التعليم"
-   ]
-  },
-  {
-   "start": 1005.68,
-   "end": 1010.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "His educator, meaning what? His teacher.",
-   "terms": [
-    "مؤدبه",
-    "معلمه"
-   ]
-  },
-  {
-   "start": 1010.68,
    "end": 1015.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The Qur'an is the adab of Allah. What does that mean, Mawlana?",
+   "text": "Here, “educated him” (addabahu) does not refer solely to the moral dimension. In earlier usage, what did education (adab) encompass? Instruction in general. What does his educator (mu'addib) mean? His teacher. “The Qur'an is God's banquet (ma'dubat Allah).” What does that mean, my dear fellow?",
    "terms": [
-    "القرآن",
+    "أدب",
+    "الأدب",
+    "مؤدبه",
     "مأدبة الله"
    ]
   },
   {
    "start": 1015.68,
-   "end": 1023.68,
+   "end": 1020.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Ha? Meaning basically every thing you learn from the Qur'an. And therefore the Qur'an said, \"And He taught you that which you knew not.\" [al-Baqara 2:151].",
+   "text": "It means, essentially, that you learn everything from the Qur'an. That is why the Qur'an says,",
    "terms": [
-    "القرآن",
-    "علمك ما لم تكن تعلم"
+    "القرآن"
    ]
   },
   {
-   "start": 1023.68,
-   "end": 1032.68,
+   "start": 1020.68,
+   "end": 1024.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now, now, \"And when he perfected for him the adab, he said, 'Indeed, you are of a great moral character.'",
+   "kind": "quran",
+   "text": "“And He taught you what you did not know.” [al-Nisa' 4:113]",
    "terms": [
-    "أكمل له الأدب",
-    "إنك لعلى خلق عظيم"
+    "وعلمك ما لم تكن تعلم"
    ]
   },
   {
-   "start": 1032.68,
+   "start": 1024.68,
+   "end": 1028.68,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Now, “When He had perfected his education, He said,”",
+   "terms": [
+    "أكمل له الأدب"
+   ]
+  },
+  {
+   "start": 1028.68,
+   "end": 1033.68,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, you are of sublime character.” [al-Qalam 68:4]",
+   "terms": [
+    "خلق عظيم"
+   ]
+  },
+  {
+   "start": 1033.68,
    "end": 1039.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Then He delegated to him the matter of religion.",
+   "kind": "hadith",
+   "text": "“Then He delegated to him authority over the affairs of religion.”",
    "terms": [
-    "فوض اليه امر الدين"
+    "فوض إليه",
+    "أمر الدين"
    ]
   },
   {
    "start": 1039.68,
-   "end": 1050.68,
+   "end": 1044.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In what dimension did He delegate to him the matter of religion? Pay close attention: to the matter of religion and the community, to execute His servants.",
+   "text": "In what respect did He delegate to him authority over the affairs of religion? Pay close attention.",
    "terms": [
-    "أمر الدين والامة",
+    "أمر الدين",
+    "فوض إليه"
+   ]
+  },
+  {
+   "start": 1044.68,
+   "end": 1050.68,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The affairs of religion and of the Muslim community (umma), so that he might govern His servants.”",
+   "terms": [
+    "أمر الدين",
+    "الأمة",
     "ليسوس عباده"
    ]
   },
   {
    "start": 1050.68,
-   "end": 1057.68,
+   "end": 1069.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In the city, was it to execute His servants, or to legislate?",
+   "text": "In Medina, was his task to govern His servants or to legislate? Which of the two? In Medina, during the Medinan period, it was to govern His servants. So within what sphere does this fall? Divine delegation of authority. That is, within the sphere of independent reasoning. Thus He, Mighty and Majestic, said,",
    "terms": [
     "المدينة",
-    "ليشرح"
+    "العهد المدني",
+    "التفويض الإلهي",
+    "الاجتهاد"
    ]
   },
   {
-   "start": 1057.68,
-   "end": 1061.68,
+   "start": 1069.68,
+   "end": 1078.68,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Whatever the Messenger gives you, take it, and whatever he forbids you, refrain from it.” [al-Hashr 59:7]",
+   "terms": [
+    "الرسول",
+    "ما آتاكم الرسول",
+    "فانتهوا"
+   ]
+  },
+  {
+   "start": 1078.68,
+   "end": 1092.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Which of them? In the city, the civil covenant, to execute the servants.",
+   "text": "In what capacity? In the capacity of conveying divine revelation, or in his capacity as the one vested with authority (wali al-amr) and the leader among you? Which of the two? Is that clear or not, my dear friends?",
    "terms": [
-    "المدينة العهد المدني",
-    "ليسوس العباد"
+    "الوحي الإلهي",
+    "ولي الأمر",
+    "القائد"
    ]
   },
   {
-   "start": 1061.68,
-   "end": 1067.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So he is from the circle of where? Divine delegation.",
-   "terms": [
-    "دائرة التفويض الالهي"
-   ]
-  },
-  {
-   "start": 1067.68,
-   "end": 1077.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning from the circle of independent juristic reasoning (ijtihad). So Azza wa Jall said, \"And whatever the Messenger has given you, take it; and what he has forbidden you, refrain from it.\" [al-Hashr 59:7].",
-   "terms": [
-    "اجتهاد",
-    "عز وجل",
-    "ما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا"
-   ]
-  },
-  {
-   "start": 1077.68,
-   "end": 1089.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "By what title? By the title of divine revelation, or by the title of the guardian of the command and the leader among you? Which of them?",
-   "terms": [
-    "بالوحي الالهي",
-    "ولي الأمر والقائد فيكم"
-   ]
-  },
-  {
-   "start": 1089.68,
-   "end": 1100.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Clear, is it not, dear ones? And that the Messenger of Allah was supported, successfully guided, supported by the Holy Spirit.",
-   "terms": [
-    "رسول الله",
-    "مسدداً موفقاً",
-    "بروح القدس"
-   ]
-  },
-  {
-   "start": 1100.68,
+   "start": 1092.68,
    "end": 1114.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He does not slip or err in anything with which he treats the creation, so he is disciplined with the adab of Allah.",
+   "kind": "hadith",
+   "text": "“And the Messenger of God was guided aright, granted success and supported by the Holy Spirit (Ruh al-Qudus). He neither slipped nor erred in anything by which he governed creation. Thus he was schooled in the ways God taught him.”",
    "terms": [
-    "ايزل",
-    "يخطئ",
-    "تأدب باداب الله"
+    "رسول الله",
+    "روح القدس",
+    "يسوس الخلق",
+    "آداب الله"
    ]
   },
   {
    "start": 1114.68,
-   "end": 1115.68,
+   "end": 1128.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Clear, dear ones? After that, the narration.",
+   "text": "Is that clear, my dear friends? What else? The narration… And there are a number of other narrations. Let us refrain from reading them, as our time, my dear fellow, is running out quickly. That is the first narration.",
    "terms": [
-    "الرواية"
-   ]
-  },
-  {
-   "start": 1120.68,
-   "end": 1125.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And a sentence from the narrations, so that we do not read it while our time, Mawlana, ends quickly.",
-   "terms": [
+    "الرواية",
     "الروايات"
    ]
   },
   {
-   "start": 1125.68,
-   "end": 1128.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is the first narration.",
-   "terms": [
-    "الرواية الأولى"
-   ]
-  },
-  {
    "start": 1128.68,
-   "end": 1138.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Of course, among those who stopped at this issue, dear ones, the verifying researcher in Ma'arij al-Usul.",
-   "terms": [
-    "المحقق الحلي",
-    "معارج الأصول"
-   ]
-  },
-  {
-   "start": 1138.68,
    "end": 1143.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Usually our scholars, scholars of usul, do not stop at this issue.",
+   "text": "Of course, among those who examined this question, my dear friends, was al-Muhaqqiq al-Hilli in Ma'arij al-Usul. Ordinarily, our scholars, the scholars of the principles of jurisprudence (usul al-fiqh), do not dwell on this question.",
    "terms": [
-    "علمائنا",
-    "علما الأصول"
+    "المحقق الحلي",
+    "معارج الأصول",
+    "علماء الأصول"
    ]
   },
   {
    "start": 1143.68,
-   "end": 1151.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "However, considering that the scholars of usul previously used to present the issues that are with Ahl al-Sunna also.",
-   "terms": [
-    "أهل السنة"
-   ]
-  },
-  {
-   "start": 1151.68,
    "end": 1161.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now only they raise only the issues related to the Shi'a, nor nor are there issues of comparison in in the past, the matter is not so.",
+   "text": "But in earlier times, scholars of the principles of jurisprudence would also present the questions discussed by the Sunnis. Nowadays, they raise only questions pertaining to the Shi'a, and there are no comparative discussions. In the past, things were different.",
    "terms": [
-    "الشيعة"
+    "علماء الأصول",
+    "أهل السنة",
+    "الشيعة",
+    "مسائل مقارنة"
    ]
   },
   {
    "start": 1161.68,
-   "end": 1168.68,
+   "end": 1177.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Come with us to the verifying researcher, Hilli, dear ones, in this issue, and it is an important issue, dear ones.",
+   "text": "Turn with me, my dear friends, to al-Muhaqqiq al-Hilli on this question. It is an important question, my dear friends. He says, “The second question,” in the discussion of the nature of independent reasoning. The second question, on page 253 of al-Ma'arij, my dear friends.",
    "terms": [
-    "المحقق الحلي"
+    "المحقق الحلي",
+    "حقيقة الاجتهاد",
+    "المعارج"
    ]
   },
   {
-   "start": 1168.68,
-   "end": 1173.68,
+   "start": 1177.68,
+   "end": 1198.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says the second issue in the truth of ijtihad.",
+   "text": "“It is inadmissible that the Prophet should have been religiously obliged to employ analogical reasoning (qiyas).” Fine, no problem. “But is it admissible that he should have been religiously obliged to derive the rulings of the Sacred Law (Shari'a) through the methods of reasoning sanctioned by the Sacred Law,” meaning through independent reasoning, “or is it inadmissible? We do not rule out its admissibility.”",
    "terms": [
-    "المسألة الثانية",
-    "حقيقة الاجتهاد"
+    "القياس",
+    "الأحكام الشرعية",
+    "الطرق النظرية الشرعية",
+    "الاجتهاد"
    ]
   },
   {
-   "start": 1173.68,
-   "end": 1181.68,
+   "start": 1198.68,
+   "end": 1202.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The second issue in page 253, dear ones, of al-Ma'arij, \"It is not permissible for the Prophet to be devoted by analogy.\"",
-   "terms": [
-    "المسألة الثانية",
-    "المعارج",
-    "النبي متعبداً بالقياس"
-   ]
-  },
-  {
-   "start": 1181.68,
-   "end": 1183.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Good, no problem.",
+   "kind": "other",
+   "text": "[Brief pause]",
    "terms": []
   },
   {
-   "start": 1183.68,
-   "end": 1195.68,
+   "start": 1202.68,
+   "end": 1217.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "\"And is it permissible for him to be devoted by extracting the legal rulings through theoretical legal methods, meaning by ijtihad, or is it not permissible?\"",
+   "text": "Praise be to God, Lord of the worlds! Lest they say that the Sayyid is introducing an illegitimate innovation (bid'a) into theology (kalam), my dear fellow. Here is al-Muhaqqiq al-Hilli himself, my dear fellow. “We do not rule it out.” That means what about its possibility? It is established.",
    "terms": [
-    "الاحكام الشرعية",
-    "بالطرق النظرية الشرعية",
-    "بالاجتهاد"
+    "بدعة",
+    "علم الكلام",
+    "المحقق الحلي",
+    "الإمكان"
    ]
   },
   {
-   "start": 1195.68,
-   "end": 1201.68,
+   "start": 1217.68,
+   "end": 1235.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "We do not prevent its permissibility.",
-   "terms": []
-  },
-  {
-   "start": 1201.68,
-   "end": 1206.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Praise be to Allah, Lord of the Worlds, so that they say the Sayyid is not an innovator in Usul, in Kalam.",
+   "text": "But as for its actual occurrence, he says, “Although we do not know that it actually occurred.” My answer is that we can add another line to your verse, my dear fellow. No, there is abundant evidence that what happened? That he did exercise independent reasoning.",
    "terms": [
-    "رب العالمين",
-    "علم الكلام"
+    "الوقوع",
+    "الاجتهاد"
    ]
   },
   {
-   "start": 1206.68,
-   "end": 1209.68,
+   "start": 1235.68,
+   "end": 1240.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Ah, this is the verifying researcher Hilli, Mawlana.",
-   "terms": [
-    "المحقق الحلي"
-   ]
-  },
-  {
-   "start": 1209.68,
-   "end": 1223.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We do not prevent the possibility, what? Realized. And it does not negate the occurrence. He says, \"And even if we do not know its occurrence.\"",
-   "terms": [
-    "الإمكان",
-    "متحقق",
-    "الوقوع"
-   ]
-  },
-  {
-   "start": 1223.68,
-   "end": 1236.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The answer, we add you, Mawlana, from the House as a poetry, Mawlana? No, there are many proofs that it, what? Occurred from him ijtihad.",
-   "terms": [
-    "البيت",
-    "وقع منه الاجتهاد"
-   ]
-  },
-  {
-   "start": 1236.68,
-   "end": 1244.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And the proof of what I say, this is the Holy Qur'an, Mawlana, before the narration, this is the Holy Qur'an, \"Why do you prohibit what Allah has made lawful for you?\"",
+   "text": "And the evidence for what I am saying? Here is the Noble Qur'an, my dear fellow, even before we turn to the narration. Here is the Noble Qur'an.",
    "terms": [
     "القرآن الكريم",
-    "الرواية",
-    "لم تحرم ما أحل الله لك"
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1240.68,
+   "end": 1244.68,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Why do you forbid what God has made lawful for you?” [al-Tahrim 66:1]",
+   "terms": [
+    "لم تحرم",
+    "أحل الله"
    ]
   },
   {
    "start": 1244.68,
-   "end": 1252.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He was imagining for the stability of his marital life, the first thing he does?",
-   "terms": [
-    "لاستقرار حياته الزوجية"
-   ]
-  },
-  {
-   "start": 1252.68,
-   "end": 1255.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Let it be marriage, I prohibit upon myself marriage.",
-   "terms": [
-    "الزواج",
-    "احرم على نفسي"
-   ]
-  },
-  {
-   "start": 1255.68,
    "end": 1261.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Allah says to him, 'No, this action should not be done.'",
-   "terms": []
+   "text": "He thought that, for the sake of stability in his married life, what would be the best thing for him to do? To refrain from marrying again, to forbid it to himself, and so forth. God tells him, “No, you ought not to do this.”",
+   "terms": [
+    "حياته الزوجية",
+    "يحرم على نفسه"
+   ]
   },
   {
    "start": 1261.68,
-   "end": 1265.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He sees that for his companions he should do such.",
-   "terms": []
-  },
-  {
-   "start": 1265.68,
    "end": 1275.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "How many times, let him search in narrations, many, not a few, not a few narrations, that he when he said, was saying a command or prohibition, they say, 'This is from you or from Allah?'",
+   "text": "He considers that his Companions (sahaba) should do such-and-such. Look through the narrations today. There are many such narrations, by no means a few, which relate that whenever he issued a command or a prohibition, they would ask, “Is this from you or from God?”",
    "terms": [
-    "روايات"
+    "أصحابه",
+    "الروايات",
+    "أمراً",
+    "نهياً"
    ]
   },
   {
    "start": 1275.68,
-   "end": 1288.68,
+   "end": 1292.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This means that the culture of his companions used to distinguish between what is from Allah and what is from whom? Ha? What is delegated to him.",
+   "text": "This means that it was part of the outlook of his Companions to distinguish between what came from God and what came from whom? What fell within the authority delegated to him. On this understanding, pay close attention,",
    "terms": [
-    "ثقافة",
-    "اصحابه",
-    "من الله",
-    "فوض اليه"
+    "أصحابه",
+    "فوض إليه"
    ]
   },
   {
-   "start": 1288.68,
-   "end": 1302.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And on this estimation, pay close attention, then the verifying researcher Hilli sees that he is delegated to him the matter of ijtihad and he strives.",
-   "terms": [
-    "المحقق الحلي",
-    "مفوض اليه امر الاجتهاد",
-    "يجتهد"
-   ]
-  },
-  {
-   "start": 1302.68,
-   "end": 1308.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The answer, question, does he err in his ijtihad or not err?",
-   "terms": [
-    "اجتهاده",
-    "يخطئ"
-   ]
-  },
-  {
-   "start": 1308.68,
+   "start": 1292.68,
    "end": 1311.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I do not know, is it clear or not?",
-   "terms": []
-  },
-  {
-   "start": 1311.68,
-   "end": 1314.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The truth is that it is not permissible.",
-   "terms": []
-  },
-  {
-   "start": 1314.68,
-   "end": 1316.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning, does he err? What?",
+   "text": "al-Muhaqqiq al-Hilli, then, holds that the exercise of independent reasoning was delegated to him and that he exercises such reasoning. The question is, does he err in his independent reasoning or does he not? I do not know whether that is clear or not.",
    "terms": [
+    "المحقق الحلي",
+    "الاجتهاد",
     "يخطئ"
    ]
   },
   {
-   "start": 1316.68,
-   "end": 1322.68,
+   "start": 1311.68,
+   "end": 1327.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Keep your minds with me, so that we go to the other and see whether he errs or does not err.",
-   "terms": []
-  },
-  {
-   "start": 1322.68,
-   "end": 1326.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Based on what the verifying researcher Hilli says, I am not based on what I say.",
+   "text": "“The correct position is that this is inadmissible.” Meaning that he does not err in what? Stay with me. Let us follow the argument through to the end and see whether he errs or not, my dear fellow, on the basis of what al-Muhaqqiq al-Hilli says. I am not speaking on the basis of my own position.",
    "terms": [
-    "المحقق الحلي"
+    "المحقق الحلي",
+    "الخطأ"
    ]
   },
   {
-   "start": 1326.68,
-   "end": 1330.68,
+   "start": 1327.68,
+   "end": 1343.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The first order is that he is infallible from error.",
+   "text": "The first point is that “he is protected from error,” that is, he possesses infallibility ('isma). “Second, we are commanded to follow him. If he were to err in his rulings, it would necessarily follow that we were commanded to act upon” what? “Upon error,” because he is a model and an exemplar.",
    "terms": [
-    "معصوم من الخطأ"
+    "معصوم من الخطأ",
+    "اتباعه",
+    "الأحكام",
+    "قدوة وأسوة"
    ]
   },
   {
-   "start": 1330.68,
-   "end": 1341.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The second is that we are commanded to follow him, so if error occurred from him in the rulings, the command to act by what? By error becomes necessary.",
-   "terms": [
-    "بالخطأ"
-   ]
-  },
-  {
-   "start": 1341.68,
-   "end": 1342.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because he is a role model and example.",
-   "terms": [
-    "قدوة واسوة"
-   ]
-  },
-  {
-   "start": 1342.68,
-   "end": 1353.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Third, if that were permissible, there would remain no trust in his commands and prohibitions, so that leads to the denunciation of accepting his saying.",
-   "terms": [
-    "التنفير عن قبول قوله"
-   ]
-  },
-  {
-   "start": 1353.68,
+   "start": 1343.68,
    "end": 1360.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "These are his evidences to clarify that his ijtihad does not err, what?",
+   "text": "“Third, if that were possible, there would no longer be any confidence in his commands and prohibitions, and that would deter people from accepting his word.” These are his arguments to demonstrate that the Prophet's independent reasoning never misses what? The actual state of affairs (al-waqi').",
    "terms": [
-    "أدلته",
-    "اجتهاده لا يخطئ"
-   ]
-  },
-  {
-   "start": 1360.68,
-   "end": 1364.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The reality, what? What?",
-   "terms": [
+    "أوامره ونواهيه",
+    "الاجتهاد",
     "الواقع"
    ]
   },
   {
-   "start": 1364.68,
-   "end": 1369.68,
+   "start": 1360.68,
+   "end": 1373.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Not that it does not err, does not err the reality, so whatever he says is correct, what?",
+   "text": "What? What? It is not simply that he does not err. He does not miss the actual state of affairs. So everything he says correctly accords with what? That is what he is saying, isn't it? Is that correct or incorrect?",
    "terms": [
-    "لا يخطئ الواقع"
+    "الواقع",
+    "مصيب"
    ]
   },
   {
-   "start": 1369.68,
-   "end": 1371.68,
+   "start": 1373.68,
+   "end": 1382.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is after his speech, is it not so?",
-   "terms": []
-  },
-  {
-   "start": 1371.68,
-   "end": 1372.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Correct or not correct?",
+   "kind": "other",
+   "text": "[Pause, faint rustling sounds]",
    "terms": []
   },
   {
    "start": 1382.68,
+   "end": 1386.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narrations in the chapter on adjudication (qada'), if you recall,",
+   "terms": [
+    "روايات",
+    "باب القضاء"
+   ]
+  },
+  {
+   "start": 1386.68,
+   "end": 1393.68,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I adjudicate between you solely on the basis of evidence (bayyinat) and oaths (ayman).”",
+   "terms": [
+    "البينات",
+    "الأيمان"
+   ]
+  },
+  {
+   "start": 1393.68,
    "end": 1394.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Narrations of Bab al-Qada, if you remember, \"Verily, I judge between you by the clear proofs and the oaths,\" plural of right.",
+   "text": "Ayman is the plural of yamin.",
    "terms": [
-    "روايات باب القضاء",
-    "إنما أقضي بينكم بالبينات والأيمان"
+    "الأيمان",
+    "اليمين"
    ]
   },
   {
    "start": 1394.68,
-   "end": 1400.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "\"So to whomever I judged for him,\" what?",
-   "terms": [
-    "فمن قضيته له"
-   ]
-  },
-  {
-   "start": 1400.68,
    "end": 1407.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And it is not his right, \"I only judged for him by a piece of fire.\"",
+   "kind": "hadith",
+   "text": "“So whoever is awarded by my judgment…” What? “Something to which he has no right, I have awarded him a piece of the Fire.”",
    "terms": [
+    "قضيت له",
+    "حقه",
     "قطعة من النار"
    ]
   },
   {
    "start": 1407.68,
-   "end": 1414.68,
+   "end": 1421.68,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "O Messenger of Allah, then why did you judge by command, what?",
+   "text": "O Messenger of God, why, in the first place, did you deliver a judgment concerning something that…? Does his judgment here accord with the actual state of affairs or does it run contrary to it? What do you say?",
    "terms": [
     "رسول الله",
-    "قضيت بأمر"
+    "قضاؤه",
+    "الواقع"
    ]
   },
   {
-   "start": 1414.68,
-   "end": 1416.68,
+   "start": 1421.68,
+   "end": 1427.68,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is this matching for the reality of judging or contrary?",
-   "terms": [
-    "مطابق للواقع",
-    "مخالف"
-   ]
+   "kind": "other",
+   "text": "[Brief pause, papers rustling]",
+   "terms": []
   },
   {
-   "start": 1426.68,
-   "end": 1430.68,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Here, see the answer of the verifier about this narration.",
-   "terms": [
-    "جواب المحقق",
-    "الرواية"
-   ]
-  },
-  {
-   "start": 1430.68,
+   "start": 1427.68,
    "end": 1438.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says his saying, \"So to whomever I judged for him,\" these are the ones who say that his ijtihad contradicts the reality.",
+   "text": "Now look at al-Muhaqqiq's answer to this narration. He says, “His statement, ‘So whoever is awarded by my judgment…’” This is the argument of those who say that his independent reasoning may run contrary to the actual state of affairs.",
    "terms": [
-    "فمن قضيته له",
-    "اجتهاده يخالف الواقع"
+    "المحقق",
+    "الرواية",
+    "اجتهاده",
+    "الواقع"
    ]
   },
   {
    "start": 1438.96,
    "end": 1448.96,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says, \"So to whomever I have judged for him with something of the right of his brother, let him not take it, for I only cut off for him a piece from the Fire.\"",
-   "terms": []
+   "kind": "hadith",
+   "text": "He says, “So whoever is awarded by my judgment anything that rightfully belongs to his brother must certainly not take it. I am only cutting off for him a piece of the Fire.”",
+   "terms": [
+    "حق أخيه",
+    "قطعة من النار"
+   ]
   },
   {
    "start": 1448.96,
-   "end": 1481.96,
+   "end": 1469.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You say, \"Does this mean that, then, what he judged with might not match reality?\" He says, \"And the answer to the second is that his judgment for the human with something of the right of his brother is not a mistake.\" What does \"mistake\" mean? Matching reality or contrary to reality? He says, \"No, we the correct and the mistake are not in regard to the reality, but in regard to the proof.\"",
-   "terms": []
-  },
-  {
-   "start": 1481.96,
-   "end": 1498.96,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Therefore, the Messenger of God (peace be upon him and his family), when he exercises independent juristic reasoning (ijtihad) and does not miss reality, does he miss reality regarding the reality itself, or regarding the proof of the reality? Which of them?",
+   "text": "You say, “This means, then, that what he adjudicated may fail to accord with the actual state of affairs.” He says, “The second answer is that his awarding a person something that rightfully belongs to his brother is no error.”",
    "terms": [
-    "اجتهاد"
+    "الواقع",
+    "الحكم",
+    "غلط"
    ]
   },
   {
-   "start": 1498.96,
-   "end": 1508.96,
+   "start": 1469.96,
+   "end": 1485.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, is the criterion the reality or the proof? And here is the theory that we hold, that the criterion is the reality or not the reality?",
-   "terms": []
+   "text": "What do you mean, it is no error? Does it accord with the actual state of affairs or run contrary to it? He says, “No. We assess correctness and error with reference to the evidence (dalil), not with reference to the actual state of affairs.”",
+   "terms": [
+    "الصحيح",
+    "الخطأ",
+    "الواقع",
+    "الدليل"
+   ]
   },
   {
-   "start": 1508.96,
+   "start": 1485.96,
+   "end": 1497.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when the Messenger of God exercises independent juristic reasoning (ijtihad) and does not err concerning reality, does he not err with reference to reality itself or with reference to the evidence for that reality? Which of the two?",
+   "terms": [
+    "رسول الله",
+    "يجتهد",
+    "الواقع",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 1497.96,
+   "end": 1499.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "With reference to the evidence.",
+   "terms": [
+    "الدليل"
+   ]
+  },
+  {
+   "start": 1499.96,
+   "end": 1512.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is the criterion (milak) reality or the evidence? And this is the theory we put forward. Is reality the criterion or is it not? Pay attention to this. Now whose words are these? They are the words of al-Muhaqqiq al-Hilli.",
+   "terms": [
+    "الملاك",
+    "الواقع",
+    "الدليل",
+    "المحقق الحلي"
+   ]
+  },
+  {
+   "start": 1512.96,
    "end": 1531.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Turn to this--now, this is the speech of whom? The speech of the verifier al-Hilli. He says that his judgment for the human with something of the right of his brother is not a mistake, because he is the judgment mandated by the Sacred Law (Shar'a) concerning it, whether it was matching the interior and the reality or not.",
+   "text": "He said, “His awarding a person something that rightfully belongs to his brother is no error, because it is the judgment he is commanded to deliver under the Sacred Law (Shari'a), whether or not it accords with the underlying truth and the actual state of affairs.”",
    "terms": [
-    "العلامة الحلي"
-   ]
-  },
-  {
-   "start": 1531.96,
-   "end": 1545.96,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Therefore, the Prophet exercises independent juristic reasoning (ijtihad), and his independent juristic reasoning (ijtihad) is what? What?",
-   "terms": [
-    "اجتهاد"
-   ]
-  },
-  {
-   "start": 1545.96,
-   "end": 1550.96,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And the one who says that disbelief is not a disbeliever, who is that?",
-   "terms": []
-  },
-  {
-   "start": 1550.96,
-   "end": 1590.96,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The speech of the verifier al-Hilli in al-Ma'arij. He says that the orbit is not upon the reality and the same matter, rather the orbit is upon what? That when he judges, he must judge by virtue of a correct proof.",
-   "terms": [
-    "المعارج"
-   ]
-  },
-  {
-   "start": 1590.96,
-   "end": 1603.96,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do you say? Some people imagine that when he appears, then there is here contradiction to the reality or there is not?",
-   "terms": []
-  },
-  {
-   "start": 1603.96,
-   "end": 1615.96,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Despite that, these, Mawlana, narrations are explicit that this occurred from one who is better than the Mahdi. So what is your condition with whom? With the Mahdi.",
-   "terms": [
-    "المهدي"
-   ]
-  },
-  {
-   "start": 2160.8,
-   "end": 2187.8,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "al-Mahdi (peace be upon him) acts according to reality, whereas the first one—sometimes he acts according to the apparent, and sometimes according to reality. Wait, this is a very important point. This is why the narrations say: He judges by his knowledge and does not ask for proof.",
-   "terms": [
-    "المهدي",
-    "العلم",
-    "الواقع",
-    "الظاهر"
-   ]
-  },
-  {
-   "start": 2187.8,
-   "end": 2214.8,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Someone might say: If he acts according to his knowledge, then this means he is infallible ('isma), and he acts according to the realities of things as they truly are in the sight of God. Yes, exactly! Because he is the, and he is supported by the Holy Spirit (ruh al-qudus), and he possesses the greatest name (al-ism al-a'zam).",
-   "terms": [
-    "العصمة",
-    "روح القدس",
-    "الاسم الأعظم",
+    "الحكم",
+    "المأمور به شرعاً",
+    "الباطن",
     "الواقع"
    ]
   },
   {
-   "start": 2214.8,
-   "end": 2241.8,
+   "start": 1531.96,
+   "end": 1546.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, his judgment will be the absolute judgment, unlike the rulings of the previous prophets, who used to judge based on witnesses and oaths, as is well known in Islamic jurisprudence. The Prophet (peace be upon him and his family) said: \"I only judge among you by witnesses and oaths.\"",
+   "text": "So the Prophet exercises independent juristic reasoning. And what about his independent reasoning? What about it? What might it do?",
    "terms": [
+    "النبي",
+    "اجتهاده"
+   ]
+  },
+  {
+   "start": 1546.96,
+   "end": 1565.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And one who reports unbelief is not himself an unbeliever. Whose words are these, my dear friend? These are the words of al-Muhaqqiq al-Hilli in al-Ma'arij. He says that what matters is not reality and the actual state of things (nafs al-amr). What, then, does it hinge on?",
+   "terms": [
+    "ناقل الكفر",
+    "المحقق الحلي",
+    "المعارج",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1565.96,
+   "end": 1566.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The evidence.",
+   "terms": [
+    "الدليل"
+   ]
+  },
+  {
+   "start": 1566.96,
+   "end": 1581.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When he delivers a judgment, he must deliver it in accordance with sound evidence. I told you that this is an issue we do not face at present. But at the time of the Reappearance (zuhur), will we face it or not?",
+   "terms": [
+    "دليل صحيح",
+    "زمن الظهور"
+   ]
+  },
+  {
+   "start": 1581.96,
+   "end": 1597.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when the Imam appoints someone to the judiciary, or when he himself is the judge, must his judgments necessarily accord with the actual state of affairs? What do you say?",
+   "terms": [
+    "الإمام",
     "القضاء",
-    "البينة",
-    "اليمين",
-    "الرسول"
+    "القاضي",
+    "الواقع"
    ]
   },
   {
-   "start": 2241.8,
-   "end": 2268.8,
+   "start": 1597.96,
+   "end": 1616.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So, the governance of al-Mahdi (peace be upon him) is a cosmic, divine governance based on ultimate reality and divine knowledge, not on apparent legal procedures that are prone to error or deception by litigants. This is a fundamental difference between his era and the eras of previous prophets and imams.",
+   "text": "Do some people not imagine that once he appears, there will no longer be any discrepancy with reality? Will there be any or not? Yet, my dear friend, these narrations (riwayat) explicitly state that this occurred in the case of someone superior to the Mahdi. What, then, of whom? Of the Mahdi himself!",
    "terms": [
+    "الظهور",
+    "الروايات",
+    "الواقع",
+    "المهدي"
+   ]
+  },
+  {
+   "start": 1616.96,
+   "end": 1622.96,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause, papers rustling]",
+   "terms": []
+  },
+  {
+   "start": 1622.96,
+   "end": 1640.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, you must understand clearly—I am summing up the discussion of the third theme. Of course, the narrations—pay close attention—the narrations concerning delegation of authority (tafwid) are exceedingly numerous.",
+   "terms": [
+    "المحور الثالث",
+    "الروايات",
+    "التفويض"
+   ]
+  },
+  {
+   "start": 1640.96,
+   "end": 1658.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is Basa'ir al-Darajat, volume two, my dear friends. The chapter—pay close attention—the chapter on the delegation of authority to whom? To the Messenger of God. Now, do not call it independent juristic reasoning. What should you call it? Delegation of authority.",
+   "terms": [
+    "بصائر الدرجات",
+    "التفويض",
+    "رسول الله",
+    "اجتهاد"
+   ]
+  },
+  {
+   "start": 1658.96,
+   "end": 1683.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The chapter on the delegation of authority to whom? To the Messenger of God. Here he relates the first narration, the second, the third, the fourth, the tenth, the eleventh, the fourteenth, the fifteenth, my dear friend, until he reaches narration eighteen. All these narrations indicate that the affairs of religion and of the Muslim community (umma) were entrusted to whom? To the Messenger of God.",
+   "terms": [
+    "التفويض",
+    "الرواية",
+    "أمر الدين والأمة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1683.96,
+   "end": 1692.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After that comes the fifth chapter, my dear friend. “Chapter on the fact that whatever was delegated to the Messenger of God was also delegated to whom?”",
+   "terms": [
+    "الباب الخامس",
+    "رسول الله",
+    "التفويض"
+   ]
+  },
+  {
+   "start": 1692.96,
+   "end": 1693.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "To the Imams.",
+   "terms": [
+    "الأئمة"
+   ]
+  },
+  {
+   "start": 1693.96,
+   "end": 1707.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the Imams. Well? Has that become clear, my dear friends, or not? In other words, do the Imams exercise independent juristic reasoning or do they not?",
+   "terms": [
+    "الأئمة",
+    "يجتهدون"
+   ]
+  },
+  {
+   "start": 1707.96,
+   "end": 1725.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you say that the principal figure is what? Someone to whom authority has been delegated. Then all the more so is authority delegated to the one who derives his position from him. Shall we go on to the end of the list, or is this enough, my dear friend? [Laughs]",
+   "terms": [
+    "الأصل",
+    "الفرع",
+    "مفوض إليه",
+    "بطريق أولى"
+   ]
+  },
+  {
+   "start": 1725.96,
+   "end": 1748.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention, my dear friends. So do the Imams have opinions and independent juristic judgments of their own or do they not? Do they hold opinions of their own or do they not? The narrations also indicate that they used to do what? They issued legal opinions (fatwas) to people. A legal opinion!",
+   "terms": [
+    "الأئمة",
+    "آراء",
+    "اجتهادات",
+    "فتوى"
+   ]
+  },
+  {
+   "start": 1748.96,
+   "end": 1749.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes?",
+   "terms": []
+  },
+  {
+   "start": 1749.96,
+   "end": 1750.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Who guides them aright?",
+   "terms": [
+    "يسددهم"
+   ]
+  },
+  {
+   "start": 1750.96,
+   "end": 1766.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God, glorified and exalted is He. That divine guidance (tasdid) is there along the way. God, glorified and exalted is He, can even guide you and me aright by means He knows best. No, we have no difficulty with the question of divine guidance. What is the issue now? The issue is independent juristic reasoning.",
+   "terms": [
+    "الله سبحانه وتعالى",
+    "التسديد",
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 1766.96,
+   "end": 1774.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for divine support (ta'yid), God, glorified and exalted is He, supports you and me too. What, does God, glorified and exalted is He, not support His servant? Indeed He does.",
+   "terms": [
+    "التأييد",
+    "الله سبحانه وتعالى"
+   ]
+  },
+  {
+   "start": 1774.96,
+   "end": 1777.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He strengthened them with a spirit from Himself.” [al-Mujadila 58:22]",
+   "terms": [
+    "أيدهم بروح منه"
+   ]
+  },
+  {
+   "start": 1777.96,
+   "end": 1793.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are many verses and narrations, my dear friend. Is the believer supported or not? Yes, he is supported, but in proportion to his faith. And so on. Is a friend of God (wali) supported or not? What, then, of an Imam of the stature of the Commander of the Faithful (peace be upon him)? Would he not be supported? He too is supported.",
+   "terms": [
+    "المؤمن",
+    "الإيمان",
+    "الولي",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1793.96,
+   "end": 1810.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By what means? Our discussion at present is not about the means. God, glorified and exalted is He, knows best by what means He supports His servant. He knows that best. But what is important? They exercise independent juristic reasoning. That is the first point. Second, do they necessarily arrive at the actual state of affairs?",
+   "terms": [
+    "التأييد",
+    "يجتهدون",
+    "يصيبون الواقع"
+   ]
+  },
+  {
+   "start": 1810.96,
+   "end": 1827.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there a necessary connection (mulazama) or is there not? Well? What might happen? Their evidence might tell them, “Issue this legal opinion,” while another Imam, on the basis of his own evidence, issues what legal opinion?",
+   "terms": [
+    "ملازمة",
+    "أدلتهم",
+    "أفت بهذا",
+    "إمام آخر"
+   ]
+  },
+  {
+   "start": 1827.96,
+   "end": 1836.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His evidence must be sound. It does not follow that his judgment necessarily accords with reality. What, then, arises between them?",
+   "terms": [
+    "دليل صحيح",
+    "مطابقته للواقع"
+   ]
+  },
+  {
+   "start": 1836.96,
+   "end": 1837.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A conflict.",
+   "terms": [
+    "تعارض"
+   ]
+  },
+  {
+   "start": 1837.96,
+   "end": 1843.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Exactly right. A conflict (ta'arud) arises, my dear friend.",
+   "terms": [
+    "التعارض"
+   ]
+  },
+  {
+   "start": 1843.96,
+   "end": 1862.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In my view, one of the reasons for this disagreement in the opinions of the Imams—I mean in their opinions, not in what they transmit from whom? From the Messenger of God. Sometimes they transmit something from the Messenger of God, and we have no issue there. At other times, what is involved? Their own opinions.",
+   "terms": [
+    "الاختلاف",
+    "آراء الأئمة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1862.96,
+   "end": 1880.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One reason is that the requirements of the age in which an Imam lives call for an application different from that of another Imam's time. But we have stripped these opinions of their temporal setting and their objective circumstances (zuruf mawdu'iyya). What, then, has arisen between them?",
+   "terms": [
+    "اقتضاءات عصره",
+    "التطبيق",
+    "الآراء",
+    "الظروف الموضوعية"
+   ]
+  },
+  {
+   "start": 1880.96,
+   "end": 1881.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A conflict.",
+   "terms": [
+    "تعارض"
+   ]
+  },
+  {
+   "start": 1881.96,
+   "end": 1897.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A conflict. But there is no conflict, because this is one subject of a ruling (mawdu'), and that is another. This is one subject, and that is another. Take an example I have given repeatedly.",
+   "terms": [
+    "التعارض",
+    "موضوع"
+   ]
+  },
+  {
+   "start": 1897.96,
+   "end": 1913.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here I am sitting in my own town, my place of permanent residence (watan). Someone asks me, “Should I perform the prayer in full (tamam) or shorten it (qasr)?” I ask him, “Is this your town? Is this where you reside?” He says, “Yes.” What do I tell him to do? What? Perform it in full.",
+   "terms": [
+    "وطني",
+    "تمام",
+    "قصر",
+    "موطن سكنك"
+   ]
+  },
+  {
+   "start": 1913.96,
+   "end": 1928.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A traveler asks me, my dear friend, and I know he is a traveler. What do I tell him? “Shorten your prayer.” Someone comes along, puts the two narrations together and says, “We do not understand. On one occasion Sayyid al-Haydari tells him to pray in full, and on another he tells him what? To shorten his prayer.” Is there a conflict or not?",
+   "terms": [
+    "مسافر",
+    "الروايتين",
+    "السيد الحيدري",
+    "تعارض"
+   ]
+  },
+  {
+   "start": 1928.96,
+   "end": 1946.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is there no conflict? Because, my dear fellow, the subject of the first ruling is a person at home (hadir). What is the subject of the second? A traveler (musafir). You went and omitted the person at home and the traveler. Between what, then, did a conflict arise? Between praying in full and shortening the prayer.",
+   "terms": [
+    "موضوع",
+    "الحاضر",
+    "المسافر",
+    "التمام والقصر"
+   ]
+  },
+  {
+   "start": 1946.96,
+   "end": 1961.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, the one statement prescribed the full prayer for the person at home, and the other prescribed a shortened prayer for whom? For the traveler! And you omitted what circumstances? The objective circumstances surrounding the question. So a conflict arose between them.",
+   "terms": [
+    "الحاضر",
+    "المسافر",
+    "الظروف الموضوعية",
+    "التعارض"
+   ]
+  },
+  {
+   "start": 1961.96,
+   "end": 1962.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The conflict is on your end.",
+   "terms": [
+    "التعارض"
+   ]
+  },
+  {
+   "start": 1962.96,
+   "end": 1963.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 1963.96,
+   "end": 1965.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The conflict is on your end.",
+   "terms": [
+    "التعارض"
+   ]
+  },
+  {
+   "start": 1965.96,
+   "end": 1984.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, the conflict is on your end in the first place, and its cause is the noble al-Kafi, my dear friend. Its cause is the venerable al-Tusi, my dear friend. And so on. Its cause is the Shaykh of the Community. Why? Because did he transmit the narrations to me together with their circumstances or without their circumstances? Without their circumstances.",
+   "terms": [
+    "التعارض",
+    "الكافي الشريف",
+    "الطوسي",
+    "شيخ الطائفة"
+   ]
+  },
+  {
+   "start": 1984.96,
+   "end": 1988.96,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 1988.96,
+   "end": 2004.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is it clear where the problem begins? So now, to sum up the third theme, my dear friends, you must determine your position.",
+   "terms": [
+    "المحور الثالث"
+   ]
+  },
+  {
+   "start": 2004.96,
+   "end": 2031.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the one who will appear at the end of time, will the version he puts into practice be the version that the Messenger of God put into practice during the Medinan period? Or will it be what sort of version? A different version, consistent with its own objective circumstances. That is the first point.",
+   "terms": [
+    "آخر الزمان",
+    "رسول الله",
+    "العهد المدني",
+    "الظروف الموضوعية"
+   ]
+  },
+  {
+   "start": 2031.96,
+   "end": 2058.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, given that we cannot ascertain the objective circumstances in which the Imam, or the Mahdi, or the savior (munji), will appear, can we ascertain the characteristics of this version or can we not? Well? There is no point in discussing them.",
+   "terms": [
+    "الظروف الموضوعية",
+    "الإمام",
     "المهدي",
-    "ولاية",
-    "إلهي",
-    "حكومة"
+    "المنجي"
    ]
   },
   {
-   "start": 2268.8,
-   "end": 2295.8,
+   "start": 2058.96,
+   "end": 2075.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And this is why the earth will be filled with justice and equity just as it was filled with injustice and oppression. Because when the one who knows the ultimate realities establishes rule, there remains no room for falsehood, trickery, or unjust rulings that rely merely on formal legal proofs.",
+   "text": "Now I would like you to go back once more to many of the books written about the doctrine of the Mahdi (mahdawiyya). They seek to explain how the Imam, when he appears, will do what? How he will govern, how he will administer the world, how, how, how!",
    "terms": [
-    "العدل",
-    "القسط",
-    "الملء",
-    "الظلم"
+    "المهدوية",
+    "الإمام",
+    "يحكم",
+    "يدير العالم"
    ]
   },
   {
-   "start": 2295.8,
-   "end": 2322.8,
+   "start": 2075.96,
+   "end": 2092.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, brothers, we must understand the nature of this awaited period. It is not just another political regime or a temporary worldly government; rather, it is the ultimate realization of the divine plan for humanity on earth.",
+   "text": "Are these questions sound or mistaken, my dear friends? They are mistaken questions that have no place here whatsoever. Good. Now, my dear friends, God willing, after this we shall not prolong the discussion of this matter much further.",
+   "terms": []
+  },
+  {
+   "start": 2092.96,
+   "end": 2102.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the Prophetic version, my dear friends, when did the Prophetic version come about? In which period?",
    "terms": [
-    "التاريخ",
-    "البشرية",
-    "الإلهي",
-    "المشروع"
+    "النسخة النبوية"
    ]
   },
   {
-   "start": 2322.8,
-   "end": 2349.8,
-   "speaker": "al-Haydari",
+   "start": 2102.96,
+   "end": 2103.96,
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "And this is what all the prophets and messengers looked forward to and worked towards throughout history. All divine scriptures and heavenly missions were leading towards this grand, culminating horizon.",
+   "text": "The Medinan period.",
    "terms": [
-    "الأنبياء",
-    "الرسل",
-    "الكتب السماوية",
-    "الهدف"
+    "المدني"
    ]
   },
   {
-   "start": 2349.8,
-   "end": 2376.8,
+   "start": 2103.96,
+   "end": 2118.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So when we discuss the doctrine of the Mahdi, we are not discussing a marginal or secondary belief in Islamic theology; rather, we are discussing the very core and culmination of the prophetic mission and religious history.",
+   "text": "In other words, when did the first exercise of independent juristic reasoning concerning Islamic principles (usul) for the purpose of putting them into practice take place? In the Prophetic period. I mean, in the Medinan period. That is, these principles had been revealed.",
    "terms": [
-    "العقيدة",
-    "المهدية",
-    "التاريخ",
-    "الدين"
+    "اجتهاد",
+    "الأصول الإسلامية",
+    "العهد النبوي",
+    "العهد المدني"
    ]
   },
   {
-   "start": 2376.8,
-   "end": 2403.8,
+   "start": 2118.96,
+   "end": 2137.96,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It is the ultimate promise of God that truth will prevail globally, that justice will be established universally, and that humanity will finally reach its spiritual and intellectual maturity under divine guidance.",
+   "text": "Now the Prophet (peace be upon him and his family) was commanded to do what? To establish what? The state of truth (dawlat al-haqq). So the Prophet set about establishing the state of truth. Where? In the Medinan period, my dear friends, in the Medinan period.",
    "terms": [
-    "الوعد الإلهي",
-    "الحق",
-    "العدالة",
-    "الهداية"
+    "النبي",
+    "دولة الحق",
+    "العهد المدني"
+   ]
+  },
+  {
+   "start": 2137.96,
+   "end": 2148.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first application, which Mahmud Muhammad Taha calls “the first message” (al-risala al-ula). I wonder whether that is clear.",
+   "terms": [
+    "التطبيق الأول",
+    "محمود محمد طه",
+    "الرسالة الأولى"
+   ]
+  },
+  {
+   "start": 2148.96,
+   "end": 2160.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By “the first message” he does not mean the Meccan period. What he means by “the first message”—my dear friends will remember—Nahwa Mashru' Mustaqbal… Look at the title. Pay close attention to what I am saying.",
+   "terms": [
+    "الرسالة الأولى",
+    "العهد المكي",
+    "نحو مشروع مستقبل"
+   ]
+  },
+  {
+   "start": 2160.8,
+   "end": 2167.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Risala al-Thaniya min al-Islam, The Second Message of Islam. Which is the first message?",
+   "terms": [
+    "الرسالة الثانية من الإسلام",
+    "الرسالة الأولى"
+   ]
+  },
+  {
+   "start": 2167.8,
+   "end": 2190.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not the Meccan period, but the Medinan period. He says, where do the foundations of Islam lie? In the Meccan period. Where is its first message? In the Medinan period. What must we do now? Should we implement the first message or the second message? That is what he means.",
+   "terms": [
+    "العهد المكي",
+    "العهد المدني",
+    "الرسالة الأولى",
+    "الرسالة الثانية"
+   ]
+  },
+  {
+   "start": 2190.8,
+   "end": 2214.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Second Message of Islam, meaning the version that our objective circumstances call for. We said that by the second message he does not mean the second as distinct from the third and fourth. He means whatever is other than the first message. For when was the first message realized? In the Medinan period.",
+   "terms": [
+    "الرسالة الثانية من الإسلام",
+    "الظروف الموضوعية",
+    "الرسالة الأولى",
+    "العهد المدني"
+   ]
+  },
+  {
+   "start": 2214.8,
+   "end": 2236.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, let us turn once again to Muhammad Shahrur, in his book Dalil al-Qira'a al-Mu'asira lil-Tanzil al-Hakim: al-Manhaj wa-l-Mustalahat. Pay close attention. On page 44, he says the following, “The Prophetic Sunna amounts to the first human exercise of independent juristic reasoning (ijtihad).”",
+   "terms": [
+    "محمد شحرور",
+    "دليل القراءة المعاصرة للتنزيل الحكيم",
+    "السنة النبوية",
+    "الاجتهاد الإنساني الأول"
+   ]
+  },
+  {
+   "start": 2236.8,
+   "end": 2256.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning the first message. Where was this taken from? From Mahmud Muhammad Taha. “In the process of interacting with the absolute divine message.” That is, with the foundational principles that the Prophet brought. When? In the Meccan period.",
+   "terms": [
+    "الرسالة الأولى",
+    "محمود محمد طه",
+    "الرسالة الإلهية المطلقة",
+    "العهد المكي"
+   ]
+  },
+  {
+   "start": 2256.8,
+   "end": 2279.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why does he describe it as absolute? He says it is because those principles transcend history. As for the Medinan version, does it transcend history or is it relative? It is relative, bound up with its objective circumstances. “It is an exercise of independent juristic reasoning,” and so forth. “The Prophet exercised independent juristic reasoning to organize society.” Which society? Not all societies until the coming of the Hour!",
+   "terms": [
+    "أصول فوق التاريخ",
+    "النسخة المدنية",
+    "الاجتهاد",
+    "قيام الساعة"
+   ]
+  },
+  {
+   "start": 2279.8,
+   "end": 2301.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The society in which he lived, in his wars, in his peacemaking, in his treaties, in how he dealt with enemies, in how he dealt with his wives, in how he dealt with others. Within the rules of which customary practice ('urf), my dear friends? The social customs prevalent in his time.",
+   "terms": [
+    "معاهداته",
+    "العرف",
+    "الأعراف الاجتماعية"
+   ]
+  },
+  {
+   "start": 2301.8,
+   "end": 2320.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In such a way as not to conflict with what? With the universal principles that he expounded, conveyed and clarified, and that were revealed to him when? In the Meccan period or the Medinan period. Perhaps some of them are also to be found where? In the Medinan period.",
+   "terms": [
+    "الأصول الكلية",
+    "العهد المكي",
+    "العهد المدني"
+   ]
+  },
+  {
+   "start": 2320.8,
+   "end": 2339.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must distinguish whether this is an exposition of the fundamental principle (asl) or an exposition of what? Of the derivative rule (far') and its application. Which of the two is it? You and I may disagree. You say this is a fundamental principle even though it was in Medina. I say this is what? An application. That makes a difference. I will explain the implications to you shortly.",
+   "terms": [
+    "الأصل",
+    "الفرع",
+    "التطبيق",
+    "المدينة"
+   ]
+  },
+  {
+   "start": 2339.8,
+   "end": 2360.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The Prophet exercised independent juristic reasoning to organize the Prophetic community in Medina. He was the first messenger to be entrusted with the task of independent juristic reasoning.” For we have no historical record of any of the prophets of firm resolve (ulu al-'azm) who, after receiving revelation, was commanded to do what? To establish what? A state.",
+   "terms": [
+    "المجتمع النبوي",
+    "المدينة",
+    "الاجتهاد",
+    "أولي العزم"
+   ]
+  },
+  {
+   "start": 2360.8,
+   "end": 2380.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if he was commanded to do so, did he succeed in establishing the state or did he fail? History does not tell us, for example, that Abraham, after setting forth his Sacred Law (Shari'a), did what? Implemented it. Do we have a historical record that says so? No, it does not tell us. Moses, was he able to do so or not?",
+   "terms": [
+    "إبراهيم",
+    "شريعته",
+    "موسى",
+    "إقامة الدولة"
+   ]
+  },
+  {
+   "start": 2380.8,
+   "end": 2396.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. Jesus was unable to do so. That is why he says he was the first prophet to move from the stage of conveying and expounding the message to the stage of implementation.",
+   "terms": [
+    "عيسى",
+    "التبليغ والبيان",
+    "التطبيق"
+   ]
+  },
+  {
+   "start": 2396.8,
+   "end": 2413.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He undertakes to organize a civil society on the basis of his human exercises of independent juristic reasoning as supreme leader.” That is, within the authority delegated to him. And he is divinely guided and supported in what has been delegated to him. Consequently, his exercises of independent juristic reasoning are what?",
+   "terms": [
+    "مجتمع مدني",
+    "اجتهاداته الإنسانية",
+    "قائد أعلى",
+    "مسدد مؤيد"
+   ]
+  },
+  {
+   "start": 2413.8,
+   "end": 2420.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read it. What are they? They are not revelation (wahy). They are not instances of the following.",
+   "terms": [
+    "وحيا",
+    "مصاديق"
+   ]
+  },
+  {
+   "start": 2420.8,
+   "end": 2424.8,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Nor does he speak out of desire. It is only a revelation sent down to him.” [al-Najm 53:3–4]",
+   "terms": [
+    "الهوى",
+    "وحي يوحى"
+   ]
+  },
+  {
+   "start": 2424.8,
+   "end": 2441.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“That heralded the beginning of legislation (tashri') in the age following the divine messages. But this exercise of independent juristic reasoning is not the last human exercise of independent juristic reasoning.” This is one exercise of it, and perhaps five hundred years later there will be another.",
+   "terms": [
+    "التشريع",
+    "عصر ما بعد الرسالات",
+    "الاجتهاد الإنساني"
+   ]
+  },
+  {
+   "start": 2441.8,
+   "end": 2463.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I have termed a “reading.” In every age, the Sacred Law needs what? What does it need? A new reading. That is, a version consistent with what? With the objective circumstances in which human beings live.",
+   "terms": [
+    "قراءة",
+    "الشريعة",
+    "قراءة جديدة",
+    "الظروف الموضوعية"
+   ]
+  },
+  {
+   "start": 2463.8,
+   "end": 2481.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Nor is it the only one in the process of interacting with the divine message. It is, rather, the first ordering of lived reality in the Arabian Peninsula in the seventh century CE, in light of the circumstances of that time. And the Prophet dealt with…”",
+   "terms": [
+    "الرسالة الإلهية",
+    "الواقع المعاش",
+    "شبه جزيرة العرب",
+    "القرن السابع الميلادي"
+   ]
+  },
+  {
+   "start": 2481.8,
+   "end": 2499.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, “Yes, we can…” Look. “And he himself applied it in a world that was,” what? “Relative, limited in time and space, by exercising independent juristic reasoning concerning it.”",
+   "terms": [
+    "نسبي",
+    "محدود زمانيا ومكانيا",
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 2499.8,
+   "end": 2522.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a detailed discussion of this under the title Al-Islam bayna al-Risala wa-l-Tarikh, by 'Abd al-Majid al-Sharafi. It is a short treatise that I would like my dear friends to read. Islam between what? Between the message and history. Al-Islam bayna al-Risala wa-l-Tarikh, by 'Abd al-Majid al-Sharafi.",
+   "terms": [
+    "الإسلام بين الرسالة والتاريخ",
+    "عبد المجيد الشرفي"
+   ]
+  },
+  {
+   "start": 2522.8,
+   "end": 2539.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, on page 195, these are his words. Pay close attention. He says, “The comparison between the Muhammadan message and its applications in history raises…”",
+   "terms": [
+    "الرسالة المحمدية",
+    "تطبيقاتها في التاريخ"
+   ]
+  },
+  {
+   "start": 2539.8,
+   "end": 2561.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Muhammadan message is one. But its applications in history, what are they? One or many? So, my dear friends, in reality there is no contradiction between the statements of the Imams. Islam is one. What they received from the Prophet is one. What they received from the Qur'an is what? One.",
+   "terms": [
+    "الرسالة المحمدية",
+    "الأئمة",
+    "الإسلام",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2561.8,
+   "end": 2578.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But there is a great difference between Imam al-Rida, who lived as heir apparent to al-Ma'mun, and Imam al-Sajjad, who, my dear sir, was not even allowed to weep for Imam al-Husayn when he wished to. Were their circumstances the same or different?",
+   "terms": [
+    "الإمام الرضا",
+    "المأمون",
+    "الإمام السجاد",
+    "الإمام الحسين"
+   ]
+  },
+  {
+   "start": 2578.8,
+   "end": 2598.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So would the version of Islam that each sought to set forth be one or would there be several? It cannot be one, because the circumstances are what? Different. “Between the message and its applications in history.”",
+   "terms": [
+    "الإسلام",
+    "الرسالة",
+    "تطبيقاتها في التاريخ"
+   ]
+  },
+  {
+   "start": 2598.8,
+   "end": 2616.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence it is the applications that differ. What is it that does not differ? Well? The foundations, the essence, the reality are one. A question.",
+   "terms": [
+    "التطبيقات",
+    "الأسس",
+    "الجوهر",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 2616.8,
+   "end": 2634.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you will understand one of Sayyid al-Haydari's foundational positions. Pay attention to me. Consider the kind of independent juristic reasoning entailed by the view that there is only one version, namely the version implemented by the Prophet. When we want to exercise independent juristic reasoning, what must we exercise it about?",
+   "terms": [
+    "مباني السيد الحيدري",
+    "الاجتهاد",
+    "تطبيق النبي"
+   ]
+  },
+  {
+   "start": 2634.8,
+   "end": 2635.8,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The independent juristic reasoning.",
+   "terms": [
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 2635.8,
+   "end": 2653.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No! We exercise independent juristic reasoning to determine what the Messenger of God did. That is the end of the matter. Because what is it that we want to implement in our lives? That very application that he put into effect. So what must my entire concern be?",
+   "terms": [
+    "رسول الله",
+    "التطبيق",
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 2653.8,
+   "end": 2669.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To understand how the Messenger of God applied those principles, meaning the version that existed in the Medinan period. All my independent juristic reasoning is therefore directed toward this. That is it. Am I entitled to depart from it or am I not?",
+   "terms": [
+    "رسول الله",
+    "الأصول",
+    "العهد المدني",
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 2669.8,
+   "end": 2688.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the independent juristic reasoning I advocate, on the premise that there are multiple versions, what does independent juristic reasoning mean, my dear sir? Well? It means that I exercise independent juristic reasoning in my own age to see how those principles can be applied in our age.",
+   "terms": [
+    "الاجتهاد",
+    "نسخ متعددة",
+    "الأصول"
+   ]
+  },
+  {
+   "start": 2688.8,
+   "end": 2705.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, according to the position I espouse, does someone who adheres to the first approach qualify in my view as an independent jurist (mujtahid) or not? Well? He does not qualify as an independent jurist. This is not a judgment that he is in error. I do not want to accuse anyone. God forbid that I should insult anyone.",
+   "terms": [
+    "المبنى",
+    "الاتجاه الأول",
+    "مجتهد",
+    "تخطئة"
+   ]
+  },
+  {
+   "start": 2705.8,
+   "end": 2721.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What I want to say is that your concept of independent juristic reasoning is one thing, and my concept of independent juristic reasoning is what? Something else. These are two concepts, not one. Yes, they share a word. The term is homonymous (ishtirak lafzi) as used by me and by others.",
+   "terms": [
+    "مفهوم الاجتهاد",
+    "اشتراك لفظي"
+   ]
+  },
+  {
+   "start": 2721.8,
+   "end": 2740.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether I have managed to get this across. On some occasions I have said that, on my premises, there is no independent jurist. People said, “What do you mean by insulting the independent jurists?” My dear friend, by God, this is no insult. It is a statement of fact. For him, independent juristic reasoning means understanding what? Understanding what was done by whom?",
+   "terms": [
+    "مباني",
+    "مجتهد",
+    "المجتهدين",
+    "الاجتهاد"
+   ]
+  },
+  {
+   "start": 2740.8,
+   "end": 2756.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of action, utterance or tacit approval (taqrir) in the Medinan period, so that we know how to apply it. If he went to war over a particular issue, what must we do? Go to war. If he made peace, what must we do? Make peace, my dear sir. That settles the matter.",
+   "terms": [
+    "فعلا",
+    "قولا",
+    "تقريرا",
+    "العهد المدني"
+   ]
+  },
+  {
+   "start": 2756.8,
+   "end": 2773.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. As for me, what do I say? Well? I say no. That peacemaking and warfare were bound up with the particular historical circumstances in which the Prophet lived. And what do I have?",
+   "terms": [
+    "الصلح",
+    "الحرب",
+    "الظروف التاريخية",
+    "النبي"
+   ]
+  },
+  {
+   "start": 2773.8,
+   "end": 2796.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My own objective circumstances, which call for what? My own exercise of independent juristic reasoning, founded upon and grounded in those principles that Islam brought. I wonder whether that is clear.",
+   "terms": [
+    "ظروفي الموضوعية",
+    "اجتهادي",
+    "الأصول",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 2796.8,
+   "end": 2818.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we find that the Prophet (peace be upon him and his family) permitted a man to have multiple wives (ta'addud al-zawjat) in the Medinan period, should I, living as I do in the twenty-first century, likewise say that the norm is what? Having multiple wives? Or should I not say that? Which is it?",
+   "terms": [
+    "النبي",
+    "العهد المدني",
+    "تعدد الزوجات",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 2818.8,
+   "end": 2821.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "According to the first approach, he says yes.",
+   "terms": [
+    "الاتجاه الأول"
+   ]
+  },
+  {
+   "start": 2821.8,
+   "end": 2829.8,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“What he declared lawful remains lawful until the Day of Resurrection, and what he declared unlawful remains unlawful until the Day of Resurrection.”",
+   "terms": [
+    "حلاله",
+    "حرامه",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 2829.8,
+   "end": 2851.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is independent juristic reasoning. But according to the independent juristic reasoning I advocate, according to the second approach, what does it mean? It means that I examine the objective circumstances in which I live to see whether the interest (maslaha) of the Muslim community (umma) lies in allowing multiple wives or in what? In not allowing multiple wives. Which of the two?",
+   "terms": [
+    "الاجتهاد",
+    "الاتجاه الثاني",
+    "الظروف الموضوعية",
+    "مصلحة الأمة"
+   ]
+  },
+  {
+   "start": 2851.8,
+   "end": 2868.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if I say there is no such interest, let no one tell me that this falls under a secondary legal designation ('unwan thanawi). No, my dear friend, this is a primary legal designation ('unwan awwali). I wonder whether that is clear, my dear friends.",
+   "terms": [
+    "عنوان ثانوي",
+    "عنوان أولي"
+   ]
+  },
+  {
+   "start": 2868.8,
+   "end": 2873.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if the proponents of the first approach want to say something different, what do they say?",
+   "terms": [
+    "الاتجاه الأول"
+   ]
+  },
+  {
+   "start": 2873.8,
+   "end": 2874.8,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A ruling issued under governing authority (hukm wala'i).",
+   "terms": [
+    "حكم ولائي"
+   ]
+  },
+  {
+   "start": 2874.8,
+   "end": 2880.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A secondary legal designation, a ruling issued under governing authority. No, this is not a ruling issued under governing authority. Fundamentally, what does this age itself call for?",
+   "terms": [
+    "عنوان ثانوي",
+    "حكم ولائي",
+    "هذا العصر"
    ]
   },
   {

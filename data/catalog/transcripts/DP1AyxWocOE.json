@@ -1,49 +1,49 @@
 {
  "id": "DP1AyxWocOE",
- "model": "gemini-3.5-flash-lite",
- "created_at": "2026-10-06T19:05:53.426845Z",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-18T20:16:20.540722Z",
  "duration": 3268.86,
  "chunks": 5,
  "chunk_info": [
   {
    "start": 0.0,
    "end": 719.0364999999999,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T19:05:53.426845Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:48:48.856643Z",
    "problem": null,
-   "segment_count": 21
+   "segment_count": 49
   },
   {
    "start": 719.0364999999999,
    "end": 1439.7800000000002,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T19:05:53.426845Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:48:48.856643Z",
    "problem": null,
-   "segment_count": 2
+   "segment_count": 39
   },
   {
    "start": 1439.7800000000002,
    "end": 2157.8050000000003,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T19:05:53.426845Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:48:48.856643Z",
    "problem": null,
-   "segment_count": 13
+   "segment_count": 48
   },
   {
    "start": 2157.8050000000003,
    "end": 2879.2349999999997,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T19:05:53.426845Z",
-   "problem": "covers only 234s of 721s",
-   "segment_count": 27
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T20:16:20.540722Z",
+   "problem": null,
+   "segment_count": 55
   },
   {
    "start": 2879.2349999999997,
    "end": 3268.86,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T19:05:53.426845Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T20:16:20.540722Z",
    "problem": null,
-   "segment_count": 11
+   "segment_count": 30
   }
  ],
  "segments": [
@@ -52,697 +52,2543 @@
    "end": 15.0,
    "speaker": "al-Haydari",
    "kind": "other",
-   "text": "[Intro music]",
+   "text": "[Intro sound effects]",
    "terms": []
   },
   {
    "start": 15.0,
-   "end": 31.0,
+   "end": 32.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I seek refuge in God from the accursed Satan. In the name of God, the Compassionate, the Merciful. And through Him we seek help. Prayers and peace be upon Muhammad and his pure family. O God, send prayers upon Muhammad and the family of Muhammad, and hasten their relief.",
-   "terms": []
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. From Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
   },
   {
-   "start": 31.0,
-   "end": 56.0,
+   "start": 32.0,
+   "end": 58.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The discussion was centered on the topics that must be addressed within the Mahdist thesis concerning the structures of Islamic thought, or within the theory of the promised savior (al-munji al-maw'ud), based on other directions.",
-   "terms": []
+   "text": "We were discussing the principal issues that must be addressed in the doctrine of the Mahdi (al-mahdawiyya), according to the foundations of Islamic thought, or in the theory of the promised savior (al-munji al-maw'ud), according to the other approaches.",
+   "terms": [
+    "الأطروحة المهدوية",
+    "مباني الفكر الإسلامي",
+    "نظرية المنجي الموعود"
+   ]
   },
   {
-   "start": 56.0,
+   "start": 58.0,
    "end": 84.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And I told the dear ones that afterwards, when we propose these topics, be assured even at the level of perhaps the school of the Ahl al-Bayt (peace be upon them), the research into these questions that we proposed, if the dear ones remember, or the research into these topics, requires tens, if not hundreds of lectures.",
-   "terms": []
+   "text": "I told you, my dear friends, that once we have set out these issues, rest assured that even at the level of, say, the school of the Ahl al-Bayt (the Prophet's household), investigating the questions we raised, if you recall them, my dear friends, or investigating these issues, would require dozens, if not hundreds, of lectures.",
+   "terms": [
+    "مدرسة أهل البيت",
+    "المحاور",
+    "التساؤلات"
+   ]
   },
   {
    "start": 84.0,
    "end": 117.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "We have finished three topics: the fourth topic. What is the message that the savior (al-munji) or the promised savior (al-mahdi al-maw'ud) is in the process of achieving it upon his appearance or upon his existence, with all the different directions? What is the message?",
-   "terms": []
+   "text": "We have finished three issues. The fourth issue. What is the mission that the savior, or the promised Mahdi, seeks to accomplish upon his appearance (zuhur), or upon his coming into existence, depending on the approach adopted? What is that mission?",
+   "terms": [
+    "المنجي",
+    "المهدي الموعود",
+    "الظهور",
+    "الرسالة"
+   ]
   },
   {
    "start": 117.0,
    "end": 134.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Here there are, dear ones, three possibilities, all of them in the manner of a possibility until the proof comes. The proof tells us no, the first possibility, or the second possibility, or the third possibility.",
-   "terms": []
-  },
-  {
-   "start": 134.0,
-   "end": 179.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "There are three possibilities, dear ones. The first possibility is that the message that he is in the process of achieving is the establishment of social justice in all its dimensions. The establishment of security, the establishment of happiness, the establishment of ease, the achievement of ease for everyone, up to the end of the list.",
-   "terms": []
-  },
-  {
-   "start": 179.0,
-   "end": 190.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Everything that man now considers as social justice, his message is the establishment of what? Social justice.",
-   "terms": []
-  },
-  {
-   "start": 190.0,
-   "end": 228.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Question: Only in material dimensions, or does he also care about spiritual and moral dimensions as well? This direction or this probability says: No, the establishment of social justice in its broad meaning.",
-   "terms": []
-  },
-  {
-   "start": 228.0,
-   "end": 276.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Yes, some spiritual and moral effects and consequences may follow upon it, but the center of his work, his original message, is the establishment of justice. And perhaps the Qur'anic text helps with that: \"That the people may establish justice\" [Al-Hadid 57:25]. Which justice? Social justice. How about the spiritual? The verse did not point to the spiritual and moral dimension. In other words, the function or the message or the Mahdist thesis is that people live in complete ease.",
-   "terms": []
-  },
-  {
-   "start": 276.0,
-   "end": 316.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Spiritual from where? I say: From where do you say spiritually? This requires evidence, this is a claim. Just like now in the West. In the West now, they try to establish justice in studies, in the house, in food, in drink, in health, in roads, in the air, in the environment, all of it. But its spiritual dimension, does it have a relationship or not?",
-   "terms": []
-  },
-  {
-   "start": 316.0,
-   "end": 343.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "No, an individual issue, he wants to commit to the spiritual dimension or he does not want to commit to what? To the spiritual dimension. He does not say the meeting of our master, \"this is an infallible imam.\" The answer: I am not talking about the Mahdi of the Shi'a, Mawlana. I am talking about the theory of what? The theory of the savior. Listen carefully, do not confuse the discussions.",
-   "terms": []
-  },
-  {
-   "start": 343.0,
-   "end": 384.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And it is that all his message is the reform of man in what dimensions? In the spiritual and moral dimensions, and closeness to God and spirituality, and the like. Yes, he cares about social justice, but it is in the second degree. His original concern is to drive people to what?",
-   "terms": []
-  },
-  {
-   "start": 384.0,
-   "end": 439.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "To divine closeness, to the spiritual dimension. Now conditions are provided for him, also preparing the material, their dwelling, their food, their drink. And you when you return to the era of the Messenger of God (peace be upon him and his family), you find that he mostly cared about the (huh?) social and material, not the spiritual, Mawlana? The spiritual and social and material and economic, perhaps they were living in a state of what? Poverty. You read the history of the companions of the suffah, Mawlana. They were all what? Poor, who do not find a dwelling, a meal, a drink, a marriage, a dwelling, nothing, they do not find it, they do not find it.",
-   "terms": []
-  },
-  {
-   "start": 439.0,
-   "end": 466.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And but they were what? They were in the happiest of what they could be. The happiest of what they could be in what dimension? In the spiritual, moral, and religious dimensions.",
-   "terms": []
-  },
-  {
-   "start": 466.0,
-   "end": 501.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Someone might say that the origin of the message in the promised savior is the spiritual dimension, even if he cares about the second and thirdly the material dimension too. You must, from the evidence, tell me if you believe you in the promised savior, what does he want to do? What is his message?",
-   "terms": []
-  },
-  {
-   "start": 501.0,
-   "end": 546.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because if we say that the first, so he has he has a reading. If we say the second, so he has what? And I will explain the difference between them. Do not rush, I will explain. If we say the first reading, let us see what it implies, even if he wants to make people religious, that is its religion or it does not have a function? Now he wants, so this is a religious freedom, Mawlana, established, but he takes the social rights.",
-   "terms": []
-  },
-  {
-   "start": 546.0,
-   "end": 580.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "As you now, you, now in our societies, the citizen takes what? His rights. He asks about his religion or he does not ask? He asks about his piety or he does not ask? He asks about his spiritual dimension or he does not ask? He says: These are my rights. Period.",
-   "terms": []
-  },
-  {
-   "start": 580.0,
-   "end": 625.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And no relation. The imam when he comes, asks the people first about their religion, then gives them their rights, or that he gives them their rights, then asks them about their religion? Which one? This is a very important axis, dear. Because this is related to freedom, intellectual, political, religious. Suppose the imam, peace be upon him, does what he does. Or the promised savior, we are talking about the promised savior, not the infallible imam of the Shi'a, Mawlana. We are talking about the promised savior in general.",
-   "terms": []
-  },
-  {
-   "start": 625.0,
-   "end": 674.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "If he comes, does he start with the religious dimension, and through it he achieves social justice, or does he start with the social justice and through it he achieves the religious dimension? This is a fundamental difference in the theory. I will explain to you the third possibility after we finish these two possibilities.",
-   "terms": []
-  },
-  {
-   "start": 674.0,
-   "end": 719.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And this theory, Mawlana, this theory, as is the prevailing belief in my school, the school of the Ahl al-Bayt. This is the fourth axis. The fifth axis.",
-   "terms": []
-  },
-  {
-   "start": 719.04,
-   "end": 1035.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "then the Jews believe they are God's chosen people. So the sovereignty must belong to whom? To the Jews, period. Now, an example now in the state of Israel is clear. It says, 'We want a state that is what? Jewish.' Meaning the ruler in it is whom? Huh? Not the Jewish religion, but nationalism, nationalism this. Not religion, not Jewish, meaning the chosen people of God—this is the one who has the right to rule. Also, the Imam emerges, believing in the theory of God's chosen people, or does he not believe? Does he believe in the sovereignty of a specific school of thought, or does he not believe? What do the Shi'a say? What? They do. Meaning, the governance belongs to whom? To the Shi'a. Now, so far, the Shi'a have not told us: the political Shi'a, or the foundational Shi'a, or the philosophical Shi'a, or the theological Shi'a, or the mystical Shi'a. Which Shi'a, Mawlana? Or rather, isn't jurisprudential Shi'ism a different jurisprudential approach? Which of them? This is what I am saying: We must not, no, when we want to call you to believe in the Mahdi who is coming, you say, 'What is his program?' Does he have the right to ask, or not? And if you do not believe in the Mahdi, may Allah burn both your feet in the fire of Hell. You say, 'Baba, truly I want to believe in him, but this is a project of what? From your right, or from his right, or not your right?' Now, you might be someone in a society, you believe in the Mahdi without a doubt, but you want to present your project to whom? Huh? To seven billion humans on Earth. Now, suppose 200, 300, 500 million Shi'a are among them. So, 6.5, 6.5 billion you have of what? Humans, you want to say to them, you say to them, 'Come, come, to us, to us.' You say, 'On what basis? What is there with you?' They say, 'We have the Mahdist project that does not exist with you.' You say, 'What is his program when he appears?' He says, 'His program when he appears is that he kills nine out of every ten humans, Mawlana.'",
+   "text": "Here, my dear friends, there are three possibilities. All of them remain possibilities until evidence is established. The evidence will tell us, no, it is the first possibility, or the second possibility, or the third possibility. There are three possibilities, my dear friends.",
    "terms": [
-    "الشيعة",
-    "المهدية",
-    "المشروع المهدوي",
-    "المهدي"
+    "الاحتمال",
+    "الدليل"
    ]
   },
   {
-   "start": 1035.04,
+   "start": 134.0,
+   "end": 156.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first possibility is that the mission he seeks to accomplish is the establishment of social justice (al-'adl al-ijtima'i) in all its spheres.",
+   "terms": [
+    "الرسالة",
+    "إقامة العدل الاجتماعي"
+   ]
+  },
+  {
+   "start": 156.0,
+   "end": 179.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Establishing security, establishing happiness, establishing prosperity, securing prosperity for everyone, and so on down the list. Everything that human beings today consider to constitute social justice. His mission is to establish what? Social justice.",
+   "terms": [
+    "الأمن",
+    "السعادة",
+    "الرفاه",
+    "العدل الاجتماعي"
+   ]
+  },
+  {
+   "start": 179.0,
+   "end": 200.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Is this confined to the material dimensions, or does he also concern himself with the spiritual and moral dimensions? This approach, or this possibility, says no. It is the establishment of social justice in its broad sense.",
+   "terms": [
+    "الأبعاد المادية",
+    "الأبعاد المعنوية",
+    "الأخلاقية",
+    "العدل الاجتماعي"
+   ]
+  },
+  {
+   "start": 200.0,
+   "end": 218.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Admittedly, certain spiritual and moral consequences may follow from it. But the focus of his work, his primary mission, is the establishment of justice. Perhaps the Qur'anic text (al-nass al-Qur'ani) also lends support to this.",
+   "terms": [
+    "الآثار المعنوية والأخلاقية",
+    "إقامة العدل",
+    "النص القرآني"
+   ]
+  },
+  {
+   "start": 218.0,
+   "end": 221.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“So that people may uphold justice.” [al-Hadid 57:25]",
+   "terms": [
+    "ليقوم الناس بالقسط"
+   ]
+  },
+  {
+   "start": 221.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What kind of equity (qist), my dear fellow? What kind of justice is this? Social justice. What about the spiritual aspect? The verse makes no reference to the spiritual and moral dimension.",
+   "terms": [
+    "القسط",
+    "العدل الاجتماعي",
+    "البعد المعنوي والأخلاقي"
+   ]
+  },
+  {
+   "start": 235.0,
+   "end": 246.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, the task, the mission, or the Mahdist program is for people to live in complete prosperity.",
+   "terms": [
+    "الرسالة",
+    "الأطروحة المهدوية",
+    "الرفاهية"
+   ]
+  },
+  {
+   "start": 246.0,
+   "end": 247.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Spiritually.",
+   "terms": [
+    "معنوياً"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do you get the spiritual aspect from? I am asking you, on what basis do you say “spiritually”? Where does that come from? That requires evidence. That is a claim.",
+   "terms": [
+    "الدليل",
+    "الدعوى"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 272.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take the West today, for example. In the West today they are trying to establish justice in education, in the home, in food, in drink, in health, on the roads, in the air, in the environment, in all of these areas.",
+   "terms": [
+    "الغرب",
+    "إقامة العدل",
+    "البيئة"
+   ]
+  },
+  {
+   "start": 272.0,
+   "end": 284.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for a person's spiritual dimension, does that have anything to do with it or does it have nothing to do with it? No. That is an individual matter. He may wish to commit himself to the spiritual dimension, or he may not wish to commit himself to what? To the spiritual dimension.",
+   "terms": [
+    "البعد المعنوي",
+    "قضية فردية"
+   ]
+  },
+  {
+   "start": 284.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one say to me, “Sayyid, this is an infallible Imam!” My answer is that I am not discussing the Mahdi of the Shi'a, my dear fellow. I am discussing what theory? The theory of the savior. Pay close attention. Do not confuse the subjects of discussion.",
+   "terms": [
+    "إمام معصوم",
+    "مهدي الشيعة",
+    "نظرية المنجي"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 317.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone might say, “Sayyid, the Imam's entire concern is fundamentally to establish what? The spiritual dimension.” My answer is that I am not discussing a particular individual for you to tell me that this is his objective. I am discussing the doctrine of the Mahdi, or the theory of the promised savior.",
+   "terms": [
+    "الإمام",
+    "البعد المعنوي",
+    "المهدوية",
+    "نظرية المنجي الموعود"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 340.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, one possibility is that his task is to establish social justice. Admittedly, there may follow from it a spiritual and moral dimension, a dimension of values and humanity. However, under this conception, that is not the focus of the mission he undertakes. That is the first possibility.",
+   "terms": [
+    "العدل الاجتماعي",
+    "بعد معنوي أخلاقي",
+    "قيمي إنساني",
+    "الرسالة"
+   ]
+  },
+  {
+   "start": 340.0,
+   "end": 365.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second possibility is the reverse. His entire mission is to reform the human being. In what dimensions? In the spiritual and moral dimensions, in nearness to God (al-qurb al-ilahi), in the life of the spirit, and the like.",
+   "terms": [
+    "إصلاح الإنسان",
+    "الأبعاد المعنوية والأخلاقية",
+    "القرب الإلهي",
+    "الروحية"
+   ]
+  },
+  {
+   "start": 365.0,
+   "end": 385.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, he concerns himself with social justice, but it comes second. His primary concern is to lead people toward what? Toward nearness to God, toward the spiritual dimension.",
+   "terms": [
+    "العدل الاجتماعي",
+    "القرب الإلهي",
+    "البعد المعنوي"
+   ]
+  },
+  {
+   "start": 385.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if the conditions are available to him, he also makes provision for the material dimension, their housing, their food, their drink. When you go back to the time of the Messenger of God (peace be upon him and his family),",
+   "terms": [
+    "البعد المادي",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 400.0,
+   "end": 417.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "you find that he very often concerned himself with which dimension? The social and material dimension or the spiritual one, my dear fellow? The spiritual one. As for the social, material and economic dimension, perhaps they were living in a state of what? Poverty.",
+   "terms": [
+    "البعد الاجتماعي",
+    "البعد المادي",
+    "البعد المعنوي",
+    "الفقر"
+   ]
+  },
+  {
+   "start": 417.0,
+   "end": 430.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read the history of the People of the Portico (Ashab al-Suffa), my dear fellow. What were they all? Poor people who could find no dwelling, no food, no drink, no means of marrying, no accommodation, and so on. They could find none of these things, none whatsoever!",
+   "terms": [
+    "أصحاب الصفة",
+    "فقراء"
+   ]
+  },
+  {
+   "start": 430.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet what were they like? They were as happy as they could possibly be. As happy as they could possibly be in what dimension? In the spiritual, moral and religious dimension.",
+   "terms": [
+    "البعد المعنوي",
+    "الأخلاقي",
+    "الديني"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 459.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone might say that the essence of the promised savior's mission is the spiritual dimension, although he also concerns himself with the material dimension as a second or third priority.",
+   "terms": [
+    "أصل الرسالة",
+    "المنجي الموعود",
+    "البعد المعنوي",
+    "البعد المادي"
+   ]
+  },
+  {
+   "start": 459.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must tell me on the basis of evidence, if you believe in the promised Mahdi, what does he intend to do? What is his mission?",
+   "terms": [
+    "الدليل",
+    "المهدي الموعود",
+    "الرسالة"
+   ]
+  },
+  {
+   "start": 469.0,
+   "end": 486.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because if we adopt the first possibility, it entails one reading. If we adopt the second, what does it entail? I shall explain the difference between them. Do not be impatient. I shall explain.",
+   "terms": [
+    "القراءة",
+    "الاحتمال الأول"
+   ]
+  },
+  {
+   "start": 486.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me make the difference clear. If we adopt the first reading, namely, the social dimension, does he necessarily seek to make everyone adhere to that highest religion, or is that no part of his task? If a person wishes to do so, well and good. In other words, religious freedom prevails, my dear fellow, but he receives his social rights.",
+   "terms": [
+    "القراءة الأولى",
+    "البعد الاجتماعي",
+    "حرية دينية",
+    "الحقوق الاجتماعية"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as you do now, in our societies today. What does the citizen receive? His rights. Do they ask him about his religion or do they not? Do they ask him about his piety (taqwa) or do they not? Do they ask him about his spiritual dimension or do they not? He says, “These are my rights.” End of story. That has nothing to do with it.",
+   "terms": [
+    "المواطن",
+    "الحقوق",
+    "التقوى",
+    "البعد المعنوي"
+   ]
+  },
+  {
+   "start": 528.0,
+   "end": 547.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When the Imam comes forth, will he first ask people about their religion and then give them their rights, or will he give them their rights and then ask them about their religion? Which of the two?",
+   "terms": [
+    "الإمام",
+    "الدين",
+    "الحقوق"
+   ]
+  },
+  {
+   "start": 547.0,
+   "end": 557.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a very important issue, my dear friends, because it is connected with freedom of thought and freedom of belief.",
+   "terms": [
+    "الحرية الفكرية",
+    "الحرية العقائدية"
+   ]
+  },
+  {
+   "start": 557.0,
+   "end": 580.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose that the Imam (peace be upon him) has done what he has done, or the promised savior, since we are not discussing a particular individual. Suppose the promised savior, my dear fellow, has made every resource available, and yet he has said—and on the intellectual plane he has conveyed the true faith, true Islam and the true school of thought (madhhab), call it what you will—",
+   "terms": [
+    "المنجي الموعود",
+    "الإيمان الحق",
+    "الإسلام الحق",
+    "المذهب الحق"
+   ]
+  },
+  {
+   "start": 580.0,
+   "end": 597.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but a group of people remain who say, “We do not want what? Islam. We want to retain our Buddhism.” What does the Imam do with them? Does he kill them or give them their rights? Which of the two?",
+   "terms": [
+    "الإسلام",
+    "البوذية",
+    "الإمام",
+    "الحقوق"
+   ]
+  },
+  {
+   "start": 597.0,
+   "end": 612.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we adopt the first program, the first possibility, he gives them their rights. They are free to do as they please. But if we say that his program is what? The second one. No, because rights are subordinate to the religious and spiritual dimension.",
+   "terms": [
+    "المشروع الأول",
+    "الحقوق",
+    "البعد الديني والمعنوي"
+   ]
+  },
+  {
+   "start": 612.0,
+   "end": 615.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I fight people until they say…”",
+   "terms": [
+    "أقاتل الناس حتى يقولوا"
+   ]
+  },
+  {
+   "start": 615.0,
+   "end": 627.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, he does not want to say, “There is no god but Allah.” What do we do with him? Do we slaughter him? Is the Mahdist program one of slaughter? What do we do?",
+   "terms": [
+    "لا إله إلا الله",
+    "المشروع المهدوي",
+    "ذبح"
+   ]
+  },
+  {
+   "start": 627.0,
+   "end": 641.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friend, in all honesty before God, pay close attention. Suppose you want to become president of a republic, my dear fellow. When you come forward, they say to you, “Give us your program. What do you intend to do in four years? What do you want to accomplish?” Is that not so? Well?",
+   "terms": [
+    "رئيس جمهورية",
+    "برنامج"
+   ]
+  },
+  {
+   "start": 641.0,
+   "end": 642.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Yes.",
+   "terms": []
+  },
+  {
+   "start": 642.0,
+   "end": 654.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. This person whom God, glorified and exalted is He, has held in reserve to establish justice, what is his program? Really, what is the question? What is his program?",
+   "terms": [
+    "إقامة العدل",
+    "البرنامج"
+   ]
+  },
+  {
+   "start": 654.0,
+   "end": 664.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You give me sweeping generalities, like Abu al-Baqa's al-Kulliyyat. “My dear fellow, he will establish divine justice.” Well, how will he establish divine justice? On what basis will he establish divine justice? And then, which divine justice? I shall explain that later.",
+   "terms": [
+    "كليات أبو البقاء",
+    "العدل الإلهي"
+   ]
+  },
+  {
+   "start": 664.0,
+   "end": 671.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third possibility holds that his mission has a spiritual dimension and also what dimension?",
+   "terms": [
+    "الاحتمال الثالث",
+    "البعد المعنوي"
+   ]
+  },
+  {
+   "start": 671.0,
+   "end": 672.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A social one.",
+   "terms": [
+    "اجتماعي"
+   ]
+  },
+  {
+   "start": 672.0,
+   "end": 673.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 673.0,
+   "end": 674.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A social one.",
+   "terms": [
+    "اجتماعي"
+   ]
+  },
+  {
+   "start": 674.0,
+   "end": 688.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A social one. And this theory, my dear fellow, this theory accords with the prevailing belief in the school of the Ahl al-Bayt. That is the fourth issue.",
+   "terms": [
+    "البعد الاجتماعي",
+    "الاعتقاد السائد",
+    "مدرسة أهل البيت"
+   ]
+  },
+  {
+   "start": 688.0,
+   "end": 702.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth issue. This issue is extremely important and consequential.",
+   "terms": [
+    "المحور الخامس"
+   ]
+  },
+  {
+   "start": 702.0,
+   "end": 719.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This person who comes, or appears, or comes into existence, and who seeks to accomplish his mission, does he wish to give a particular people supremacy, or does he not?",
+   "terms": [
+    "الرسالة",
+    "يسيّد",
+    "قوماً معينين"
+   ]
+  },
+  {
+   "start": 719.04,
+   "end": 742.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, Judaism believes that the Jews are God's chosen people. To whom, then, must sovereignty (hakimiyya) belong? To the Jews, of course. We have a clear example of this today in the State of Israel. They say, “We want what kind of state? A Jewish state.”",
+   "terms": [
+    "اليهودية",
+    "شعب الله المختار",
+    "الحاكمية",
+    "دولة إسرائيل"
+   ]
+  },
+  {
+   "start": 742.04,
+   "end": 766.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning, who is to rule it? It is not the Jewish religion. It is nationality (qawmiyya). This is a matter of nationality, not religion. By Jews they mean God's chosen people. These are the people entitled to rule. Likewise, when the Imam emerges, does he subscribe to the theory of God's chosen people or does he not?",
+   "terms": [
+    "الدين اليهودي",
+    "القومية",
+    "شعب الله المختار",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 766.04,
+   "end": 784.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does he believe in the supremacy of a particular school of thought (madhhab), or does he not? What do the Shi'a say? What? In other words, to whom must the government belong?",
+   "terms": [
+    "سيادة مذهب معين",
+    "الشيعة",
+    "الحكومة"
+   ]
+  },
+  {
+   "start": 784.04,
+   "end": 806.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose someone is a Sunni. Is he also entitled to become a minister or to be put in charge of a region, or is he not? Suppose the Imam sat down with him, explained the evidence to him, presented the arguments to him, and said, “This is the truth.” He replied, “With all due respect to you, I am nevertheless unconvinced, sir. I want to remain what? I want to adhere to my own school of thought.”",
+   "terms": [
+    "سني",
+    "الإمام",
+    "الأدلة",
+    "الحجج"
+   ]
+  },
+  {
+   "start": 806.04,
+   "end": 824.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this man entitled to hold office in the Imam's state or is he not? What do you say? What do you say? Think it over among yourselves. The Shi'a say he must establish whose state? The state of the Shi'a.",
+   "terms": [
+    "دولة الإمام",
+    "الشيعة",
+    "دولة الشيعة"
+   ]
+  },
+  {
+   "start": 824.04,
+   "end": 843.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In fact, the Shi'a have yet to tell us whether it is to be a state of the Akhbari Shi'a, the Usuli Shi'a, the philosophically inclined Shi'a, the Shi'a of the theological tradition, or the Shi'a of mystical gnosis ('irfan). Which Shi'a, sir? Or is it perhaps an altogether different form of Shi'ism? Which of these? Which one?",
+   "terms": [
+    "الأخبارية",
+    "الأصولية",
+    "الكلامية",
+    "العرفانية"
+   ]
+  },
+  {
+   "start": 843.04,
+   "end": 862.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I am saying we must set out. When we want to call upon people to believe in the Mahdi who is to come, someone will ask, “What is his program?” Is he entitled to ask or is he not? Yet you say, “If you do not believe in the Mahdi, may God cast you headlong, face down, into the fire of Hell!”",
+   "terms": [
+    "المهدي",
+    "نار جهنم"
+   ]
+  },
+  {
+   "start": 862.04,
+   "end": 880.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “My dear fellow, by God, I want to believe in him, but what is his project?” Is he entitled to ask or is he not? Now, you may have grown up in a society where you believe in the Mahdi without question. But to whom do you want to present your project?",
+   "terms": [
+    "المهدي",
+    "مشروع"
+   ]
+  },
+  {
+   "start": 880.04,
+   "end": 902.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the seven billion human beings on earth. Now suppose two hundred, three hundred, or five hundred million of them are Shi'a. You still have six and a half billion what? Human beings. You want to say to them, “Come, come to us, come to us!”",
+   "terms": [
+    "الشيعة"
+   ]
+  },
+  {
+   "start": 902.04,
+   "end": 919.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They ask, “On what grounds? What do you have to offer?” You say, “We have the project of Mahdism (mahdawiyya), which you do not have.” They ask, “What is his program when he appears?” You say, “His program when he appears is to kill nine out of every ten people, sir.”",
+   "terms": [
+    "المهدوية",
+    "يظهر"
+   ]
+  },
+  {
+   "start": 919.04,
+   "end": 939.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear or not. What? Is this idea not present in some of our narrative texts? If you ask the Sunnis, “This Mahdi who is to appear, which religion will he establish as supreme, sir?” what will they say? Shi'ism or the doctrine of the People of the Sunna and the Community (Ahl al-Sunna wa-l-Jama'a)?",
+   "terms": [
+    "نصوصنا الروائية",
+    "أهل التسنن",
+    "التشيع",
+    "أهل السنة والجماعة"
+   ]
+  },
+  {
+   "start": 939.04,
+   "end": 959.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is his project. Or is it otherwise? None of these, none of them. He grants everyone freedom of thought. Which of these is it? In other words, what is his intellectual program,",
+   "terms": [
+    "حرية فكرية",
+    "برنامجه الفكري"
+   ]
+  },
+  {
+   "start": 959.04,
+   "end": 984.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "his cultural program, his media program? This, my dear friends, must be determined under which heading? Under the fifth heading. Is this mission exclusive to a particular people, exclusive to a particular school of thought, or is it exclusive neither to a people nor to a school of thought or religion?",
+   "terms": [
+    "الثقافي",
+    "الإعلامي",
+    "الرسالة",
+    "مذهب معين"
+   ]
+  },
+  {
+   "start": 984.04,
+   "end": 989.04,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 989.04,
+   "end": 1008.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, my dear friends, as you clearly know, the first possibility is that it is exclusive to a particular people. That is Judaism. The second possibility is that it is exclusive to a particular school of thought. The Shi'a say Shi'ism, and what do the Sunnis say? Sunnism.",
+   "terms": [
+    "اليهودية",
+    "الشيعة",
+    "التشيع",
+    "التسنن"
+   ]
+  },
+  {
+   "start": 1008.04,
+   "end": 1027.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third possibility is that, no, he seeks to establish justice ('adl) for all humanity, whether people believe what he himself believes or believe what? Things in which he does not believe. Which of these is it?",
+   "terms": [
+    "إقامة العدل",
+    "البشرية"
+   ]
+  },
+  {
+   "start": 1027.04,
+   "end": 1044.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is his project, the project of this Mahdi who will emerge at the end of time (akhir al-zaman), or of the savior (munji) of whom you speak? The sixth heading. When will this idea be realized?",
+   "terms": [
+    "المهدي",
+    "آخر الزمان",
+    "المنجي",
+    "تحقق هذه الفكرة"
+   ]
+  },
+  {
+   "start": 1044.04,
+   "end": 1061.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This idea, this thesis, this project, this mission, when will it be realized? You might say to me, “Sayyid, what does this question mean?” The answer is that there are several possibilities.",
+   "terms": [
+    "الأطروحة",
+    "المشروع",
+    "الرسالة"
+   ]
+  },
+  {
+   "start": 1061.04,
+   "end": 1081.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first possibility holds that only when we are two bow lengths away, or even closer, to the end of humanity's lifespan will someone emerge. Who? This savior. How many years do the narrations (riwayat) speak of, sir? How many years?",
+   "terms": [
+    "قاب قوسين أو أدنى",
+    "عمر الإنسان",
+    "المنجي",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1081.04,
+   "end": 1100.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some say seven. Some say nine. At most, how many do they say? Seventy. So how much time is left between us and the Hereafter (akhira), sir? We are living through mere moments and seconds, because if we compare that with humanity's lifespan of tens of thousands of years, what do seventy years amount to, sir?",
+   "terms": [
+    "الآخرة",
+    "عمر الإنسان"
+   ]
+  },
+  {
+   "start": 1100.04,
+   "end": 1119.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are living through the very last moments and seconds of humanity's lifespan. He appears, and then what comes to an end? For God's sake, consider this thesis. For tens of thousands of years God has been at work,",
+   "terms": [
+    "عمر الإنسانية",
+    "الأطروحة"
+   ]
+  },
+  {
+   "start": 1119.04,
+   "end": 1138.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "sending tens of thousands of prophets (anbiya'), designated successors (awsiya'), and friends of God (awliya'), all so that humanity might experience divine justice ('adl ilahi) for a few seconds of its lifespan and then come to an end? Is that worth it or not? It certainly is not worth it.",
+   "terms": [
+    "الأنبياء",
+    "الأوصياء",
+    "الأولياء",
+    "العدل الإلهي"
+   ]
+  },
+  {
+   "start": 1138.04,
+   "end": 1156.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My God, if You want to bring us divine justice, and someone is to come and establish divine justice, at least let it happen in the middle of what? In the middle of the life of this world (dunya), halfway through it. If twenty thousand years have passed, then at least how long should humanity live afterward? Let it live another twenty thousand years.",
+   "terms": [
+    "العدل الإلهي",
+    "عالم الدنيا",
+    "البشرية"
+   ]
+  },
+  {
+   "start": 1156.04,
+   "end": 1174.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Surely humanity should not live for fifty thousand or a hundred thousand years and then experience what? Prosperity and divine justice for how long? Seven years, ten years, or seventy years. Yet this is the conception that currently prevails where?",
+   "terms": [
+    "الرفاه",
+    "العدل الإلهي"
+   ]
+  },
+  {
+   "start": 1174.04,
+   "end": 1194.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the thought of whom? Say it with me. In Shi'i thought. Shi'i thought holds that we are living through the final chapter of humanity's lifespan, and that he will emerge in the last seconds or years of this final chapter.",
+   "terms": [
+    "الفكر الشيعي",
+    "عمر البشرية"
+   ]
+  },
+  {
+   "start": 1194.04,
+   "end": 1212.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you should know that this is also the conception espoused by Hinduism. It is also espoused by Buddhism, and it is also the doctrine espoused by Zoroastrianism. Namely, that the Mahdi, or the promised savior (al-munji al-maw'ud),",
+   "terms": [
+    "الهندوسية",
+    "البوذائية",
+    "الزرادشتية",
+    "المنجي الموعود"
+   ]
+  },
+  {
+   "start": 1212.04,
+   "end": 1232.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "will emerge in the last hours or years of humanity's lifespan. I mean humanity, not the universe. Why? Because God may create other creatures after us. And beyond this Adam of yours there is what? Another Adam, or a thousand Adams. We are speaking of this lineage to which you and I belong.",
+   "terms": [
+    "عمر الإنسانية",
+    "الكون",
+    "آدم",
+    "النسل"
+   ]
+  },
+  {
+   "start": 1232.04,
+   "end": 1248.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second possibility says, “No, that is not how things are.” This second possibility, my dear friends, offers a very unusual, novel interpretation. It holds that, fundamentally, these narrations concerning Mahdism—pay close attention—",
+   "terms": [
+    "الاحتمال الثاني",
+    "تفسير",
+    "روايات المهدوية"
+   ]
+  },
+  {
+   "start": 1248.04,
+   "end": 1269.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "these narrations concerning Mahdism, whether in our tradition or in the traditions of others, are not tied to a particular time. Perhaps every hundred years, every two hundred years, every five hundred years, every thousand years, who appears? The Mahdi of that age. And what does he renew for the community? Its religion.",
+   "terms": [
+    "روايات المهدوية",
+    "مهدي ذلك الزمان",
+    "يجدد",
+    "دينها"
+   ]
+  },
+  {
+   "start": 1269.04,
+   "end": 1290.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does Mahdism refer to a particular individual or not? No, my dear fellow. Yes, it is embodied in an individual, embodied in an individual. But are there many such individuals or just one? There are many! You have confined it to what? To one individual. That is your own doctrinal position.",
+   "terms": [
+    "المهدوية",
+    "شخص معين",
+    "يتعدد",
+    "مذهبكم"
+   ]
+  },
+  {
+   "start": 1290.04,
+   "end": 1309.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then you will understand Mahdism in the history of Islamic thought. We had Mahdism in the Umayyad period. We had Mahdism in the Abbasid period, and so on, sir. We had Mahdism in Sudan, and so on, sir.",
+   "terms": [
+    "تاريخ الفكر الإسلامي",
+    "العهد الأموي",
+    "العهد العباسي",
+    "السودان"
+   ]
+  },
+  {
+   "start": 1309.04,
+   "end": 1329.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the eighties, even the Wahhabis had what? Mahdism. Juhayman, sir. What did he too claim? He said, “The Mahdi has appeared.” The very first time he took hold of the microphone in the Sacred Mosque in Mecca, sir, what did he say? He said, “This is the Mahdi you have been awaiting.”",
+   "terms": [
+    "الوهابية",
+    "جهيمان",
+    "المهدي",
+    "الحرم المكي"
+   ]
+  },
+  {
+   "start": 1329.04,
+   "end": 1349.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the basis of this, its intellectual basis? Its intellectual basis is that the Mahdi is a general concept (mafhum 'amm). Every hundred years, two hundred years, five hundred years, what happens? He comes to renew what has gone astray in this religion, on the strength of texts such as these.",
+   "terms": [
+    "المهدي",
+    "مفهوم عام",
+    "يجدد",
+    "النصوص"
+   ]
+  },
+  {
+   "start": 1349.04,
+   "end": 1364.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Musnad al-Musannaf al-Mu'allal, my dear friends. Narration number 16,757, transmitted from Abu 'Alqama, from Abu Hurayra, as far as I know, from the Messenger of God.",
+   "terms": [
+    "المسند المصنف المعلل",
+    "أبي علقمة",
+    "أبي هريرة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1364.04,
+   "end": 1376.04,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Indeed, God, Mighty and Majestic, sends to this Muslim community (umma) at the beginning of every hundred years someone who will renew for it”—what?—“its religion.”",
+   "terms": [
+    "الأمة",
+    "على رأس كل مئة سنة",
+    "يجدد لها دينها"
+   ]
+  },
+  {
+   "start": 1376.04,
+   "end": 1392.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That very person is the Mahdi of that age. So is there one Mahdi or are there many? Well? There are many. This, too, is a theory. That is the second possibility.",
+   "terms": [
+    "مهدي ذلك الزمان",
+    "المهدي",
+    "متعدد",
+    "الاحتمال الثاني"
+   ]
+  },
+  {
+   "start": 1392.04,
+   "end": 1410.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A third possibility says that we combine the two. We have someone who renews the religion at the beginning of every hundred years, two hundred years, or thousand years. And at the end of time, what happens? There is that final Mahdi who renews the entire world, sir. He renews religion on a worldwide scale.",
+   "terms": [
+    "آخر الزمان",
+    "المهدي الأخير",
+    "يجدد الدين"
+   ]
+  },
+  {
+   "start": 1410.04,
+   "end": 1427.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Your Mahdi, which Mahdi is he? Perhaps you accept the first theory, as is customary among the Shi'a. Perhaps someone else comes along, exercises independent reasoning (ijtihad), and says, “Sir, the Mahdi is what kind of concept? A general concept, sir.”",
+   "terms": [
+    "المهدي",
+    "الشيعة",
+    "يجتهد",
+    "مفهوم عام"
+   ]
+  },
+  {
+   "start": 1427.04,
    "end": 1439.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What, is this clear or not? What, are there some narrative texts that have this meaning? If you ask the traditionalists, this Mahdi who is going to appear, will he rule according to which religion, Mawlana? What do they say? Is it Shi'ism or the Sunna and the Community? It is your project. Or no? To this and that and that, he grants intellectual freedom to everyone, which of them? Meaning, what is his intellectual, cultural, and media program? This must be determined, my dear, in the fifth axis, huh? In the fifth axis, which is that this message is specific to a specific people, specific to a specific school of thought, or not to a people and not to what? A school of thought or religion? These, my dears, as you know clearly, and the first probability: specific to a specific people, the Jews. The second probability: a specific school of thought. The Shi'a say through Shi'ism, and the Sunna say through what? Tradition. The third probability: no, he wants to establish justice for humanity as a whole, whether the one who believes in what he believes in or believes in what he does not believe in—which of them? What is his project? The project of this Mahdi who will appear at the end of time, or the Savior whom you speak of? The sixth axis: What is the time for the realization of this idea? This idea, this thesis, this project, this message, when will it be realized? You say to me, 'Sayyid, this question means what?' The answer: There are several probabilities. The first probability says: After we experience two arcs or near the end of human life, who will emerge? This Savior, who the narrations say how many years, Mawlana? Huh? How many years? Some say seven. Some say nine. The maximum says what? Seventy. So between us and the other, how much is left, Mawlana? Meaning, we live the moments and seconds, because if we measure it to human life—tens of thousands—so seventy years, what is its value, Mawlana? Huh? We live the moments and the last seconds from the history of humanity, and it appears, and it ends what? Between you and Allah. This thesis? Allah, for tens of thousands of years, sent tens of thousands of prophets and successors and saints, so that humanity would live divine justice, counted seconds of its life, and it ends? Does it deserve this or not? It doesn't deserve it. My God, if you want to make a divine justice, and a person comes and establishes divine justice, let it be in the middle of what? The middle of the world, in its center. Meaning, if twenty thousand years pass, at least we live the rest of it, how much? Humanity? We live twenty thousand years. But not live fifty thousand years or one hundred thousand years, then you live what? Prosperity and divine justice, how much? Seven years, or ten years, or seventy years. So, this, and this is the thesis that is now standing, what? Huh? In the intellectual— Say it with me—in the Shi'i thought. Shi'i thought believes that we live the final chapter of human history, and he emerges in the final seconds or years of this final chapter. And let it be known to you, and this thesis is what the Hindus also say, and what the Buddhists also say, and what the Zoroastrian doctrine also says, and what is that the Mahdi or the promised Savior emerges in the hours or the last years of human—not the universe, because perhaps Allah creates other creatures after us, and behind your Adam this, what? Another Adam or a thousand Adams? No, I am talking about this lineage that you and I belong to. The second probability says: No, the matter is not like that. This second probability, my dears, has a strange, new interpretation. It says: Basically, these Mahdist narratives—listen to me well—these Mahdist narratives with us or with others, these are not tied to a specific time. Perhaps every one hundred years, every two hundred years, every five hundred years, every one thousand years, what appears? huh? A Mahdi of that time. And it renews for them what? Its religion. So is the Mahdist a specific person or not a specific person? No, my dear. Yes, he is embodied, he is embodied in a person, he is embodied in a person, but he is not limited to one. He is multiple. You limited him to one. This is your school of thought that limited him. And with that, you will understand, you, Mahdist in the history of Islamic thought: in the Umayyad era we have Mahdism, in the Abbasid era we have Mahdism, up to—my dear—in Sudan we have Mahdism, up to—my dear—in the eighties, the Wahhabis, what do they have? Mahdism. Al-Juhayman, my dear. And also the Da'wa, what? Huh? He appeared, the Mahdi. The first, the first thing our master received, the microphone in the Mecca sanctuary, Mawlana, what did he say? He said, 'This is the Mahdi whom you are waiting for.' This is its basis, what? Its intellectual basis. The intellectual basis is that the Mahdi is a general concept, and every one hundred years, two hundred years, five hundred years, what? Huh? Comes to renew who deviated from this religion. Based on such texts. The transmitted, the compiled, the authenticated, my dears. Rule of narration number 15,757 from Abi Alqama from Abi Hurayra, as far as I know from the Messenger of Allah, that Allah, the Majestic and Exalted, sends to this community at the head of every one hundred years one who renews for it its religion. He is, he is, and the Mahdi of that time. So is the Mahdi one or multiple? Multiple. This is a theory, this is the second probability. A third probability says: We gather between them. We also have at every head of one hundred years, two hundred years, one thousand years, one who renews. And the end of time is what? huh? That Mahdi, the last one, who renews the world as a whole, Mawlana, renews the religion on the level of the world. Your Mahdi, which Mahdi? Perhaps you accept the first theory, as is customary among the Shi'a. Perhaps another person comes and strives, saying, Mawlana, the Mahdi is a concept, what? General, Mawlana. One of its manifestations: Who? Mahdi, son of Fatima, Mawlana. What is objectionable in that? This is an interpretation of these texts.",
+   "text": "Who is one of its instances (masadiq)? The Mahdi from among the descendants of Fatima, sir. What objection could there be to that? This, too, is an interpretation of these texts.",
    "terms": [
-    "المهدية",
-    "المنجي الموعود",
-    "الروايات المهدوية",
-    "التشيع"
+    "مصاديقه",
+    "مهدي ولد فاطمة",
+    "تفسير",
+    "النصوص"
    ]
   },
   {
    "start": 1439.78,
-   "end": 1480.78,
+   "end": 1451.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What is our answer? What is our stance? The eighth, ah, which eighth, Mawlana? [Audience replies: The seventh.] The seventh, bily. The eighth, seventh, bily.",
+   "text": "What is our answer? What is our position? The next issue… Which issue was that, sir?",
    "terms": [
-    "المحور",
-    "المولانا"
+    "المحور"
    ]
   },
   {
-   "start": 1480.78,
+   "start": 1451.78,
+   "end": 1452.78,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The seventh.",
+   "terms": []
+  },
+  {
+   "start": 1452.78,
+   "end": 1455.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pardon? The seventh. The eighth issue.",
+   "terms": []
+  },
+  {
+   "start": 1455.78,
+   "end": 1456.78,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The seventh.",
+   "terms": []
+  },
+  {
+   "start": 1456.78,
+   "end": 1465.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The… yes, the seventh issue.",
+   "terms": [
+    "المحور السابع"
+   ]
+  },
+  {
+   "start": 1465.78,
+   "end": 1484.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On one assumption, Mahdism (al-mahdawiyya) is a social phenomenon, meaning the establishment of justice. That is, humanity reaches a stage at which it elects someone who then leads it toward what? Universal social justice.",
+   "terms": [
+    "المهدوية",
+    "حالة اجتماعية",
+    "إقامة العدل",
+    "العدل الاجتماعي العام"
+   ]
+  },
+  {
+   "start": 1484.78,
+   "end": 1504.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On another assumption, as we discussed earlier, Mahdism is embodied in a particular individual. Now, on the hypothesis of a particular individual, or the theory of a particular individual, what is this particular individual's relationship to the unseen (al-ghayb)?",
+   "terms": [
+    "المهدوية",
+    "شخص معين",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 1504.78,
    "end": 1520.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Sometimes we assume that the Mahdist state is a social state—meaning the establishment of justice, meaning that humanity reaches a stage where it selects a person and leads it to social justice in general. And another la, as advanced, that the Mahdist is a specific person. This specific person, based on the hypothesis of the specific person or the theory of the specific person, what is his relation to the unseen?",
+   "text": "How many theories are there here? How many? Several theories, my dear friends. There are indeed several theories.",
    "terms": [
-    "المهدوية",
-    "المهدوي",
-    "العدل الاجتماعي"
+    "نظريات"
    ]
   },
   {
    "start": 1520.78,
-   "end": 1573.78,
+   "end": 1547.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The first probability or the first theory: a person with no relation to God and the unseen. Rather, he is a scholar from among you and I now in our time, huh? We have an opinion, we have a reading, and we have independent juristic reasoning (ijtihad), meaning we are connected directly by God the Exalted, we take the orientations from Him directly. And this is the theory of Ahl al-Sunna. The theory of Ahl al-Sunna believe in the Mahdi, but which Mahdi? Connected by God or not connected by God? He says, no, a scholar, Mawlana, from the scholars, from the descendants of Fatima from the Ahl al-Bayt, but he is connected to the unseen like the Prophet, or not connected?",
+   "text": "The first possibility, or the first theory, is that fundamentally he has no direct relationship with God and the unseen. He is simply a scholar among other scholars. You and I today, in our own time, have our own opinions, our own interpretations, and exercise our own independent juristic reasoning (ijtihad). Does that mean we are directly connected to God Most High and receive instructions directly from Him?",
+   "terms": [
+    "الغيب",
+    "عالم",
+    "قراءة",
+    "اجتهاد"
+   ]
+  },
+  {
+   "start": 1547.78,
+   "end": 1569.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the Sunni theory, the theory of the Sunnis (Ahl al-Sunna). They believe in the Mahdi, but which Mahdi? One who is connected to God or one who is not? They say, no, sir, he is a scholar among the scholars, a descendant of Fatima, a member of the Ahl al-Bayt (the Prophet's household). But is he connected to the unseen as the Prophet was, or is he not? He is not.",
    "terms": [
     "أهل السنة",
     "المهدي",
+    "فاطمة",
     "أهل البيت"
    ]
   },
   {
-   "start": 1573.78,
-   "end": 1638.78,
+   "start": 1569.78,
+   "end": 1599.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Not connected. The second probability: No. Connected by revelation and the unseen and by God, like the connection of the Prophet, except that he has no shari'a, and this human, what? Does not have a new shari'a. And this is the theory of who? Whose theory is this? The theory of the Imami Shi'a. Of course, of course, based on what has preceded from the previous axes, he is correct and a follower of the Shari'a of his grandfather, but with the version that his grandfather applied or with another version? Huh?",
+   "text": "The second possibility is that, on the contrary, he is connected to revelation (wahy), the unseen, and God just as the Prophet was. The difference between them, however, is that the Prophet has a Sacred Law (Shari'a), whereas this individual has what? He has no new Sacred Law.",
+   "terms": [
+    "الوحي",
+    "الغيب",
+    "النبي",
+    "شريعة"
+   ]
+  },
+  {
+   "start": 1599.78,
+   "end": 1620.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whose theory is this? Whose theory is it? The theory of the Imami Shi'a. Of course, in light of the issues we discussed previously, it is true that he follows the Sacred Law of his forefather. But does he follow the version that his forefather put into practice, or another version?",
    "terms": [
     "الشيعة الإمامية",
-    "المهدي",
-    "الشريعة"
+    "شريعة جده",
+    "النسخة"
    ]
   },
   {
-   "start": 1638.78,
-   "end": 1697.78,
+   "start": 1620.78,
+   "end": 1639.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What do you say? Huh? Also on the building, on the axis. Then this new version by revelation from God or by his ijtihad? Which of them? I don't know, is it clear or not? All these are axes and questions that we must answer so that we give the project clearly to the world. Either he accepts it, so we bring the era of the appearance and realization of this project and message closer, or what? He rejects it, and if he rejects it, does he appear or not appear? He does not appear, because from the pillars and from the pillars of his appearance is that humanity is prepared to accept his guidance.",
+   "text": "Well? What do you say? Again, that depends on the position one adopts on that issue. Then, does this new version come through revelation from God or through his own independent juristic reasoning? Which of the two?",
    "terms": [
-    "المهدي",
+    "المبنى",
+    "النسخة الجديدة",
+    "وحي",
+    "اجتهاده"
+   ]
+  },
+  {
+   "start": 1639.78,
+   "end": 1657.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether this is clear. These are all issues and questions that we must answer so that we can present the project clearly to the world. Either the world accepts it, in which case we bring closer the time when this project and message will emerge and be realized, or what? It rejects it.",
+   "terms": [
     "المشروع",
-    "الظهور"
+    "الظهور",
+    "الرسالة"
    ]
   },
   {
-   "start": 1697.78,
-   "end": 1761.78,
+   "start": 1657.78,
+   "end": 1674.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "If we do not give a useful and attractive reading to others, are we presenting light or are we delaying the appearance of Mawlana, delaying the appearance from where we do not feel? And if we give a negative reading, we are a cause, what? In delaying the appearance, perhaps for centuries, Mawlana. So the second probability: that he is God's caliph on His earth, and he is one of the twelve caliphs, which is the theory of whom? The Shi'a, and the theory of Ahl al-Sunna also. Be aware, the Wahhabis believe that the Mahdi whom they wait for, did not the Messenger of God say, 'Caliphs after twelve'? They say, 'Who is the caliph? The twelfth.'",
+   "text": "And if it rejects it, will he appear or not? He will not appear, because one of the essential conditions, one of the very pillars of his appearance (zuhur), is that humanity be ready to accept his leadership.",
    "terms": [
-    "الخلافة",
+    "الظهور",
+    "البشرية",
+    "قيادته"
+   ]
+  },
+  {
+   "start": 1674.78,
+   "end": 1693.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when we fail to offer an interpretation that is useful and attractive to others, are we hastening his appearance or delaying it, sir? We are delaying his appearance without realizing it. And if we offer a negative interpretation, we may be the cause of what? Of delaying his appearance, perhaps for centuries, sir.",
+   "terms": [
+    "قراءة",
+    "الظهور",
+    "قراءة سلبية",
+    "تأخير الظهور"
+   ]
+  },
+  {
+   "start": 1693.78,
+   "end": 1712.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles the matter. So the second possibility is that he is God's vicegerent (khalifa) on His earth and one of the twelve successors. Whose theory is that? The Shi'a's, and the Sunnis' theory as well.",
+   "terms": [
+    "خليفة الله",
+    "الخلفاء الاثني عشر",
+    "الشيعة",
+    "السنة"
+   ]
+  },
+  {
+   "start": 1712.78,
+   "end": 1718.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For your information, the Wahhabis, too, believe that the Mahdi whom they await… Did the Messenger of God not say,",
+   "terms": [
+    "الوهابية",
     "المهدي",
-    "ابن كثير",
-    "ابن حجر"
+    "رسول الله"
    ]
   },
   {
-   "start": 1761.78,
-   "end": 1813.78,
+   "start": 1718.78,
+   "end": 1721.78,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“My successors after me are twelve”?",
+   "terms": [
+    "خلفائي من بعدي اثنا عشر"
+   ]
+  },
+  {
+   "start": 1721.78,
+   "end": 1743.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "But they do not stipulate this golden chain that we believe in, that he is the son of Imam al-Hasan al-Askari, Mawlana. This is what Ibn Kathir states, and this is what Ibn Hajar [al-Haythami] Mawlana, [or rather] Salih bin al-Haythami Mawlana, state: that the Mahdi is the twelfth caliph of the caliphs of the Prophet. But he is on the first probability, which is that he is connected or not connected? We say, what? Connected by the unseen to the limit of the Prophet's connection by the unseen.",
+   "text": "They say he is which successor? The twelfth. But they do not stipulate this golden chain of descent in which we believe, namely, that he is the son of Imam al-Hasan al-'Askari, sir. Ibn Kathir states this explicitly, and so does Ibn 'Uthaymin, sir, Salih ibn 'Uthaymin.",
+   "terms": [
+    "السلسلة الذهبية",
+    "الإمام الحسن العسكري",
+    "ابن كثير",
+    "صالح بن عثيمين"
+   ]
+  },
+  {
+   "start": 1743.78,
+   "end": 1762.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They explicitly state that the Mahdi is the twelfth of the Prophet's successors. But they understand him according to the first possibility. That is, is he connected or is he not connected? What do we say? He is connected to the unseen to the same degree that the Prophet was connected to the unseen.",
    "terms": [
     "المهدي",
-    "ابن كثير",
-    "ابن حجر",
-    "الخليفة الثاني عشر"
+    "الخليفة الثاني عشر",
+    "خلفاء النبي",
+    "الغيب"
    ]
   },
   {
-   "start": 1813.78,
-   "end": 1870.78,
+   "start": 1762.78,
+   "end": 1781.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The third probability: that he is one of the three panaceas. Which theory is this? The Christian one, because they say, 'The one who will come at the end of time, who is he? The Savior, the Messiah.' And the Messiah, what does the Messiah represent? What? The son of God, Mawlana. The son of God. One of the three panaceas. These said, 'The Messiah is the son of God,' while some said, 'Uzayr is, what?' The son of God. So that's the theory. This is the theory. So he is not only, Mawlana, connected by the unseen, but he is a part of this divine system. I don't know how to express it, Mawlana. Because he is one of these three.",
+   "text": "The third possibility is that he is one of the three hypostases (aqanim). Which theory is this? The Christian one. For they say, who is it that will come at the end of time? The savior, Christ. And what does Christ represent? What?",
    "terms": [
-    "المسيح",
+    "الأقانيم الثلاثة",
+    "المسيحية",
+    "المنجي",
+    "المسيح"
+   ]
+  },
+  {
+   "start": 1781.78,
+   "end": 1800.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Son of God, sir. The Son of God, of course, one of the three hypostases. These people said, “Christ is the Son of God,” and those others said, “Ezra is” what? “The Son of God.” That settles it. This, too, is a theory.",
+   "terms": [
     "ابن الله",
-    "الأقانيم الثلاثة"
+    "الأقانيم الثلاثة",
+    "المسيح",
+    "عزير"
    ]
   },
   {
-   "start": 1870.78,
+   "start": 1800.78,
+   "end": 1814.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, sir, he is more than merely connected to the unseen. He is part of this divine order. I don't quite know what to call it, sir, since he is one of these three.",
+   "terms": [
+    "الغيب",
+    "المنظومة الإلهية"
+   ]
+  },
+  {
+   "start": 1814.78,
+   "end": 1837.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth theory. Whose theory is it, sir? The theory of those who uphold the individual unity of existence (wahdat al-wujud al-shakhsiyya). Who do those who uphold the individual unity of existence believe this person to be? Well?",
+   "terms": [
+    "وحدة الوجود الشخصية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1837.78,
+   "end": 1858.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is He, and yet he is not He. Part of what? If you recall our discussions in the dialogue with atheists, we explained the conception of the unity of existence. So he is part of this existence, sir. Or he is the most perfect manifestation (mazhar) of the divine names and attributes.",
+   "terms": [
+    "الحوار مع الملحدين",
+    "وحدة الوجود",
+    "المظهر الأتم",
+    "الأسماء والصفات الإلهية"
+   ]
+  },
+  {
+   "start": 1858.78,
+   "end": 1871.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear, my dear friends. You too, sir, when you present your thesis in full, must do what? You must answer the questions raised by this issue.",
+   "terms": [
+    "الأطروحة",
+    "المحور"
+   ]
+  },
+  {
+   "start": 1871.78,
+   "end": 1888.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The seventh issue. That was the seventh issue. The eighth issue. What are the roots of this thesis concerning the existence of a savior?",
+   "terms": [
+    "المحور الثامن",
+    "جذور هذه الأطروحة",
+    "المنجي"
+   ]
+  },
+  {
+   "start": 1888.78,
+   "end": 1905.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, if you recall what we said earlier, we said—please follow me closely—we said that this thesis is found in religions of both divine and human origin.",
+   "terms": [
+    "الأطروحة",
+    "الأديان الإلهية",
+    "الأديان البشرية"
+   ]
+  },
+  {
+   "start": 1905.78,
    "end": 1925.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The fourth theory: theory of whom, Mawlana? Huh? The theory of the proponents of the unity of personal existence. Those proponents of the unity of personal existence believe, 'Who is this person?' Huh? He is He, and he is not He. Part, what? If you remember the discussions of the dialogue with the materialists, we explained the concept of the unity of existence. So he is a part of this of this existence, Mawlana. Or he is the most sublime manifestation for the divine names and attributes.",
+   "text": "Buddhism, for example, is not necessarily a religion of divine origin, but it is a religion in which people today believe. Hinduism is not necessarily what? A religion of divine origin. But it is a religion in which people believe.",
    "terms": [
-    "وحدة الوجود",
-    "وحدة الوجود الشخصية"
+    "البوذائية",
+    "الهندوسية",
+    "دين إلهي"
    ]
   },
   {
    "start": 1925.78,
-   "end": 1996.78,
+   "end": 1948.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I don't know whether this is clear to you or not, my dear. This necessarily means that you, as Mawlana, when you present your thesis, completely what? This axis answers your questions. The seventh axis—this is the seventh axis, the eighth axis. What are the roots of this thesis for the existence of the Savior? My dear, if you remember what preceded, we said—let your mind be with me—we said that this thesis exists in the divine and human religions. Not necessarily—meaning, not necessarily that Buddhism is a divine religion, but a religion that people believe in. Hinduism, not necessarily what? A divine religion, but a religion that people believe in.",
+   "text": "That is why, when we discussed this, we said that when we come to Christianity, Judaism, and Islam, we say that these are what kind of religions? Religions of divine origin. When we come to Confucianism, Buddhism, and so on, what do we say these are? Religions that are not of divine origin. They are religions of human origin. Pay close attention.",
    "terms": [
-    "المنجي",
-    "الديانات",
-    "البوذية",
-    "الهندوسية"
+    "المسيحية",
+    "اليهودية",
+    "الإسلام",
+    "الكونفشيوسية"
    ]
   },
   {
-   "start": 1996.78,
+   "start": 1948.78,
+   "end": 1967.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or it may fundamentally have nothing religious about it at all, having instead a material dimension, as in Marxism. Marxism holds that ultimately we will reach a day when the promised paradise will come about here on earth. Is that not so?",
+   "terms": [
+    "بعد مادي",
+    "الماركسية",
+    "الجنة الموعودة"
+   ]
+  },
+  {
+   "start": 1967.78,
+   "end": 1983.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There will no longer be class divisions, injustice, exploitation, or monopoly. Is that not so? The very same characteristics they ascribe to their promised age are those we ascribe to whose age? The age of this savior.",
+   "terms": [
+    "طبقية",
+    "استغلال",
+    "احتكار",
+    "العصر الموعود"
+   ]
+  },
+  {
+   "start": 1983.78,
+   "end": 2000.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are its roots among these people? Where did this idea come from? My dear friends, there are four theories. The first theory says…",
+   "terms": [
+    "جذورها",
+    "نظريات أربعة",
+    "النظرية الأولى"
+   ]
+  },
+  {
+   "start": 2000.78,
+   "end": 2024.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Awaiting the savior (intizar al-munji) is a hope that has occupied the human mind ever since humankind came into existence on earth. Now, how did humankind come into existence? Through material causes? Through divine agency? Did God create this in human nature (fitra)? In any event, this hope keeps coming to mind.",
+   "terms": [
+    "انتظار المنجي",
+    "أمل",
+    "الإنسان",
+    "فطرة"
+   ]
+  },
+  {
+   "start": 2024.78,
+   "end": 2040.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What strengthens this hope is the misfortunes that human beings experience. You see that when misfortunes befall someone, how does he console himself psychologically, my dear friends? He says, “God willing, one day…” What?",
+   "terms": [
+    "الأمل",
+    "المصائب",
+    "نفسيا"
+   ]
+  },
+  {
+   "start": 2040.78,
+   "end": 2041.78,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "There will be relief.",
+   "terms": [
+    "تفرج"
+   ]
+  },
+  {
+   "start": 2041.78,
+   "end": 2042.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pardon?",
+   "terms": []
+  },
+  {
+   "start": 2042.78,
+   "end": 2043.78,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "There will be relief.",
+   "terms": [
+    "تفرج"
+   ]
+  },
+  {
+   "start": 2043.78,
    "end": 2058.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore we spoke. We said, 'When we come to Christianity, Judaism, and Islam, we say these are religions, what? Divine.' Whereas when we come to Confucianism, Buddhism, and, and, and so on, we say these are, what? Religions that are not divine, but rather human religions. Pay attention well. Or, fundamentally, not even a religion, but a materialistic dimension like Marxism. Marxism believes that, in the end, we will reach a day on the earth where paradise promised will happen. Isn't that so? After that, there is no stratification, no injustice, no exploitation, no monopoly, isn't that so? It is the same attributes that they give to the promised age, which is what we give to the age of whom? The Savior.",
+   "text": "“There will be relief.” Well said. Even if he is hovering between life and death, if he believes in God, he says, “God willing, God will find us some way to make things easier.”",
    "terms": [
-    "الديانات السماوية",
-    "الديانات البشرية",
-    "الماركسية"
+    "تفرج",
+    "الموت والحياة",
+    "معتقد بالله"
    ]
   },
   {
    "start": 2058.78,
-   "end": 2131.78,
+   "end": 2062.78,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What are its roots among these? This is the question from where it was found. My dear, there are four theories. The first theory says: expectation of the savior is a hope that haunts man since he was found on earth. Now, how was he found? Materially, divinely? God created him in a period. It haunts him and reinforces this hope the calamities that man lives through. And you find man, when he is afflicted with calamities, consoles himself with what? Psychologically, my dear. He says, 'Insha'Allah, tomorrow, what? [Audience replies: Relief comes.] Huh? [Audience replies: Relief comes, excellent.]",
+   "text": "In other words, if we wish to speak in the language of the Qur'an,",
    "terms": [
-    "المنجي",
-    "الابتلاءات",
-    "الفرج"
+    "القرآن"
    ]
   },
   {
-   "start": 2131.78,
+   "start": 2062.78,
+   "end": 2065.78,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, with hardship comes ease.” [al-Sharh 94:6]",
+   "terms": [
+    "العسر",
+    "يسرا"
+   ]
+  },
+  {
+   "start": 2065.78,
+   "end": 2084.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He hopes for that. It is a hope that keeps coming to mind, whether for an individual or what? For a group. For this hope may come to a person as an individual, because he himself is afflicted, he has problems, he is oppressed, his rights are being denied.",
+   "terms": [
+    "أمل",
+    "فرد",
+    "جماعة",
+    "مظلوم"
+   ]
+  },
+  {
+   "start": 2084.78,
+   "end": 2100.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he says, “God willing.” He hopes for this. He hopes for it. It is a hope that plays upon the human mind. If you recall, we raised this point earlier. We asked whether this hope is positive or negative.",
+   "terms": [
+    "أمل",
+    "فكر الإنسان",
+    "إيجابي",
+    "سلبي"
+   ]
+  },
+  {
+   "start": 2100.78,
+   "end": 2117.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some might say it is what? Negative. Others might say what? Positive. Why positive? They say that without this hope, a person becomes despondent and takes his own life, as happens with some people, sir. That is why they say it is positive.",
+   "terms": [
+    "الأمل",
+    "محبط",
+    "ينتحر",
+    "إيجابي"
+   ]
+  },
+  {
+   "start": 2117.78,
+   "end": 2132.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other person says, “No, it is negative!” Because when someone says, “God willing, such and such will happen,” does he take action or does he not? Well? He shirks taking action, sir. We have to answer this. As we said, it is one of the questions we raised in detail.",
+   "terms": [
+    "سلبي",
+    "يتحرك",
+    "يتقاعس"
+   ]
+  },
+  {
+   "start": 2132.78,
+   "end": 2148.78,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the first possibility is that the roots of this theory, or this project that occupies the human mind, lie in the hope a person experiences when misfortunes befall him, and so on and so forth.",
+   "terms": [
+    "الاحتمال الأول",
+    "النظرية",
+    "الأمل",
+    "المصائب"
+   ]
+  },
+  {
+   "start": 2148.78,
    "end": 2157.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So he, even if he was between death and life, says, if he believes in God, he says, 'Insha'Allah, God will find a way for us, for relief to make matters easy.' That is, in other words, if we want to speak in the language of the Qur'an, 'Indeed, with hardship comes ease' [al-Sharh 94:6]. Hope is something that haunts an individual, whether he is a group or what? Or a community. Because this hope may haunt the human being, and he is a single individual, because he is afflicted, he is a victim, he has problems, he is wronged, his rights are usurped. So he says, 'Insha'Allah,' he has this hope. This hope tickles human thought. And this, if you remember what we previously put forward, we said, 'Is this hope positive or negative?'",
+   "text": "You might say, “Well, human beings have now managed to control nature. They have managed to harness nature for their own benefit.” The answer is, where did this idea begin?",
    "terms": [
-    "القرآن",
-    "العسر",
-    "اليسر",
-    "الأمل"
+    "الطبيعة",
+    "يسخر",
+    "الفكرة"
    ]
   },
   {
    "start": 2157.81,
-   "end": 2162.81,
+   "end": 2176.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "let us say, positive or negative? Wait.",
-   "terms": []
+   "text": "Did it begin when human beings had mastery over nature or when they were subject to nature? When they were subject to nature. Naturally, then, this idea was powerful. Subsequent generations of humanity inherited it from one another.",
+   "terms": [
+    "الطبيعة",
+    "الأجيال الإنسانية"
+   ]
   },
   {
-   "start": 2162.81,
-   "end": 2173.81,
+   "start": 2176.81,
+   "end": 2192.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In the previous session, we concluded that it is a positive hope.",
-   "terms": []
+   "text": "The second possibility is that this is no mere hope that comes to a person's mind. No. Every human being, even someone who currently has no particular difficulties and leads an average life... When I say “human being,” I mean whether as an individual or as what?",
+   "terms": [
+    "الاحتمال الثاني",
+    "الأمل",
+    "الإنسان"
+   ]
   },
   {
-   "start": 2173.81,
-   "end": 2179.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now, let us examine the second point.",
-   "terms": []
-  },
-  {
-   "start": 2179.81,
-   "end": 2184.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is this hope a factor of escape or a factor of motivation?",
-   "terms": []
-  },
-  {
-   "start": 2184.81,
+   "start": 2192.81,
    "end": 2193.81,
-   "speaker": "al-Haydari",
+   "speaker": "Audience",
    "kind": "speech",
-   "text": "Let us return to the historical and sociological roots of this concept.",
-   "terms": []
+   "text": "A society.",
+   "terms": [
+    "مجتمع"
+   ]
   },
   {
    "start": 2193.81,
-   "end": 2200.81,
+   "end": 2213.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Where does this idea come from?",
-   "terms": []
-  },
-  {
-   "start": 2200.81,
-   "end": 2211.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Some say: It is an illusion created by human beings to console themselves in the face of suffering and despair.",
-   "terms": []
-  },
-  {
-   "start": 2211.81,
-   "end": 2222.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is it merely a psychological construct, or does it have an objective reality?",
-   "terms": []
-  },
-  {
-   "start": 2222.81,
-   "end": 2230.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is a critical question in the philosophy of religion and sociology.",
-   "terms": []
-  },
-  {
-   "start": 2230.81,
-   "end": 2238.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Those who view religion as a projection of human desires argue that the idea of the Mahdi is a psychological projection.",
-   "terms": []
-  },
-  {
-   "start": 2238.81,
-   "end": 2248.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "They argue that because humanity suffers from injustice and oppression, it projects an ideal savior who will establish absolute justice.",
-   "terms": []
-  },
-  {
-   "start": 2248.81,
-   "end": 2255.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Therefore, this belief is a product of human wishful thinking.",
-   "terms": []
-  },
-  {
-   "start": 2255.81,
-   "end": 2264.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "However, is this sufficient to dismiss the truth of the doctrine?",
-   "terms": []
-  },
-  {
-   "start": 2264.81,
-   "end": 2271.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Not necessarily. Many profound human truths originate from deep psychological needs.",
-   "terms": []
-  },
-  {
-   "start": 2271.81,
-   "end": 2281.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "For instance, the human quest for meaning, justice, and eternity arises from fundamental existential questions.",
-   "terms": []
-  },
-  {
-   "start": 2281.81,
-   "end": 2290.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Does the psychological origin of an idea invalidate its objective truth?",
-   "terms": []
-  },
-  {
-   "start": 2290.81,
-   "end": 2299.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In epistemology, this is known as the genetic fallacy.",
-   "terms": []
-  },
-  {
-   "start": 2299.81,
-   "end": 2307.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The fact that an idea satisfies a human psychological need does not mean it lacks objective reality.",
-   "terms": []
-  },
-  {
-   "start": 2307.81,
-   "end": 2316.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "On the contrary, it may indicate that human nature is attuned to higher realities.",
-   "terms": []
-  },
-  {
-   "start": 2316.81,
-   "end": 2327.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Thus, the doctrine of the expected savior is not merely a comforting illusion, but a reflection of a deeper cosmic truth.",
-   "terms": []
-  },
-  {
-   "start": 2327.81,
-   "end": 2337.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "It aligns with the teleological structure of existence, where history moves toward a purposeful culmination.",
-   "terms": []
-  },
-  {
-   "start": 2337.81,
-   "end": 2347.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Therefore, the belief in the Mahdi is a dynamic force that drives human history forward.",
-   "terms": []
-  },
-  {
-   "start": 2347.81,
-   "end": 2356.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "It inspires resistance against oppression and sustains the struggle for justice.",
-   "terms": []
-  },
-  {
-   "start": 2356.81,
-   "end": 2365.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Without such hope, human societies would succumb to fatalism and despair.",
-   "terms": []
-  },
-  {
-   "start": 2365.81,
-   "end": 2374.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Thus, this belief serves as a vital catalyst for civilizational progress.",
-   "terms": []
-  },
-  {
-   "start": 2374.81,
-   "end": 2382.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "It transforms passive suffering into active anticipation and constructive action.",
-   "terms": []
-  },
-  {
-   "start": 2382.81,
-   "end": 2391.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In conclusion, the doctrine of the Mahdi is not a sign of weakness, but a wellspring of enduring strength for humanity.",
-   "terms": []
-  },
-  {
-   "start": 2879.23,
-   "end": 2922.23,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is what those who believe in what? In the appearance of what? The promised Mahdi, say. They say a global state will emerge, anchored in faith. They argue that this is the very sunna of history, the inviolable law of history from which there is no escape. This is their theory, and within it, any ethnic chauvinism and the drift towards conflict are negated. Peace will govern the world, and this state will govern the world as a global authority directing the affairs of the world for the benefit of all without distinction.",
-   "terms": [
-    "المهدي",
-    "السنة",
-    "التاريخ"
-   ]
-  },
-  {
-   "start": 2922.23,
-   "end": 2964.23,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now, between you and me, if you want to explain the materialist society, is this explanation any better? It shares the same properties, does it not? It is founded on the basis of faith: everyone is equal, rights and chauvinism do not exist, war does not exist, and there is a complete peace. So why is the materialist version preferred? Furthermore, it is the duty of Western humanity to extend to others among its brethren in humanity a sharing of its material abundance—meaning social justice. Thus, Western civilization becomes the metropolis of the world.",
+   "text": "A society. Do not imagine that I am speaking exclusively of individuals, because what is society a collection of? This collective mind has an effect, too. The idea is that this is no mere hope that comes to a person's mind, such that it would take on a psychological dimension. No, it is a goal for whose attainment human beings make plans.",
    "terms": [
     "المجتمع",
-    "المادي",
-    "العدل الاجتماعي"
+    "العقل الجمعي",
+    "البعد النفسي",
+    "الهدف"
    ]
   },
   {
-   "start": 2964.23,
-   "end": 2982.23,
+   "start": 2213.81,
+   "end": 2231.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now if you ask Twelvers, 'On what basis do you say this?' they will reply, 'These are the laws of history. I have read twenty-eight civilizations in the four existing volumes. This law says that, much like mathematics—if you have such laws—this law says humanity will eventually reach this state.'",
+   "text": "You may be quite satisfied with your present circumstances. But do you also have aspirations or not? Do you not aspire, when you currently possess ten, to have how much? A hundred! A thousand! Are you entitled to that or not?",
    "terms": [
-    "حضارة",
-    "التاريخ"
+    "الطموح"
    ]
   },
   {
-   "start": 2982.23,
-   "end": 3025.23,
+   "start": 2231.81,
+   "end": 2247.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Of course, this is setting aside the third theory, which states that ambition is never thwarted; rather, it states that ambition will indeed be fulfilled, but through what? Through what ideology? Through what thought? Western civilization? What do you say? Ha? No, no, the news-based theory. After this, one might consider the foundational theory, the discursive theory, the Sunni theory, or the Christian-Jewish theory. So, theory is just theory, dear listeners. This is also—what? The third theory, dear listeners.",
+   "text": "In other words, you aspire to the virtuous city (al-madina al-fadila), whether it be Plato's Republic, al-Farabi's conception, or whatever it may be. So it is a goal for whose attainment human beings make plans.",
    "terms": [
-    "نظرية",
-    "الأيديولوجيا",
-    "الحضارة الغربية"
+    "المدينة الفاضلة",
+    "جمهورية أفلاطون",
+    "الفارابي"
    ]
   },
   {
-   "start": 3025.23,
-   "end": 3051.23,
+   "start": 2247.81,
+   "end": 2263.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Listen carefully. The fourth theory is that, dear friend, it is not merely hope—or suppose, hope—suppose ambition, a goal, suppose the laws of history, but everyone has a relationship with it. This is a divine promise made to humanity.",
+   "text": "Pay close attention. Human beings make plans for its attainment, whether individually or collectively, whether the goal is material or spiritual, and whether it is realized or remains unrealized.",
    "terms": [
-    "نظرية",
-    "أمل",
-    "هدف"
+    "فرد",
+    "جماعة",
+    "ماديا",
+    "معنويا"
    ]
   },
   {
-   "start": 3051.23,
-   "end": 3069.23,
+   "start": 2263.81,
+   "end": 2277.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "We have a relationship with it. And who is more truthful than God in statement? Ha? It is stated:",
+   "text": "Does every aspiration and goal for whose attainment a person makes plans necessarily have to be realized? Fundamentally... Keep your minds focused on what I am saying, my dear friends.",
    "terms": [
-    "الله",
-    "قيل"
+    "الطموح",
+    "الهدف"
    ]
   },
   {
-   "start": 3069.23,
-   "end": 3102.23,
+   "start": 2277.81,
+   "end": 2295.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "\"And We have already written in the book [of Psalms] after the [previous] mention that the land is inherited by My righteous servants.\" [al-Anbiya 21:105].",
+   "text": "Do not say, “What is this Sayyid going to do to us later on the subject of the Mahdi?” No, no, no! I am speaking in general terms for now. Pay close attention. Fundamentally, human beings are constituted in a particular way, whether it was God who constituted them or nature or matter, depending on one's premises and worldview.",
    "terms": [
-    "الزبور",
-    "الصالحون",
-    "العباد"
+    "المهدي",
+    "الطبيعة",
+    "المادة",
+    "المبنى"
    ]
   },
   {
-   "start": 3102.23,
-   "end": 3131.23,
+   "start": 2295.81,
+   "end": 2317.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now, the philosophy of history—you may call it the philosophy of history, call it a goal, call it hope, call whatever you wish—nevertheless, this is one thing I promise you: this earth will be governed by whom? Righteous servants.",
+   "text": "They are always thinking of the highest degrees of growth and perfection and the loftiest goals. That is, a person may set himself goals that are within immediate reach. But what are his more distant goals? Well? They are ideals.",
    "terms": [
-    "فلسفة",
-    "التاريخ",
-    "العباد الصالحون"
+    "النمو",
+    "التكامل",
+    "الأهداف",
+    "مثالية"
    ]
   },
   {
-   "start": 3131.23,
-   "end": 3169.23,
+   "start": 2317.81,
+   "end": 2332.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Of course, these four theories are not mutually exclusive in terms of blocking accumulation, as you have read in the science of logic. That is, either, or, and or—rather, they are mutually exclusive in terms of voiding. None of these theories is voided; rather, they may converge.",
+   "text": "And what does he live for? For what purpose? To realize them. And perhaps they will be realized, or will they? They may never be realized at all. But this way of thinking, this theory, is one hundred percent positive.",
    "terms": [
-    "المنطق",
-    "الجمع",
-    "الخلو"
+    "تحققها",
+    "النظرية"
    ]
   },
   {
-   "start": 3169.23,
-   "end": 3198.23,
+   "start": 2332.81,
+   "end": 2350.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Is this clear? They converge. That is, hope lives within humanity. From where? The divine promise! There is no contradiction between them. A goal planned for humanity—why? Ha? Because the philosophy of history speaks thus.",
+   "text": "There is no longer any negative dimension to it. Why? Because it is a goal that he strives to do what? Well? To realize! To realize the goal and the end for which he has mapped out his steps.",
    "terms": [
-    "الوعد الإلهي",
+    "البعد السلبي",
+    "الهدف",
+    "الغاية"
+   ]
+  },
+  {
+   "start": 2350.81,
+   "end": 2368.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, belief in the Mahdist project (al-mashru' al-mahdawi), or in the theory of the promised savior (al-munji al-maw'ud), frees human beings from what? Say it with me. From despair, from hopelessness,",
+   "terms": [
+    "المشروع المهدوي",
+    "المنجي الموعود",
+    "اليأس",
+    "القنوط"
+   ]
+  },
+  {
+   "start": 2368.81,
+   "end": 2383.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from anxiety, from confusion, and so on and so forth. From a great many psychological ailments. It is a theory according to which one makes plans to attain that goal.",
+   "terms": [
+    "الاضطراب",
+    "التشوش",
+    "الأمراض النفسية"
+   ]
+  },
+  {
+   "start": 2383.81,
+   "end": 2399.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence I have come across someone, and I do not wish to mention names, who says that even within the Islamic theory, this is a goal that is incapable of realization. It remains, it continues for as long as what? For as long as humanity exists.",
+   "terms": [
+    "النظرية الإسلامية",
+    "هدف",
+    "وجود الإنسان"
+   ]
+  },
+  {
+   "start": 2399.81,
+   "end": 2419.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what do human beings continue to do? They strive to realize this goal. Do they attain it or not? They do not. And indeed, its value ought to lie in its remaining unrealized. Otherwise, if it were realized, its role in shaping human beings would be over.",
+   "terms": [
+    "تحقيق الهدف",
+    "بناء الإنسان"
+   ]
+  },
+  {
+   "start": 2419.81,
+   "end": 2436.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This second possibility, or second theory, essentially holds that it is a supreme goal, something along the lines of what? The virtuous city. Has it been realized or not? To this day, ever since the time of Plato's Republic,",
+   "terms": [
+    "النظرية الثانية",
+    "هدف أعلائي",
+    "المدينة الفاضلة",
+    "جمهورية أفلاطون"
+   ]
+  },
+  {
+   "start": 2436.81,
+   "end": 2454.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "from that time until now, three thousand years, two thousand five hundred years, has the republic, Plato's Republic, been realized or not? Yet human beings strive assiduously to realize what?",
+   "terms": [
+    "جمهورية أفلاطون"
+   ]
+  },
+  {
+   "start": 2454.81,
+   "end": 2455.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The virtuous city.",
+   "terms": [
+    "المدينة الفاضلة"
+   ]
+  },
+  {
+   "start": 2455.81,
+   "end": 2468.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The virtuous city and Plato's Republic. And they will never attain it! Yet that does not stop a person. Why? Because when he thinks about this goal, pay close attention, he thinks a thousand years ahead. He lives seventy years, yet he does not despair.",
+   "terms": [
+    "المدينة الفاضلة",
+    "جمهورية أفلاطون",
+    "الهدف"
+   ]
+  },
+  {
+   "start": 2468.81,
+   "end": 2482.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because he says that perhaps it will be realized in a thousand years, in two thousand years. So does he cease striving or not? He does not stop. But if they set him a five-year deadline, after five years he becomes frustrated and stops.",
+   "terms": [
+    "السعي",
+    "إحباط"
+   ]
+  },
+  {
+   "start": 2482.81,
+   "end": 2496.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence all generations of humanity have lived with what? The aspiration to the virtuous city through the Awaited Mahdi (al-Mahdi al-Muntazar). And they have died, and who has not appeared? Well? The proponents of this theory say",
+   "terms": [
+    "أجيال البشرية",
+    "المدينة الفاضلة",
+    "المهدي المنتظر"
+   ]
+  },
+  {
+   "start": 2496.81,
+   "end": 2517.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that even if humanity were to live another fifty generations, another hundred generations, another million generations, would he appear or not? For human perfection depends on the continued existence of what? Well? On the continued existence of this supreme goal.",
+   "terms": [
+    "كمال الإنسان",
+    "الهدف الأعلائي"
+   ]
+  },
+  {
+   "start": 2517.81,
+   "end": 2521.81,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 2521.81,
+   "end": 2533.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the more beautiful this goal is, the more attractive the picture, the more powerfully it motivates human beings in what way?",
+   "terms": [
+    "الهدف"
+   ]
+  },
+  {
+   "start": 2533.81,
+   "end": 2534.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Positively.",
+   "terms": [
+    "إيجابي"
+   ]
+  },
+  {
+   "start": 2534.81,
+   "end": 2535.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well?",
+   "terms": []
+  },
+  {
+   "start": 2535.81,
+   "end": 2536.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Positively.",
+   "terms": [
+    "إيجابي"
+   ]
+  },
+  {
+   "start": 2536.81,
+   "end": 2554.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Positively. Its proponents try to apply it. I have heard this directly from them. Its proponents try to apply it. One says, “That is why we believe that the best of these proposals is the Shi'i conception of the Mahdi, because he is an infallible Imam,",
+   "terms": [
+    "الأطروحة المهدوية الشيعية",
+    "إمام",
+    "معصوم"
+   ]
+  },
+  {
+   "start": 2554.81,
+   "end": 2566.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "a perfect human being (insan kamil), and so on and so forth.” But what is he? What is he? A reality or an aspiration?",
+   "terms": [
+    "إنسان كامل",
+    "واقع",
+    "طموح"
+   ]
+  },
+  {
+   "start": 2566.81,
+   "end": 2567.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "An aspiration.",
+   "terms": [
+    "طموح"
+   ]
+  },
+  {
+   "start": 2567.81,
+   "end": 2586.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An aspiration. And it endures and endures, while human beings strive assiduously. A great many people are working on this theory. And what sort of theory is it? What is it? Dangerous. Extremely dangerous.",
+   "terms": [
+    "طموح",
+    "النظرية"
+   ]
+  },
+  {
+   "start": 2586.81,
+   "end": 2603.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So do not say to me, “What do we do with these texts of the narrations (riwayat)? What do we do with these verses?” The answer is that this is a hope, an aspiration and an end that God has implanted in the innate disposition (fitra) of human beings",
+   "terms": [
+    "النصوص الروائية",
+    "الآيات",
+    "الطموح",
+    "فطرة الإنسان"
+   ]
+  },
+  {
+   "start": 2603.81,
+   "end": 2611.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to impel them toward what? Well? Toward perfection.",
+   "terms": [
+    "الكمال"
+   ]
+  },
+  {
+   "start": 2611.81,
+   "end": 2615.81,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 2615.81,
+   "end": 2632.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me give another example to make the point clearer to you, my dear friends. You have seen a little child, sir, haven't you? You want to teach him to walk. However often you tell him, “Walk,” does he walk or not? He does not. You take something he likes and stand a meter away from him.",
+   "terms": []
+  },
+  {
+   "start": 2632.81,
+   "end": 2650.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He imagines that if he walks four steps, he will reach what? Well? He will get the thing he wants. But you have tied it to an invisible thread. You keep pulling it away from him, sir. You keep pulling it away. What does the child do? Does he stop or come toward you? He comes toward you until he learns what?",
+   "terms": []
+  },
+  {
+   "start": 2650.81,
+   "end": 2651.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "To walk.",
+   "terms": []
+  },
+  {
+   "start": 2651.81,
+   "end": 2652.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To walk.",
+   "terms": []
+  },
+  {
+   "start": 2652.81,
+   "end": 2659.81,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint handling noises]",
+   "terms": []
+  },
+  {
+   "start": 2659.81,
+   "end": 2674.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one say to me, “God, glorified and exalted is He, has implanted the Mahdi in human nature.” Indeed He has! But who says that this innate disposition must necessarily have what? A realization in the external world (tahaqquq khariji)? No. Its purpose is human perfection.",
+   "terms": [
+    "فطرة الإنسان",
+    "الأمر الفطري",
+    "تحقق خارجي",
+    "كمال الإنسان"
+   ]
+  },
+  {
+   "start": 2674.81,
+   "end": 2686.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And is it bringing human beings closer to perfection or not? Is it setting them in motion to attain this perfection, or does it fail to move them? It moves them.",
+   "terms": [
+    "الكمال"
+   ]
+  },
+  {
+   "start": 2686.81,
+   "end": 2699.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have read the Qur'anic verses as statements of fact (al-qadiyya al-waqi'iyya). But perhaps you should read them in what way? Give them a symbolic reading (qira'a ramziyya), not a reading...",
+   "terms": [
+    "الآيات القرآنية",
+    "القضية الواقعية",
+    "قراءة رمزية"
+   ]
+  },
+  {
+   "start": 2699.81,
+   "end": 2710.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends will remember from our discussions on the jurisprudence of women (fiqh al-mar'a) the logic of understanding the Qur'anic narrative. Now this applies beyond the Qur'anic narrative alone. This epistemic truth, this epistemic truth...",
+   "terms": [
+    "فقه المرأة",
+    "منطق فهم القصة القرآنية",
+    "الحقيقة المعرفية"
+   ]
+  },
+  {
+   "start": 2710.81,
+   "end": 2718.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Such are the parables We set forth for people, but none grasp them except those possessed of knowledge.” [al-'Ankabut 29:43]",
+   "terms": [
+    "الأمثال",
+    "العالمون"
+   ]
+  },
+  {
+   "start": 2718.81,
+   "end": 2724.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“We have been commanded to speak to people according to the measure of their understanding.”",
+   "terms": [
+    "عقولهم"
+   ]
+  },
+  {
+   "start": 2724.81,
+   "end": 2740.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is how a human being is moved! His very constitution is such that this is how he is moved. The second theory, then, is that this is a goal and an aspiration through which human beings attain perfection,",
+   "terms": [
+    "خلقته",
+    "النظرية الثانية",
+    "الطموح",
+    "الكمال"
+   ]
+  },
+  {
+   "start": 2740.81,
+   "end": 2751.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whether individually or collectively, materially or spiritually. It may be realized, and it may not. Indeed, its very perfection lies in its remaining unrealized.",
+   "terms": [
+    "فردا",
+    "جماعة",
+    "ماديا",
+    "معنويا"
+   ]
+  },
+  {
+   "start": 2751.81,
+   "end": 2769.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third theory is that this is a necessary consequence of the laws of the philosophy of history (falsafat al-tarikh), regardless of whether the person who subscribes to this theory is a materialist or what? Or a theist. It makes no difference.",
+   "terms": [
+    "النظرية الثالثة",
+    "فلسفة التاريخ",
+    "مادي",
+    "إلهي"
+   ]
+  },
+  {
+   "start": 2769.81,
+   "end": 2788.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take a materialist theory such as Marxism. It says, “Rest assured, once we have embarked on capitalism and so forth, where will the laws of history take us? To a class society or a classless society?” Well? A classless society. That is settled. Do not worry.",
+   "terms": [
+    "الماركسية",
+    "الرأسمالية",
+    "قوانين التاريخ",
+    "مجتمع غير طبقي"
+   ]
+  },
+  {
+   "start": 2788.81,
+   "end": 2809.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is the promised day. That is the promised savior of humanity. And this is a materialist theory. So one says that the question of the savior, or Mahdism (al-mahdawiyya), falls within the laws of what? The philosophy of history.",
+   "terms": [
+    "اليوم الموعود",
+    "المنجي الموعود",
+    "المهدوية",
     "فلسفة التاريخ"
    ]
   },
   {
-   "start": 3198.23,
-   "end": 3268.86,
+   "start": 2809.81,
+   "end": 2826.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, if we are to speak in terms of logic—speaking the language of logic—these four theories do not preclude voiding, but rather preclude accumulation, dear listeners. These are the eight axes. We have a ninth axis, which is the ninth axis, God willing, for tomorrow, and it is: When this savior or this Mahdi appears, what will happen on the face of the earth? Is the thesis fulfilled, or do people live in hope of the thesis's fulfillment? Ha? What do you say? That is, if we assume it is ten thousand years, he wants to govern this savior, or based on the theory of return, where they return, from day one, does all divine justice happen? Or does it happen in 300 years? In 500 years? In 5,000 years? Which of them? I wonder if I live 100 years, مولانا, does it happen in my time or not? What do you say, مولانا? Think about this question, and praise be to God, Lord of the Worlds.",
+   "text": "Look at Toynbee, my dear friends, in his book Mukhtasar Dirasa lil-Tarikh. Arnold Toynbee. Look, he does not believe in Mahdism or anything of the sort. Look at what he says in the introduction to his book.",
+   "terms": [
+    "أرنولد توينبي",
+    "مختصر دراسة للتاريخ",
+    "المهدوية"
+   ]
+  },
+  {
+   "start": 2826.81,
+   "end": 2844.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Western society is going through a crisis that is, in its essence, more spiritual and moral than material. There is a spiritual vacuum that has provided an opportunity for such and such.”",
+   "terms": [
+    "المجتمع الغربي",
+    "أزمة",
+    "روحية أخلاقية",
+    "فراغ روحي"
+   ]
+  },
+  {
+   "start": 2844.81,
+   "end": 2861.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Toynbee believes that Western civilization will come back to itself and acquire a spiritual dimension. Western civilization will not die. Leaving the theory itself aside, he believes that this is the philosophy of history, that is, laws from which there is no escape.",
+   "terms": [
+    "توينبي",
+    "الحضارة الغربية",
+    "بعد معنوي",
+    "فلسفة التاريخ"
+   ]
+  },
+  {
+   "start": 2861.81,
+   "end": 2879.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The salvation of Western civilization lies in greater personal freedoms and greater social justice at the same time.” He then looks forward to the establishment of an international organization or a world state.",
+   "terms": [
+    "خلاص الحضارة الغربية",
+    "الحريات الشخصية",
+    "العدالة الاجتماعية",
+    "دولة عالمية"
+   ]
+  },
+  {
+   "start": 2879.23,
+   "end": 2899.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is precisely what we believe will happen upon the appearance (zuhur) of whom? The promised Mahdi. He says that a world state will emerge—pay attention—founded on faith. He says that this is the law of history. These are the laws of history, from which there is no escape. That is his theory.",
+   "terms": [
+    "المهدي الموعود",
+    "دولة عالمية",
+    "الإيمان",
+    "سنة التاريخ"
+   ]
+  },
+  {
+   "start": 2899.23,
+   "end": 2924.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nationalist fanaticism and the propensity for war will disappear from it.” Peace will reign over the world. “This state will be led by a world government that directs the affairs of the world in the interests of everyone, without discrimination.”",
+   "terms": [
+    "التعصب القومي",
+    "النزوع إلى الحرب",
+    "حكومة عالمية"
+   ]
+  },
+  {
+   "start": 2924.23,
+   "end": 2940.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between you and me, if you wanted to describe the society of the Mahdi to me, could you describe it any better than this? These are precisely its characteristics, my dear sir. It is founded on faith. Everyone is equal. As for rights, there is no fanaticism, there is no war, and there is complete peace. That is precisely what the doctrine of the Mahdi (Mahdawiyya) is.",
+   "terms": [
+    "المجتمع المهدوي",
+    "الإيمان",
+    "صلح كامل",
+    "المهدوية"
+   ]
+  },
+  {
+   "start": 2940.23,
+   "end": 2964.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is the duty of Western man to allow his fellow human beings to share in his material prosperity.” That is, social justice. “In this way, Western civilization will become the city of the world.” That settles the matter.",
+   "terms": [
+    "الإنسان الغربي",
+    "العدل الاجتماعي",
+    "الحضارة الغربية",
+    "مدينة العالم"
+   ]
+  },
+  {
+   "start": 2964.23,
+   "end": 2983.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you might ask him, “Toynbee, on what grounds do you say this?” He would say, “These are laws. I have studied twenty-eight civilizations. They are there in these four volumes. This law tells me, just as you have laws in mathematics, that humanity will arrive at this point.”",
+   "terms": [
+    "توينبي",
+    "حضارة",
+    "قوانين",
+    "البشرية"
+   ]
+  },
+  {
+   "start": 2983.23,
+   "end": 2999.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, he is no longer speaking of what the third theory says, an aspiration that will never be realized. He says, “No, it is an aspiration that will be realized.” But through what? Through which ideology? Through which body of thought? Western civilization. What do you say?",
+   "terms": [
+    "النظرية الثالثة",
+    "طموح",
+    "أيديولوجية",
+    "الحضارة الغربية"
+   ]
+  },
+  {
+   "start": 2999.23,
+   "end": 3003.23,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 3003.23,
+   "end": 3016.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, the Akhbari school of thought. That is one possibility. Or the Usuli school of thought, or that of the theologians, or Sunni thought, or Christian thought, or Jewish thought. So the theory is the very same theory, my dear friends.",
+   "terms": [
+    "الفكر الأخباري",
+    "الفكر الأصولي",
+    "الكلامي",
+    "السني"
+   ]
+  },
+  {
+   "start": 3016.23,
+   "end": 3022.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And which one was this, too? The third theory, my dear friends. I am speaking… Yes?",
+   "terms": [
+    "النظرية الثالثة"
+   ]
+  },
+  {
+   "start": 3022.23,
+   "end": 3023.23,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The fourth.",
+   "terms": []
+  },
+  {
+   "start": 3023.23,
+   "end": 3039.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was the third. That was the third, my dear sir. The fourth theory, my dear friends—pay close attention to what I am saying—the fourth theory is that, my dear friend, it is no mere hope. Or suppose it is a hope, suppose it is an aspiration, a goal.",
+   "terms": [
+    "النظرية الثالثة",
+    "النظرية الرابعة",
+    "أمل",
+    "طموح"
+   ]
+  },
+  {
+   "start": 3039.23,
+   "end": 3054.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose these are the laws of history. But we have absolutely nothing to do with any of these considerations. This is a divine promise (wa'd ilahi) that He has made to humanity. We have nothing to do with those considerations. And God, glorified be He…",
+   "terms": [
+    "قوانين التاريخ",
+    "وعد إلهي",
+    "البشرية"
+   ]
+  },
+  {
+   "start": 3054.23,
+   "end": 3059.23,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And who is more truthful in speech than God?” [al-Nisa 4:122]",
+   "terms": [
+    "ومن أصدق من الله قيلا"
+   ]
+  },
+  {
+   "start": 3059.23,
+   "end": 3065.23,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, sounds of movement and rustling.]",
+   "terms": []
+  },
+  {
+   "start": 3065.23,
+   "end": 3073.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we wish to speak according to the logic of the Qur'an, my dear sir, this is how we speak. Pay close attention. He says,",
+   "terms": [
+    "منطق القرآن"
+   ]
+  },
+  {
+   "start": 3073.23,
+   "end": 3085.23,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“We have indeed written in the Psalms, after the Reminder, that the earth shall be inherited by My righteous servants.” [al-Anbiya 21:105]",
+   "terms": [
+    "الزبور",
+    "الذكر",
+    "الأرض",
+    "عبادي الصالحون"
+   ]
+  },
+  {
+   "start": 3085.23,
+   "end": 3103.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But, sir, what about the philosophy of history? He says, “Call it the philosophy of history, call it a goal, call it a hope, call it whatever you like. But this is a promise I make to you, that this earth will be ruled by whom? My righteous servants.”",
+   "terms": [
+    "فلسفة التاريخ",
+    "هدف",
+    "أمل",
+    "عبادي الصالحون"
+   ]
+  },
+  {
+   "start": 3103.23,
+   "end": 3123.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, these four theories do not constitute a mutually exclusive disjunction (mani'at al-jam'), as you have studied in the science of logic ('ilm al-mantiq), meaning either this, or that, or the other. Rather, they constitute an exhaustive disjunction (mani'at al-khuluww). At least one of these theories must apply, and they may apply together.",
+   "terms": [
+    "النظريات الأربع",
+    "مانعة الجمع",
+    "علم المنطق",
+    "مانعة الخلو"
+   ]
+  },
+  {
+   "start": 3123.23,
+   "end": 3128.23,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause.]",
+   "terms": []
+  },
+  {
+   "start": 3128.23,
+   "end": 3148.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. They may apply together. What does that mean? It means a hope that a person lives by. Where does it come from? The divine promise. There is no incompatibility between the two. A goal that a person makes plans to achieve. Why? Because that is what the philosophy of history says.",
+   "terms": [
+    "أمل",
+    "الوعد الإلهي",
+    "التنافي",
+    "فلسفة التاريخ"
+   ]
+  },
+  {
+   "start": 3148.23,
+   "end": 3167.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, if we wish to speak in the language of logic, these four theories constitute an exhaustive disjunction, not a mutually exclusive one, my dear friends.",
+   "terms": [
+    "لغة المنطق",
+    "النظريات الأربع",
+    "مانعة الخلو",
+    "مانعة الجمع"
+   ]
+  },
+  {
+   "start": 3167.23,
+   "end": 3189.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those are the eight topics. We have a ninth topic remaining. We shall leave this ninth topic until tomorrow, God willing. It is this. When this savior (munji), or this Mahdi, appears, what will actually come to pass on the face of the earth?",
+   "terms": [
+    "المحاور الثمانية",
+    "محور تاسع",
+    "المنجي",
+    "المهدي"
+   ]
+  },
+  {
+   "start": 3189.23,
+   "end": 3197.23,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint sounds of movement.]",
+   "terms": []
+  },
+  {
+   "start": 3197.23,
+   "end": 3213.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether the question is clear. Will the proposed vision (utruha) be realized, or will people, even upon his appearance, still be living in the hope that the proposed vision will be realized?",
+   "terms": [
+    "الأطروحة",
+    "ظهوره",
+    "أمل تحقق الأطروحة"
+   ]
+  },
+  {
+   "start": 3213.23,
+   "end": 3218.23,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause.]",
+   "terms": []
+  },
+  {
+   "start": 3218.23,
+   "end": 3236.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? What do you say? What do I mean? Suppose, for instance, that he is going to rule for ten thousand years, this savior, or, on the theory of the Return (raj'a), those who will return.",
    "terms": [
     "المنجي",
-    "المهدي",
-    "الأطروحة"
+    "نظرية الرجعة"
    ]
+  },
+  {
+   "start": 3236.23,
+   "end": 3250.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Will divine justice ('adl ilahi) be realized in its entirety from the very first day? Or will it be realized in a hundred years? In five hundred years? In five thousand years? Which of these? Now, I might live for a hundred years, my dear sir. Will it be realized in my lifetime or not?",
+   "terms": [
+    "العدل الإلهي"
+   ]
+  },
+  {
+   "start": 3250.23,
+   "end": 3252.23,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say, gentlemen? Reflect on this question.",
+   "terms": []
+  },
+  {
+   "start": 3252.23,
+   "end": 3254.23,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3254.23,
+   "end": 3268.86,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Rhythmic scratching sound followed by closing music.]",
+   "terms": []
   }
  ]
 }

@@ -1,0 +1,2421 @@
+{
+ "id": "9hPW0MRQh8E",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-19T03:02:55.210147Z",
+ "duration": 2661.84,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.2525395,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T03:02:55.210147Z",
+   "problem": null,
+   "segment_count": 60
+  },
+  {
+   "start": 721.2525395,
+   "end": 1440.5867005,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T03:02:55.210147Z",
+   "problem": null,
+   "segment_count": 60
+  },
+  {
+   "start": 1440.5867005,
+   "end": 2157.7471539999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T03:02:55.210147Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 2157.7471539999997,
+   "end": 2661.84,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T03:02:55.210147Z",
+   "problem": null,
+   "segment_count": 40
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 25.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 25.0,
+   "end": 26.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 26.0,
+   "end": 30.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are five questions, my dears, concerning species (anwa'). I mean species (naw') in the technical sense employed in biology, not species in the terminology of logic or any other discipline, as we have explained.",
+   "terms": [
+    "الأنواع",
+    "النوع",
+    "علم الأحياء",
+    "الاصطلاح المنطقي"
+   ]
+  },
+  {
+   "start": 48.0,
+   "end": 70.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first question is one on which we must take a position. That is, you are required to take a position on these five questions. Just as, when you enter any field of knowledge, you must first take a position. When you enter the field of the principles of jurisprudence (usul al-fiqh), you must take a position on whether a solitary report (khabar al-wahid) constitutes authoritative evidence (hujja) or does not.",
+   "terms": [
+    "علم الأصول",
+    "خبر الواحد",
+    "حجة"
+   ]
+  },
+  {
+   "start": 70.0,
+   "end": 89.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are the apparent meanings of the Qur'an (al-zawahir al-Qur'aniyya) authoritative evidence or not? Here too you must take a position. You cannot enter into this inquiry without having a position, I mean insofar as it relates to the question of atheism (ilhad). It will become clear precisely where our inquiry lies, which of these five questions it concerns, my dears.",
+   "terms": [
+    "الظواهر القرآنية",
+    "حجة",
+    "الإلحاد"
+   ]
+  },
+  {
+   "start": 89.0,
+   "end": 115.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first question. We shall begin, my dears, with the animal kingdom. Why? Because, as I shall subsequently explain to the brothers, the Darwinian theory of evolution (nazariyyat al-tatawwur al-Darwiniyya) began with what comes after the living cell, not with what precedes the living cell.",
+   "terms": [
+    "المملكة الحيوانية",
+    "نظرية التطور الداروينية",
+    "الخلية الحية"
+   ]
+  },
+  {
+   "start": 115.0,
+   "end": 130.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the fundamental challenges facing this theory. That is, he does not tell us how the inanimate cell—how inanimate matter—made the transition and became what kind of cell?",
+   "terms": [
+    "الخلية الجامدة",
+    "المادة الجامدة",
+    "النظرية"
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 131.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A living one.",
+   "terms": [
+    "حية"
+   ]
+  },
+  {
+   "start": 131.0,
+   "end": 149.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A living cell. Hence, where does his inquiry into the origin of species begin? Well? With what comes after the living cell. Then those poor fellows who came after him and wanted to broaden the scope of the inquiry ran up against which obstacle? This very obstacle, which, God willing…",
+   "terms": [
+    "الخلية الحية",
+    "أصل الأنواع"
+   ]
+  },
+  {
+   "start": 149.0,
+   "end": 164.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is generally where the fallacy occurs. No one draws attention to this. No one points out where Darwin began. They say that primordial matter, that matter, is the origin. No, absolutely not! Absolutely not! What did Darwin not begin with?",
+   "terms": [
+    "المغالطة",
+    "داروين",
+    "المادة الأولى",
+    "المادة"
+   ]
+  },
+  {
+   "start": 164.0,
+   "end": 165.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "With matter.",
+   "terms": [
+    "المادة"
+   ]
+  },
+  {
+   "start": 165.0,
+   "end": 173.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With matter. He began with what comes after the living cell, my dears. Is that clear, my dears? That is why I say we shall begin with which kingdom?",
+   "terms": [
+    "المادة",
+    "الخلية الحية"
+   ]
+  },
+  {
+   "start": 173.0,
+   "end": 174.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The animal kingdom.",
+   "terms": [
+    "الحيوانية"
+   ]
+  },
+  {
+   "start": 174.0,
+   "end": 195.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The animal kingdom, my dears, because it comes after the living cell. The first question is this. Did species originate independently, all at once, or did they begin as a simple living cell",
+   "terms": [
+    "المملكة الحيوانية",
+    "الأنواع",
+    "دفعي مستقل",
+    "خلية حية بسيطة"
+   ]
+  },
+  {
+   "start": 195.0,
+   "end": 215.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which then evolved and developed until it became what? One species, then several species, and so on. Which of the two? No, tell me from the outset what your position is. Did it begin as a cell and then become a species, or did God create it as what? Did He create it as an independent species? Which of the two? That is the first question.",
+   "terms": [
+    "تطورت",
+    "تكاملت",
+    "نوعا مستقلا"
+   ]
+  },
+  {
+   "start": 215.0,
+   "end": 229.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second question. Whether a species originated independently or originated through evolution, does the number of species increase, or what?",
+   "terms": [
+    "النوع",
+    "مستقلا",
+    "تطوريا",
+    "يتزايد"
+   ]
+  },
+  {
+   "start": 229.0,
+   "end": 230.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Or does it not?",
+   "terms": []
+  },
+  {
+   "start": 230.0,
+   "end": 241.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose five species existed from the very first day. And then what? That is it, there are no more new species. That is it, the matter ends there. Or are species—what?",
+   "terms": [
+    "خمسة أنواع",
+    "نوع جديد",
+    "الأنواع"
+   ]
+  },
+  {
+   "start": 241.0,
+   "end": 242.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Fixed.",
+   "terms": [
+    "ثابتة"
+   ]
+  },
+  {
+   "start": 242.0,
+   "end": 260.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, increasing in number. Which of the two? That is a question for investigation. This is akin, my dears, to what has been raised in astronomy (ilm al-falakiyyat). How many galaxies are there now? One or a hundred billion? Well? Because you know that",
+   "terms": [
+    "تزايد",
+    "علم الفلكيات",
+    "المجرات"
+   ]
+  },
+  {
+   "start": 260.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Einstein's theory of relativity (al-nazariyya al-nisbiyya) assumed that we had only what? Only one galaxy, namely the Milky Way. And on what assumption was his relativity itself based? Well? On there being what?",
+   "terms": [
+    "النظرية النسبية",
+    "إنشتاين",
+    "مجرة واحدة",
+    "درب التبانة"
+   ]
+  },
+  {
+   "start": 277.0,
+   "end": 278.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "One galaxy.",
+   "terms": [
+    "مجرة واحدة"
+   ]
+  },
+  {
+   "start": 278.0,
+   "end": 295.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One galaxy. Until Hubble came along, my dear sir. That was in 1916. You know Hubble, the Hubble Observatory today and so forth. He was a well-known scientist, in 1920, 1925, my dear sir, and so on. He established that, look, in his day I think he established the existence of twenty or twenty-five galaxies.",
+   "terms": [
+    "هابل",
+    "مرصد هابل",
+    "مجرة"
+   ]
+  },
+  {
+   "start": 295.0,
+   "end": 316.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He established, first, that the galaxies were what? Multiple. And second—pay attention, my dears—that he measured the distances over a period of time. He found that the distance between galaxy A and galaxy B was so many light-years. But after five years, what had happened to the distance?",
+   "terms": [
+    "المجرات",
+    "المسافات",
+    "سنة ضوئية"
+   ]
+  },
+  {
+   "start": 316.0,
+   "end": 317.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "They had moved farther apart.",
+   "terms": [
+    "تباعدت"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 323.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They had moved farther apart. From that they discovered that the universe was undergoing what?",
+   "terms": [
+    "الكون"
+   ]
+  },
+  {
+   "start": 323.0,
+   "end": 324.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Expansion.",
+   "terms": [
+    "توسع"
+   ]
+  },
+  {
+   "start": 324.0,
+   "end": 326.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Expansion. It is expanding.",
+   "terms": [
+    "توسع",
+    "يتمدد"
+   ]
+  },
+  {
+   "start": 326.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And indeed We are expanding it.” [al-Dhariyat 51:47]",
+   "terms": [
+    "وإنا لموسعون"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is expanding. Now, too, I have found some statistics that say there are a hundred billion what?",
+   "terms": [
+    "يتمدد",
+    "الإحصائيات"
+   ]
+  },
+  {
+   "start": 336.0,
+   "end": 337.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Galaxies.",
+   "terms": [
+    "مجرة"
+   ]
+  },
+  {
+   "start": 337.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Galaxies. Their age ranges from 13.7 billion, or 13.5 billion, to 15 billion. Fifteen billion years is the age of what?",
+   "terms": [
+    "مجرة",
+    "خمسة عشر مليار سنة"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 351.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The universe.",
+   "terms": [
+    "الكون"
+   ]
+  },
+  {
+   "start": 351.0,
+   "end": 369.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Later I shall explain to you whether, in fifteen billion years, by the admission of all biologists, a single protein molecule (juzay' min al-burutin) could actually come into existence or whether it could not. I shall use their own explicit statements. I shall read them to you, my dears.",
+   "terms": [
+    "علماء الأحياء",
+    "جزيء",
+    "البروتين"
+   ]
+  },
+  {
+   "start": 369.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A single molecule! A single human cell produces how many thousands of such molecules in a minute? According to the theories concerning matter, and so many billions… Do you see what I mean? In other words, for now I shall just give you the figure.",
+   "terms": [
+    "جزيء",
+    "الخلية",
+    "الإنسان",
+    "المادة"
+   ]
+  },
+  {
+   "start": 387.0,
+   "end": 406.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, they say that a single molecule, in terms of time—in terms of time, not the size of the universe, in terms of time. Now, how old is the universe, my dear sir? Well? One to what power? Fifteen, fifteen, fifteen to what power? Well?",
+   "terms": [
+    "جزيء",
+    "الزمان",
+    "حجم الكون",
+    "عمر الكون"
+   ]
+  },
+  {
+   "start": 406.0,
+   "end": 425.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How much is a billion, my dear sir? Nine zeros after it. All right? So fifteen, with what exponent added? Nine. They said that a single molecule requires one to the power of forty-two for a single molecule to come into existence, my dear sir. That is, a one, and how many trillions do you put after it, my dear sir?",
+   "terms": [
+    "مليار",
+    "أس اثنين وأربعين",
+    "جزيء واحد",
+    "تريليون"
+   ]
+  },
+  {
+   "start": 425.0,
+   "end": 443.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, God willing, we shall take these things one by one. This is by their own admission. Under no circumstances will I ever argue otherwise. Following my method in our debates on doctrine (aqida), if I have a point to make, where do I get it from, my dear sir? From them, my dear sir. If we read you a verse or a narration (riwaya), you have the right to hold us to it. Keep that in mind.",
+   "terms": [
+    "المطارحات",
+    "العقيدة",
+    "آية",
+    "رواية"
+   ]
+  },
+  {
+   "start": 443.0,
+   "end": 464.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you will see what their very greatest scientists actually state explicitly in this field. In any event, let us leave that aside, my dears. The third, my dears, the third question. Can a species' gene pool (mustawda' jini) undergo quantitative evolution (tatawwur kammi), quantitative, quantitative, quantitative,",
+   "terms": [
+    "المسألة الثالثة",
+    "النوع",
+    "مستودعه الجيني",
+    "تطور كمي"
+   ]
+  },
+  {
+   "start": 464.0,
+   "end": 481.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "until it turns into what kind of evolution? Qualitative evolution (tatawwur naw'i), resulting in a new species distinct from the other species, within the definition of species that we gave. What does that mean? It means that it cannot mate with another species and reproduce with it.",
+   "terms": [
+    "تطور نوعي",
+    "نوع جديد",
+    "تعريف النوع",
+    "يتزاوج"
+   ]
+  },
+  {
+   "start": 481.0,
+   "end": 499.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have already explained what the definition of species is. Do you remember? Can the species itself reproduce, evolve, evolve and develop until it reaches the point of turning into what? A new species. That is the fourth question—the third. The fourth question.",
+   "terms": [
+    "تعريف النوع",
+    "يتكاثر",
+    "يتطور",
+    "نوع جديد"
+   ]
+  },
+  {
+   "start": 499.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can a single species—a single species, meaning that its gene pool is that of one species, call it human—can its gene pool change and advance indefinitely, if the expression is apt, while it remains the same species and does not turn into another species?",
+   "terms": [
+    "النوع الواحد",
+    "مستودعه الجيني",
+    "بشر",
+    "إلى ما لا نهاية"
+   ]
+  },
+  {
+   "start": 524.0,
+   "end": 540.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it remain? Suppose we take the human being. What is it? One species, one species. It advances or changes. Whether for the better or for the worse is unimportant for now, unimportant. But what happens? It keeps changing.",
+   "terms": [
+    "الإنسان",
+    "نوع واحد",
+    "يترقى",
+    "يتغير"
+   ]
+  },
+  {
+   "start": 540.0,
+   "end": 561.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet endless changes take place in its form, its height, its breadth, its intelligence, its lips, its colors, its lifespan, its age, its mental faculties, and so on and so on. Nothing of the original remains. But what does it remain? This remains. It remains human.",
+   "terms": [
+    "تغيرات لا نهائية",
+    "ذكائه",
+    "قدراته العقلية",
+    "إنسان"
+   ]
+  },
+  {
+   "start": 561.0,
+   "end": 578.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “What do you mean, it remains human?” I mean, in all honesty, bring me a Neanderthal, my dear sir, from so many millions of years ago, and this human being today. What are they able to do? To mate, to reproduce, and for the hereditary material to be passed on. That is what I meant.",
+   "terms": [
+    "إنسان النياندرتال",
+    "يتزاوج",
+    "يتكاثر",
+    "الموروث"
+   ]
+  },
+  {
+   "start": 578.0,
+   "end": 586.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. That is, the human being remains what? It is not a matter of an ape becoming what?",
+   "terms": [
+    "الإنسان",
+    "القرد"
+   ]
+  },
+  {
+   "start": 586.0,
+   "end": 587.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A human being.",
+   "terms": [
+    "إنسان"
+   ]
+  },
+  {
+   "start": 587.0,
+   "end": 605.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A human being. That other case, in which the ape becomes a human being according to some conceptions, is one species turning into another. The proof is that today these are two species that do not interbreed, and hereditary traits are not transmitted between them, nor is their genetic material ever exchanged, my dear sir. They do not reproduce together. This differs from the last hypothesis I mentioned, or the fourth question I just mentioned,",
+   "terms": [
+    "القرد",
+    "نوع آخر",
+    "الموروثات",
+    "المستودع الجيني"
+   ]
+  },
+  {
+   "start": 605.0,
+   "end": 624.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "namely that it remains the same. This is what relates to the appearance of the Imam (zuhur al-Imam). I mean, keep this particular question in mind. We are not talking about a human being becoming what? Becoming an angel. Well, then he is no longer human. He becomes a jinn. Well, then he is no longer human. What do I want him to remain?",
+   "terms": [
+    "ظهور الإمام",
+    "إنسان",
+    "ملك",
+    "جن"
+   ]
+  },
+  {
+   "start": 624.0,
+   "end": 625.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Human.",
+   "terms": [
+    "إنسان"
+   ]
+  },
+  {
+   "start": 625.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Human. But within this whole configuration of consciousness, stature, thought, intelligence, the capacity to understand and to endure, and so on, is such a human being fit for the establishment of divine justice (al-adl al-ilahi), or what? Or is he unfit? Which of the two? This is something we must discover. That, however, is a doctrinal inquiry specific to our school and has no bearing here.",
+   "terms": [
+    "الوعي",
+    "الذكاء",
+    "العدل الإلهي",
+    "بحث مذهبي"
+   ]
+  },
+  {
+   "start": 646.0,
+   "end": 657.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth question. Keep your attention on what I am saying. The fifth question is this. Whether you choose to answer the four questions in the affirmative, or you choose what?",
+   "terms": [
+    "المسألة الخامسة",
+    "المسائل الأربعة",
+    "إيجابا"
+   ]
+  },
+  {
+   "start": 657.0,
+   "end": 658.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In the negative.",
+   "terms": [
+    "سلبا"
+   ]
+  },
+  {
+   "start": 658.0,
+   "end": 676.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the negative, or you draw distinctions and say yes to some and no to others, does this conflict with belief in the existence of a Creator behind this qualitative evolution, or what? Or does it not conflict with it? That is the fifth question.",
+   "terms": [
+    "الإيمان",
+    "وجود خالق",
+    "التطور النوعي",
+    "المسألة الخامسة"
+   ]
+  },
+  {
+   "start": 676.0,
+   "end": 695.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And where does our discussion lie, my dears? In the fifth question. Now, if we are addressing the preceding questions, it is because we shall have occasion to refer to them later. Otherwise, the subject of our discussion, my dears, is the fifth question. The fifth question, my dears.",
+   "terms": [
+    "المسألة الخامسة",
+    "المسائل السابقة",
+    "محل الكلام"
+   ]
+  },
+  {
+   "start": 695.0,
+   "end": 704.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is this. Suppose, to begin with, that we want to be Darwinians, my dear sir, more ardent than whom?",
+   "terms": [
+    "داروينيين"
+   ]
+  },
+  {
+   "start": 704.0,
+   "end": 705.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Than Darwin.",
+   "terms": [
+    "داروين"
+   ]
+  },
+  {
+   "start": 705.0,
+   "end": 721.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Than Darwin. What more could you ask for? Our inquiry is not into whether a species turns into another species or what? Or does not turn into another species. Whether a species was created independently or was created how? Gradually, through evolution.",
+   "terms": [
+    "داروين",
+    "النوع",
+    "خلق مستقلا",
+    "التطور"
+   ]
+  },
+  {
+   "start": 721.25,
+   "end": 739.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose one person opts for this view and another opts for that view. My question is this. Is this incompatible with the need for a Creator, or is it compatible? What are people like Dawkins now trying to say? That it is incompatible. Is that clear, my dear friends? And what else does he rely on?",
+   "terms": [
+    "الخالق",
+    "داوكينز"
+   ]
+  },
+  {
+   "start": 739.25,
+   "end": 756.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On Darwin's theory of evolution (nazariyyat al-tatawwur) in its revised formulation, that is, neo-Darwinism. So, as for Dawkins, God willing, we shall discuss him later.",
+   "terms": [
+    "النظرية التطورية",
+    "داروين",
+    "الداروينية الحديثة",
+    "داوكينز"
+   ]
+  },
+  {
+   "start": 756.25,
+   "end": 775.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion with him is not about whether the four propositions are correct or otherwise, although we shall also demonstrate to him, on the basis of biology, embryology and so forth, that some of these claims are what? Correct or incorrect? Incorrect. Or at the very least, there is scientific disagreement about them.",
+   "terms": [
+    "المسائل الأربع",
+    "علم الأحياء",
+    "علم الأجنة",
+    "خلاف علمي"
+   ]
+  },
+  {
+   "start": 775.25,
+   "end": 795.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, are they scientifically established with certainty or not? They are not. This is one hypothesis (faradiyya), and what is that? Another hypothesis. Now, you favor the first hypothesis and tell me that, in your judgment, more of the evidence favors A. The other fellow says the evidence favors hypothesis B. This does not affect the equation. Our inquiry at present is not concerned with either of these.",
+   "terms": [
+    "فرضية",
+    "الشواهد"
+   ]
+  },
+  {
+   "start": 795.25,
+   "end": 811.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear, my dear friends? Where does our discussion now lie? In the fifth question. Now, our inquiry is here. Our inquiry is here. There are several schools of thought.",
+   "terms": [
+    "المسألة الخامسة",
+    "اتجاهات"
+   ]
+  },
+  {
+   "start": 811.25,
+   "end": 831.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first is the Darwinian school of thought. Let us set aside the fifth question. Where shall we concentrate now? On the four questions. What do we want to discuss now? The four preceding questions, so that we may see that Darwinian theory, in all its formulations...",
+   "terms": [
+    "الاتجاه الدارويني",
+    "النظرية الداروينية",
+    "المسائل الأربع"
+   ]
+  },
+  {
+   "start": 831.25,
+   "end": 852.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am attributing it to Darwin merely to identify it. I do not mean that Darwin addressed these matters as first, second and third, so that you might ask me, 'Where did he address them?' That is not what I mean. I mean what the theory has developed into, in all its formulations, down to the present day. Even this classification I have set out is not to be found even in the books of their contemporary scholars. But this is the sequence.",
+   "terms": [
+    "داروين",
+    "التقسيم",
+    "المعاصرين"
+   ]
+  },
+  {
+   "start": 852.25,
+   "end": 871.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Darwinian theory answers the four preceding questions in the affirmative. Is that clear or not? In other words, does it hold that human beings, or any animal species belonging to the animal kingdom, came into existence through evolution or all at once? It says they came into existence through evolution.",
+   "terms": [
+    "النظرية الداروينية",
+    "المملكة الحيوانية",
+    "التطور",
+    "نوع حيواني"
+   ]
+  },
+  {
+   "start": 871.25,
+   "end": 890.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first cell—we said we were speaking of what came after the living cell, what came after the living cell. That is the first position. Now, the second question. Are species increasing in number or not? It says yes. Some become extinct, and what happens to others? They come into existence. There is no problem. We have no difficulty whatsoever. That is the second question.",
+   "terms": [
+    "الخلية الحية",
+    "الأنواع",
+    "تنقرض"
+   ]
+  },
+  {
+   "start": 890.25,
+   "end": 905.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third question. Does a species (naw'), in the technical terminology of logic, turn into another species? It says yes, yes. There is absolutely no difficulty. Is that clear now?",
+   "terms": [
+    "النوع",
+    "اصطلاح المنطق",
+    "يتحول"
+   ]
+  },
+  {
+   "start": 905.25,
+   "end": 917.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth question. Does a single species itself develop toward greater perfection (takamul)? This follows a fortiori, my dear sir, by rational inference. If it can change from one species into another, would the species itself not develop? Of course it develops. That is perfectly natural.",
+   "terms": [
+    "النوع الواحد",
+    "يتكامل",
+    "الأولوية العقلية"
+   ]
+  },
+  {
+   "start": 917.25,
+   "end": 919.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct question about genetic evolution.]",
+   "terms": [
+    "التطور الجيني"
+   ]
+  },
+  {
+   "start": 919.25,
+   "end": 940.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Genetic evolution. Yes, yes, yes. All of it, all of it is fundamentally in the gene pool (al-mustawda' al-jini). Yesterday I mentioned—I mean, on Saturday I told you where the whole discussion fundamentally lies. In the gene pool. The evolution you observe in his height, his breadth, his appearance, his hair, his intelligence—all this is the effect of what? The effect of the gene pool.",
+   "terms": [
+    "التطور الجيني",
+    "المستودع الجيني",
+    "معلول"
+   ]
+  },
+  {
+   "start": 940.25,
+   "end": 956.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The inquiry is not into outward appearance or conditions. It is just like when you go to a physician and say, 'Doctor, I have a fever, I have a cough.' He tells you, 'These are all symptoms of the disease.' What is the disease? An inflammation somewhere else. These are its symptoms.",
+   "terms": [
+    "أعراض المرض",
+    "التهاب"
+   ]
+  },
+  {
+   "start": 956.25,
+   "end": 974.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Everything that happens to a human being, from his thought, his spirit, his moral character, his conduct, his height, his breadth, his environment, to the loss of function of some of his organs and the strengthening of others, he says, is all connected with the gene pool. Embryology. That is all.",
+   "terms": [
+    "روحه",
+    "أخلاقه",
+    "المستودع الجيني",
+    "علم الأجنة"
+   ]
+  },
+  {
+   "start": 974.25,
+   "end": 991.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the other side, my dear friends, pay close attention to me. On the other side, pay close attention. The opposing position, that is, what you might call the religious position, encompasses Judaism, Christianity and perhaps Buddhism and the like as well. But we are now discussing the religious position in general.",
+   "terms": [
+    "الموقف الديني",
+    "يهودي",
+    "مسيحي",
+    "البوذية"
+   ]
+  },
+  {
+   "start": 991.25,
+   "end": 1010.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the first question, what do they say? What do they say? They say it happened all at once. Man came into existence in this form. With whose exception? Except on whose premises? 'Abd al-Sabur Shahin said, 'No, no, no. We accept neither a first cell nor man. There is an intermediate stage, a human creature (bashar), which then became what? Man (insan).'",
+   "terms": [
+    "دفعي",
+    "عبد الصبور شاهين",
+    "بشر",
+    "إنسان"
+   ]
+  },
+  {
+   "start": 1010.25,
+   "end": 1029.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear or not? But this was a bashar developing along the trajectory of a single species. It was not, my dear sir, a case of one species becoming another. Pay close attention to me. In this study of his, or this inquiry, 'Abd al-Sabur Shahin does not say that one species turned into another. That would amount to the very same theory. He says, 'No, no, no.'",
+   "terms": [
+    "بشر",
+    "النوع الواحد",
+    "عبد الصبور شاهين",
+    "تحول نوع إلى نوع آخر"
+   ]
+  },
+  {
+   "start": 1029.25,
+   "end": 1037.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that God created a species, created a species, or that a species came into existence from dust. As in the verse,",
+   "terms": [
+    "نوع",
+    "التراب"
+   ]
+  },
+  {
+   "start": 1037.25,
+   "end": 1040.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“I am going to create a human creature from clay.” [Sad 38:71]",
+   "terms": [
+    "بشرا",
+    "طين"
+   ]
+  },
+  {
+   "start": 1040.25,
+   "end": 1060.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When he was first created, it was not as though he had been a cell and then became such and such. No, no, no. This bashar was never a cell. What was created all at once? A bashar. But was he an insan or was he not? He was not an insan. He was an insan in potentiality (bi-l-quwwa), requiring hundreds of thousands, indeed millions of years to become what? An insan. And Adam was the first insan.",
+   "terms": [
+    "بشر",
+    "إنسان بالقوة",
+    "آدم",
+    "الإنسان الأول"
+   ]
+  },
+  {
+   "start": 1060.25,
+   "end": 1079.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this one, then, was not created all at once. Is that clear or not? He was not created all at once. He was born of the earlier bashar. At that point, my dear sir, the problem of brothers and sisters intermarrying would be resolved for us, provided what holds true? This theory.",
+   "terms": [
+    "البشر السابق",
+    "تزاوج الإخوة والأخوات",
+    "النظرية"
+   ]
+  },
+  {
+   "start": 1079.25,
+   "end": 1099.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because these two were themselves born of others, my dear sir, who married. There were other individuals in existence whom they could marry. They had no difficulty. Is that clear or not? Then that problem is resolved, and we rid ourselves of the difficulty of whether, ultimately, the brothers and sisters intermarried or what?",
+   "terms": [
+    "الإخوة والأخوات",
+    "تزاوجوا"
+   ]
+  },
+  {
+   "start": 1099.25,
+   "end": 1102.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or did they not intermarry? Here is Sayyid al-Tabataba'i, my dear sir.",
+   "terms": [
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 1102.25,
+   "end": 1104.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct question.]",
+   "terms": []
+  },
+  {
+   "start": 1104.25,
+   "end": 1108.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes? He says that the bashar among themselves constitute a single species. A single species.",
+   "terms": [
+    "البشر",
+    "نوع واحد"
+   ]
+  },
+  {
+   "start": 1108.25,
+   "end": 1109.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "I mean the intermarriage...",
+   "terms": [
+    "التزاوج"
+   ]
+  },
+  {
+   "start": 1109.25,
+   "end": 1129.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, intermarriage between bashar, my dear sir. He walked on two feet and so forth, but he possessed neither your powers of thought nor your consciousness nor this or that. Call him Neanderthal man, my dear sir. Call him whatever you like. But he was not this being possessed of the consciousness that enables him to bear divine obligations (taklif), receive divine address and divine prophethood, and so forth.",
+   "terms": [
+    "الإنسان النيادرتال",
+    "التكليف الإلهي",
+    "الخطاب الإلهي",
+    "النبوة الإلهية"
+   ]
+  },
+  {
+   "start": 1129.25,
+   "end": 1144.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We will come to that. If you are a little patient, all of this will come in sequence. I raised it because I saw that the questions of our dear friends, my dear sir, had not been resolved in the preceding discussion. He says, 'The first generation of humankind, of insan, namely Adam and his wife...' His expression is insan, mind you. I do not know whether he is conscious of the distinction between insan and bashar.",
+   "terms": [
+    "الطبقة الأولى",
+    "الإنسان",
+    "آدم",
+    "بشر"
+   ]
+  },
+  {
+   "start": 1144.25,
+   "end": 1157.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Namely Adam and his spouse, reproduced through marriage and begot sons and daughters, brothers and sisters. Did these people reproduce by marrying one another, although they were brothers and sisters, or by some other means?” Ultimately, how did these people multiply?",
+   "terms": [
+    "آدم وزوجه",
+    "التناسل",
+    "الازدواج",
+    "إخوة وأخوات"
+   ]
+  },
+  {
+   "start": 1157.25,
+   "end": 1159.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He spread...” [al-Nisa' 4:1]",
+   "terms": [
+    "وبث"
+   ]
+  },
+  {
+   "start": 1159.25,
+   "end": 1162.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? “From the two of them” or “from them”?",
+   "terms": [
+    "منهما",
+    "منهم"
+   ]
+  },
+  {
+   "start": 1162.25,
+   "end": 1168.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "From the two of them. He created you from a single soul, and spread...",
+   "terms": [
+    "منهما",
+    "نفس واحدة"
+   ]
+  },
+  {
+   "start": 1168.25,
+   "end": 1171.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the two of them. First, He created...",
+   "terms": [
+    "منهما"
+   ]
+  },
+  {
+   "start": 1171.25,
+   "end": 1176.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“A single soul, and from it He created its mate.” [al-Nisa' 4:1]",
+   "terms": [
+    "نفس واحدة",
+    "زوجها"
+   ]
+  },
+  {
+   "start": 1176.25,
+   "end": 1177.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How many were there then?",
+   "terms": []
+  },
+  {
+   "start": 1177.25,
+   "end": 1178.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Two.",
+   "terms": []
+  },
+  {
+   "start": 1178.25,
+   "end": 1182.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who were these two? Adam and his spouse. You have no other possible referent. Then He spread...",
+   "terms": [
+    "آدم وزوجه",
+    "مصداق"
+   ]
+  },
+  {
+   "start": 1182.25,
+   "end": 1183.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "From the two of them.",
+   "terms": [
+    "منهما"
+   ]
+  },
+  {
+   "start": 1183.25,
+   "end": 1199.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is there a third generation involved, a third element entering into the picture, or not? That would contradict the Qur'anic text (nass). Hence all those Isra'iliyyat (narratives of Judeo-Christian origin) are precisely that, Isra'iliyyat. The story that a heavenly maiden descended and that they fought over such and such—there is absolutely nothing of the sort. Yes, our narrations (riwayat) resolved it in another way.",
+   "terms": [
+    "النص القرآني",
+    "الروايات الإسرائيلية",
+    "حورية",
+    "رواياتنا"
+   ]
+  },
+  {
+   "start": 1199.25,
+   "end": 1218.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said that a pair of twins was born, a male and a female, and another pair of twins, a male and a female. So they gave this female to that male, and that female, I mean, they gave to this male. In other words, they were from two separate pregnancies. The only difference was that they came from two separate pregnancies. Now, one of the girls was beautiful and the other was what? Ugly. So the battle began, my dear sir.",
+   "terms": [
+    "توأم",
+    "ذكر وأنثى",
+    "بطنين"
+   ]
+  },
+  {
+   "start": 1218.25,
+   "end": 1233.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it turns out Freud was right to say, 'My dear fellow, where did the battle begin?' [Laughs.] What was the battle fundamentally about, my dear sir? Sex, my dear sir! In any case, when I say he was right, I am joking. Otherwise, they will cut this out tomorrow and say, 'The Sayyid endorses Freud.'",
+   "terms": [
+    "فرويد",
+    "جنس"
+   ]
+  },
+  {
+   "start": 1233.25,
+   "end": 1238.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, on the apparent meaning of the wording, 'The apparent import of the unrestricted wording (itlaq) of His statement...'",
+   "terms": [
+    "ظاهر العبارة",
+    "إطلاق"
+   ]
+  },
+  {
+   "start": 1238.25,
+   "end": 1242.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And from the two of them He spread abroad many men and women.” [al-Nisa' 4:1]",
+   "terms": [
+    "وبث منهما",
+    "رجالا كثيرا ونساء"
+   ]
+  },
+  {
+   "start": 1242.25,
+   "end": 1256.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...is that the existing human progeny goes back exclusively to Adam and his wife.” We said that this word, zawjatihi, is incorrect. The correct form is zawjihi, because the form zawjatuhu is anomalous, my dear sir.",
+   "terms": [
+    "النسل",
+    "آدم وزوجته",
+    "زوجه",
+    "شاذة"
+   ]
+  },
+  {
+   "start": 1256.25,
+   "end": 1272.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Without anyone else, male or female, sharing with the two of them in this. The Qur'an mentions only the two of them as the source of this spreading abroad. Had anyone else shared in it, it would have said, 'And He spread abroad from the two of them and from others,' or 'And He spread abroad from them.'” That is what it would have said if there had been a third element.",
+   "terms": [
+    "البث",
+    "منهما",
+    "منهم",
+    "عنصر ثالث"
+   ]
+  },
+  {
+   "start": 1272.25,
+   "end": 1289.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is well known that restricting the origin of human progeny to Adam and his spouse entails the marriage of their sons to their daughters.” If you object, 'It is forbidden (haram) in Islam,' he says, 'Well, it is forbidden in Islam. What does that have to do with the Sacred Law (Shari'a) of Adam, my dear sir?'",
+   "terms": [
+    "مبدأ النسل",
+    "آدم وزوجه",
+    "حرام",
+    "شريعة آدم"
+   ]
+  },
+  {
+   "start": 1289.25,
+   "end": 1293.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“For each of you We have appointed a law and a way.” [al-Ma'ida 5:48]",
+   "terms": [
+    "شرعة ومنهاجا"
+   ]
+  },
+  {
+   "start": 1293.25,
+   "end": 1310.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In Adam's time, brothers and sisters marrying was lawful (halal). And in our time, what is it? Forbidden. Then they ask, 'Why does Sayyid al-Haydari say that legal rulings (ahkam) are time-bound?' [Laughs.] Well done! This, too, is a time-bound ruling. At one time it was forbidden... Anyway, keep that in mind. Come along, my dear sir.",
+   "terms": [
+    "حلال",
+    "حرام",
+    "الأحكام زمانية",
+    "حكم زماني"
+   ]
+  },
+  {
+   "start": 1310.25,
+   "end": 1328.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third question, my dear sir. Does it transform or does it not? What is the answer? It does not transform. The fourth question. It undergoes a change within the same gene pool, without...",
+   "terms": [
+    "المسألة الثالثة",
+    "يتحول",
+    "المسألة الرابعة",
+    "المستودع"
+   ]
+  },
+  {
+   "start": 1328.25,
+   "end": 1350.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what sort of transformation is it? What sort of transformation? A substantial (jawhari), fundamental one. Nothing remains of the original being except its outward form. As for his consciousness, his intelligence, his eyes, his appearance, his hair, his height, and I don't know what else...",
+   "terms": [
+    "تحول",
+    "جوهري",
+    "وعيه",
+    "ذكاؤه"
+   ]
+  },
+  {
+   "start": 1350.25,
+   "end": 1368.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whatever you like. Has it remained or has it not? But what does he remain? He remains a human being. A human being is a human being. The evidence for this is that if you brought us a human being from a million years ago, all right, would he be able to interbreed or not? Yes, because he is not another species. He is the very same species.",
+   "terms": [
+    "إنسان",
+    "يتزاوج",
+    "نفس النوع"
+   ]
+  },
+  {
+   "start": 1368.25,
+   "end": 1372.25,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause.]",
+   "terms": []
+  },
+  {
+   "start": 1372.25,
+   "end": 1387.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If I wanted to give an example to bring the idea closer to mind, for those of us who believe that the Seal of the Prophets and Messengers is the manifestation of the Perfect Human Being (al-insan al-kamil), is there, in terms of perfection in the universe, any human being more perfect than he? There is none.",
+   "terms": [
+    "خاتم الأنبياء والمرسلين",
+    "مظهر",
+    "الإنسان الكامل",
+    "تكامل"
+   ]
+  },
+  {
+   "start": 1387.25,
+   "end": 1396.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you compare him with others, with any human being, can they really be reckoned as human beings, or can they not? They cannot. That is why the Qur'an says,",
+   "terms": [
+    "بشر",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 1396.25,
+   "end": 1400.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“It is He who raised up among the unlettered a messenger from among themselves.” [al-Jumu'a 62:2]",
+   "terms": [
+    "الأميين",
+    "رسولا منهم"
+   ]
+  },
+  {
+   "start": 1400.25,
+   "end": 1416.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is if we accept that the meaning of 'unlettered' (ummi) is what? That they have no knowledge. Hence some of our scholars say that if all the scholars of the earliest and latest generations gathered together and the Messenger of God came into their midst, what would they become, my dear sir? They would all become unlettered! Why? He says, 'Yes, relative to one another they are scholars.'",
+   "terms": [
+    "الأمي",
+    "علماء الأولين والآخرين",
+    "رسول الله",
+    "أميين"
+   ]
+  },
+  {
+   "start": 1416.25,
+   "end": 1430.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if they are measured against whom? Against the Messenger. What are they then? Ignorant people. They know nothing. Truly, they know nothing. Now compare the Messenger of God, the First Emanation (al-sadir al-awwal), with God. What does he become, my dear sir?",
+   "terms": [
+    "الرسول",
+    "رسول الله",
+    "الصادر الأول",
+    "الله"
+   ]
+  },
+  {
+   "start": 1430.25,
+   "end": 1431.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The same.",
+   "terms": []
+  },
+  {
+   "start": 1431.25,
+   "end": 1440.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He, too, becomes like that. Why? Because when you compare the finite with the infinite, what is the result, my dear friends? Zero, my dear sir. It is a mathematical equation, after all. Ultimately, he is finite.",
+   "terms": [
+    "المتناهي",
+    "اللامتناهي",
+    "صفر",
+    "معادلة رياضية"
+   ]
+  },
+  {
+   "start": 1440.59,
+   "end": 1455.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Compare him with whom? With the infinite. However much he possesses, what does he amount to, my dear sir? Zero. He possesses nothing at all. I do not know whether that is clear. But what does he remain? He remains a human being. He has not been transformed. That is another point. Here, too, there are two approaches, my dear friend.",
+   "terms": [
+    "اللامتناهي",
+    "إنسان",
+    "اتجاهين"
+   ]
+  },
+  {
+   "start": 1455.59,
+   "end": 1474.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One approach maintains—please pay very close attention, my dear friends, particularly those of you who study philosophy, for these discussions are especially relevant to you—one approach maintains that, at the individual level, this is possible on the basis of substantial motion (al-haraka al-jawhariyya). Pay attention. At the level of the species, however, it is impossible.",
+   "terms": [
+    "الفلسفة",
+    "الناحية الفردية",
+    "الحركة الجوهرية",
+    "الناحية النوعية"
+   ]
+  },
+  {
+   "start": 1474.59,
+   "end": 1495.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the level of the species, changes in states occur, but how far does this change in the gene pool go? It does not go on indefinitely within the species. This is what distinguishes Darwin's theory of the evolution of species from the theory of substantial motion.",
+   "terms": [
+    "تغير الأحوال",
+    "المستودع الجيني",
+    "التطور النوعي",
+    "داروين"
+   ]
+  },
+  {
+   "start": 1495.59,
+   "end": 1516.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does the theory of substantial motion concern? The individual. And what does Darwin's evolution of species concern? The species. I have seen some people say, “Well, our Mulla Sadra already said these things,” and so forth. I swear to you, these are scholars! The poor fellow has failed to distinguish the level at which Darwin is addressing the question.",
+   "terms": [
+    "الحركة الجوهرية",
+    "الفرد",
+    "النوع",
+    "ملا صدرا"
+   ]
+  },
+  {
+   "start": 1516.59,
+   "end": 1530.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Darwin says that the gene pool of the species does what? It develops toward perfection. He is not talking about you as an individual. Certainly, the Messenger of God attained the heights he attained, developed, and so forth. Now, call it evolution or say that he was created all at once. It does not matter.",
+   "terms": [
+    "المستودع الجيني",
+    "النوع",
+    "يتكامل",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1530.59,
+   "end": 1533.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although the Messenger of God was not created all at once. Was he created all at once? No, my dear sir.",
+   "terms": [
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1533.59,
+   "end": 1536.59,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I continued to pass from the loins of pure men into the wombs of purified women.”",
+   "terms": [
+    "أصلاب الطاهرين",
+    "الأرحام المطهرات"
+   ]
+  },
+  {
+   "start": 1536.59,
+   "end": 1549.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He traversed this entire course until he reached this point. Which question was that? Which one? The fourth. We now come to the fifth question, my dear friends. On the fifth question, there are several approaches. Keep this in mind.",
+   "terms": [
+    "المسألة الرابعة",
+    "المسألة الخامسة",
+    "اتجاهات"
+   ]
+  },
+  {
+   "start": 1549.59,
+   "end": 1574.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first approach is that of the believers. They say that it is not incompatible with the existence of a Creator. Indeed, indeed, it is evidence of what? That it has a Creator. In other words, this order, this engineering, this intelligent design is evidence that it has what? A Creator.",
+   "terms": [
+    "المؤمنين",
+    "الخالق",
+    "النظام",
+    "التصميم الذكي"
+   ]
+  },
+  {
+   "start": 1574.59,
+   "end": 1589.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, had it no Creator, it would not exhibit the engineering that we see. This is the first approach, the approach of the believers, without their denying what we discussed earlier, perhaps at the preceding stage.",
+   "terms": [
+    "خالق",
+    "الهندسة",
+    "المؤمنين"
+   ]
+  },
+  {
+   "start": 1589.59,
+   "end": 1610.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask someone, “Do you accept that there was a first cell?” He says, “Yes, a first cell.” “Do you accept that it became a species?” He says, “Yes, it became a species.” “Do species multiply?” He says, “Yes, species multiplied.” “Does one species transform into another?” He says, “Yes, one species transforms into another.” You ask him, “Does that negate the Creator?” He says, “No. Indeed, it requires what? A Creator.”",
+   "terms": [
+    "الخلية الأولى",
+    "النوع",
+    "الأنواع",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 1610.59,
+   "end": 1625.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear, my dear friends. Who, for example? Someone like Isma'il Mazhar, my dear sir, the translator of the book Asl al-Anwa‘, and a vigorous defender of what? Of the theory of the origin of species. Yet he is a believer in what?",
+   "terms": [
+    "إسماعيل مظهر",
+    "أصل الأنواع",
+    "نظرية أصل الأنواع"
+   ]
+  },
+  {
+   "start": 1625.59,
+   "end": 1643.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, tomorrow I shall bring you Isma'il Mazhar's own words. I do not think I shall get that far today. Do you see what I mean? Later, when I get there, I shall read you his words. I shall read them to you. He says that the Creator is such and such and so forth, while defending what in the strongest possible terms? Darwin's theory. So is there an incompatibility or is there none? He sees no incompatibility whatsoever.",
+   "terms": [
+    "إسماعيل مظهر",
+    "الخالق",
+    "نظرية داروين",
+    "التنافي"
+   ]
+  },
+  {
+   "start": 1643.59,
+   "end": 1660.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first position. The second position is that of the agnostic (al-la adri). He says that the theory is neutral on this question (la bi-shart). It is also possible that a Creator exists. This does not establish that there is a Creator. If you have evidence for a Creator, what must you do?",
+   "terms": [
+    "اللا أدري",
+    "لا بشرط",
+    "خالق",
+    "دليل"
+   ]
+  },
+  {
+   "start": 1660.59,
+   "end": 1675.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must bring me that evidence from outside the theory. Under the theory of evolution, what is possible? What? There may be no Creator, and there may be a Creator. This is what, if you recall, we read in some of the statements of whom?",
+   "terms": [
+    "نظرية التطور",
+    "خالق"
+   ]
+  },
+  {
+   "start": 1675.59,
+   "end": 1695.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Darwin himself, who said, “I refuse to be numbered among the atheists. The most I can say is that I am what? An agnostic.” In other words, in his view, was the theory whose foundations he laid and to which he devoted his entire life incompatible with the existence of a Creator or not? In his view, it was not incompatible.",
+   "terms": [
+    "داروين",
+    "الملحدين",
+    "لا أدري",
+    "النظرية"
+   ]
+  },
+  {
+   "start": 1695.59,
+   "end": 1712.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third theory is that of those contemporaries we mentioned, people like Dawkins. What does he say? He says that this is incompatible with what? What? It is incompatible with the existence of a Creator. I do not know whether that is clear, my dear friends. This is one of the approaches.",
+   "terms": [
+    "دوكنز",
+    "وجود الخالق",
+    "اتجاهات"
+   ]
+  },
+  {
+   "start": 1712.59,
+   "end": 1730.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we must go and examine the matter in all honesty before God. Of course, pay close attention. If someone claims that it is incompatible, what must he do? He must produce evidence. He must tell me that this... He must not tell me that it dispenses with a Creator. Dispensing with something means something different from what? From being incompatible with it.",
+   "terms": [
+    "التنافي",
+    "الدليل",
+    "يستغني"
+   ]
+  },
+  {
+   "start": 1730.59,
+   "end": 1747.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a very great difference. Let us avoid a fallacy. He should not tell me, “We have no need of a Creator.” Very well, grant that you have no need of one. That means the theory is unconditioned in this respect. Very well, it is unconditioned. It does not say no. It is not conditioned on absence (bi-shart la). You must tell me that this is conditioned on absence. It is insufficient to say that it is unconditioned, my dear friend.",
+   "terms": [
+    "مغالطة",
+    "لا بشرط",
+    "بشرط لا"
+   ]
+  },
+  {
+   "start": 1747.59,
+   "end": 1768.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us read you some passages. The first passage is found here. Now, starting today, in this episode and over the next few episodes, I want to read these passages. What I have just explained to you, my dear friends, I want to document by giving you sources representing this approach and that approach, all the approaches.",
+   "terms": [
+    "العبارة الأولى",
+    "مصادر",
+    "الاتجاهات"
+   ]
+  },
+  {
+   "start": 1768.59,
+   "end": 1790.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, you might say to me, “Sayyid, you have divided this subject into five questions and said that there are several approaches. On what basis do you say this? Are these hypothetical possibilities you have devised, or are there people who actually hold these views?” I do not know whether that is clear, my dear friends. Al-Mawsu‘a al-Falsafiyya al-‘Arabiyya, volume one.",
+   "terms": [
+    "مسائل خمس",
+    "اتجاهات متعددة",
+    "احتمالات فرضية",
+    "الموسوعة الفلسفية العربية"
+   ]
+  },
+  {
+   "start": 1790.59,
+   "end": 1810.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Volume one, page 271, the left-hand column, my dear sir. It says—pay attention—“Today, however, it has become known that within every human being there lies a long story whose chapters are ever changing. It is also apparent...”",
+   "terms": [
+    "المجلد الأول",
+    "الموسوعة الفلسفية العربية",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 1810.59,
+   "end": 1820.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This refers to the fourth question. As I read the passages, I shall classify them. This concerns the first question, this the second, this the third, or all of them, and so forth. This one relates to the fourth question.",
+   "terms": [
+    "المسألة الرابعة"
+   ]
+  },
+  {
+   "start": 1820.59,
+   "end": 1838.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“A study of primitive peoples also reveals the extent of the development of humanity and of societies...” The development of what? In other words, what is the designation here? What about the species? It is preserved, fixed, fixed. It does not change.",
+   "terms": [
+    "الشعوب البدائية",
+    "تطور البشرية",
+    "النوع"
+   ]
+  },
+  {
+   "start": 1838.59,
+   "end": 1860.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The extent of the development of humanity and successive societies from the beginnings of humankind down to the present day.” Down to the present day! “From the beginnings of humankind down to the present day, profound changes have taken place in the very depths of human intelligence.”",
+   "terms": [
+    "تطور البشرية",
+    "المجتمعات المتعاقبة",
+    "الإنسان",
+    "الذكاء"
+   ]
+  },
+  {
+   "start": 1860.59,
+   "end": 1879.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This is demonstrated by the fact that primitive man does not think along the same lines as advanced peoples. And contrary to the impression formed by someone who looks at things superficially, to whom everything appears to be fixed...”",
+   "terms": [
+    "البدائي",
+    "الشعوب المتقدمة"
+   ]
+  },
+  {
+   "start": 1879.59,
+   "end": 1889.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is it fixed, or is it developing, my dear sir? If you recall, what did we say in the preceding episode? We said that the very fact that the revealed laws (shara’i‘) change...",
+   "terms": [
+    "تبدل الشرائع"
+   ]
+  },
+  {
+   "start": 1889.59,
+   "end": 1892.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“For each of you We have appointed a law and a way.” [al-Ma’ida 5:48]",
+   "terms": [
+    "شرعة",
+    "منهاجا"
+   ]
+  },
+  {
+   "start": 1892.59,
+   "end": 1910.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that establish? This very fact, over the course of seven thousand years, over the course of ten thousand years. Suppose we say that the history of prophethood (nubuwwa) extends back how far? Ten thousand years, although that is incorrect. What evidence is there? What is this figure associated with, my dear sir?",
+   "terms": [
+    "النبوة",
+    "عشرة آلاف سنة"
+   ]
+  },
+  {
+   "start": 1910.59,
+   "end": 1924.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is associated with Christian books, my dear sir. It has absolutely nothing to do with our books, my dear friends. Yes, from Christian books they established what? The genealogies of the prophets. They reckoned them up and said that came to three thousand years. And how many from there? Two thousand years, making five thousand. And another thousand from here, making six thousand years. Otherwise, it has no foundation whatsoever.",
+   "terms": [
+    "الكتب المسيحية",
+    "أنساب النبي",
+    "ستة آلاف سنة"
+   ]
+  },
+  {
+   "start": 1924.59,
+   "end": 1932.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I mean, this Adam, or the first human being, as Dr. ‘Abd al-Sabur Shahin calls him, may have lived fifty thousand years before what?",
+   "terms": [
+    "آدم",
+    "الإنسان الأول",
+    "عبد الصبور شاهين"
+   ]
+  },
+  {
+   "start": 1932.59,
+   "end": 1936.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Among them are those whose stories We have related to you, and among them are those whose stories We have not related to you.” [Ghafir 40:78]",
+   "terms": [
+    "منهم من قصصنا عليك",
+    "من لم نقصص عليك"
+   ]
+  },
+  {
+   "start": 1936.59,
+   "end": 1951.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the ones whose stories have been related to us. How do we know how long the intervals between them were? Excavations establish dates going back millions of years. Most regrettably, excavations establish dates going back a million or two million years. But how do we resolve this? How do we fit it together, my dear sir?",
+   "terms": [
+    "الحفريات",
+    "ملايين السنين"
+   ]
+  },
+  {
+   "start": 1951.59,
+   "end": 1955.59,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "We say, “Before this Adam of yours there were”—what?—“a thousand Adams.”",
+   "terms": [
+    "آدمكم",
+    "ألف آدم"
+   ]
+  },
+  {
+   "start": 1955.59,
+   "end": 1972.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We say that it need not necessarily have been this human being. Perhaps there was an Adam, and his people became extinct, and then what came into existence? Another Adam. In any case, he says, “Contrary to the impression of permanence formed by the observer, particularly with regard to civilizations...” He says, look at civilizations. “For history shows that great civilizations are subject to extinction.”",
+   "terms": [
+    "آدم",
+    "الحضارات",
+    "التاريخ",
+    "الزوال"
+   ]
+  },
+  {
+   "start": 1972.59,
+   "end": 1995.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So they disappear and come into existence. “Many of them have vanished altogether after attaining brilliance and greatness. Attention is focused on the rapid change in everything, and science provides examples of the constant development of societies and of the changes humanity has undergone.” Over how long, my dear sir?",
+   "terms": [
+    "الحضارات",
+    "التغيير السريع",
+    "تطور المجتمعات",
+    "البشرية"
+   ]
+  },
+  {
+   "start": 1995.59,
+   "end": 2015.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Over millions of years. How astonishing! “My dear fellow, Adam dates back seven thousand years!” He replies, “My dear fellow, that is what your narrations (riwayat) say. But what does paleontology say? What? This is what it says.” I do not know whether that is clear, my dear friends.",
+   "terms": [
+    "آدم",
+    "رواياتكم",
+    "علم الأحاثة"
+   ]
+  },
+  {
+   "start": 2015.59,
+   "end": 2035.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first reference. Consult it. The second reference, my dear friends. The second reference. For this reference, I have a little time. How many minutes? Three or four minutes. It is in volume one of Al-Mawsu‘a al-‘Arabiyya al-‘Alamiyya.",
+   "terms": [
+    "المورد الثاني",
+    "المجلد الأول",
+    "الموسوعة العربية العالمية"
+   ]
+  },
+  {
+   "start": 2035.59,
+   "end": 2058.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Under the heading “Human Races” (al-ajnas al-bashariyya). My dear friends, the word jins here is not being used in the technical sense of genus (jins), which ranks above species (naw‘). As we said, first there is the genus, then what? The species.",
+   "terms": [
+    "الأجناس البشرية",
+    "الجنس",
+    "النوع"
+   ]
+  },
+  {
+   "start": 2058.59,
+   "end": 2079.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant by ajnas here is what falls below what? What is the contextual indication? The qualification “human.” According to that other terminology, this would be impossible. What comes under a genus? Multiple species. Here, what do all the ajnas fall under? Under humankind.",
+   "terms": [
+    "الأجناس",
+    "البشرية",
+    "الجنس",
+    "أنواع متعددة"
+   ]
+  },
+  {
+   "start": 2079.59,
+   "end": 2096.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what terminology do they use? Hence, they sometimes call them races (a‘raq), at other times lineages (sulalat), and at still other times, perhaps in certain terminologies, tribes (‘asha’ir). It depends on the terminology.",
+   "terms": [
+    "الأعراق",
+    "السلالات",
+    "العشائر",
+    "الاصطلاح"
+   ]
+  },
+  {
+   "start": 2096.59,
+   "end": 2115.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is where it begins, my dear sir. Take a Chinese person. You find that he has distinctive characteristics. Does he differ from a Westerner or does he not, my dear sir? Take a Black person, my dear sir. His skin is black, his strength is such and such, his hair is such and such, his running ability, and so forth.",
+   "terms": [
+    "الإنسان الصيني",
+    "الإنسان الغربي",
+    "الإنسان الأسود",
+    "خصوصيات"
+   ]
+  },
+  {
+   "start": 2115.59,
+   "end": 2130.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in running events and strength sports throughout the world, whom do you find in first place, my dear sir? Black people. What does that mean, my dear sir? Has God, glorified and exalted be He, put a feather on their heads to mark them out for special favor? No, my dear sir! What is it about this lineage? That is simply how it is, my dear friends.",
+   "terms": [
+    "رياضات العدو",
+    "رياضات القوة",
+    "الزنوج",
+    "السلالة"
+   ]
+  },
+  {
+   "start": 2130.59,
+   "end": 2147.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he undertakes a valuable investigation. Do pure human lineages exist at all, or do they not? For some say that in prehistoric times there were lineages that were what? Pure. In other words, had they intermingled with other lineages or had they not?",
+   "terms": [
+    "سلالات بشرية نقية",
+    "ما قبل التاريخ",
+    "سلالات أخرى"
+   ]
+  },
+  {
+   "start": 2147.59,
+   "end": 2157.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, thank God, in our time is there any pure lineage, or is there none? Here begins the Orientalist Renan's theory of race, my dear sir. This is an Aryan race, this a Semitic race, this a Hamitic race, and this race is what? Such and such, and so forth. This is the theory of racism that still exists today among the Aryans as well.",
+   "terms": [
+    "رينان",
+    "العنصر الآري",
+    "العنصر السامي",
+    "العنصرية"
+   ]
+  },
+  {
+   "start": 2157.75,
+   "end": 2176.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you know this or not? The Aryan race believes itself to be what? The highest of all races. Hence they say that one of its distinguishing characteristics is its capacity for precision, philosophy and contemplation. Does the non-Aryan race understand these things or not? That is why the Arabs have no philosophy. These claims are still around today. Is that clear?",
+   "terms": [
+    "العنصر الآري",
+    "الفلسفة",
+    "التأمل",
+    "العرب"
+   ]
+  },
+  {
+   "start": 2176.75,
+   "end": 2197.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This discussion here is extremely valuable, my dear friends. It begins on page 221, my dear friends, and he even provides illustrations of the different types. The Caucasian characteristics of human beings, the Negro characteristics of human beings, the Mongolian characteristics of human beings.",
+   "terms": [
+    "الخصائص القوقازية",
+    "الخصائص الزنجية",
+    "الخصائص المغولية"
+   ]
+  },
+  {
+   "start": 2197.75,
+   "end": 2220.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, my dear sir, he mentions various classifications. Then he comes to the theory of evolution, and then, my dear sir, to the theory of geographical race. How much influence does geography exert, and on what? On human characteristics. Beyond people's physical appearance, it affects their intelligence, their intellectual depth, their height, and so on, my dear sir. It really is astonishing.",
+   "terms": [
+    "التصنيفات",
+    "نظرية التطور",
+    "نظرية الجنس الجغرافي",
+    "الجغرافيا"
+   ]
+  },
+  {
+   "start": 2220.75,
+   "end": 2222.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Hot regions.",
+   "terms": [
+    "المناطق الحارة"
+   ]
+  },
+  {
+   "start": 2222.75,
+   "end": 2240.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hot, very good. That is why you find that our jurisprudence (fiqh) puts the age of puberty (bulugh) at nine years. Proving that would be harder than stripping a thorn bush with one's bare hands! What sort of regions does this apply to? Hot ones. Very good, yes, and so forth. This applies to hot regions, the Arabian Peninsula. And to whom were all our narrations (riwayat) addressed?",
+   "terms": [
+    "الفقه",
+    "البلوغ",
+    "خرط القتاد",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 2240.75,
+   "end": 2242.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Arabian Peninsula.",
+   "terms": [
+    "الجزيرة العربية"
+   ]
+  },
+  {
+   "start": 2242.75,
+   "end": 2262.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Arabian Peninsula. But how far have we extended their application? We have extended it all the way to the frozen pole, my dear sir. Why? Do time and place have any bearing on the matter or not? And so jurisprudence has been ruined, my dear sir. Look, between you and me, by the age of nine a girl might already have been married three times in the Arabian Peninsula. Is that right or not? He says, go and read the history, my dear sir.",
+   "terms": [
+    "الجزيرة العربية",
+    "الزمان والمكان",
+    "الفقه",
+    "التاريخ"
+   ]
+  },
+  {
+   "start": 2262.75,
+   "end": 2279.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence the objection raised against the Messenger of God. How could he, at the age of fifty-five or fifty, marry Aisha when, let us assume, she was how old? Nine years old. How could he? My dear fellow, go and see what the state of a nine-year-old girl's sexual development was in those days.",
+   "terms": [
+    "رسول الله",
+    "عائشة",
+    "الناحية الجنسية"
+   ]
+  },
+  {
+   "start": 2279.75,
+   "end": 2292.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what would you say today? You would tell me she is still a little girl playing, my dear sir. Is that right or not? That settles it. If you want this jurisprudence to become a living jurisprudence, what must you do with it?",
+   "terms": [
+    "الفقه"
+   ]
+  },
+  {
+   "start": 2292.75,
+   "end": 2293.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Time and place.",
+   "terms": [
+    "الزمان والمكان"
+   ]
+  },
+  {
+   "start": 2293.75,
+   "end": 2311.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, yes. In any case, these are things I would like my dear friends to look at, my dear sir. How human populations evolve and change. Then, my dear sir, he comes to human beings classified geographically. Australian, Asian, African, European, Melanesian,",
+   "terms": [
+    "العشائر البشرية",
+    "الجغرافيا",
+    "الأسترالي",
+    "الميلانيزي"
+   ]
+  },
+  {
+   "start": 2311.75,
+   "end": 2330.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Micronesian, Indian, American Indian, and the characteristics of each what? Each of these lineages. What are all these connected with, my dear friends? They are connected with which issue? The fourth. The fourth issue. Did we not say there were four issues? What are all these connected with?",
+   "terms": [
+    "الميكرونيزي",
+    "الهندي الأمريكي",
+    "السلالات",
+    "المسألة الرابعة"
+   ]
+  },
+  {
+   "start": 2330.75,
+   "end": 2341.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to make all of this clear to my dear friends. Let us return to the question now. Imam al-Hujja wishes to emerge. What level must humanity have attained for him to emerge? I am not talking about the individual. Whom am I talking about?",
+   "terms": [
+    "الإمام الحجة",
+    "البشرية",
+    "الفرد"
+   ]
+  },
+  {
+   "start": 2341.75,
+   "end": 2342.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Humanity.",
+   "terms": [
+    "البشرية"
+   ]
+  },
+  {
+   "start": 2342.75,
+   "end": 2360.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Human beings as a species. Very good. Hence we spoke of the connection between the Darwinian theory of evolution and the appearance of whom? This has nothing to do with substantial motion (al-haraka al-jawhariyya). Through substantial motion, there may already be individuals who have reached what? That stage. There is no difficulty with that.",
+   "terms": [
+    "النوع",
+    "نظرية التطور الداروينية",
+    "الظهور",
+    "الحركة الجوهرية"
+   ]
+  },
+  {
+   "start": 2360.75,
+   "end": 2362.75,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“Until they change what is within themselves.” [al-Ra'd 13:11]",
+   "terms": [
+    "ما بأنفسهم"
+   ]
+  },
+  {
+   "start": 2362.75,
+   "end": 2367.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God reward you! Welcome to our supporter! Welcome to our supporter!",
+   "terms": []
+  },
+  {
+   "start": 2367.75,
+   "end": 2371.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, God does not change the condition of a people until they change...” [al-Ra'd 13:11]",
+   "terms": [
+    "إن الله لا يغير ما بقوم"
+   ]
+  },
+  {
+   "start": 2371.75,
+   "end": 2379.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Change what? Does it mean that someone who used to wear a turban starts wearing trousers, my dear sir? That is hardly it. What must they change?",
+   "terms": [
+    "معمم"
+   ]
+  },
+  {
+   "start": 2379.75,
+   "end": 2381.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“What is within themselves.” [al-Ra'd 13:11]",
+   "terms": [
+    "ما بأنفسهم"
+   ]
+  },
+  {
+   "start": 2381.75,
+   "end": 2396.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, this is what is within themselves. At the very least, is this a possible meaning of the verse or not? It is a possible meaning. I do not want to say categorically that this is what the verse means. You know that I am not one for categorical assertions. But this reading exists. Is it reasonable or unreasonable? It is eminently reasonable.",
+   "terms": [
+    "الآية",
+    "الجزم",
+    "قراءة"
+   ]
+  },
+  {
+   "start": 2396.75,
+   "end": 2411.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might bring me ten more pieces of supporting evidence and say, 'I have no doubt, no doubt whatsoever, that, before God, given this line of reasoning that I discern in the narrations, will the Imam appear in the foreseeable future or will he not?' No, he will not appear, my dear sir.",
+   "terms": [
+    "الشواهد",
+    "الروايات",
+    "الإمام",
+    "الظهور"
+   ]
+  },
+  {
+   "start": 2411.75,
+   "end": 2422.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask me, 'What do we do about the setting of a date?' I say that these narrations about setting a date are sound neither in their chains of transmission (sanad) nor in their textual content (matn), because scientific theories contradict them. Throw them against the wall and that is the end of it. That settles it. Peace be upon you and God's mercy.",
+   "terms": [
+    "التوقيت",
+    "روايات التوقيت",
+    "سندا",
+    "متنا"
+   ]
+  },
+  {
+   "start": 2422.75,
+   "end": 2442.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, one day I will devote a separate discussion to this for you, because we are discussing atheism here, and talking about Imam al-Mahdi hardly fits in with these discussions. God willing, that is a promise to you. Remind me. I really do have a study on the subject. I have worked on it, worked on it scientifically and precisely, with supporting evidence from the narrations.",
+   "terms": [
+    "الإلحاد",
+    "الإمام المهدي",
+    "الشواهد",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 2442.75,
+   "end": 2455.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the second passage here as well, from which I have not read very much, my dear sir. Otherwise, he says, “All human beings descend from a people who lived hundreds of thousands of years ago.”",
+   "terms": [
+    "البشر",
+    "مئات الآلاف من السنين"
+   ]
+  },
+  {
+   "start": 2455.75,
+   "end": 2470.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But how can that be? Adam dates back seven thousand years! He says, 'My dear fellow, what sort of discourse is that? That is the discourse of narration. We are talking about the science of what? Paleontology. We are talking about the science of excavations. We are talking about what? Such and such.' So we all...",
+   "terms": [
+    "آدم",
+    "الرواية",
+    "علم الإحاثة",
+    "علم الحفريات"
+   ]
+  },
+  {
+   "start": 2470.75,
+   "end": 2489.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone says to you, 'My dear fellow, science changes every day.' I agree with you. Science changes every day, and every day science does what? It develops. Every day science is also discovering what? What? You have two options. Take a position. Either science is false, in which case, when your stomach hurts, do not let them take you to the British hospital. That settles it.",
+   "terms": [
+    "العلم"
+   ]
+  },
+  {
+   "start": 2489.75,
+   "end": 2506.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that right or not? 'Science can be wrong.' Well, they may be mistaken, my dear sir. Go and take your grandmother's medicine, my dear sir! No, that is a different matter! I see that over there science is what? No, it is authoritative evidence (hujja). Authoritative evidence!",
+   "terms": [
+    "العلم",
+    "حجة"
+   ]
+  },
+  {
+   "start": 2506.75,
+   "end": 2526.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when he comes here, he tells you that science does what? It errs. Is that logical? If science is authoritative, why, then, when something happens to your wife, do you take her to the doctor? When something happens, whom do you say is the authority? The doctor. My dear fellow, perhaps everything this medical science tells you is what? Wrong. Is that possible or not? It is possible. But what is binding upon you as evidence now?",
+   "terms": [
+    "العلم",
+    "الحجة",
+    "الطبيب",
+    "الطب"
+   ]
+  },
+  {
+   "start": 2526.75,
+   "end": 2546.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Medical science as it stands today. What is binding upon me as evidence at present? The scientific knowledge I have attained. Let no one tell me that this knowledge changes every day. Do I not know that it changes? But what is binding upon me as evidence? This knowledge. And on the Day of Resurrection I shall be excused if it turns out to be contrary to reality. It is just the same with textual proofs (al-adilla al-lafziyya). What are you answerable for? Pay close attention to the wording.",
+   "terms": [
+    "الحجة",
+    "يوم القيامة",
+    "الواقع",
+    "الأدلة اللفظية"
+   ]
+  },
+  {
+   "start": 2546.75,
+   "end": 2551.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, my dear fellow, as we said, a correction, my dear sir. What procedure is this, did you say?",
+   "terms": []
+  },
+  {
+   "start": 2551.75,
+   "end": 2552.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Catheterization.",
+   "terms": [
+    "قسطرة"
+   ]
+  },
+  {
+   "start": 2552.75,
+   "end": 2566.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Catheterization, my dear sir, yes. “All human beings descend from a people who lived hundreds of thousands of years ago. Thus we all share a common origin.” He means human beings, mind you. We are all human beings. By a common origin he does not mean the cell, mind you.",
+   "terms": [
+    "قسطرة",
+    "البشر",
+    "أصل مشترك",
+    "الخلية"
+   ]
+  },
+  {
+   "start": 2566.75,
+   "end": 2582.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This means that all human beings living on Earth today belong to a single stock.” All of them are human beings. Yet for all that, they differ in height, breadth, complexion and hair. Some are blue-eyed, some white, some black, and so forth. My dear fellow, the origin is one!",
+   "terms": [
+    "البشر",
+    "أصل واحد"
+   ]
+  },
+  {
+   "start": 2582.75,
+   "end": 2601.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, 'And then what?' What comes into play here? The elements contributed by the environment, by heredity, by the gene pool, by mutation, and by the five factors we mentioned in connection with the gene pool in the previous episode. He says that these produced this diversity. Is that clear, my dear friends?",
+   "terms": [
+    "البيئة",
+    "التوارث",
+    "المستودع الجيني",
+    "الطفرة"
+   ]
+  },
+  {
+   "start": 2601.75,
+   "end": 2621.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Nevertheless, we are not all alike. Our bodies differ in size and form, and our skins vary in color. Our eyes likewise differ in color and shape. Our lips and noses also come in a variety of shapes, and our hair varies in color and texture.” And you can go on and on, my dear sir.",
+   "terms": []
+  },
+  {
+   "start": 2621.75,
+   "end": 2637.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even though what is the origin? Your father Adam, my dear sir. There is nothing else. So where does all this come from? These pieces of evidence support what theory? Evolution. But this is within a single species.",
+   "terms": [
+    "آدم",
+    "نظرية التطور",
+    "النوع الواحد"
+   ]
+  },
+  {
+   "start": 2637.75,
+   "end": 2644.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We also need scientific evidence establishing that, yes, species can do what? They can transform. God willing, tomorrow.",
+   "terms": [
+    "شواهد علمية",
+    "الأنواع",
+    "تتحول"
+   ]
+  },
+  {
+   "start": 2644.75,
+   "end": 2646.75,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise is due to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2646.75,
+   "end": 2661.84,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

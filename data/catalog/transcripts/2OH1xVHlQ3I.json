@@ -1,0 +1,1834 @@
+{
+ "id": "2OH1xVHlQ3I",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-19T04:02:12.570872Z",
+ "duration": 2304.95,
+ "chunks": 3,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.1550455,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T04:02:12.570872Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 720.1550455,
+   "end": 1447.9306915,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T04:02:12.570872Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 1447.9306915,
+   "end": 2304.95,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T04:02:12.570872Z",
+   "problem": null,
+   "segment_count": 65
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 26.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 26.0,
+   "end": 33.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 33.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the theory of the evolution of species (tatawwur al-anwa'), generally speaking, must be discussed on two levels. The first level concerns the evolution of living organisms before reaching the most advanced species, namely the human being.",
+   "terms": [
+    "نظرية تطور الأنواع",
+    "تطور الأحياء",
+    "النوع الأرقى",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 58.0,
+   "end": 77.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is also what Darwin discussed in his book Asl al-Anwa' (On the Origin of Species). We quoted the passage yesterday. We said that, fundamentally, in Asl al-Anwa', to whom did he not apply this theory or hypothesis? To human beings.",
+   "terms": [
+    "داروين",
+    "أصل الأنواع",
+    "النظرية",
+    "الفرضية"
+   ]
+  },
+  {
+   "start": 77.0,
+   "end": 96.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, we must move on to what? To the second level of the investigation, which concerns human beings and how the species came to reach what? The most advanced species, namely the human species.",
+   "terms": [
+    "الأنواع",
+    "النوع الأرقى",
+    "النوع الإنساني"
+   ]
+  },
+  {
+   "start": 96.0,
+   "end": 119.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, the discussion takes place on two levels. The evolution of living organisms and the five kingdoms of living things to which we referred, from the stage following the living cell up to the level below humanity, before reaching human beings. And the second level concerns what? Human beings.",
+   "terms": [
+    "تطور الأحياء",
+    "الممالك الخمس",
+    "الخلية الحية",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 119.0,
+   "end": 138.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for a summary of this theory, meaning what preceded human beings, you must consult the summary of the theory, my dear friends, as I mentioned. Of course, a summary of both theories is available in Isma'il Mazhar's introduction to Asl al-Anwa'.",
+   "terms": [
+    "خلاصة النظرية",
+    "أصل الأنواع",
+    "إسماعيل مظهر"
+   ]
+  },
+  {
+   "start": 138.0,
+   "end": 159.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, there is also a summary of this book, namely Asl al-Anwa', in a work that I believe I have previously introduced to you. It is one of the good and useful works, namely Turath al-Insaniyya (The Heritage of Humanity), a series devoted to introducing, examining and analyzing",
+   "terms": [
+    "أصل الأنواع",
+    "تراث الإنسانية",
+    "التحليل"
+   ]
+  },
+  {
+   "start": 159.0,
+   "end": 179.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the masterpieces of literature that have influenced human civilization. This work, my dear friends, comprises eight volumes. It covers the most important books over the course of two thousand or three thousand years, the most important books in various fields",
+   "terms": [
+    "الحضارة الإنسانية",
+    "تراث الإنسانية"
+   ]
+  },
+  {
+   "start": 179.0,
+   "end": 199.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and in the various disciplines, including literature, mathematics, fiction, philosophy, theology (kalam), hadith, principles of jurisprudence (usul), physics and chemistry, my dear sir. It provides summaries of these books, prepared by specialists in each of these disciplines.",
+   "terms": [
+    "فلسفة",
+    "كلام",
+    "حديث",
+    "أصول"
+   ]
+  },
+  {
+   "start": 199.0,
+   "end": 219.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, when you come to the fourth volume, my dear friends, published by Dar al-Rashad al-Haditha, there in the fourth volume, my dear friends, you find Asl al-Anwa', written up by Dr. Sayyid Badawi, professor of sociology at Alexandria University, my dear friends.",
+   "terms": [
+    "دار الرشاد الحديثة",
+    "أصل الأنواع",
+    "سيد بدوي",
+    "جامعة الإسكندرية"
+   ]
+  },
+  {
+   "start": 219.0,
+   "end": 239.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It begins on page 973, my dear friends, and continues until, on page 981, he comes to Asl al-Anwa', the most important features of this book and its principal points, my dear friends, continuing up to page 990.",
+   "terms": [
+    "أصل الأنواع",
+    "خصائص هذا الكتاب"
+   ]
+  },
+  {
+   "start": 239.0,
+   "end": 253.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In seventeen pages, my dear friends, you have the entire book at your disposal. You can read that instead of reading five hundred pages, my dear sir. In seventeen or twenty pages, you can acquaint yourself with the book.",
+   "terms": []
+  },
+  {
+   "start": 253.0,
+   "end": 273.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has a very good passage there, my dear friends, on page nine hundred... Yes, indeed, 974, I said. But it is on page... Yes, 976, my dear friends.",
+   "terms": []
+  },
+  {
+   "start": 273.0,
+   "end": 295.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There he says quite clearly and explicitly, “Darwin, then, believed in God.” This is a fundamental issue, my dear friends. Why? It means that Darwin found no incompatibility whatsoever between the theory of the origin of species and belief in what? Belief in the existence of the Creator.",
+   "terms": [
+    "داروين",
+    "أصل الأنواع",
+    "الإيمان",
+    "وجود الخالق"
+   ]
+  },
+  {
+   "start": 295.0,
+   "end": 308.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, no. This word “Allah” is a religious designation, my dear friends. A designation associated with whom? With Muslims. Otherwise, this word “Allah” is not found in any other religion. What I mean is that they have other designations. I say “the Creator” because what is our present inquiry?",
+   "terms": [
+    "الله",
+    "المسلمين",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 308.0,
+   "end": 325.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this world, this universe, require a Creator (khaliq) and a Maker (sani'), or does it require neither a Creator nor a Maker? Or does it require a Maker but no Creator? We shall discuss this later.",
+   "terms": [
+    "العالم",
+    "الكون",
+    "الخالق",
+    "الصانع"
+   ]
+  },
+  {
+   "start": 325.0,
+   "end": 348.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For a number of philosophers have held that the universe does not require a Creator, but what does it require? A Maker. We shall explain this. Of course, in our theology there is no distinction between the Creator and the Maker. In other philosophies, however, they distinguish between the Creator and what? The Maker. We shall discuss this later, God willing.",
+   "terms": [
+    "الفلاسفة",
+    "علم الكلام",
+    "الخالق",
+    "الصانع"
+   ]
+  },
+  {
+   "start": 348.0,
+   "end": 368.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Darwin, then, believed in God. However”—pay close attention to me—“however, he did not believe in the intervention of the divine will in the events of everyday life.”",
+   "terms": [
+    "داروين",
+    "الإرادة الإلهية",
+    "حوادث الحياة اليومية"
+   ]
+  },
+  {
+   "start": 368.0,
+   "end": 388.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, he was closer to the Mu'tazilite theory of delegation (tafwid). What does that mean? It means that God created the world, established laws within it and established regular patterns (sunan) within it. And what are these laws and regular patterns doing? They are operating, my dear friends. Now, whether He exists or does not exist, does that make a difference or not? It makes no difference.",
+   "terms": [
+    "النظرية التفويضية الاعتزالية",
+    "خلق العالم",
+    "قوانين",
+    "سنن"
+   ]
+  },
+  {
+   "start": 388.0,
+   "end": 405.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the theory we studied in theology, that the universe needs Him for its origination (huduth), not for its continued existence (baqa'), my dear friends. Of course, I am reporting this, my dear friends. I have not personally investigated it. No, no. This man, who is a specialist, is the one who says this.",
+   "terms": [
+    "علم الكلام",
+    "الكون",
+    "حدوثاً",
+    "بقاءً"
+   ]
+  },
+  {
+   "start": 405.0,
+   "end": 422.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Yes, toward the end of his life”—pay close attention—he says, “And here are his own words, which were published,” of course, toward the end of his life, my dear friends. What are they? What does he say?",
+   "terms": []
+  },
+  {
+   "start": 422.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Throughout my life I have wavered considerably among many beliefs, and my religious sentiment has fluctuated considerably, rising and falling. Yet even in my moments of greatest uncertainty, I never once felt that I was an atheist.”",
+   "terms": [
+    "المعتقدات",
+    "عاطفتي الدينية",
+    "ملحداً"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 462.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And I never denied the existence of God.” This translator uses the word “Allah.” I do not know what the original word is there. “And I believe, generally speaking, and particularly as I began to approach old age...”",
+   "terms": [
+    "وجود الله",
+    "الشيخوخة"
+   ]
+  },
+  {
+   "start": 462.0,
+   "end": 476.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it becomes clear that this was toward the end of his life, meaning 1880, since he died in 1882. “...that agnosticism (la-adriyya) is the position that corresponds more closely than any other to my religious views.”",
+   "terms": [
+    "اللاأدرية",
+    "آرائي الدينية"
+   ]
+  },
+  {
+   "start": 476.0,
+   "end": 489.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this mean, if this account holds true? It means that even in his book Asl al-Insan, on the origin and emergence of humanity, does he see an incompatibility with the existence of the Creator or does he not, my dear friends? This passage means that he does not.",
+   "terms": [
+    "أصل الإنسان",
+    "نشأة الإنسان",
+    "وجود الخالق"
+   ]
+  },
+  {
+   "start": 489.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I simply want this to be clear from a scholarly standpoint, so that no one will say that there is a logical, scientific, philosophical or rational necessary connection (talazum) between the theory of the origin of species, or the evolution of species, and what? And denying the Creator. No, there is no such necessary connection.",
+   "terms": [
+    "تلازماً منطقياً",
+    "نظرية أصل الأنواع",
+    "تطور الأنواع",
+    "إنكار الخالق"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On what evidence? On the evidence of the very author of the theory. This is a fundamental issue, my dear friends, because I have just mentioned to you that one of the most important arguments is to establish this opposition between what? Between belief in the theory of the evolution of species and belief in the existence of a Creator. They say that the two cannot coexist.",
+   "terms": [
+    "صاحب النظرية",
+    "التضاد",
+    "تطور الأنواع",
+    "وجود خالق"
+   ]
+  },
+  {
+   "start": 528.0,
+   "end": 540.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either you believe in this or you believe in the other. And since this is, let us suppose, a scientific matter, if you deny it, what have you thereby denied? Then you belong to the Middle Ages. You belong to prehistoric times, and so on.",
+   "terms": [
+    "قضية علمية",
+    "القرون الوسطى",
+    "ما قبل التاريخ"
+   ]
+  },
+  {
+   "start": 540.0,
+   "end": 558.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I place all this emphasis on the matter, perhaps for the fourth or fifth time, to establish that the author of the theory sees no incompatibility whatsoever between his theory, whether concerning human beings or other living things, and denying the Creator. Very well.",
+   "terms": [
+    "صاحب النظرية",
+    "الإنسان",
+    "إنكار الخالق"
+   ]
+  },
+  {
+   "start": 558.0,
+   "end": 574.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, we said that at the first level there are several what? Several challenges, my dear friends. The first challenge is what we called the challenge of irreducible complexity (al-ta'qid ghayr al-qabil lil-tabsit).",
+   "terms": [
+    "المستوى الأول",
+    "التحدي الأول",
+    "التعقيد غير القابل للتبسيط"
+   ]
+  },
+  {
+   "start": 574.0,
+   "end": 600.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Sayyid, why do you call this a challenge?” The answer is that one of the most important pillars of the Darwinian theory of evolution, in its various manifestations, is gradual progression over time (al-tadarruj al-zamani). It is neither gradual progression in the celestial realm (malakut), nor in the unseen realm, nor in a spiritual sense. Rather, what sort of gradual progression is it? Temporal.",
+   "terms": [
+    "نظرية التطور الداروينية",
+    "التدرج الزماني",
+    "التدرج الملكوتي",
+    "الغيبي"
+   ]
+  },
+  {
+   "start": 600.0,
+   "end": 620.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That means thousands of years, tens of thousands, hundreds of thousands. Indeed, we may reach millions, even hundreds of millions. Indeed, we may reach what? Billions of years, my dear friends. This is one of the most important pillars of whose theory? Whose theory? Darwin's, my dear friends.",
+   "terms": [
+    "مليارات السنين",
+    "نظرية داروين"
+   ]
+  },
+  {
+   "start": 620.0,
+   "end": 634.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, as you recall, we previously said that if someone wanted to remove this, it would be as though he had removed a constitutive element, a pillar, an essential differentia (fasl muqawwim) of Darwin's theory, my dear friends. That was the first challenge.",
+   "terms": [
+    "مقوماً",
+    "ركناً",
+    "فصلاً مقوماً",
+    "نظرية داروين"
+   ]
+  },
+  {
+   "start": 634.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second challenge, my dear friends—and I shall read some passages to you, my dear friends, do not forget, I shall read you some passages—the second challenge, my dear friends, is the question of the links.",
+   "terms": [
+    "التحدي الثاني",
+    "الحلقات"
+   ]
+  },
+  {
+   "start": 646.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the correct vocalization of this word, my dear friends, it is not al-halaqa. What is it? Al-halqa. And what is its plural? It is not al-halaqat. What is it? Al-halqat, my dear sir. Very well. The challenge of the missing links (al-halqat al-mafquda).",
+   "terms": [
+    "الحلقة",
+    "الحلقات",
+    "الحلقات المفقودة"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall simply quote to you, my dear friends, from the book Sihr al-Waqi' (The Magic of Reality) by Richard Dawkins, pronounced “Dokinz” or “Dawkinz,” my dear friends. I do not know the precise original pronunciation of the word.",
+   "terms": [
+    "سحر الواقع",
+    "ريتشارد دوكنز",
+    "داوكنز"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 693.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what is written on the book. There is no alif in it, “Dokinz.” What is written inside the book? “Dawkinz,” my dear sir. Therefore, whether we say “Dawkinz,” “Dokinz” or use any other pronunciation, their books themselves also differ in this respect.",
+   "terms": [
+    "دوكنز",
+    "داوكنز",
+    "ألف"
+   ]
+  },
+  {
+   "start": 693.0,
+   "end": 709.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, my dear friends, at what he says on page 24. On page four... Excuse me, before page 24, my dear friends, come with me to Al-Jina al-Ananiyya (The Selfish Gene), before Sihr al-Waqi'. Turn to Al-Jina al-Ananiyya, page 37, my dear friends.",
+   "terms": [
+    "الجينة الأنانية",
+    "سحر الواقع"
+   ]
+  },
+  {
+   "start": 709.0,
+   "end": 720.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Turn to Al-Jina al-Ananiyya, on page 37. “If we take insects alone, which are a part...”",
+   "terms": [
+    "الجينة الأنانية",
+    "الحشرات"
+   ]
+  },
+  {
+   "start": 720.16,
+   "end": 744.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…of the group of kingdoms.” Which kingdoms? The kingdoms of living things. Do you remember how many kingdoms we said there were? Five. And what was one of them? Insects. Look, my dear friends, pay close attention. “We find that the number of living species among them is estimated at some three million species,” my dear sir.",
+   "terms": [
+    "الممالك",
+    "ممالك الأحياء",
+    "الحشرات",
+    "الفصائل الحية"
+   ]
+  },
+  {
+   "start": 744.16,
+   "end": 763.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are we talking about, my dear sir? A single kingdom. And how many species does it contain? Three million. “Whereas the number of individual insects,” meaning, given all these species, how many individuals are there? “May approach…”",
+   "terms": [
+    "مملكة",
+    "الفصائل",
+    "الحشرات الفردية"
+   ]
+  },
+  {
+   "start": 763.16,
+   "end": 782.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Work it out, my dear sir. A million, six zeros. A million, twelve zeros. A million, eighteen zeros, my dear sir, worth of insects. That is, one raised to what power, my dear sir? A positive exponent of eighteen, my dear sir. All right? Now the question arises here. Pay close attention.",
+   "terms": [
+    "أس",
+    "الحشرات"
+   ]
+  },
+  {
+   "start": 782.16,
+   "end": 797.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are insects alone. If there are three million species, starting from the simple cell and going all the way to three million, my dear friends, how many missing links do you need in between?",
+   "terms": [
+    "الحشرات",
+    "الخلية البسيطة",
+    "حلقة مفقودة"
+   ]
+  },
+  {
+   "start": 797.16,
+   "end": 810.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose, my dear sir, that for each of these species you need three links. How many would you need, then, my dear sir? Well? Nine million, my dear sir.",
+   "terms": [
+    "الفصائل",
+    "حلقات"
+   ]
+  },
+  {
+   "start": 810.16,
+   "end": 829.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Surely you ought to find the fossils of at least some ninety thousand or nine hundred thousand of them, my dear sir. Actually, even “fossils” is not quite the right expression. I mean the scientific evidence for them. Or would you find none? There is absolutely nothing. I wonder, is that clear? That is why this poses a major challenge to the very foundations of what? The very foundations of this theory.",
+   "terms": [
+    "الأحافير",
+    "الشواهد العلمية",
+    "أصل هذه النظرية"
+   ]
+  },
+  {
+   "start": 829.16,
+   "end": 846.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me once again, my dear friends, to the book Sihr al-Waqi‘ (The Magic of Reality), page 24, my dear friends. This is quite interesting. I want to read some of his words, because this book, my dear friends, is one of his more recent books. Al-Jina al-Ananiyya (The Selfish Gene) was published in the seventies.",
+   "terms": [
+    "سحر الواقع",
+    "الجينة الأنانية"
+   ]
+  },
+  {
+   "start": 846.16,
+   "end": 863.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for this one, I do not know when the book itself was published, but the second edition of the translation is dated 2016. So it appears to be one of Dawkins's latest and most recent books. He says, and pay close attention…",
+   "terms": [
+    "داوكنز",
+    "الترجمة",
+    "الطبعة الثانية"
+   ]
+  },
+  {
+   "start": 863.16,
+   "end": 886.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are not talking about transforming a simple cell into a complex, composite being, but rather “transforming one complex organism into another complex organism in a single step, as in a fairy tale.”",
+   "terms": [
+    "خلية بسيطة",
+    "موجود معقد مركب",
+    "كائن عضوي معقد",
+    "حكاية خرافية"
+   ]
+  },
+  {
+   "start": 886.16,
+   "end": 900.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he asks whether that is conceivable or inconceivable. He says no, it is impossible for it to happen suddenly, contrary to the theory of sudden change that we read about. He says this must take what? Hundreds, thousands of years.",
+   "terms": [
+    "نظرية الفجأة"
+   ]
+  },
+  {
+   "start": 900.16,
+   "end": 913.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It would indeed be a feat beyond the realm of realistic probability.” It is fundamentally inconceivable. For what is one of the constitutive elements of Darwin's theory, my dear friends? Gradualism, my dear friends. Good.",
+   "terms": [
+    "الاحتمال الواقعي",
+    "نظرية داروين",
+    "التدريج"
+   ]
+  },
+  {
+   "start": 913.16,
+   "end": 931.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And yet complex organisms exist. So how did they come into existence? How, in fact, did complex things such as frogs, lions, baboons, banyan fig trees, and so on come into existence?”",
+   "terms": [
+    "الكائنات العضوية المعقدة",
+    "الوجود",
+    "قرود البابون",
+    "أشجار تين البنغال"
+   ]
+  },
+  {
+   "start": 931.16,
+   "end": 946.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For most of history, that was a bewildering question. No one could answer it satisfactorily. So people invented stories in an attempt to explain it.”",
+   "terms": []
+  },
+  {
+   "start": 946.16,
+   "end": 962.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But the answer was provided by the greatest of the great figures of history.” Who, my dear sir? Darwin, my dear sir. That is it. Well, that is his point of view. We need not dwell on it too much. He goes on, and I would like you, my dear friends, to read it yourselves. He comes to page 27, my dear friends, because I cannot read every passage.",
+   "terms": [
+    "داروين"
+   ]
+  },
+  {
+   "start": 962.16,
+   "end": 976.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“On the assumption…” He says, suppose we wanted, for example… Now, this simple link began and eventually led to the human being. My goodness, my dear sir! He subsequently mentions three and a half billion years, my dear sir.",
+   "terms": [
+    "الحلقة البسيطة",
+    "الإنسان",
+    "ثلاثة ونصف مليار سنة"
+   ]
+  },
+  {
+   "start": 976.16,
+   "end": 990.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Later we shall come to see how much support there is in paleontology for these three and a half billion years, my dear sir. That is immaterial for now. Here he describes how it began in the first place, going on to say, “Assuming that enough generations have elapsed, ancestors…”",
+   "terms": [
+    "علم الأحافير",
+    "أجيال",
+    "الأسلاف"
+   ]
+  },
+  {
+   "start": 990.16,
+   "end": 1007.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…resembling the sandamal… samdal…” Sin, mim, nun, dal… What? The water salamander, my dear sir. Now, what a water salamander is, I do not know. “…can change into lineages resembling frogs.”",
+   "terms": [
+    "سمندل الماء",
+    "سلالات",
+    "الضفادع"
+   ]
+  },
+  {
+   "start": 1007.16,
+   "end": 1026.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And assuming still more generations, ancestors resembling fish can change into lineages resembling apes. And assuming that enough further generations pass, ancestors resembling bacteria can change into ancestors resembling human beings.”",
+   "terms": [
+    "الأسلاف",
+    "السلالات",
+    "القردة",
+    "البكتيريا"
+   ]
+  },
+  {
+   "start": 1026.16,
+   "end": 1042.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But all these links have to be there. How many links? He subsequently says that at least 450 million links are needed, my dear sir. Very good indeed. Just imagine the figures he is giving. Who is saying all this? Well? Dawkins.",
+   "terms": [
+    "الحلقات",
+    "أربعمائة وخمسين مليون حلقة",
+    "داوكنز"
+   ]
+  },
+  {
+   "start": 1042.16,
+   "end": 1059.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“That is precisely what happened.” End of story. But, my good man, on what basis? Did you see it in a dream? That is it, do not ask! “That is precisely” what? “What happened.” End of story. “This is what happened in the history of every animal and plant that has survived.”",
+   "terms": [
+    "داوكنز",
+    "كل حيوان ونبات"
+   ]
+  },
+  {
+   "start": 1059.16,
+   "end": 1071.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the number of generations required is greater than you or I could possibly imagine in the first place.”",
+   "terms": [
+    "عدد الأجيال"
+   ]
+  },
+  {
+   "start": 1071.16,
+   "end": 1084.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what about all these things? Is there a Creator behind them, or is it all chance, my dear sir? All of them are a matter of chance as well. Yet they are all so organized that these laws have been governing them for three billion years, my dear sir.",
+   "terms": [
+    "خالق",
+    "صدفة",
+    "سنن حاكمة"
+   ]
+  },
+  {
+   "start": 1084.16,
+   "end": 1096.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear, my dear friends? I really just want to give you a picture of the issue. I mean, I want to lay out the map before you so that you can see how these dear gentlemen think, my dear sir.",
+   "terms": []
+  },
+  {
+   "start": 1096.16,
+   "end": 1111.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “But the history of the world goes back millions of years. On the basis of certain fossils…” Pay attention. Keep your mind on this. “On the basis of certain fossils, we claim that life began…”",
+   "terms": [
+    "الحفريات",
+    "نزعم",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1111.16,
+   "end": 1113.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where has the argument retreated to, my dear sir?",
+   "terms": []
+  },
+  {
+   "start": 1113.16,
+   "end": 1115.16,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A hypothesis.",
+   "terms": [
+    "افتراضية"
+   ]
+  },
+  {
+   "start": 1115.16,
+   "end": 1127.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A claim, my dear sir. “We claim that life began more than three billion and half a billion years ago.” Three and a half what? Billion years.",
+   "terms": [
+    "زعم",
+    "الحياة",
+    "مليار سنة"
+   ]
+  },
+  {
+   "start": 1127.16,
+   "end": 1144.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There was therefore an enormous amount of time available for evolution to occur.” Now, why do they keep increasing the time span? Because all the scientific research says that if the time is short, can it produce all these species or can it not? That is why they keep extending the scope of what? Time.",
+   "terms": [
+    "التطور",
+    "البحوث العلمية",
+    "الأنواع",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 1144.16,
+   "end": 1161.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And subsequently you will see them keep expanding the scope of what? The size of the universe. Because can the universe, with its existing size, produce these species or can it not? So what do they keep doing to its size, my dear sir? They keep multiplying it, raising it to this power and that power. Its size is not as we thought!",
+   "terms": [
+    "حجم الكون",
+    "الأنواع",
+    "أس"
+   ]
+  },
+  {
+   "start": 1161.16,
+   "end": 1174.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And perhaps… Some of them realized that, by God, however much you increase its size, however many zeros you put in front of it and so forth, does that solve the problem? They said, “Perhaps there are other universes of which we have no knowledge.”",
+   "terms": [
+    "أكوان أخرى",
+    "حجم الكون"
+   ]
+  },
+  {
+   "start": 1174.16,
+   "end": 1192.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of everything available to us, which universe do we have access to? Well? Now, my good man, does transferring the question of life from our universe to another universe solve the problem? What question then arises? In that universe… Well, exactly the same argument applies to that universe!",
+   "terms": [
+    "الحياة",
+    "كوننا",
+    "كون آخر"
+   ]
+  },
+  {
+   "start": 1192.16,
+   "end": 1206.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you see what being driven into a corner does to a person? Very good indeed. Here, my dear friends, in what I have just read to you, the two objections arise. Against whom? Against him. Against whom? Against Dawkins directly.",
+   "terms": [
+    "الملاحظتان",
+    "داوكنز"
+   ]
+  },
+  {
+   "start": 1206.16,
+   "end": 1223.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, what do you do about complex organs that admit of no what? No simplification. Because you say that these came into being piece by piece over hundreds of millions of years. So the creature must have been blind until what happened? Until the eye was complete. Is that right or wrong?",
+   "terms": [
+    "الأعضاء المعقدة",
+    "غير القابلة للتبسيط"
+   ]
+  },
+  {
+   "start": 1223.16,
+   "end": 1237.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The heart did not function until what happened? Until it was complete. The liver did not work until what happened? Until it was complete. That runs counter to which of your theories? Well? Your theory of gradualism. Because you say that gradualism means that over billions of years…",
+   "terms": [
+    "القلب",
+    "الكبد",
+    "نظرية التدريج"
+   ]
+  },
+  {
+   "start": 1237.16,
+   "end": 1255.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…a part is added, cell by cell. An increment of development so minute that it cannot even be measured is added. So if the system works only when it is present in its entirety at once, then we face the challenge we mentioned, that of irreducible complexity (al-ta‘qid ghayr al-qabil lil-tabsit).",
+   "terms": [
+    "خلية",
+    "تكامل",
+    "الجهاز",
+    "التعقيد غير القابل للتبسيط"
+   ]
+  },
+  {
+   "start": 1255.16,
+   "end": 1271.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, my dear friends, is the objection clear or not? The other objection concerns the missing links, given the account I have presented. Which links? The missing ones. The point is that if you make such a claim, we must know what the evidence is. Very good indeed.",
+   "terms": [
+    "الإشكال",
+    "الحلقات المفقودة",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 1271.16,
+   "end": 1276.16,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, papers rustling]",
+   "terms": []
+  },
+  {
+   "start": 1276.16,
+   "end": 1291.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now I want to follow whom? Well? Dawkins. How far, my dear friends? As far as the human being. Although, as we said in the previous discussion, what did we say? The first level concerns beings other than human beings, and what is the second level? Human beings.",
+   "terms": [
+    "داوكنز",
+    "الإنسان",
+    "المستوى الأول",
+    "المستوى الثاني"
+   ]
+  },
+  {
+   "start": 1291.16,
+   "end": 1310.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But with Dawkins, since we have reached this point and established that he believes in gradualism and does not subscribe to the theory of change in a single leap, let us proceed to whom? To the human being. Come with me to page 50 of the book, my dear friends. Page 50 of the book, my dear friends. He says…",
+   "terms": [
+    "داوكنز",
+    "التدريج",
+    "نظرية الدفعة",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 1310.16,
+   "end": 1319.16,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages turning]",
+   "terms": []
+  },
+  {
+   "start": 1319.16,
+   "end": 1329.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Start on page 45. He says, “A Journey into the Past.” He says, “Let us conduct a thought experiment.”",
+   "terms": [
+    "رحلة في زمن مضى",
+    "تجربة فكرية"
+   ]
+  },
+  {
+   "start": 1329.16,
+   "end": 1340.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I do not want to anticipate our discussions, but see for yourselves. In all honesty before God, does he sound as though he is discussing a scientific question or telling some sort of imaginary story, my dear sir? I am going to read a few passages.",
+   "terms": [
+    "قضية علمية",
+    "قصة خيالية"
+   ]
+  },
+  {
+   "start": 1340.16,
+   "end": 1356.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Let us take a number of colleagues,” meaning people like the atheists, “and enter a time machine.” How far back shall we go? Ten thousand years back. “And let us start the machine up and travel ten thousand years back in time.”",
+   "terms": [
+    "الملاحدة",
+    "آلة الزمن"
+   ]
+  },
+  {
+   "start": 1356.16,
+   "end": 1368.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Open the door.” You have now gone back ten thousand years. “Let us take a look at the people we encounter.” Where? Ten years ago… ten thousand years ago.",
+   "terms": []
+  },
+  {
+   "start": 1368.16,
+   "end": 1384.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you happened to land in the territory now called Iraq,” given that it has what kind of civilization? An ancient and venerable one, “at the stage when agriculture was being invented. And in most places…” He goes on and on, and says, “Nevertheless, if you dressed them…”",
+   "terms": [
+    "العراق",
+    "حضارة",
+    "اختراع الزراعة"
+   ]
+  },
+  {
+   "start": 1384.16,
+   "end": 1400.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that if you brought that human being from ten thousand years ago here today, tidied up his hair a little, trimmed his nails a little and dressed him in some new clothes, he would hardly differ from whom? Well? From you and me.",
+   "terms": [
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 1400.16,
+   "end": 1413.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he says, “If you dressed them in modern fashions and gave them contemporary haircuts…” As I told you, whether you want to regard this as scientific research or as a work of fiction is up to you, my dear sir.",
+   "terms": [
+    "بحث علمي",
+    "قصة خيالية"
+   ]
+  },
+  {
+   "start": 1413.16,
+   "end": 1414.16,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct remark about cartoons]",
+   "terms": [
+    "أفلام كارتون"
+   ]
+  },
+  {
+   "start": 1414.16,
+   "end": 1426.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I too say, in all honesty before God, that this is why you will come to realize that all these animated films that come from over there are what? Thoroughly thought out, so that our children will be what? Completely… completely.",
+   "terms": [
+    "أفلام الكارتون"
+   ]
+  },
+  {
+   "start": 1426.16,
+   "end": 1440.16,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is why… Look now at the nature documentaries shown on Channels Four and Five of the Islamic Republic. You will find that in every one of them, when the narrator speaks, he says, “Nature did such and such for it.”",
+   "terms": [
+    "أفلام الطبيعة",
+    "القناة الرابعة",
+    "الخامسة",
+    "الجمهورية الإسلامية"
+   ]
+  },
+  {
+   "start": 1440.16,
+   "end": 1447.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nature did such and such for it. Nature gave it such and such a power.” And there is not a single word to the effect that the Creator and Maker did such and such.",
+   "terms": [
+    "الطبيعة",
+    "الخالق",
+    "الصانع"
+   ]
+  },
+  {
+   "start": 1447.93,
+   "end": 1464.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because where have all these been translated from? They have been translated from the theory of species. Interestingly, I found only one scholar in the seminary (hawza) of Qom who noticed this. He raised the alarm, but they did not listen to him. It was Shaykh Jawadi. He said, “Do you realize what kind of nourishment you are feeding people?”",
+   "terms": [
+    "نظرية الأنواع",
+    "حوزة قم",
+    "شيخ جوادي"
+   ]
+  },
+  {
+   "start": 1464.93,
+   "end": 1482.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because you keep telling them, “Nature did this. Nature compelled it to lengthen its forelimbs, shorten its forelimbs, elongate its head, shorten its hair,” and so on, my dear fellow. What does that mean? It means natural selection (al-intikhab al-tabi'i), my dear fellow. It means the theory of the evolution of species. Yet we feed our children this very nourishment and bring them up on it. Are we aware of it or unaware? We are unaware. Very well.",
+   "terms": [
+    "الطبيعة",
+    "الانتخاب الطبيعي",
+    "نظرية تطور الأنواع"
+   ]
+  },
+  {
+   "start": 1482.93,
+   "end": 1502.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “With contemporary haircuts, their appearance would differ from that of present-day humans no more than the appearance of any group of contemporary people differs from that of other people today. And they would be perfectly capable of interbreeding with any modern person traveling with you in the time machine.”",
+   "terms": [
+    "التناسل",
+    "آلة الزمن"
+   ]
+  },
+  {
+   "start": 1502.93,
+   "end": 1519.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why does he say they could interbreed? Because he wants to say that they are one species or two? One species. They can interbreed. Then he says, “Go back.” How far? Go back for me, my dear fellow. Go back to your four-hundredth ancestor. Now, I do not know how many hundreds of thousands of years we would have to go back.",
+   "terms": [
+    "نوع واحد",
+    "التناسل",
+    "جد أربعمائة"
+   ]
+  },
+  {
+   "start": 1519.93,
+   "end": 1537.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because between us and Adam, my dear fellow, they say there are ten thousand years, some sixty generations, say, or seventy generations. So imagine how much it would be for four hundred! Go back. “The point is that eventually, after a great many journeys of ten thousand years each, perhaps after you have traveled some million years into the past…” How far back?",
+   "terms": [
+    "آدم",
+    "نسل",
+    "مليون سنة"
+   ]
+  },
+  {
+   "start": 1537.93,
+   "end": 1553.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A million. “You will begin to notice that the people you meet upon emerging from the time machine are distinctly and unmistakably different from us.” What is he trying to say? Did we start out as one species evolving, or did the species themselves begin to evolve, my dear fellow?",
+   "terms": [
+    "آلة الزمن",
+    "الأنواع",
+    "التطور"
+   ]
+  },
+  {
+   "start": 1553.93,
+   "end": 1570.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The very theory we explained in detail. “And they cannot interbreed with those who travel with you in the time machine in this age. And I raise the same question that I raised before about the change to such and such,” and so on.",
+   "terms": [
+    "التناسل",
+    "آلة الزمن",
+    "التغير"
+   ]
+  },
+  {
+   "start": 1570.93,
+   "end": 1574.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you might say to him, “My dear man, why are you taking us back—how far?” Well?",
+   "terms": []
+  },
+  {
+   "start": 1574.93,
+   "end": 1576.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Ten thousand…",
+   "terms": []
+  },
+  {
+   "start": 1576.93,
+   "end": 1592.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, no! A million years. He says, because we know that the stopping point between us and this simple cell—no, the species from which we began—may have been a hundred and five million years ago.",
+   "terms": [
+    "الخلية البسيطة",
+    "النوع",
+    "مئة مليون وخمس ملايين سنة"
+   ]
+  },
+  {
+   "start": 1592.93,
+   "end": 1607.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What next? He says even that is insufficient. Because he works it out scientifically to see whether, starting a hundred million years ago, the evolution of species and the missing links could produce a human being or could not. Well? It cannot be done.",
+   "terms": [
+    "تطور الأنواع",
+    "الحلقات المفقودة"
+   ]
+  },
+  {
+   "start": 1607.93,
+   "end": 1627.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Take us back to the stopping point three hundred and ten million years ago, our great ancestress.” My dear man, how great is the interval between us, my dear fellow? How many ancestors? He says there are a hundred and seventy million ancestors between us. He goes on like this until he reaches the stopping point four hundred and seventeen million years ago, and your great ancestor number one hundred and eighty-five million.",
+   "terms": [
+    "جدتنا الكبرى",
+    "جدك الأكبر",
+    "أربعمائة وسبعة عشر مليون سنة"
+   ]
+  },
+  {
+   "start": 1627.93,
+   "end": 1639.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where are we now? He says, “At that point you meet the fish.” So we have still not reached the first cell. What have we reached? Now, to get from the fish back to the first cell, what else would it take?",
+   "terms": [
+    "السمكة",
+    "الخلية الأولى"
+   ]
+  },
+  {
+   "start": 1639.93,
+   "end": 1649.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another billion years or so? No! Four hundred million! God bless you, he says a million years! These are four hundred million! Now, with the fish, where have you got to?",
+   "terms": [
+    "أربعمائة مليون",
+    "السمكة"
+   ]
+  },
+  {
+   "start": 1649.93,
+   "end": 1663.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Whether it is four hundred or six hundred million, where have you got to? We still have not solved the problem of the transition from the lifeless to what? To the living. Turn with me to page fifty. Very good.",
+   "terms": [
+    "الانتقال",
+    "الحي"
+   ]
+  },
+  {
+   "start": 1663.93,
+   "end": 1675.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. In all honesty before God, the whole thing is a lovely, charming story. One could make a film out of it. Well, is there evidence for it? Is there scientific evidence for it or is there no scientific evidence?",
+   "terms": [
+    "دليل علمي"
+   ]
+  },
+  {
+   "start": 1675.93,
+   "end": 1690.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now someone might say, “My dear man, it is a scientific fact, but I want to convey it to your mind through what? A story.” There is no problem with that. I myself believe that many of the stories of the Qur'an are like this. These are not factual narratives in the sense of accounts of particular events that actually took place.",
+   "terms": [
+    "حقيقة علمية",
+    "قصص القرآن",
+    "قضية في واقعة"
+   ]
+  },
+  {
+   "start": 1690.93,
+   "end": 1708.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, they are realities of existence, but how has God recounted them to us? In the language of parable (mathal). Just as you, in all honesty before God, convey a number of truths and moral teachings to your child through what? Through a story. Your intention is not to tell him that such and such happened to one person and such and such happened to another. No, no, no. These are not accounts of actual events.",
+   "terms": [
+    "حقائق وجودية",
+    "المثل",
+    "الأخلاق",
+    "قضايا واقعية"
+   ]
+  },
+  {
+   "start": 1708.93,
+   "end": 1724.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, this is his own statement. In all honesty before God, remember this statement. I am addressing these remarks to all my dear friends who believe that Dawkins speaks in what language? In scientific language. We have now explained the gradual process as well. He says, “Although…” Remember this word. Write it down.",
+   "terms": [
+    "داوكنز",
+    "لغة علمية",
+    "التدريج"
+   ]
+  },
+  {
+   "start": 1724.93,
+   "end": 1745.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Although we lack the fossils that would tell us precisely what our earliest ancestors looked like…” So is there any scientific evidence from fossils that establishes this fact, or is there none?",
+   "terms": [
+    "الحفريات",
+    "أسلافنا الأقدمين",
+    "الأحافير"
+   ]
+  },
+  {
+   "start": 1745.93,
+   "end": 1751.93,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1751.93,
+   "end": 1765.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is one thing if you want to take us into the realm of imagination and lead us through it. We have no problem with that. It is another thing if you say the inquiry is what kind of inquiry? Scientific and philosophical! Because scientific inquiry… This is a principle that, God willing, I will explain in due course.",
+   "terms": [
+    "عالم الخيال",
+    "البحث العلمي",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 1765.93,
+   "end": 1779.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An inquiry into nature does not say, “Therefore God does not exist.” It is rational inquiry (al-bahth al-'aqli) that says, “Therefore…” What? So let no one say to me, “Talk to us exclusively about science.” Absolutely not. He has no right to do so. Because does science have a voice of its own or does it not?",
+   "terms": [
+    "البحث الطبيعي",
+    "البحث العقلي",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1779.93,
+   "end": 1795.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However far science may advance, suppose it has now established the energy of matter, the beginningless eternity of matter (azaliyyat al-madda). Even matter itself does not say, “Therefore God…” What? “Does not exist.” It tells you that matter is such and such. You are the one who says, “Since matter is eternal, it therefore has no need of what?”",
+   "terms": [
+    "طاقة المادة",
+    "أزلية المادة",
+    "المادة"
+   ]
+  },
+  {
+   "start": 1795.93,
+   "end": 1810.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Of a cause that brings it into existence (mujid). Therefore God…” What? “There is no need for Him.” Is nature telling you this, or is it your own inference? Your inference. So when he says, “We therefore have no need of a Creator,” that is no inquiry into nature. What kind of inquiry is it?",
+   "terms": [
+    "موجد",
+    "استنتاج",
+    "الخالق",
+    "بحث طبيعي"
+   ]
+  },
+  {
+   "start": 1810.93,
+   "end": 1823.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am drawing all my dear friends' attention to this so that tomorrow, when I embark upon philosophical and rational inquiry, they will not say, “What we want is what? Scientific inquiry.” No, no, no! There is absolutely no scientific inquiry here. Even he cannot speak within the bounds of scientific inquiry.",
+   "terms": [
+    "البحث الفلسفي",
+    "البحث العقلي",
+    "البحث العلمي"
+   ]
+  },
+  {
+   "start": 1823.93,
+   "end": 1838.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Although we lack the fossils that would tell us precisely what our earliest ancestors looked like…” Pay attention! “We have absolutely no doubt whatsoever that all living creatures are cousins of ours.” That is it.",
+   "terms": [
+    "الحفريات",
+    "أسلافنا الأقدمين",
+    "الكائنات الحية",
+    "أبناء عمومة"
+   ]
+  },
+  {
+   "start": 1838.93,
+   "end": 1842.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And peace and God's mercy be upon you! What sort of proof is that?",
+   "terms": [
+    "دليل"
+   ]
+  },
+  {
+   "start": 1842.93,
+   "end": 1843.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "“And no doubt.”",
+   "terms": [
+    "ولا شك"
+   ]
+  },
+  {
+   "start": 1843.93,
+   "end": 1855.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And no doubt.” That settles it! You have seen how sometimes, when you ask someone, “What is the proof?” he says, “My dear man, what need is there for proof? There is no doubt!” These are accepted premises (musallamat), as we put it in jurisprudence (fiqh) and the principles of jurisprudence (usul al-fiqh). So you regard these as accepted premises?",
+   "terms": [
+    "مسلمات",
+    "الفقه",
+    "الأصول",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 1855.93,
+   "end": 1869.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In all honesty before God, anyone who does not wish to respect his own reason ('aql) and says, “Whom do I follow unquestioningly? Dawkins”—may you prosper, God willing! We have no problem with that. But let him refrain from saying, “Why do you not discuss our evidence?” Is there evidence or is there no evidence?",
+   "terms": [
+    "العقل",
+    "مقلد",
+    "داوكنز",
+    "أدلة"
+   ]
+  },
+  {
+   "start": 1869.93,
+   "end": 1886.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is his own statement. This is his latest book, my dear fellow. It is not al-Jin al-Anani, so that you might say, “That was in the seventies. You have not consulted his more recent books.” This is one of his latest books in this field, my dear friends. Is that clear, my dear friends? Clear? Very well.",
+   "terms": [
+    "الجين الأناني",
+    "السبعينات"
+   ]
+  },
+  {
+   "start": 1886.93,
+   "end": 1902.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do we have time to continue, or is that enough? Shall we continue? Very well. Keep this in mind. The shaykh has spoken on behalf of all of you. He said yes, and I listened to him. If you have any objections, take them up with the honorable shaykh! Understood? Pay close attention to me.",
+   "terms": [
+    "الشيخ"
+   ]
+  },
+  {
+   "start": 1902.93,
+   "end": 1922.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, my dear friends, comes this great challenge, beyond which there is no greater challenge. Let us concede to you everything that comes after the living cell. A billion or two billion years have passed, my dear fellow. We have even accepted chance (sudfa). We have taken it through this and that, and what has emerged? A human being.",
+   "terms": [
+    "الخلية الحية",
+    "الصدفة",
+    "إنسان"
+   ]
+  },
+  {
+   "start": 1922.93,
+   "end": 1939.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Answer our question. How did the nonliving cell, or inanimate matter (jamad), turn into what? Into a living cell. Does that, too, require a scientific explanation or does it not? Does it or does it not, my dear friends? I do not know whether that is clear.",
+   "terms": [
+    "الجماد",
+    "خلية حية",
+    "بيان علمي"
+   ]
+  },
+  {
+   "start": 1939.93,
+   "end": 1958.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this question is not addressed to Darwin. Why? Because Darwin said that the Creator breathed into it—what? That settles it. Darwin is free of this problem. But who must answer it? Dawkins must answer it, or the atheist (mulhid) who says that we have no need of a Creator must answer it.",
+   "terms": [
+    "داروين",
+    "الخالق",
+    "داوكنز",
+    "الملحد"
+   ]
+  },
+  {
+   "start": 1958.93,
+   "end": 1976.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the third challenge, the greatest and most formidable challenge, is this. How did life itself originate? Is that right or is it not? You have accepted that Darwin began where?",
+   "terms": [
+    "التحدي الثالث",
+    "أصل الحياة",
+    "داروين"
+   ]
+  },
+  {
+   "start": 1976.93,
+   "end": 1995.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With what came after the living cell. What about what preceded the living cell? Here, my dear friends, broadly speaking, there are three theories concerning how life itself originated. I am not talking about plant life, animal life, insects, turtles, fish. No, no. The origin of what? Of life itself.",
+   "terms": [
+    "الخلية الحية",
+    "نظريات ثلاث",
+    "أصل الحياة",
+    "حياة نباتية"
+   ]
+  },
+  {
+   "start": 1995.93,
+   "end": 2010.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To this day, everyone agrees that this reality is unknown in what respect? Well? Its very essence (kunh) is unknown. Glory be to God! Glory be to God! I really want to digress from the discussion here.",
+   "terms": [
+    "الحياة",
+    "مجهولة الكنه",
+    "سبحان الله"
+   ]
+  },
+  {
+   "start": 2010.93,
+   "end": 2022.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is remarkable is that even with respect to the Real, exalted is He (al-Haqq Ta'ala), we have no clear conception of life either. That is, what is one of God's attributes? The Living (al-Hayy). What does “the Living” mean?",
+   "terms": [
+    "الحق تعالى",
+    "الحياة",
+    "صفات الله",
+    "الحي"
+   ]
+  },
+  {
+   "start": 2022.93,
+   "end": 2025.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It has been explained through its necessary concomitants.",
+   "terms": [
+    "اللوازم"
+   ]
+  },
+  {
+   "start": 2025.93,
+   "end": 2036.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? It has been explained through its necessary concomitants (lawazim). Indeed, nothing more than power and knowledge. Otherwise, is the reality of life itself, that is, what entails those concomitants (malzum), known or unknown? Its very essence is unknown.",
+   "terms": [
+    "اللوازم",
+    "قدرة وعلم",
+    "الملزوم",
+    "مجهولة الكنه"
+   ]
+  },
+  {
+   "start": 2036.93,
+   "end": 2052.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To this very day, all scientists agree, even those who subscribe to chance, even those who maintain that it arises from the intrinsic properties of matter, even those who say that the substance of life is eternal. They all say it is unknown in what respect? Its very essence is unknown. We do not know it.",
+   "terms": [
+    "الصدفة",
+    "الخصائص الذاتية للمادة",
+    "مادة الحياة",
+    "مجهولة الكنه"
+   ]
+  },
+  {
+   "start": 2052.93,
+   "end": 2067.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hearing—go now and look at the research in physics—sight, reason, the brain, the heart, all these they say they understand. But the reality of what? And here is where which attribute manifests itself? The attribute of creation (khalq).",
+   "terms": [
+    "السمع",
+    "البصر",
+    "العقل",
+    "صفة الخلق"
+   ]
+  },
+  {
+   "start": 2067.93,
+   "end": 2077.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does the attribute of creation manifest itself? Here. Here, in this very thing.",
+   "terms": [
+    "صفة الخلق"
+   ]
+  },
+  {
+   "start": 2077.93,
+   "end": 2096.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says—pay attention—how many theories, my dear friends? I will merely give you the source, and God willing, tomorrow I shall explain them to you, my dear friends. Pay close attention. Turn with me to the introduction to Asl al-Anwa', page twenty-two. He says, “Views on the origin of life are now confined to three major positions.”",
+   "terms": [
+    "أصل الأنواع",
+    "المقدمة",
+    "أصل الحياة",
+    "ثلاثة آراء"
+   ]
+  },
+  {
+   "start": 2096.93,
+   "end": 2117.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first position, which is the theistic position (al-ra'y al-ilahi), is “that formulated by so-and-so when he said that each species was created by a particular act of the creative power.” That settles it. Whose theory is this, my dear fellow? The theory of the theists.",
+   "terms": [
+    "الرأي الإلهي",
+    "الأنواع",
+    "القوة الخالقة",
+    "الإلهيين"
+   ]
+  },
+  {
+   "start": 2117.93,
+   "end": 2136.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second of them. What is it? That this matter—pay attention—this matter, through chemical reactions, which we know or do not know? We do not know them. It underwent a transformation through a power of its own, an intrinsic power.",
+   "terms": [
+    "المادة",
+    "تفاعلات كيميائية",
+    "قدرة ذاتية"
+   ]
+  },
+  {
+   "start": 2136.93,
+   "end": 2157.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it became what? Alive. That is it. This is what they call the theory of what kind of generation? Spontaneous generation (al-tawallud al-dhati). “It arises from inert matter, and does not… And he originally based his principle on the proposition that every living thing…” and so on. Those are two.",
+   "terms": [
+    "نظرية التولد الذاتي",
+    "المادة الصماء",
+    "كل حي"
+   ]
+  },
+  {
+   "start": 2157.93,
+   "end": 2169.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the third of them, my dear friends—pay close attention—is that, fundamentally, from all eternity, life… Who told you in the first place that matter was inanimate and then became what?",
+   "terms": [
+    "الأزل",
+    "الحياة",
+    "المادة"
+   ]
+  },
+  {
+   "start": 2169.93,
+   "end": 2170.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Alive.",
+   "terms": [
+    "حية"
+   ]
+  },
+  {
+   "start": 2170.93,
+   "end": 2171.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What has it been from all eternity?",
+   "terms": [
+    "الأزل"
+   ]
+  },
+  {
+   "start": 2171.93,
+   "end": 2172.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Alive.",
+   "terms": [
+    "حية"
+   ]
+  },
+  {
+   "start": 2172.93,
+   "end": 2182.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Alive, by hypothesis. So we have no such problem. I do not know whether that is clear.",
+   "terms": [
+    "حية"
+   ]
+  },
+  {
+   "start": 2182.93,
+   "end": 2197.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But with these three theories, bear this in mind. Neither Dawkins nor the theory of the evolution of species accepts… Darwin accepts that it has a Creator, the first theory.",
+   "terms": [
+    "داوكنز",
+    "نظرية تطور الأنواع",
+    "داروين",
+    "خالق"
+   ]
+  },
+  {
+   "start": 2197.93,
+   "end": 2206.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what does Dawkins accept? He says the properties of what? Of matter. He does not accept that from all eternity it has been what? Alive. So with whom will our discussion be?",
+   "terms": [
+    "داوكنز",
+    "خصائص المادة",
+    "الأزل"
+   ]
+  },
+  {
+   "start": 2206.93,
+   "end": 2225.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With this person who is convinced that, fundamentally, nonliving matter, through particular chemical reactions, became what? It became alive. Does this require a scientific explanation or does it not require a scientific explanation?",
+   "terms": [
+    "المادة غير الحية",
+    "تفاعلات كيميائية",
+    "تفسير علمي"
+   ]
+  },
+  {
+   "start": 2225.93,
+   "end": 2229.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I mean, is it conjecture or an explanation? Which of the two?",
+   "terms": [
+    "تخمين",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 2229.93,
+   "end": 2230.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "An explanation.",
+   "terms": [
+    "تفسير"
+   ]
+  },
+  {
+   "start": 2230.93,
+   "end": 2248.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What must he establish? Just as he postulated for us that the simple living cell, according to this formula, over four hundred million, eight hundred million, two billion years, was transformed through evolution and became what? It became a human being. He must likewise give us an account, an explanation. What kind? What?",
+   "terms": [
+    "الخلية البسيطة الحية",
+    "التطور",
+    "إنسان",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 2248.93,
+   "end": 2250.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He gave us a story.",
+   "terms": [
+    "قصة"
+   ]
+  },
+  {
+   "start": 2250.93,
+   "end": 2264.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What kind of explanation? A scientific explanation! Pay attention. Not a philosophical explanation. Otherwise, if he wants to enter into philosophical inquiry, we will engage him in what? Because he is now saying, “Science dispenses with our need for whom? For the Creator.”",
+   "terms": [
+    "تفسير علمي",
+    "تفسير فلسفي",
+    "البحث الفلسفي",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 2264.93,
+   "end": 2287.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so, my dear friends, tomorrow we shall examine in full Dawkins's explanation of how he managed to transform for us, or to explain to us, the transition from inanimate matter to the simple cell that is what? Alive.",
+   "terms": [
+    "داوكنز",
+    "المادة الجامدة",
+    "الخلية البسيطة الحية"
+   ]
+  },
+  {
+   "start": 2287.93,
+   "end": 2289.93,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of all worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2289.93,
+   "end": 2304.95,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

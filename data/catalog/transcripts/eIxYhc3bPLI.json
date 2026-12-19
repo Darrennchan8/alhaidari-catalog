@@ -1,700 +1,1542 @@
 {
  "id": "eIxYhc3bPLI",
- "model": "gemini-3.5-flash-lite",
- "created_at": "2026-10-06T20:42:07.936727Z",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-18T20:34:11.766888Z",
  "duration": 1944.9,
  "chunks": 3,
  "chunk_info": [
   {
    "start": 0.0,
    "end": 721.9749999999999,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T20:42:07.936727Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T20:34:11.766888Z",
    "problem": null,
-   "segment_count": 33
+   "segment_count": 53
   },
   {
    "start": 721.9749999999999,
    "end": 1440.81,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T20:42:07.936727Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T20:34:11.766888Z",
    "problem": null,
-   "segment_count": 45
+   "segment_count": 35
   },
   {
    "start": 1440.81,
    "end": 1944.9,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T20:42:07.936727Z",
-   "problem": "covers only 91s of 504s",
-   "segment_count": 2
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T20:34:11.766888Z",
+   "problem": null,
+   "segment_count": 40
   }
  ],
  "segments": [
   {
    "start": 0.0,
-   "end": 15.0,
+   "end": 16.0,
    "speaker": "al-Haydari",
    "kind": "other",
-   "text": "[Intro music]",
+   "text": "[Intro sound effects]",
    "terms": []
   },
   {
-   "start": 15.0,
-   "end": 31.0,
+   "start": 16.0,
+   "end": 27.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I seek refuge in God from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. And by Him we seek help, and peace and blessings be upon Muhammad and his pure and immaculate family. O God, send blessings upon Muhammad and the family of Muhammad and hasten their relief.",
-   "terms": []
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 27.0,
+   "end": 31.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
   },
   {
    "start": 31.0,
+   "end": 52.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing the fundamental factors that lead to a lack of confidence in the transmitted hadith heritage (al-mawruth al-riwa'i), whether it be the transmitted heritage in the Sunni collections or the transmitted heritage in the Shi'i collections.",
+   "terms": [
+    "الموروث الروائي",
+    "المجاميع السنية",
+    "المجاميع الشيعية"
+   ]
+  },
+  {
+   "start": 52.0,
    "end": 64.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The discussion was concerning the foundational factors that lead to a lack of trust in the transmitted religious heritage (al-mawroth al-riwa'i), regardless of whether that transmitted religious heritage is found within Sunni compendia or Shi'i compendia. There is no difference between the two groups, or between these various groups, and the sources of narrations from these quarters—meaning the quarter we wish to search for.",
-   "terms": []
+   "text": "There is no difference between the two groups, or between these collections and sources of narrations, in this respect, by which I mean the particular respect that we wish to investigate.",
+   "terms": [
+    "المجاميع",
+    "المصادر الروائية"
+   ]
   },
   {
    "start": 64.0,
-   "end": 101.0,
+   "end": 88.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Just as in the first factor, which is fabrication (dass), lying, forgery, and tampering, there was also no difference [here]. Just as there is fabrication, lying, forgery, and tampering in the transmitted religious heritage among the people of the Sunna, it is equally present in the transmitted religious heritage of the Shi'a, as the luminaries of both schools have stated. And we have read—yes, they may differ, supposing in the breadth of fabrication: this one [says] more, this one less, this one less, that one more. But the core of the issue is shared between the two schools in the narrated compendia.",
-   "terms": []
+   "text": "Likewise, with regard to the first factor, namely interpolation (dass), lying, fabrication (wad') and manipulation, there was no difference either. Just as there is interpolation, lying and fabrication in the transmitted heritage of the Sunnis, so too is it present in the Shi'i transmitted heritage, as the leading scholars of both schools explicitly stated and as we read.",
+   "terms": [
+    "الدس",
+    "الكذب",
+    "الوضع",
+    "التلاعب"
+   ]
   },
   {
-   "start": 101.0,
-   "end": 119.0,
+   "start": 88.0,
+   "end": 102.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The second factor that we alluded to in the previous discussion, we said after establishing issuance—meaning it has been established to us that this text is issued from the Imam, from the Prophet, or from the Imam according to the school of the Ahl al-Bayt.",
-   "terms": []
+   "text": "Yes, there may be a difference, let us suppose, in the extent of forgery (ja'l). There may be more in that one and less in this one, less in this one and more in that one. Otherwise, the underlying problem is common to the hadith collections of both schools.",
+   "terms": [
+    "الجعل",
+    "المدرستين",
+    "المجاميع الروائية"
+   ]
   },
   {
-   "start": 119.0,
-   "end": 147.0,
+   "start": 102.0,
+   "end": 120.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "We transition to the second stage, or the second factor, which is: Is the narration conveyed to us the wording of the Prophet and the wording of the Imam, or is what is conveyed to us what the narrator understood from the Companion or the companions of the words of the Prophet and the Imam, and he titled it in his words through transmission by meaning?",
-   "terms": []
+   "text": "The second factor, to which we alluded in the previous discussion, is this. We said that after establishing provenance (ithbat al-sudur), meaning that we have established that this text (nass) originated with the Prophet or with the Imam, according to the school of the Ahl al-Bayt (the Prophet's household),",
+   "terms": [
+    "إثبات الصدور",
+    "النص",
+    "الإمام",
+    "مدرسة أهل البيت"
+   ]
   },
   {
-   "start": 147.0,
-   "end": 164.0,
+   "start": 120.0,
+   "end": 148.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Transmission by meaning, dear beloved, is equivalent to the narrator's understanding. Let no one try to say that transmission by meaning is one thing and the narrator's understanding is another—no, no, absolutely not. There is no difference between them whatsoever.",
-   "terms": []
+   "text": "we move on to the second stage, or the second factor. Is what has been transmitted to us the actual wording of the Prophet and the actual wording of the Imam? Or is what has been transmitted to us what the narrator (rawi), whether one of the Companions (sahaba) or one of the Imams' companions, understood from the words of the Prophet and the Imam? This is what they designate in their writings as transmission by meaning (al-naql bi-l-ma'na).",
+   "terms": [
+    "لفظ النبي",
+    "لفظ الإمام",
+    "الراوي",
+    "النقل بالمعنى"
+   ]
   },
   {
-   "start": 164.0,
-   "end": 181.0,
+   "start": 148.0,
+   "end": 165.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Because the one who wants to transmit by meaning must first understand, and after that, what? He is not a recorder such that he records the words, otherwise it would not be transmission by meaning, but rather transmission by wording.",
-   "terms": []
+   "text": "Transmission by meaning, my dear friends, is synonymous with the narrator's understanding. Let no one try to say that transmission by meaning is one thing and the narrator's understanding another. No, no, no, absolutely not! There is no difference whatsoever between the two.",
+   "terms": [
+    "النقل بالمعنى",
+    "فهم الراوي"
+   ]
   },
   {
-   "start": 181.0,
-   "end": 206.0,
+   "start": 165.0,
+   "end": 182.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So if he enters—if the words and all the contexts enter his understanding and he alters what? And alters those words, then it is transmission, ha, by meaning, on the basis of what? On the basis of his understanding of the narration issued from the Prophet and the Imams, peace be upon them and best of prayers and peace.",
-   "terms": []
+   "text": "For someone who wishes to transmit by meaning must first understand. And after that, what happens? He is no recording device that simply records the words. Otherwise, it would not be transmission by meaning. It would be transmission verbatim (al-naql bi-l-lafz).",
+   "terms": [
+    "النقل بالمعنى",
+    "الألفاظ",
+    "النقل باللفظ"
+   ]
   },
   {
-   "start": 206.0,
-   "end": 227.0,
+   "start": 182.0,
+   "end": 207.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "From here, beloved, we must pause a little at some words, otherwise the details—I do not want to enter into them. And they are statements, just as we did where? In the issue of setting down narrations. We read the statements of the scholars of the people of the Sunna and the statements of whom? The scholars of the school of the Ahl al-Bayt.",
-   "terms": []
+   "text": "Once the words and all their contexts enter his faculty of understanding, and he changes what? He changes those words. It then becomes transmission by meaning. On what basis? On the basis of his understanding of the narration (riwaya) originating with the Prophet and the Imams (may the finest blessings and peace be upon them).",
+   "terms": [
+    "الألفاظ",
+    "السياقات",
+    "فهمه للرواية",
+    "الأئمة"
+   ]
   },
   {
-   "start": 227.0,
-   "end": 254.0,
+   "start": 207.0,
+   "end": 228.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Now we convey, beloved, the statements of the investigators from the scholars of the Sunna regarding what they stated on this matter, and it is transmission, what? And it is transmission by meaning. And I try, beloved, as much as I can, to return to the primary sources, not the sources—the later sources, basically, in which treatises and books are written, and so forth, not the primary sources.",
-   "terms": []
+   "text": "Hence, my dear friends, we must pause briefly over a few statements. I do not wish to go into the details. These are explicit statements, just as we did where? In the matter of the fabrication of narrations. We read the explicit statements of leading Sunni scholars and the statements of whom? The leading scholars of the school of the Ahl al-Bayt.",
+   "terms": [
+    "وضع الروايات",
+    "أعلام أهل السنة",
+    "مدرسة أهل البيت"
+   ]
   },
   {
-   "start": 254.0,
+   "start": 228.0,
+   "end": 242.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, my dear friends, we shall quote the explicit statements of the critical scholars among the leading Sunnis concerning what they have said on this subject. What kind of transmission is that? Transmission by meaning.",
+   "terms": [
+    "المحققين",
+    "أعلام السنة",
+    "النقل بالمعنى"
+   ]
+  },
+  {
+   "start": 242.0,
+   "end": 264.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And I shall try, my dear friends, as far as I can, to go back to the earliest sources, not the later sources. Indeed, treatises and books and so forth have been written on this subject. No, I want the earliest sources. The first source, my dear friends, is what al-Hakim al-Naysaburi mentions in al-Mustadrak.",
+   "terms": [
+    "المصادر الأولى",
+    "المصادر المتأخرة",
+    "الحاكم النيسابوري",
+    "المستدرك"
+   ]
+  },
+  {
+   "start": 264.0,
+   "end": 283.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You know that al-Hakim al-Naysaburi is one of the leading authorities in what? One of the leading authorities in hadith, both in its critical study (diraya) and its transmission (riwaya), and so forth. Consider his books on the principles of hadith, al-Mustadrak and the like. He truly is one of the great authorities.",
+   "terms": [
+    "الحاكم النيسابوري",
+    "الحديث",
+    "دراية ورواية",
+    "المستدرك"
+   ]
+  },
+  {
+   "start": 283.0,
    "end": 292.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The first source, beloved, is what al-Hakim al-Nisaburi mentioned in al-Mustadrak, beloved. And you know that al-Hakim al-Nisaburi is an authority from the authorities of what? An authority from the authorities of hadith knowledge, transmission, and narration, and such, and his books in the rules of hadith, al-Mustadrak, and such, are actually one of the authorities. And the deceased, beloved, al-Hakim al-Nisaburi, beloved—those brothers who want to stand upon his history, important this, the deceased 405 of the Hijra, beloved.",
-   "terms": []
+   "text": "As for when al-Hakim al-Naysaburi died, my dear friends, for the brothers who wish to know his dates, this is important. He died in the year 405 AH, my dear friends.",
+   "terms": [
+    "الحاكم النيسابوري",
+    "الهجرة"
+   ]
   },
   {
    "start": 292.0,
-   "end": 316.0,
+   "end": 317.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In al-Mustadrak, part four, page 742, narration number 6,480, and he says that al-Tirmidhi extracted it in al-Ilal, and so on and so forth, and this is a sound isnad, as is clear.",
-   "terms": []
+   "text": "In al-Mustadrak, volume four, page 742, narration number 6,480. He says that al-Tirmidhi included it in al-'Ilal, and so on and so forth. And he says, “This is a report (athar) with a good chain of transmission (hasan al-isnad),” as is clear.",
+   "terms": [
+    "المستدرك",
+    "الترمذي",
+    "العلل",
+    "حسن الإسناد"
+   ]
   },
   {
-   "start": 316.0,
-   "end": 336.0,
+   "start": 317.0,
+   "end": 324.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says there in narration number 6,480, the narration, beloved, says: O Abu Asqaj, narrate to us a hadith you heard from the Messenger of God in which there is no illusion, nor addition, nor forgetfulness.",
-   "terms": []
+   "text": "There, in narration number 6,480, he says the following. The narration, my dear friends, reads, “He said,",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 324.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "‘O Abu al-Asqa', relate to us a hadith that you heard from the Messenger of God, containing no error, no addition and no lapse of memory.’”",
+   "terms": [
+    "أبا الأسقع",
+    "رسول الله",
+    "وهم",
+    "نسيان"
+   ]
   },
   {
    "start": 336.0,
-   "end": 358.0,
+   "end": 345.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It appears that the issue was very important, that he transmits the narrator in wording or transmits what? In what has in it addition and deficiency. Narrate to us [something] you heard from the Messenger of God in which there is no illusion, nor addition, nor forgetfulness. So he said, attend, that Abu Asqaj deduces upon this matter, attend well.",
-   "terms": []
+   "text": "It appears that the question was very important indeed. Would the narrator transmit something verbatim, or would he transmit what? Something containing additions and omissions.",
+   "terms": [
+    "الراوي",
+    "لفظا",
+    "زيادة ونقيصة"
+   ]
   },
   {
-   "start": 358.0,
-   "end": 379.0,
+   "start": 345.0,
+   "end": 352.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Transmit to us something you heard from the Messenger of God, containing no error, no addition and no lapse of memory.” He replied...",
+   "terms": [
+    "رسول الله",
+    "وهم",
+    "مزيد",
+    "نسيان"
+   ]
+  },
+  {
+   "start": 352.0,
+   "end": 369.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Said Abu Asqaj in answer to this, which he said: Give us then a narration whose words are the words of the Messenger of God without addition or deficiency. So he said: Did anyone of you read anything of the Qur'an tonight? Yesterday you, or this night, have you read something from the Qur'an? We said: Yes.",
-   "terms": []
+   "text": "Notice that Abu al-Asqa' is presenting an argument on this very question. Pay close attention. What did Abu al-Asqa' say in reply to this person who said, “Give us a narration whose words are whose words? The very words of the Messenger of God, without any addition or omission”? He said,",
+   "terms": [
+    "أبو الأسقع",
+    "الرواية",
+    "ألفاظ رسول الله",
+    "زيادة أو نقيصة"
+   ]
   },
   {
-   "start": 379.0,
+   "start": 369.0,
+   "end": 374.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Did any of you recite anything from the Qur'an last night?”",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 374.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday, or this past night, did you recite anything from the Qur'an?",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 384.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“We said, ‘Yes, but we do not have it committed to memory.’”",
+   "terms": [
+    "بالحافظين"
+   ]
+  },
+  {
+   "start": 384.0,
    "end": 396.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And we are not its preservers. We read. So if I ask you, what did you read? You say, we are not preservers of what? The Qur'an. And between you and reading the Qur'an, how much, Mawlana? A night or hours?",
-   "terms": []
+   "text": "We recited it. But if I ask you what you recited, you say, “We haven't memorized what? The Qur'an.” And how much time has elapsed, my friend, since you recited the Qur'an? A night, or a matter of hours.",
+   "terms": [
+    "قراءة القرآن"
+   ]
   },
   {
    "start": 396.0,
-   "end": 427.0,
+   "end": 399.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He said: So this Qur'an, now he answers Abu Asqaj, so this Qur'an is written between your covers, you do not recite its preservation, and you claim that you increase and decrease. How do you increase and decrease? Considering what? Multiplicity of recitations, beloved, in it addition and deficiency? Yes, in it addition and deficiency. Letters, words, jars, and so forth.",
-   "terms": []
+   "text": "He said, “Here is this Qur'an...” Now Abu al-Asqa' is replying.",
+   "terms": [
+    "أبو الأسقع",
+    "القرآن"
+   ]
   },
   {
-   "start": 427.0,
-   "end": 455.0,
+   "start": 399.0,
+   "end": 413.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Here is this Qur'an, written down in your very midst. You spare no effort to memorize it, yet you acknowledge that you add to it and omit from it.”",
+   "terms": [
+    "القرآن",
+    "حفظه",
+    "تزيدون وتنقصون"
+   ]
+  },
+  {
+   "start": 413.0,
+   "end": 425.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Increase and decrease. So how with traditions we heard them from the Messenger of God, peace be upon him and his family, may we not have heard them except once? So how do we preserve them? And there was no one among us, Mawlana, like the tradition of Mawlana, the word 'There is no god but Allah' 400 instruments, and the pen, Mawlana, they write what?",
-   "terms": []
+   "text": "How do you add and omit? On account of what? The multiplicity of Qur'anic readings (qira'at), my dear friends. They contain additions and omissions. Yes, they contain additions and omissions. A letter, a word, a genitive inflection, and so forth.",
+   "terms": [
+    "تعدد القراءات",
+    "زيادة ونقيصة",
+    "حرف",
+    "جر"
+   ]
   },
   {
-   "start": 455.0,
-   "end": 474.0,
+   "start": 425.0,
+   "end": 442.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“You add and you omit. What, then, of hadiths that we heard from the Messenger of God (peace be upon him and his family), which we may have heard only once?”",
+   "terms": [
+    "أحاديث",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 442.0,
+   "end": 456.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "They write the hadith, beloved. It suffices you if we bring you the hadith according to its meaning. Accept from us this much, do not ask from us, Mawlana, this—this is an obligation in what? Cannot be tolerated, beloved. Why are you demanding this? This is the speech of whom? The speech of the Hakim al-Nisaburi in this hadith.",
-   "terms": []
+   "text": "Well, how are we to memorize them? None of us, my friend, had anything like what is related in the hadith about the declaration “There is no god but Allah,” where there were four thousand inkwells and pens, my friend, writing down what? Writing down the hadith, my dear friends.",
+   "terms": [
+    "كلمة لا إله إلا الله",
+    "دواة وقلم",
+    "الحديث"
+   ]
   },
   {
-   "start": 474.0,
+   "start": 456.0,
+   "end": 461.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“It should suffice you if we bring you the hadith according to its meaning.”",
+   "terms": [
+    "الحديث",
+    "معناه"
+   ]
+  },
+  {
+   "start": 461.0,
+   "end": 475.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Be satisfied with this much from us. Do not ask more of us, my friend. This is imposing an obligation beyond one's capacity (taklif bi-ma la yutaq), my dear friends. On what grounds do you demand this? These are the words of al-Hakim al-Naysaburi in connection with this hadith. That is the first narration.",
+   "terms": [
+    "تكليف بما لا يطاق",
+    "الحاكم النيسابوري",
+    "الحديث",
+    "الرواية الأولى"
+   ]
+  },
+  {
+   "start": 475.0,
+   "end": 494.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second narration, my dear friends, is in Sharh al-Sunna by Imam al-Baghawi, my dear friends. Sharh al-Sunna by Imam al-Baghawi, critically edited by Shu'ayb al-Arna'ut. We were told a day or two ago that this man died a month or a month and a half ago, at the age of ninety.",
+   "terms": [
+    "شرح السنة",
+    "الإمام البغوي",
+    "شعيب الأرناؤوط",
+    "تحقيق"
+   ]
+  },
+  {
+   "start": 494.0,
    "end": 505.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is the first narration. The second narration, beloved, Sharh al-Sunna by Imam al-Baghawi, beloved. Sharh al-Sunna by Imam al-Baghawi, verification of Shu'ayb al-Arna'ut, who told us before before a day or two that he died before a month or a month and a half, this man, from 90,000 investigative books, actually. Only the isnad of Ahmad, Mawlana, 55 volumes under his supervision. A huge institution he had, you know, in verifying books. Anyway.",
-   "terms": []
+   "text": "He produced hundreds of critical editions of books, truly. The Musnad of Ahmad alone, my friend, comprises fifty volumes under his supervision. He had a huge institution devoted to the critical editing of books. In any event,",
+   "terms": [
+    "مسند أحمد",
+    "تحقيق الكتب"
+   ]
   },
   {
    "start": 505.0,
-   "end": 516.0,
+   "end": 518.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "There, beloved, in the first part, page 237, beloved, who died 516 of the Hijra, beloved.",
-   "terms": []
+   "text": "there, my dear friends, in volume one, page 237. He died in 516 AH, my dear friends. There are numerous narrations there. He says,",
+   "terms": [
+    "الهجرة",
+    "الروايات"
+   ]
   },
   {
-   "start": 516.0,
-   "end": 556.0,
+   "start": 518.0,
+   "end": 525.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The narrations there are multiple. He says: And the people of knowledge differed in transmitting hadith by meaning, so he permitted it in a group. Now, the words in the issue come to indication upon it. Said Wasil ibn al-Asqa': If we narrated to you the hadith according to its meaning, then suffice you, and to him went al-Hasan, al-Sha'bi, and al-Nakh'i. Said Ayyub: I used to hear the hadith—attend well—I used to hear the hadith from 10, the wording is different, and the meaning what? And the meaning is one.",
-   "terms": []
+   "text": "“The scholars differed over transmitting hadith by meaning. A group of them granted permission to do so.” We shall shortly allude to the various positions on this question.",
+   "terms": [
+    "أهل العلم",
+    "نقل الحديث بالمعنى"
+   ]
   },
   {
-   "start": 556.0,
-   "end": 557.0,
+   "start": 525.0,
+   "end": 536.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Wathila ibn al-Asqa' said, “If we relate a hadith to you according to its meaning, that should suffice you.”",
+   "terms": [
+    "واثلة بن الأسقع",
+    "الحديث",
+    "معناه"
+   ]
+  },
+  {
+   "start": 536.0,
+   "end": 545.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And this, God willing, in the evidence we will point to it.",
-   "terms": []
+   "text": "“This was also the position adopted by al-Hasan, al-Sha'bi and al-Nakha'i. Ayyub said, ‘I used to hear the hadith...’” Pay close attention.",
+   "terms": [
+    "الحسن",
+    "الشعبي",
+    "النخعي",
+    "أيوب"
+   ]
   },
   {
-   "start": 557.0,
-   "end": 574.0,
+   "start": 545.0,
+   "end": 553.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I used to hear the same hadith from ten people. The wording differed, but the meaning was what? The meaning was one and the same.”",
+   "terms": [
+    "الحديث",
+    "اللفظ مختلف",
+    "المعنى واحد"
+   ]
+  },
+  {
+   "start": 553.0,
+   "end": 567.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Said Sufyan al-Thawri, attend well, keep this: these are the authorities of Imami—you know, Sufyan from the authorities of what? The followers.",
-   "terms": []
+   "text": "God willing, we shall refer to this when we come to the supporting evidence. Sufyan al-Thawri said... Pay close attention and remember this. Are these leading scholars of the Imamiyya? You know that Sufyan was one of the leading figures among whom? The Successors (tabi'un). Sufyan al-Thawri said,",
+   "terms": [
+    "سفيان الثوري",
+    "الإمامية",
+    "التابعين",
+    "الشواهد"
+   ]
   },
   {
-   "start": 574.0,
+   "start": 567.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“If I say that I have related to you exactly what I heard, do not believe me.”",
+   "terms": [
+    "حدثتكم",
+    "كما سمعت"
+   ]
+  },
+  {
+   "start": 576.0,
    "end": 589.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Said Sufyan al-Thawri: If I said, 'I narrated to you as I heard,' do not believe me.",
-   "terms": []
+   "text": "Between me and God, could there be a more explicit statement than this? If I say that I have related a hadith to you verbatim, what should you do? Do not believe me, because I do not have a single hadith in what form? In its exact wording.",
+   "terms": [
+    "الحديث",
+    "باللفظ"
+   ]
   },
   {
    "start": 589.0,
-   "end": 613.0,
+   "end": 596.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Between Allah, after testimony better than this testimony: If I said, 'I narrated to you hadith by wording,' what? Do not believe me, because there is no hadith I have with me except what? By meaning. Then he says: He said, and said Waqi': If the meaning is wide, the people perish—meaning there will remain no hadith.",
-   "terms": []
+   "kind": "hadith",
+   "text": "“For it is only the meaning.” And Waki' said, “If there were no latitude when it comes to conveying the meaning, people would be ruined.”",
+   "terms": [
+    "المعنى",
+    "وكيع"
+   ]
   },
   {
-   "start": 613.0,
-   "end": 629.0,
+   "start": 596.0,
+   "end": 614.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And went a people to—and so forth, Mawlana, the words you can review: the first part, page 236, 237, and 238, verification of Sharh al-Sunna for al-Baghawi, verification of Shu'ayb al-Arna'ut, the Islamic Office.",
-   "terms": []
+   "text": "That is, would any hadith be left at all? “Another group adopted the view...” and so forth, my friend. You can consult the various opinions in volume one, pages 236, 237 and 238 of Sharh al-Sunna by Imam al-Baghawi, critically edited by Shu'ayb al-Arna'ut, published by al-Maktab al-Islami.",
+   "terms": [
+    "شرح السنة",
+    "الإمام البغوي",
+    "شعيب الأرناؤوط",
+    "المكتب الإسلامي"
+   ]
   },
   {
-   "start": 629.0,
+   "start": 614.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third source, my dear friends, is al-Kifaya fi Ma'rifat Usul 'Ilm al-Riwaya, by al-Khatib al-Baghdadi, the author of Tarikh Dar al-Salam, otherwise known as the History of what? Tarikh Baghdad, my dear friends.",
+   "terms": [
+    "الكفاية في معرفة أصول علم الرواية",
+    "الخطيب البغدادي",
+    "تاريخ دار السلام",
+    "تاريخ بغداد"
+   ]
+  },
+  {
+   "start": 630.0,
    "end": 646.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The third source, beloved, Al-Kifayah fi Ma'rifat Usul Ilm al-Riwayah, which is for al-Khatib al-Baghdadi, the owner of the history of Dar al-Salam, or known by the history of what? The history of Baghdad, beloved.",
-   "terms": []
+   "text": "He is one of the leading authorities in the critical study of hadith and in hadith itself, my friend. This book of his is regarded as one of the most important sources on hadith among the Sunnis. Which book? Al-Kifaya fi Usul 'Ilm al-Riwaya.",
+   "terms": [
+    "الدراية",
+    "الحديث",
+    "السنة",
+    "الكفاية في أصول علم الرواية"
+   ]
   },
   {
    "start": 646.0,
-   "end": 663.0,
+   "end": 664.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Who is from the authorities of the jarh, from the authorities of—knowledge, Mawlana, and hadith, Mawlana, and he is in his book, it is considered this from among the most important sources of hadith, according to the Sunna, the book: Al-Kifayah fi Usul Ilm al-Riwayah.",
-   "terms": []
+   "text": "Critically edited, my dear friends, by Mahir Yasin al-Fahl, published by Dar Ibn al-Jawzi. Volume one, my dear friends, volume one. He transmits dozens of narrations from leading figures among the Successors, the Successors of the Successors (tabi'i al-tabi'in), and those who came after them.",
+   "terms": [
+    "ماهر ياسين الفحل",
+    "دار ابن الجوزي",
+    "التابعين",
+    "تابعي التابعين"
+   ]
   },
   {
-   "start": 663.0,
-   "end": 692.0,
+   "start": 664.0,
+   "end": 679.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Verification, beloved, Maher Yasin al-Fahl, Dar ibn al-Jawzi, the first part, beloved, the first part, and he transmits dozens of narrations from the authorities of the Followers and the Followers of the Followers, and after that.",
-   "terms": []
+   "text": "Here is the narration. “I heard Sufyan say, ‘If we wished to relate the hadith to you...’” Volume one, page 449, paragraph number 644 and following.",
+   "terms": [
+    "الرواية",
+    "سفيان",
+    "الحديث"
+   ]
   },
   {
-   "start": 692.0,
-   "end": 714.0,
+   "start": 679.0,
+   "end": 691.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I heard Sufyan say, ‘If we wished to relate the hadith to you just as we heard it’”—pay close attention—“‘we would not have related a single hadith to you.’”",
+   "terms": [
+    "سفيان",
+    "الحديث",
+    "كما سمعناه"
+   ]
+  },
+  {
+   "start": 691.0,
+   "end": 706.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The narration—this: I heard Sufyan says: If we wanted to narrate to you the hadith as we heard it, the first part, page 449, paragraph 644, and beyond. He says: I heard Sufyan saying: If we wanted to narrate to you the hadith as we heard",
-   "terms": []
+   "text": "Not a single hadith, my friend! That means that one hundred percent of the hadiths are what, my dear friends? What? They are transmitted according to the narrator's understanding, the narrator's level, the depth of his understanding and his knowledge. It all depends on him.",
+   "terms": [
+    "الأحاديث",
+    "فهم الراوي",
+    "مستوى الراوي",
+    "علم الراوي"
+   ]
   },
   {
-   "start": 714.0,
+   "start": 706.0,
    "end": 721.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "it, attend well: We never narrated to you a single hadith, nor a single hadith, Mawlana.",
-   "terms": []
+   "text": "Take this very discussion of mine now. Between me and God, when you leave here, rest assured, if you sit together and discuss it, one of you will say, “The Sayyid said such and such.” Another will say, “No, he didn't say that.” What did he say? Yet did you hear one and the same wording or several different wordings?",
+   "terms": [
+    "السيد",
+    "لفظا واحدا",
+    "ألفاظ متعددة"
+   ]
   },
   {
    "start": 721.97,
-   "end": 727.97,
+   "end": 743.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "because according to your understanding, depth, and intellectual backgrounds, it is influenced. This is one narration, or rather, a statement.",
-   "terms": []
-  },
-  {
-   "start": 727.97,
-   "end": 761.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The second statement, dear ones: So-and-so told us, saying: I heard al-Shori—or Sufyan al-Shori—Sufyan al-Shori, who said: I heard him say, our companion said to Sufyan al-Shori, and it is nothing but its meaning. He said: I heard Ibn Bukayr: Perhaps I heard Malik—pay close attention, Malik ibn Anas—perhaps I heard Malik speaking to us in the hadith, so its phrasing differs completely between the morning and the evening.",
-   "terms": []
-  },
-  {
-   "start": 761.97,
-   "end": 774.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? Not six months later so he forgets! In the morning he tells us, saying: The Messenger of God said such-and-such, and the wording is so-and-so. And in the morning—in the evening he tells us what? With another wording.",
-   "terms": []
-  },
-  {
-   "start": 774.97,
-   "end": 785.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He said: I heard it differently in meaning. So when he said: So-and-so said, so-and-so said, so-and-so said, and so on—the brothers can refer back, because if we want to read it all, Mawlana, it takes a lot of time. This is the third source, dear ones.",
-   "terms": []
-  },
-  {
-   "start": 785.97,
-   "end": 814.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The fourth source, dear ones, is what is found with Imam al-Razi, the author of the exegesis, dear ones. Imam al-Razi has a reality of a collection of books, dear ones, which are fundamental. One of them is his exegesis. One of the most important books is his book on the principles of jurisprudence, dear ones, which is considered one of the foundational sources for the principles of Sunni jurisprudence, [in parentheses] and Shi'i, Mawlana.",
+   "text": "Because your understanding, the depth of your understanding, and your intellectual backgrounds all have an influence. That is one narration (riwaya), my dear friends, or one statement. The second statement, my dear friends, is this. “So-and-so related to us, saying, ‘I heard Sufyan al-Thawri say, “Our colleague Sufyan al-Thawri said, ‘It is only the meaning.’”’”",
    "terms": [
-    "أصول الفقه",
-    "الرازي"
+    "رواية",
+    "سفيان الثوري",
+    "المعنى"
    ]
   },
   {
-   "start": 814.97,
-   "end": 838.97,
+   "start": 743.97,
+   "end": 762.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "That is, if you want to understand the principles of Shi'i jurisprudence as well in a good way, if you read al-Mahsul, you understand that whatever amount of these principles' investigations are related to the scholars of the Shi'a, and whatever amount came to us, what? From the Sunnis.",
+   "text": "He said, “I heard Ibn Bukayr say, ‘Sometimes I would hear Malik…’” Pay close attention! Malik ibn Anas. “Sometimes I would hear Malik relate a hadith to us, and his wording would differ between morning and evening.”",
    "terms": [
-    "المحصول"
+    "ابن بكير",
+    "مالك بن أنس",
+    "الحديث",
+    "لفظه"
    ]
   },
   {
-   "start": 838.97,
-   "end": 863.97,
+   "start": 762.97,
+   "end": 786.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "But after you scrutinize well, after you read well, this, dear ones, is in his famous book al-Mahsul fi 'Ilm Usul al-Fiqh. The good edition of it, dear ones, is the edition verified by Dr. Taha Jabir Fayyad al-Alwani, dear ones, and the International Institute of Islamic Thought, dear ones, and the book is in six volumes. The brothers can obtain it from the website, because I took this book from the website of the Aziz printing press. You know how?",
+   "text": "It was hardly six months later, giving him time to forget! In the morning he would relate it to us, saying, “The Messenger of God said this,” with such-and-such wording. And in the evening, how would he relate it to us? In different words. He said, “I heard him use different wording, and the meaning…” Then it goes on, “So-and-so said, so-and-so said, so-and-so said,” and so forth. Brothers, look it up yourselves, because if we wanted to read it all, my friend, it would take a great deal of time.",
    "terms": [
-    "المهدي"
+    "رسول الله",
+    "اللفظ",
+    "المعنى"
    ]
   },
   {
-   "start": 863.97,
-   "end": 899.97,
+   "start": 786.97,
+   "end": 806.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This book, dear ones, this book is considered—whoever has the time reviews all these sources and thanks God. Whoever doesn't have the time, Mawlana, reviews this book. This book is the summary of the book al-Mu'tamad by Abu al-Husayn al-Basri, who died in 436 AH, and Kitab al-Burhan for Imam al-Juwayni, who died in 478, and Kitab al-Mustasfa for al-Ghazali, who died in 505 AH.",
-   "terms": []
+   "text": "That was the third instance, my dear friends. The fourth instance, my dear friends, is what we find in the writings of Imam al-Razi, the author of the Qur'anic exegesis (tafsir). Imam al-Razi really does have a number of fundamental works, my dear friends. One of them is his exegesis. One of his most important works is his book on the science of the principles of jurisprudence (usul al-fiqh), my dear friends.",
+   "terms": [
+    "الإمام الرازي",
+    "التفسير",
+    "علم الأصول"
+   ]
   },
   {
-   "start": 899.97,
-   "end": 924.97,
+   "start": 806.97,
+   "end": 832.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Along with the additions that you find with whom? You find them with al-Razi. So the book is actually a collection of foundational sources in the science of jurisprudence with Ahl al-Sunna. A collection where, dear ones? In this book, which is al-Mahsul fi 'Ilm Usul al-Fiqh. There, in the fourth volume, page 348.",
-   "terms": []
+   "text": "It is considered one of the fundamental sources for the Sunni science of the principles of jurisprudence, and, let me add parenthetically, the Shi'i science as well, my friend. In other words, if you want to understand Shi'i principles of jurisprudence thoroughly too, read al-Mahsul. You will understand how much of the research in this discipline is attributable to Shi'i scholars and how much has come to us from whom? From the Sunnis.",
+   "terms": [
+    "الأصول السني",
+    "الأصول الشيعي",
+    "المحصول",
+    "علماء الشيعة"
+   ]
   },
   {
-   "start": 924.97,
-   "end": 933.97,
+   "start": 832.97,
+   "end": 855.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Pay close attention. I am reading the phrase in its entirety, as they say. Why? For its importance. Keep this in your minds.",
-   "terms": []
+   "text": "But that is after you have examined it carefully, after you have read it carefully. This is in his well-known book, my dear friends, al-Mahsul fi 'Ilm Usul al-Fiqh. A good edition of it, my dear friends, is the one critically edited by Dr. Taha Jabir Fayyad al-'Alwani and published by Mu'assasat al-Risala, my dear friends.",
+   "terms": [
+    "المحصول في علم أصول الفقه",
+    "طه جابر فياض العلواني",
+    "مؤسسة الرسالة"
+   ]
   },
   {
-   "start": 933.97,
-   "end": 954.97,
+   "start": 855.97,
+   "end": 875.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "He says: We know with certainty—let me give you explicit questions. Why explicit? Because there is no evidence with us on the contrary of this, rather all evidence is on proving this claim. Therefore he says: We know what? With certainty.",
-   "terms": []
+   "text": "The book runs to six volumes. The brothers can obtain it. It is available on the website too. I myself got the book from the website, my dear friend, and printed it out. Do you see what I mean? As for this book, my dear friends, anyone who has the patience to consult the sources themselves, well and good. Anyone who does not have the patience, my friend, should consult this book.",
+   "terms": [
+    "المصادر"
+   ]
   },
   {
-   "start": 954.97,
-   "end": 965.97,
+   "start": 875.97,
+   "end": 904.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The issue is necessary and clear. What is it? That the Messenger of God (peace be upon him and his family), whenever he legislated in speech, the Companions did not used to write his speech.",
-   "terms": []
+   "text": "This book is a distillation of al-Mu'tamad by Abu al-Husayn al-Basri, who died in 436 AH, al-Burhan by Imam al-Juwayni, who died in 478, and al-Mustasfa by al-Ghazali, who died in 505 AH, together with the additions made by whom? By al-Razi.",
+   "terms": [
+    "المعتمد",
+    "أبو الحسين البصري",
+    "البرهان",
+    "المستصفى"
+   ]
   },
   {
-   "start": 965.97,
-   "end": 978.97,
+   "start": 904.97,
+   "end": 925.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Do you have a single source that it is proven from the books of the Sunna or the Shi'a that whenever the Messenger of God spoke, someone would write what? Hadith? If you guide us to a source, we have the right, dear ones. There are no such sources.",
-   "terms": []
+   "text": "So the book really brings together a number of fundamental sources for the science of the principles of jurisprudence among the Sunnis. Where are they brought together, my dear friends? In this book, al-Mahsul fi 'Ilm Usul al-Fiqh. There, in volume four, page 348.",
+   "terms": [
+    "علم الأصول",
+    "أهل السنة",
+    "المحصول في علم أصول الفقه"
+   ]
   },
   {
-   "start": 978.97,
+   "start": 925.97,
+   "end": 946.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. I am going to read the passage in its entirety, as they say. Why? Because of its importance. Keep your minds focused on it. He says, “We know of necessity…” This is one of the self-evident matters to begin with. Why is it self-evident? Because we have no evidence whatsoever to the contrary.",
+   "terms": [
+    "الضرورة",
+    "دليل"
+   ]
+  },
+  {
+   "start": 946.97,
+   "end": 966.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, all the evidence supports this claim. That is why he says, “We know” how? “Of necessity.” The matter is necessary and self-evident. What is it? “That whenever the Messenger (peace be upon him and his family) began to speak, the Companions (sahaba) would not write down his words.”",
+   "terms": [
+    "بالضرورة",
+    "الرسول",
+    "الصحابة"
+   ]
+  },
+  {
+   "start": 966.97,
    "end": 990.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Nay, even in the writing of the Qur'an, there was a group to write what? To write the revelation. Otherwise, all the Companions used to write the divine revelation? No, they do not write, Mawlana.",
-   "terms": []
-  },
-  {
-   "start": 990.97,
-   "end": 1002.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And from here, the difference also came in the readings because of one of its reasons, what is it? Writing the revelation. Every one, Mawlana, used to hear in a certain way, or listen, or so on, so he writes the Qur'an in a certain way.",
-   "terms": []
-  },
-  {
-   "start": 1002.97,
-   "end": 1019.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He said: So the Companions were not used to writing his speech from beginning to end verbatim, and rather they used to hear it—pay close attention—then they go out from him, Mawlana. A pulpit, just like now some some pulpits or some scientific lessons.",
-   "terms": []
-  },
-  {
-   "start": 1019.97,
-   "end": 1031.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "A student comes and sits, Mawlana, with no paper, no pen, no anything. He listens and leaves, just like a pulpit, Mawlana.",
-   "terms": []
-  },
-  {
-   "start": 1031.97,
-   "end": 1041.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He said: Then they go out from him, and perhaps they narrated that speech after 30 years.",
-   "terms": []
-  },
-  {
-   "start": 1041.97,
-   "end": 1064.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "From the Companions! Nay, some of them narrated what? Some after what? After 50 years. And if their age reached 100 years, huh? They transmit the narration after what? After 100 years. Do we have it from the Companions or not? Yes, dear ones, we have it from the Companions. Their age reached the century, the early first century, early second century, Mawlana.",
-   "terms": []
-  },
-  {
-   "start": 1064.97,
-   "end": 1074.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now this is the small scale, as they say, which is that the Companions used to write or not write? They do not write. Now, let's look at the second introduction.",
-   "terms": []
-  },
-  {
-   "start": 1074.97,
-   "end": 1095.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And it is known that the scholars who used to get used to receiving speech, practicing it, and training themselves on it—let's assume they are memorizers, in our expression, Mawlana—meaning they hear the speech once, what? They can repeat it, repeat it to you in its words.",
-   "terms": []
-  },
-  {
-   "start": 1095.97,
-   "end": 1114.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says: Those who trained themselves, if they heard a speech a little, just once, and wanted to repeat it in that hour, with those words, without introduction or delay, they would fail to do so.",
-   "terms": []
-  },
-  {
-   "start": 1114.97,
-   "end": 1118.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And this is clear or not clear? Yes, clear, dear ones.",
-   "terms": []
-  },
-  {
-   "start": 1118.97,
-   "end": 1126.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So how about long speech after a prolonged period without repetition or writing?",
-   "terms": []
-  },
-  {
-   "start": 1126.97,
-   "end": 1152.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And whoever is fair-minded, cut off that these news that they narrated—who? The Companions—and the companions from the companions, because you know that the narrations, some of them are transmitted directly from whom? From the Messenger of God from the Companions, and some of them are directly transmitted from whom? A companion does not narrate from the Messenger of God, but rather he intermediates what? Another companion.",
-   "terms": []
-  },
-  {
-   "start": 1152.97,
-   "end": 1166.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And how many similar examples: repeatedly, that Abu Hurayra used to say: I heard the Messenger of God, so they tell him: Father, this is the Messenger of God? Not like this he said: I didn't hear it from the Messenger of God. A certain companion narrated to me from the Messenger of God, like this.",
-   "terms": []
-  },
-  {
-   "start": 1166.97,
-   "end": 1174.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So companion from companion, and companion from companion from companion, also. Then come to the Tabi'un (followers), and Tabi'un what?",
+   "text": "Do you have a single instance established in the books of either the Sunnis or the Shi'a in which, while the Messenger of God was speaking, someone was writing down what? His discourse. If you can show us one instance, you are right, my dear friends. There is none. Indeed, even when it came to writing down the Qur'an, there was a particular group of scribes of what? Scribes of revelation (katabat al-wahy). Or did all the Companions write down divine revelation? No, they did not, my friend.",
    "terms": [
-    "التابعين"
+    "السنة",
+    "الشيعة",
+    "كتبة الوحي",
+    "الوحي الإلهي"
    ]
   },
   {
-   "start": 1174.97,
-   "end": 1190.97,
+   "start": 990.97,
+   "end": 1010.97,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The Tabi'un to three, four intermediaries, five intermediaries. As for when we reach al-Bukhari, after intermediaries, how much does it become, Mawlana? Five, six, some of them eight, to the end, Mawlana.",
+   "text": "This is also where the differences in Qur'anic readings (qira'at) came from. What was one of their causes? The scribes of revelation. Each one, my friend, would hear something in a particular way, or have a lapse, and so forth, and write down the Qur'an in a particular way. He says, “The Companions would not write down his words verbatim from beginning to end.”",
+   "terms": [
+    "القراءات",
+    "كتبة الوحي",
+    "القرآن",
+    "الصحابة"
+   ]
+  },
+  {
+   "start": 1010.97,
+   "end": 1031.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They would simply listen to him.” Pay close attention. “Then they would leave his presence.” It was like a sermon, my friend, like some sermons or even some scholarly lessons today. The student comes and sits down, my friend, with no paper, no pen, nothing at all. He listens and leaves, just as he would at a sermon, my friend.",
+   "terms": [
+    "منبر",
+    "الدروس العلمية"
+   ]
+  },
+  {
+   "start": 1031.97,
+   "end": 1050.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Then they would leave his presence, and they might relate those words thirty years later.” These were Companions. Indeed, some of them related them after how long? After fifty years. And if they lived to be a hundred years old?",
+   "terms": [
+    "الصحابة",
+    "رووا"
+   ]
+  },
+  {
+   "start": 1050.97,
+   "end": 1073.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How long afterward would a man transmit the narration? After a hundred years. Do we have any such Companions or do we not? Indeed, my dear friends, we have Companions who lived until the end of the first century, the beginning of the second century, my friend. Now, this is the minor premise of the syllogism (sughra al-qiyas), as they say. Did the Companions write things down or did they not? They did not.",
+   "terms": [
+    "الرواية",
+    "الصحابة",
+    "صغرى القياس"
+   ]
+  },
+  {
+   "start": 1073.97,
+   "end": 1096.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come to the second premise. “It is well known that scholars who have become accustomed to taking in speech as they hear it, who have practiced it and trained themselves in it…” Suppose someone is what we would call a person with a prodigious memory, my friend. He hears something just once and can do what? He can repeat it back to you in the very words used.",
+   "terms": [
+    "المقدمة الثانية",
+    "العلماء",
+    "تلقف الكلام",
+    "حفاظة"
+   ]
+  },
+  {
+   "start": 1096.97,
+   "end": 1118.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that if these trained individuals “were to hear a lengthy discourse just once and wished to repeat it that very hour, in those very words, without moving anything forward or backward in the sequence, they would be unable to do so.” Is that clear or is it not clear? Yes, it is clear, my dear friends.",
+   "terms": [
+    "تقديم",
+    "تأخير",
+    "الألفاظ"
+   ]
+  },
+  {
+   "start": 1118.97,
+   "end": 1137.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“How, then, could they reproduce a lengthy discourse after the passage of a long period of time, without repetition or writing it down? Anyone who is fair-minded will be certain that these reports (akhbar) which they related…” Who were they? The Companions, and the Companions transmitting from other Companions.",
+   "terms": [
+    "الأخبار",
+    "الصحابة",
+    "الكتابة"
+   ]
+  },
+  {
+   "start": 1137.97,
+   "end": 1154.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because, as you know, some narrations are transmitted directly by the Companions from whom? From the Messenger of God. And some of them are transmitted directly from whom? A Companion who does not transmit from the Messenger of God himself, but puts whom in between? Another Companion. And how many similar instances there are!",
+   "terms": [
+    "الروايات",
+    "رسول الله",
+    "صحابي"
+   ]
+  },
+  {
+   "start": 1154.97,
+   "end": 1175.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Time and again Abu Hurayra would say, “I heard the Messenger of God.” They would say to him, “My dear fellow, that is not how the Messenger of God said it!” He would say, “I did not hear it from the Messenger of God. Such-and-such a Companion transmitted it to me from the Messenger of God that way.” So we have a Companion transmitting from a Companion, and we also have a Companion transmitting from a Companion transmitting from a Companion.",
+   "terms": [
+    "أبو هريرة",
+    "رسول الله",
+    "صحابي"
+   ]
+  },
+  {
+   "start": 1175.97,
+   "end": 1192.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then come to the Successors (tabi'un), and the followers of whom? Of the Successors. You get up to three or four intermediaries, five intermediaries. By the time we get to al-Bukhari, how many intermediaries are there, my friend? Five, six, in some cases eight, and so forth, my friend, and beyond that. Very well.",
+   "terms": [
+    "التابعين",
+    "تابعي التابعين",
+    "وسائط",
+    "البخاري"
+   ]
+  },
+  {
+   "start": 1192.97,
+   "end": 1210.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Anyone who is fair-minded will be certain that these reports which they related contain no…” Pay close attention! This is a universal negative proposition (saliba kulliyya), my dear friends, not a particular one. “None of their wording is the wording of the Messenger of God.”",
+   "terms": [
+    "الأخبار",
+    "سالبة كلية",
+    "جزئية",
+    "لفظ رسول الله"
+   ]
+  },
+  {
+   "start": 1210.97,
+   "end": 1225.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are absolutely certain of what? We are certain! He says, “will be certain.” We are certain that we do not have a single hadith that is what? The very wording of the Messenger of God.",
+   "terms": [
+    "القطع",
+    "حديث",
+    "لفظ رسول الله"
+   ]
+  },
+  {
+   "start": 1225.97,
+   "end": 1244.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you say, “Well, praise be to God, Lord of the worlds, he is conveying the meaning.” He says, “Furthermore, anyone who repeats a discourse after such a period of time cannot reproduce its meaning in its entirety.” How could he, between me and God?",
+   "terms": [
+    "المعنى",
+    "إعادة الكلام"
+   ]
+  },
+  {
+   "start": 1244.97,
+   "end": 1264.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he had all the words present in his mind, what would he be, mad, if you will pardon the expression, to transmit it by meaning (naql bi-l-ma'na)? So this is something that has to do with memory. Does he have the words present in his mind or does he not? If he does, why transmit it by meaning? So he does not have them present in his mind. He may therefore add something, and he may do what?",
+   "terms": [
+    "النقل بالمعنى",
+    "الذاكرة",
+    "الألفاظ"
+   ]
+  },
+  {
+   "start": 1264.97,
+   "end": 1285.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he may be a trustworthy transmitter (thiqa) of the highest order. Between me and God, call him trustworthy, upright ('adl), an eminent authority ('ayn), an eminent authority, seventy-seven times over, my friend! But that does not preclude his having a lapse, becoming confused, making a mistake, imagining something, and so forth. Is that possible or impossible? After all, the transmitters are not infallible. Are they infallible or are they not? They are not infallible.",
+   "terms": [
+    "ثقة أعلائي",
+    "عدل",
+    "عين",
+    "معصومين"
+   ]
+  },
+  {
+   "start": 1285.97,
+   "end": 1306.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why one of the objections the Sunni school raises against the Shi'a is this. They say, “You tell us that we cannot take reports from the Companions because the Companions are not infallible. Consequently, has the hadith of the Messenger of God reached us through someone infallible or someone fallible? Someone fallible. Can the Companions therefore be relied upon or can they not?”",
+   "terms": [
+    "المدرسة السنية",
+    "الشيعة",
+    "الصحابة",
+    "المعصوم"
+   ]
+  },
+  {
+   "start": 1306.97,
+   "end": 1325.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for us, from whom have we taken hadith?” Meaning the school of the Ahl al-Bayt (the Prophet's household). From whom? From the infallible ones. Well, the counterargument holds. The objection is valid, my dear friends. What, are you hearing the infallible one yourself? You too are hearing from whom, through five, six, seven intermediaries? Now, in this case the infallible one is not the Messenger of God.",
+   "terms": [
+    "مدرسة أهل البيت",
+    "المعصومين",
+    "النقض",
+    "وسائط"
+   ]
+  },
+  {
+   "start": 1325.97,
+   "end": 1344.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is he, then? Imam al-Sadiq. So it is the very same problem. If you have solved it here, where else should you solve it? Solve it in the case of the Companions. I do not know whether this objection is clear. This is an objection that applies to us and to them alike. Yes, if we were living in the time of al-Sadiq and hearing from him ourselves…",
+   "terms": [
+    "الإمام الصادق",
+    "الصحابة",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 1344.97,
+   "end": 1361.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We would say with certainty, if a Successor or a follower of a Successor transmitted something to us, would it constitute authoritative evidence (hujja) or would it not? No, it would not. Why? Because the one transmitting to us is either infallible or one of the great luminaries, in the eyes of Shi'a and Sunnis alike. There is no dispute that he is one of the great luminaries of Islam, my friend.",
+   "terms": [
+    "التابعي",
+    "تابع التابعي",
+    "حجة",
+    "معصوم"
+   ]
+  },
+  {
+   "start": 1361.97,
+   "end": 1386.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “He cannot reproduce its meaning in its entirety, for human beings are prone to forgetfulness. Indeed, he reproduces only part of it. And if that is so…” What conclusion does al-Razi want to draw now, after this detailed introduction? What comes to mind?",
+   "terms": [
+    "النسيان",
+    "الرازي",
+    "المقدمة"
+   ]
+  },
+  {
+   "start": 1386.97,
+   "end": 1406.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And if that is so, we must conclude with certainty that these words have lost their probative authority (hujjiyya).” So the words do not constitute authoritative evidence. Do these narrations constitute authoritative evidence or do they not? Well? Are they authoritative evidence or are they not? Why?",
+   "terms": [
+    "القطع",
+    "سقوط الحجية",
+    "الألفاظ",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1406.97,
+   "end": 1425.97,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the proof states that the Prophet's utterance constitutes authoritative evidence. Is this the Prophet's utterance or is it not the Prophet's utterance? It is not his utterance. This is clearly a case of doubt about whether a particular instance falls under the rule (shubha misdaqiyya), my dear friends. The utterance of the infallible one constitutes authoritative evidence. Is this his utterance or is it not his utterance? It is not his utterance.",
+   "terms": [
+    "قول النبي",
+    "حجة",
+    "شبهة مصداقية",
+    "قول المعصوم"
+   ]
+  },
+  {
+   "start": 1425.97,
+   "end": 1440.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear, my dear friends. This is the primary presumption (al-asl al-awwali). Now someone might come along and say, “No, Sayyid, we have evidence for…” I say, what is this evidence for? As a matter of principle, does the proof establishing probative authority encompass this case or does it not? It does not.",
+   "terms": [
+    "الأصل الأولي",
+    "دليل الحجية",
+    "شامل"
+   ]
+  },
+  {
+   "start": 1440.81,
+   "end": 1463.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So whoever maintains that it is encompassed must do what? Produce independent evidence. “Especially since we have put them to the test.” It is Fakhr al-Razi who says this. “Especially since we have put them to the test and found that they report one and the same statement concerning one and the same incident in numerous different narrations (riwayat), with additions and omissions.”",
+   "terms": [
+    "الشمول",
+    "دليل مستقل",
+    "الفخر الرازي",
+    "روايات"
+   ]
+  },
+  {
+   "start": 1463.81,
+   "end": 1478.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The most charitable explanation in this regard is to attribute what we have mentioned, namely their failure to retain the exact wording and their alteration of the order of the words, to the length of time that had elapsed. All of this calls the reliability of these reports (akhbar) into question.”",
+   "terms": [
+    "حفظ الألفاظ",
+    "تغيير التقديم",
+    "القدح",
+    "الأخبار"
+   ]
+  },
+  {
+   "start": 1478.81,
+   "end": 1500.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so here the scholarly editor of the book, Dr. al-Alwani, says to him, “Our shaykh, God knows what He will do with you, Razi! Either refrain from raising the objection (shubha), or, if you raise it, answer it! My goodness, you raise the objection and walk away! Don't you ever ask yourself what will become of the poor fellow who reads your work afterward?”",
+   "terms": [
+    "المحقق",
+    "العلواني",
+    "الرازي",
+    "الشبهة"
+   ]
+  },
+  {
+   "start": 1500.81,
+   "end": 1514.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At this point he can no longer put up with al-Razi. He says, “May God pardon the Imam who authored this work.” This is an insult! In scholarly parlance, instead of insulting someone, what do you say to him? “May God forgive you.”",
+   "terms": [
+    "الرازي",
+    "عفا الله عن الإمام المصنف",
+    "غفر الله لك"
+   ]
+  },
+  {
+   "start": 1514.81,
+   "end": 1534.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He left none of their objections unmentioned, presenting each in all its detail without regard for any consideration whatsoever.” Good heavens, these people are subsequently going to fall prey to doubts, to turmoil, to this and that! For goodness' sake, consider the secondary legal considerations (al-'anawin al-thanawiyya)!",
+   "terms": [
+    "شبهاتهم",
+    "فتنة",
+    "العناوين الثانوية"
+   ]
+  },
+  {
+   "start": 1534.81,
+   "end": 1551.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But when he came to the answer, he gave it in the briefest possible terms.” There is nothing there! There is no answer whatsoever! Because what is al-Razi trying to say? Do I have an answer to the objection or do I not? I have no answer to the objection. What am I to do? This is what is available. Take it if you want it. By God, if you don't want it, then what?",
+   "terms": [
+    "الجواب",
+    "الرازي",
+    "الشبهة"
+   ]
+  },
+  {
+   "start": 1551.81,
+   "end": 1555.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You want a rabbit? Take a rabbit. You want a gazelle?",
+   "terms": []
+  },
+  {
+   "start": 1555.81,
+   "end": 1556.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Take a rabbit.",
+   "terms": []
+  },
+  {
+   "start": 1556.81,
+   "end": 1571.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take a rabbit! This is what is available! Do you have other sources or don't you, my dear friend? Whether you declare the narration weak or refrain from declaring it weak, do you have anything other than al-Kafi? You have nothing other than al-Kafi. Do you have anything other than al-Kulayni? I mean al-Bukhari. You have nothing other than al-Bukhari. This is what is available.",
+   "terms": [
+    "تضعيف الرواية",
+    "الكافي",
+    "الكليني",
+    "البخاري"
+   ]
+  },
+  {
+   "start": 1571.81,
+   "end": 1589.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. This too, my dear friends, is another instance we have come across. Now come along and let me quote you another statement. This is the most serious of all these statements. From whom, my dear friends? From al-Dhahabi, who transmits it from al-Bukhari, my dear sir.",
+   "terms": [
+    "الذهبي",
+    "البخاري"
+   ]
+  },
+  {
+   "start": 1589.81,
+   "end": 1607.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, does the responsibility rest with us or with them, my dear friends? The responsibility rests with them. What have we got to do with it? In Siyar A'lam al-Nubala', volume twelve, under the biographical entry, my dear friends, the entry on al-Bukhari, he says,",
+   "terms": [
+    "سير أعلام النبلاء",
+    "ترجمة البخاري"
+   ]
+  },
+  {
+   "start": 1607.81,
+   "end": 1625.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Muhammad ibn Isma'il once said…” Pay close attention. How many intermediaries are there between Muhammad ibn Isma'il and the Messenger of God when he transmits a hadith from him? Well? Five or six intermediaries, since he lived in the third century. Isn't that so? Now for the question.",
+   "terms": [
+    "محمد بن إسماعيل",
+    "رسول الله",
+    "واسطة",
+    "القرن الثالث"
+   ]
+  },
+  {
+   "start": 1625.81,
+   "end": 1643.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is an issue under discussion. With this transmission by meaning (al-naql bi-l-ma'na), was it only the first narrator who transmitted the meaning, or did the second narrator also transmit what he received from the first narrator by meaning? Which of the two was it?",
+   "terms": [
+    "النقل بالمعنى",
+    "الراوي الأول",
+    "الراوي الثاني"
+   ]
+  },
+  {
+   "start": 1643.81,
+   "end": 1645.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Both.",
+   "terms": []
+  },
+  {
+   "start": 1645.81,
+   "end": 1647.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear or not.",
+   "terms": []
+  },
+  {
+   "start": 1647.81,
+   "end": 1648.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Yes.",
+   "terms": []
+  },
+  {
+   "start": 1648.81,
+   "end": 1669.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some say that only the first narrator is permitted to transmit from the infallible one (ma'sum) in what manner? By meaning. As for the second narrator, who transmits from Zurara, Zurara transmits from Imam al-Baqir or al-Sadiq in what manner? By meaning. Now, is the person transmitting from Zurara entitled to transmit by meaning, or must he transmit Zurara's very words?",
+   "terms": [
+    "المعصوم",
+    "زرارة",
+    "الإمام الباقر",
+    "الصادق"
+   ]
+  },
+  {
+   "start": 1669.81,
+   "end": 1688.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Virtually everyone says he must transmit his very words. Because if the practice is for this second narrator to transmit his understanding of the first narrator's understanding, and for the third to transmit his understanding of the second and first narrators' understanding, by the time we reach the sixth, what will remain of the content of the hadith? Will anything remain or not?",
+   "terms": [
+    "ألفاظه",
+    "فهمه",
+    "مضمون الحديث"
+   ]
+  },
+  {
+   "start": 1688.81,
+   "end": 1689.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Nothing will remain.",
+   "terms": []
+  },
+  {
+   "start": 1689.81,
+   "end": 1692.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nothing at all will remain.",
+   "terms": []
+  },
+  {
+   "start": 1692.81,
+   "end": 1710.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let us turn to whom? Well? To al-Kulayni, to see whether, in the book he wrote, which is the most authentic book after the Book of God, he applied this principle. That is, did only the first narrator transmit by meaning, while the others transmitted the first narrator's wording?",
+   "terms": [
+    "الكليني",
+    "أصح كتاب بعد كتاب الله",
+    "النقل بالمعنى",
+    "الراوي الأول"
+   ]
+  },
+  {
+   "start": 1710.81,
+   "end": 1715.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or did this succession of transmissions by meaning, according to the narrator's understanding, continue all the way to whom?",
+   "terms": [
+    "النقل بالمعنى",
+    "فهم الراوي"
+   ]
+  },
+  {
+   "start": 1715.81,
+   "end": 1716.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "To al-Bukhari.",
    "terms": [
     "البخاري"
    ]
   },
   {
-   "start": 1190.97,
-   "end": 1219.97,
+   "start": 1716.81,
+   "end": 1729.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And beyond that. Good. He says: And whoever is fair, cuts off that these news that they narrated are not—pay close attention—totally negative, dear ones, not partial, it is not something from the words of the Messenger of God.",
-   "terms": []
-  },
-  {
-   "start": 1219.97,
-   "end": 1228.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So if you say: Well, praise be to God, Lord of the Worlds, it transmits the meaning.",
-   "terms": []
-  },
-  {
-   "start": 1228.97,
-   "end": 1239.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says: Then whoever re-narrates speech after this period, cannot ever re-narrate its meaning completely.",
-   "terms": []
-  },
-  {
-   "start": 1239.97,
-   "end": 1256.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "How can he get between me and God if he is holding all the words? What, is he a madman, God protect you, that he transmits what? By meaning? So he is something related to memory, so is he holding the words or not holding?",
-   "terms": []
-  },
-  {
-   "start": 1256.97,
-   "end": 1273.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? If he is holding, why does he narrate by meaning? Then he is not holding. So it may increase and may what? And he is a supreme trust between me and God, a trust, justice, eye, eye, up to 77 times, Mawlana.",
-   "terms": []
-  },
-  {
-   "start": 1273.97,
-   "end": 1289.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And this does not negate his slip, his mistake, his error, his delusion, etc. Is it possible or not possible? Well, the narrators are not infallible anymore. Are they infallible or not infallible? They are not infallible.",
-   "terms": []
-  },
-  {
-   "start": 1289.97,
-   "end": 1314.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And therefore, one of the problems of the Sunni school against the Shi'a is that they say: You say to us we cannot take from the Companions because the Companions are not infallible, and therefore the hadith of the Messenger of God reached us through an infallible and non-infallible? Non-infallible. Therefore, is it possible to rely on the Companions or not possible?",
-   "terms": []
-  },
-  {
-   "start": 1314.97,
-   "end": 1328.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Whereas we, we took the hadith from whom? Meaning the school of the Ahl al-Bayt, from whom? From the infallible. Now, the problem is raised, dear ones. What? You hear the infallible?",
+   "text": "To al-Bukhari, to al-Bukhari. Listen to what Muhammad ibn Isma'il al-Bukhari says. “Many a hadith that I heard in Basra I wrote down in Syria.”",
    "terms": [
-    "أهل البيت"
+    "محمد بن إسماعيل البخاري",
+    "الحديث",
+    "البصرة",
+    "الشام"
    ]
   },
   {
-   "start": 1328.97,
-   "end": 1334.97,
+   "start": 1729.81,
+   "end": 1745.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Well, you are also with five, six, seven intermediaries. You hear from whom? Now, this infallible, not the Messenger, but who is he? Imam al-Sadiq. Then the same problem.",
+   "text": "In those days, my dear sir, one couldn't get from Basra to Syria in two hours! Did he board an airplane, my dear sir? Or did he possess the miraculous power of traversing the earth instantaneously (tayy al-ard)? Surely a month, two months, three or four would have passed before he wrote down what? The hadith.",
    "terms": [
-    "الإمام الصادق"
+    "البصرة",
+    "الشام",
+    "طي الأرض",
+    "الحديث"
    ]
   },
   {
-   "start": 1334.97,
-   "end": 1338.97,
+   "start": 1745.81,
+   "end": 1758.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I don't know, is this clear or not? This is a shared problem.",
-   "terms": []
-  },
-  {
-   "start": 1338.97,
-   "end": 1357.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is a shared problem, and upon us and—yes, if we were in the era of al-Sadiq, and we hear from him, we say with certainty, if the Tabi'i and Tabi' al-Tabi'i, the argument is or is not an argument? No, not an argument. Why? Because he transmits to us either infallible or an emblem of the Islamic banners, Shia and Sunni.",
-   "terms": []
-  },
-  {
-   "start": 1357.97,
-   "end": 1372.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says: It is not possible for him to re-narrate its meaning completely, because the human being is the disease of forgetfulness, rather he only re-narrates some of it.",
-   "terms": []
-  },
-  {
-   "start": 1372.97,
-   "end": 1395.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And if this is so, what is the result that al-Razi wants to take after these detailed introductions? Your mind is what? And if this is so, cutting is necessary by dropping the argument from these words.",
-   "terms": []
-  },
-  {
-   "start": 1395.97,
-   "end": 1403.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because the words are not a proof. These narrations are proof or not proof?",
-   "terms": []
-  },
-  {
-   "start": 1403.97,
-   "end": 1415.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? Proof or not proof? Why? Because the evidence said: The saying of the Prophet is a proof, and this is the saying of the Prophet or not the saying of the Prophet?",
-   "terms": []
-  },
-  {
-   "start": 1415.97,
-   "end": 1422.97,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Not his saying. It is not his saying.",
-   "terms": []
-  },
-  {
-   "start": 1422.97,
-   "end": 1440.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I don't know, is this clear, dear ones? This is the first original. Now, someone might come and say: No, sir, we have evidence for the answer. I say: This is evidence for what? The original that the evidence of argument is comprehensive or not comprehensive? Not comprehensive.",
-   "terms": []
-  },
-  {
-   "start": 1440.81,
-   "end": 1486.81,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Yes, but it says: The evidence proves its comprehensiveness, and the other evidence says: No, it is not comprehensive, so the two evidences contradict. What is the solution? The solution is to halt and not act upon either of them, or to take the precautionary view, or to seek a way out. But to say that we act upon both of them or that we consider both of them as proof—this is methodologically impossible.",
+   "text": "“And many a hadith that I heard in Syria I wrote down”—where?—“in Egypt.” Now someone might say… This is why you find that when they come to al-Bukhari, they say that he possessed an extraordinary memory. Why?",
    "terms": [
-    "الدليل",
-    "التعارض",
-    "الاحتياط",
-    "المنهج"
+    "الشام",
+    "مصر",
+    "البخاري",
+    "حفّاظة"
    ]
   },
   {
-   "start": 1486.81,
-   "end": 1531.81,
+   "start": 1758.81,
+   "end": 1771.81,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Therefore, the problem of the traditionalist school is precisely this: they treat all these narrations as definitive and decisive proofs, without applying any critical methodology to distinguish between what is authentic and what is not, or between what has a reliable chain of transmission and what does not. And this is a massive methodological flaw.",
+   "text": "Because they realize that if they do not make this claim, what happens to al-Bukhari's entire book? It loses its standing as reliable evidence. Of course, this applies beyond al-Bukhari's book. What about al-Kulayni too? Well? Exactly the same, exactly the same. There is no difference between them.",
    "terms": [
-    "المدرسة الأخباريّة",
-    "الأخبار",
-    "القرائن",
-    "السند"
+    "كتاب البخاري",
+    "الاعتبار",
+    "الكليني"
    ]
+  },
+  {
+   "start": 1771.81,
+   "end": 1789.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “I heard it in Syria and wrote it down in Egypt. So I said to him, ‘Abu 'Abd Allah, in its entirety?’” You say that you were over there, and a period of six months, a year, and so on had elapsed. In its entirety? He said, “He remained silent.”",
+   "terms": [
+    "الشام",
+    "مصر",
+    "أبا عبد الله",
+    "بكماله"
+   ]
+  },
+  {
+   "start": 1789.81,
+   "end": 1804.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, could he say yes or couldn't he? He would say no. Well, he doesn't actually say no, but, between God and me, what is it that matters to us here? Well? What does his silence signify? It means that it was not in its entirety.",
+   "terms": [
+    "سكوته",
+    "بكماله"
+   ]
+  },
+  {
+   "start": 1804.81,
+   "end": 1826.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so al-Dhahabi, my dear sir, immediately says, “This means that al-Bukhari held transmission by meaning (al-riwaya bi-l-ma'na) to be permissible.” No, my dear sir! He held transmission by meaning to be permissible with multiple intermediaries, not just a single intermediary. There is a tremendous difference between the two!",
+   "terms": [
+    "الذهبي",
+    "البخاري",
+    "الرواية بالمعنى",
+    "تعدد الواسطة"
+   ]
+  },
+  {
+   "start": 1826.81,
+   "end": 1842.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And he held it permissible to excerpt a hadith (taqti' al-hadith) without expressly indicating that he had abridged it. The reason for this is that al-Bukhari compiled his book over the course of his travels…” Excuse me, this is Shu'ayb al-Arna'ut, not al-Dhahabi. My apologies. The footnote is by Shu'ayb al-Arna'ut.",
+   "terms": [
+    "تقطيع الحديث",
+    "اختصاره",
+    "شعيب الأرناؤوط",
+    "الذهبي"
+   ]
+  },
+  {
+   "start": 1842.81,
+   "end": 1856.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For this reason, he would sometimes write down a hadith from memory, without reproducing its wording in full. Instead, he would exercise discretion in altering it and convey its meaning.”",
+   "terms": [
+    "حفظه",
+    "ألفاظه",
+    "يتصرف فيه",
+    "بمعناه"
+   ]
+  },
+  {
+   "start": 1856.81,
+   "end": 1873.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, to use our modern terminology, was al-Bukhari ideologically conditioned or wasn't he? In other words, did he have an ideology and doctrinal and intellectual premises or didn't he? So wherever a word was not to his liking, what would he do with it? Well? A little change here, a little change there.",
+   "terms": [
+    "مؤدلج",
+    "البخاري",
+    "أيديولوجية",
+    "مباني عقدية وفكرية"
+   ]
+  },
+  {
+   "start": 1873.81,
+   "end": 1889.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Instead of giving the name, he says, “So-and-so, on the authority of so-and-so.” That's it. Now go and rack your brains over who this so-and-so is! Well? Who is he? Can you identify him? And if you make a claim, someone will say, “Perhaps that isn't the person he meant. Perhaps he meant someone else.” This book is full of it.",
+   "terms": [
+    "فلان عن فلان"
+   ]
+  },
+  {
+   "start": 1889.81,
+   "end": 1900.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of our dear friends had gone through our discussions on al-Kawthar, my dear sir. He said, “Sayyid, I got a master's thesis out of them.” I asked him, “What was it?” He said, “The Instances of ‘So-and-So’ (al-Fulaniyyat).”",
+   "terms": [
+    "الكوثر",
+    "رسالة ماجستير",
+    "الفلانيات"
+   ]
+  },
+  {
+   "start": 1900.81,
+   "end": 1914.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Because I found that in al-Bukhari and the Musnad, wherever something concerned the Ahl al-Bayt (the Prophet's household) or concerned praise of them, they omitted it so that the praise could not be established. Where it concerned censure of their opponents, they omitted it so that what? So that the censure could not be established.”",
+   "terms": [
+    "البخاري",
+    "مسند",
+    "أهل البيت",
+    "ذم مخالفيهم"
+   ]
+  },
+  {
+   "start": 1914.81,
+   "end": 1923.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we were to collect these instances of “so-and-so,” my dear friend, we would find a great many of them in the hadith books. I don't know whether everything is clear up to this point, my dear friends. Good.",
+   "terms": [
+    "الفلانيات",
+    "الكتب الحديثية"
+   ]
+  },
+  {
+   "start": 1923.81,
+   "end": 1930.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, then, is what some of the leading Sunni scholars have explicitly stated.",
+   "terms": [
+    "أعلام أهل السنة"
+   ]
+  },
+  {
+   "start": 1930.81,
+   "end": 1932.81,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 1932.81,
+   "end": 1944.9,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
   }
  ]
 }

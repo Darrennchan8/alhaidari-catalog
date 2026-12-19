@@ -1,24 +1,93 @@
 {
  "id": "icIy49HPH88",
- "model": "gemini-3.5-flash",
- "created_at": "2026-10-06T06:02:37.721394Z",
- "source": "metadata",
- "title_en": "Discussions on the Renewal of Religious Thought (9) - Messianism and the Theory of the Promised Savior (2)",
- "description_en": "To watch this clip on the official website, click the following link: http://alhaydari.com/ar/2018/12/67204\nFollow us on:\nFacebook: https://www.facebook.com/alhaydarii\nInstagram: https://instagram.com/alhaydarii\nTwitter: https://twitter.com/alhaydarii\nTelegram: https://telegram.me/alhaydarii\nGoogle Plus: https://plus.google.com/u/0/111351125495150964140",
- "summary": "In this episode of the discussions on renewing religious thought, Sayyid Kamal al-Haydari continues exploring the concept of Messianism and the theory of the Promised Savior.",
- "key_points": [],
+ "model": "gemini-3.8-flash",
+ "created_at": "2026-12-18T19:12:03.257342Z",
+ "source": "transcript",
+ "title_en": "Discussions on the Renewal of Religious Thought (9): Mahdism and the Theory of the Promised Savior (2)",
+ "description_en": "To watch this clip from the official website click on the following link:\nhttp://alhaydari.com/ar/2018/12/67204\nFollow us on:\nFacebook: https://www.facebook.com/alhaydarii\nInstagram: https://instagram.com/alhaydarii\nTwitter: https://twitter.com/alhaydarii\nTelegram: https://telegram.me/alhaydarii\nGoogle Plus: https://plus.google.com/u/0/111351125495150964140",
+ "summary": "Sayyid Kamal al-Haydari continues his critical inquiry into the doctrine of the Mahdi and the concept of the promised savior. He stresses the necessity of distinguishing between the fundamental essence (the kernel) and external superficialities (the husks) of religious beliefs and practices, drawing analogies with prayer, fasting, and Husayni rituals. He criticizes contemporary Shi'i and Muslim societies for failing to reflect the moral and civilizational fruits of Mahdism, pointing to widespread corruption, sectarianism, and takfir despite widespread claims of awaiting the Imam. Addressing the universal dimension of the Mahdist project, al-Haydari contrasts modern Western globalization—characterized by coercive hegemony, materialist values, and the erasure of cultural diversity—with Islamic universality ('alamiyya), which is predicated on coexistence, mutual acquaintance, and pluralism. He rigorously questions violent hadiths portraying the savior as establishing truth through bloodshed and slaughter, arguing that genuine realization depends on the intellectual, cultural, and moral readiness of humanity rather than coercive force. Finally, he outlines upcoming comparative studies on the savior across eight world religions.",
+ "key_points": [
+  "Distinguishing the core essence (lubb) from peripheral forms (qishr) is vital for understanding religious practices, including ritual prayer, fasting, and belief in the Mahdi.",
+  "True faith in the Mahdi should manifest in moral elevation, justice, and societal progress; its absence in corrupt contemporary Muslim societies demonstrates a preoccupation with mere husks and slogans.",
+  "Western globalization ('awlama) imposes uniform materialistic values and crushes ideological diversity, whereas Islamic universality ('alamiyya) embraces pluralism and mutual acquaintance.",
+  "Narrations portraying the Mahdi as an indiscriminate slaughterer wielding the sword against dissent contradict the Qur'anic spirit and distort the savior's universal appeal.",
+  "The hadith commanding fighting people until they confess 'There is no god but Allah' is critiqued as a fabrication devised to legitimize early political conquests.",
+  "The primary impediment to the appearance of the savior is not the divine agent (fa'il) but the readiness of humanity (qabil), requiring high levels of intellectual, ethical, and cultural maturity.",
+  "According to Qur'an 57:25, divine scripture and prophets provide the basis, but justice must be freely upheld by the people themselves.",
+  "The concept of the promised savior is universal and present in at least eight major religious traditions: Zoroastrianism, Hinduism, Buddhism, Confucianism, Taoism, Judaism, Christianity, and Islam."
+ ],
  "topics": [
+  "Mahdism",
+  "comparative religion",
   "eschatology",
-  "renewal of religious thought",
-  "the Mahdi",
-  "theology (kalam)"
+  "globalization",
+  "hadith critique",
+  "moral reform",
+  "promised savior",
+  "religious pluralism"
  ],
  "series_en": "Discussions on the Renewal of Religious Thought",
  "episode": 9,
  "format": "lecture",
  "references": {
-  "quran": [],
-  "people": [],
-  "works": []
+  "quran": [
+   {
+    "surah": 29,
+    "ayah_start": 45,
+    "ayah_end": 45,
+    "note": "Cited to show that true ritual prayer restrains from indecency and wrongdoing."
+   },
+   {
+    "surah": 2,
+    "ayah_start": 183,
+    "ayah_end": 183,
+    "note": "Cited regarding the prescribed purpose of fasting to attain God-consciousness (taqwa)."
+   },
+   {
+    "surah": 14,
+    "ayah_start": 24,
+    "ayah_end": 25,
+    "note": "Parable of the good tree firmly rooted yielding fruit, illustrating the necessity of holding to core foundations."
+   },
+   {
+    "surah": 21,
+    "ayah_start": 92,
+    "ayah_end": 92,
+    "note": "Referenced regarding the unity of the Muslim community (umma)."
+   },
+   {
+    "surah": 3,
+    "ayah_start": 64,
+    "ayah_end": 64,
+    "note": "Quoted by the audience regarding coming to a common word."
+   },
+   {
+    "surah": 8,
+    "ayah_start": 60,
+    "ayah_end": 60,
+    "note": "Cited concerning mustering power, questioned as to whether it means military or intellectual power."
+   },
+   {
+    "surah": 57,
+    "ayah_start": 25,
+    "ayah_end": 25,
+    "note": "Discussed regarding the sending of scriptures and messengers so that humanity itself upholds justice."
+   },
+   {
+    "surah": 40,
+    "ayah_start": 26,
+    "ayah_end": 26,
+    "note": "Cited regarding Pharaoh's reference to religion in the broad sense of societal order and belief."
+   }
+  ],
+  "people": [
+   "Mawlud Zayid al-Tabib",
+   "Muhammad 'Imara"
+  ],
+  "works": [
+   "al-'Awlama wa-l-Tamasuk al-Ijtima'i",
+   "Bayna al-'Alamiyya al-Islamiyya wa-l-'Awlama al-Gharbiyya",
+   "al-Bahth 'an Munqidh: Dirasa Muqarana bayna Thamani Diyanat"
+  ]
  }
 }

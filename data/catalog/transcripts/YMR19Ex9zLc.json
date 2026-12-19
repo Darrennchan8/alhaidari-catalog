@@ -1,0 +1,2402 @@
+{
+ "id": "YMR19Ex9zLc",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-19T08:33:17.471718Z",
+ "duration": 3220.56,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 718.6971315,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T08:33:17.471718Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 718.6971315,
+   "end": 1442.8954764999999,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T08:33:17.471718Z",
+   "problem": null,
+   "segment_count": 46
+  },
+  {
+   "start": 1442.8954764999999,
+   "end": 2161.8613265000004,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T08:33:17.471718Z",
+   "problem": null,
+   "segment_count": 44
+  },
+  {
+   "start": 2161.8613265000004,
+   "end": 2879.2938095,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T08:33:17.471718Z",
+   "problem": null,
+   "segment_count": 48
+  },
+  {
+   "start": 2879.2938095,
+   "end": 3220.56,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T08:33:17.471718Z",
+   "problem": null,
+   "segment_count": 24
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 26.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 26.0,
+   "end": 34.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 34.0,
+   "end": 59.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this episode of Dialogue with Atheists, there are a number of questions that we must consider. The first question that must be posed is whether this world has a beginning or whether it has no beginning.",
+   "terms": [
+    "حوار مع الملحدين",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 59.0,
+   "end": 82.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a question that human reason ('aql) and human thought continue to pose in search of an answer. Does this world have a beginning, or does it have no beginning?",
+   "terms": [
+    "العقل البشري",
+    "الفكر الإنساني",
+    "العالم"
+   ]
+  },
+  {
+   "start": 82.0,
+   "end": 109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one imagine that this is a new question. No, it is a question both new and ancient. That is why, when you examine the history of human thought, you find that this is one of the questions that have never ceased to occupy humanity.",
+   "terms": [
+    "تاريخ فكر الإنسان"
+   ]
+  },
+  {
+   "start": 109.0,
+   "end": 130.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you consult the book al-'Ilm wa-Wujud Allah, Science and the Existence of God—incidentally, this is one of the books that I recommend you acquire, my dear friends, or at least have at hand to read. Al-'Ilm wa-Wujud Allah, by John Lennox.",
+   "terms": [
+    "العلم ووجود الله",
+    "جون لينوكس",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 152.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The title is al-'Ilm wa-Wujud Allah. Its subtitle is very important. It expresses a claim that some people make. Has science killed belief in the existence (wujud) of God? There are claims today that the natural sciences have rendered the hypothesis of God's existence unnecessary.",
+   "terms": [
+    "العلم ووجود الله",
+    "الإيمان بوجود الله",
+    "العلوم الطبيعية",
+    "فرضية وجود الله"
+   ]
+  },
+  {
+   "start": 152.0,
+   "end": 170.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Natural science says, “What you seek to explain by invoking the necessity of a creator, a deity, a God for this world—no, science itself can answer those very questions you are asking.”",
+   "terms": [
+    "العلم الطبيعي",
+    "خالق",
+    "إله",
+    "الله"
+   ]
+  },
+  {
+   "start": 170.0,
+   "end": 193.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this book, my dear friends, on page 114, he says, “The question of whether the universe had a beginning is of fundamental importance to the history of thought.”",
+   "terms": [
+    "الكون",
+    "بداية",
+    "تاريخ الفكر"
+   ]
+  },
+  {
+   "start": 193.0,
+   "end": 217.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, let no one imagine that this is a question we can pass over, given the consequences that follow from it. “Throughout history, numerous views have been put forward.” Plato held such and such a view, Aristotle held such and such a view, the Hebrews said such and such a thing, and the Greeks said such and such a thing.",
+   "terms": [
+    "أفلاطون",
+    "أرسطو",
+    "العبرانيون",
+    "الإغريق"
+   ]
+  },
+  {
+   "start": 217.0,
+   "end": 243.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on and so forth, with innumerable answers, my dear friends. Broadly speaking, the answer to this question is clear. As they say, its answer must be one of two. It is a genuine disjunction (munfasila haqiqiyya). Either the world has a beginning, meaning that it did not exist and then came to be,",
+   "terms": [
+    "منفصلة حقيقية",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 243.0,
+   "end": 262.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or the world has no beginning. Two answers, with no third possibility. In other words, this is one of those questions that do not admit of a multiplicity of answers. For some questions, you might find twenty or thirty answers.",
+   "terms": [
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 262.0,
+   "end": 285.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This question is one of those for which there is only one of what? Only one of two answers. In other words, it is a genuine disjunction, as they say, turning on affirmation (ijab) and negation (nafy). Either it has a beginning or it has no beginning.",
+   "terms": [
+    "منفصلة حقيقية",
+    "الإيجاب",
+    "النفي"
+   ]
+  },
+  {
+   "start": 285.0,
+   "end": 307.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, these two answers themselves have a history extending throughout the ages. Do not imagine that it is only now that there are two answers. Again, when you consult this book—and for the most part I am reading from this book, al-'Ilm wa-Wujud Allah—on page 115, my dear friends,",
+   "terms": [
+    "العلم ووجود الله"
+   ]
+  },
+  {
+   "start": 307.0,
+   "end": 331.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I would like you to look it up. You will find that there are, in fact, many who say that the universe is infinite (la nihā'i) in both its age and its extent. That is one position. Does it hold that the world has a beginning or that it has no beginning? It has no beginning, because it is infinite.",
+   "terms": [
+    "الكون",
+    "لا نهائي",
+    "عمره واتساعه",
+    "لا متناه"
+   ]
+  },
+  {
+   "start": 331.0,
+   "end": 354.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“From the middle of the nineteenth century onward, this idea began to come under increasing pressure, until it lost its coherence altogether.” So it becomes clear that in certain centuries we find that what possibility gains strength? The possibility that this world has no beginning.",
+   "terms": [
+    "القرن التاسع عشر",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 354.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In subsequent centuries, we find the natural sciences shifting toward the theory that the world—the natural world, mind you, the natural world—must have a beginning. “This is because belief in a beginning to the universe has once again come to represent the view of most contemporary scientists.”",
+   "terms": [
+    "العلوم الطبيعية",
+    "العالم الطبيعي",
+    "بداية الكون",
+    "العلماء المعاصرين"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 393.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He cites the evidence and the sources, of course. These are no mere assertions. “Some of the evidence based on the redshift (al-inziyah nahwa al-ahmar)…” Meaning that the world is doing what? It is expanding. It is expanding. This expansion—",
+   "terms": [
+    "الانزياح نحو الأحمر",
+    "توسع",
+    "الدلائل"
+   ]
+  },
+  {
+   "start": 393.0,
+   "end": 395.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And indeed We are expanding it.” [al-Dhariyat 51:47]",
+   "terms": [
+    "وإنا لموسعون"
+   ]
+  },
+  {
+   "start": 395.0,
+   "end": 414.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As the Qur'anic text puts it. They say that this expansion reveals to us that it has what? It reveals that it has a beginning. Likewise, my dear friend, when you turn to page 120 of the book, he says, “Hence there is currently general agreement",
+   "terms": [
+    "النص القرآني",
+    "التوسع",
+    "بداية",
+    "اتفاق عام"
+   ]
+  },
+  {
+   "start": 414.0,
+   "end": 433.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that the universe had a beginning.” He says that today eminent authorities hold this view. Indeed, perhaps there is even agreement that the world has what? A beginning. Now, following this, the next question arises. Pay close attention to the question.",
+   "terms": [
+    "الكون",
+    "بداية",
+    "العالم"
+   ]
+  },
+  {
+   "start": 433.0,
+   "end": 453.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the difference between these two answers? If we say that it has a beginning, how does that differ from the position that says what? That it has no beginning. I would like these questions to be scrutinized carefully and for one to reflect on them so as to understand their implications.",
+   "terms": [
+    "بداية",
+    "النتائج"
+   ]
+  },
+  {
+   "start": 453.0,
+   "end": 475.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we say that the world has no beginning, that it is eternal in the past (azali), and that at no point in the entire span and duration of time do we reach a stage at which the world did not exist and then came into existence,",
+   "terms": [
+    "العالم",
+    "أزلي",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 475.0,
+   "end": 491.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then is there any meaning in asking what the reason was, what cause ('illa) brought it into existence? Or is this question meaningless? This is an erroneous question. Suppose someone were to ask, “Who created this world?” Pay close attention to me.",
+   "terms": [
+    "السبب",
+    "العلة",
+    "خلق العالم"
+   ]
+  },
+  {
+   "start": 491.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose someone, having accepted that the world is what? Infinite, eternal in the past, were to ask, “Who created it?” Is this question valid or erroneous, my dear friends? Here I would like you to pay attention to a fundamental point. My dear friends, questions are of two kinds.",
+   "terms": [
+    "لا متناهي",
+    "أزلي",
+    "السؤال"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a question that must be answered, and there is a question that cannot be answered. What is the difference between them? If a question is valid, it must have an answer.",
+   "terms": [
+    "السؤال",
+    "الجواب"
+   ]
+  },
+  {
+   "start": 528.0,
+   "end": 546.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if the question is erroneous, does it have an answer or does it have no answer? It has no answer. So do not trouble yourself trying to answer it. Show the questioner where the error lies. The error lies in the question. My dear friends, pay close attention to this point, because I want to draw a conclusion from it.",
+   "terms": [
+    "خطأ السؤال"
+   ]
+  },
+  {
+   "start": 546.0,
+   "end": 568.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some questions are valid in themselves and require what? This book was not here this morning. Now where do we find it? Here. So we are entitled to ask why or how the book came to be here. Where did it come from to get here?",
+   "terms": []
+  },
+  {
+   "start": 568.0,
+   "end": 584.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if this has been the thing's place from all eternity (al-azal), am I entitled to ask how the book came to be here, or am I not entitled to do so? I am not entitled to do so. The question is erroneous. Pay attention to me.",
+   "terms": [
+    "الأزل",
+    "السؤال خاطئ"
+   ]
+  },
+  {
+   "start": 584.0,
+   "end": 605.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we accept that the world has no beginning, are we then entitled to ask who created the world, or are we not? We are not entitled to ask that. Why? Because what needs someone to bring it into existence (mujid), an agent (fa'il), a creator (khaliq), is that which did not previously exist.",
+   "terms": [
+    "موجد",
+    "فاعل",
+    "خالق",
+    "العالم"
+   ]
+  },
+  {
+   "start": 605.0,
+   "end": 619.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if it already exists, that would amount to what they call bringing about what has already been brought about (tahsil al-hasil). What does he want to bring into existence? It already exists! What is it that you want to bring into existence? I wonder, is this point clear?",
+   "terms": [
+    "تحصيل الحاصل",
+    "موجود"
+   ]
+  },
+  {
+   "start": 619.0,
+   "end": 632.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, if we accept that the world is eternal in the past and has no beginning, are we then permitted to ask who created it, or are we not entitled to do so?",
+   "terms": [
+    "العالم",
+    "أزلي",
+    "بداية"
+   ]
+  },
+  {
+   "start": 632.0,
+   "end": 633.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "We are not entitled to.",
+   "terms": []
+  },
+  {
+   "start": 633.0,
+   "end": 645.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are not entitled to. What sort of question is it? Is it a valid question that has no answer, or is the question itself what? Erroneous. Now, follow along with me.",
+   "terms": [
+    "السؤال"
+   ]
+  },
+  {
+   "start": 645.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, my dear friends, is one of Stephen Hawking's latest books. Stephen Hawking, the physicist who is wheelchair-bound. Here is his photograph, my dear friends, for those of you who know him and recognize him. He is still alive today, my dear friends. This is one of his recent books.",
+   "terms": [
+    "ستيفن هوكينج",
+    "الفيزيائي"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 683.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stephen Hawking, al-Tasmim al-'Azim, Ijabat Jadida 'ala As'ilat al-Kawn al-Kubra, The Grand Design, New Answers to the Great Questions of the Universe. In this book, he says that we have no need for the hypothesis that a creator of this world exists.",
+   "terms": [
+    "ستيفن هوكينج",
+    "التصميم العظيم",
+    "أسئلة الكون الكبرى",
+    "فرضية وجود خالق"
+   ]
+  },
+  {
+   "start": 683.0,
+   "end": 700.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Science itself gives us the answer to what? To this question. Look at what his problem is. Keep your minds focused on what I am saying, my dear friends. On page 206 of the book, he says, “Some may claim that answering those questions…”",
+   "terms": [
+    "العلم"
+   ]
+  },
+  {
+   "start": 700.0,
+   "end": 718.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the question? “Why is there something rather than nothing?” In other words, if something was nonexistent and then came into existence, why did it come into existence? He says, “This question…”",
+   "terms": [
+    "لا شيء",
+    "معدوماً",
+    "وُجد"
+   ]
+  },
+  {
+   "start": 718.7,
+   "end": 735.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Some may claim that the answer to this question is that there is a God who chose to create the universe in this way.” What answer do some people give? They say that it therefore requires a cause (sabab). And what is that cause? A God.",
+   "terms": [
+    "إله",
+    "خلق الكون",
+    "سبب"
+   ]
+  },
+  {
+   "start": 735.7,
+   "end": 749.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, whether this God possesses knowledge or does not, whether He is a body or is not a body, is outside the scope of our discussion. What concerns us is the existence (wujud) of a power. What sort of power? One that came into being (haditha), or one that is beginningless (azaliyya)?",
+   "terms": [
+    "عالم",
+    "جسم",
+    "حادثة",
+    "أزلية"
+   ]
+  },
+  {
+   "start": 749.7,
+   "end": 767.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that if it came into being, we are entitled to ask what? Who brought it into existence? All right? But if we suppose that it is what? Beginningless. Is it legitimate for us to ask who brought it into existence, or is it not? That is an erroneous question.",
+   "terms": [
+    "حادثة",
+    "أزلية",
+    "أوجدها"
+   ]
+  },
+  {
+   "start": 767.7,
+   "end": 788.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Notice the difficulty into which Hawking has fallen, my dear friends. He says, “It is reasonable to ask who or what created the universe. But if the answer is God, that merely redirects the question to ‘And who created God?’”",
+   "terms": [
+    "هوكينغ",
+    "الكون",
+    "الإله"
+   ]
+  },
+  {
+   "start": 788.7,
+   "end": 803.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this question valid or erroneous, my dear friends? The answer is no. If we say that this creator God came into being just as the universe did, then we need to ask what? Who created this God, this creator?",
+   "terms": [
+    "الإله الخالق",
+    "حادث",
+    "الكون"
+   ]
+  },
+  {
+   "start": 803.7,
+   "end": 819.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if it is established that He is what? Beginningless. Are we still entitled to ask that question or not? This is the very fallacy (mughalata) that led Hawking, my dear friends, to conclude that there is no end to this question.",
+   "terms": [
+    "أزلي",
+    "المغالطة",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 819.7,
+   "end": 835.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear, whether I have managed to convey the point to you, my dear friends. This is a fundamental issue to which you must pay attention. So if we say that the world has no beginning,",
+   "terms": [
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 835.7,
+   "end": 851.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then it is illegitimate for us to ask what? Who created the world? Why? Because it is beginningless, because it has no beginning. But pay close attention. If the world has a beginning…",
+   "terms": [
+    "خلق العالم",
+    "أزلي",
+    "بداية"
+   ]
+  },
+  {
+   "start": 851.7,
+   "end": 867.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, God willing, I shall subsequently address my remarks to the theoretical atheist (al-mulhid al-nazari), because in our previous discussion we distinguished between the theoretical atheist and the practical atheist (al-mulhid al-'amali). I shall put my question to him. I shall say, “You who say that you are an atheist, which of the two do you choose?”",
+   "terms": [
+    "الملحد النظري",
+    "الملحد العملي"
+   ]
+  },
+  {
+   "start": 867.7,
+   "end": 883.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you choose the position that the world has a beginning, or do you choose the position that the world is what? Beginningless, with no beginning? He must answer us. He cannot say, “Neither this nor that,” because this would amount to what they call the joint falsity of two contradictories (irtifa' al-naqidayn) or their joint truth (ijtima' al-naqidayn).",
+   "terms": [
+    "أزلي",
+    "ارتفاع النقيضين",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 883.7,
+   "end": 900.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he accepts this. Any rational person among them accepts this. He cannot deny it, as we said in our discussion of epistemology (nazariyyat al-ma'rifa), if you recall, my dear friends. But if the world has a beginning, there are two hypotheses here.",
+   "terms": [
+    "العاقل",
+    "نظرية المعرفة",
+    "فرضيتان"
+   ]
+  },
+  {
+   "start": 900.7,
+   "end": 917.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first hypothesis is that the world came into existence without an agent (fa'il), without a creator. What does it mean for the world to have come into existence without an agent and without a creator? It means by chance (sudfa).",
+   "terms": [
+    "الفرضية الأولى",
+    "فاعل",
+    "خالق",
+    "صدفة"
+   ]
+  },
+  {
+   "start": 917.7,
+   "end": 936.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the second possibility? That it has a creator and that it has a cause. I am not discussing whether this cause is material (maddi) or immaterial (mujarrad), whether it possesses knowledge or does not. No, no, no. What am I talking about? That it has an efficient principle (mabda' fa'il) that brought what into existence? This world.",
+   "terms": [
+    "خالق",
+    "مادي",
+    "مجرد",
+    "مبدأ فاعل"
+   ]
+  },
+  {
+   "start": 936.7,
+   "end": 951.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This chance occurrence, meaning that the world, which came into being, came into existence without any cause whatsoever, is called absolute chance (al-sudfa al-mutlaqa). As opposed to what? As opposed to relative chance (al-sudfa al-nisbiyya).",
+   "terms": [
+    "العالم الحادث",
+    "الصدفة المطلقة",
+    "الصدفة النسبية"
+   ]
+  },
+  {
+   "start": 951.7,
+   "end": 967.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for absolute chance, my dear friends, researchers and scholars unanimously agree that it is what? Impossible. Materialists and nonmaterialists, monotheists and nonmonotheists, atheists and nonatheists alike.",
+   "terms": [
+    "الصدفة المطلقة",
+    "مادي",
+    "موحد",
+    "ملحد"
+   ]
+  },
+  {
+   "start": 967.7,
+   "end": 988.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall subsequently show you that those who insist that there is no creator also insist that the world has no beginning. Why? Because they have realized that if they accept that the world has a beginning, they must accept what? The existence of a God, the existence of a creator.",
+   "terms": [
+    "خالق",
+    "العالم",
+    "وجود إله",
+    "وجود خالق"
+   ]
+  },
+  {
+   "start": 988.7,
+   "end": 1006.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he recoils when you tell him that the world has what? A beginning. Because as soon as it has a beginning, you ask him what? How did it come into existence? Or, more precisely, not how, but why did it come into existence? How pertains to something else. I do not know whether that is clear.",
+   "terms": [
+    "العالم",
+    "بداية",
+    "كيف وجد",
+    "لماذا وجد"
+   ]
+  },
+  {
+   "start": 1006.7,
+   "end": 1023.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, absolute chance is the coming into existence of something from what? From nothing. No, no. From nothing. What does the coming into existence of a thing that has a beginning mean?",
+   "terms": [
+    "الصدفة المطلقة",
+    "وجود شيء",
+    "لا شيء",
+    "الشيء الحادث"
+   ]
+  },
+  {
+   "start": 1023.7,
+   "end": 1042.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it has a cause ('illa), then it comes from something. But if it has no cause, then we have something coming into existence from nothing. What is this nothing that it should bring what into existence? Something!",
+   "terms": [
+    "علة",
+    "وجود شيء",
+    "لا شيء"
+   ]
+  },
+  {
+   "start": 1042.7,
+   "end": 1058.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find researchers… Let me explain relative chance. Relative chance is this. You have a friend, my dear fellow, whom you have not seen for five or ten years, and you have no idea where he has gone. One day, a friend invites you to a gathering.",
+   "terms": [
+    "المحققين",
+    "الصدفة النسبية"
+   ]
+  },
+  {
+   "start": 1058.7,
+   "end": 1071.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As soon as you reach the door, you discover, to your astonishment, that there is that friend of yours! There was no prior arrangement or anything of the sort. Is this a coincidence or not? What do we call this coincidence? It is relative. This does not mean that it occurred without an agent.",
+   "terms": [
+    "صدفة",
+    "نسبية",
+    "فاعل"
+   ]
+  },
+  {
+   "start": 1071.7,
+   "end": 1086.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That friend came for his own reason, and you came for another reason. But what about the two of you meeting at that particular time? There was no cause for that. There is no difficulty with this. Those brothers who wish to read up on this point can consult al-Usus al-Mantiqiyya lil-Istiqra' by the martyred Sayyid, my dear friends,",
+   "terms": [
+    "سبب",
+    "الأسس المنطقية للاستقراء",
+    "السيد الشهيد"
+   ]
+  },
+  {
+   "start": 1086.7,
+   "end": 1103.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in the edition published by the Research Center, I mean the Research Center edition. There, on page 57, he says, “Chance is of two kinds, absolute and relative. Absolute chance is for something to come into existence without any cause whatsoever,",
+   "terms": [
+    "مركز الأبحاث",
+    "الصدفة",
+    "مطلقة",
+    "نسبية"
+   ]
+  },
+  {
+   "start": 1103.7,
+   "end": 1119.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "such as water boiling, were that to happen without any cause.” In contrast to what? In contrast to relative chance. So if we say, and pay close attention, if we say that the world has a beginning, then what does it require?",
+   "terms": [
+    "غليان الماء",
+    "سبب",
+    "النسبية",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1119.7,
+   "end": 1128.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find that Einstein, my dear friends… Read the latest study written about him. What was Einstein's position?",
+   "terms": [
+    "أينشتاين"
+   ]
+  },
+  {
+   "start": 1128.7,
+   "end": 1130.7,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He rejected chance.",
+   "terms": [
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 1130.7,
+   "end": 1145.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because he believed that this world came into being, that it has a beginning. So could it have come into existence by chance, or could it not? It could never have done so.",
+   "terms": [
+    "العالم",
+    "حادث",
+    "بداية",
+    "صدفة"
+   ]
+  },
+  {
+   "start": 1145.7,
+   "end": 1162.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And he is not the only one. This man, Hawking, my dear friends, says in this book, “The scientific answers we possess enable us to dispense with all philosophical questions.” Here are his very words, my dear friends.",
+   "terms": [
+    "هوكينغ",
+    "الأسئلة الفلسفية",
+    "الجوابات العلمية"
+   ]
+  },
+  {
+   "start": 1162.7,
+   "end": 1177.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, the questions I mentioned, “How can we…? How…? What is the reality…? Where did all this come from? Does the universe need a creator?” And so forth. He says, “Those were the traditional questions of philosophy.",
+   "terms": [
+    "الكون",
+    "خالق",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 1177.7,
+   "end": 1188.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But philosophy is dead. It has failed to hold its ground in the face of modern developments in science, particularly in the field of physics.”",
+   "terms": [
+    "الفلسفة",
+    "العلم",
+    "الفيزياء"
+   ]
+  },
+  {
+   "start": 1188.7,
+   "end": 1205.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So do we need the hypothesis of God's existence to establish that this world has a creator, or do we have no need of it? We have no need of it. Why? Because philosophy and all that is dead. Pay close attention to me. This is what he says in this book, and I shall explain where the problem lies.",
+   "terms": [
+    "فرضية وجود الله",
+    "خالق",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 1205.7,
+   "end": 1221.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But before that, I mean before he arrived at this position, in his earlier books, Tarikh Mujaz lil-Zaman, Tarikh Akthar Ijazan lil-Zaman, al-Thuqūb al-Sawda', and the collection of books published by Hawking, my dear friends, look at what his theory was.",
+   "terms": [
+    "تاريخ موجز للزمن",
+    "تاريخ أكثر إيجازا للزمن",
+    "الثقوب السوداء",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 1221.7,
+   "end": 1238.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I would like you, my dear friends, to remember these words very clearly. In this book to which we referred, al-'Ilm wa-Wujud Allah, on page 109, my dear friends, commit this statement to memory so that you know what he says. He says,",
+   "terms": [
+    "العلم ووجود الله"
+   ]
+  },
+  {
+   "start": 1238.7,
+   "end": 1255.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He acknowledged in a television interview,” and the author gives the source, meaning that the link is available and you can consult it, “It is difficult to discuss the beginning of the universe without mentioning the concept of God.” It cannot be done.",
+   "terms": [
+    "بداية الكون",
+    "مفهوم الله"
+   ]
+  },
+  {
+   "start": 1255.7,
+   "end": 1272.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we accept that the world has what? A beginning. Whether we like it or not, the concept of a creator enters the discussion. Why? Because is the existence of something without a cause rationally conceivable or inconceivable? It is inconceivable.",
+   "terms": [
+    "العالم",
+    "مفهوم الخالق",
+    "سبب",
+    "غير معقول"
+   ]
+  },
+  {
+   "start": 1272.7,
+   "end": 1285.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one statement, my dear friends. The second statement, my dear friends, is on page 112. He says, “He writes as follows. The customary scientific methodology (al-manhaj al-'ilmi),",
+   "terms": [
+    "المنهج العلمي"
+   ]
+  },
+  {
+   "start": 1285.7,
+   "end": 1298.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which relies on constructing a mathematical model, cannot answer the question of why the universe exists.”",
+   "terms": [
+    "نموذج رياضي",
+    "الكون"
+   ]
+  },
+  {
+   "start": 1298.7,
+   "end": 1316.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can mathematics answer this question or can it not? I shall explain shortly why it cannot. “Why does the universe exist in the first place? Is it the unified theory, or does it need a creator?”",
+   "terms": [
+    "الرياضيات",
+    "الكون",
+    "النظرية الموحدة",
+    "خالق"
+   ]
+  },
+  {
+   "start": 1316.7,
+   "end": 1334.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we accept that the world has a beginning, what do we need? The hypothesis of a creator arises whether we like it or not. My dear friends, I repeat for the tenth time, I am not talking about the God of the Muslims, nor am I talking about the God of the Christians or the Jews,",
+   "terms": [
+    "فرضية الخالق",
+    "الله",
+    "المسلمين",
+    "اليهود"
+   ]
+  },
+  {
+   "start": 1334.7,
+   "end": 1347.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or the God of the Greeks or the Persians. No, no, no. I am talking about a power that is beginningless and everlasting (azaliyya abadiyya). That is all. Whether it possesses knowledge or does not, we said that this pertains to its attributes (sifat).",
+   "terms": [
+    "اليونانيين",
+    "الفرس",
+    "أزلية أبدية",
+    "صفاتها"
+   ]
+  },
+  {
+   "start": 1347.7,
+   "end": 1363.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we are discussing now is what is called the existential use of the verb “to be” (kana al-tamma), meaning the very fact of its existence, without discussing its attributes or its acts. Likewise, my dear friends, on page 117 of the book, here are his words, my dear friends, quite clearly and explicitly.",
+   "terms": [
+    "كان التامة",
+    "أصل وجودها",
+    "صفاتها",
+    "أفعالها"
+   ]
+  },
+  {
+   "start": 1363.7,
+   "end": 1378.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Stephen Hawking adopts a similar view. Many people dislike the idea that time has a beginning.” He says that many people recoil as soon as you tell them that time is what?",
+   "terms": [
+    "ستيفن هوكينغ",
+    "الزمن",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1378.7,
+   "end": 1395.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That it came into being, and that the universe is what? That it came into being. He asks why. He says, “Perhaps because it carries within it the hypothesis of divine intervention (al-tadakhkhul al-ilahi).” There is no way around it. None. There is no way around it.",
+   "terms": [
+    "حادث",
+    "الكون",
+    "فرضية التدخل الإلهي"
+   ]
+  },
+  {
+   "start": 1395.7,
+   "end": 1411.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I say again, when he says “divine,” he does not mean the God of the Muslims, or the God of the Shi'a, or the God of Ibn Taymiyya. His concern is not with the attributes of the creator. What is his concern? The very existence of the beginningless power.",
+   "terms": [
+    "إله الشيعة",
+    "ابن تيمية",
+    "صفات الخالق",
+    "القوة الأزلية"
+   ]
+  },
+  {
+   "start": 1411.7,
+   "end": 1424.7,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, as I told you, my dear friends, atheists insist on saying what? That the world has a beginning, or that it has no beginning? Why?",
+   "terms": [
+    "الملاحدة",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1424.7,
+   "end": 1442.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because if he says it, he is compelled to do what? To commit himself. Whoever commits himself to something commits himself to its necessary implications (lawazim). He must commit himself to the proposition that the world has what? A beginning. Look, he gives the names of a number of these people who insist that the world has no beginning.",
+   "terms": [
+    "لوازمه",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1442.9,
+   "end": 1466.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that one of those people reacted as follows. “The idea that the present order of nature had a beginning…” This is how this man, Eddington, puts it. As I have told you repeatedly, my dear friends, I do not know the precise pronunciation of these names. He says, “It is an idea that arouses revulsion.”",
+   "terms": [
+    "إدنجتون",
+    "النظام الحالي للطبيعة",
+    "بداية",
+    "الاشمئزاز"
+   ]
+  },
+  {
+   "start": 1466.9,
+   "end": 1487.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why does it arouse his revulsion and provoke him? Why? Because if he accepts that it had a beginning, what must he do? Answer the second question. “And I would prefer to find another alternative to it.” Just do not tell us that the world had a beginning! Spare us this question, because if we commit ourselves to this, we must also commit ourselves to…",
+   "terms": [
+    "العالم",
+    "بداية",
+    "الالتزام"
+   ]
+  },
+  {
+   "start": 1487.9,
+   "end": 1508.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among the other eminent scientists who find the idea of a beginning repugnant is Sir John Maddox, the editor of such-and-such a publication. He explicitly stated that the idea of a beginning was utterly unacceptable.” Why? Why? He said, “Because it implies a divine origin for our world.”",
+   "terms": [
+    "السير جون مادوكس",
+    "فكرة البداية",
+    "منشأ إلهي"
+   ]
+  },
+  {
+   "start": 1508.9,
+   "end": 1527.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no way out. There is no way out. Of course, when this man speaks of a deity, he does not necessarily mean the God of the Muslims. What does he mean? A beginningless principle (mabda' azali). Pay attention. “And it gives those who believe in the theory of creation ample justification for their beliefs.”",
+   "terms": [
+    "إله المسلمين",
+    "مبدأ أزلي",
+    "نظرية الخلق"
+   ]
+  },
+  {
+   "start": 1527.9,
+   "end": 1545.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why they advise atheists, “Watch out when you enter into a discussion with someone who believes in the existence of a deity. Be careful what you concede!” What must you never concede? That the world had a beginning. Because the moment you concede this, you have fallen into the trap. Watch out! Beware!",
+   "terms": [
+    "الملاحدة",
+    "وجود الإله",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1545.9,
+   "end": 1566.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among the things that invite ridicule is that some people in the past resisted progress,” and so on. That is not my subject. Now, to whom is our fundamental question really addressed, my dear friends? To the atheist. So here is our question now. We put it to any atheist whatsoever.",
+   "terms": [
+    "الملحد",
+    "التقدم"
+   ]
+  },
+  {
+   "start": 1566.9,
+   "end": 1584.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The theoretical atheist (al-mulhid al-nazari), as opposed to the practical atheist, the one who says, “I do not care whether He exists or does not exist. I live as though He…” Well, that “as though” means that perhaps He does exist, then. You may take no interest in the matter, but someone else wants to do what? To take an interest. You have nothing to do with it. What is the problem? That is a personal matter.",
+   "terms": [
+    "الملحد النظري",
+    "العملي",
+    "موجود"
+   ]
+  },
+  {
+   "start": 1584.9,
+   "end": 1604.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am now speaking at the level of theoretical inquiry. O atheist, what do you say? Any atheist whatsoever, any theoretical atheist. Do you say that the world had a beginning or that the world has no beginning? What do you think he will answer?",
+   "terms": [
+    "البحث النظري",
+    "الملحد النظري",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1604.9,
+   "end": 1605.9,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It has no beginning.",
+   "terms": []
+  },
+  {
+   "start": 1605.9,
+   "end": 1624.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To use our terminology in the principles of jurisprudence (usul al-fiqh), choose whichever you please, and we shall demonstrate to you the existence of a deity. Some people are in such a hurry. They say, “Look, the Sayyid asked whether there are proofs for the existence of God or not, and so far he has presented no proof for the existence of God. When is he going to present one?”",
+   "terms": [
+    "الأصول",
+    "وجود الإله",
+    "أدلة",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1624.9,
+   "end": 1642.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, my dear fellow, here is a first installment of the proofs establishing the existence of God. Pay attention to me. Either he says that the world had a beginning. In that case, what is he bound to establish?",
+   "terms": [
+    "إثبات وجود الله",
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1642.9,
+   "end": 1661.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The existence of an agent (fa'il). And these are statements made by their leading figures. I did not make this up myself. If we accept that the world had a beginning, there must be an agent. In our philosophical terminology, we call this an efficient cause ('illa fa'iliyya).",
+   "terms": [
+    "فاعل",
+    "الفلسفة",
+    "علة فاعلية"
+   ]
+  },
+  {
+   "start": 1661.9,
+   "end": 1680.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You may call it a creator, you may call it a bringer into existence (mujid). Call it whatever you please. You may call it divine intervention. These terminological differences make no difference. That is if you accept it. And we said that scientists generally, in the natural sciences, physics, chemistry and so forth, now say what about the world? Particularly those in the astronomical sciences, my dear fellow.",
+   "terms": [
+    "خالق",
+    "موجد",
+    "تدخل إلهي",
+    "علوم الفلكيات"
+   ]
+  },
+  {
+   "start": 1680.9,
+   "end": 1698.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say that the world, particularly according to the Big Bang theories in physics… They say that if this theory holds good, although you should know that there is no consensus on it, it is one of the theories put forward. Yes, it is more probable than the other theories. But what does it establish about the world? That it had a beginning.",
+   "terms": [
+    "الانفجار الكبير",
+    "الفيزياء",
+    "النظرية",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1698.9,
+   "end": 1712.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what does it need, then? What? Something to bring it into existence and a cause. Has the proposition we sought to establish been established or has it not? It has been established. It has been established. For what we are concerned with establishing at present is not…",
+   "terms": [
+    "موجد",
+    "سبب",
+    "المطلوب"
+   ]
+  },
+  {
+   "start": 1712.9,
+   "end": 1731.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…divine unity (tawhid) as expounded by the Commander of the Faithful. That is the Shi'i understanding of divine unity, my dear fellow. Nor are we concerned with establishing divine unity as expounded by Ibn Taymiyya. That is the Salafi understanding of divine unity, my dear fellow. We have no business with that. Nor are we concerned with establishing divine unity as professed by Christianity, my dear fellow, or by Christ.",
+   "terms": [
+    "التوحيد",
+    "أمير المؤمنين",
+    "ابن تيمية",
+    "السلفية"
+   ]
+  },
+  {
+   "start": 1731.9,
+   "end": 1750.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One in three, and three in what? In one. That is a separate discussion. Nor are we confronting Yazdan and Ahriman, my dear fellow, or Zoroaster. Not at all! What we are concerned with establishing is that this world has an originating principle. And if it is established that it came into existence (hadith), then it has an originating principle.",
+   "terms": [
+    "يزدان",
+    "أهريمن",
+    "زرادشت",
+    "حادث"
+   ]
+  },
+  {
+   "start": 1750.9,
+   "end": 1770.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, once you accept that, we can go on to ask, what are His attributes? What are His acts? Is He knowing or is He not knowing? Is He just or is He not just? Is He wise or is He not wise? Does He govern the world, or has He entrusted the world to someone else, as the Mu'tazila maintain?",
+   "terms": [
+    "صفاته",
+    "أفعاله",
+    "مدبر للعالم",
+    "المعتزلة"
+   ]
+  },
+  {
+   "start": 1770.9,
+   "end": 1789.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said that God created the world and entrusted the conduct of its affairs to what? To the world itself. That was it. So even if He were to cease to exist, His nonexistence would do no harm to what? To the existence of the world. That is what the Mu'tazila say. We have discussed this in detail in our books, al-Tawhid and others.",
+   "terms": [
+    "المعتزلة",
+    "فوض",
+    "وجود العالم",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 1789.9,
+   "end": 1807.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are not concerned with the details now, only with the fundamental issue. And if he gives the second answer, which I imagine… Rest assured, any atheist who knows the underlying premises, knows the pitfalls and knows the traps he might fall into, which will he choose? Will he choose to say that it had a beginning or that it has no beginning?",
+   "terms": [
+    "الملحد",
+    "المباني",
+    "المطبات",
+    "الأفخاخ"
+   ]
+  },
+  {
+   "start": 1807.9,
+   "end": 1808.9,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It has no beginning.",
+   "terms": []
+  },
+  {
+   "start": 1808.9,
+   "end": 1821.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has no beginning, so that he can dispense with the need for what? We ask him, we ask him, is this thing that has no beginning eternal in the past (azali) or is it not?",
+   "terms": [
+    "لا بداية له",
+    "أزلي"
+   ]
+  },
+  {
+   "start": 1821.9,
+   "end": 1822.9,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It is eternal in the past.",
+   "terms": [
+    "أزلي"
+   ]
+  },
+  {
+   "start": 1822.9,
+   "end": 1841.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he says that it is not eternal in the past, he has contradicted himself. Because you said that it is eternal in the past and that it had a beginning. Is that conceivable or inconceivable? It is inconceivable, because it is an affirmation of two contradictories together (jam' bayna al-naqidayn). What does that mean? It means that it has a beginning and does not have a beginning. The two cannot hold together. So you must accept that it has no beginning.",
+   "terms": [
+    "أزلي",
+    "ناقض نفسه",
+    "جمع بين النقيضين",
+    "بداية"
+   ]
+  },
+  {
+   "start": 1841.9,
+   "end": 1858.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then you have come to believe in a beginningless existent (mawjud azali). Does it need a creator or does it not need a creator? Why, that is precisely what we say! Have we said anything else? We who affirm a deity also affirm an existent of what kind? A beginningless existent.",
+   "terms": [
+    "موجود أزلي",
+    "خالق",
+    "الإله"
+   ]
+  },
+  {
+   "start": 1858.9,
+   "end": 1877.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you say that this beginningless existent is nature and matter. What do I say this beginningless existent is? What? An existent transcending matter. Apart from that, have we agreed on the concept or have we not? Have we agreed on the fundamental issue or have we not, my dear friend?",
+   "terms": [
+    "الطبيعة",
+    "المادة",
+    "منزه عن المادة",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 1877.9,
+   "end": 1898.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? On the fundamental principle, the existence of a beginningless principle, neither the atheist nor the believer can escape believing in it. Unless, of course, he challenges some of these premises I have pointed out, which they themselves accept.",
+   "terms": [
+    "مبدأ أزلي",
+    "الملحد",
+    "المؤمن",
+    "المقدمات"
+   ]
+  },
+  {
+   "start": 1898.9,
+   "end": 1918.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why George Tarabishi has a statement in al-Mawsu'a al-Falsafiyya al-'Arabiyya, my dear friends, volume two, editor-in-chief Dr. Ma'n Ziyada. My dear friends, pay close attention to me. He says, “Whether…” This is on page 174.",
+   "terms": [
+    "جورج طرابيشي",
+    "الموسوعة الفلسفية العربية",
+    "معن زيادة"
+   ]
+  },
+  {
+   "start": 1918.9,
+   "end": 1939.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Whether the first principle…” What is meant by “first”? What? It means that which has no beginning. Otherwise, if we say that it had a beginning, what would it need? It would need something to bring it into existence. When you say “the first principle” (al-mabda' al-awwal), you mean that which has no beginning, that is, that which is eternal in the past.",
+   "terms": [
+    "المبدأ الأول",
+    "موجد",
+    "أزلي"
+   ]
+  },
+  {
+   "start": 1939.9,
+   "end": 1961.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Whether the first principle is matter, as it was for the philosophers of the eighteenth century, or energy, as it was for the proponents of scientism ('ilmawiyya) in the nineteenth century, or freedom…”",
+   "terms": [
+    "المبدأ الأول",
+    "المادة",
+    "الطاقة",
+    "العلمويين"
+   ]
+  },
+  {
+   "start": 1961.9,
+   "end": 1981.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…as it was for the existentialists (al-wujudiyyun) in the twentieth century,” meaning Sartre and those who followed his school, “the first principle remains first and prior.” What does it remain? Does it need a creator or does it not need a creator? Yes, the difference is that you say…",
+   "terms": [
+    "الحرية",
+    "الوجوديين",
+    "سارتر",
+    "المبدأ الأول"
+   ]
+  },
+  {
+   "start": 1981.9,
+   "end": 1999.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…nature, or you say energy, or matter, or what? Or God. That makes no difference here. That is another discussion. He says, “And prior in relation to it. And that, under another name, is…”",
+   "terms": [
+    "الطبيعة",
+    "الطاقة",
+    "المادة",
+    "الله"
+   ]
+  },
+  {
+   "start": 1999.9,
+   "end": 2017.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…the God of the believers.” These people who believe in a deity, do they not also believe in the existence of a principle? What sort of principle? One that has a beginning or one that has no beginning? No beginning. A principle that has no beginning, eternal in the past, my dear fellow.",
+   "terms": [
+    "إله الإيمانيين",
+    "الإله",
+    "مبدأ",
+    "أزلي"
+   ]
+  },
+  {
+   "start": 2017.9,
+   "end": 2034.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You, too, say that matter is the principle that has no beginning. There is no problem. We really have no problem with that. We say, present your proof that it is matter alone, and we shall relinquish our position.",
+   "terms": [
+    "المادة",
+    "المبدأ",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2034.9,
+   "end": 2050.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if, God willing, in subsequent discussions we are able to demonstrate to you that this first principle cannot possibly be what? Matter. Then you must either challenge my proof or bring forward a proof to counter mine.",
+   "terms": [
+    "المبدأ الأول",
+    "المادة",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2050.9,
+   "end": 2063.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there, then, any way for human reason ('aql) to escape the hypothesis of the existence of a beginningless principle, or is that impossible?",
+   "terms": [
+    "العقل الإنساني",
+    "فرضية",
+    "مبدأ أزلي"
+   ]
+  },
+  {
+   "start": 2063.9,
+   "end": 2072.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, it is as though human reason were designed in such a way that it can deny the existence of a beginningless principle, or that it cannot?",
+   "terms": [
+    "العقل الإنساني",
+    "مبدأ أزلي"
+   ]
+  },
+  {
+   "start": 2072.9,
+   "end": 2073.9,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It cannot.",
+   "terms": []
+  },
+  {
+   "start": 2073.9,
+   "end": 2090.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It cannot. That is how it is designed. Now you will ask me, “Who designed it?” I say, you say nature. What do I say? God. That is another difference between us. You tell me, “In all honesty, we arrived at this point through Darwinian evolution.”",
+   "terms": [
+    "الطبيعة",
+    "الله",
+    "التطور الدارويني"
+   ]
+  },
+  {
+   "start": 2090.9,
+   "end": 2109.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do I say to you? “No, God created me this way.” That is another question altogether. That is another question. It has no bearing on the fundamental issue, namely that there is a power and a beginningless principle that has no beginning. That is it. Finished. Full stop. New paragraph.",
+   "terms": [
+    "الله",
+    "قوة",
+    "مبدأ أزلي"
+   ]
+  },
+  {
+   "start": 2109.9,
+   "end": 2114.9,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2114.9,
+   "end": 2133.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, is the issue clear? This is the first proof for the hypothesis… I am still using that word. Do not say to me, “Sayyid, why do you call it a hypothesis?” I say, because before presenting the proof, must we speak of existence or speak of a hypothesis? We must speak of a hypothesis. The hypothesis of the existence of God.",
+   "terms": [
+    "الدليل الأول",
+    "الفرضية",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2133.9,
+   "end": 2148.9,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because if you have seen the title we put on the website, “Dialogue with Atheists. Is There a Proof for the Existence of God?” Some people objected to this too. Someone said to me, “Sayyid, why have you put a question mark there? Do you mean that there is a proof or that there is not?” I said, my dear fellow, that is precisely the question at issue! We have put it there so that we can enter into what?",
+   "terms": [
+    "حوار مع الملحدين",
+    "دليل",
+    "وجود الله",
+    "علامة استفهام"
+   ]
+  },
+  {
+   "start": 2148.9,
+   "end": 2161.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It makes no sense for me to assume that He exists and then enter into a discussion with you about it. In that case, in all honesty, what would be left? Would there be any scholarly inquiry or would there not? No. All I would be doing is telling you, even if I had to use a stick, “Accept what I say!” That is not how it is done.",
+   "terms": [
+    "بحث علمي"
+   ]
+  },
+  {
+   "start": 2161.86,
+   "end": 2177.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, is the hypothesis of God's existence (wujud) a rational hypothesis? Or, to put it another way, once the evidence has been considered, is it an established hypothesis or a failed hypothesis?",
+   "terms": [
+    "فرضية وجود الله",
+    "فرضية عقلية",
+    "الدليل",
+    "فرضية فاشلة"
+   ]
+  },
+  {
+   "start": 2177.86,
+   "end": 2191.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you might say to me, “Sayyid, why are you putting it this way?” Because one of the contemporary atheists has written a book entitled Wujud Allah: al-Faradiyya al-Fashila. God willing, I will bring you the book, and you will see what approach he intends to take to this question.",
+   "terms": [
+    "الملاحدة المعاصرين",
+    "وجود الله الفرضية الفاشلة"
+   ]
+  },
+  {
+   "start": 2191.86,
+   "end": 2216.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now? So, my dear friend, to use the words of Georges Tarabichi, he says, “It is, under another name, the God of the believers. That is why there have always been those among the believers”—meaning those who believe in the existence of God or of a deity—“who say that atheism (ilhad) is itself a form of faith (iman).”",
+   "terms": [
+    "جورج طرابيشي",
+    "الإيمانيين",
+    "الإلحاد",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 2216.86,
+   "end": 2237.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is impossible! You imagine that through atheism you have rid yourself of what? Of faith. No, no, no! Atheism, too, is an instance of what? An instance of faith in the existence of an eternal power.",
+   "terms": [
+    "الإلحاد",
+    "الإيمان",
+    "مصداق",
+    "قوة أزلية"
+   ]
+  },
+  {
+   "start": 2237.86,
+   "end": 2263.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One last question, so that I can conclude the discussion. One last question, my dear friends. Pay very close attention to what I am saying. Can the natural sciences (al-'ulum al-tabi'iyya) answer the question of why the universe came into existence and why it did not remain in its state of nonexistence ('adam)? Can they or can they not?",
+   "terms": [
+    "العلوم الطبيعية",
+    "الكون",
+    "العدم"
+   ]
+  },
+  {
+   "start": 2263.86,
+   "end": 2286.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After all, if you recall, my dear friends, whose words did we read on this question? Hawking's, my dear fellow. What is the fundamental question? This is the fundamental question, my dear friends. And what is it? Pay attention. Where did it come from? How? What is its true nature? Did the universe need a Creator or not?",
+   "terms": [
+    "هوكينغ",
+    "التساؤل الأصلي",
+    "الكون",
+    "خالق"
+   ]
+  },
+  {
+   "start": 2286.86,
+   "end": 2306.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To put it another way, on this page, my dear friends—come along with me to this page here—he says, “Why did the universe come into existence? Why is there something rather than nothing?”",
+   "terms": [
+    "الكون",
+    "شيء",
+    "لا شيء"
+   ]
+  },
+  {
+   "start": 2306.86,
+   "end": 2327.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Why do we exist? Why this particular set of laws rather than what? Rather than other laws?” Now, are there laws that govern existence or are there none? Why did existence not come about in what manner? In another manner, in another form, under another order? Why? These are questions we need to answer.",
+   "terms": [
+    "القوانين",
+    "الوجود",
+    "نظام"
+   ]
+  },
+  {
+   "start": 2327.86,
+   "end": 2346.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one reference, my dear friends, for those brothers who wish to consult it. Likewise, in al-'Ilm wa-Wujud Allah, my dear friends, on page 72. The discussion there is extremely valuable and detailed, my dear friends. He draws attention to these fundamental questions that arise, listing various questions.",
+   "terms": [
+    "العلم ووجود الله",
+    "التساؤلات الأساسية"
+   ]
+  },
+  {
+   "start": 2346.86,
+   "end": 2360.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, on page 120 of the book, my dear friends, there are these fundamental questions that are raised, including, “What is the beginning of this universe?”",
+   "terms": [
+    "التساؤلات الأساسية",
+    "بداية الكون"
+   ]
+  },
+  {
+   "start": 2360.86,
+   "end": 2380.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Pay close attention to my question. Who is it that answers the question, “Why did the universe come into existence?” Science or philosophy (falsafa)?",
+   "terms": [
+    "الكون",
+    "العلم",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 2380.86,
+   "end": 2401.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you might say to me, “But Sayyid, you say philosophy. What about the natural scientists? They disagree.” We are talking about people who are outside the ranks of the believers, because someone might be among the believers and consequently be predisposed toward which view? That of philosophy. To whom shall we turn, my dear friends? Well?",
+   "terms": [
+    "الفلسفة",
+    "علماء الطبيعيات",
+    "المؤمنين"
+   ]
+  },
+  {
+   "start": 2401.86,
+   "end": 2416.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To Hawking himself, my dear fellow, who says in this book that there is no need for the hypothesis of the existence of a Creator. Pay attention, my dear friends. Come along with me to page 206. Look at his wording.",
+   "terms": [
+    "هوكينغ",
+    "فرضية وجود الخالق"
+   ]
+  },
+  {
+   "start": 2416.86,
+   "end": 2434.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The laws of nature tell us how the universe behaves.” In other words, do they answer the question “Why?” or do they answer the question “How?” How.",
+   "terms": [
+    "قوانين الطبيعة",
+    "الكيفية",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2434.86,
+   "end": 2457.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But they do not answer the ‘why’ questions, which are the questions we posed at the beginning of this book.” What are those questions? Why does anything exist? Why do we exist? Why this particular set of laws? Does science have the capacity to answer them or does it lack the capacity to answer them?",
+   "terms": [
+    "القوانين",
+    "العلم",
+    "لماذا"
+   ]
+  },
+  {
+   "start": 2457.86,
+   "end": 2480.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, in previous discussions we dwelt at length on the distinction between asking “Why?” and asking what? “How?” When you ask “How?” you take something that exists and ask about the way it is and the laws governing it. But when you ask “Why?” are you asking about what already exists or about what precedes existence?",
+   "terms": [
+    "لماذا",
+    "كيف",
+    "الموجود",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2480.86,
+   "end": 2498.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we said that the efficient cause (al-'illa al-fa'iliyya) and the final cause (al-'illa al-gha'iyya), meaning the agent that brings a thing about and the end for which it exists, come under “Why?” As for the question of what laws govern it, where does that belong? Under “How?”",
+   "terms": [
+    "العلة الفاعلية",
+    "العلة الغائية",
+    "فاعل الشيء",
+    "غاية الشيء"
+   ]
+  },
+  {
+   "start": 2498.86,
+   "end": 2515.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as regards this point, you know Russell, my dear fellow. Is he an expert in these fields or is he not? Bertrand Russell. Come along with me to Bertrand Russell, my dear fellow. See what this man says on the subject. I would really like to read it all to you, but I do not have the time today.",
+   "terms": [
+    "برتراند رسل"
+   ]
+  },
+  {
+   "start": 2515.86,
+   "end": 2529.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “But to say, as Bertrand Russell does, that since science cannot tell us the reason ... that science knows ...” And so on, until he says this here.",
+   "terms": [
+    "برتراند رسل",
+    "العلم",
+    "السبب"
+   ]
+  },
+  {
+   "start": 2529.86,
+   "end": 2548.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “But in fairness we must also say that Russell, despite having written those words, was quick to say that most of the important questions about the universe fall outside the province of science.”",
+   "terms": [
+    "رسل",
+    "الكون",
+    "اختصاص العلم"
+   ]
+  },
+  {
+   "start": 2548.86,
+   "end": 2551.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which questions, my dear friend? Well?",
+   "terms": []
+  },
+  {
+   "start": 2551.86,
+   "end": 2552.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Why?",
+   "terms": [
+    "لماذا"
+   ]
+  },
+  {
+   "start": 2552.86,
+   "end": 2570.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those questions that have to do with “Why?” They simply do not fall within the province of science. “Is the world divided into mind ('aql) and matter (madda)? And if so, what is mind and what is matter?” Can science answer these questions or can it not?",
+   "terms": [
+    "العلم",
+    "العالم",
+    "العقل",
+    "المادة"
+   ]
+  },
+  {
+   "start": 2570.86,
+   "end": 2590.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can it or can it not? It cannot. Why? Because if the mind is material, what can science do? It can analyze it in the laboratory and answer the question. But if it lies outside the realm of matter, can science answer the question or can it not? For that lies outside the laboratory. It can give you an answer within the laboratory. Pay attention.",
+   "terms": [
+    "العقل",
+    "المادة",
+    "العلم",
+    "المختبر"
+   ]
+  },
+  {
+   "start": 2590.86,
+   "end": 2612.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Is mind subject to matter, or does it lie beyond matter? Is there a purpose in the universe or is there no purpose? Are there really laws of nature?” And so on and so forth. He says, “Is there a way ...?” “These questions have no answers in the laboratory.”",
+   "terms": [
+    "العقل",
+    "المادة",
+    "غرض",
+    "قوانين الطبيعة"
+   ]
+  },
+  {
+   "start": 2612.86,
+   "end": 2616.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, can science answer them or can it not?",
+   "terms": [
+    "العلم"
+   ]
+  },
+  {
+   "start": 2616.86,
+   "end": 2617.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It cannot.",
+   "terms": []
+  },
+  {
+   "start": 2617.86,
+   "end": 2635.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It cannot. And, God Almighty willing, modern science, modern science says that we necessarily need philosophy. In the natural sciences, in the nineteenth century, they used to say, “We can dispense with what? With philosophy.”",
+   "terms": [
+    "العلم الحديث",
+    "الفلسفة",
+    "العلوم الطبيعية",
+    "القرن التاسع عشر"
+   ]
+  },
+  {
+   "start": 2635.86,
+   "end": 2654.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in the late twentieth and early twenty-first centuries, my dear fellow, the natural sciences today say that there is no way forward except through what? Through philosophy.",
+   "terms": [
+    "القرن العشرين",
+    "القرن الواحد والعشرين",
+    "العلوم الطبيعية",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 2654.86,
+   "end": 2670.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this point is very clear, very clear. Now, this man says it here. So, given that, is the statement he made at the beginning of his book al-Tasmim al-'Azim, “Philosophy is dead,” correct or incorrect?",
+   "terms": [
+    "التصميم العظيم",
+    "ماتت الفلسفة"
+   ]
+  },
+  {
+   "start": 2670.86,
+   "end": 2672.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Incorrect.",
+   "terms": []
+  },
+  {
+   "start": 2672.86,
+   "end": 2686.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And here is the astonishing thing. On page 13 he says, “Philosophy is dead.” Yet on page 206 he says that science does not answer what? So there is a contradiction between the beginning of the book and what? The end of the book.",
+   "terms": [
+    "ماتت الفلسفة",
+    "العلم",
+    "تناقض"
+   ]
+  },
+  {
+   "start": 2686.86,
+   "end": 2709.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Those were the traditional questions of philosophy. But philosophy is dead. It has failed to hold its ground in the face of modern developments in science, particularly in the field of physics. Scientists have become the ones who carry the lamps of discovery on the quest for knowledge. This book aims to present the answers dictated by contemporary discoveries.”",
+   "terms": [
+    "الفلسفة",
+    "العلم",
+    "الفيزياء",
+    "المعرفة"
+   ]
+  },
+  {
+   "start": 2709.86,
+   "end": 2724.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well indeed, my dear friend! Here on page 206, why do you say that the laws of nature do not answer the question “Why?” Then who answers the question of what? Of why?",
+   "terms": [
+    "قوانين الطبيعة",
+    "لماذا"
+   ]
+  },
+  {
+   "start": 2724.86,
+   "end": 2740.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in my view, the difficulty he has encountered is this. If God is the Creator of the universe, then who created whom? And whose difficulty is this as well? Dawkins's, my dear fellow. God willing, I will bring you the passage from Wahm al-Ilah.",
+   "terms": [
+    "الإله",
+    "خالق الكون",
+    "دوكنز",
+    "وهم الإله"
+   ]
+  },
+  {
+   "start": 2740.86,
+   "end": 2759.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “How are we to resolve this chain, my dear fellow? You say that God, the deity, created the world. Well, who created the deity? And who created the deity?” These people are taking a premise for granted, namely that everything is what? Temporally originated (hadith). Yet in the case of matter, do you accept that it is temporally originated or that it is unoriginated? Unoriginated.",
+   "terms": [
+    "الإله",
+    "أصل موضوعي",
+    "حادثة",
+    "المادة"
+   ]
+  },
+  {
+   "start": 2759.86,
+   "end": 2776.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then why, when it comes to the God of the Muslims, or the God of the various religions, or the God of the other religious communities and sects, do you assume Him to be what? Temporally originated, so that you can ask who created Him?",
+   "terms": [
+    "إله المسلمين",
+    "الأديان",
+    "الملل والنحل",
+    "حادثا"
+   ]
+  },
+  {
+   "start": 2776.86,
+   "end": 2781.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if you say, “No, He was eternal (azali),” then what becomes of your question, “Who created Him?” Well?",
+   "terms": [
+    "أزليا",
+    "من خلقه"
+   ]
+  },
+  {
+   "start": 2781.86,
+   "end": 2782.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "There is no question to ask.",
+   "terms": []
+  },
+  {
+   "start": 2782.86,
+   "end": 2787.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is mistaken. I wonder, is everything clear up to this point?",
+   "terms": []
+  },
+  {
+   "start": 2787.86,
+   "end": 2810.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what we have established thus far is that, fundamentally, rational analysis (al-tahlil al-'aqlani) entails—unless the other party says, “I do not accept these rational frameworks.” You are perfectly entitled to say to me, “As for these rational frameworks and these rational foundations, I do not accept them.”",
+   "terms": [
+    "التحليل العقلاني",
+    "القوالب العقلية",
+    "الأسس العقلية"
+   ]
+  },
+  {
+   "start": 2810.86,
+   "end": 2826.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, in all honesty, is there still a bridge between you and me that makes dialogue and inquiry possible, or is there none? There is none. I have no further business with you. There is that famous saying of Ibn Sina. He says, “If someone doubts everything”—you see what I mean?—",
+   "terms": [
+    "الحوار",
+    "البحث",
+    "ابن سينا",
+    "الشك"
+   ]
+  },
+  {
+   "start": 2826.86,
+   "end": 2842.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Take his hand and put it where? In the fire. Then, when he begins to cry out, ‘Why are you hurting me?’ say to him, ‘Is there a difference between pain and the absence of pain?’”",
+   "terms": [
+    "الألم",
+    "اللاألم"
+   ]
+  },
+  {
+   "start": 2842.86,
+   "end": 2860.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Why, you are merely imagining that you are what? Burning! Otherwise, what are you?” Because, as far as you are concerned, is the conjunction of contradictories (ijtima' al-naqidayn) possible or impossible? Possible. Is the simultaneous negation of contradictories (irtifa' al-naqidayn) possible or impossible? Possible. So you are merely imagining that you are what? Burning. Carry on. There is nothing there, nothing!",
+   "terms": [
+    "اجتماع النقيضين",
+    "ارتفاع النقيضين",
+    "تتوهم"
+   ]
+  },
+  {
+   "start": 2860.86,
+   "end": 2864.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He might say to you, “Don't let me imagine it.”",
+   "terms": [
+    "أتوهم"
+   ]
+  },
+  {
+   "start": 2864.86,
+   "end": 2865.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes?",
+   "terms": []
+  },
+  {
+   "start": 2865.86,
+   "end": 2869.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He might say, “Let me stop imagining it now.”",
+   "terms": [
+    "أتوهم"
+   ]
+  },
+  {
+   "start": 2869.86,
+   "end": 2879.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ah, now ... That is why, my dear friend, there is no way, no way. I mean, as I told you, I now say, “I do not know,” from the standpoint of scholarly inquiry.",
+   "terms": [
+    "البحث العلمي"
+   ]
+  },
+  {
+   "start": 2879.29,
+   "end": 2898.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is human reason ('aql) designed in such a way that it has the capacity to deny the infinite first principle (al-mabda' al-la-mutanahi), or is that impossible? It is impossible. It is designed this way. Now, is the designer God? You and I say so, on the strength of our evidence.",
+   "terms": [
+    "العقل الإنساني",
+    "المبدأ اللامتناهي",
+    "المصمم",
+    "الله"
+   ]
+  },
+  {
+   "start": 2898.29,
+   "end": 2914.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say? Nature and matter, through their evolution over billions of years, over thirteen billion years. No problem. That is immaterial. What matters is that there is a beginningless first principle (mabda' azali).",
+   "terms": [
+    "الطبيعة",
+    "المادة",
+    "تطوراتها",
+    "مبدأ أزلي"
+   ]
+  },
+  {
+   "start": 2914.29,
+   "end": 2939.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, at the next stage you are entitled to demand an answer from me. Is this beginningless first principle, whose existence (wujud) we have agreed upon, alive or what? Inanimate? Does it possess life, or is it blind matter? Which of the two is it, my dear friend? You are entitled to ask that, and we must answer.",
+   "terms": [
+    "المبدأ الأزلي",
+    "وجوده",
+    "جامد",
+    "مادة عمياء"
+   ]
+  },
+  {
+   "start": 2939.29,
+   "end": 2958.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if it is alive, does it possess knowledge or does it lack knowledge? Is it ignorant, for instance? I must establish that. And if it is alive and possesses knowledge, is it just or unjust? I must establish that.",
+   "terms": [
+    "حي",
+    "عالم",
+    "عادل",
+    "ظالم"
+   ]
+  },
+  {
+   "start": 2958.29,
+   "end": 2975.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if it is alive, possesses knowledge and is just, is it powerful or powerless? I must establish that. And if it possesses all these attributes (sifat), is it wise or does it act purposelessly?",
+   "terms": [
+    "قادر",
+    "عاجز",
+    "الصفات",
+    "حكيم"
+   ]
+  },
+  {
+   "start": 2975.29,
+   "end": 2993.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I think that most of the questions that have bewildered the atheists, those who call themselves atheists... Has it become clear whether there is such a thing as a theoretical atheist, my dear friend? There is no such thing as a theoretical atheist, sir. There is none. To be academically precise, there is no such thing as a theoretical atheist.",
+   "terms": [
+    "الملحدين",
+    "ملحد نظري",
+    "الدقة العلمية"
+   ]
+  },
+  {
+   "start": 2993.29,
+   "end": 2996.29,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "You put the figure at ninety-nine percent.",
+   "terms": []
+  },
+  {
+   "start": 2996.29,
+   "end": 3012.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, no, no, no. That is a separate discussion. He wants to deny it. No, no, that is a different matter from the one we are discussing, my dear friend. Now pay attention to me. Is denying this first principle possible or impossible? Their fundamental difficulty, my dear friend, concerns the question of wisdom (hikma).",
+   "terms": [
+    "إنكار المبدأ",
+    "الحكمة"
+   ]
+  },
+  {
+   "start": 3012.29,
+   "end": 3031.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say, “This being whom you describe as living, knowing, powerful, all-hearing, all-seeing, just, compassionate and merciful, why, then, do we see these earthquakes, these diseases, these evils and these wars?”",
+   "terms": [
+    "سميع",
+    "بصير",
+    "رؤوف",
+    "رحيم"
+   ]
+  },
+  {
+   "start": 3031.29,
+   "end": 3045.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And, God willing, what a list it is! This is what is known as the problem of evil (mas'alat al-shurur) where? In the world. The problem of evil, my dear friends, is distinct from the question of the first principle.",
+   "terms": [
+    "مسألة الشرور",
+    "العالم",
+    "المبدأ"
+   ]
+  },
+  {
+   "start": 3045.29,
+   "end": 3059.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The problem of evil concerns the action of this first principle. These people have confused the inquiry into the very existence of the first principle with the inquiry into what? Into the actions of this first principle.",
+   "terms": [
+    "فعل هذا المبدأ",
+    "أصل المبدأ",
+    "أفعال هذا المبدأ"
+   ]
+  },
+  {
+   "start": 3059.29,
+   "end": 3076.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, we must answer. I mean, those of us who say that He is wise must answer what? The question of the evils in the world. But if we deny that He is wise, then let the entire world be filled with what? Evils. There is no difficulty.",
+   "terms": [
+    "حكيم",
+    "الشرور في العالم"
+   ]
+  },
+  {
+   "start": 3076.29,
+   "end": 3090.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because if you saw a rational person perform an act such as taking off all his clothes and walking naked down the street, would you object to what he did or would you not? But if he were insane, would you still object?",
+   "terms": [
+    "عاقل",
+    "مجنون"
+   ]
+  },
+  {
+   "start": 3090.29,
+   "end": 3091.29,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "No.",
+   "terms": []
+  },
+  {
+   "start": 3091.29,
+   "end": 3108.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Ah, because that question, “Why did you do that? That is reprehensible,” applies if he is rational. But if he lacks reason, is it right or wrong to ask that question, my dear friend? Ah, pay close attention to what I am saying.",
+   "terms": [
+    "قبيح",
+    "عاقلا",
+    "العقل"
+   ]
+  },
+  {
+   "start": 3108.29,
+   "end": 3129.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if I establish that He possesses wisdom, and I explain to you what wisdom means... Do not imagine that wisdom means human wisdom. That is how you fall into the fallacy (mughalata) once again. You imagine that the wise first principle means a human being who is what?",
+   "terms": [
+    "الحكمة",
+    "حكمة الإنسان",
+    "المغالطة",
+    "المبدأ الحكيم"
+   ]
+  },
+  {
+   "start": 3129.29,
+   "end": 3140.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But it will be established in its proper place that this first principle is distinct from its action. Why? Because it possesses characteristics that whom do not possess? We do not possess them. In other words,",
+   "terms": [
+    "المبدأ",
+    "فعله",
+    "الخصوصيات"
+   ]
+  },
+  {
+   "start": 3140.29,
+   "end": 3142.29,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 3142.29,
+   "end": 3158.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So His attributes cannot be measured against the attributes of human beings or of any other existent. All these fallacies that I am pointing out, God willing, we shall examine in succession, one by one, God willing.",
+   "terms": [
+    "صفاته",
+    "صفات البشر",
+    "موجود",
+    "المغالطات"
+   ]
+  },
+  {
+   "start": 3158.29,
+   "end": 3173.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Next week, God Almighty willing, we shall begin examining the proofs for establishing this first principle and how much each proof establishes. Look, bear this in mind. There may be a proof, my dear friends, God willing... This is merely an introduction to the discussion.",
+   "terms": [
+    "الأدلة",
+    "إثبات هذا المبدأ",
+    "دليل"
+   ]
+  },
+  {
+   "start": 3173.29,
+   "end": 3188.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There may be a proof that establishes the first principle but does not establish whether it is alive or otherwise. As they say, the middle term (al-hadd al-awsat) establishes the existence of the first principle. Its being alive requires an independent proof.",
+   "terms": [
+    "المبدأ",
+    "الحد الأوسط",
+    "وجود المبدأ",
+    "دليل مستقل"
+   ]
+  },
+  {
+   "start": 3188.29,
+   "end": 3206.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There may be another proof that establishes that it is a first principle and that it is alive, but does not establish that it possesses knowledge. What sort of proof do we need? So every proof necessarily has certain limits. We must see just how much this proof establishes, what it establishes concerning this first principle.",
+   "terms": [
+    "دليل",
+    "عالم",
+    "حدود معينة",
+    "المبدأ"
+   ]
+  },
+  {
+   "start": 3206.29,
+   "end": 3208.29,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3208.29,
+   "end": 3220.56,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

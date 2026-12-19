@@ -1,0 +1,2424 @@
+{
+ "id": "Qu41clFqn0U",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-19T06:06:27.114110Z",
+ "duration": 3246.85,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.211519,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T06:06:27.114110Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 721.211519,
+   "end": 1440.7623239999998,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T06:06:27.114110Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 1440.7623239999998,
+   "end": 2160.3770409999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T06:06:27.114110Z",
+   "problem": null,
+   "segment_count": 52
+  },
+  {
+   "start": 2160.3770409999997,
+   "end": 2882.4540705,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T06:06:27.114110Z",
+   "problem": null,
+   "segment_count": 55
+  },
+  {
+   "start": 2882.4540705,
+   "end": 3246.85,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-19T06:06:27.114110Z",
+   "problem": null,
+   "segment_count": 23
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Introductory sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 25.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 25.0,
+   "end": 30.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 57.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion brought us to this question, or this theme, which is one of the fundamental themes. Suppose we concede that the Darwinian theory of evolution (nazariyyat al-tatawwur al-Darwiniyya) has been able to answer all the challenges we raised in our previous discussions concerning it.",
+   "terms": [
+    "نظرية التطور الداروينية",
+    "التحديات"
+   ]
+  },
+  {
+   "start": 57.0,
+   "end": 79.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, it has established that evolution occurs in the world of living organisms, that this evolution proceeds by means of natural selection (al-intikhab al-tabi'i), and that this natural selection proceeds gradually over time (al-tadrij al-zamani).",
+   "terms": [
+    "عالم الأحياء",
+    "التطور",
+    "الانتخاب الطبيعي",
+    "التدريج الزماني"
+   ]
+  },
+  {
+   "start": 79.0,
+   "end": 99.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Would it then still face any challenge, my dear friends, or would none remain? None would remain. It would say, “We have addressed all these questions and objections.” Of course, we raised a great many objections previously. But now, to use the technical expression we employ in the seminaries (hawzat 'ilmiyya), suppose we concede, suppose we grant the point for the sake of argument, as they say, and accept that the theory has succeeded.",
+   "terms": [
+    "الإشكالات",
+    "الحوزات العلمية",
+    "لو سلمنا",
+    "لو تنزلنا"
+   ]
+  },
+  {
+   "start": 99.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose the Darwinian theory of evolution has succeeded in answering all these questions and challenges and has been able to explain to us the entire biological system, encompassing plants, animals, and human beings. We shall come to a detailed discussion of this later, God willing. But let us suppose that it has succeeded.",
+   "terms": [
+    "نظرية التطور الداروينية",
+    "المنظومة الأحيائية",
+    "النباتات",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 138.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we now want to know is the scope of these laws. I mean the laws of evolution through natural selection operating gradually over time. What is their scope?",
+   "terms": [
+    "قوانين التطور",
+    "الانتخاب الطبيعي",
+    "التدريج الزماني"
+   ]
+  },
+  {
+   "start": 138.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are they confined to a particular domain and range, leaving other domains outside the scope of the laws of Darwinian evolution? Or do the laws of Darwinian evolution encompass what? All those domains that we have yet to discuss?",
+   "terms": [
+    "قوانين التطور الداروينية"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 183.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether the question is clear. Our inquiry here, then, is confined to determining how far this theory, or this hypothesis (faradiyya), can be accepted. Can it explain all the phenomena of the universe, or is it confined to a particular domain and range?",
+   "terms": [
+    "النظرية",
+    "الفرضية",
+    "ظواهر الكون"
+   ]
+  },
+  {
+   "start": 183.0,
+   "end": 200.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, before I answer this question, pay close attention to me. Before I answer, we must establish what we mean when we speak of the universe (al-kawn) or the material world (al-'alam al-maddi). How extensive is this world?",
+   "terms": [
+    "الكون",
+    "العالم المادي"
+   ]
+  },
+  {
+   "start": 200.0,
+   "end": 225.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No one can say that the material world consists solely of living species, meaning plants and animals, and who is included among them? Human beings. Is the material world coextensive with these living species, my dear sir? No. It is plainly much more extensive than that.",
+   "terms": [
+    "العالم المادي",
+    "الأنواع الحية",
+    "الحيوانات",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 225.0,
+   "end": 243.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, what must we acquaint ourselves with, however briefly? To borrow Stephen Hawking's expression, my dear sir, with what? His expression is a very good one, my dear sir. A brief history of the world, my dear sir, rather than of time.",
+   "terms": [
+    "ستيفن هوكينج",
+    "تاريخ موجز",
+    "العالم",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 243.0,
+   "end": 267.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A brief history. How extensive is this world? What does it encompass? What are its constituent elements? In answering, my dear friends, I shall follow my usual practice. Whenever I wish to rely on someone, I try to introduce whom? The person in question, God Almighty willing.",
+   "terms": [
+    "العالم",
+    "مفرداته"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 288.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, my dear friends, is one of the useful books in this field. It is entitled al-Ja'iza al-Kawniyya al-Kubra, written, my dear friends, by Paul Davies, translated by Muhammad Fathi Khidr, and reviewed by Husam Bayyumi Mahmud. Its publication date is 2012, my dear sir.",
+   "terms": [
+    "الجائزة الكونية الكبرى",
+    "بول ديفيز",
+    "محمد فتحي خضر",
+    "حسام بيومي محمود"
+   ]
+  },
+  {
+   "start": 288.0,
+   "end": 308.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Brothers, the first edition dates to 2012, my dear sir. This really is a book by a specialist in the field of physics. Pay close attention. The person who wrote this book is no layman. He is a specialist in this field. Who is this man, my dear friends? I mean Paul Davies.",
+   "terms": [
+    "الفيزياء",
+    "بول ديفيز"
+   ]
+  },
+  {
+   "start": 308.0,
+   "end": 330.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for Paul Davies, my dear friends, to acquaint ourselves with him, here are his particulars. They are as follows. He is a British scientist born in 1946, a professor of physics at the University of Arizona.",
+   "terms": [
+    "بول ديفيز",
+    "الفيزياء",
+    "جامعة أريزونا"
+   ]
+  },
+  {
+   "start": 330.0,
+   "end": 347.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before that, he worked as a professor at the universities of Cambridge and London. He specializes in cosmology ('ulum al-kawn) and quantum physics (fizya' al-kamm), or quantum, as it is commonly known, which came after what theory? The theory of relativity (nazariyyat al-nisbiyya), my dear sir.",
+   "terms": [
+    "علوم الكون",
+    "فيزياء الكم",
+    "الكوانتوم",
+    "نظرية النسبية"
+   ]
+  },
+  {
+   "start": 347.0,
+   "end": 368.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, we shall examine this later. Indeed, is quantum theory compatible with which theory? With the theory of relativity, both the special theory of relativity and the what? The general theory of relativity. We really must familiarize ourselves with these terms now. If we intend to use them, we must know what they mean, even if only at the level of definition and conceptual apprehension (tasawwur), my dear friends.",
+   "terms": [
+    "نظرية الكم",
+    "نظرية النسبية الخاصة",
+    "نظرية النسبية العامة",
+    "التصور"
+   ]
+  },
+  {
+   "start": 368.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He received the Templeton Prize in 1995, my dear sir. Now, what is this prize? My dear friends, in monetary terms, this prize is worth more than the Nobel Prize, my dear sir.",
+   "terms": [
+    "جائزة تمبلتون",
+    "جائزة نوبل"
+   ]
+  },
+  {
+   "start": 387.0,
+   "end": 403.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Nobel Prize, my dear sir, is worth 1,200,000 dollars. This prize is worth 1,600,000 dollars, my dear friends. That is the first point, its first distinguishing feature, namely the financial aspect. As for the second distinguishing feature, pay attention to this point.",
+   "terms": [
+    "جائزة نوبل",
+    "البعد المالي"
+   ]
+  },
+  {
+   "start": 403.0,
+   "end": 424.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the prizes awarded by this foundation, my dear friends, the Templeton Foundation, this prize is devoted specifically, pay attention, specifically to scientific discoveries and research that serve religious and spiritual concerns.",
+   "terms": [
+    "تمبلتون",
+    "الاكتشافات",
+    "الأبحاث العلمية",
+    "الجوانب الدينية والروحية"
+   ]
+  },
+  {
+   "start": 424.0,
+   "end": 439.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is very important, my dear friends. I mean the relationship between scientific research and what kind of research? Religious research. The Nobel Prize has absolutely nothing to do with this dimension, my dear sir. They have nothing to do with it.",
+   "terms": [
+    "البحث العلمي",
+    "البحث الديني",
+    "جائزة نوبل"
+   ]
+  },
+  {
+   "start": 439.0,
+   "end": 457.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In 1595 he was awarded a prize in this field. This is so that you understand that the scientific dimension is not necessarily separate from the religious dimension. Someone comes along and says, “Come on, talk to me about science!” Who told you that science is separate from what? From religion?",
+   "terms": [
+    "البعد العلمي",
+    "العلم",
+    "الدين"
+   ]
+  },
+  {
+   "start": 457.0,
+   "end": 476.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And who told you that religion is separate from what? From science? Who told you that these are independent islands, islands isolated from one another? “Don't talk to me about religion! Don't talk to me about spirituality, sir! Don't talk to me about philosophy! Talk to me about what? Science!” Well, here it is before you, my dear sir. Here it is. Now pay attention.",
+   "terms": [
+    "الدين",
+    "العلم",
+    "روحانيات",
+    "فلسفة"
+   ]
+  },
+  {
+   "start": 476.0,
+   "end": 495.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, “A prize awarded by the Templeton Foundation in the United States since 1973. It is awarded for scientific research and discoveries that serve religious and spiritual concerns,”",
+   "terms": [
+    "مؤسسة تمبلتون",
+    "الأبحاث",
+    "الاكتشافات العلمية",
+    "الجوانب الدينية والروحية"
+   ]
+  },
+  {
+   "start": 495.0,
+   "end": 514.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“after those who award it observed that the Nobel Prize neglects these concerns,” my dear friends. Very good. And this man has received the Nobel Prize in this field. That is, scientific research that has implications where? In the religious and spiritual dimensions, my dear friends.",
+   "terms": [
+    "جائزة نوبل",
+    "بحث علمي",
+    "الأبعاد الدينية والروحية"
+   ]
+  },
+  {
+   "start": 514.0,
+   "end": 529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when I say that I rely on him, who is it that I am relying on, my dear friends? And if there is a scientific error, am I responsible, or is Davies responsible, my dear sir? I am saying this for the hundredth time, my dear sir.",
+   "terms": [
+    "ديفيز",
+    "خطأ علمي"
+   ]
+  },
+  {
+   "start": 529.0,
+   "end": 549.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In matters in which I have expertise, as God is my witness, when I state my opinion and adopt it, I take responsibility for it. In what respect? Intellectually, doctrinally, and in terms of the arguments supporting it. But I regard these matters as postulates (usul mawdu'a) that I take from these people. If there is a mistake or an error, who is responsible, my dear friends? They are responsible.",
+   "terms": [
+    "فكرياً",
+    "عقدياً",
+    "استدلالياً",
+    "أصول موضوعة"
+   ]
+  },
+  {
+   "start": 549.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I bear no responsibility for anything I transmit from them. This information, my dear friends, I have conveyed to you from the book Rihlat 'Aql, my dear friends, page 90. Yesterday I mentioned to you that 'Amr Sharif, my dear sir, has written a number of works in this field.",
+   "terms": [
+    "رحلة عقل",
+    "عمرو شريف"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 588.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is 'Amr Sharif? Let the brothers acquaint themselves with him, my dear friends. 'Amr Sharif, my dear sir, is 'Amr 'Abd al-Mun'im Sharif, born in Port Said in 1950. He is a professor and head of the departments of surgery at the Faculty of Medicine, 'Ayn Shams University.",
+   "terms": [
+    "عمرو شريف",
+    "عمرو عبد المنعم شريف",
+    "بورسعيد",
+    "جامعة عين شمس"
+   ]
+  },
+  {
+   "start": 588.0,
+   "end": 610.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He holds a bachelor's degree in medicine and surgery, followed by master's and doctoral degrees in general surgery. A founding member, and so forth, my dear sir. He has a collection of works, my dear friends, all of which address these two dimensions, namely the scientific dimension and its relationship to which dimension?",
+   "terms": [
+    "الطب والجراحة",
+    "الجراحة العامة",
+    "البعد العلمي"
+   ]
+  },
+  {
+   "start": 610.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The religious dimension. I wonder whether I have managed to convey the point, my dear friends. At least insofar as I have followed his work, my dear sir, and these books are here with me now, there is Rihlat 'Aql, my dear friends. This is the one we introduced to you yesterday. There is Kayfa Bada'a al-Khalq, my dear friends.",
+   "terms": [
+    "البعد الديني",
+    "رحلة عقل",
+    "كيف بدأ الخلق"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 645.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a very fine book, Kayfa Bada'a al-Khalq. How did creation begin in the first place, my dear sir? What theories are there, scientific, religious, and so on and so forth? This one was printed in 1932, my dear sir.",
+   "terms": [
+    "كيف بدأ الخلق",
+    "الخلق",
+    "النظريات"
+   ]
+  },
+  {
+   "start": 645.0,
+   "end": 666.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thumma Sara al-Mukhkhu 'Aqlan. This is a very interesting one. The fundamental question is whether the mind ('aql) and cognition (idrak) are a material secretion of the brain, just as urine, for example, is a secretion of the kidney, my dear sir, or whether they are something immaterial. Rationality, understanding, and consciousness, which of the two are they?",
+   "terms": [
+    "ثم صار المخ عقلاً",
+    "العقل والإدراك",
+    "إفراز مادي",
+    "العقلانية والفهم والوعي"
+   ]
+  },
+  {
+   "start": 666.0,
+   "end": 687.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a dilemma that must be answered by whom? By the materialists (al-maddiyyun). Are reasoning (ta'aqqul), consciousness (wa'y), understanding, and cognition material or immaterial? If they are material, they must be governed by the laws of what? Of matter (madda).",
+   "terms": [
+    "الماديون",
+    "التعقل",
+    "الوعي",
+    "المادة"
+   ]
+  },
+  {
+   "start": 687.0,
+   "end": 703.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What if we find that they are not governed by those laws? At the very least, even if they are material, it would not be this matter. What kind of matter would it be? Some other matter. God willing, we shall discuss this, God willing, when we come to the materialists and their assertion that nothing exists except matter.",
+   "terms": [
+    "المادة",
+    "الماديين",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 703.0,
+   "end": 721.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They must provide an answer concerning what? The mind, my dear sir, the human mind. Atheism (ilhad). Is it a scientific problem or a psychological problem? Which of the two? He has a book of four or five hundred pages, my dear sir, al-Ilhad Mushkila Nafsiyya…",
+   "terms": [
+    "عقل الإنسان",
+    "الإلحاد",
+    "مشكلة علمية",
+    "الإلحاد مشكلة نفسية"
+   ]
+  },
+  {
+   "start": 721.21,
+   "end": 734.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the statements of the great philosophers. In other words, some people try to trace it back to a psychological illness, my dear sir. Why? Because this is predicated on the notion that belief in God is what? Something innate (fitri).",
+   "terms": [
+    "الفلاسفة",
+    "مرض نفسي",
+    "الإيمان بالله",
+    "فطري"
+   ]
+  },
+  {
+   "start": 734.21,
+   "end": 737.21,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The innate disposition that God has instilled in humankind.” [al-Rum 30:30]",
+   "terms": [
+    "فطرة الله"
+   ]
+  },
+  {
+   "start": 737.21,
+   "end": 752.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well then, why does a person become an atheist and deny God's existence (wujud)? They say there must be some dysfunction somewhere. This is also one of his books, my dear friends. Another of his books, my dear friends, is al-Mukh Dhakar am Untha? Is the Brain Male or Female?",
+   "terms": [
+    "يلحد",
+    "وجوده",
+    "المخ ذكر أم أنثى"
+   ]
+  },
+  {
+   "start": 752.21,
+   "end": 768.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among his books, my dear sir, is Khurafat al-Ilhad, The Myth of Atheism. Among his books, my dear sir—he is a student of Abd al-Wahhab al-Masiri—he has a book entitled Thimar Rihlat Abd al-Wahhab al-Masiri al-Fikriyya, The Fruits of Abd al-Wahhab al-Masiri's Intellectual Journey.",
+   "terms": [
+    "خرافة الإلحاد",
+    "عبد الوهاب المسيري",
+    "ثمار رحلة عبد الوهاب المسيري الفكرية"
+   ]
+  },
+  {
+   "start": 768.21,
+   "end": 786.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is a very fine book, because Abd al-Wahhab al-Masiri is one of the thinkers who insist that atheism (ilhad) is a natural fruit of Western philosophy. Why? Because what kind of philosophy is it by its very nature? A materialist philosophy. So what alone can it produce? Atheism.",
+   "terms": [
+    "عبد الوهاب المسيري",
+    "الإلحاد",
+    "الفلسفة الغربية",
+    "مادية"
+   ]
+  },
+  {
+   "start": 786.21,
+   "end": 802.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. This is an important point. One of his good books, my dear sir, is al-Firdaws, or something of that sort. I mean Abd al-Wahhab al-Masiri here, not Amr Sharif, my dear sir. Among his books, my dear sir, is Ana Tatahaddath an Nafsiha, The Self Speaks of Itself.",
+   "terms": [
+    "الفردوس",
+    "عبد الوهاب المسيري",
+    "عمرو شريف",
+    "أنا تتحدث عن نفسها"
+   ]
+  },
+  {
+   "start": 802.21,
+   "end": 820.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He asks, what are the characteristics of this “I” as I understand it and the “I” as the materialist understands it? When the materialist says “I,” what does he mean? And when I say “I,” what do I mean? These are at least eight books, and I have all eight, praise be to God, Lord of the worlds. I have leafed through all of them, so I have a general idea of their contents.",
+   "terms": [
+    "الأنا",
+    "المادي"
+   ]
+  },
+  {
+   "start": 820.21,
+   "end": 838.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I have just given you a line or two about each of them, so that the brothers who go to look them up… Of course, just as I am introducing books representing that other tendency, this man is one of the staunchest defenders of what theory? Intelligent design, my dear sir, and divine unity (tawhid), God, the Creator, and so on and so forth.",
+   "terms": [
+    "التصميم الذكي",
+    "التوحيد",
+    "الإله",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 838.21,
+   "end": 855.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am not only introducing books representing the other tendency. I am introducing these books too. Let them go and read them if they are sincere, my dear sir. Anyway, very well. So, my dear friends, when I quote, I am quoting these people, these books and the original sources, my dear friends. Very well.",
+   "terms": [
+    "المصادر الأصلية"
+   ]
+  },
+  {
+   "start": 855.21,
+   "end": 872.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come along with me, my dear friends, for a brief overview of the universe. Look at what Paul Davies says in his book al-Ja'iza al-Kawniyya al-Kubra, The Cosmic Jackpot, on pages 36 and 37.",
+   "terms": [
+    "الكون",
+    "بول ديفيز",
+    "الجائزة الكونية الكبرى"
+   ]
+  },
+  {
+   "start": 872.21,
+   "end": 890.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some dear friends say to us, “Sayyid, why do you read out the passages? It takes time.” My dear friends, how am I to know that the viewers and those listening to me necessarily have this book in their hands? Or that they have the means to consult it where? On websites.",
+   "terms": []
+  },
+  {
+   "start": 890.21,
+   "end": 910.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or, if it is available on websites, can one actually read it, or is it just the cover? You know that many books are now on websites, but what alone is available? The title. You are allowed neither to obtain a copy nor even to leaf through it to find out what the book is actually about. Isn't that so?",
+   "terms": []
+  },
+  {
+   "start": 910.21,
+   "end": 926.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I ask you, then, when I cite something as evidence, what am I obliged to do? True, it takes time. But, my dear friend, the issue here is not how much time it takes. The issue is whether the idea gets across to our esteemed listener and viewer or whether it does not.",
+   "terms": [
+    "أستشهد"
+   ]
+  },
+  {
+   "start": 926.21,
+   "end": 945.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page 36 he says, “When our ancestors contemplated the heavens”—what does he mean by the heavens? He means the celestial sphere (falak), my dear friends—“they imagined that the sun, the moon and the stars revolved around the earth.” This was the Ptolemaic theory, my dear friends, dating from before the Common Era, which arose in Alexandria, in Egypt.",
+   "terms": [
+    "السماء",
+    "الفلك",
+    "بطلميوس",
+    "الإسكندرية"
+   ]
+  },
+  {
+   "start": 945.21,
+   "end": 964.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The size of the universe was unknown at that time.” They imagined, my dear sir, that there was this and four stars alongside it, and that was the end of the matter! “Even the invention of the telescope failed to reveal the true, enormous size of the universe.”",
+   "terms": [
+    "حجم الكون",
+    "التلسكوب"
+   ]
+  },
+  {
+   "start": 964.21,
+   "end": 980.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Until quite recently, astronomers were unable to determine the figures by which this size could be measured.” How do we measure it in the first place? In what unit of measurement do we measure the size of the universe?",
+   "terms": [
+    "علماء الفلك",
+    "حجم الكون",
+    "الوحدات"
+   ]
+  },
+  {
+   "start": 980.21,
+   "end": 1001.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Our sun is one…” Now he begins, my dear sir. Now let me say that I am going to give you an overview of what? Of what exists in this universe. And which universe, my dear friends? Say it with me. Which universe? We discussed this yesterday. The observable universe, not the universe that actually exists.",
+   "terms": [
+    "الكون المرصود",
+    "الكون الموجود"
+   ]
+  },
+  {
+   "start": 1001.21,
+   "end": 1021.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then there is this universe in which we find ourselves, and perhaps there are other universes that are what? That cannot be observed with our scientific instruments. If we accept that there are other universes, they require what sort of instruments? Other instruments of observation, which we do not possess.",
+   "terms": [
+    "أكوان أخرى",
+    "الرصد",
+    "أدواتنا العلمية"
+   ]
+  },
+  {
+   "start": 1021.21,
+   "end": 1037.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what will we necessarily do? We will deny their existence, even though they may or may not exist. Take an example. Suppose now that the spirit (ruh) is something material, as a number of our scholars say, and that the human soul (nafs) is something material. Take energy, for that matter, as another example.",
+   "terms": [
+    "الروح",
+    "نفس الإنسان",
+    "مادي",
+    "الطاقة"
+   ]
+  },
+  {
+   "start": 1037.21,
+   "end": 1050.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is energy something material or immaterial (mujarrad), my dear sir? Material. But unless it is converted into matter (madda) or into particular states, can we come to know it or can we not, my dear friends?",
+   "terms": [
+    "الطاقة",
+    "مادي",
+    "مجرد",
+    "مادة"
+   ]
+  },
+  {
+   "start": 1050.21,
+   "end": 1066.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is how a number of scholars have put it. They said that matter is either dense (kathifa) or what? Subtle (latifa), my dear sir. It can be subtle. That is to say, once it becomes subtle, it can no longer be apprehended directly. One can know it only through its effects, my dear friends.",
+   "terms": [
+    "المادة",
+    "كثيفة",
+    "لطيفة",
+    "آثارها"
+   ]
+  },
+  {
+   "start": 1066.21,
+   "end": 1086.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So perhaps there are other universes whose effects reach us, yet we are unable to do what? To apprehend those universes themselves. This is assuming that there are other universes besides this universe in which we live. Now pay attention to what he says. He says, “Our sun is one of hundreds of billions of stars that…” Stay with me.",
+   "terms": [
+    "أكوان أخرى",
+    "آثارهم",
+    "الكون",
+    "النجوم"
+   ]
+  },
+  {
+   "start": 1086.21,
+   "end": 1107.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is a physicist who is saying this, my dear sir. These are not the words of Sayyid al-Haydari. Remember the wording, my dear friends. “Our sun is one of”—one of what, my dear friends?—“hundreds of billions of stars that make up the Milky Way galaxy,” my dear sir.",
+   "terms": [
+    "عالم فيزياء",
+    "السيد الحيدري",
+    "النجوم",
+    "مجرة درب التبانة"
+   ]
+  },
+  {
+   "start": 1107.21,
+   "end": 1125.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where are we still, my dear sir? Hmm? In the Milky Way. In the Milky Way. And this Milky Way, my dear sir, contains hundreds of billions of what? Of stars.",
+   "terms": [
+    "درب التبانة",
+    "النجوم"
+   ]
+  },
+  {
+   "start": 1125.21,
+   "end": 1145.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is it in turn? What is the Milky Way in turn? He says, “In turn, it is merely one of hundreds of billions of galaxies.” Between you and God, just you and I, can we even draw a picture of this? Could we make a chart and depict it, my dear sir?",
+   "terms": [
+    "درب التبانة",
+    "المجرات"
+   ]
+  },
+  {
+   "start": 1145.21,
+   "end": 1162.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Scattered throughout the reaches of space, as far as our instruments can detect,” my dear sir. That is, this observable universe. Otherwise, perhaps in fifty years, perhaps in ten years, we will discover…",
+   "terms": [
+    "الفضاء",
+    "معداتنا",
+    "الكون المرصود"
+   ]
+  },
+  {
+   "start": 1162.21,
+   "end": 1184.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as our ancestors imagined an earth with four stars revolving around it, we might find ourselves thinking, “How astonishing! So these hundreds of billions of galaxies we have discovered, my dear sir, in relation to the universe that actually exists, amount to a little dot with four others around it!” Is that possible or impossible? Can an astronomer rule this out or can he not? He cannot, my dear friends.",
+   "terms": [
+    "المجرات",
+    "الكون الموجود",
+    "فلكي"
+   ]
+  },
+  {
+   "start": 1184.21,
+   "end": 1206.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The gaps between the stars are so exceedingly vast that astronomers measure them in light-years (sanawat daw'iyya).” Now, he says, here you are, and here I am. When people want to measure the distance between us, what do they measure it in, my dear sir? In kilometers or in meters? You and I are sitting here now.",
+   "terms": [
+    "النجوم",
+    "علماء الفلك",
+    "السنوات الضوئية"
+   ]
+  },
+  {
+   "start": 1206.21,
+   "end": 1224.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if I want to measure the distance from here to here, between these two books, what do I measure it in, my dear sir? In meters or centimeters? Why? Because the distance is very short. It makes no sense for me to ask how many kilometers there are between these two books. People would say, “The very question is wrong! What do you mean, how many kilometers?”",
+   "terms": []
+  },
+  {
+   "start": 1224.21,
+   "end": 1241.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Ask how many centimeters.” How many meters are there between the two books? They would say, “Come on, what do you mean, how many meters? What should you say, my dear sir? Say, how many centimeters?” But between you and me, how many meters? Now, if I asked how many light-years there are between you and me, what would a physicist say to me? He would say, “This fellow is clearly deranged!”",
+   "terms": [
+    "سنة ضوئية",
+    "عالم فيزياء"
+   ]
+  },
+  {
+   "start": 1241.21,
+   "end": 1258.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you mean? The distance between you and me is ten meters, my dear sir. Do you see the point? He says that because the distances are vast—pay close attention—between these stars, they were obliged to measure them in what, my dear friends? In light-years.",
+   "terms": [
+    "النجوم",
+    "السنوات الضوئية"
+   ]
+  },
+  {
+   "start": 1258.21,
+   "end": 1280.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what is a light-year, my dear friends? A light-year, my dear friends—stay with me—is ten trillion kilometers, my dear sir. Not ten billion! That means twelve zeros. Ten trillion kilometers. What is that? One light-year.",
+   "terms": [
+    "السنة الضوئية",
+    "تريليون كيلومتر"
+   ]
+  },
+  {
+   "start": 1280.21,
+   "end": 1298.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From one side of the Milky Way to the other side of the Milky Way, that is, if I may put it this way, from its east to its west, is a hundred thousand light-years, my dear sir. Where are we still, my dear sir? We are still in the Milky Way, mind you.",
+   "terms": [
+    "درب التبانة",
+    "سنة ضوئية"
+   ]
+  },
+  {
+   "start": 1298.21,
+   "end": 1319.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the nearest galaxy to us—the nearest galaxy, stay with me—the nearest galaxy to us is separated from us by two and a half million light-years. Can you really conceive of these figures, or is it simply impossible to conceive of them?",
+   "terms": [
+    "المجرات",
+    "سنة ضوئية"
+   ]
+  },
+  {
+   "start": 1319.21,
+   "end": 1334.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, let us leave that aside. He says—now he wants to elaborate—“So much so that astronomers measure them in light-years, by which is meant the distance light travels in one year. A light-year is approximately six trillion miles or ten trillion kilometers long.”",
+   "terms": [
+    "علماء الفلك",
+    "السنوات الضوئية",
+    "الضوء"
+   ]
+  },
+  {
+   "start": 1334.21,
+   "end": 1350.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“To form a better picture of the matter, we may say that the moon is approximately one light-second away from the earth, and the sun is a little more than eight light-minutes away from the earth.”",
+   "terms": [
+    "القمر",
+    "ثانية ضوئية",
+    "الشمس",
+    "دقائق ضوئية"
+   ]
+  },
+  {
+   "start": 1350.21,
+   "end": 1367.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The width of the Milky Way galaxy, which is considered a typical galaxy”—meaning an ordinary one, not one of the large galaxies—“is approximately a hundred thousand light-years.”",
+   "terms": [
+    "مجرة درب التبانة",
+    "المجرات التقليدية",
+    "سنة ضوئية"
+   ]
+  },
+  {
+   "start": 1367.21,
+   "end": 1383.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the Andromeda galaxy, our near neighbor”—right here beside us!—“lies two and a half million light-years away from us.” Now take two and a half million light-years and multiply that by ten trillion kilometers, my dear sir.",
+   "terms": [
+    "مجرة أندروميدا",
+    "سنة ضوئية",
+    "تريليون كيلومتر"
+   ]
+  },
+  {
+   "start": 1383.21,
+   "end": 1403.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we set out now, it would be five billion years before we reached it, my dear sir. I mean, with the rockets we have today, if we sent one off toward it now, just to reach its outer limits, between you and God, how many hundreds of thousands of years, how many millions of years would it be before we reached it?",
+   "terms": [
+    "الصواريخ"
+   ]
+  },
+  {
+   "start": 1403.21,
+   "end": 1421.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, I do not want to get into another discussion now, namely, if it is two and a half million light-years away from us, who says it still exists now? Its light has just reached us after two and a half million light-years. Perhaps it has exploded, and who knows what has become of it?",
+   "terms": [
+    "سنة ضوئية",
+    "ضوؤها"
+   ]
+  },
+  {
+   "start": 1421.21,
+   "end": 1440.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Its light… To give you a similar example, suppose the sun needs eight minutes for its light to reach us. Suppose that during those eight minutes the sun exploded, my dear sir, and its light went out, my dear sir. Would the light reach you after eight minutes or would it not? Hmm? Would it reach you or not? It would.",
+   "terms": [
+    "الشمس",
+    "الضوء"
+   ]
+  },
+  {
+   "start": 1440.76,
+   "end": 1453.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All right? Would it reach us or not? It would. And would the sun still exist or would it no longer exist? It would have ceased to exist. It would be all over.",
+   "terms": [
+    "معدومة"
+   ]
+  },
+  {
+   "start": 1453.76,
+   "end": 1473.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence... It would be a pity not to mention this to my dear friends. Hence, some of the scriptural texts (nusus) relate that when Imam al-Hujja (peace be upon him) appears, my dear sir, he will show people the events of Karbala. Is that possible or impossible?",
+   "terms": [
+    "النصوص",
+    "الإمام الحجة",
+    "واقعة كربلاء"
+   ]
+  },
+  {
+   "start": 1473.76,
+   "end": 1481.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Impossible. Why is it impossible? Because it was an event that occurred at a particular time and came to an end. Does it still exist or has it ceased to exist?",
+   "terms": [
+    "موجودة",
+    "معدومة"
+   ]
+  },
+  {
+   "start": 1481.76,
+   "end": 1482.76,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It has ceased to exist.",
+   "terms": []
+  },
+  {
+   "start": 1482.76,
+   "end": 1495.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it exist or has it ceased to exist? It has ceased to exist. So how will he show it to them? Unless, that is, someone made a film of it. Otherwise, can the event itself be seen or can it not? Can the event as such be seen or can it not?",
+   "terms": [
+    "الواقعة بما هي هي"
+   ]
+  },
+  {
+   "start": 1495.76,
+   "end": 1496.76,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It cannot, because it...",
+   "terms": []
+  },
+  {
+   "start": 1496.76,
+   "end": 1510.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because it is over. It is over. Take your sitting here now, for example. Once you get up and leave, suppose I say to him, “I will now show you how he was sitting.” You would tell me, “That is impossible, because my sitting here took place at a particular time and place, and what happened? It came to an end.” The answer is no, it is possible.",
+   "terms": [
+    "زمان",
+    "مكان"
+   ]
+  },
+  {
+   "start": 1510.76,
+   "end": 1527.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "According to this theory, consider what happened at Karbala and the time it takes for its light, its illumination, or its image to reach another planet. True, the event has ceased to exist, but a hundred million years from now, what will reach another planet? Is that possible or impossible, my dear sir? It is possible. And yet does the event exist or has it ceased to exist?",
+   "terms": [
+    "كربلاء",
+    "كوكب"
+   ]
+  },
+  {
+   "start": 1527.76,
+   "end": 1545.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, how the Imam will bring this about and show people the event exactly as it was, assuming the narrations (riwayat) are authentic, is a separate discussion. See how science serves religious questions. In any case, let us leave it there. I do not want to stray too far from our discussion now. Very well.",
+   "terms": [
+    "الإمام",
+    "الروايات",
+    "العلم",
+    "المسائل الدينية"
+   ]
+  },
+  {
+   "start": 1545.76,
+   "end": 1569.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The most distant galaxy photographed by the Hubble Space Telescope to date lies at a distance exceeding...” Of course, when I say “to date,” I mean as of the date on which the author wrote the book. Who was it, my dear sir? Davies, my dear sir. I do not know when he wrote it. “...ten billion light-years,” my dear sir.",
+   "terms": [
+    "المجرات",
+    "تلسكوب الفضاء هابل",
+    "ديفيز",
+    "سنة ضوئية"
+   ]
+  },
+  {
+   "start": 1569.76,
+   "end": 1586.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The nearest galaxy to us is two and a half light-years away, two and a half million years. Where does two and a half million stand in relation to a billion, let alone ten billion, my dear sir? And elsewhere he says, “No, what we have established so far is that the most distant galaxies from us have reached a distance of thirteen billion...”",
+   "terms": [
+    "المجرات",
+    "سنة ضوئية"
+   ]
+  },
+  {
+   "start": 1586.76,
+   "end": 1602.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thirteen billion what? Light-years. And have we reached the edge of the universe, or have we yet to reach it? No, we have not reached it. That is why the following question is raised in physics. Suppose we reached the edge of the universe...",
+   "terms": [
+    "سنة ضوئية",
+    "حافة الكون",
+    "فيزيائياً"
+   ]
+  },
+  {
+   "start": 1602.76,
+   "end": 1620.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...and threw something outside this universe. Where would it land? I do not know whether the question is clear. Here is the edge of this table. Now, when I throw this...",
+   "terms": [
+    "الكون"
+   ]
+  },
+  {
+   "start": 1620.76,
+   "end": 1639.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What must happen? Well? It falls into a space that must exist. This gave rise to the following question. Pay close attention. By God, I do not know whether to pass over these matters or dwell on them, at least so that you can read up on them. Is the universe in space, or is space in the universe? Which of the two?",
+   "terms": [
+    "الفضاء",
+    "الكون"
+   ]
+  },
+  {
+   "start": 1639.76,
+   "end": 1661.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we say that the universe is in empty space, then when you reach the edge of the universe and throw something, where does it go? There is space for it to go into. But if we say no, that it is the universe itself that brings into existence the space between its constituents, then does space exist outside the universe or does it not?",
+   "terms": [
+    "الكون",
+    "الفضاء الفارغ"
+   ]
+  },
+  {
+   "start": 1661.76,
+   "end": 1663.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where would it land?",
+   "terms": []
+  },
+  {
+   "start": 1663.76,
+   "end": 1664.76,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In the universe.",
+   "terms": [
+    "الكون"
+   ]
+  },
+  {
+   "start": 1664.76,
+   "end": 1665.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 1665.76,
+   "end": 1666.76,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In the universe.",
+   "terms": [
+    "الكون"
+   ]
+  },
+  {
+   "start": 1666.76,
+   "end": 1683.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it finite or infinite? These are questions they are raising. They themselves are raising them. In any case, this is a brief summary I have given my dear friends. For those brothers who wish to look into the subject, my dear sir, I shall simply mention the sources and read a little from them.",
+   "terms": [
+    "متناهي",
+    "غير متناهي"
+   ]
+  },
+  {
+   "start": 1683.76,
+   "end": 1708.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Mawsu'a al-'Arabiyya al-'Alamiyya, volume twenty-two, page 282, under the heading “Galaxy,” it says, “A galaxy (majarra) is a system of stars, dust, and gases held together by gravity (jadhibiyya).”",
+   "terms": [
+    "الموسوعة العربية العالمية",
+    "مجرة",
+    "النجوم",
+    "الجاذبية"
+   ]
+  },
+  {
+   "start": 1708.76,
+   "end": 1724.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? What is there between them, my dear sir? Gravity. So does this galaxy disperse or does it remain together? Take a similar example, my dear sir, which we shall come to later, God willing. When we come to the cell, we find that there is a nucleus, and what surrounds it?",
+   "terms": [
+    "الجاذبية",
+    "المجرة",
+    "الخلية",
+    "نواة"
+   ]
+  },
+  {
+   "start": 1724.76,
+   "end": 1742.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Various particles, neutrons, protons, and so on. Is that not so? There must be an attractive force inside what? Inside this cell, to keep it from flying apart. Correct? A question. This gravity exists within what?",
+   "terms": [
+    "جزيئات",
+    "نيوترونات",
+    "بروتونات",
+    "الخلية"
+   ]
+  },
+  {
+   "start": 1742.76,
+   "end": 1753.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Within the galaxy, to keep the stars from flying apart. Does gravity also exist between galaxies, or does it not?",
+   "terms": [
+    "المجرة",
+    "النجوم",
+    "الجاذبية"
+   ]
+  },
+  {
+   "start": 1753.76,
+   "end": 1755.76,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It does.",
+   "terms": []
+  },
+  {
+   "start": 1755.76,
+   "end": 1771.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does? Then they must all be bound together in a single galaxy. Yet, as we shall see, the galaxies are moving away from one another at a tremendous speed. Hence they established a contrary theory, that of antigravity, my dear sir. What does it say exists?",
+   "terms": [
+    "المجرات",
+    "الجاذبية المضادة"
+   ]
+  },
+  {
+   "start": 1771.76,
+   "end": 1784.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An expansion and stretching of the universe. We shall come to that shortly, God willing. I am merely giving you the picture so that the answer will become clear later. Now suppose Darwin solved the problem. Where did he solve it? Well?",
+   "terms": [
+    "توسع",
+    "تمدد الكون",
+    "داروين"
+   ]
+  },
+  {
+   "start": 1784.76,
+   "end": 1807.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear fellow, in all honesty, what proportion of the planet Earth do living beings represent? And what does the planet Earth amount to in relation to the solar system? And what does the solar system amount to in relation to the Milky Way? And what does the Milky Way amount to in relation to the trillions or hundreds of billions of observed galaxies?",
+   "terms": [
+    "الموجودات الحية",
+    "كوكب الأرض",
+    "المنظومة الشمسية",
+    "درب التبانة"
+   ]
+  },
+  {
+   "start": 1807.76,
+   "end": 1825.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now suppose he solved the problem. Where? Suppose he solved the problem completely. Does that mean we have no need of a creator, as Dawkins says, my dear sir? How very narrow a person's horizons can be, truly! I had not intended to go directly into this discussion, but this, after all, is the conclusion.",
+   "terms": [
+    "خالق",
+    "دوكنز"
+   ]
+  },
+  {
+   "start": 1825.76,
+   "end": 1843.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Simply because this did not require a creator, it follows that the universe has no need of what? Is there any necessary connection (mulazama) between the two, just between you and me? Let us suppose that this did not require a creator. I do not know whether that is clear, my dear friends. Very well.",
+   "terms": [
+    "خالق",
+    "الكون",
+    "ملازمة"
+   ]
+  },
+  {
+   "start": 1843.76,
+   "end": 1860.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Their diameters range...” Pay attention. “Their diameters range from a few thousand to half a million light-years.” How large did we say the Milky Way was, my dear sir? A hundred thousand. I do not know whether that is clear.",
+   "terms": [
+    "قطرها",
+    "سنة ضوئية",
+    "درب التبانة"
+   ]
+  },
+  {
+   "start": 1860.76,
+   "end": 1876.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between a few thousand light-years and what? Half a million. So does the Milky Way turn out to be one of the large galaxies, or one of the medium-sized and small ones? Which is it? It is clear now. And the light-year is such and such. Then he goes on to say...",
+   "terms": [
+    "سنة ضوئية",
+    "درب التبانة",
+    "المجرات"
+   ]
+  },
+  {
+   "start": 1876.76,
+   "end": 1894.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Astronomers have discovered that most galaxies are moving away from one another at extremely high speeds. Moreover, it appears that the galaxies farthest from Earth are the ones moving fastest and receding” from what? “From Earth.”",
+   "terms": [
+    "الفلكيون",
+    "المجرات",
+    "الأرض"
+   ]
+  },
+  {
+   "start": 1894.76,
+   "end": 1910.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For this reason, most scientists believe that the universe is expanding” how? “Steadily.” That is one source, my dear friends, for the brothers who wish to consult it. The second source, my dear friends...",
+   "terms": [
+    "الكون",
+    "يتسع باطراد"
+   ]
+  },
+  {
+   "start": 1910.76,
+   "end": 1930.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second source, my dear friends... Now, really, one... I am not setting out to adduce the Qur'an as proof here, mind you, because that is a separate discussion which we must examine in its own time.",
+   "terms": [
+    "الاستدلال بالقرآن"
+   ]
+  },
+  {
+   "start": 1930.76,
+   "end": 1935.76,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1935.76,
+   "end": 1943.76,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And the heaven We built with might, and indeed We...” [al-Dhariyat 51:47]",
+   "terms": [
+    "السماء",
+    "بأيد"
+   ]
+  },
+  {
+   "start": 1943.76,
+   "end": 1945.76,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“...are expanding it.” [al-Dhariyat 51:47]",
+   "terms": [
+    "لموسعون"
+   ]
+  },
+  {
+   "start": 1945.76,
+   "end": 1948.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is this consistent with?",
+   "terms": []
+  },
+  {
+   "start": 1948.76,
+   "end": 1949.76,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The expansion of the universe.",
+   "terms": [
+    "تمدد الكون"
+   ]
+  },
+  {
+   "start": 1949.76,
+   "end": 1965.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The expansion of the universe. Of course, there is a detailed discussion here which I shall not go into now. God willing, the occasion will arise. Is it possible to interpret the Qur'an in light of modern scientific achievements or not? There are several theories.",
+   "terms": [
+    "تمدد الكون",
+    "تفسير القرآن",
+    "الإنجازات العلمية الحديثة"
+   ]
+  },
+  {
+   "start": 1965.76,
+   "end": 1982.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I call it a corroborating indication (shahid mu'ayyid). What do I refrain from saying? “Look, the Qur'an pointed this out.” No. Perhaps in this verse the Qur'an is referring to something else. But one can say that it is possible that the verse is referring to this scientific fact.",
+   "terms": [
+    "شاهد مؤيد",
+    "القرآن",
+    "الآية",
+    "الحقيقة العلمية"
+   ]
+  },
+  {
+   "start": 1982.76,
+   "end": 2001.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am hardly like Tantawi Jawhari, my dear sir, in his exegesis (tafsir) al-Jawahir, where everything that appears in science is to be found where? In the Qur'an. No, no, no. That is not my position. Or Mustafa Nawfal, my dear sir, or any of the others. Absolutely not. I do not know whether that is clear, my dear friends. Now let us leave that aside.",
+   "terms": [
+    "طنطاوي جوهري",
+    "تفسير الجواهر",
+    "القرآن",
+    "مصطفى نوفل"
+   ]
+  },
+  {
+   "start": 2001.76,
+   "end": 2017.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the expansion of the universe measured in? As I said, when I want to measure the distance between you and me, what do I measure it in? Well? Either meters, kilometers, or centimeters.",
+   "terms": [
+    "تمدد الكون",
+    "المسافة"
+   ]
+  },
+  {
+   "start": 2017.76,
+   "end": 2033.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What about the expansion of the universe? The unit in which it is measured is what they call redshift (al-izaha al-hamra'). I shall merely point to the source, and the brothers can consult it. Al-Mawsu'a al-'Arabiyya, my dear friends, al-Mawsu'a al-'Arabiyya al-'Alamiyya, volume one...",
+   "terms": [
+    "تمدد الكون",
+    "الإزاحة الحمراء",
+    "الموسوعة العربية العالمية"
+   ]
+  },
+  {
+   "start": 2033.76,
+   "end": 2052.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...page 579, my dear friends, “Redshift.” “In 1929, the American astronomer Powell Hubble,” or Hābel, after whom the Hubble Telescope is now named. Whose name does it bear? He was the one who discovered this fact.",
+   "terms": [
+    "الإزاحة الحمراء",
+    "باول هبل",
+    "تلسكوب هابل"
+   ]
+  },
+  {
+   "start": 2052.76,
+   "end": 2069.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He discovered “that the redshift of galaxies increases as their distance from Earth increases. Thus it became possible to use redshift to estimate the distances between galaxies and Earth.”",
+   "terms": [
+    "الإزاحة الحمراء",
+    "المجرات",
+    "الأرض"
+   ]
+  },
+  {
+   "start": 2069.76,
+   "end": 2086.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Hubble's discovery also led many astronomers to believe that galaxies are moving rapidly.” Now, what is it? He says it is a particular wavelength (tul mawji) on the basis of which they measure what, my dear sir? How far galaxies are moving away from one another. That concludes the second source.",
+   "terms": [
+    "هبل",
+    "الفلكيين",
+    "طول موجي",
+    "المجرات"
+   ]
+  },
+  {
+   "start": 2086.76,
+   "end": 2105.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third topic, my dear friends, I shall treat in outline. The details will come when we turn to the arguments for establishing the existence of God (wujud Allah), in order to explain the theory of intelligent design (al-tasmim al-dhaki) as against the view that there is no need for a deity. I shall examine this theory then.",
+   "terms": [
+    "أدلة إثبات وجود الله",
+    "نظرية التصميم الذكي",
+    "الإله"
+   ]
+  },
+  {
+   "start": 2105.76,
+   "end": 2123.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But now, in outline, how did this universe come into being? Does it have a beginning or does it have no beginning? They are unanimous that the universe has what? This universe that we have before us has what? It has a beginning.",
+   "terms": [
+    "الكون",
+    "بداية"
+   ]
+  },
+  {
+   "start": 2123.76,
+   "end": 2146.76,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But, my dear friends, they found that any theory seeking to explain the beginning of the universe must take three observations into account. Keep these in mind. For a theory that explains to us how this universe came into being, there are three observations it must be capable of explaining. What must it explain? These observations.",
+   "terms": [
+    "بداية الكون",
+    "نظرية",
+    "ملاحظات ثلاث"
+   ]
+  },
+  {
+   "start": 2146.76,
+   "end": 2160.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first observation. Why do we see the sky as dark at night? According to the general principle, should it be dark or, my dear sir, should it be other than dark?",
+   "terms": [
+    "السماء",
+    "مقتضى القاعدة"
+   ]
+  },
+  {
+   "start": 2160.38,
+   "end": 2179.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We see the stars, my dear sir, just as they are, just as we see things now. Why this blackness? Where does this darkness come from? Are all these stars dark? They are not. Why, then, is the sky dark? That is the first observation.",
+   "terms": [
+    "النجوم",
+    "السماء",
+    "الملاحظة الأولى"
+   ]
+  },
+  {
+   "start": 2179.38,
+   "end": 2195.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second observation is that the galaxies are constantly moving away from one another. This is a second scientific principle, a second observation. The third observation is that there are radio waves that it emits.",
+   "terms": [
+    "المجرات",
+    "موجات راديوية"
+   ]
+  },
+  {
+   "start": 2195.38,
+   "end": 2215.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, what must any theory seeking to explain the universe take into account? These three observations. Come with me, my dear friends, to al-Mawsu'a al-'Arabiyya al-'Alamiyya, volume twenty, page three hundred and fifteen, my dear friends. Pay close attention.",
+   "terms": [
+    "الكون",
+    "الموسوعة العربية العالمية"
+   ]
+  },
+  {
+   "start": 2215.38,
+   "end": 2241.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, “Cosmology ('ilm al-kawniyyat) is the study of the structure, evolution and motion of the universe within astronomy and astrophysics. This study seeks to explain how the universe came into being, what happened to it in the past and what might happen to it in the future.”",
+   "terms": [
+    "علم الكونيات",
+    "علم الفلك",
+    "الفيزياء الفلكية",
+    "نشوء الكون"
+   ]
+  },
+  {
+   "start": 2241.38,
+   "end": 2260.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Astronomers have interpreted three principal observations concerning the universe in order to develop the theories that constitute modern physical cosmology.” What are the three observations? These are the three observations we mentioned.",
+   "terms": [
+    "علماء الفلك",
+    "علم الكون الفيزيائي الحديث"
+   ]
+  },
+  {
+   "start": 2260.38,
+   "end": 2282.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The fact that the sky is dark at night contradicts the simplest explanation of the universe.” Why should it be dark? The second is that distant galaxies are moving away from one another. The third is that the entire sky emits radio waves.",
+   "terms": [
+    "السماء",
+    "المجرات البعيدة",
+    "موجات راديوية"
+   ]
+  },
+  {
+   "start": 2282.38,
+   "end": 2301.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Now, it mentions various explanations, but there are two fundamental theories. The first theory is known as the steady-state theory (nazariyyat al-hala al-thabita), my dear sir. This theory holds that the universe has always existed just as it is in its present state.",
+   "terms": [
+    "نظرية الحالة الثابتة",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2301.38,
+   "end": 2319.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God created it how? This is what we call special creation (al-khalq al-khass). God created it just like this. No evolution, no such thing, no expansion, nothing of the sort! Well, is this correct or incorrect, my dear sir? For science has now established that the universe is what?",
+   "terms": [
+    "الخلق الخاص",
+    "تطور",
+    "تمدد"
+   ]
+  },
+  {
+   "start": 2319.38,
+   "end": 2341.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So can it explain the preceding observations or can it not? Hence the wording here is quite clear. It says, “As the galaxies began moving apart, new matter appeared between them and formed new galaxies. This theory does not explain the source of this matter. Astronomical observations today do not support the theory of the”—what?—“steady state.”",
+   "terms": [
+    "المجرات",
+    "مادة جديدة",
+    "الملاحظات الفلكية",
+    "نظرية الحالة الثابتة"
+   ]
+  },
+  {
+   "start": 2341.38,
+   "end": 2363.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The well-known theory is the Big Bang theory (nazariyyat al-infijar al-'azim), my dear sir. What is this theory? They say, in all honesty, what was the universe, my dear sir? What? It was matter. Now, because this matter was compressed, its volume was extremely small. So what happened? It exploded.",
+   "terms": [
+    "نظرية الانفجار العظيم",
+    "مادة"
+   ]
+  },
+  {
+   "start": 2363.38,
+   "end": 2380.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It exploded. Now, what are the laws of the explosion? Did it explode in a chaotic, random fashion, or did it explode in accordance with specific laws? There is unanimous agreement that it has what sort of laws? Specific ones.",
+   "terms": [
+    "قوانين الانفجار",
+    "قوانين خاصة"
+   ]
+  },
+  {
+   "start": 2380.38,
+   "end": 2397.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to go into that now. God willing, I shall examine it carefully, because through it I want to arrive at the issue I am addressing. So what does this explosion also indicate? That the one who brought about the explosion in this matter is an intelligent designer and a knowing being who knows.",
+   "terms": [
+    "الانفجار",
+    "مصمم ذكي",
+    "عالم"
+   ]
+  },
+  {
+   "start": 2397.38,
+   "end": 2401.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Does He who created not know, when He is the Most Subtle, the All-Aware?” [al-Mulk 67:14]",
+   "terms": [
+    "اللطيف",
+    "الخبير"
+   ]
+  },
+  {
+   "start": 2401.38,
+   "end": 2416.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A knowing being! He knows what He wants to do. Very good. The second theory. It says, “This theory provides the best explanation of the three fundamental observations.”",
+   "terms": [
+    "النظرية الثانية",
+    "الملاحظات الثلاث الأساسية"
+   ]
+  },
+  {
+   "start": 2416.38,
+   "end": 2434.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“According to this theory, the universe began as a result of an explosion called the Big Bang.” When did this explosion occur, my dear sir? The observations reported in books today put it at thirteen billion seven hundred million years ago, my dear sir.",
+   "terms": [
+    "بدء الكون",
+    "الانفجار العظيم"
+   ]
+  },
+  {
+   "start": 2434.38,
+   "end": 2438.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How long, my dear sir? How long?",
+   "terms": []
+  },
+  {
+   "start": 2438.38,
+   "end": 2445.38,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint movement sounds]",
+   "terms": []
+  },
+  {
+   "start": 2445.38,
+   "end": 2464.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the age of what? The age of the universe. The age of the universe, my dear sir. Very good. Now, how old is the Earth? How old is the Sun? And so forth. Those are other subjects that we are not dealing with now. Here it says that so far they have been unable to establish precisely when this explosion occurred.",
+   "terms": [
+    "عمر الكون",
+    "عمر الأرض",
+    "عمر الشمس"
+   ]
+  },
+  {
+   "start": 2464.38,
+   "end": 2485.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, Stephen Hawking and others, many others, now say in recent studies, “No, this has been determined. Thirteen billion seven hundred million.” That need not concern us now. Here it says, “This explosion occurred between ten and twenty billion years ago,” because so far they have been unable to determine when this explosion occurred.",
+   "terms": [
+    "ستيفن هوكينغ",
+    "الانفجار"
+   ]
+  },
+  {
+   "start": 2485.38,
+   "end": 2505.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Immediately following that explosion, the universe formed out of intense radiation. This radiation formed a region expanding at tremendous speed, called the primordial fireball.” Now, God willing, I do not want to dwell on this issue any further, my dear sir.",
+   "terms": [
+    "تكون الكون",
+    "إشعاع قوي",
+    "التوسع",
+    "كرة النار الأساسية"
+   ]
+  },
+  {
+   "start": 2505.38,
+   "end": 2512.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But come with me once again, my dear sir, to what? To the Noble Qur'an, my dear friends.",
+   "terms": [
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 2512.38,
+   "end": 2525.38,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages rustling]",
+   "terms": []
+  },
+  {
+   "start": 2525.38,
+   "end": 2532.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in light of this outline I have given you, look at what the Qur'an says.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2532.38,
+   "end": 2539.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Surely the creation of the heavens and the earth is greater than the creation of humankind.” [Ghafir 40:57]",
+   "terms": [
+    "خلق السماوات والأرض",
+    "خلق الناس"
+   ]
+  },
+  {
+   "start": 2539.38,
+   "end": 2562.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Remarkable! Yes, what sort of knowledge did the one who uttered these words possess? In what sense is it greater? But in light of these physical sciences, or cosmology, is there even any comparison between the human being and what? And the creation of the heavens? There is simply no comparison. None at all.",
+   "terms": [
+    "العلوم الفيزيائية",
+    "علم الكونيات",
+    "خلق السماوات"
+   ]
+  },
+  {
+   "start": 2562.38,
+   "end": 2566.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“But most people do not know.” [Ghafir 40:57]",
+   "terms": []
+  },
+  {
+   "start": 2566.38,
+   "end": 2576.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I repeat, my dear friends, I am not engaged in interpreting the Qur'an through scientific theories. Find this blessed verse for us, Mustafa.",
+   "terms": [
+    "تفسير القرآن",
+    "النظريات العلمية",
+    "مصطفى"
+   ]
+  },
+  {
+   "start": 2576.38,
+   "end": 2580.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The two were joined together, then We split them apart.” [al-Anbiya' 21:30]",
+   "terms": [
+    "رتقاً",
+    "ففتقناهما"
+   ]
+  },
+  {
+   "start": 2580.38,
+   "end": 2598.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this verse clear? What is the Big Bang theory trying to say? There was a single mass, and then what? Then it was split apart. Hence a number of proponents of scientific exegesis (al-tafsir al-'ilmi) of the Noble Qur'an cite this verse as evidence.",
+   "terms": [
+    "الانفجار العظيم",
+    "كتلة واحدة",
+    "التفسير العلمي",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 2598.38,
+   "end": 2603.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say, “What lends support to the Big Bang theory is the saying of the Exalted”—what is it?",
+   "terms": [
+    "نظرية الانفجار العظيم"
+   ]
+  },
+  {
+   "start": 2603.38,
+   "end": 2605.38,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Al-Anbiya', thirty.",
+   "terms": [
+    "الأنبياء"
+   ]
+  },
+  {
+   "start": 2605.38,
+   "end": 2606.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pardon?",
+   "terms": []
+  },
+  {
+   "start": 2606.38,
+   "end": 2607.38,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Al-Anbiya', thirty.",
+   "terms": [
+    "الأنبياء"
+   ]
+  },
+  {
+   "start": 2607.38,
+   "end": 2616.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Anbiya', my dear sir, thirty, my dear sir. Yes. Read the verse for us, Sayyid. Read it for us. Or is it not...?",
+   "terms": [
+    "الأنبياء"
+   ]
+  },
+  {
+   "start": 2616.38,
+   "end": 2617.38,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“Have those who disbelieve not seen...” [al-Anbiya' 21:30]",
+   "terms": []
+  },
+  {
+   "start": 2617.38,
+   "end": 2619.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, yes, I've found it. No, I've found it, yes.",
+   "terms": []
+  },
+  {
+   "start": 2619.38,
+   "end": 2626.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Have those who disbelieve not seen that the heavens and the earth were joined together, then We split them apart?” [al-Anbiya' 21:30]",
+   "terms": [
+    "السماوات والأرض",
+    "رتقاً",
+    "ففتقناهما"
+   ]
+  },
+  {
+   "start": 2626.38,
+   "end": 2635.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Now you will say to me, “Sayyid, now that you have a conception of it, now that the Big Bang has become clear to you, you have understood the verse. Previously they did not understand it.” I say, the important point is...",
+   "terms": [
+    "الانفجار العظيم",
+    "الآية"
+   ]
+  },
+  {
+   "start": 2635.38,
+   "end": 2643.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And We made every living thing from water. Will they then not believe?” [al-Anbiya' 21:30]",
+   "terms": [
+    "الماء",
+    "كل شيء حي"
+   ]
+  },
+  {
+   "start": 2643.38,
+   "end": 2646.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And We placed firm mountains on the earth lest it shake with you.” [al-Anbiya' 21:31]",
+   "terms": [
+    "رواسي",
+    "أن تميد بكم"
+   ]
+  },
+  {
+   "start": 2646.38,
+   "end": 2661.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, we shall discuss this later under the following heading, my dear friends. The Mystery of the Universe's Suitability for What? For Life. God willing, that will come later. This entire book is devoted to this subject.",
+   "terms": [
+    "لغز ملاءمة الكون للحياة"
+   ]
+  },
+  {
+   "start": 2661.38,
+   "end": 2682.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the most important challenges facing those who deny intelligent design (al-tasmim al-dhaki). It is as though this universe were designed for whose sake? Well? So that a human being might come into it, live in it and harness it to his purposes, my dear sir. Can natural selection (al-intikhab al-tabi'i) do this or can it not?",
+   "terms": [
+    "التصميم الذكي",
+    "الانتخاب الطبيعي",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2682.38,
+   "end": 2699.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, this will come up among the challenges confronting those who deny intelligent design. God willing, do not be in such a hurry. For those brothers who would like to consult a work on the scientific exegesis of the Qur'an, this is a valuable doctoral dissertation in the field, my dear friends.",
+   "terms": [
+    "التصميم الذكي",
+    "التفسير العلمي للقرآن",
+    "رسالة دكتوراه"
+   ]
+  },
+  {
+   "start": 2699.38,
+   "end": 2718.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Tafsir al-'Ilmi lil-Qur'an fi al-Mizan. To do this man justice, the book is exceedingly useful, my dear friends, exceedingly so. First, he explains the Qur'an's position on science, the emergence of scientific exegesis, and scientific exegesis between its proponents and opponents.",
+   "terms": [
+    "التفسير العلمي للقرآن في الميزان",
+    "موقف القرآن من العلم",
+    "نشأة التفسير العلمي"
+   ]
+  },
+  {
+   "start": 2718.38,
+   "end": 2735.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he discusses the best-known classical and modern exegetes who have engaged in scientific exegesis. He begins with Abu Hamid al-Ghazali, Fakhr al-Din al-Razi, al-Sulami, al-Zarkashi and al-Suyuti. He says that these men, too, proceeded in accordance with the sciences available in their time.",
+   "terms": [
+    "أبو حامد الغزالي",
+    "فخر الدين الرازي",
+    "الزركشي",
+    "السيوطي"
+   ]
+  },
+  {
+   "start": 2735.38,
+   "end": 2754.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The most prominent proponents of scientific exegesis in the modern age who have taken it to excess. Who are they? Muhammad 'Abduh, Tantawi Jawhari, then 'Abd al-Rahman al-Kawakibi, 'Abd al-'Aziz Isma'il, Hanafi Ahmad, 'Abd al-Razzaq Nawfal and others.",
+   "terms": [
+    "محمد عبده",
+    "طنطاوي جوهري",
+    "عبد الرحمن الكواكبي",
+    "عبد الرزاق نوفل"
+   ]
+  },
+  {
+   "start": 2754.38,
+   "end": 2778.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The most prominent moderate proponents of scientific exegesis in the modern age. Muhammad Bakhit al-Muti'i, 'Abd al-Hamid ibn Badis, Muhammad Mustafa al-Maraghi, my dear sir, Muhammad 'Abd Allah Darraz, Wahid al-Din Khan, Mustafa Sadiq al-Rafi'i, Muhammad Ahmad al-Ghamrawi, Muhammad Jamal al-Din al-Afandi, Muhammad al-Tahir ibn 'Ashur, the author of the Qur'anic commentary, my dear sir, its author.",
+   "terms": [
+    "محمد بخيت المطيعي",
+    "عبد الحميد بن باديس",
+    "محمد مصطفى المراغي",
+    "محمد الطاهر بن عاشور"
+   ]
+  },
+  {
+   "start": 2778.38,
+   "end": 2792.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The most prominent opponents of scientific exegesis in ancient and modern times. He then surveys them all comprehensively in some five hundred and sixty pages, my dear sir. A very valuable book, my dear friends, in this field, brothers.",
+   "terms": [
+    "المعارضين للتفسير العلمي"
+   ]
+  },
+  {
+   "start": 2792.38,
+   "end": 2803.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you noticed that I spoke in general terms just now. I said, “What lends support,” and “Perhaps it constitutes evidence,” because this in itself requires a separate investigation in this field. Very well.",
+   "terms": []
+  },
+  {
+   "start": 2803.38,
+   "end": 2819.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, up to this point, my dear friends, we have given a picture—pay attention to me—we have given a brief picture of what, my dear friends? Of this observable universe before us. The question—keep your minds focused on what I am saying—the question is this.",
+   "terms": [
+    "الكون المرصود"
+   ]
+  },
+  {
+   "start": 2819.38,
+   "end": 2848.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can the theory of natural selection operating gradually over time, which Darwin advanced concerning living species, or the living organisms among which we live, explain to us this evolution or this vastness of the universe? Can it or can it not? Well?",
+   "terms": [
+    "نظرية الانتخاب الطبيعي",
+    "التدريج الزماني",
+    "دارون",
+    "الأنواع الحية"
+   ]
+  },
+  {
+   "start": 2848.38,
+   "end": 2866.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was one of the most important foundations of the Darwinian theory of evolution (nazariyyat al-tatawwur al-Darwiniyya), my dear friends? Natural selection. And on what foundations does natural selection rest, my dear friends? It rests on the struggle between species, does it not?",
+   "terms": [
+    "نظرية التطور الداروينية",
+    "الانتخاب الطبيعي",
+    "الصراع بين الأنواع"
+   ]
+  },
+  {
+   "start": 2866.38,
+   "end": 2869.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, survival of what?",
+   "terms": [
+    "البقاء"
+   ]
+  },
+  {
+   "start": 2869.38,
+   "end": 2870.38,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The fittest.",
+   "terms": [
+    "الأصلح"
+   ]
+  },
+  {
+   "start": 2870.38,
+   "end": 2882.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of the strongest and the fittest, my dear friends, and adaptation to the environment. That strongest one is adapted to the environment. With these laws, can we say that a struggle took place between what?",
+   "terms": [
+    "الأقوى والأصلح",
+    "تكيف البيئة",
+    "البيئة",
+    "تصارع"
+   ]
+  },
+  {
+   "start": 2882.45,
+   "end": 2898.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Galaxies, so that those galaxies survived. Of course, we have no extinct galaxies, my dear sir. If we do have extinct galaxies, meaning galaxies that have perished, we must ascertain whether this was the cause or not. Look at what he says in answer to the question with which we began our discussion, my dear friends. Pay close attention.",
+   "terms": [
+    "المجرات",
+    "مجرات منقرضة"
+   ]
+  },
+  {
+   "start": 2898.45,
+   "end": 2919.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does he say, my dear friends? What does Paul Davies say in his book al-Ja'iza al-Kawniyya al-Kubra? On page 236, he says, “In astronomy and cosmology, design is clearly apparent.”",
+   "terms": [
+    "بول ديفيز",
+    "الجائزة الكونية الكبرى",
+    "علم الفلك",
+    "علم الكونيات"
+   ]
+  },
+  {
+   "start": 2919.45,
+   "end": 2940.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that if, in the case of living organisms and living species, the question of intelligent design (al-tasmim al-dhaki) is characterized by what? By a certain degree of ambiguity. But when we come to astronomy and cosmology, what happens to the case for intelligent design? It becomes stronger, very clear indeed, very clear indeed.",
+   "terms": [
+    "الأحياء",
+    "الأنواع الحية",
+    "التصميم الذكي",
+    "الكونيات"
+   ]
+  },
+  {
+   "start": 2940.45,
+   "end": 2961.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Clearly apparent when discussing the laws of physics and the overall arrangement of the universe, particularly with regard to…” God willing, we shall examine this in detail. For now, I am merely mentioning the topic. “…with regard to the question of fine-tuning (al-dabt al-daqiq) and suitability for supporting life,”",
+   "terms": [
+    "قوانين الفيزياء",
+    "الترتيب الكلي للكون",
+    "الضبط الدقيق",
+    "الملاءمة لاستضافة الحياة"
+   ]
+  },
+  {
+   "start": 2961.45,
+   "end": 2976.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“which I discuss within the pages of this book.” Indeed, that is its very title. It is clear, my dear friends. Look, “The Enigma of the Universe's Suitability for Life.” It is as though this universe had been designed for what purpose? So that life might exist within it. Very well.",
+   "terms": [
+    "لغز ملاءمة الكون للحياة",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2976.45,
+   "end": 2992.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Here the argument from design (hujjat al-tasmim) stands up remarkably well to the assault that Darwinism (al-Darwiniyya) launches against it.” Is that clear now or not? He says that if they were able to achieve a victory,",
+   "terms": [
+    "حجة التصميم",
+    "الداروينية"
+   ]
+  },
+  {
+   "start": 2992.45,
+   "end": 3011.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the proponents of the theory of Darwinian evolution, in the domain of living species, can they do so here or not? They cannot. “For it is impossible to adopt the Darwinian mechanism…” See how precise this man is! Are you paying attention or not? He does not say “Darwinian evolution.” What does he say?",
+   "terms": [
+    "نظرية التطور الدارويني",
+    "الأنواع الحية",
+    "الآلية الداروينية"
+   ]
+  },
+  {
+   "start": 3011.45,
+   "end": 3024.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because Darwin was not the originator of the theory of evolution. What did he originate? The particular mechanism of evolution. See how precise he is! Is that clear, my dear friends?",
+   "terms": [
+    "داروين",
+    "نظرية التطور",
+    "الآلية الخاصة بالتطور"
+   ]
+  },
+  {
+   "start": 3024.45,
+   "end": 3042.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For it is impossible…” As for this book, I really did read it very carefully. There are many passages containing physical and mathematical equations and the like that I was unable to grasp. Nevertheless, I read this book meticulously, word for word, because it really is a useful book, particularly the discussions relevant to our own inquiry.",
+   "terms": [
+    "معادلات فيزيائية ورياضية"
+   ]
+  },
+  {
+   "start": 3042.45,
+   "end": 3057.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Here the argument from design stands up remarkably well to the assault that Darwinism launches against it, for the Darwinian mechanism of variation and selection cannot readily be adopted in cosmology.”",
+   "terms": [
+    "حجة التصميم",
+    "الآلية الداروينية",
+    "التنوع والانتخاب",
+    "علم الكونيات"
+   ]
+  },
+  {
+   "start": 3057.45,
+   "end": 3073.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There is no battle for survival in which universes, red in tooth and claw, fight one another,” my dear sir. Redshift, my dear sir! “Universes that pass on their successful traits to infant universes.”",
+   "terms": [
+    "معركة للبقاء",
+    "الأكوان",
+    "السمات الناجحة",
+    "أكوان رضيعة"
+   ]
+  },
+  {
+   "start": 3073.45,
+   "end": 3089.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, we know that over there, my dear sir, genes exist. What do they transmit? Through them, those traits are transmitted to subsequent generations. “And there is no competition for resources,” such that we could speak of a struggle for what? A struggle for survival.",
+   "terms": [
+    "الجينات",
+    "أجيال لاحقة",
+    "الموارد",
+    "صراع من أجل البقاء"
+   ]
+  },
+  {
+   "start": 3089.45,
+   "end": 3106.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There is no competition for resources or struggle in which some universes devour other universes.” As happens where? Among living species. “It could be argued that in the eternal inflation version of the multiverse theory…”",
+   "terms": [
+    "الأنواع الحية",
+    "التضخم الأبدي",
+    "نظرية تعدد الأكوان"
+   ]
+  },
+  {
+   "start": 3106.45,
+   "end": 3125.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he is very much inclined toward this theory, namely that there is no single universe. Rather, what exists? All that we have discovered thus far, ten billion light-years, and he says, where are we still? Within our own universe. Are there other universes? He says there are infinitely many universes.",
+   "terms": [
+    "تعدد الأكوان",
+    "سنة ضوئية",
+    "أكوان لا متناهية"
+   ]
+  },
+  {
+   "start": 3125.45,
+   "end": 3140.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, on what evidence? That is a separate discussion. God Almighty willing, perhaps we shall have the opportunity to examine it. He says, “It could be argued that in the eternal inflation version of the multiverse theory, victory goes to",
+   "terms": [
+    "التضخم الأبدي",
+    "نظرية تعدد الأكوان"
+   ]
+  },
+  {
+   "start": 3140.45,
+   "end": 3158.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the empty, featureless regions lying between the bubbles of universes, where inflation has never ceased. That is, if victory means acquiring a larger expanse of space.”",
+   "terms": [
+    "فقاعات الأكوان",
+    "التضخم",
+    "الفضاء"
+   ]
+  },
+  {
+   "start": 3158.45,
+   "end": 3173.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. To sum it all up, my dear Mr. Davies, what is your view? He says, “But it is clear that Darwinism is not the appropriate conceptual framework in which to seek an explanation for the appearance of design in the universe.”",
+   "terms": [
+    "ديفيز",
+    "الداروينية",
+    "الإطار الفكري",
+    "مظهر التصميم"
+   ]
+  },
+  {
+   "start": 3173.45,
+   "end": 3187.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this mechanism still work here or does it not, my dear sir? Of course, let it be known to you that he is not an advocate of intelligent design. I mean, in all honesty, I would not want to suggest that he is ideologically committed and wants to defend intelligent design. No. God Almighty willing, we shall come to that later.",
+   "terms": [
+    "الآلية",
+    "التصميم الذكي",
+    "مؤدلج"
+   ]
+  },
+  {
+   "start": 3187.45,
+   "end": 3204.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the end of the book, my dear sir, he sets out the existing theories concerning the multiplicity of universes. For those brothers who wish to consult it, it is exceedingly valuable, my dear sir, exceedingly valuable. At the end of the book, he presents the fundamental explanations for the beginning of the universe.",
+   "terms": [
+    "تعدد الأكوان",
+    "التفسيرات الجوهرية",
+    "بداية الكون"
+   ]
+  },
+  {
+   "start": 3204.45,
+   "end": 3222.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, the absurd universe, the unique universe, the multiverse, intelligent design, the self-explanatory universe, the illusory universe, and none of the above. Seven theories, my dear sir, concerning the beginning of what? The beginning of the universe.",
+   "terms": [
+    "الكون العبثي",
+    "الكون المتفرد",
+    "الكون المتعدد",
+    "الكون المفسر لذاته"
+   ]
+  },
+  {
+   "start": 3222.45,
+   "end": 3237.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He himself inclines away from the theory of intelligent design and toward what? Toward another theory. Nevertheless, he asks whether Darwinism is of any use to us here or not, my dear sir. It is of no use. Our discussion will continue in the next episode.",
+   "terms": [
+    "نظرية التصميم الذكي",
+    "الداروينية"
+   ]
+  },
+  {
+   "start": 3237.45,
+   "end": 3239.45,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, the Lord of all worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3239.45,
+   "end": 3246.85,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Outro music]",
+   "terms": []
+  }
+ ]
+}

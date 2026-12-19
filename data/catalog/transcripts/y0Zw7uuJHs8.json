@@ -1,0 +1,3051 @@
+{
+ "id": "y0Zw7uuJHs8",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-18T22:24:22.086293Z",
+ "duration": 3317.66,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.6599894999999,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T22:24:22.086293Z",
+   "problem": null,
+   "segment_count": 65
+  },
+  {
+   "start": 720.6599894999999,
+   "end": 1439.3584895,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T22:24:22.086293Z",
+   "problem": null,
+   "segment_count": 49
+  },
+  {
+   "start": 1439.3584895,
+   "end": 2153.8549270000003,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T22:24:22.086293Z",
+   "problem": null,
+   "segment_count": 64
+  },
+  {
+   "start": 2153.8549270000003,
+   "end": 2870.959833,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T22:24:22.086293Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 2870.959833,
+   "end": 3317.66,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T22:24:22.086293Z",
+   "problem": null,
+   "segment_count": 33
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Introductory sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 26.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 26.0,
+   "end": 30.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 55.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our previous discussion, we reached the conclusion that the Noble Qur'an establishes a truth about which there can be no doubt whatsoever. That truth is that God, glorified and exalted is He, directly appointed a vicegerent (khalifa) for Himself and taught him the divine names (al-asma' al-ilahiyya).",
+   "terms": [
+    "القرآن الكريم",
+    "خليفة",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 55.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names.” [al-Baqara 2:31]",
+   "terms": [
+    "آدم",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 72.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then He made this vicegerent an intermediary (wasita) in teaching the angels.",
+   "terms": [
+    "الخليفة",
+    "واسطة",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 72.0,
+   "end": 90.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The principle we derive from this blessed verse and the verses to which we referred in our previous discussion is that the order of creation and the order of divine appointment (al-ja'l al-ilahi) are founded upon the principle of the One (qa'idat al-wahid).",
+   "terms": [
+    "نظام الخلق",
+    "الجعل الإلهي",
+    "قاعدة الواحد"
+   ]
+  },
+  {
+   "start": 90.0,
+   "end": 97.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, He appointed a vicegerent and taught him everything. Then He said,",
+   "terms": [
+    "خليفة"
+   ]
+  },
+  {
+   "start": 97.0,
+   "end": 102.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O Adam, inform them of their names.” [al-Baqara 2:33]",
+   "terms": [
+    "آدم",
+    "أسمائهم"
+   ]
+  },
+  {
+   "start": 102.0,
+   "end": 117.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, this is the theory of the intermediary of emanation (wasitat al-fayd) upheld by the mystics ('urafa'). For the verse in Surat al-Baqara is clear, as are the other verses we examined.",
+   "terms": [
+    "واسطة الفيض",
+    "العرفاء",
+    "سورة البقرة"
+   ]
+  },
+  {
+   "start": 117.0,
+   "end": 135.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, as far as the theory is concerned, my dear friends, the Qur'an has indicated this theory, namely that there is a vicegerent who was appointed without any intermediary and who learned all the divine names without any intermediary.",
+   "terms": [
+    "الخليفة",
+    "مجعول",
+    "بلا واسطة",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 135.0,
+   "end": 147.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then this appointed being became an intermediary for teaching whom? For teaching others. This is what we derive from the Qur'anic verses.",
+   "terms": [
+    "المجعول",
+    "واسطة",
+    "الآيات القرآنية"
+   ]
+  },
+  {
+   "start": 147.0,
+   "end": 164.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, we raised the following question in our previous discussion. Who, then, is this intermediary? The Noble Qur'an has not clearly explained who this intermediary is. Who is the one directly appointed as vicegerent?",
+   "terms": [
+    "الواسطة",
+    "القرآن الكريم",
+    "المجعول",
+    "خليفة"
+   ]
+  },
+  {
+   "start": 164.0,
+   "end": 168.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, I am appointing a vicegerent on earth.” [al-Baqara 2:30]",
+   "terms": [
+    "إني جاعل",
+    "خليفة"
+   ]
+  },
+  {
+   "start": 168.0,
+   "end": 179.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I do not wish to enter into another discussion, namely why the Noble Qur'an sometimes uses the expression “Indeed, I” (inni), while in other passages the Qur'an uses “Indeed, We” (inna).",
+   "terms": [
+    "القرآن الكريم",
+    "إني",
+    "إنا"
+   ]
+  },
+  {
+   "start": 179.0,
+   "end": 183.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We sent it down on the Night of Decree.” [al-Qadr 97:1]",
+   "terms": [
+    "إنا أنزلناه",
+    "ليلة القدر"
+   ]
+  },
+  {
+   "start": 183.0,
+   "end": 198.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, We” occurs frequently in the Qur'an. “Indeed, I” also occurs. This verse says “Indeed, I.” What does it not say? “Indeed, We.” Now, there are several explanations. Among the principal explanations that have been offered is the following.",
+   "terms": [
+    "إنا",
+    "إني",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 198.0,
+   "end": 209.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They have said that whenever the Noble Qur'an says “Indeed, I,” it means without an intermediary. And whenever it says “Indeed, We,” what does it mean? It means through an intermediary.",
+   "terms": [
+    "إني",
+    "إنا",
+    "بلا واسطة",
+    "مع الواسطة"
+   ]
+  },
+  {
+   "start": 209.0,
+   "end": 213.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We sent it down on the Night of Decree.” [al-Qadr 97:1]",
+   "terms": [
+    "إنا أنزلناه",
+    "ليلة القدر"
+   ]
+  },
+  {
+   "start": 213.0,
+   "end": 219.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, it is clear that the Qur'an did not descend without an intermediary. It descended through the intermediary of the one entrusted with revelation (amin al-wahy), for example.",
+   "terms": [
+    "القرآن",
+    "واسطة",
+    "أمين الوحي"
+   ]
+  },
+  {
+   "start": 219.0,
+   "end": 222.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We have granted you al-Kawthar.” [al-Kawthar 108:1]",
+   "terms": [
+    "الكوثر"
+   ]
+  },
+  {
+   "start": 222.0,
+   "end": 223.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise,",
+   "terms": []
+  },
+  {
+   "start": 223.0,
+   "end": 227.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, it is We who sent down the Reminder, and We shall surely preserve it.” [al-Hijr 15:9]",
+   "terms": [
+    "الذكر",
+    "حافظون"
+   ]
+  },
+  {
+   "start": 227.0,
+   "end": 232.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on. You will find that all of this involves intermediaries, unlike this verse, which says,",
+   "terms": [
+    "الوسائط"
+   ]
+  },
+  {
+   "start": 232.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, I am appointing a vicegerent on earth.” [al-Baqara 2:30]",
+   "terms": [
+    "إني جاعل",
+    "خليفة"
+   ]
+  },
+  {
+   "start": 235.0,
+   "end": 246.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, the theory of mediation can be derived from His use of the expressions “Indeed, I” and “Indeed, We.”",
+   "terms": [
+    "نظرية الواسطة",
+    "إني",
+    "إنا"
+   ]
+  },
+  {
+   "start": 246.0,
+   "end": 266.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the concrete referent (misdaq), my dear friends, concerning the actual identity of this vicegerent, there are numerous narrations (riwayat), my dear friends. The overwhelming majority of these narrations come from the principal sources among the works of the Sunnis (Ahl al-Sunna).",
+   "terms": [
+    "المصداق",
+    "الخليفة",
+    "الروايات",
+    "أهل السنة"
+   ]
+  },
+  {
+   "start": 266.0,
+   "end": 280.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And where these narrations occur in our books, where have they generally come from? They have come from Sunni sources. Moreover, generally speaking, those who transmitted these narrations are themselves opposed to the mystics, my dear friends.",
+   "terms": [
+    "مصادر أهل السنة",
+    "الروايات",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 280.0,
+   "end": 297.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am not saying that they were themselves mystics who fabricated narrations of this kind. Generally speaking, do they have connections and good relations with the mystics who uphold the theory of emanation (fayd) and mediation in emanation, or do they not? They do not.",
+   "terms": [
+    "العرفاء",
+    "نظرية الفيض",
+    "الواسطة في الفيض"
+   ]
+  },
+  {
+   "start": 297.0,
+   "end": 313.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For this reason, God Almighty willing, I shall try to examine them quickly, because the narrations are numerous and their sources are varied. I shall therefore try to condense the matter into a single discussion. Otherwise, this will not be a technical investigation in the full sense of the term.",
+   "terms": [
+    "الروايات",
+    "مصادرها",
+    "بحث فني"
+   ]
+  },
+  {
+   "start": 313.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first narration, my dear friends, appears in Tafsir al-Tabari, my dear friends, volume nineteen, page twenty-three, in the commentary on the seventh verse of Surat al-Ahzab. For the verse says,",
+   "terms": [
+    "تفسير الطبري",
+    "سورة الأحزاب",
+    "الرواية الأولى"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 335.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And when We took from the prophets their covenant.” [al-Ahzab 33:7]",
+   "terms": [
+    "النبيين",
+    "ميثاقهم"
+   ]
+  },
+  {
+   "start": 335.0,
+   "end": 337.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention.",
+   "terms": []
+  },
+  {
+   "start": 337.0,
+   "end": 339.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And from you and from Noah.” [al-Ahzab 33:7]",
+   "terms": [
+    "منك",
+    "نوح"
+   ]
+  },
+  {
+   "start": 339.0,
+   "end": 346.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus it placed the Noble Prophet (peace be upon him and his family) before the other prophets of steadfast resolve (ulu al-'azm). It said,",
+   "terms": [
+    "النبي الأكرم",
+    "أنبياء أولي العزم"
+   ]
+  },
+  {
+   "start": 346.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And from you and from Noah,” and so on. [al-Ahzab 33:7]",
+   "terms": [
+    "نوح"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 362.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “And it was related to us…” The narration runs as follows. “Bishr narrated to us, saying that Yazid narrated to us, saying that Sa'id narrated to us, on the authority of Qatada,” concerning His words, “And when We took…”",
+   "terms": [
+    "بشر",
+    "يزيد",
+    "سعيد",
+    "قتادة"
+   ]
+  },
+  {
+   "start": 362.0,
+   "end": 376.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “It was related to us that the Prophet of God (peace be upon him and his family) used to say, ‘I was the first of the prophets in creation and the last of them to be sent forth.’”",
+   "terms": [
+    "نبي الله",
+    "أول الأنبياء",
+    "الخلق",
+    "البعث"
+   ]
+  },
+  {
+   "start": 376.0,
+   "end": 392.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, “I was the first of the prophets.” He does not mean first in the sequence of prophets, because the first of the prophets was not he, but Adam, the father of humankind. So here, when he adds the qualification “in creation,” what does that mean in terms of emanation? The first emanated being (al-sadir al-awwal).",
+   "terms": [
+    "آدم",
+    "أبو البشر",
+    "الخلق",
+    "الصادر الأول"
+   ]
+  },
+  {
+   "start": 392.0,
+   "end": 402.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Likewise, there is another narration. When Qatada recited this verse, he said, “The Prophet of God was among the very first of the prophets in creation.”",
+   "terms": [
+    "قتادة",
+    "نبي الله",
+    "النبيين",
+    "الخلق"
+   ]
+  },
+  {
+   "start": 402.0,
+   "end": 414.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first narration, my dear friends. The second narration is also in Tafsir al-Tabari. Of course, my dear friends should bear in mind that I no longer have time to cite all the sources that transmitted the narration.",
+   "terms": [
+    "الرواية الأولى",
+    "الرواية الثانية",
+    "تفسير الطبري"
+   ]
+  },
+  {
+   "start": 414.0,
+   "end": 428.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The footnote says that it appears in al-Durr al-Manthur, as well as in al-Tabaqat, al-Bidaya wa-l-Nihaya, and so on. The brethren can consult these themselves, God willing. Otherwise, if we wished to examine each one and everyone who transmitted the narration…",
+   "terms": [
+    "الدر المنثور",
+    "الطبقات",
+    "البداية والنهاية"
+   ]
+  },
+  {
+   "start": 428.0,
+   "end": 444.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We try, as far as we can, to identify the earliest person to transmit the narration among the authoritative sources. The second narration, my dear friends, is also in Tafsir al-Tabari, volume fourteen, page four hundred and thirty-three.",
+   "terms": [
+    "المصادر المعتبرة",
+    "الرواية الثانية",
+    "تفسير الطبري"
+   ]
+  },
+  {
+   "start": 444.0,
+   "end": 457.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narration there, my dear friends, concerns the night of the Ascension (mi'raj), for those brethren who wish to consult it under the night of the Ascension. The narration, as you know, is very long, and we do not have time to examine it now. But at its conclusion, He says,",
+   "terms": [
+    "ليلة المعراج",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 457.0,
+   "end": 466.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And I made you the first of the prophets in creation and the last of them to be sent forth.”",
+   "terms": [
+    "أول النبيين",
+    "خلقاً",
+    "بعثاً"
+   ]
+  },
+  {
+   "start": 466.0,
+   "end": 480.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Page four hundred and thirty-three, under the first verse of Surat al-Isra', which concerns what? The Ascension. Now, is this narration reliable (mu'tabara), or is it unreliable?",
+   "terms": [
+    "سورة الإسراء",
+    "المعراج",
+    "الرواية",
+    "معتبرة"
+   ]
+  },
+  {
+   "start": 480.0,
+   "end": 498.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, the eminent scholar al-Albani included this narration in Silsilat al-Ahadith al-Da'ifa wa-l-Mawdu'a, volume two, page one hundred and fifteen, narration number six hundred and sixty-one.",
+   "terms": [
+    "العلامة الألباني",
+    "سلسلة الأحاديث الضعيفة والموضوعة"
+   ]
+  },
+  {
+   "start": 498.0,
+   "end": 503.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I was the first of the prophets in creation and the last of them to be sent forth.”",
+   "terms": [
+    "أول النبيين",
+    "الخلق",
+    "البعث"
+   ]
+  },
+  {
+   "start": 503.0,
+   "end": 516.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Weak” (da'if). What is the reason for its weakness, my dear friends? There are two defects ('ilal). Pay close attention to what I say. The first defect is that al-Hasan al-Basri appears in the chain of transmission (sanad), my dear sir.",
+   "terms": [
+    "ضعيف",
+    "علتان",
+    "السند",
+    "الحسن البصري"
+   ]
+  },
+  {
+   "start": 516.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for al-Hasan al-Basri, my dear sir, there is a very extensive and lengthy debate over whether al-Hasan al-Basri was a practitioner of concealment in transmission (mudallis) or not. It is a detailed discussion that I do not wish to enter into now.",
+   "terms": [
+    "الحسن البصري",
+    "مدلس"
+   ]
+  },
+  {
+   "start": 528.0,
+   "end": 544.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fundamentally, you should know that concealment in transmission (tadlis) is not always grounds for declaring what weak? For declaring a narration weak. Otherwise, al-Bukhari is full of narrations of what kind? Of course, this is not confined to al-Bukhari. Hadith collections generally contain a great deal of concealment in transmission, my dear sir.",
+   "terms": [
+    "التدليس",
+    "تضعيف الرواية",
+    "البخاري",
+    "كتب الحديث"
+   ]
+  },
+  {
+   "start": 544.0,
+   "end": 556.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether they belong to this side or that side. The point is that the first defect is the presence of whom in the chain of transmission? The presence of al-Hasan, my dear friends.",
+   "terms": [
+    "العلة الأولى",
+    "السند",
+    "الحسن"
+   ]
+  },
+  {
+   "start": 556.0,
+   "end": 561.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Qatada, on the authority of al-Hasan, on the authority of Abu Hurayra, attributed to the Prophet” (marfu'an).",
+   "terms": [
+    "قتادة",
+    "الحسن",
+    "أبو هريرة",
+    "مرفوعاً"
+   ]
+  },
+  {
+   "start": 561.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, when “al-Hasan” is mentioned, who is generally meant? Al-Hasan al-Basri. This is another useful clue. Remember it as a parenthetical observation. If you find in al-Tusi's exegesis (tafsir), my dear sir, “on the authority of al-Hasan, on the authority of al-Hasan,” who is meant by that? Al-Hasan al-Basri.",
+   "terms": [
+    "الحسن",
+    "الحسن البصري",
+    "تفسير الطوسي",
+    "قرينة"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 585.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if the narrations of al-Hasan al-Basri are weak, what would that make what he transmits? Weak. In any event,",
+   "terms": [
+    "روايات الحسن البصري",
+    "ضعيفة"
+   ]
+  },
+  {
+   "start": 585.0,
+   "end": 603.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the second issue, or the second problem in the chain of transmission, is the presence of Sa'id ibn Bashir, my dear friends. Sa'id ibn Bashir, my dear friends—pay close attention to what I say. As for Sa'id ibn Bashir, one of the eminent scholars, who is…",
+   "terms": [
+    "السند",
+    "سعيد بن بشير"
+   ]
+  },
+  {
+   "start": 603.0,
+   "end": 611.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, given how many books we have here today, my dear sir… Earlier…",
+   "terms": []
+  },
+  {
+   "start": 611.0,
+   "end": 620.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sa'id ibn Bashir, my dear sir. In Taqrib al-Tahdhib by Ibn Hajar al-'Asqalani, he describes him in the following terms. Pay close attention.",
+   "terms": [
+    "سعيد بن بشير",
+    "تقريب التهذيب",
+    "ابن حجر العسقلاني"
+   ]
+  },
+  {
+   "start": 620.0,
+   "end": 632.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He describes him as “Sa'id ibn Bashir al-Azdi.” He says, “He was originally from Basra or Wasit. Weak.” Weak.",
+   "terms": [
+    "سعيد بن بشير الأزدي",
+    "البصرة",
+    "واسط",
+    "ضعيف"
+   ]
+  },
+  {
+   "start": 632.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book—I recommend it to those dear friends who are engaged in investigations of this kind. For this book, Taqrib al-Tahdhib by Ibn Hajar al-'Asqalani, there is a work entitled Tahrir Taqrib al-Tahdhib,",
+   "terms": [
+    "تقريب التهذيب",
+    "ابن حجر العسقلاني",
+    "تحرير تقريب التهذيب"
+   ]
+  },
+  {
+   "start": 646.0,
+   "end": 661.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which was prepared by Bashshar 'Awwad Ma'ruf, one of the foremost researchers in the criticism and accreditation of narrators (al-jarh wa-l-ta'dil), and Shaykh Shu'ayb al-Arna'ut, who is also one of the leading authorities in the criticism and accreditation of narrators. Both are contemporary scholars.",
+   "terms": [
+    "بشار عواد معروف",
+    "الجرح والتعديل",
+    "شعيب الأرناؤوط"
+   ]
+  },
+  {
+   "start": 661.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did these two men annotate? Taqrib al-Tahdhib. They annotated the Taqrib and said that not everyone Ibn Hajar al-'Asqalani described as weak is actually what? Weak. Nor is everyone he described as trustworthy (thiqa) or strong (qawi) necessarily so.",
+   "terms": [
+    "تقريب التهذيب",
+    "ابن حجر العسقلاني",
+    "ثقة",
+    "قوي"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 694.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one such instance. He says, “Rather, he is weak, but his reports may be taken into consideration for corroboration” (yu'tabaru bihi). So, granted, he is weak, but can he be relied upon or can he not? He can be relied upon.",
+   "terms": [
+    "ضعيف",
+    "يعتبر به",
+    "الاعتماد عليه"
+   ]
+  },
+  {
+   "start": 694.0,
+   "end": 706.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Yes, many scholars declared him weak, but Shu'ba accredited him as trustworthy. Al-Bazzar said, ‘He is acceptable. There is nothing objectionable about him. His hadith is good (hasan al-hadith).’”",
+   "terms": [
+    "شعبة",
+    "البزار",
+    "وثقه",
+    "حسن الحديث"
+   ]
+  },
+  {
+   "start": 706.0,
+   "end": 720.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Abu Hatim and Abu Zur'a said, ‘In our estimation, he occupies the rank of a truthful narrator.’ Ibn Abi Hatim said, ‘I asked them both, “May his hadith be adduced as evidence?” They both replied, “His hadith may be adduced as evidence…”’”",
+   "terms": [
+    "أبو حاتم",
+    "أبو زرعة",
+    "ابن أبي حاتم",
+    "يحتج بحديثه"
+   ]
+  },
+  {
+   "start": 720.66,
+   "end": 735.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This is a shaykh whose hadith may be recorded,” and so forth. Then, ultimately, they say that, yes, if corroborating testimony (shahid) and supporting evidence can be found for it, then what can be done with the hadith? It can be relied upon.",
+   "terms": [
+    "شيخ",
+    "الحديث",
+    "شاهد",
+    "مؤيد"
+   ]
+  },
+  {
+   "start": 735.66,
+   "end": 760.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one aspect of the matter. Unfortunately, however, al-Albani did not mention any of these considerations. He merely said, “Sa'id ibn Bashir. Al-Hafiz said, ‘Weak.’” But what about those who accredited him as trustworthy? This shows you that al-Albani, too, is consistently selective. That is, he exercises his own judgment. If he considers someone weak, he says so. But does he refer to those who accredited him as trustworthy or does he not? He does not.",
+   "terms": [
+    "الألباني",
+    "سعيد بن بشير",
+    "الحافظ",
+    "ضعيف"
+   ]
+  },
+  {
+   "start": 760.66,
+   "end": 778.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is another instance, my dear friends. It is in the second volume, my dear friends. This book consists of four volumes. It is a very important book, my dear friends. Volume two, page 23, biographical entry number 2,276. The brothers can consult it. That is the first point.",
+   "terms": [
+    "الترجمة"
+   ]
+  },
+  {
+   "start": 778.66,
+   "end": 793.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Secondly, pay close attention. Secondly, there is a general accreditation (tawthiq), or endorsement, of the hadiths transmitted by al-Tabari. This is an important point, my dear friends.",
+   "terms": [
+    "توثيق",
+    "تأييد عام",
+    "الأحاديث",
+    "الطبري"
+   ]
+  },
+  {
+   "start": 793.66,
+   "end": 814.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, a number of eminent Sunni scholars say that there is no fabricated hadith (hadith makdhub) where? In al-Tabari's work of Qur'anic exegesis (tafsir). Among them is Ibn Taymiyya, my dear friends. So pay close attention. Anyone who wishes to engage in argumentation (ihtijaj) must have these underlying principles at his disposal.",
+   "terms": [
+    "أهل السنة",
+    "حديث مكذوب",
+    "تفسير الطبري",
+    "ابن تيمية"
+   ]
+  },
+  {
+   "start": 814.66,
+   "end": 834.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ibn Taymiyya, my dear friends, in volume thirteen, page 361, of Majmu' al-Fatawa, that is, page 361, uses the following words there. His words are as follows. He says...",
+   "terms": [
+    "ابن تيمية",
+    "مجموع الفتاوى"
+   ]
+  },
+  {
+   "start": 834.66,
+   "end": 854.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His words are, “And it,” meaning al-Tabari's exegesis, “what is transmitted from the exegesis of Muhammad ... and it is among the most eminent and most highly esteemed works of exegesis.” Whose exegesis does he mean? Al-Tabari's exegesis. Among the most eminent and most highly esteemed works of exegesis.",
+   "terms": [
+    "تفسير الطبري",
+    "محمد",
+    "التفاسير"
+   ]
+  },
+  {
+   "start": 854.66,
+   "end": 873.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then we come to page 385, where he is asked a question. He says, “As for the works of exegesis available to people, the soundest of them is the exegesis of Muhammad ibn Jarir al-Tabari.” This is on page 385 of this thirty-seven-volume edition.",
+   "terms": [
+    "التفاسير",
+    "محمد بن جرير الطبري"
+   ]
+  },
+  {
+   "start": 873.66,
+   "end": 888.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For he cites the views of the early generations (salaf) with firmly established chains of transmission (asanid). His work contains no illegitimate innovation (bid'a), and he does not transmit from narrators who stand accused.”",
+   "terms": [
+    "السلف",
+    "الأسانيد الثابتة",
+    "بدعة",
+    "المتهمين"
+   ]
+  },
+  {
+   "start": 888.66,
+   "end": 909.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very good. In our terminology, my dear sir, this is a general accreditation of what book? According to their principles, of course. As far as we are concerned, are many of these reports acceptable or unacceptable? No, they are not acceptable. But I am speaking in the context of argumentation. In that context, what can we do? We can adduce al-Tabari's exegesis as evidence against them, my dear friends. That is the first point.",
+   "terms": [
+    "توثيق عام",
+    "مبانيهم",
+    "الاحتجاج",
+    "تفسير الطبري"
+   ]
+  },
+  {
+   "start": 909.66,
+   "end": 932.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, my dear friends, in volume eighteen, page 26, he sets out a principle there, my dear friends, on page 26. Pay close attention. We must keep this principle firmly in mind. I shall refer to it later. I shall not refer to it now. I shall refer to it at the end.",
+   "terms": [
+    "مبنى"
+   ]
+  },
+  {
+   "start": 932.66,
+   "end": 936.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this is the first hadith. Which hadith, my dear friends? The hadith that says,",
+   "terms": [
+    "الحديث الأول"
+   ]
+  },
+  {
+   "start": 936.66,
+   "end": 943.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I was the first of the prophets to be created and the last of them” to be what? “To be sent forth.”",
+   "terms": [
+    "أول النبيين",
+    "خلقاً",
+    "بعثاً"
+   ]
+  },
+  {
+   "start": 943.66,
+   "end": 964.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, pay close attention, my dear friends, consider what one contemporary writer stated in his book Khasa'is al-Mustafa bayna al-Ghuluww wa-l-Jafa', where he said that this hadith is weak and cannot be relied upon. This is on page 70, my dear friends.",
+   "terms": [
+    "خصائص المصطفى بين الغلو والجفاء",
+    "ضعيف"
+   ]
+  },
+  {
+   "start": 964.66,
+   "end": 980.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The distinctive attribute ascribed to the Prophet by the extremists (ghulat), namely that he was the first of the prophets to be created,” and so forth. He says, “This is a weak hadith.” And the grounds for declaring it weak are those same two considerations to which we referred subsequently. This argument does not hold up.",
+   "terms": [
+    "النبي",
+    "الغلاة",
+    "أول النبيين",
+    "حديث ضعيف"
+   ]
+  },
+  {
+   "start": 980.66,
+   "end": 997.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second hadith. The second hadith, my dear friends, is one of the celebrated and well-known hadiths discussed by both Sunni and Shi'i scholars, my dear friends.",
+   "terms": [
+    "الحديث الثاني",
+    "علماء أهل السنة",
+    "الشيعة"
+   ]
+  },
+  {
+   "start": 997.66,
+   "end": 1012.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall quote this hadith for you, my dear friends, from the book al-Minah al-Makkiyya fi Sharh al-Hamziyya by Ibn Hajar al-Haytami, the author of the well-known al-Sawa'iq al-Muhriqa. There, my dear friends, he says, and pay close attention,",
+   "terms": [
+    "المنح المكية في شرح الهمزية",
+    "ابن حجر الهيتمي",
+    "الصواعق المحرقة"
+   ]
+  },
+  {
+   "start": 1012.66,
+   "end": 1027.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The hadith of 'Abd al-Razzaq, through his chain of transmission (sanad), from Jabir ibn 'Abd Allah al-Ansari, ‘O Messenger of God, tell me about the very first thing that God created, before all other things.’”",
+   "terms": [
+    "عبد الرزاق",
+    "السند",
+    "جابر بن عبد الله الأنصاري",
+    "أول شيء"
+   ]
+  },
+  {
+   "start": 1027.66,
+   "end": 1035.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean in our terminology, my dear sir, in the terminology of the gnostics ('urafa')? In their terminology, the first emanation (al-sadir al-awwal), my dear friends. It refers to this meaning.",
+   "terms": [
+    "العرفاء",
+    "الصادر الأول"
+   ]
+  },
+  {
+   "start": 1035.66,
+   "end": 1055.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Tell me, O Messenger of God, about the very first thing that God created before all other things.” He replied, “O Jabir, before all other things, God Most High created the light of your Prophet from His own light.”",
+   "terms": [
+    "رسول الله",
+    "جابر",
+    "نور نبيك",
+    "نوره"
+   ]
+  },
+  {
+   "start": 1055.66,
+   "end": 1058.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God is the Light of the heavens and the earth.” [al-Nur 24:35]",
+   "terms": [
+    "الله نور السماوات والأرض"
+   ]
+  },
+  {
+   "start": 1058.66,
+   "end": 1084.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So He created this existent, which is the light of the Prophet, how? As something derived from His own light. This narration (riwaya), my dear friends, appears on page 93 of al-Minah al-Makkiyya fi Sharh al-Hamziyya, page 93. The narration is, of course, lengthy, my dear friends, because all other creatures were created from what? They were created from this light. That is, it was the first emanation to proceed from Him, Most High.",
+   "terms": [
+    "نور النبي",
+    "الرواية",
+    "المنح المكية في شرح الهمزية",
+    "أول صادر"
+   ]
+  },
+  {
+   "start": 1084.66,
+   "end": 1103.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This narration, my dear friends, also appears in later sources, among them the commentary by the eminent scholar al-Zurqani on al-Mawahib al-Ladunniyya bi-l-Minah al-Muhammadiyya by the eminent scholar al-Qastallani. The former, al-Zurqani, wrote a commentary on al-Qastallani's book.",
+   "terms": [
+    "الزرقاني",
+    "المواهب اللدنية بالمنح المحمدية",
+    "القسطلاني"
+   ]
+  },
+  {
+   "start": 1103.66,
+   "end": 1109.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, in volume one, page 89, he transmits the narration,",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1109.66,
+   "end": 1117.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“O Jabir, God Most High created the light of your Prophet before all other things.”",
+   "terms": [
+    "جابر",
+    "نور نبيك"
+   ]
+  },
+  {
+   "start": 1117.66,
+   "end": 1129.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, “For this hadith, one should consult the Musannaf of 'Abd al-Razzaq, where the hadith is given in full,” my dear friends.",
+   "terms": [
+    "مصنف عبد الرزاق",
+    "الحديث"
+   ]
+  },
+  {
+   "start": 1129.66,
+   "end": 1150.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The problem is that everyone transmitted this narration from whom? From the Musannaf of 'Abd al-Razzaq, my dear sir. Yet all the critical editors who worked on the Musannaf, my dear friends, failed to find it where? In the Musannaf of 'Abd al-Razzaq.",
+   "terms": [
+    "مصنف عبد الرزاق",
+    "المحققين",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1150.66,
+   "end": 1173.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, whether this was deleted or not is unknown. Otherwise, all those who transmit it, including Ibn Hajar, also transmit it from what source? From the Musannaf, and so on. The point is that in a number of books, my dear friends, it is attributed to the Musannaf of 'Abd al-Razzaq. Yet the edition currently in print does not contain this hadith.",
+   "terms": [
+    "ابن حجر",
+    "المصنف",
+    "عبد الرزاق"
+   ]
+  },
+  {
+   "start": 1173.66,
+   "end": 1190.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The point, my dear friends, and stay with me here, is that this narration made its way from there into al-Bihar, my dear friends. Otherwise, in al-Bihar we have no narration from our own authoritative books pointing to this. The narration is found in al-Bihar, my dear friends,",
+   "terms": [
+    "الرواية",
+    "البحار",
+    "كتبنا المعتبرة"
+   ]
+  },
+  {
+   "start": 1190.66,
+   "end": 1207.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in volume twenty-five, page 22, my dear friends, in this edition, in the Book of the Imamate (imama), the chapter on the beginning of their creation. There he says, “Among these is what Jabir ibn 'Abd Allah narrated.” It is the very same narration to which we referred.",
+   "terms": [
+    "كتاب الإمامة",
+    "باب بدء خلقهم",
+    "جابر بن عبد الله"
+   ]
+  },
+  {
+   "start": 1207.66,
+   "end": 1222.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “I asked the Messenger of God, ‘What was the first thing that God Most High created?’ He replied, ‘The light of your Prophet, O Jabir. God created it and then created every good thing from it.’”",
+   "terms": [
+    "رسول الله",
+    "نور نبيك",
+    "جابر",
+    "كل خير"
+   ]
+  },
+  {
+   "start": 1222.66,
+   "end": 1237.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on to the end of the narration, which the brothers can consult. And from there, my dear friends, where else did the narration make its way? From there it made its way into al-Mizan by Sayyid al-Tabataba'i, my dear friends.",
+   "terms": [
+    "الرواية",
+    "الميزان",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 1237.66,
+   "end": 1248.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, if someone undertook a study, my dear sir, you would see just how many narrations have come from Sunni books and become Shi'i narrations, particularly in Tafsir al-Mizan.",
+   "terms": [
+    "أهل السنة",
+    "روايات الشيعة",
+    "تفسير الميزان"
+   ]
+  },
+  {
+   "start": 1248.66,
+   "end": 1267.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Relevant to the present discussion is what he narrated in al-Bihar from Jabir ibn 'Abd Allah, who said, ‘I said to the Messenger of God ...’” He says, “The reports conveying these meanings are numerous and mutually corroborative (mutadafira),” and so on. Volume one of al-Mizan, page 121. This, too, my dear friends, is the second hadith.",
+   "terms": [
+    "البحار",
+    "جابر بن عبد الله",
+    "متضافرة",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 1267.66,
+   "end": 1288.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third hadith, my dear friends. As for this hadith, my dear friends, its chain of transmission can be established as sound. That is, do we have a problem with its chain of transmission or do we not? There is no problem with its chain of transmission. But it has come down to us in several formulations, not just one.",
+   "terms": [
+    "الحديث الثالث",
+    "السند",
+    "صيغ متعددة"
+   ]
+  },
+  {
+   "start": 1288.66,
+   "end": 1306.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does this establish for us? Were they essentially transmitting to us the exact words or the meaning (al-naql bi-l-ma'na), my dear friends? The substance is one and the same, but what about the wording? It varies. That is why we shall mention some of these formulations.",
+   "terms": [
+    "بالألفاظ",
+    "بالمعنى",
+    "المضمون",
+    "الصيغ"
+   ]
+  },
+  {
+   "start": 1306.66,
+   "end": 1329.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first formulation, my dear friends, is what appears in the Musannaf of Ibn Abi Shayba. Of course, when I quote these sources, my dear friends, they are generally the sources dating from the first, second and third centuries, which are the ones relied upon. Narrations that appeared later, or sources that appeared later, no longer carry that same evidentiary weight.",
+   "terms": [
+    "المصنف",
+    "ابن أبي شيبة",
+    "المصادر",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1329.66,
+   "end": 1345.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What appears in the Musannaf of Ibn Abi Shayba, who died in the year 235 of the Hijra, my dear friends, is in volume sixteen, page 491, my dear friends.",
+   "terms": [
+    "المصنف",
+    "ابن أبي شيبة",
+    "الهجرة"
+   ]
+  },
+  {
+   "start": 1345.66,
+   "end": 1360.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narration is lengthy, my dear friends. He says that this narration has numerous corroborating reports (shawahid), and there are extensive annotations. We do not have time to dwell on the chain of transmission, but the chain is sound by every criterion they employ. The narration concerns the verse,",
+   "terms": [
+    "الرواية",
+    "شواهد",
+    "السند"
+   ]
+  },
+  {
+   "start": 1360.66,
+   "end": 1365.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And when We took from the prophets their covenant, and from you and from Noah ...” [al-Ahzab 33:7]",
+   "terms": [
+    "النبيين",
+    "ميثاقهم",
+    "نوح"
+   ]
+  },
+  {
+   "start": 1365.66,
+   "end": 1376.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The Messenger of God (peace be upon him and his family) said, “Whenever the Prophet recited this verse, he would say, ‘In goodness, the beginning was made with me.’”",
+   "terms": [
+    "رسول الله",
+    "النبي",
+    "بُدئ بي في الخير"
+   ]
+  },
+  {
+   "start": 1376.66,
+   "end": 1390.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, with whom did existence (wujud) begin, my dear friends? But what expression did he use here? Goodness (khayr). Naturally, every existent is good, and every good is existence. So, according to this narration, the Messenger of God says,",
+   "terms": [
+    "الوجود",
+    "الخير",
+    "موجود",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1390.66,
+   "end": 1400.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narration is number 32,421, volume sixteen, page 491.",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1400.66,
+   "end": 1407.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“In goodness, the beginning was made with me, and I was the last of them” in what respect? “In being sent forth.”",
+   "terms": [
+    "بُدئ بي في الخير",
+    "البعث"
+   ]
+  },
+  {
+   "start": 1407.66,
+   "end": 1423.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first narration, or this formulation. The second formulation, my dear friends, is narration number 32,432, volume sixteen, page 498. From so-and-so, from so-and-so, from so-and-so, my dear friends. He says,",
+   "terms": [
+    "الصيغة الثانية",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1423.66,
+   "end": 1431.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Indeed, I was sent forth.” Pay close attention. “Indeed, I was sent forth as a seal.”",
+   "terms": [
+    "بُعثت",
+    "خاتماً"
+   ]
+  },
+  {
+   "start": 1431.66,
+   "end": 1435.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is clear. The seal of what? The Seal of the Prophets.",
+   "terms": [
+    "خاتم الأنبياء"
+   ]
+  },
+  {
+   "start": 1435.66,
+   "end": 1436.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And as an opener.”",
+   "terms": [
+    "فاتحاً"
+   ]
+  },
+  {
+   "start": 1436.66,
+   "end": 1439.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The opener of what? Well?",
+   "terms": [
+    "فاتح"
+   ]
+  },
+  {
+   "start": 1439.36,
+   "end": 1454.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No one can claim that he was the opener of the prophets. He was certainly not the opener of the prophets. So what was he the opener of, my dear friends? The opener of existence (wujud), my dear friends. Now, does this not also indicate that, in light of the other narrations (riwayat)?",
+   "terms": [
+    "فاتح الأنبياء",
+    "فاتح الوجود",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1454.36,
+   "end": 1457.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The first thing He created was the light of your Prophet.” “I was the first of them to be created.”",
+   "terms": [
+    "نور نبيكم",
+    "أولهم في الخلق"
+   ]
+  },
+  {
+   "start": 1457.36,
+   "end": 1463.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do all these contextual indications point to? To a single reality. But what about the expressions? The expressions are numerous.",
+   "terms": [
+    "قرائن",
+    "حقيقة",
+    "الألفاظ"
+   ]
+  },
+  {
+   "start": 1463.36,
+   "end": 1467.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Indeed, I was sent as a seal and an opener,” and so forth.",
+   "terms": [
+    "خاتماً",
+    "فاتحاً"
+   ]
+  },
+  {
+   "start": 1467.36,
+   "end": 1484.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, my dear friends, in al-Musannaf, page 421, my dear friends, page 421, that is, volume 16 of al-Musannaf by Ibn Abi Shayba, narration number 32,333.",
+   "terms": [
+    "المصنف",
+    "ابن أبي شيبة"
+   ]
+  },
+  {
+   "start": 1484.36,
+   "end": 1499.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a narration which they describe as being, although it stops at a Companion (mawquf), effectively attributed to the Prophet (marfu' hukman). These are technical expressions that we do not wish to go into now. That is, a narration attributed to the Prophet is considered authoritative by them. He says, admittedly, it stops at the Companion (sahabi).",
+   "terms": [
+    "موقوفة",
+    "مرفوعة",
+    "معتبرة",
+    "الصحابي"
+   ]
+  },
+  {
+   "start": 1499.36,
+   "end": 1518.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But ultimately, from whom was it taken? It was taken from the Prophet. Why? They have a rule that, since the Companion is upright and truthful—and thank God, the narration here is a good one, from Salman. From whom? It is not from a Companion whose uprightness ('adala) has not been established. No, it is from Salman, according to the principles adopted.",
+   "terms": [
+    "الصحابي",
+    "عادل",
+    "سلمان",
+    "عدالته"
+   ]
+  },
+  {
+   "start": 1518.36,
+   "end": 1537.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he transmits something that a Companion could only have learned from the Prophet, they say, admittedly, he did not attribute it to the Prophet, but where did he get it from? For example, he speaks about Paradise and Hell. Where did he get that from? He speaks about the ancestors of the Noble Prophet. Where did he get that from?",
+   "terms": [
+    "النبي",
+    "الجنة والنار",
+    "آباء النبي الأكرم"
+   ]
+  },
+  {
+   "start": 1537.36,
+   "end": 1551.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are not matters open to independent reasoning (ijtihad) for him to exercise his judgment about them. Hence, although the narration stops at the Companion, what is its effective status? It is attributed to the Prophet. That is, from whom was it taken? From the Prophet (peace be upon him and his family).",
+   "terms": [
+    "اجتهادية",
+    "موقوفة",
+    "مرفوعة",
+    "الصحابي"
+   ]
+  },
+  {
+   "start": 1551.36,
+   "end": 1555.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is the narration. “They come to Jesus.” This concerns intercession (shafa'a).",
+   "terms": [
+    "عيسى",
+    "الشفاعة"
+   ]
+  },
+  {
+   "start": 1555.36,
+   "end": 1572.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“They come to Jesus and say, ‘O Word of God and His Spirit, you can see the state we are in’”—at the Great Gathering—“‘so intercede for us with our Lord.’ He says, ‘I am not in a position to do that, nor am I the one for it.’ They say, ‘To whom do you direct us?’”",
+   "terms": [
+    "عيسى",
+    "كلمة الله وروحه",
+    "الحشر الأكبر",
+    "فاشفع لنا"
+   ]
+  },
+  {
+   "start": 1572.36,
+   "end": 1577.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. To whom does Jesus direct them to go? To the Noble Prophet.",
+   "terms": [
+    "عيسى",
+    "النبي الأكرم"
+   ]
+  },
+  {
+   "start": 1577.36,
+   "end": 1585.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He says, ‘Go to a servant through whom God began and through whom He brought things to a close.’”",
+   "terms": [
+    "عبداً",
+    "فتح الله به وختم"
+   ]
+  },
+  {
+   "start": 1585.36,
+   "end": 1596.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, “God made me an opener and a seal.” The same substance, the same meaning, but expressed how? In different words.",
+   "terms": [
+    "فاتحاً",
+    "خاتماً",
+    "المضمون"
+   ]
+  },
+  {
+   "start": 1596.36,
+   "end": 1611.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“‘Go to a servant through whom God began and through whom He brought things to a close, whose past and future sins He forgave, and who will come on this Day in safety.’ So they come to Muhammad (peace be upon him and his family).”",
+   "terms": [
+    "فتح الله به وختم",
+    "غفر له",
+    "محمداً"
+   ]
+  },
+  {
+   "start": 1611.36,
+   "end": 1622.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“They say, ‘O Prophet of God, you are the one through whom God began and through whom He brought things to a close, and whose past and future sins He forgave,’” and so forth, my dear friends.",
+   "terms": [
+    "نبي الله",
+    "فتح الله بك وختم",
+    "ذنبك"
+   ]
+  },
+  {
+   "start": 1622.36,
+   "end": 1638.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, my dear friends, there is al-Musannaf by al-San'ani, not the one by Ibn Abi Shayba. Ibn Abi Shayba died in 235 AH. Al-San'ani predates him. He died in 211 AH, my dear friends.",
+   "terms": [
+    "المصنف",
+    "الصنعاني",
+    "ابن أبي شيبة",
+    "الهجرة"
+   ]
+  },
+  {
+   "start": 1638.36,
+   "end": 1651.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Musannaf by the great hadith master (hafiz) Ibn Hammam al-San'ani, volume 6, page 113, my dear friends, hadith number 10,163. He says,",
+   "terms": [
+    "المصنف",
+    "الحافظ الكبير",
+    "ابن همام الصنعاني"
+   ]
+  },
+  {
+   "start": 1651.36,
+   "end": 1657.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I was sent only as an opener and a seal.”",
+   "terms": [
+    "فاتحاً",
+    "خاتماً"
+   ]
+  },
+  {
+   "start": 1657.36,
+   "end": 1673.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The very same narration to which we referred. From there, my dear friends, these narrations passed on to the eminent scholars who came after them. Among them, my dear friends, is one of their very highly esteemed scholars, the Imam and authoritative scholar (hujja) Ibn Khuzayma, my dear friends.",
+   "terms": [
+    "الروايات",
+    "الأعلام",
+    "الإمام الحجة",
+    "ابن خزيمة"
+   ]
+  },
+  {
+   "start": 1673.36,
+   "end": 1689.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He died in 311 AH, approximately the same time as al-Tabari, my dear friends. The Imam, the authoritative scholar, the Imam of the Imams, Muhammad ibn Ishaq ibn Khuzayma, in Kitab al-Tawhid,",
+   "terms": [
+    "الطبري",
+    "إمام الأئمة",
+    "محمد بن إسحاق بن خزيمة",
+    "كتاب التوحيد"
+   ]
+  },
+  {
+   "start": 1689.36,
+   "end": 1701.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "volume 2, page 631, hadith number 596, my dear friends, on the authority of Salman al-Farisi, who said,",
+   "terms": [
+    "سلمان الفارسي",
+    "الحديث"
+   ]
+  },
+  {
+   "start": 1701.36,
+   "end": 1709.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“They come to the Prophet and say, ‘O Prophet of God, you are the one who…’” and so on to the end of the narration to which we referred.",
+   "terms": [
+    "النبي",
+    "نبي الله"
+   ]
+  },
+  {
+   "start": 1709.36,
+   "end": 1728.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why am I enumerating these sources when the substance or the wording is the same? Because each of these scholars has his own conditions for transmitting hadith. So when three, four, five or ten eminent early scholars transmit a hadith, what does that mean?",
+   "terms": [
+    "المضمون",
+    "شرائطه",
+    "نقل الحديث",
+    "أعلام المتقدمين"
+   ]
+  },
+  {
+   "start": 1728.36,
+   "end": 1747.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The hadith is sound (sahih) according to those conditions. It is like a narration transmitted, let us suppose, by Shaykh al-Tusi alone, or one transmitted by all three shaykhs. That is, by al-Kulayni, al-Tusi, al-Saduq, and al-Saffar as well. What does that reveal to you? That they consider it authoritative. All of them consider it authoritative.",
+   "terms": [
+    "الكليني",
+    "الطوسي",
+    "الصدوق",
+    "الصفار"
+   ]
+  },
+  {
+   "start": 1747.36,
+   "end": 1764.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is what we have from Ibn Khuzayma. This hadith, my dear friends, with a different formulation of its content, in different words—whether it is this very hadith or another, I do not know—appears in our narrations in a different form, my dear friends.",
+   "terms": [
+    "ابن خزيمة",
+    "الحديث",
+    "رواياتنا"
+   ]
+  },
+  {
+   "start": 1764.36,
+   "end": 1781.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Kafi, my dear friends, in al-Kafi as well. If you recall, in what context did we read those narrations? On the night of the Ascension (mi'raj), if you remember, “I was the first…” Here we find that this too occurred on the night of the Ascension, but it is expressed differently.",
+   "terms": [
+    "الكافي",
+    "ليلة المعراج",
+    "كنت أول"
+   ]
+  },
+  {
+   "start": 1781.36,
+   "end": 1798.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, the same themes are shared by the narrations transmitted by Sunni scholars and those transmitted by Shi'i scholars. This narration, my dear friends, appears in Kitab al-Salat, in the chapter entitled Bab al-Nawadir.",
+   "terms": [
+    "علماء أهل السنة",
+    "علماء الشيعة",
+    "كتاب الصلاة",
+    "باب النوادر"
+   ]
+  },
+  {
+   "start": 1798.36,
+   "end": 1814.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the first narration in Bab al-Nawadir, narration number 5,689. The narration is from 'Ali ibn Ibrahim, from his father, from Ibn Abi 'Umayr, from Ibn Udhayna. Here is the narration.",
+   "terms": [
+    "باب النوادر",
+    "علي بن إبراهيم",
+    "ابن أبي عمير",
+    "ابن أذينة"
+   ]
+  },
+  {
+   "start": 1814.36,
+   "end": 1819.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There it says—the narration is very interesting, my dear friends. Pay attention. He says,",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1819.36,
+   "end": 1835.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then my Lord bestowed upon me forty additional kinds of light, unlike the earlier lights. Then He took me up to the third heaven. The angels recoiled and fell down in prostration, saying, ‘All-glorious, All-holy, Lord of the angels and the Spirit! What is this light that resembles the light of our Lord?’”",
+   "terms": [
+    "أنواع النور",
+    "السماء الثالثة",
+    "الملائكة",
+    "رب الملائكة والروح"
+   ]
+  },
+  {
+   "start": 1835.36,
+   "end": 1839.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Derived from what? From the light of God. The very same themes.",
+   "terms": [
+    "نور الله",
+    "المضامين"
+   ]
+  },
+  {
+   "start": 1839.36,
+   "end": 1843.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Then Gabriel said…” What is this? “Then Gabriel said,",
+   "terms": [
+    "جبرائيل"
+   ]
+  },
+  {
+   "start": 1843.36,
+   "end": 1852.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "‘I bear witness that Muhammad is the Messenger of God (peace be upon him and his family). I bear witness that Muhammad is the Messenger of God.’ Then the angels gathered together.”",
+   "terms": [
+    "محمد رسول الله",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 1852.36,
+   "end": 1853.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention.",
+   "terms": []
+  },
+  {
+   "start": 1853.36,
+   "end": 1860.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And they said, ‘Welcome to the first, and welcome to the last!’”",
+   "terms": [
+    "الأول",
+    "الآخر"
+   ]
+  },
+  {
+   "start": 1860.36,
+   "end": 1876.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The last in what sense, my dear friend? Well? In being sent forth. Why? Because if we are speaking of humanity, the Messenger of God is certainly not the last human being. That is clear. So in what respect is he the last of them? In being sent forth. I want to point out that this is the same substance. The first in what respect, my dear friends?",
+   "terms": [
+    "الآخر",
+    "البعث",
+    "البشرية",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1876.36,
+   "end": 1884.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is obvious that he cannot be the first of the prophets, because Adam was the first of the prophets, not he. So whom does he precede? He precedes Adam.",
+   "terms": [
+    "أول الأنبياء",
+    "آدم"
+   ]
+  },
+  {
+   "start": 1884.36,
+   "end": 1888.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “Welcome to the first, and welcome to the last!”",
+   "terms": [
+    "الأول",
+    "الآخر"
+   ]
+  },
+  {
+   "start": 1888.36,
+   "end": 1902.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, when you turn to al-Fayd al-Kashani's remarks at the end of this narration, that is, in al-Kafi, volume 7, page 63, he says, “Welcome to the first, and welcome to the last.”",
+   "terms": [
+    "الفيض الكاشاني",
+    "الكافي",
+    "الأول",
+    "الآخر"
+   ]
+  },
+  {
+   "start": 1902.36,
+   "end": 1917.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He was called by both these names because he (peace be upon him and his family) was the first of the prophets to be created and the last of them”—in what respect?—“the last of them to be sent forth.” Very well.",
+   "terms": [
+    "أول الأنبياء خلقاً",
+    "آخرهم بعثاً"
+   ]
+  },
+  {
+   "start": 1917.36,
+   "end": 1933.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The chain of transmission (sanad) of the narration, my dear friends. As for its chain of transmission, al-'Allama al-Majlisi, in Mir'at al-'Uqul, volume 15, my dear friends, in Mir'at al-'Uqul, volume 15, page 468, says,",
+   "terms": [
+    "سند الرواية",
+    "العلامة المجلسي",
+    "مرآة العقول"
+   ]
+  },
+  {
+   "start": 1933.36,
+   "end": 1948.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The narration is good (hasan).” Why? Because it is transmitted through Ibrahim ibn Hashim, and you know the discussion concerning Ibrahim ibn Hashim. “Good.” However, “He also transmitted a similar account in al-'Ilal through sound chains of transmission.”",
+   "terms": [
+    "حسن",
+    "إبراهيم بن هاشم",
+    "العلل",
+    "أسانيد صحيحة"
+   ]
+  },
+  {
+   "start": 1948.36,
+   "end": 1958.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this content is also found in our authoritative books. And what is the status of the narration? It is an authoritative and sound narration, my dear friends. Very well.",
+   "terms": [
+    "كتبنا المعتبرة",
+    "رواية معتبرة",
+    "صحيحة"
+   ]
+  },
+  {
+   "start": 1958.36,
+   "end": 1975.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth hadith. Which hadith? The fourth. So far we have had three hadiths under various headings, but what theory do they all establish? The theory of the first thing to emanate (awwal ma sadara), identifying the actual referent of the first being to emanate from the Real (al-Haqq), glorified and exalted is He.",
+   "terms": [
+    "أول ما صدر",
+    "مصداق",
+    "الحق سبحانه وتعالى"
+   ]
+  },
+  {
+   "start": 1975.36,
+   "end": 1991.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth hadith. The fourth hadith, my dear friends. This book is a very useful book for those brothers who have the inclination to read, my dear friends. It is called Kitab al-Awa'il, my dear friends.",
+   "terms": [
+    "الحديث الرابع",
+    "كتاب الأوائل"
+   ]
+  },
+  {
+   "start": 1991.36,
+   "end": 2008.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is by the Imam and hadith master Abu 'Aruba, Abu Ma'shar Muhammad ibn Mawdud al-Harrani, who died in 318 AH, my dear friends. Now, my dear friends, this book—pay close attention—is very interesting, my dear friends.",
+   "terms": [
+    "أبي عروبة",
+    "أبي معشر",
+    "محمد بن مودود الحراني"
+   ]
+  },
+  {
+   "start": 2008.36,
+   "end": 2013.36,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2013.36,
+   "end": 2028.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The first mountain placed on earth,” “The first water and the first tree,” “The first of the days,” “The first thing created from Adam,” “The first to reason by analogy (qiyas),” “The first of Adam's children,” “The first of the prophets,” “The first of the messengers,” “The first…” and so forth, my dear friends.",
+   "terms": [
+    "آدم",
+    "أول من قاس",
+    "أول الأنبياء",
+    "أول الرسل"
+   ]
+  },
+  {
+   "start": 2028.36,
+   "end": 2039.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Everyone who was first in some respect, my dear friends, he mentions together with the sources in which the account appears. Here in this book, my dear friends, he says, “The first of creation.” The narration reads,",
+   "terms": [
+    "الأوائل",
+    "المصادر",
+    "أول الخلق"
+   ]
+  },
+  {
+   "start": 2039.36,
+   "end": 2053.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I heard the Messenger of God say, ‘Indeed, the first thing God, mighty and majestic, created was the Pen (al-qalam). He said to it, “Write!” It said, “My Lord, what shall I write?”’”",
+   "terms": [
+    "رسول الله",
+    "أول ما خلق الله",
+    "القلم",
+    "اكتب"
+   ]
+  },
+  {
+   "start": 2053.36,
+   "end": 2069.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it becomes clear that this is not an ordinary pen, my dear friends. Otherwise, can this pen be addressed or can it not? It cannot be addressed. So what kind of pen is it? A living, rational being. Because what did God, glorified is He, say?",
+   "terms": [
+    "القلم",
+    "موجود حي",
+    "عاقل"
+   ]
+  },
+  {
+   "start": 2069.36,
+   "end": 2077.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? He addresses it. Is the Pen a living being that can be addressed, my dear friends, or is it not? What do you say?",
+   "terms": [
+    "القلم",
+    "موجود حي"
+   ]
+  },
+  {
+   "start": 2077.36,
+   "end": 2079.36,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response]",
+   "terms": []
+  },
+  {
+   "start": 2079.36,
+   "end": 2084.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Pay close attention to me. The Qur'an says yes.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2084.36,
+   "end": 2088.36,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Nun. By the Pen…” [al-Qalam 68:1]",
+   "terms": [
+    "نون",
+    "القلم"
+   ]
+  },
+  {
+   "start": 2088.36,
+   "end": 2089.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What comes next?",
+   "terms": []
+  },
+  {
+   "start": 2089.36,
+   "end": 2090.36,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“And what they inscribe.” [al-Qalam 68:1]",
+   "terms": [
+    "وما يسطرون"
+   ]
+  },
+  {
+   "start": 2090.36,
+   "end": 2103.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They inscribe” (yasturun). Is this sound masculine plural (jam' al-mudhakkar al-salim) used for rational beings or for non-rational beings, my dear friends? So is this a living, rational being or not? What does the very wording of the verse say? It does not say, “And what it inscribes.” What does it say instead?",
+   "terms": [
+    "يسطرون",
+    "جمع المذكر السالم",
+    "العاقل",
+    "غير العاقل"
+   ]
+  },
+  {
+   "start": 2103.36,
+   "end": 2105.36,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And what they inscribe.” [al-Qalam 68:1]",
+   "terms": [
+    "وما يسطرون"
+   ]
+  },
+  {
+   "start": 2105.36,
+   "end": 2118.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And for whom is the sound masculine plural used, my dear friends? For rational beings or non-rational beings? Well? For rational beings. That is the very wording of the verse. So who was the first thing God created? Well? The Pen. That is the first narration.",
+   "terms": [
+    "جمع المذكر السالم",
+    "العاقل",
+    "أول ما خلق الله",
+    "القلم"
+   ]
+  },
+  {
+   "start": 2118.36,
+   "end": 2134.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second narration, my dear friends, is in Sihah al-Ahadith. For those brothers who do not have the inclination, my dear friends, to go and do a great deal of work, this book is very useful to them. It is in ten volumes, not just this one. Sihah al-Ahadith fi-ma Ittafaqa 'alayhi Ahl al-Hadith.",
+   "terms": [
+    "صحاح الأحاديث",
+    "أهل الحديث"
+   ]
+  },
+  {
+   "start": 2134.36,
+   "end": 2148.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where have all the narrations on which the hadith scholars agree, and which have sound chains of transmission, been collected? Well? There are approximately thirty-seven or thirty-eight thousand narrations here, my dear friends.",
+   "terms": [
+    "الروايات",
+    "أهل الحديث",
+    "الصحيحة السند"
+   ]
+  },
+  {
+   "start": 2148.36,
+   "end": 2153.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In volume 2, my dear friends, page 434.",
+   "terms": []
+  },
+  {
+   "start": 2153.85,
+   "end": 2170.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Narration number 7,058. He said, “The first thing God created was the Pen (al-qalam). He said to it, ‘Write.’ It asked, ‘What shall I write?’ He said, ‘Write down the divine decree (al-qadar), everything that has been and everything that will be for all eternity.’”",
+   "terms": [
+    "القلم",
+    "القدر"
+   ]
+  },
+  {
+   "start": 2170.85,
+   "end": 2193.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So through its mediation, what was written? Everything in the order of the world of contingency ('alam al-imkan), my dear friends. This, too, is recorded. The other chains of transmission (asanid) of this narration (riwaya) are also found in the Musnad of Imam Ahmad ibn Hanbal, volume 37, hadith number 22,705, my dear friends, page 378.",
+   "terms": [
+    "عالم الإمكان",
+    "أسانيد",
+    "مسند الإمام أحمد بن حنبل"
+   ]
+  },
+  {
+   "start": 2193.85,
+   "end": 2211.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “My dear son, I heard the Messenger of God (peace be upon him and his family) say, ‘The first thing God created was the Pen. Then He said, “Write,” and at that very moment it began to write everything that would come to pass until the Day of Resurrection.’”",
+   "terms": [
+    "رسول الله",
+    "القلم",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 2211.85,
+   "end": 2236.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. The fifth hadith. That was the fourth hadith. Which hadith now? The fifth. The fifth hadith, my dear friends, is in al-Saduq's al-Tawhid, my friend, the al-Tawhid of Shaykh al-Saduq. The narration occurs in the chapter on divine unity (tawhid), the chapter on divine unity and the negation of anthropomorphism (tashbih), hadith number 20, page 65.",
+   "terms": [
+    "توحيد الصدوق",
+    "الشيخ الصدوق",
+    "التوحيد",
+    "نفي التشبيه"
+   ]
+  },
+  {
+   "start": 2236.85,
+   "end": 2257.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration is from Jabir al-Ju'fi, who said, “A man from among the scholars of Syria came to Abu Ja'far (peace be upon him) and said, ‘I have come to ask you about a question that I have found no one able to explain to me. I have asked three groups of people, and each group gave a different answer from the others.’”",
+   "terms": [
+    "جابر الجعفي",
+    "أهل الشام",
+    "أبو جعفر"
+   ]
+  },
+  {
+   "start": 2257.85,
+   "end": 2265.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Abu Ja'far al-Baqir asked, ‘What is it?’ He replied, ‘I ask you, what was the first thing that God, Mighty and Majestic, created among His creatures?’”",
+   "terms": [
+    "أبو جعفر الباقر",
+    "أول ما خلق الله"
+   ]
+  },
+  {
+   "start": 2265.85,
+   "end": 2270.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This reveals that the question was already being raised at that time.",
+   "terms": []
+  },
+  {
+   "start": 2270.85,
+   "end": 2281.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“‘Some of those I asked said power (qudra), others said knowledge ('ilm), and still others said the spirit (ruh).’ Abu Ja'far said, ‘They have said nothing of substance.’”",
+   "terms": [
+    "القدرة",
+    "العلم",
+    "الروح",
+    "أبو جعفر"
+   ]
+  },
+  {
+   "start": 2281.85,
+   "end": 2296.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration continues until the Imam (peace be upon him) says, “The very first thing He created among His creatures was that from which all things derive, and that is water.”",
+   "terms": [
+    "أول شيء خلقه",
+    "الماء"
+   ]
+  },
+  {
+   "start": 2296.85,
+   "end": 2318.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what does the Imam call the first emanation (al-sadir al-awwal), assuming the narration did indeed issue from him? How many designations do we have so far, my dear friends? How many? The first designation is what? The Pen. The second designation is light (nur). The third designation is what? Water.",
+   "terms": [
+    "الصادر الأول",
+    "القلم",
+    "النور",
+    "الماء"
+   ]
+  },
+  {
+   "start": 2318.85,
+   "end": 2340.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth designation, my dear friends. The fourth designation is the one found in Usul al-Kafi, my dear friends. In Usul al-Kafi, volume one, my dear friends, volume one, the Book of Reason and Ignorance, hadith number 14. It is related from Sama'a ibn Mihran.",
+   "terms": [
+    "أصول الكافي",
+    "كتاب العقل والجهل",
+    "سماعة بن مهران"
+   ]
+  },
+  {
+   "start": 2340.85,
+   "end": 2350.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “I was with Abu 'Abd Allah, and a group of people were with him. The subject of reason ('aql) and ignorance (jahl) came up, and Abu 'Abd Allah said…”",
+   "terms": [
+    "أبو عبد الله",
+    "العقل",
+    "الجهل"
+   ]
+  },
+  {
+   "start": 2350.85,
+   "end": 2359.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the well-known narration about the hosts of reason and the hosts of ignorance. But there is a very valuable point at the beginning of it, my dear friends.",
+   "terms": [
+    "جنود العقل",
+    "جنود الجهل"
+   ]
+  },
+  {
+   "start": 2359.85,
+   "end": 2377.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Sama'a said, “I said, ‘May I be your ransom! We know only what you have taught us.’ Abu 'Abd Allah said, ‘God, Mighty and Majestic, created Reason, and it was the first of the spiritual beings (ruhaniyyin) to be created.’”",
+   "terms": [
+    "سماعة",
+    "أبو عبد الله",
+    "العقل",
+    "الروحانيين"
+   ]
+  },
+  {
+   "start": 2377.85,
+   "end": 2384.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is the fourth designation of this being? What is it called? It is called Reason. I wonder whether that is clear. In that case, my dear friends, consider the narrations that say…",
+   "terms": [
+    "العقل"
+   ]
+  },
+  {
+   "start": 2384.85,
+   "end": 2394.85,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The first thing God created was Reason. Then He said to it, ‘Come forward,’ and it came forward. ‘Turn back,’ and it turned back.”",
+   "terms": [
+    "العقل",
+    "أقبل",
+    "أدبر"
+   ]
+  },
+  {
+   "start": 2394.85,
+   "end": 2412.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant is not my reason or the reason of Zayd and 'Amr, my friend, as some have understood it. No! Which reason is meant, my dear fellow? The first emanation, the first thing He created. “It was the first of the spiritual beings to be created, from the right of the Throne ('arsh),” my dear friends.",
+   "terms": [
+    "العقل",
+    "الصادر الأول",
+    "الروحانيين",
+    "العرش"
+   ]
+  },
+  {
+   "start": 2412.85,
+   "end": 2431.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the fourth designation for this being that God created first. One question remains here, and our time is drawing to a close, my friend. The question remains, why the different names and designations?",
+   "terms": [
+    "التسمية",
+    "العناوين"
+   ]
+  },
+  {
+   "start": 2431.85,
+   "end": 2453.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We now have Reason, we have light, we have water, and what else do we have? The Pen. In fact, when you examine these four designations closely, you find that all of them, in their entirety, describe what? A single reality (haqiqa).",
+   "terms": [
+    "العقل",
+    "النور",
+    "الماء",
+    "القلم"
+   ]
+  },
+  {
+   "start": 2453.85,
+   "end": 2473.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But does this reality perform one function or several functions? Several functions. When he says “light,” what is light? That which is manifest in itself and makes other things manifest. When he says “Reason,” it is because everything is apprehended through reason alone.",
+   "terms": [
+    "النور",
+    "الظاهر بنفسه",
+    "المظهر لغيره",
+    "العقل"
+   ]
+  },
+  {
+   "start": 2473.85,
+   "end": 2492.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So as not to take up too much of our dear friends' time, the brothers can refer to our detailed discussion of this point. We did not present it there in quite this form. Today we have discussed it in greater detail than we did in our book al-Tawhid. It is in volume two, page 449 of our book.",
+   "terms": [
+    "كتاب التوحيد"
+   ]
+  },
+  {
+   "start": 2492.85,
+   "end": 2507.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There we said that among the things that might give rise to some confusion concerning the Messenger of God's being the first created being, or the first emanation… In fact, there is no incompatibility between these texts. Why, my dear friends?",
+   "terms": [
+    "رسول الله",
+    "المخلوق",
+    "الصادر الأول",
+    "النصوص"
+   ]
+  },
+  {
+   "start": 2507.85,
+   "end": 2530.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is precisely the point you yourselves made. How many names does the Noble Prophet (peace be upon him and his family) have in the Qur'an, my dear friends? Ten names. Do we not have a narration to that effect? Ya Sin in some narrations, Ta Ha in some narrations, Ahmad, Muhammad, and so on. These are names. Do they refer to multiple realities or to a single reality, my dear friends? To a single reality.",
+   "terms": [
+    "النبي الأكرم",
+    "يس",
+    "طه",
+    "أحمد"
+   ]
+  },
+  {
+   "start": 2530.85,
+   "end": 2552.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for al-Zahra' al-Batul (peace be upon her), what sort of names are recorded for her? Many different names. Al-Mubaraka, the Blessed One, al-Tahira, the Pure One, al-Zahra', the Radiant One, and so on and so forth. This, my dear friends, is something many prophets, friends of God (awliya') and Imams have in common. There are multiple designations, but because they refer to different aspects…",
+   "terms": [
+    "الزهراء البتول",
+    "المباركة",
+    "الطاهرة",
+    "الأولياء"
+   ]
+  },
+  {
+   "start": 2552.85,
+   "end": 2564.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What happens, then? A single reality is called by several different names. On page 449, we discussed this in detail. Good.",
+   "terms": [
+    "حيثيات متعددة",
+    "حقيقة واحدة"
+   ]
+  },
+  {
+   "start": 2564.85,
+   "end": 2580.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now suppose, my dear friends, and stay with me here, suppose that all these narrations, in respect of their chains of transmission (sanad), cannot be authenticated according to the methodology of our esteemed teacher, Sayyid al-Khu'i.",
+   "terms": [
+    "السند",
+    "تصحيحها",
+    "السيد الخوئي"
+   ]
+  },
+  {
+   "start": 2580.85,
+   "end": 2597.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Under the methodology based on chains of transmission, what becomes of these narrations, my friend? Well? What becomes of them? Can we deem them authoritative or can we not? That is why you find Shaykh Asif Muhsini, my friend, saying in Mashra'at Bihar al-Anwar that there is no evidence establishing the authenticity of these narrations.",
+   "terms": [
+    "المنهج السندي",
+    "آصف محسني",
+    "مشرعة البحار",
+    "صحة الروايات"
+   ]
+  },
+  {
+   "start": 2597.85,
+   "end": 2612.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because what kind of methodology is it? A methodology based on chains of transmission. As for the methodology to which we have referred time and again, it holds that even if the narrations are weak (da'ifa), some of them reinforce others.",
+   "terms": [
+    "المنهج",
+    "السند",
+    "الروايات",
+    "ضعيفة"
+   ]
+  },
+  {
+   "start": 2612.85,
+   "end": 2623.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We do not wish to establish the very basis of the theory of the first emanation. What do we wish to demonstrate? What the first emanation actually is, its concrete referent (misdaq). Otherwise, where is the theory itself established? It is established in the Qur'an.",
+   "terms": [
+    "نظرية الصادر",
+    "مصداق الصادر",
+    "قرآنياً"
+   ]
+  },
+  {
+   "start": 2623.85,
+   "end": 2641.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This principle (mabna), my dear friends, is one on which many Imami scholars have acted, as have leading Sunni scholars. Among them, my dear friends, is Shaykh Ibn Taymiyya in his book Majmu' al-Fatawa.",
+   "terms": [
+    "المبنى",
+    "الإمامية",
+    "ابن تيمية",
+    "مجموع الفتاوى"
+   ]
+  },
+  {
+   "start": 2641.85,
+   "end": 2660.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. In volume 18, page 26. Pay attention to the wording. Memorize it, my dear friends. For those engaged in argumentation (ihtijaj) who wish to apply the theory of argumentation, these rules are useful. They will be of great use to them. He says, and remember this principle…",
+   "terms": [
+    "الاحتجاج",
+    "نظرية الاحتجاج",
+    "القواعد",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 2660.85,
+   "end": 2682.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The multiplicity and abundance of the routes of transmission (turuq) cause them to reinforce one another, to the point that knowledge may be attained through them.” Knowledge, not mere conjecture (zann)! Even though these narrations are what? Weak in their chains of transmission. What is attained? They yield knowledge.",
+   "terms": [
+    "تعدد الطرق",
+    "العلم",
+    "الظن",
+    "ضعيفة السند"
+   ]
+  },
+  {
+   "start": 2682.85,
+   "end": 2701.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. What conditions must the transmitters meet? Up to this point we have been saying that they are weak, meaning that a transmitter's standing is unknown (majhul al-hal), or that his trustworthiness has not been attested. We did not mean that he was a liar, a transgressor or a profligate. Ibn Taymiyya says that even if he were a transgressor and a profligate…",
+   "terms": [
+    "الرواة",
+    "مجهول الحال",
+    "لم يوثق",
+    "ابن تيمية"
+   ]
+  },
+  {
+   "start": 2701.85,
+   "end": 2720.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Even if the transmitters were profligates and transgressors,” my friend. This is probability theory. Even if they were! True, but elsewhere he discusses this in detail. He says that… Why? Because in the ordinary course of things it is impossible for all these people to come together and do what?",
+   "terms": [
+    "الناقلون",
+    "فجاراً",
+    "فساقاً",
+    "نظرية الاحتمال"
+   ]
+  },
+  {
+   "start": 2720.85,
+   "end": 2737.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If they were in one place, in one gathering, it would be possible for them to have agreed among themselves. But if they were in different places and said the same thing, that is sufficient. He says, “How much more so if they were upright scholars ('udul), but there were frequent mistakes in their transmission of hadith?”",
+   "terms": [
+    "علماء عدولاً",
+    "الحديث",
+    "الغلط"
+   ]
+  },
+  {
+   "start": 2737.85,
+   "end": 2753.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As in the case of al-Hasan al-Basri. What is al-Hasan al-Basri in their eyes? A scholar and so forth, yet he frequently makes errors and mistakes. So this principle, my dear friends, is extremely important. Our dear friends must commit it to memory.",
+   "terms": [
+    "الحسن البصري",
+    "الخطأ",
+    "الغلط",
+    "المبنى"
+   ]
+  },
+  {
+   "start": 2753.85,
+   "end": 2766.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the consequences that follow from that. Give me your attention. Stay with me, stay with me. There is one other, final question left, so that, God willing, we can keep to time. I apologize, we have run over time, my friend. One question remains.",
+   "terms": []
+  },
+  {
+   "start": 2766.85,
+   "end": 2783.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, in those realms, who have we established the first emanation to be? Well? The reality of the Seal of the Prophets (Khatam al-Anbiya'). Not the Seal of the Prophets himself. The Seal of the Prophets is not the first emanation. The life of the Seal of the Prophets, my friend, is clearly defined. We know when he was born and when he departed this world.",
+   "terms": [
+    "العوالم",
+    "الصادر الأول",
+    "حقيقة خاتم الأنبياء",
+    "خاتم الأنبياء"
+   ]
+  },
+  {
+   "start": 2783.85,
+   "end": 2795.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are we talking about? His inner reality (batin), his light, and so on. Pay close attention to me. Were there others there? Was anyone there with him or not?",
+   "terms": [
+    "باطنه",
+    "نوره"
+   ]
+  },
+  {
+   "start": 2795.85,
+   "end": 2816.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Futuhat al-Makkiyya by Ibn 'Arabi, do you see? In Ibn 'Arabi's al-Futuhat al-Makkiyya, there, my dear friends, in chapter six. This edition from which I am quoting, my dear friends, is one that is generally unavailable. It was edited by Dr. 'Uthman Yahya and Dr. Ibrahim Madkur. Unfortunately, this edition is incomplete.",
+   "terms": [
+    "الفتوحات المكية",
+    "ابن عربي",
+    "عثمان يحيى",
+    "إبراهيم مدكور"
+   ]
+  },
+  {
+   "start": 2816.85,
+   "end": 2830.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Had the entirety of al-Futuhat been critically edited in this fashion, it might have reached fifty volumes. Only fourteen volumes were published, my dear friends, and both of these eminent scholars have gone to their Lord.",
+   "terms": [
+    "الفتوحات",
+    "تحقيق"
+   ]
+  },
+  {
+   "start": 2830.85,
+   "end": 2843.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is the account. Pay close attention. Whose words are these? The words of Shaykh Ibn 'Arabi. He says, “The beginning of the world.” With whom did what begin? The world. “The beginning of the world.” He says, “The Exalted said…”",
+   "terms": [
+    "الشيخ ابن عربي",
+    "بدء العالم"
+   ]
+  },
+  {
+   "start": 2843.85,
+   "end": 2848.85,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The likeness of His light is that of a niche in which there is a lamp.” [al-Nur 24:35]",
+   "terms": [
+    "نوره",
+    "مشكاة",
+    "مصباح"
+   ]
+  },
+  {
+   "start": 2848.85,
+   "end": 2862.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus He likened His light to the lamp. And there was none nearer to Him, the Exalted, in receptivity (qabul) than the reality of Muhammad (peace be upon him and his family).”",
+   "terms": [
+    "نوره",
+    "المصباح",
+    "قبولاً",
+    "حقيقة محمد"
+   ]
+  },
+  {
+   "start": 2862.85,
+   "end": 2870.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So who is the closest of all people to Him in those realms, my dear friends? Well? The reality, not Muhammad himself! Do not confuse the two. What…",
+   "terms": [
+    "الحقيقة",
+    "محمد",
+    "العوالم"
+   ]
+  },
+  {
+   "start": 2870.96,
+   "end": 2888.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reality of Muhammad, meaning that which has been referred to as the Pen (al-qalam), as the Light (al-nur), as Water (al-ma'), and so forth. He says, “Thus he was the master of the entire universe.” This mastery is ontological mastery (al-siyada al-wujudiyya), not moral mastery or mastery by social convention.",
+   "terms": [
+    "حقيقة محمد",
+    "القلم",
+    "النور",
+    "السيادة الوجودية"
+   ]
+  },
+  {
+   "start": 2888.96,
+   "end": 2907.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus he was the master of the entire universe and the first to become manifest in existence (wujud).” Not the first existent! “And the first to become manifest in existence. His existence thus came from that divine light.”",
+   "terms": [
+    "أول ظاهر في الوجود",
+    "أول موجود",
+    "النور الإلهي"
+   ]
+  },
+  {
+   "start": 2907.96,
+   "end": 2929.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Who was the closest of all people to him in that realm? God! Look! That is why I made the following statement, for which, to this very day, my dear sir, they revile me on satellite television. I said that if Shaykh Ibn 'Arabi had nothing in his book al-Futuhat other than this sentence, it would suffice him as a source of pride until the Day of Resurrection.",
+   "terms": [
+    "ابن عربي",
+    "الفتوحات",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 2929.96,
+   "end": 2947.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the closest of all people to him was 'Ali ibn Abi Talib.” In those realms, mind you! Not in this realm! In this realm, my dear sir, it is a different matter. What are we talking about? In those realms, proximity is connected with the realm of morality, with the realm of knowledge.",
+   "terms": [
+    "علي بن أبي طالب",
+    "الأقربية",
+    "عالم الأخلاق",
+    "عالم العلم"
+   ]
+  },
+  {
+   "start": 2947.96,
+   "end": 2967.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, proximity might be spatial proximity. Does that have any value or does it have none? It has no value. What value does such proximity have? There, what sort of proximity is it? It is immaterial, ontological, intellectual, moral, and so forth, spiritual. “And the closest of all people to him was 'Ali ibn Abi Talib.”",
+   "terms": [
+    "أقربية مكانية",
+    "وجودية",
+    "روحانية",
+    "علي بن أبي طالب"
+   ]
+  },
+  {
+   "start": 2967.96,
+   "end": 2983.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you apply the theory of emanation (al-fayd), then everything that comes after him comes through whose mediation, my dear friends? Well? If the Messenger of God wishes to give something to someone, through whose mediation does he give it, my dear friends? Through 'Ali's mediation. That is why he says…",
+   "terms": [
+    "نظرية الفيض",
+    "رسول الله",
+    "علي"
+   ]
+  },
+  {
+   "start": 2983.96,
+   "end": 3002.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the version printed here reads, “And the mysteries of the prophets.” That is, the closest of all people to him were 'Ali and whom else? “And the mysteries of the prophets.” Now, the mysteries of the prophets could be on the same plane as whom? On the same plane as 'Ali. But there is another version, which they call the Shi'i version, to use their expression.",
+   "terms": [
+    "أسرار الأنبياء",
+    "علي",
+    "النسخة الشيعية"
+   ]
+  },
+  {
+   "start": 3002.96,
+   "end": 3018.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say, no, the original wording of the other version is this. He says, “And the closest of all people to him was 'Ali ibn Abi Talib” — pay attention — “the Imam of the universe and the mystery of all the prophets.”",
+   "terms": [
+    "علي بن أبي طالب",
+    "إمام العالم",
+    "سر الأنبياء أجمعين"
+   ]
+  },
+  {
+   "start": 3018.96,
+   "end": 3037.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the critical editor simply cannot stomach this expression. He says that this is the Shi'i version. What version is it not? It is not the Sunni version. That is the disagreement as it stands. It is immaterial for now. What matters is this meaning. My dear friends, pay close attention. There is a great deal of corroborating evidence for this idea. It would require a separate episode as well, and we have no time for that now.",
+   "terms": [
+    "المحقق",
+    "النسخة الشيعية",
+    "النسخة السنية",
+    "شواهد"
+   ]
+  },
+  {
+   "start": 3037.96,
+   "end": 3055.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall convey to you just one narration (riwaya) in this connection. It appears in Bihar al-Anwar, volume fifteen, page fifteen, my dear sir, in the chapter on the beginning of his creation. The narration is transmitted from so-and-so, from Abu Khalid al-Kabuli, from Ibn Nubata, who said that the Commander of the Faithful said,",
+   "terms": [
+    "البحار",
+    "باب بدء خلقه",
+    "أبي خالد الكابلي",
+    "ابن نباتة"
+   ]
+  },
+  {
+   "start": 3055.96,
+   "end": 3068.96,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Behold, I am the servant of God and the brother of His Messenger” — keep this in mind — “and the brother of His Messenger and the first to affirm his truthfulness (siddiq).”",
+   "terms": [
+    "عبد الله",
+    "أخو رسوله",
+    "صديقه الأول"
+   ]
+  },
+  {
+   "start": 3068.96,
+   "end": 3075.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which affirmation of his truthfulness (tasdiq) is this, my dear friends, when he speaks of being the first to affirm it? In this realm or in that realm? In that realm.",
+   "terms": [
+    "التصديق",
+    "الصديق الأول"
+   ]
+  },
+  {
+   "start": 3075.96,
+   "end": 3081.96,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And the first to affirm his truthfulness. I affirmed his truthfulness while Adam was still between spirit and body.”",
+   "terms": [
+    "صديقه الأول",
+    "آدم",
+    "الروح والجسد"
+   ]
+  },
+  {
+   "start": 3081.96,
+   "end": 3085.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, before the creation of the prophets. What comes next?",
+   "terms": [
+    "خلق الأنبياء"
+   ]
+  },
+  {
+   "start": 3085.96,
+   "end": 3090.96,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then, indeed, I am truly the first to affirm his truthfulness in your community.”",
+   "terms": [
+    "صديقه الأول",
+    "أمتكم"
+   ]
+  },
+  {
+   "start": 3090.96,
+   "end": 3104.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It thus becomes clear that there are what? Two affirmations of his truthfulness, one in that realm and one in this realm. But as for the narration, I really do not know whether it has been transmitted according to its meaning or verbatim.",
+   "terms": [
+    "تصديقان",
+    "الرواية",
+    "منقولة بالمعنى",
+    "منقولة باللفظ"
+   ]
+  },
+  {
+   "start": 3104.96,
+   "end": 3123.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the first instance, he does not say, “I affirmed his truthfulness, his first affirmer…” But in the second he says, “Truly the first to affirm his truthfulness in your community.” For in our realm, what do we have? Well? Someone who claimed the rank of siddiq for himself, or for whom it was claimed. The Imam says, who is the true siddiq?",
+   "terms": [
+    "صديقه الأول",
+    "الصديقية",
+    "الصديق الحق",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 3123.96,
+   "end": 3134.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am! But there, is such a claim possible or impossible? No, that door is closed there. Pay close attention. This then accords with the narration in al-Kafi in which he said,",
+   "terms": [
+    "الكافي",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 3134.96,
+   "end": 3140.96,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Welcome to the first and the last! For we are the first and we are the last.”",
+   "terms": [
+    "الأول والآخر",
+    "الأولون",
+    "الآخرون"
+   ]
+  },
+  {
+   "start": 3140.96,
+   "end": 3160.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we are the first in existence in that realm, and we are the last where? In this realm. Now, this theory of the intermediary of emanation (wasitat al-fayd) has exceedingly valuable and momentous implications. What is one of them?",
+   "terms": [
+    "الأولون وجودا",
+    "الآخرون",
+    "واسطة الفيض"
+   ]
+  },
+  {
+   "start": 3160.96,
+   "end": 3180.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those who wish to look for proof of seeking mediation (tawassul) — if you wish to seek mediation, even upon the passing of the Prophet (peace be upon him and his family), through whom must you seek it, my dear friends? Through the Messenger of God. For if any bounty, intercession (shafa'a), provision, or anything whatsoever is to come to you, through whom does it come to you, my dear friend?",
+   "terms": [
+    "التوسل",
+    "رحلة النبي",
+    "شفاعة",
+    "رزق"
+   ]
+  },
+  {
+   "start": 3180.96,
+   "end": 3198.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Through the intermediary. So you must seek mediation through him. Is the Messenger of God dead, then, or is he not dead? He is alive. You need not go looking for a narration. From their own books! You have seen for yourselves. Today, where did I get all these narrations from, my dear friend? Well? From their books.",
+   "terms": [
+    "الواسطة",
+    "رسول الله",
+    "حي",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 3198.96,
+   "end": 3216.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I brought one or two from our sources. Otherwise, the principal sources were from there. So, to sum up what we have established thus far, so that we can conclude this discussion, my dear sir. Now, this being, I ask you in all honesty before God, this being with these attributes, is the first emanated being (al-sadir al-awwal).",
+   "terms": [
+    "المصادر",
+    "الموجود",
+    "الصادر الأول"
+   ]
+  },
+  {
+   "start": 3216.96,
+   "end": 3233.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there any perfection (kamal) that he lacks, or is there no perfection that this being lacks? Would someone like this sleep through the dawn prayer, my dear sir? I ask you in all honesty before God, would someone like this sleep through the dawn prayer? Would he suffer a lapse of attention (sahw)?",
+   "terms": [
+    "كمال",
+    "صلاة الصبح",
+    "يسهو"
+   ]
+  },
+  {
+   "start": 3233.96,
+   "end": 3237.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 3237.96,
+   "end": 3253.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that he is the manifestation (mazhar) of that reality, its most complete manifestation. Otherwise — yes, quite right — if in this mode of existence (nash'a) he had no such reality, would He wish to manifest Himself through you and through Noah, my dear sir, when He says, “You are the most excellent of the prophets and messengers”?",
+   "terms": [
+    "المظهر الأتم",
+    "النشأة",
+    "نوح",
+    "الأنبياء والمرسلين"
+   ]
+  },
+  {
+   "start": 3253.96,
+   "end": 3268.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he is the most perfect manifestation of that reality, of the divine light, of the Pen, of Water, of the Intellect ('aql), and so on and so forth. Is it possible, then, for him to suffer lapses of attention, to forget, and so on and so forth? This is in addition to the Qur'anic verses. The Qur'an says,",
+   "terms": [
+    "النور الإلهي",
+    "القلم",
+    "الماء",
+    "العقل"
+   ]
+  },
+  {
+   "start": 3268.96,
+   "end": 3271.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“We shall teach you to recite, and you shall not forget.” [al-A'la 87:6]",
+   "terms": [
+    "سنقرئك فلا تنسى"
+   ]
+  },
+  {
+   "start": 3271.96,
+   "end": 3280.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is by way of example. Otherwise, it would equally be, “We shall teach you to recite, and you shall not suffer a lapse of attention,” or, “We shall teach you to recite, and you shall not sleep.”",
+   "terms": [
+    "فلا تسهو",
+    "فلا تنام"
+   ]
+  },
+  {
+   "start": 3280.96,
+   "end": 3285.96,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“My eye sleeps, but my heart does not sleep.”",
+   "terms": [
+    "تنام عيني",
+    "لا ينام قلبي"
+   ]
+  },
+  {
+   "start": 3285.96,
+   "end": 3302.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on. If I were to go into this subject for you, my dear sir, it is a subject that has a beginning but no end. This is what we believe concerning the Most Noble Prophet (peace be upon him and his family), contrary to the view of a number of eminent Imami scholars who subscribed to the theory of inadvertence,",
+   "terms": [
+    "النبي الأكرم",
+    "أعلام الإمامية",
+    "نظرية السهو"
+   ]
+  },
+  {
+   "start": 3302.96,
+   "end": 3308.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or of being caused to lapse into inadvertence (isha'), or of sleeping through the dawn prayer. And all praise is due to God, Lord of the worlds.",
+   "terms": [
+    "الإسهاء",
+    "النوم عن صلاة الصبح",
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3308.96,
+   "end": 3317.66,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

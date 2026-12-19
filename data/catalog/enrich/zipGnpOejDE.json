@@ -1,24 +1,119 @@
 {
  "id": "zipGnpOejDE",
- "model": "gemini-3.5-flash",
- "created_at": "2026-10-06T06:02:13.191223Z",
- "source": "metadata",
- "title_en": "Discussions on the Renewal of Religious Thought (12): Messianism and the Theory of the Promised Savior (5)",
- "description_en": "To watch this clip on the official website, click the following link: http://alhaydari.com/ar/2019/01/67354\nFollow us on:\nFacebook: https://www.facebook.com/alhaydarii\nInstagram: https://instagram.com/alhaydarii\nTwitter: https://twitter.com/alhaydarii\nTelegram: https://telegram.me/alhaydarii\nGoogle Plus: https://plus.google.com/u/0/111351125495150964140",
- "summary": "The fifth part of the series on Messianism and the savior theory, discussing its theological implications and modern interpretations.",
- "key_points": [],
+ "model": "gemini-3.8-flash",
+ "created_at": "2026-12-18T19:29:42.324659Z",
+ "source": "transcript",
+ "title_en": "Discussions on the Renewal of Religious Thought (12): Mahdism and the Theory of the Promised Savior (5)",
+ "description_en": "To watch this video on the official website click the following link:\nhttp://alhaydari.com/ar/2019/01/67354\nFollow us on:\nFacebook: https://www.facebook.com/alhaydarii\nInstagram: https://instagram.com/alhaydarii\nTwitter: https://twitter.com/alhaydarii\nTelegram: https://telegram.me/alhaydarii\nGoogle Plus: https://plus.google.com/u/0/111351125495150964140",
+ "summary": "Sayyid Kamal al-Haydari continues his exploration of the doctrine of the Mahdi and the concept of the promised savior by examining the nature of the Prophet's governance in Medina. He distinguishes between the Meccan phase—which established foundational principles through divine revelation (wahy)—and the Medinan phase, which represented practical implementation and societal organization. Rejecting the notion that every mundane or administrative decision made by the Prophet was direct revelation, al-Haydari argues that authority over religious implementation and communal leadership was delegated to the Prophet (tafwid), permitting guided juristic reasoning (ijtihad) shaped by historical and objective circumstances. He draws on Qur'anic verses (such as 9:43 and 66:1), hadiths from al-Kafi, and discussions by classical scholars like al-Muhaqqiq al-Hilli to demonstrate that rulings may be bound to specific contextual circumstances rather than representing eternal, immutable forms. Consequently, al-Haydari posits that when the promised Mahdi appears, he will not mechanically recreate the seventh-century Medinan model, but will enact Islamic principles in alignment with contemporary conditions, establishing universal justice and human-centric governance rather than narrow, sectarian coercion.",
+ "key_points": [
+  "A fundamental distinction exists between the Meccan period (laying down foundational principles via revelation) and the Medinan period (applying principles to societal reality).",
+  "The premise that every personal, martial, and administrative act of the Prophet was dictated directly by Gabriel leads to absurd implications and denies human agency and personality to the Prophet.",
+  "Narrations and Qur'anic verses (such as 9:43 and 66:1) establish that authority over religious governance was delegated (tafwid) to the Prophet, who exercised divinely guided and supported independent reasoning (ijtihad).",
+  "Al-Muhaqqiq al-Hilli acknowledged the admissibility of prophetic independent reasoning and noted that judicial rulings correspond to legal evidence rather than guarantee intrinsic alignment with hidden reality (nafs al-amr).",
+  "Hadith narrations confirm that delegated governance was inherited by the Imams, whose differing rulings frequently reflect differing temporal and objective circumstances rather than intrinsic contradictions.",
+  "True independent reasoning (ijtihad) today entails deriving appropriate contemporary applications of primary principles, rather than dogmatically treating seventh-century civil arrangements as eternal mandates.",
+  "Contemporary thinkers like Mahmud Muhammad Taha and Muhammad Shahrur rightly identified the Medinan phase as the first relative application of universal principles to historical reality.",
+  "The expected Mahdi will not rigidly restore seventh-century tribal or historical legal forms, but will formulate a fresh application suited to his age, prioritizing universal human justice over sectarian dominion."
+ ],
  "topics": [
-  "Messianism",
+  "Meccan and Medinan revelations",
+  "delegation (tafwid)",
+  "independent juristic reasoning (ijtihad)",
+  "philosophy of law",
+  "prophetic authority",
   "renewal of religious thought",
-  "the Mahdi",
-  "theology"
+  "social justice",
+  "the Mahdi"
  ],
  "series_en": "Discussions on the Renewal of Religious Thought",
  "episode": 12,
  "format": "lecture",
  "references": {
-  "quran": [],
-  "people": [],
-  "works": []
+  "quran": [
+   {
+    "surah": 53,
+    "ayah_start": 3,
+    "ayah_end": 4,
+    "note": "Cited regarding whether all prophetic speech is divine revelation."
+   },
+   {
+    "surah": 9,
+    "ayah_start": 43,
+    "ayah_end": 44,
+    "note": "Cited where God asks the Prophet why he gave permission to certain individuals."
+   },
+   {
+    "surah": 66,
+    "ayah_start": 1,
+    "ayah_end": 1,
+    "note": "Cited concerning the Prophet forbidding what God made lawful to please his wives."
+   },
+   {
+    "surah": 4,
+    "ayah_start": 113,
+    "ayah_end": 113,
+    "note": "Cited regarding God teaching the Prophet what he did not know."
+   },
+   {
+    "surah": 68,
+    "ayah_start": 4,
+    "ayah_end": 4,
+    "note": "Cited regarding the Prophet's character."
+   },
+   {
+    "surah": 59,
+    "ayah_start": 7,
+    "ayah_end": 7,
+    "note": "Cited regarding following the Messenger's commands and prohibitions."
+   },
+   {
+    "surah": 58,
+    "ayah_start": 22,
+    "ayah_end": 22,
+    "note": "Cited regarding God strengthening servants with a spirit from Himself."
+   },
+   {
+    "surah": 4,
+    "ayah_start": 34,
+    "ayah_end": 34,
+    "note": "Cited regarding family governance in historical context."
+   },
+   {
+    "surah": 57,
+    "ayah_start": 25,
+    "ayah_end": 25,
+    "note": "Cited regarding humanity upholding justice."
+   }
+  ],
+  "people": [
+   "Abu Bakr",
+   "Umar",
+   "Fatima",
+   "Ali",
+   "al-Saduq",
+   "Ja'far al-Sadiq",
+   "al-Muhaqqiq al-Hilli",
+   "al-Majlisi",
+   "Muhammad Asif al-Muhsini",
+   "al-Tusi",
+   "Mahmud Muhammad Taha",
+   "Muhammad Shahrur",
+   "'Abd al-Majid al-Sharafi",
+   "Ali al-Rida",
+   "Ali al-Sajjad",
+   "al-Husayn"
+  ],
+  "works": [
+   "al-Kafi",
+   "Mir'at al-'Uqul",
+   "Mashra'at al-Bihar",
+   "Bihar al-Anwar",
+   "Basa'ir al-Darajat",
+   "Ma'arij al-Usul",
+   "Al-Risala al-Thaniya min al-Islam",
+   "Dalil al-Qira'a al-Mu'asira lil-Tanzil al-Hakim: al-Manhaj wa-l-Mustalahat",
+   "Al-Islam bayna al-Risala wa-l-Tarikh"
+  ]
  }
 }

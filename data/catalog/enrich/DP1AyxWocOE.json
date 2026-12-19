@@ -1,24 +1,62 @@
 {
  "id": "DP1AyxWocOE",
- "model": "gemini-3.5-flash",
- "created_at": "2026-10-06T06:02:13.175636Z",
- "source": "metadata",
- "title_en": "Discussions on the Renewal of Religious Thought (13): Messianism and the Theory of the Promised Savior (6)",
- "description_en": "To watch this clip on the official website, click the following link: http://alhaydari.com/ar/2019/01/67413\nFollow us on:\nFacebook: https://www.facebook.com/alhaydarii\nInstagram: https://instagram.com/alhaydarii\nTwitter: https://twitter.com/alhaydarii\nTelegram: https://telegram.me/alhaydarii\nGoogle Plus: https://plus.google.com/u/0/111351125495150964140",
- "summary": "The sixth part of the series on Messianism and the savior theory, focusing on the theological dimensions of the Mahdi.",
- "key_points": [],
- "topics": [
-  "Messianism",
-  "renewal of religious thought",
-  "the Mahdi",
-  "theology"
+ "model": "gemini-3.8-flash",
+ "created_at": "2026-12-18T19:57:28.693850Z",
+ "source": "transcript",
+ "title_en": "Discourses on the Renewal of Religious Thought (13) - Mahdism and the Theory of the Promised Savior (6)",
+ "description_en": "To watch this segment from the official website, click the following link:\nhttp://alhaydari.com/ar/2019/01/67413\nFollow us on:\nFacebook: https://www.facebook.com/alhaydarii\nInstagram: https://instagram.com/alhaydarii\nTwitter: https://twitter.com/alhaydarii\nTelegram: https://telegram.me/alhaydarii\nGoogle Plus: https://plus.google.com/u/0/111351125495150964140",
+ "summary": "In this lecture, Sayyid Kamal al-Haydari continues his systematic inquiry into the doctrine of the Mahdi and universal messianism, examining fundamental questions that any modern presentation of the theory must answer. He analyzes the primary mission of the promised savior, contrasting whether it is primarily social justice, spiritual and moral guidance, or an integration of both, emphasizing how this shapes civil rights and freedom of conscience. He discusses whether messianic leadership entails the hegemony of a chosen nation or sect, arguing instead for a universal conception of justice that transcends religious discrimination. He also questions the conventional eschatological timeline that reduces universal justice to a fleeting concluding epoch, contrasting it with cyclical renewal models. Exploring the metaphysical status of the savior, he contrasts Sunni scholarly views, Shi'i divinely linked succession, Christian hypostatic Christology, and mystical gnosis. Finally, he investigates the origins of messianic anticipation, rejecting reductive psychological dismissals through epistemic logic and synthesizing human hope, historical laws, and divine promise.",
+ "key_points": [
+  "The mission of the promised savior can be conceptualized as establishing broad social justice, spiritual-moral guidance, or an integration of both, which directly impacts civil liberties and religious freedom under his rule.",
+  "A coherent presentation of Mahdism must clarify whether the governance project seeks sectarian or national hegemony or ensures universal justice and rights for all humanity regardless of personal belief.",
+  "Conventional narrations limiting the savior's reign to a brief period (e.g., seven to seventy years) at the close of thousands of years of human history raise theological questions regarding the proportion of divine justice across human history.",
+  "Alternative readings interpret Mahdism not as a single individual at the end of time, but as a recurring renewal of religion at regular intervals, based on prophetic narrations regarding periodic renewers (mujaddidun).",
+  "Different traditions hold varying models of the savior's connection to the unseen, ranging from an uninspired jurist-scholar (Sunni view) and an inspired vicegerent (Shi'i view) to divine incarnation (Christian theology) or the most perfect manifestation in mystical unity of existence (wahdat al-wujud).",
+  "Sociological and psychological critiques labeling the belief in a savior as mere wishful thinking commit the genetic fallacy; human psychological yearning for justice does not negate its objective reality or divine promise (Qur'an 21:105)."
  ],
- "series_en": "Discussions on the Renewal of Religious Thought",
+ "topics": [
+  "Mahdism",
+  "comparative religion",
+  "eschatology",
+  "freedom of belief",
+  "philosophy of history",
+  "social justice",
+  "the unseen (ghayb)",
+  "unity of existence (wahdat al-wujud)"
+ ],
+ "series_en": "Discourses on the Renewal of Religious Thought",
  "episode": 13,
  "format": "lecture",
  "references": {
-  "quran": [],
-  "people": [],
-  "works": []
+  "quran": [
+   {
+    "surah": 57,
+    "ayah_start": 25,
+    "ayah_end": 25,
+    "note": "Cited regarding the establishment of equity and justice among people."
+   },
+   {
+    "surah": 94,
+    "ayah_start": 6,
+    "ayah_end": 6,
+    "note": "Cited on the psychological reality that ease accompanies hardship."
+   },
+   {
+    "surah": 21,
+    "ayah_start": 105,
+    "ayah_end": 105,
+    "note": "Cited concerning the divine promise that righteous servants inherit the earth."
+   }
+  ],
+  "people": [
+   "Juhayman al-Otaybi",
+   "Ibn Kathir",
+   "Muhammad ibn Salih al-'Uthaymin",
+   "Abu Hurayra"
+  ],
+  "works": [
+   "al-Musnad al-Musannaf al-Mu'allal",
+   "al-Kulliyyat (Abu al-Baqa' al-Kafawi)"
+  ]
  }
 }

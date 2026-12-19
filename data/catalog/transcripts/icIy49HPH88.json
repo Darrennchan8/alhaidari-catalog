@@ -1,2356 +1,2059 @@
 {
  "id": "icIy49HPH88",
- "model": "gemini-3.5-flash-lite",
- "created_at": "2026-10-06T18:37:19.887803Z",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-18T19:08:53.634181Z",
  "duration": 2850.25,
  "chunks": 4,
  "chunk_info": [
   {
    "start": 0.0,
    "end": 718.043,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:37:19.887803Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T18:38:27.634288Z",
    "problem": null,
-   "segment_count": 68
+   "segment_count": 41
   },
   {
    "start": 718.043,
    "end": 1438.72,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:37:19.887803Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T18:38:27.634288Z",
    "problem": null,
-   "segment_count": 69
+   "segment_count": 43
   },
   {
    "start": 1438.72,
    "end": 2159.7650000000003,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:37:19.887803Z",
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T18:38:27.634288Z",
    "problem": null,
-   "segment_count": 86
+   "segment_count": 41
   },
   {
    "start": 2159.7650000000003,
    "end": 2850.25,
-   "model": "gemini-3.5-flash-lite",
-   "translated_at": "2026-10-06T18:37:19.887803Z",
-   "problem": "14 segments have no duration (timestamps out of order or past the clip)",
-   "segment_count": 59
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-18T19:08:53.634181Z",
+   "problem": null,
+   "segment_count": 48
   }
  ],
  "segments": [
   {
    "start": 0.0,
-   "end": 15.0,
+   "end": 16.0,
    "speaker": "al-Haydari",
    "kind": "other",
-   "text": "[Intro music]",
+   "text": "[Intro sound effects]",
    "terms": []
   },
   {
-   "start": 15.0,
-   "end": 27.0,
+   "start": 16.0,
+   "end": 35.0,
    "speaker": "al-Haydari",
    "kind": "dua",
-   "text": "I seek refuge in God the All-Hearing, the All-Knowing, from the accursed Satan. In the name of God, the Most Gracious, the Most Merciful. And in Him we seek help, and prayers and peace be upon Muhammad and his pure and immaculate family.",
-   "terms": []
-  },
-  {
-   "start": 27.0,
-   "end": 33.0,
-   "speaker": "al-Haydari",
-   "kind": "dua",
-   "text": "O God, send prayers upon Muhammad and the family of Muhammad and hasten their relief.",
-   "terms": []
-  },
-  {
-   "start": 33.0,
-   "end": 54.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The discussion was concerning the most important questions that one must pause at in order to know the truth of this idea and this project.",
-   "terms": []
-  },
-  {
-   "start": 54.0,
-   "end": 73.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We have arrived at explaining, or we have arrived at explaining a set of questions and provocations around this project, which is Mahdism and the theory of the promised savior.",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure household. O God, bless Muhammad and the household of Muhammad, and hasten their deliverance.",
    "terms": [
-    "المهدوية",
-    "المنجي الموعود"
+    "محمد",
+    "آل محمد",
+    "الفرج"
    ]
   },
   {
-   "start": 73.0,
-   "end": 91.0,
+   "start": 35.0,
+   "end": 54.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Among the other fundamental questions that we must pause at in a very precise way, and that is pausing on the very essence of this idea,",
-   "terms": []
+   "text": "We were discussing the most important questions that we must examine in order to understand the true nature of this idea, this project.",
+   "terms": [
+    "التساؤلات",
+    "المشروع"
+   ]
   },
   {
-   "start": 91.0,
+   "start": 54.0,
+   "end": 75.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have finished setting out a number of questions and issues raised concerning this project, namely, the doctrine of the Mahdi (al-mahdawiyya) and the theory of the promised savior (al-munji al-maw'ud).",
+   "terms": [
+    "المهدوية",
+    "نظرية المنجي الموعود"
+   ]
+  },
+  {
+   "start": 75.0,
    "end": 105.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "the core of this idea, the sincerity of this idea.",
-   "terms": []
+   "text": "Another fundamental question that we must examine very carefully indeed concerns identifying the essence of this idea, the very kernel of this idea, this idea in its purest form.",
+   "terms": [
+    "جوهر هذه الفكرة",
+    "لب هذه الفكرة",
+    "خالص هذه الفكرة"
+   ]
   },
   {
    "start": 105.0,
    "end": 128.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "When I say 'core', and when I say 'sincerity', and when I say 'the essence of the idea', I want to distinguish between the core and the husk.",
+   "text": "When I say the kernel (lubb), when I speak of its purest form, and when I speak of the essence (jawhar) of the idea, I want to distinguish between the kernel and the husk (qishr).",
    "terms": [
-    "لب",
-    "خالص",
-    "جوهر"
+    "اللب",
+    "الخالص",
+    "جوهر الفكرة",
+    "القشر"
    ]
   },
   {
    "start": 128.0,
-   "end": 144.0,
+   "end": 146.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "In order for this idea to become clear in a good way, let us look at some acts of worship, by way of approximation to the minds of the dear ones.",
-   "terms": []
-  },
-  {
-   "start": 144.0,
-   "end": 157.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Let us look at prayer: Prayer—the Holy Qur'an indicated that prayer forbids indecency and evil.",
-   "terms": []
-  },
-  {
-   "start": 157.0,
-   "end": 164.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What is the core of what? This is the core of prayer.",
-   "terms": []
-  },
-  {
-   "start": 164.0,
-   "end": 180.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is the reality of what? Prayer. Meaning if prayer is established as it ought to be established, it breaks away from its effects, or it does not break?",
+   "text": "To make this idea perfectly clear, consider certain acts of worship ('ibadat). To make it easier for you to grasp, my dear friends, consider certain acts of worship. Consider ritual prayer (salat).",
    "terms": [
+    "العبادات",
     "الصلاة"
    ]
   },
   {
-   "start": 180.0,
-   "end": 193.0,
+   "start": 146.0,
+   "end": 152.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It cannot break. Why? Because the Truth (Glory be to Him) told us that prayer forbids indecency and evil.",
+   "text": "As for prayer, the Noble Qur'an has indicated that",
+   "terms": [
+    "الصلاة",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 152.0,
+   "end": 159.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Prayer restrains one from indecency and wrongdoing.” [al-'Ankabut 29:45]",
+   "terms": [
+    "الصلاة",
+    "الفحشاء",
+    "المنكر"
+   ]
+  },
+  {
+   "start": 159.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the kernel of what? This is the kernel of prayer. This is the true nature of what? Of prayer. That is to say, if prayer is realized as it ought to be realized, can it be divorced from its effects or not? It cannot possibly be divorced from them. Why? Because the One who speaks the truth has told us,",
+   "terms": [
+    "لب الصلاة",
+    "حقيقة الصلاة",
+    "آثارها",
+    "الصادق"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 194.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, prayer restrains one from indecency and wrongdoing.” [al-'Ankabut 29:45]",
+   "terms": [
+    "الصلاة",
+    "الفحشاء",
+    "المنكر"
+   ]
+  },
+  {
+   "start": 194.0,
+   "end": 220.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To make this truth easier to grasp, water relieves what? It relieves thirst. If you drink something called water and it fails to relieve what? Your thirst. Either the person who told you that water relieves thirst lied to you, or did you actually drink water or did you not?",
    "terms": []
   },
   {
-   "start": 193.0,
-   "end": 211.0,
+   "start": 220.0,
+   "end": 239.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "By way of approximating this truth to the intellect: indeed, water raises what? It raises thirst.",
-   "terms": []
+   "text": "I do not know whether this is clear, my dear friends. It is impossible for me to drink genuine water and yet, what? For it to fail to relieve my thirst. For the truthful one has told me that water relieves thirst.",
+   "terms": [
+    "الصادق"
+   ]
   },
   {
-   "start": 211.0,
-   "end": 223.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So if you drank what is called water and it did not raise what? Thirst.",
-   "terms": []
-  },
-  {
-   "start": 223.0,
-   "end": 231.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is that clear, or not, my dear ones? It is not possible for me to drink water in truth, and with that, what?",
-   "terms": []
-  },
-  {
-   "start": 231.0,
-   "end": 238.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "It does not raise thirst, because the Truth told me that water raises thirst.",
-   "terms": []
-  },
-  {
-   "start": 238.0,
+   "start": 239.0,
    "end": 255.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So you are between two things: either you call the speaker a liar, saying, 'When you informed me that water quenches thirst, in reality, water has no relation to quenching thirst.'",
-   "terms": []
+   "text": "You therefore face two alternatives. Either you declare the speaker to be lying. You say that when he told me that water relieves thirst, the reality was that water had nothing whatsoever to do with what? With relieving thirst. And this amounts to denying the truth of what? Denying the truth of the Qur'an.",
+   "terms": [
+    "تكذيب",
+    "القرآن"
+   ]
   },
   {
    "start": 255.0,
-   "end": 265.0,
+   "end": 279.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And this is a falsification of what? A falsification of the Qur'an.",
-   "terms": []
+   "text": "Or you ask whether what you drank was genuinely water or whether it was not genuinely water. Which of the two? It was not water. On what evidence? By an a posteriori demonstration (burhan inni), namely, that had it genuinely been water, it would have relieved your thirst.",
+   "terms": [
+    "برهان إني"
+   ]
   },
   {
-   "start": 265.0,
-   "end": 277.0,
+   "start": 279.0,
+   "end": 291.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Or you say that what I drank was water in truth, or it was not water in truth?",
-   "terms": []
+   "text": "But the consequent is false, since it did not relieve my thirst. So did I drink water or did I not? The answer, my dear friend, is that we make precisely the same argument concerning what? Concerning prayer. Thus, my dear friends, when the Qur'an says,",
+   "terms": [
+    "التالي",
+    "الصلاة",
+    "القرآن"
+   ]
   },
   {
-   "start": 277.0,
-   "end": 284.0,
+   "start": 291.0,
+   "end": 296.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, prayer restrains one from indecency and wrongdoing.” [al-'Ankabut 29:45]",
+   "terms": [
+    "الصلاة",
+    "الفحشاء",
+    "المنكر"
+   ]
+  },
+  {
+   "start": 296.0,
+   "end": 313.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Which of the two? It was not water, by any proof, by a clear proof, and that is that if it were water in truth, it would have quenched thirst.",
-   "terms": []
+   "text": "And I pray, yet I do not find that it restrains me from indecency and wrongdoing, either the speaker has lied to me, and far be it from Him to do so, for this is the Qur'an, or have I prayed as I ought to have prayed or have I not?",
+   "terms": [
+    "الصلاة",
+    "الفحشاء",
+    "المنكر",
+    "القرآن"
+   ]
   },
   {
-   "start": 284.0,
-   "end": 289.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And consequently, it is false because it did not quench thirst.",
-   "terms": []
-  },
-  {
-   "start": 289.0,
-   "end": 295.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The answer: this very same thing, dear ones, we say it where?",
-   "terms": []
-  },
-  {
-   "start": 295.0,
-   "end": 312.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In prayer. So, dear ones, the Qur'an, when it says that prayer forbids indecency and evil, and I pray and I do not find it forbidding me from indecency and evil,",
-   "terms": []
-  },
-  {
-   "start": 312.0,
-   "end": 327.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "either the speaker has lied to me—and God forbid, because it is the Qur'an—or I prayed as I ought not to have prayed, or I did not pray.",
-   "terms": []
-  },
-  {
-   "start": 327.0,
-   "end": 332.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So what is it that we do here, we?",
-   "terms": []
-  },
-  {
-   "start": 332.0,
+   "start": 313.0,
    "end": 337.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The answer: because we became busy with the husks of prayer and did not become busy with what?",
-   "terms": []
+   "text": "So what are we actually doing? The answer is that we have preoccupied ourselves with the husks of prayer and have failed to concern ourselves with what? Well? With the true nature of prayer and the essence of prayer. Well? Have you no answer? If there is another solution, tell me.",
+   "terms": [
+    "قشور الصلاة",
+    "حقيقة الصلاة",
+    "جوهر الصلاة"
+   ]
   },
   {
    "start": 337.0,
-   "end": 348.0,
+   "end": 343.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Huh? With the reality of prayer and the essence of prayer.",
-   "terms": []
+   "text": "The same applies to fasting (sawm). “So that you may” do what?",
+   "terms": [
+    "الصوم",
+    "لعلكم"
+   ]
   },
   {
-   "start": 348.0,
-   "end": 358.0,
+   "start": 343.0,
+   "end": 349.0,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Huh? You don't have—if there is another solution, tell me.",
-   "terms": []
+   "kind": "quran",
+   "text": "“Fasting has been prescribed for you as it was prescribed for those before you.” [al-Baqara 2:183]",
+   "terms": [
+    "الصيام"
+   ]
   },
   {
-   "start": 358.0,
+   "start": 349.0,
    "end": 365.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And likewise in fasting: 'O you who have believed, decreed upon you is fasting as it was decreed upon those before you,'",
+   "text": "To what end? Do I emerge from the month of fasting with greater God-consciousness (taqwa), or do I not? If I emerge in that condition, then what kind of fast have I observed? A genuine one.",
    "terms": [
-    "الصيام",
-    "كتب عليكم الصيام"
+    "شهر الصيام",
+    "تقوى",
+    "صوم حقيقي"
    ]
   },
   {
    "start": 365.0,
-   "end": 379.0,
+   "end": 380.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "so that what, my lord? So is it that I exit from the month of fasting and I am more pious, or am I not like that?",
-   "terms": []
+   "text": "But if I emerge from it and fasting has had no effect on me whatsoever, and I go back to being just as I was before, was this fast of mine a Qur'anic fast or was it not a Qur'anic fast?",
+   "terms": [
+    "الصوم",
+    "صوم قرآني"
+   ]
   },
   {
-   "start": 379.0,
-   "end": 387.0,
+   "start": 380.0,
+   "end": 401.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "If I exit, and I fasted a real fast, then I am pious; but if I exit and fasting did not affect me, neither near nor far,",
-   "terms": []
+   "text": "In other words, it was not genuine fasting, the kernel of fasting. What was it, then? What are the husks of fasting? To endure prolonged thirst, to endure prolonged hunger, to take up a string of prayer beads, to complete a recitation of the Qur'an. All of this carries a reward (thawab).",
+   "terms": [
+    "لب الصوم",
+    "قشور الصوم",
+    "سبحة",
+    "ثواب"
+   ]
   },
   {
-   "start": 387.0,
-   "end": 396.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "and I returned to what I was before, then was my fasting a Qur'anic fast, or was it not a Qur'anic fast?",
-   "terms": []
-  },
-  {
-   "start": 396.0,
-   "end": 406.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In other words, fasting was not the real fasting and the core of fasting, but rather what?",
-   "terms": []
-  },
-  {
-   "start": 406.0,
-   "end": 416.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What are the husks of fasting? That the thirst prolongs, that the hunger prolongs, that I take a rosary, that I seal the Qur'an—all of this has reward, but this is the reality of fasting or not the reality of fasting?",
-   "terms": []
-  },
-  {
-   "start": 416.0,
+   "start": 401.0,
    "end": 418.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is not the reality of fasting.",
-   "terms": []
+   "text": "But is this the true nature of fasting or is it not the true nature of fasting? This is not the true nature of fasting. I am giving these examples because I want to come to the question of the essence of what? The essence of the doctrine of the Mahdi.",
+   "terms": [
+    "حقيقة الصوم",
+    "جوهر المهدوية"
+   ]
   },
   {
    "start": 418.0,
-   "end": 432.0,
+   "end": 434.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I am giving examples because I want to arrive at my question: What is the core of what? The core of Mahdism.",
+   "text": "Hence, my dear friends, we must ascertain what the kernel of this project is, the project of the Mahdi as understood in Islam, or the project of the promised savior. What is the kernel of this project?",
    "terms": [
-    "المهدوية"
+    "المشروع المهدوي",
+    "الإسلام",
+    "المنجي الموعود",
+    "لب المشروع"
    ]
   },
   {
-   "start": 432.0,
-   "end": 442.0,
+   "start": 434.0,
+   "end": 463.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "From here, dear ones, we must know that this project, the Mahdist project, as in Islam, or the project of the promised savior,",
-   "terms": []
-  },
-  {
-   "start": 442.0,
-   "end": 457.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "what is the core of this project? Otherwise, if we do not turn to its core, to its reality, to its essence, to the foundations of this idea,",
-   "terms": []
-  },
-  {
-   "start": 457.0,
-   "end": 462.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "perhaps we remain busy with the husks for thousands of years, nay, tens of thousands of years,",
-   "terms": []
-  },
-  {
-   "start": 462.0,
-   "end": 469.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "and we present a step for the appearance of the Imam, or we do not present? We do not present.",
+   "text": "Otherwise, if we fail to attend to its kernel, its true nature, its essence, the constitutive elements (muqawwimat) of this idea, we may remain preoccupied with the husks for thousands of years, indeed, for tens of thousands of years. And will we bring the Imam's appearance (zuhur) a single step closer or will we not? We will make no progress.",
    "terms": [
-    "الإمام"
+    "مقومات هذه الفكرة",
+    "القشور",
+    "ظهور الإمام"
    ]
   },
   {
-   "start": 469.0,
-   "end": 474.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why? Because, God willing, in one of the questions after that, we will come and say: Why the delay in the appearance of the Savior, or the existence of the Savior?",
-   "terms": [
-    "المنجي"
-   ]
-  },
-  {
-   "start": 474.0,
+   "start": 463.0,
    "end": 484.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Appearance—if we say now he is present and absent. Existence—if we say, what? Now he is not present. Why does he delay? Why does he delay?",
-   "terms": []
+   "text": "Why? Because, God willing, among the questions that we shall address subsequently is this one. Why has the savior's appearance, or his coming into existence, been delayed? His appearance, if we say that he already exists and is in occultation. His coming into existence, if we say what? That he does not presently exist. Why is there a delay? Why is there a delay?",
+   "terms": [
+    "ظهور المنجي",
+    "وجود المنجي",
+    "غائب"
+   ]
   },
   {
    "start": 484.0,
-   "end": 494.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What is the reason for his delay, and his lack of existence, and his lack of appearance?",
-   "terms": []
-  },
-  {
-   "start": 494.0,
    "end": 503.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It will become clear that he is connected to what? To you. Because the conditions are available or not available?",
-   "terms": []
+   "text": "What is the reason for his delay, for his not having come into existence and his not having appeared? It will become clear that this has to do with me and with you. For are the necessary conditions (shara'it) in place or are they not? They are not in place.",
+   "terms": [
+    "تأخره",
+    "وجوده",
+    "ظهوره",
+    "الشرائط"
+   ]
   },
   {
    "start": 503.0,
-   "end": 512.0,
+   "end": 519.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Not available. Then what must prepare the conditions for the appearance?",
-   "terms": []
+   "text": "So who must prepare the conditions for his appearance? Tell me. Who? Humanity! For if we suppose that this project concerns humankind, that it is humanitarian and universal, then it is humanity!",
+   "terms": [
+    "الشرائط",
+    "الظهور",
+    "البشرية",
+    "المشروع"
+   ]
   },
   {
-   "start": 512.0,
-   "end": 523.0,
+   "start": 519.0,
+   "end": 538.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Tell me: Who? Humanity, because if we assume that the project is a human, global human project,",
-   "terms": []
+   "text": "And what are you preoccupied with? Well? With the husks. So are you advancing anything or are you not? You are advancing nothing. Indeed, you are setting the idea back and becoming an additional reason why what fails to materialize? This project.",
+   "terms": [
+    "القشور",
+    "تحقق المشروع"
+   ]
   },
   {
-   "start": 523.0,
-   "end": 535.0,
+   "start": 538.0,
+   "end": 559.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "humanity, and you are busy with what? Huh? With the husks, so you present something or you do not present? You do not present, rather you delay the idea and become an additional cause for the lack of realization of what? This project.",
-   "terms": []
+   "text": "Let me give a few examples. God willing, the discussion will come later. Now, pay close attention to what I am saying. For this idea to bear fruit, does it depend on a particular person or does it not depend on a person? What do you say?",
+   "terms": [
+    "هذه الفكرة",
+    "شخص"
+   ]
   },
   {
-   "start": 535.0,
-   "end": 542.0,
+   "start": 559.0,
+   "end": 577.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "I give some examples. God willing, my research will come. And what?",
-   "terms": []
+   "text": "I mean, for me to believe in the realization of the project of justice on the face of the earth, and I say divine justice because there are other projects, does this depend on the existence of a person or does it not?",
+   "terms": [
+    "العدل",
+    "العدل الإلهي",
+    "وجود شخص"
+   ]
   },
   {
-   "start": 542.0,
-   "end": 555.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Keep your minds with me: and what is that this idea, is it to bring its fruits connected to a person or not connected to a person?",
-   "terms": []
-  },
-  {
-   "start": 555.0,
-   "end": 562.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do you say?",
-   "terms": []
-  },
-  {
-   "start": 562.0,
-   "end": 572.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning, so that I believe in the realization of the project of justice on the face of the earth—say 'Divine', because there are other human projects—",
-   "terms": []
-  },
-  {
-   "start": 572.0,
-   "end": 587.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "huh? Does it connect to the existence of a person or not connect? And if it connects to the existence of a person, is this idea steadfast by believing in his life or not steadfast?",
-   "terms": []
-  },
-  {
-   "start": 587.0,
+   "start": 577.0,
    "end": 595.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And if it is steadfast, is it stipulated that you believe that he is infallible or not? These are tens of questions that are raised.",
+   "text": "And if it depends on the existence of a person, is believing that he is alive essential to this idea or is it not? And if it is essential, are you required to believe that he is infallible (ma'sum) or not? These are dozens of questions that arise.",
    "terms": [
+    "الاعتقاد بحياته",
     "معصوم"
    ]
   },
   {
    "start": 595.0,
-   "end": 608.0,
+   "end": 612.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "These are from the foundations of the idea of Mahdism—now I do not want to express them as husks, or from the margins of this idea, which of them?",
+   "text": "Are these among the constitutive elements of the doctrine of the Mahdi, or, for the moment I do not wish to call them husks, are they peripheral to this idea? Which of the two?",
    "terms": [
-    "المهدوية"
+    "مقومات",
+    "فكرة المهدوية",
+    "قشور",
+    "هوامش هذه الفكرة"
    ]
   },
   {
-   "start": 608.0,
-   "end": 623.0,
+   "start": 612.0,
+   "end": 634.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is a question that must be raised in a good way, because there might be a person who believes in Mahdism, but you say to him now: 'Do you believe he is alive?' He says, 'I do not know.'",
+   "text": "This is a question that must be properly raised. For there may be someone who believes in the doctrine of the Mahdi, yet when you ask him, “Do you believe that he is alive now?” he replies, “No, I do not know.” Does the doctrine of the Mahdi move this person to action or does it not? In other words, does it have a positive or a negative dimension for him? Yesterday we explained one of these issues.",
    "terms": [
-    "المهدوية"
+    "المهدوية",
+    "حي",
+    "بعد إيجابي",
+    "بعد سلبي"
    ]
   },
   {
-   "start": 623.0,
-   "end": 628.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This—does the idea of Mahdism move him or not move him?",
-   "terms": [
-    "المهدوية"
-   ]
-  },
-  {
-   "start": 628.0,
-   "end": 635.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning, for him it has a positive dimension or a negative dimension? Yesterday we explained one of the issues.",
-   "terms": []
-  },
-  {
-   "start": 635.0,
-   "end": 658.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Therefore, dear ones, I summarize my speech in one sentence in this questioning and this provocation: we must distinguish between the foundations, pillars, essence, and core of this idea and this project, and between what?",
-   "terms": []
-  },
-  {
-   "start": 658.0,
+   "start": 634.0,
    "end": 660.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Huh?",
-   "terms": []
+   "text": "So, my dear friends, let me sum up what I have to say about this question and the issue it raises in a single sentence. We must distinguish between the constitutive elements, the pillars (arkan), the essence and the kernel of this idea and this project, on the one hand, and what, on the other? Well? Its husks.",
+   "terms": [
+    "مقومات",
+    "أركان",
+    "جوهر",
+    "قشورها"
+   ]
   },
   {
    "start": 660.0,
-   "end": 672.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And between its husks. Why? Because what brings about its realization in the exterior is what? It is the spread of the core of the idea, not the spread of what?",
-   "terms": []
-  },
-  {
-   "start": 672.0,
    "end": 678.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Huh?",
-   "terms": []
+   "text": "Why? Because what brings it closer to realization in the external world? It is the dissemination of the fundamental idea itself, not the dissemination of what? Well? Of its husks and its extraneous additions.",
+   "terms": [
+    "تحققها في الخارج",
+    "أصل الفكرة",
+    "قشورها",
+    "زوائدها"
+   ]
   },
   {
    "start": 678.0,
-   "end": 689.0,
+   "end": 695.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Its husks and extras. I return once again to the Husayni rituals.",
+   "text": "Let me return once again to the rites commemorating al-Husayn (al-sha'a'ir al-Husayniyya). Look, through these rites, whom do we want to connect humanity with? Who? With Imam al-Husayn! Is this not our objective?",
    "terms": [
     "الشعائر الحسينية",
-    "الحسين"
-   ]
-  },
-  {
-   "start": 689.0,
-   "end": 694.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Look, we want through the rituals to connect humanity to whom?",
-   "terms": []
-  },
-  {
-   "start": 694.0,
-   "end": 698.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "To the Imam al-Husayn. Is this not our goal? Meaning, now when you ask the questioner in Europe:",
-   "terms": [
+    "البشرية",
     "الإمام الحسين"
    ]
   },
   {
-   "start": 698.0,
-   "end": 704.0,
+   "start": 695.0,
+   "end": 709.0,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "'Why do you march?' He says, 'So that people know that I am what? A Husayni.'",
+   "text": "I mean, when you ask someone in Europe who practices ritual head-cutting (tatbir), “Why do you practice tatbir?” he says, “So that people will know that I am what? A follower of al-Husayn. So that I may connect people with whom? With Imam al-Husayn.”",
    "terms": [
-    "حسيني"
-   ]
-  },
-  {
-   "start": 704.0,
-   "end": 708.0,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "'So that I connect people to what? To Imam al-Husayn.'",
-   "terms": [
+    "المطبر",
+    "تطبر",
+    "حسيني",
     "الإمام الحسين"
    ]
   },
   {
-   "start": 708.0,
+   "start": 709.0,
    "end": 718.04,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And he asks you in return, he says, 'If you became a Husayni, what?' He says, 'So that I am what?'",
+   "text": "But, my friend, the other person asks you in turn, “Well, once you become a follower of al-Husayn, then what?” He says, “So that I may become what?” Well? What?",
    "terms": [
-    "حسيني"
+    "حسينيا"
    ]
   },
   {
    "start": 718.04,
-   "end": 726.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "A liar, a plagiarist, a thief, or am I what? A human in the true sense of the word, any of them?",
-   "terms": []
-  },
-  {
-   "start": 726.04,
    "end": 742.04,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Which of them? What do you want from reviving Imam al-Husayn and the rituals of Imam al-Husayn? Ha? You want the revival of all human and moral values, what? That were embodied in Imam al-Husayn on the tenth day?",
-   "terms": []
-  },
-  {
-   "start": 742.04,
-   "end": 755.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says, between me and God, if the matter is like that, then you have had a thousand years for people to lament, wail, and and and do such and such. When I say a thousand years, I don't mean a literal thousand years, no, Maulana, that is new, Maulana.",
-   "terms": []
-  },
-  {
-   "start": 755.04,
-   "end": 763.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is from from from from later errors. No, the rituals, ha?",
-   "terms": []
-  },
-  {
-   "start": 763.04,
-   "end": 769.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Then why weren't you a society that is what? Husayni, human, and moral? Why?",
-   "terms": []
-  },
-  {
-   "start": 769.04,
-   "end": 783.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So, does this bring people closer to Imam al-Husayn or not? Because he says, if these actions bring, then why don't you bring yourselves closer to al-Husayn, al-Husayn's morals, and al-Husayn's values?",
-   "terms": []
-  },
-  {
-   "start": 783.04,
-   "end": 792.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We say this same speech in the Mahdist manifestation, or in the Mahdist project, or in the idea of the promised savior.",
-   "terms": []
-  },
-  {
-   "start": 792.04,
-   "end": 803.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "If you say that this project is a project that gives energy and effectiveness to man to head in the direction of what?",
-   "terms": []
-  },
-  {
-   "start": 803.04,
-   "end": 812.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You interpreted it in a positive way for the brothers who were yesterday in the lesson, you interpreted the Mahdist manifestation in what way? Positive or negative?",
-   "terms": []
-  },
-  {
-   "start": 812.04,
-   "end": 823.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You said that whoever believes in the promised savior, it will move him, give him additional energy for construction, humanity, and values.",
-   "terms": []
-  },
-  {
-   "start": 823.04,
-   "end": 828.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You said, why in your societies does this not exist then?",
-   "terms": []
-  },
-  {
-   "start": 828.04,
-   "end": 842.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "From here, the other party says, then I discover that this idea has what? Is it positive in you or negative? By what proof? By this reality of yours.",
-   "terms": []
-  },
-  {
-   "start": 842.04,
-   "end": 848.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is your reality, which is backward, economically backward, and politically backward.",
-   "terms": []
-  },
-  {
-   "start": 848.04,
-   "end": 853.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Look at what is happening in Iraq, Maulana. I don't want to speak about another place.",
-   "terms": []
-  },
-  {
-   "start": 853.04,
-   "end": 864.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is after now, Islamic movements from the far right to the far left, from Sunni and Shi'i, from those associated with the religious authority (marja'iyya) and those not associated with it.",
-   "terms": []
-  },
-  {
-   "start": 864.04,
-   "end": 874.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "All of them judged in 15 years, did you find anything other than corruption and theft, or didn't you find it?",
-   "terms": []
-  },
-  {
-   "start": 874.04,
-   "end": 886.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why? You all believe in whom? What? Ha? You believe in the Mahdi and the Mahdist manifestation?",
-   "terms": []
-  },
-  {
-   "start": 886.04,
-   "end": 894.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And especially the Shi'a, who believe that the Imam is present and that all our files are what?",
-   "terms": []
-  },
-  {
-   "start": 894.04,
-   "end": 906.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What? Presented to him every week, every Monday, every day, did he deter them, or did he not deter them, Maulana?",
-   "terms": []
-  },
-  {
-   "start": 906.04,
-   "end": 917.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So, what is the difference between you and others, so that you say that this idea creates hope, gives energy, these hollow slogans that have no origin?",
-   "terms": []
-  },
-  {
-   "start": 917.04,
-   "end": 928.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why did your behavior, your work, your administration, your honesty, and your loyalty not differ from others?",
-   "terms": []
-  },
-  {
-   "start": 928.04,
-   "end": 934.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Rather, are you even more severe than others in degrees of corruption?",
-   "terms": []
-  },
-  {
-   "start": 934.04,
-   "end": 940.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So, does this idea have an effect on your life or not?",
-   "terms": []
-  },
-  {
-   "start": 940.04,
-   "end": 952.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Then why do you say that it is what? Ha? We are a nation that believed in this divine hope, so He gives us what others do not give, what?",
-   "terms": []
-  },
-  {
-   "start": 952.04,
-   "end": 954.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Brother.",
-   "terms": []
-  },
-  {
-   "start": 954.04,
-   "end": 968.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Of course, this is in all religious knowledge systems, it is not just there, but because our issue now is in Mahdiism, I put my hand where? Otherwise, all of it, in acts of worship as well, in creed as well, in belief in the Imams as well.",
-   "terms": []
-  },
-  {
-   "start": 968.04,
-   "end": 982.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We who believed in the Imamate of the Imams of the Ahl al-Bayt, look at how we did not differ, and you, the Sunna, did not believe in the Imamate of the Ahl al-Bayt, so what happened to you?",
-   "terms": []
-  },
-  {
-   "start": 982.04,
-   "end": 989.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Think about it. If someone tells you this logic, what do you say to him? Ha?",
-   "terms": []
-  },
-  {
-   "start": 989.04,
-   "end": 995.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "No, between you and God, he says, be ashamed of yourselves, between me and God, your Shi'i factions are in the tens.",
-   "terms": []
-  },
-  {
-   "start": 995.04,
-   "end": 1006.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Your differences, if in the time of the Imams there were factions, now your scholars, one on the far right and one what? What haven't we differed in?",
-   "terms": []
-  },
-  {
-   "start": 1006.04,
-   "end": 1012.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What kind of logic is this? That if we were all under what?",
-   "terms": []
-  },
-  {
-   "start": 1012.04,
-   "end": 1019.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You hear some Shi'i satellite channels: If we were all under the banner of the Ahl al-Bayt, what?",
-   "terms": []
-  },
-  {
-   "start": 1019.04,
-   "end": 1024.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We wouldn't have differed. After five minutes, he curses the Najaf and curses Qom and curses everyone.",
-   "terms": []
-  },
-  {
-   "start": 1024.04,
-   "end": 1029.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Strange! He tells us we don't differ!",
-   "terms": []
-  },
-  {
-   "start": 1029.04,
-   "end": 1034.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "All of us under whose banner? Ha? Under the banner of the proof (hujja).",
-   "terms": []
-  },
-  {
-   "start": 1034.04,
-   "end": 1043.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why do you then excommunicate me and overthrow me, while I overthrow you, excommunicate you, and curse you on the satellite channels?",
-   "terms": []
-  },
-  {
-   "start": 1043.04,
-   "end": 1047.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What difference is more severe than this difference?",
-   "terms": []
-  },
-  {
-   "start": 1047.04,
-   "end": 1064.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So this slogan, of course, I am among those who believe that if the banner of the Ahl al-Bayt is raised as it should be raised, it will certainly be what? An umbrella for the unity of the umma, without a doubt.",
-   "terms": []
-  },
-  {
-   "start": 1064.04,
-   "end": 1070.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "But we raised it by its principles and core, not by its shells.",
-   "terms": []
-  },
-  {
-   "start": 1070.04,
-   "end": 1083.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We raised it by its shells, so did it produce its fruits or not? And the example of a good word like a good tree, its root is fixed, and its branches in the sky, it gives its fruit every time by the permission of its Lord [Ibrahim 14:24-25].",
-   "terms": []
-  },
-  {
-   "start": 1083.04,
-   "end": 1102.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "But on condition that you preserve the origin, not go to what? To express it, to the branches and the husks. So you went to the branches and the husks, did it produce or not produce? It didn't produce.",
-   "terms": []
-  },
-  {
-   "start": 1102.04,
-   "end": 1119.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So, as we said, either you accuse the speaker of lying—and far be it from the speaker to lie, because it is a Quranic text—or you have what? Ha?",
-   "terms": []
-  },
-  {
-   "start": 1119.04,
-   "end": 1138.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You introduced the umma to the Imamate of the Ahl al-Bayt, or you did not introduce it as it should be; you did not introduce it as it should be, but rather you introduced it in a way that is a cause for division, disagreement, and excommunication.",
-   "terms": []
-  },
-  {
-   "start": 1138.04,
-   "end": 1147.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "No, you introduced it in a way that is an umbrella—what? Indeed, this is your umma, a single umma, and I am your Lord, so worship Me [al-Anbiya 21:92].",
-   "terms": []
-  },
-  {
-   "start": 1147.04,
-   "end": 1150.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "You didn't introduce it.",
-   "terms": []
-  },
-  {
-   "start": 1150.04,
-   "end": 1157.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Introduce it like this! Look how they all come under this banner.",
-   "terms": []
-  },
-  {
-   "start": 1157.04,
-   "end": 1164.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I don't know, it's clear now, my dear. So, the Mahdist manifestation, my dear, is one of the most important researches.",
-   "terms": []
-  },
-  {
-   "start": 1164.04,
-   "end": 1172.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now you know, this is now in the scientific seminaries—I don't want to mention names—the original scientific seminaries for the Shi'a.",
-   "terms": []
-  },
-  {
-   "start": 1172.04,
-   "end": 1181.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Perhaps now there are 200, 300 institutions related to what? Ha? To Mahdiism. To Shi'i Mahdiism, not Islamic Mahdiism.",
-   "terms": []
-  },
-  {
-   "start": 1181.04,
-   "end": 1195.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "But where are its fruits? Where do I eat it? It gives its fruits every time by the permission of its Lord [Ibrahim 14:25]. Where are the fruits of this creed? Where are its fruits?",
-   "terms": []
-  },
-  {
-   "start": 1195.04,
-   "end": 1200.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Where are its blessings?",
-   "terms": []
-  },
-  {
-   "start": 1200.04,
-   "end": 1203.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Does it exist or not?",
-   "terms": []
-  },
-  {
-   "start": 1203.04,
-   "end": 1226.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why? The answer is because you put your hand on the margin, on the husks, and left what? Ha? And left the core and the origin, its origin is fixed. What is this origin in this project, in this idea, in this creed?",
-   "terms": []
-  },
-  {
-   "start": 1226.04,
-   "end": 1233.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The other question: We, praise be to God, the Almighty, now—this issue we can understand—live modern globalization.",
-   "terms": []
-  },
-  {
-   "start": 1244.04,
-   "end": 1254.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Globalization. What is its peak?",
-   "terms": []
-  },
-  {
-   "start": 1254.04,
-   "end": 1268.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And if we assume that the Mahdist or promised savior project is also what? Comprehensive for the whole world?",
-   "terms": []
-  },
-  {
-   "start": 1268.04,
-   "end": 1288.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What is the peak of similarity and difference between this globalization that we now live in and the project that the promised savior will bring?",
-   "terms": []
-  },
-  {
-   "start": 1288.04,
-   "end": 1290.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is there a fundamental difference or not? Which of them?",
-   "terms": []
-  },
-  {
-   "start": 1295.04,
-   "end": 1317.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Some might say that the difference between them is in the person who now leads globalization: the arrogant, oppressive, tyrannical, infidel forces, I don't know, which trample human rights to whatever God wills. Curse them as you wish.",
-   "terms": []
-  },
-  {
-   "start": 1317.04,
-   "end": 1342.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "But what the promised savior wants is what? Ha? He is unity, harmony, coexistence, peace, prosperity, and whatever God wills from titles, what? That you want to say.",
-   "terms": []
-  },
-  {
-   "start": 1342.04,
-   "end": 1352.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is not my question. My question is: Does the globalization that we live in have foundations and pillars?",
-   "terms": []
-  },
-  {
-   "start": 1352.04,
-   "end": 1360.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Are the same foundations also in the process of applying the promised savior, or not?",
-   "terms": []
-  },
-  {
-   "start": 1360.04,
-   "end": 1370.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I will just point to some of them. Look at them generally, or else I would stop if we stopped at this eighth, ninth, or tenth issue, I don't know. Look at them well.",
-   "terms": []
-  },
-  {
-   "start": 1370.04,
-   "end": 1406.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "From the most important characteristics of globalization known now, and which the world seeks in all its existence to apply, is to give humanity a single creed, and to give humanity what? Single rights, and to steer them through a single culture, and to give them a way of life that does not differ from this culture to that culture.",
-   "terms": []
-  },
-  {
-   "start": 1406.04,
-   "end": 1417.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "One small example: human rights, these human rights that they talk about, do they want to apply them to a specific society, or to all societies?",
-   "terms": []
-  },
-  {
-   "start": 1417.04,
-   "end": 1424.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "These human rights that they talk about, are their starting points what? Divine or material?",
-   "terms": []
-  },
-  {
-   "start": 1424.04,
-   "end": 1430.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Material! They do not believe in God, meaning they do not stem from this.",
-   "terms": []
-  },
-  {
-   "start": 1430.04,
-   "end": 1437.04,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And therefore, even marriage, like in it, in rights, what happens? Ha? In human rights, does it fall?",
-   "terms": []
-  },
-  {
-   "start": 1437.04,
-   "end": 1438.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Isn't that so?",
-   "terms": []
-  },
-  {
-   "start": 1438.72,
-   "end": 1443.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Question: So these, what do they want to do in globalization?",
-   "terms": []
-  },
-  {
-   "start": 1443.72,
-   "end": 1458.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Keep in mind, in globalization, they want to abrogate all cultures, all beliefs, all ideologies, all civilizations. What do they do to them?",
-   "terms": []
-  },
-  {
-   "start": 1458.72,
-   "end": 1468.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do they do? Ha? They crush them until the ruler becomes what?",
-   "terms": []
-  },
-  {
-   "start": 1468.72,
-   "end": 1475.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "A single reading or multiple readings? A single reading. What about the other readings? What do we do with them?",
-   "terms": []
-  },
-  {
-   "start": 1475.72,
-   "end": 1486.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What, what do we do with them? Ha? It must be what? Not just invalid, it must be crushed, it must be judged against.",
-   "terms": []
-  },
-  {
-   "start": 1486.72,
-   "end": 1495.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is the globalization that exists now. God willing, at the appropriate time, I will mention the sources to you.",
-   "terms": []
-  },
-  {
-   "start": 1495.72,
-   "end": 1502.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This is the globalization that exists. The Imam (peace be upon him), according to Shi'i theory,",
-   "terms": []
-  },
-  {
-   "start": 1502.72,
-   "end": 1520.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "or the expected savior according to any theory, when he comes, he also wants to carry people upon a single religion, which is a single law, a single culture,",
-   "terms": []
-  },
-  {
-   "start": 1520.72,
-   "end": 1526.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "either he accepts and what? Slaughter and the sword, which of them?",
-   "terms": []
-  },
-  {
-   "start": 1526.72,
-   "end": 1530.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Or he wants to say what?",
-   "terms": []
-  },
-  {
-   "start": 1530.72,
-   "end": 1534.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "By pluralism, which of them?",
-   "terms": []
-  },
-  {
-   "start": 1534.72,
-   "end": 1540.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do you say? Ha?",
-   "terms": []
-  },
-  {
-   "start": 1540.72,
-   "end": 1547.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do some of your narrations say? Ha? He kills people, then kills people, then kills people until the son of Fatima is doubted.",
-   "terms": []
-  },
-  {
-   "start": 1547.72,
-   "end": 1564.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning the low becomes... Now you tell me, but it is true. I say, my dear, the speech, this other party says this is true, I don't want to work with it. I want to remain upon my religion, and creed, and culture, and superstitions, and illusions.",
-   "terms": []
-  },
-  {
-   "start": 1564.72,
-   "end": 1571.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What do you want from me? He says, go to Hell. He says, it is upon you to convey, and the rest is what? Upon your neck. What is your relation?",
-   "terms": []
-  },
-  {
-   "start": 1571.72,
-   "end": 1576.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What is the position of the Savior, or the Mahdi, or the Imam from this?",
-   "terms": []
-  },
-  {
-   "start": 1576.72,
-   "end": 1587.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I do not know, clearly I can convey the idea to the dear ones, and from here a group of writers tried to distinguish between Western globalization and Islamic globalization.",
-   "terms": []
-  },
-  {
-   "start": 1587.72,
-   "end": 1598.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "These are terminologies so that they can distinguish between them. I will repeat it, what?",
-   "terms": []
-  },
-  {
-   "start": 1598.72,
-   "end": 1611.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Western globalization, and what? Islamic globalization. Look, pay close attention, come with us to the book Globalization and Social Cohesion,",
-   "terms": []
-  },
-  {
-   "start": 1611.72,
-   "end": 1623.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Globalization and Social Cohesion, by Dr. Mawlud Zaid, the physician, Mullah. Here, my dears, there is a very useful statement.",
-   "terms": []
-  },
-  {
-   "start": 1623.72,
-   "end": 1630.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "I read it to the dear ones.",
-   "terms": []
-  },
-  {
-   "start": 1630.72,
-   "end": 1640.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says: \"Globalization is something, and globalization is something else.\"",
-   "terms": []
-  },
-  {
-   "start": 1640.72,
-   "end": 1654.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "\"Globalization is an opening to the world, to other cultures, to preserving ideological differences; whereas globalization, it is the other negation and replacing its place with something else.\"",
-   "terms": []
-  },
-  {
-   "start": 1654.72,
-   "end": 1668.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "O Mullah, what is your theory in this Savior, in this Mahdi? Call it whatever you want.",
-   "terms": []
-  },
-  {
-   "start": 1668.72,
-   "end": 1684.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "There is a statement, this is a statement on page 17, a book, or rather a message written in this field by Muhammad Imara, Mullah:",
-   "terms": []
-  },
-  {
-   "start": 1684.72,
-   "end": 1691.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "\"Between Islamic globalization and Western globalization, Mullah.\"",
-   "terms": []
-  },
-  {
-   "start": 1691.72,
-   "end": 1695.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "A message, it is about 50 pages, Mullah.",
-   "terms": []
-  },
-  {
-   "start": 1695.72,
-   "end": 1714.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "For the thinker Dr. Muhammad Imara, on page 54, this is his statement, he says like this:",
-   "terms": []
-  },
-  {
-   "start": 1714.72,
-   "end": 1730.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "\"That globalization wants to invade the world, and on all fronts and in various fields: economy, politics, values, culture, religion, military, legislation;",
-   "terms": []
-  },
-  {
-   "start": 1730.72,
-   "end": 1739.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "indeed it is a struggle, destruction, and fragmentation, and chaos, they call it the creative...\"",
-   "terms": []
-  },
-  {
-   "start": 1739.72,
-   "end": 1745.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Your project, what is it, my dear? You say Mahdist, Mahdist, what do you want?",
-   "terms": []
-  },
-  {
-   "start": 1745.72,
-   "end": 1751.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So if you say the first,",
-   "terms": []
-  },
-  {
-   "start": 1751.72,
-   "end": 1755.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "so then, what does that mean?",
-   "terms": []
-  },
-  {
-   "start": 1755.72,
-   "end": 1760.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So that I may use the dear ones, the clash of civilizations, or the dialogue of civilizations?",
-   "terms": []
-  },
-  {
-   "start": 1760.72,
-   "end": 1770.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What?",
-   "terms": []
-  },
-  {
-   "start": 1770.72,
-   "end": 1775.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The clash of civilizations. I am the dominant civilization, I am the strong, and even if the strong is the right, assume.",
-   "terms": []
-  },
-  {
-   "start": 1775.72,
-   "end": 1779.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "But because I am strong, I crush what?",
-   "terms": []
-  },
-  {
-   "start": 1779.72,
-   "end": 1792.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Everyone who does not agree with me, and I judge upon him. How do you judge upon him? He says: First I advise him.",
-   "terms": []
-  },
-  {
-   "start": 1792.72,
-   "end": 1796.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So if he does not accept?",
-   "terms": []
-  },
-  {
-   "start": 1796.72,
-   "end": 1801.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He says: Present it to what?",
-   "terms": []
-  },
-  {
-   "start": 1801.72,
-   "end": 1802.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Ha?",
-   "terms": []
-  },
-  {
-   "start": 1802.72,
-   "end": 1810.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "To the sword, finished. You tell me this is the Sunna of the Messenger of Allah, you lied, because you put forth some hadiths: \"I was commanded to fight people until they say there is no god but Allah.\"",
+   "text": "A liar, a bribe-taker, a thief? Or should I become what? A human being in the fullest sense of the word! Which of these? Which of these? What do you want to achieve by keeping alive the memory of Imam al-Husayn and the rites commemorating Imam al-Husayn (sha'a'ir al-Imam al-Husayn)? You want to revive all the human and moral values that were embodied in Imam al-Husayn on the tenth day of Muharram.",
    "terms": [
-    "السنة",
-    "الحديث"
+    "الإمام الحسين",
+    "شعائر الإمام الحسين",
+    "القيم الإنسانية",
+    "اليوم العاشر"
    ]
   },
   {
-   "start": 1810.72,
+   "start": 742.04,
+   "end": 761.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Honestly, before God, if that is the case, then for a thousand years now you have been beating your chests, practicing ritual head-cutting (tatbir), and doing this, that and the other.” When I say a thousand years, I do not mean that tatbir goes back a thousand years. No, my dear friend, it is recent. This is one of those things that emerged relatively late. I mean the rites!",
+   "terms": [
+    "اللطم",
+    "التطبير",
+    "الشعائر"
+   ]
+  },
+  {
+   "start": 761.04,
+   "end": 784.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then why have you not become what sort of society? A society that follows al-Husayn, a humane and moral society? Why? So does this bring people closer to Imam al-Husayn or does it not? For he says, “If these practices bring people closer, then why do they not bring you yourselves closer to al-Husayn, to al-Husayn's moral character and al-Husayn's values?”",
+   "terms": [
+    "الإمام الحسين",
+    "أخلاق الحسين",
+    "قيم الحسين"
+   ]
+  },
+  {
+   "start": 784.04,
+   "end": 804.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We say precisely the same thing about the phenomenon of belief in the Mahdi (al-mahdawiyya), or the Mahdist project, or the idea of the promised savior (al-munji al-maw'ud). If you say that this project gives human beings energy and the capacity to act, to move in what direction?",
+   "terms": [
+    "الظاهرة المهدوية",
+    "المشروع المهدوي",
+    "المنجي الموعود"
+   ]
+  },
+  {
+   "start": 804.04,
+   "end": 829.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You gave it a positive interpretation. I am addressing the brothers who were at yesterday's lesson. How did you interpret the Mahdist phenomenon? Positively or negatively? You said that belief in the promised savior would spur the believer to action and give him additional energy for constructive work, for humanity and for values. Well, why, then, is this absent from your societies?",
+   "terms": [
+    "الظاهرة المهدوية",
+    "المنجي الموعود",
+    "الإنسانية",
+    "القيم"
+   ]
+  },
+  {
+   "start": 829.04,
+   "end": 848.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is where the other party says, “So what do I discover about this idea? Does it have a positive or a negative effect on you? On what evidence? The evidence is your actual circumstances. This is the backward state you are in. This is your economically backward, politically backward condition.”",
+   "terms": [
+    "الواقع المتخلف",
+    "اقتصادياً",
+    "سياسياً"
+   ]
+  },
+  {
+   "start": 848.04,
+   "end": 868.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what is happening in Iraq, my dear friend. I do not want to speak about anywhere else. Here we have the Islamic movements, from the extreme right to the extreme left, Sunni and Shi'i alike, those affiliated with the religious authority (marja'iyya) and those unaffiliated with it. All of them have governed over the course of fifteen years.",
+   "terms": [
+    "العراق",
+    "الحركات الإسلامية",
+    "المرجعية",
+    "الشيعية"
+   ]
+  },
+  {
+   "start": 868.04,
+   "end": 887.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Have you found anything other than corruption and theft, or have you not? Why? After all, whom do all of you believe in? What? Well? You believe in the Mahdi and in the Mahdist phenomenon.",
+   "terms": [
+    "الفساد",
+    "السرقات",
+    "المهدوية",
+    "الظاهرة المهدوية"
+   ]
+  },
+  {
+   "start": 887.04,
+   "end": 906.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Especially the Shi'a, who believe that the Imam is present and that all our records are what? What? Presented to him every week, every Monday, every day. Has that deterred them or has it not, my dear friend? Well? Has it deterred you or has it not?",
+   "terms": [
+    "الشيعة",
+    "الإمام",
+    "تعرض عليه"
+   ]
+  },
+  {
+   "start": 906.04,
+   "end": 919.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what difference is there between you and others that entitles you to say that this idea engenders hope and gives people energy? These are hollow slogans with no foundation whatsoever!",
+   "terms": [
+    "الأمل",
+    "الشعارات الجوفاء"
+   ]
+  },
+  {
+   "start": 919.04,
+   "end": 939.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why, then, is your conduct no different? Your work, your administration, your trustworthiness, your faithfulness to your commitments? Why are these no different from those of others? Indeed, you surpass others by many degrees in corruption! So does this idea have an effect on your lives or does it have no effect on your lives?",
+   "terms": [
+    "الأمانة",
+    "الوفاء",
+    "الفساد"
+   ]
+  },
+  {
+   "start": 939.04,
+   "end": 955.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then why do you say what about it? “We are a community (umma) that has put its faith in this divine hope, and so it gives us what it does not give whom? Others.”",
+   "terms": [
+    "أمة",
+    "الأمل الإلهي"
+   ]
+  },
+  {
+   "start": 955.04,
+   "end": 969.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this applies to the entire system of religious knowledge, not just to our present subject. But since our subject now is belief in the Mahdi, that is what I am putting my finger on. Otherwise, it applies to everything. The same is true of acts of worship ('ibadat), of doctrine ('aqida), and of belief in the Imams.",
+   "terms": [
+    "المنظومة المعرفية الدينية",
+    "المهدوية",
+    "العبادات",
+    "العقيدة"
+   ]
+  },
+  {
+   "start": 969.04,
+   "end": 989.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“We who have believed in the Imamate (imama) of the Imams of the Ahl al-Bayt (the Prophet's household), look how we have had no disagreements! Whereas you Sunnis did not believe in the Imamate of the Ahl al-Bayt, and so what has arisen among you?” Well, honestly, if someone presented you with this line of reasoning, what would you say to him? Well? No, honestly, before God!",
+   "terms": [
+    "إمامة أئمة أهل البيت",
+    "السنة",
+    "إمامة أهل البيت"
+   ]
+  },
+  {
+   "start": 989.04,
+   "end": 1006.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He would say, “You ought to be ashamed of yourselves! Honestly, before God, your Shi'i sects number in the dozens, my dear friend! As for your disagreements, if in the time of the Imams there were different sects, today one of your scholars is on the extreme right and another is where?” What do you mean, we have had no disagreements? What kind of reasoning is this?",
+   "terms": [
+    "فرقكم الشيعية",
+    "الأئمة",
+    "علماؤكم",
+    "الاختلاف"
+   ]
+  },
+  {
+   "start": 1006.04,
+   "end": 1028.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If only we were under what?” I don't know whether you listen to some of the Shi'i satellite channels. “If only we were all under the banner of the Ahl al-Bayt, we would never have done what? What? We would never have disagreed!” Then five minutes later he is insulting Najaf, insulting Qom and insulting all the scholars! Extraordinary, by God! He says, “We have had no disagreements!”",
+   "terms": [
+    "الفضائيات الشيعية",
+    "راية أهل البيت",
+    "النجف",
+    "قم"
+   ]
+  },
+  {
+   "start": 1028.04,
+   "end": 1048.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, whose banner are we all under? Whose? Under the banner of al-Hujja. Why, then, do you declare me an unbeliever and discredit me, while I discredit you, declare you an unbeliever and curse you on satellite television? What disagreement could be more severe than this?",
+   "terms": [
+    "الحجة",
+    "تكفرني",
+    "تسقطني",
+    "الفضائيات"
+   ]
+  },
+  {
+   "start": 1048.04,
+   "end": 1065.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that is the slogan. Of course, I am among those who believe that if the banner of the Ahl al-Bayt were presented as it ought to be presented, it would certainly be what? An umbrella under which the Muslim community could unite, without question.",
+   "terms": [
+    "راية أهل البيت",
+    "وحدة الأمة"
+   ]
+  },
+  {
+   "start": 1065.04,
+   "end": 1077.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But have we presented it in terms of its fundamental principles and its essence, or in terms of its outer husk? We have presented its outer husk. So has it yielded its fruit or has it not yielded its fruit?",
+   "terms": [
+    "أصولها",
+    "لبها",
+    "قشورها"
+   ]
+  },
+  {
+   "start": 1077.04,
+   "end": 1093.04,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And the likeness of a good word is that of a good tree, its root firmly established” — what follows? — “and its branches reaching into heaven. It yields its fruit at all times by permission of its Lord.” [Ibrahim 14:24–25]",
+   "terms": [
+    "كلمة طيبة",
+    "شجرة طيبة",
+    "أصلها ثابت",
+    "تؤتي أكلها"
+   ]
+  },
+  {
+   "start": 1093.04,
+   "end": 1109.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But on condition that you preserve the root. You must not go off to what, to use the language of the verse? To what? To the branches, to the outer husks. Yet you went off to the branches, to the outer husks. So did it produce anything or did it not? It produced nothing.",
+   "terms": [
+    "الأصل",
+    "الفروع",
+    "القشور"
+   ]
+  },
+  {
+   "start": 1109.04,
+   "end": 1129.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, as we have said, either you accuse the speaker of lying, and far be it from the speaker to lie, for this is a Qur'anic text (nass), or else what? Have you acquainted the Muslim community with the Imamate of the Ahl al-Bayt, or have you failed to acquaint it with it as you should? You have failed to do so as you should.",
+   "terms": [
+    "نص قرآني",
+    "الأمة",
+    "إمامة أهل البيت"
+   ]
+  },
+  {
+   "start": 1129.04,
+   "end": 1142.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have presented it in such a way that it becomes a cause of division, disagreement and excommunication (takfir). You have not presented it in such a way that it becomes an umbrella for what?",
+   "terms": [
+    "الفرقة",
+    "الاختلاف",
+    "التكفير"
+   ]
+  },
+  {
+   "start": 1142.04,
+   "end": 1147.04,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, this community of yours is one community, and I am your Lord, so worship Me.” [al-Anbiya 21:92]",
+   "terms": [
+    "أمتكم",
+    "أمة واحدة",
+    "فاعبدون"
+   ]
+  },
+  {
+   "start": 1147.04,
+   "end": 1160.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have not acquainted them with it. Present it to them in this way and see how they all come where? Under this banner. I wonder, is that clear now, my dear friends?",
+   "terms": [
+    "الراية"
+   ]
+  },
+  {
+   "start": 1160.04,
+   "end": 1181.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the Mahdist phenomenon, my dear friends, is among our most important subjects of inquiry. Now, as you know, in the seminaries (hawzat 'ilmiyya) today, I do not want to name names, in the principal Shi'i seminaries, there may now be some two or three hundred institutions concerned with what? With belief in the Mahdi. With the specifically Shi'i conception of the Mahdi, mind you, not the Islamic conception of the Mahdi.",
+   "terms": [
+    "ظاهرة المهدوية",
+    "الحوزات العلمية",
+    "المهدوية الشيعية",
+    "المهدوية الإسلامية"
+   ]
+  },
+  {
+   "start": 1181.04,
+   "end": 1185.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But where are its fruits? Where is its yield?",
+   "terms": [
+    "ثمراتها",
+    "أكلها"
+   ]
+  },
+  {
+   "start": 1185.04,
+   "end": 1192.04,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“It yields its fruit” — when? — “at all times by permission of its Lord.” [Ibrahim 14:25]",
+   "terms": [
+    "تؤتي أكلها",
+    "كل حين",
+    "بإذن ربها"
+   ]
+  },
+  {
+   "start": 1192.04,
+   "end": 1206.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where is the yield of this doctrine? Where is its yield? Where are its fruits? Where are its blessings? Are they there or are they not? They are not. Why?",
+   "terms": [
+    "العقيدة",
+    "ثمراتها",
+    "بركاتها"
+   ]
+  },
+  {
+   "start": 1206.04,
+   "end": 1216.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that you have put your finger on what is peripheral, on the outer husks, and abandoned what? You have abandoned the essence and the root.",
+   "terms": [
+    "الهامش",
+    "القشور",
+    "اللب",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 1216.04,
+   "end": 1218.04,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Its root is firmly established.” [Ibrahim 14:24]",
+   "terms": [
+    "أصلها ثابت"
+   ]
+  },
+  {
+   "start": 1218.04,
+   "end": 1235.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is this root in this project, in this idea, in this doctrine? The next question.",
+   "terms": [
+    "الأصل",
+    "المشروع",
+    "العقيدة"
+   ]
+  },
+  {
+   "start": 1235.04,
+   "end": 1254.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Today, praise be to God Most High, we can understand this issue. We live in the age of globalization ('awlama). Jahani shodan. What is this called? Globalization.",
+   "terms": [
+    "العولمة",
+    "جهاني شدن"
+   ]
+  },
+  {
+   "start": 1254.04,
+   "end": 1274.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In what respects, assuming that the Mahdist project, or the promised savior, is also what? All-encompassing, extending to the entire world. What are the similarities and differences",
+   "terms": [
+    "المشروع المهدوي",
+    "المنجي الموعود",
+    "التشابه والاختلاف"
+   ]
+  },
+  {
+   "start": 1274.04,
+   "end": 1295.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "between this globalization that we are experiencing today and the project that the promised savior will bring? Is there any difference at all, or is there none? Which is it?",
+   "terms": [
+    "العولمة",
+    "المنجي الموعود"
+   ]
+  },
+  {
+   "start": 1295.04,
+   "end": 1318.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone may say that the difference between them lies in the person in charge. Those leading globalization today are the arrogant, oppressive, despotic, unbelieving powers, and what have you, who trample on the rights of humanity, and you can go on heaping insults on them to your heart's content. Insult them as much as you like.",
+   "terms": [
+    "العولمة",
+    "القوى الاستكبارية",
+    "المستبدة",
+    "حقوق الإنسانية"
+   ]
+  },
+  {
+   "start": 1318.04,
+   "end": 1342.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what is it that the promised savior wants? Well? No, what he wants is unity, mutual support, coexistence, peace, prosperity and as many other fine headings as you might care to mention.",
+   "terms": [
+    "المنجي الموعود",
+    "الوحدة",
+    "التآزر",
+    "التعايش"
+   ]
+  },
+  {
+   "start": 1342.04,
+   "end": 1361.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is not my question. My question is this. The globalization we are experiencing has certain constituent elements and pillars. Is the promised savior also going to put these very same constituent elements into practice or not?",
+   "terms": [
+    "العولمة",
+    "مقومات",
+    "أركان",
+    "المنجي الموعود"
+   ]
+  },
+  {
+   "start": 1361.04,
+   "end": 1371.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall merely point to some of them. Pay attention, I am speaking in general terms. Otherwise, I shall dwell on this when we come to this issue, the eighth, the ninth or the tenth, I don't know. Pay close attention.",
+   "terms": []
+  },
+  {
+   "start": 1371.04,
+   "end": 1387.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the most important characteristics of globalization as it is commonly understood today, which the world is striving with all its might to implement, is that it should give humanity a single creed,",
+   "terms": [
+    "خصائص العولمة",
+    "عقيدة واحدة"
+   ]
+  },
+  {
+   "start": 1387.04,
+   "end": 1406.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and give humanity what? A single set of rights. That it should direct human beings through a single culture and give them a way of life that does not vary from one culture to another.",
+   "terms": [
+    "حقوق واحدة",
+    "ثقافة واحدة",
+    "طريقة في الحياة"
+   ]
+  },
+  {
+   "start": 1406.04,
+   "end": 1423.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One small example. Human rights! These human rights they speak of, do they want to apply them to one particular society to the exclusion of others, or to all societies? These human rights they speak of, what are their starting premises? Are they divine or materialistic?",
+   "terms": [
+    "حقوق البشر",
+    "المجتمعات",
+    "إلهية",
+    "مادية"
+   ]
+  },
+  {
+   "start": 1423.04,
+   "end": 1438.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Materialistic. They do not believe in God, no, I mean that this is not their starting point. That is why even same-sex marriage falls under what category of rights? Well? Under human rights. Do you follow? Isn't that so?",
+   "terms": [
+    "مادية",
+    "الله",
+    "زواج المثلي",
+    "حقوق البشر"
+   ]
+  },
+  {
+   "start": 1438.72,
+   "end": 1468.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. What, then, do these people want to accomplish through globalization ('awlama)? Pay attention. Through globalization, they want to supersede all cultures, all beliefs, all ideologies, all civilizations. What do they do to all of them? What do they do? They crush them! So that what will prevail? A single interpretation or multiple interpretations?",
+   "terms": [
+    "العولمة",
+    "الثقافات",
+    "الأيديولوجيات",
+    "المدنيات"
+   ]
+  },
+  {
+   "start": 1468.72,
+   "end": 1496.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A single interpretation. What do we do with the other interpretations? What do we do with them? What must we do? It is not enough to say they are false. They must be crushed! They must be eliminated! This is the globalization that exists today. God willing, at the appropriate time I will give you the sources. This is globalization as it presently exists.",
+   "terms": [
+    "قراءة واحدة",
+    "القراءات",
+    "العولمة"
+   ]
+  },
+  {
+   "start": 1496.72,
+   "end": 1519.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When the Imam (peace be upon him), according to the Shi'i theory, or the promised savior (al-munji al-maw'ud), according to any theory, comes, does he too want to compel people to embrace a single religion, a single Sacred Law (Shari'a), and a single culture? Either you accept, or what? Slaughter and the sword!",
+   "terms": [
+    "الإمام",
+    "الشيعة",
+    "المنجي الموعود",
+    "شريعة واحدة"
+   ]
+  },
+  {
+   "start": 1519.72,
+   "end": 1541.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is it? Or does he want to advocate what? Pluralism (ta'addudiyya)? Which of the two? What do you say? What do some of your narrations (riwayat) say? Why are you afraid to say it?",
+   "terms": [
+    "التعددية",
+    "رواياتكم"
+   ]
+  },
+  {
+   "start": 1541.72,
+   "end": 1547.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He kills people, then he kills people, then he kills people, until people doubt that he is the son of Fatima.”",
+   "terms": [
+    "ابن فاطمة"
+   ]
+  },
+  {
+   "start": 1547.72,
+   "end": 1566.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How would that work? Now you will tell me, “But isn't it the truth?” I say, my dear fellow, the point is that the other party says, “I do not want to act upon this truth. I want to retain my religion, my creed, my culture, my superstitions and my delusions. What do you want from me?” He says, “You will go to the fire of Hell.”",
+   "terms": [
+    "الحق",
+    "عقيدتي",
+    "خرافاتي",
+    "نار جهنم"
+   ]
+  },
+  {
+   "start": 1566.72,
+   "end": 1578.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He replies, “Your duty is to convey the message, and what about the rest? That is my responsibility. What business is it of yours?” What is the position of the savior, the Mahdi, or the Imam on this?",
+   "terms": [
+    "المنجي",
+    "المهدي",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 1578.72,
+   "end": 1581.72,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“Come to a word common to us all.” [Al 'Imran 3:64]",
+   "terms": [
+    "كلمة سواء"
+   ]
+  },
+  {
+   "start": 1581.72,
+   "end": 1603.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether this is clear. Am I managing to get the idea across to you, my dear friends? Hence a number of writers have attempted to distinguish between Western globalization and Islamic universality ('alamiyya). These are two terms devised to distinguish between the two. Let me repeat them. What are they?",
+   "terms": [
+    "العولمة الغربية",
+    "العالمية الإسلامية"
+   ]
+  },
+  {
+   "start": 1603.72,
+   "end": 1605.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Western globalization.",
+   "terms": [
+    "العولمة الغربية"
+   ]
+  },
+  {
+   "start": 1605.72,
+   "end": 1608.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Western globalization and what?",
+   "terms": [
+    "العولمة الغربية"
+   ]
+  },
+  {
+   "start": 1608.72,
+   "end": 1609.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Universality.",
+   "terms": [
+    "العالمية"
+   ]
+  },
+  {
+   "start": 1609.72,
+   "end": 1630.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And Islamic universality. Look, pay close attention. Come with me to the book al-'Awlama wa-l-Tamasuk al-Ijtima'i, al-'Awlama wa-l-Tamasuk al-Ijtima'i, by Dr. Mawlud Zayid al-Tabib, my friends. There, my dear friends, he has a very useful passage. I will read it to you.",
+   "terms": [
+    "العالمية الإسلامية",
+    "العولمة والتماسك الاجتماعي",
+    "مولود زايد الطبيب"
+   ]
+  },
+  {
+   "start": 1630.72,
+   "end": 1654.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Globalization is one thing, and universality is another. Universality is openness to the world, to other cultures, and to preserving ideological differences.”",
+   "terms": [
+    "العولمة",
+    "العالمية",
+    "الثقافات الأخرى",
+    "الاختلاف الأيديولوجي"
+   ]
+  },
+  {
+   "start": 1654.72,
+   "end": 1676.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Globalization, by contrast, is the negation of the other and the substitution of something else in the other's place.” Which is it, my friends? What is your theory concerning this savior, this Mahdi? Call him whatever you wish.",
+   "terms": [
+    "العولمة",
+    "نفي الآخر",
+    "المنجي",
+    "المهدي"
+   ]
+  },
+  {
+   "start": 1676.72,
+   "end": 1696.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That passage of his is on page seventeen. There is actually a book, a treatise written on this subject by Muhammad 'Imara, my friends, entitled Bayna al-'Alamiyya al-Islamiyya wa-l-'Awlama al-Gharbiyya. It is a treatise of approximately fifty pages, my friends, by the thinker Dr. Muhammad 'Imara.",
+   "terms": [
+    "محمد عمارة",
+    "العالمية الإسلامية",
+    "العولمة الغربية"
+   ]
+  },
+  {
+   "start": 1696.72,
+   "end": 1724.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page fifty-four, these are his words. He says the following, “Globalization seeks to overrun the world on every front and in every sphere — economics, politics, values, culture, religion, military affairs and legislation.”",
+   "terms": [
+    "محمد عمارة",
+    "العولمة",
+    "القيم",
+    "التشريعات"
+   ]
+  },
+  {
+   "start": 1724.72,
+   "end": 1739.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is conflict, coercion, fragmentation and chaos,” which they call creative chaos, “whereas Islamic universality is diversity, mutual acquaintance and coexistence.”",
+   "terms": [
+    "الفوضى الخلاقة",
+    "العالمية الإسلامية",
+    "تعارف",
+    "تعايش"
+   ]
+  },
+  {
+   "start": 1739.72,
+   "end": 1762.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is your project, my dear fellow? You keep saying, “Mahdism (Mahdawiyya), Mahdism.” What do you want? If you say the former, then what does that mean? Let me put it in these terms for you, my dear friends. A clash of civilizations or a dialogue among civilizations? Which?",
+   "terms": [
+    "المهدوية",
+    "صراع الحضارات",
+    "حوار الحضارات"
+   ]
+  },
+  {
+   "start": 1762.72,
+   "end": 1780.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A clash of civilizations. I am the dominant civilization. I am the powerful one. Even supposing that the powerful one is in the right, let us grant that. But because I am powerful, whom do I crush? Everyone who disagrees with me. And I eliminate him! How do you eliminate him?",
+   "terms": [
+    "صراع الحضارة",
+    "الحضارة الغالبة",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1780.72,
+   "end": 1797.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “First I counsel him.” And if he does not accept? “I say, put him to what? To the sword. That is it.” You tell me, “This is the Sunna of the Messenger of God.” You have lied! Because you fabricated hadiths.",
+   "terms": [
+    "السيف",
+    "سنة رسول الله",
+    "أحاديث"
+   ]
+  },
+  {
+   "start": 1797.72,
+   "end": 1802.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I have been commanded to fight the people until they say, ‘There is no god but Allah.’”",
+   "terms": [
+    "أمرت أن أقاتل الناس",
+    "لا إله إلا الله"
+   ]
+  },
+  {
+   "start": 1802.72,
    "end": 1819.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "A thematic hadith according to my understanding of the Qur'anic text, definitively among the hadiths attributed to the Messenger of Allah.",
+   "text": "A fabricated hadith (hadith mawdu'). According to my understanding of the Qur'anic text (nass), it is unquestionably one of the hadiths falsely attributed to the Messenger of God. Why? Why? Because the authorities who came after him wanted to undertake what sort of operation? The conquest of everything!",
    "terms": [
-    "القرآن"
+    "حديث موضوع",
+    "النص القرآني",
+    "رسول الله",
+    "فتح"
    ]
   },
   {
    "start": 1819.72,
-   "end": 1825.72,
+   "end": 1841.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Why? Why? Because the authorities that came after him wanted to undertake the process of what?",
-   "terms": []
+   "text": "So they had to say that the Messenger of God had commanded them, so that what? Well, the important point now is that I do not want to determine your position for you. You must tell me, tell me, what is the savior's project? And what is the project of whom?",
+   "terms": [
+    "رسول الله",
+    "مشروع المنجي"
+   ]
   },
   {
-   "start": 1825.72,
-   "end": 1827.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Opening for everything.",
-   "terms": []
-  },
-  {
-   "start": 1827.72,
-   "end": 1831.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So it must be said that the Messenger of Allah commanded them even with what?",
-   "terms": []
-  },
-  {
-   "start": 1831.72,
-   "end": 1840.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "That. The important thing is, I do not want, you, I do not want to define for you the position. You must tell me, tell me,",
-   "terms": []
-  },
-  {
-   "start": 1840.72,
-   "end": 1843.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "what is the project of the Savior,",
-   "terms": []
-  },
-  {
-   "start": 1843.72,
-   "end": 1851.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "and what is the project of what?",
-   "terms": []
-  },
-  {
-   "start": 1851.72,
+   "start": 1841.72,
    "end": 1861.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The Mahdi, whatever Mahdi it was, Sunni, Shi'i, gnostic, historical, foundational, I do not care about this.",
-   "terms": []
+   "text": "The Mahdi! Whatever conception of the Mahdi it may be, Sunni, Shi'i, that of mystical gnosis ('irfan), Akhbari or Usuli, that does not concern me. Tell me, what is the very essence of this project? What is it?",
+   "terms": [
+    "المهدي",
+    "عرفانياً",
+    "أخبارياً",
+    "أصولياً"
+   ]
   },
   {
    "start": 1861.72,
-   "end": 1869.72,
+   "end": 1883.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Tell me what is the core of this project, what is it? Is it the judgment upon whoever opposes him,",
-   "terms": []
+   "text": "Is it to eliminate those who disagree with him or to coexist with those who disagree with him? Which of the two? You cannot do that. And what do you expect then? If you say it is to eliminate everyone who disagrees with him, would humanity still be awaiting such a Mahdi, my friends?",
+   "terms": [
+    "القضاء على من يخالفه",
+    "التعايش",
+    "البشرية",
+    "المهدي"
+   ]
   },
   {
-   "start": 1869.72,
-   "end": 1871.72,
+   "start": 1883.72,
+   "end": 1905.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "or coexistence with whoever opposes him? Which of the two?",
-   "terms": []
+   "text": "Would it be awaiting such a Mahdi? No, never! It would never await him! In other words, tell us whether the Mahdi or the promised savior holds that it is permissible to worship God in accordance with all religions and schools of thought (jawaz al-ta'abbud bi-jami' al-adyan wa-l-madhahib), or whether he does not. Which is it?",
+   "terms": [
+    "المهدي",
+    "المنجي الموعود",
+    "جواز التعبد",
+    "الأديان والمذاهب"
+   ]
   },
   {
-   "start": 1871.72,
-   "end": 1880.72,
+   "start": 1905.72,
+   "end": 1927.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It cannot be. And you expect that, if you say it is the judgment upon everyone who opposes him, at that time after humanity, does it wait for such a Mahdi, Mullah?",
-   "terms": []
+   "text": "Pay attention to me, my dear friends. This is extremely important for disseminating the culture of the promised savior. If we do not take a position on this, can we set up satellite television channels and advocate this phenomenon, this idea and this project, or can we not?",
+   "terms": [
+    "ثقافة المنجي الموعود",
+    "الفضائيات",
+    "المشروع"
+   ]
   },
   {
-   "start": 1880.72,
-   "end": 1887.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Ha? Ha? Does it wait for such a Mahdi? No, never, it does not wait, never.",
-   "terms": []
-  },
-  {
-   "start": 1887.72,
-   "end": 1906.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Meaning, in other words, define for us the Mahdi or the expected savior, claiming the permissibility of worshiping all religions and schools of thought, and misfortunes?",
-   "terms": []
-  },
-  {
-   "start": 1906.72,
-   "end": 1916.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Which of them? Turn your attention to me, dear ones, this is very important in spreading the culture of the expected savior.",
-   "terms": []
-  },
-  {
-   "start": 1916.72,
-   "end": 1929.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "This, if we do not adopt a position, we cannot shape a space and call to this phenomenon and to this idea and project, or we cannot.",
-   "terms": []
-  },
-  {
-   "start": 1929.72,
-   "end": 1936.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Immediately now, if you say this project is a project, what is it?",
-   "terms": []
-  },
-  {
-   "start": 1936.72,
-   "end": 1942.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Ha? Slaughter, slaughter.",
-   "terms": []
-  },
-  {
-   "start": 1942.72,
+   "start": 1927.72,
    "end": 1948.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You serve the idea, or do you judge upon the idea?",
-   "terms": []
+   "text": "Right now, if you say that this project is a project of what? Slaughter! Slaughter! Are you serving the idea or destroying it? Are you driving people away from the idea or bringing them closer to it?",
+   "terms": [
+    "الذبح",
+    "الفكرة"
+   ]
   },
   {
    "start": 1948.72,
-   "end": 1952.72,
+   "end": 1968.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "You alienate people from the idea, or do you bring them closer to the idea?",
-   "terms": []
+   "text": "That is it. The matter is up to you. The matter is up to you. I am raising the question. Another question. This question is very important.",
+   "terms": [
+    "التساؤل"
+   ]
   },
   {
-   "start": 1952.72,
-   "end": 1955.72,
+   "start": 1968.72,
+   "end": 1995.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "This is the matter to you, and the matter to you. I am posing a question.",
-   "terms": []
+   "text": "What mechanism does this savior employ to persuade others? The mechanism for implementing the message for whose sake this savior appears, or for whose sake this savior comes into existence. What is the mechanism?",
+   "terms": [
+    "الآلية",
+    "المنجي",
+    "إقناع الآخرين",
+    "تطبيق الرسالة"
+   ]
   },
   {
-   "start": 1955.72,
-   "end": 1962.72,
+   "start": 1995.72,
+   "end": 2001.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Another question.",
-   "terms": []
+   "text": "What are the instruments? What kind of power will you employ? Does it not say,",
+   "terms": [
+    "الأدوات",
+    "القوة"
+   ]
   },
   {
-   "start": 1962.72,
-   "end": 1970.72,
+   "start": 2001.72,
+   "end": 2004.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And prepare against them whatever power you can muster”? [al-Anfal 8:60]",
+   "terms": [
+    "وأعدوا لهم",
+    "قوة"
+   ]
+  },
+  {
+   "start": 2004.72,
+   "end": 2022.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "It is very important, this question.",
-   "terms": []
+   "text": "What kind of power is this? Military power or what kind of power? Intellectual and cultural power? This is extremely important.",
+   "terms": [
+    "القوة العسكرية",
+    "الفكرية والثقافية"
+   ]
   },
   {
-   "start": 1970.72,
-   "end": 1985.72,
+   "start": 2022.72,
+   "end": 2043.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What are the mechanisms that this savior uses to convince others?",
-   "terms": []
+   "text": "One last question, so that I can close this file, the file of questions. Rarely, if I do not say never, have I found anyone who has raised this question. And it is this.",
+   "terms": [
+    "التساؤلات"
+   ]
   },
   {
-   "start": 1985.72,
-   "end": 1996.72,
+   "start": 2043.72,
+   "end": 2066.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "The mechanism of applying the message for which this savior appears, or this savior is found, what is the mechanism? What are the tools?",
-   "terms": []
+   "text": "What objective, intellectual and cultural conditions must prevail among humanity for the savior to appear in its midst? Are they the conditions in which the Muslims lived in the early days of Islam? Are they the conditions in which we Muslims live today?",
+   "terms": [
+    "الشروط الموضوعية",
+    "الفكرية والثقافية",
+    "المنجي",
+    "صدر الإسلام"
+   ]
   },
   {
-   "start": 1996.72,
-   "end": 2007.72,
+   "start": 2066.72,
+   "end": 2087.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What is the power that he uses? Did I not prepare for them what I was able to of power, what power is this?",
-   "terms": []
+   "text": "Then, is it sufficient for this culture to be the culture of the Muslims, or must it be the culture of humanity? Which of the two? When he wishes to appear or to come into existence, does he wish to establish justice and realize the message for the Shi'a alone?",
+   "terms": [
+    "ثقافة المسلمين",
+    "ثقافة البشرية",
+    "العدل",
+    "الشيعة"
+   ]
   },
   {
-   "start": 2007.72,
-   "end": 2015.72,
+   "start": 2087.72,
+   "end": 2103.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Military power, or what power?",
-   "terms": []
+   "text": "Or for the Shi'a and the Muslims? Which is it? If you say for the Shi'a and the Muslims, then the Muslims too must have reached what stage? The stage at which they accept his leadership.",
+   "terms": [
+    "الشيعة",
+    "المسلمين",
+    "قيادته"
+   ]
   },
   {
-   "start": 2015.72,
-   "end": 2019.72,
+   "start": 2103.72,
+   "end": 2123.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Intellectual and cultural, this is very important.",
-   "terms": []
+   "text": "Does he wish to implement his message exclusively among Muslims? After all, they currently constitute a quarter of the world's population. What do we do about humanity? Must humanity too reach that level, or is that not a requirement? Which of the two? Tell me.",
+   "terms": [
+    "رسالته",
+    "المسلمين",
+    "البشرية"
+   ]
   },
   {
-   "start": 2019.72,
-   "end": 2027.72,
+   "start": 2123.72,
+   "end": 2147.72,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Another question, so that I close this file, the file of questions.",
-   "terms": []
+   "text": "First answer my first question, and then we can proceed. The first question is, what are the intellectual, cultural, social, economic and civilizational circumstances under which they would deserve to have this promised one, this savior, appear?",
+   "terms": [
+    "الظروف الفكرية",
+    "الثقافية",
+    "الاجتماعية",
+    "الاقتصادية"
+   ]
   },
   {
-   "start": 2027.72,
-   "end": 2039.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And rarely, if I do not say I did not find, rarely did I find someone who posed this question.",
-   "terms": []
-  },
-  {
-   "start": 2039.72,
-   "end": 2051.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And it is: What are the objective, intellectual, and cultural conditions for humanity so that the savior appears in it?",
-   "terms": []
-  },
-  {
-   "start": 2051.72,
-   "end": 2063.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is it what Muslims lived in the early days of Islam? Is it what we live now, we Muslims?",
-   "terms": []
-  },
-  {
-   "start": 2063.72,
-   "end": 2075.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Then, is it enough that culture is the culture of Muslims, or is it that the culture is human? Which of them?",
-   "terms": []
-  },
-  {
-   "start": 2075.72,
-   "end": 2086.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "He, when he wants to appear or exist, wants to establish justice and realize the message for the Shi'a only?",
-   "terms": []
-  },
-  {
-   "start": 2086.72,
-   "end": 2091.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Ha?",
-   "terms": []
-  },
-  {
-   "start": 2091.72,
-   "end": 2102.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Or for the Shi'a and Muslims, which of them? So if you say for the Shi'a and Muslims, then the Muslims also have reached a stage of what?",
-   "terms": []
-  },
-  {
-   "start": 2102.72,
-   "end": 2108.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Ha? That they accept his leadership.",
-   "terms": []
-  },
-  {
-   "start": 2108.72,
-   "end": 2111.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Does he want to apply his message only to Muslims?",
-   "terms": []
-  },
-  {
-   "start": 2111.72,
-   "end": 2118.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Well now, a quarter of the world, humanity, what do we do with it?",
-   "terms": []
-  },
-  {
-   "start": 2118.72,
-   "end": 2122.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Does it also have to reach that level, or is that not stipulated?",
-   "terms": []
-  },
-  {
-   "start": 2122.72,
-   "end": 2125.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Which of them? Tell me.",
-   "terms": []
-  },
-  {
-   "start": 2125.72,
-   "end": 2137.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "First, answer me on the first question, and after that, the first question: What are the conditions, intellectual,",
-   "terms": []
-  },
-  {
-   "start": 2137.72,
-   "end": 2146.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "cultural, social, economic, and civic, that deserve this promised one, this savior, to appear?",
-   "terms": []
-  },
-  {
-   "start": 2146.72,
-   "end": 2151.72,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Say, define what the conditions are.",
-   "terms": []
-  },
-  {
-   "start": 2151.72,
+   "start": 2147.72,
    "end": 2159.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Let no one say: \"Like these conditions.\" If he says these conditions, like these conditions,",
-   "terms": []
+   "text": "Tell me. Specify them. What are the conditions? Let no one say to me, “Conditions like these.” If he says, “These conditions,” these conditions…",
+   "terms": [
+    "الشرائط"
+   ]
   },
   {
    "start": 2159.77,
-   "end": 2163.77,
+   "end": 2165.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So is the problem with us or with him? It does not appear.",
+   "text": "So is the problem with us or with him, given that he does not appear? Well?",
+   "terms": [
+    "الظهور"
+   ]
+  },
+  {
+   "start": 2165.77,
+   "end": 2166.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "With him.",
    "terms": []
   },
   {
-   "start": 2163.77,
-   "end": 2169.77,
+   "start": 2166.77,
+   "end": 2174.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Huh? Why? Because we have prepared all the premises.",
-   "terms": []
+   "text": "Why? Because we have prepared all the prerequisites. So is the problem with the agent (fa'il) or with the recipient (qabil)?",
+   "terms": [
+    "المقدمات",
+    "الفاعل",
+    "القابل"
+   ]
   },
   {
-   "start": 2169.77,
-   "end": 2176.77,
+   "start": 2174.77,
+   "end": 2175.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The agent.",
+   "terms": [
+    "الفاعل"
+   ]
+  },
+  {
+   "start": 2175.77,
+   "end": 2191.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So is the problem in the agent or in the recipient? In the agent, it must be.",
-   "terms": []
+   "text": "It would have to lie with the agent. Why? Because we are fundamentally ready for him to come. And you Shi'a in particular, can you accept this theory or can you not? Well? Can you or can you not? You cannot.",
+   "terms": [
+    "الفاعل",
+    "الشيعة",
+    "النظرية"
+   ]
   },
   {
-   "start": 2176.77,
-   "end": 2181.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Why? Because basically, we are prepared for him to come.",
-   "terms": []
-  },
-  {
-   "start": 2181.77,
-   "end": 2190.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And especially you, the Shi'a, can you accept this theory or not? Huh? Can you or not? You cannot.",
-   "terms": []
-  },
-  {
-   "start": 2190.77,
-   "end": 2203.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So until now, the Shi'a have not reached the level of bearing his leadership, so what about with whom?",
-   "terms": []
-  },
-  {
-   "start": 2203.77,
+   "start": 2191.77,
    "end": 2215.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "With Muslims? So what about with the Hindus, Confucians, Taoists, Christians, Jews, atheists, and freethinkers?",
-   "terms": []
+   "text": "So, to this day, the Shi'a have not reached the point where they can bear his leadership. What, then, of whom? Of whom? Of Muslims generally. And what of the Hindus, Confucianism, Taoism, Christianity, Judaism, the nonreligious and the atheists?",
+   "terms": [
+    "الشيعة",
+    "الهندوس",
+    "الكونفشيوسية",
+    "اللادينية"
+   ]
   },
   {
    "start": 2215.77,
-   "end": 2226.77,
+   "end": 2227.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So I must go back again and say: No, if others did not accept it, we take them over by what? By the sword, and strike off their necks? We returned to the issue.",
-   "terms": []
+   "text": "So you inevitably have to go back and say once again, “No, if the others do not accept him, how will he deal with them? By the sword! Strike off their heads!” Well, here we are back at the same issue again.",
+   "terms": [
+    "السيف"
+   ]
   },
   {
-   "start": 2226.77,
-   "end": 2256.77,
+   "start": 2227.77,
+   "end": 2250.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Or you say no, humanity must what? If the level of its awareness in the era of the Messenger of Allah (peace be upon him and his family) was 10 or 5 percent, they must reach a level of awareness, thought, and culture of how much, Maulana? To 80%, to 70%, until they bear the leadership of whom? Huh? The leadership of this savior—not speaking of the Mahdi specifically, I am speaking generally.",
-   "terms": []
+   "text": "Or you say, “No, humanity must…” What must it do? If its level of awareness in the time of the Messenger of God was ten or five percent, what level of awareness, thought and culture must people attain, my dear sir? Eighty percent, seventy percent, so that they can bear whose leadership? Well?",
+   "terms": [
+    "البشرية",
+    "رسول الله",
+    "الوعي",
+    "الثقافة"
+   ]
   },
   {
-   "start": 2256.77,
-   "end": 2269.77,
+   "start": 2250.77,
+   "end": 2267.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "So the Imam wants to appear, you know how? Are the conditions supposed to differ or not differ? Answer us. If you say they do not differ,",
-   "terms": []
+   "text": "The leadership of this savior. I am not even speaking specifically about the Mahdi. I am speaking in general terms. So the Imam wishes to appear. Do you see what I mean? Must the circumstances be different or need they not be different? Answer us.",
+   "terms": [
+    "المنجي",
+    "المهدي",
+    "الإمام",
+    "الظروف"
+   ]
   },
   {
-   "start": 2269.77,
-   "end": 2276.77,
+   "start": 2267.77,
+   "end": 2279.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "then why is he late until now? And if you say they differ, specify the conditions.",
-   "terms": []
+   "text": "If you say they need not be different, then why has his appearance been delayed until now? And if you say they must be different, specify the conditions.",
+   "terms": [
+    "الشروط"
+   ]
   },
   {
-   "start": 2276.77,
+   "start": 2279.77,
    "end": 2297.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Specify what the intellectual, cultural, and social conditions for humanity are—not for his Shi'a, not for the Muslims, but for humanity—so that they are prepared.",
-   "terms": []
+   "text": "Specify what intellectual, cultural and social conditions are required for humanity. Not for his Shi'a, not for Muslims. For whom? For humanity, so that it may become ready.",
+   "terms": [
+    "الشروط الفكرية",
+    "الثقافية",
+    "الاجتماعية",
+    "البشرية"
+   ]
   },
   {
    "start": 2297.77,
-   "end": 2325.77,
+   "end": 2314.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "And therefore, repeatedly and often, I read this for you, dear ones: I said that basically, in the verse of Surah al-Hadid, my dear ones—the verse, the verse 25 of Surah al-Hadid: \"We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance\" [al-Hadid 57:25].",
+   "text": "That is why I have read this out to you, my dear friends, time and time again. I have said that, fundamentally, in the verse of Surat al-Hadid, my dear friends, verse 25 of Surat al-Hadid, we read,",
    "terms": [
     "سورة الحديد"
    ]
   },
   {
-   "start": 2325.77,
-   "end": 2336.77,
+   "start": 2314.77,
+   "end": 2326.77,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The two fundamental elements for establishing justice are provided: what are they? Sending the books and sending what? The messengers.",
-   "terms": []
-  },
-  {
-   "start": 2336.77,
-   "end": 2346.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Has justice been achieved, or has it not been achieved in humanity? What is it? Then what is the obstacle?",
-   "terms": []
-  },
-  {
-   "start": 2346.77,
-   "end": 2363.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Who is the obstacle? Because the first element: We sent Our messengers, and sent down with them—meaning the complete Shari'a, the complete religion, and the prophets and their successors are what? Divine. Are there shortcomings and deficiencies, or are there none?",
-   "terms": []
-  },
-  {
-   "start": 2363.77,
-   "end": 2375.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So where is the problem? In the people. Because the verse says: \"that the people may establish justice\" [al-Hadid 57:25]. The verse did not say: that the messengers may establish justice.",
-   "terms": []
-  },
-  {
-   "start": 2375.77,
-   "end": 2393.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What is the function of the prophets? The function of the prophets with its conditions and requirements—among its conditions, what is it? Huh? Paternaling the people, the viability of the people.",
-   "terms": []
-  },
-  {
-   "start": 2393.77,
-   "end": 2404.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Otherwise, if this third pillar is not available, does it appear or not appear? Huh? Does it exist or not exist?",
-   "terms": []
-  },
-  {
-   "start": 2404.77,
-   "end": 2408.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "It does not appear and does not exist, my dear ones.",
-   "terms": []
-  },
-  {
-   "start": 2408.77,
-   "end": 2411.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So what are the conditions that must be met?",
-   "terms": []
-  },
-  {
-   "start": 2411.77,
-   "end": 2432.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is this clear, my dear ones? These are a set of 10 to 15 questions if we want to stop—now, the dear ones who follow our researches understand why I have not exposed myself to the idea of Mahdism until this day,",
-   "terms": []
-  },
-  {
-   "start": 2432.77,
-   "end": 2455.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "because as long as we do not take a stance on these 10 to 15 issues, it is impossible to understand this phenomenon, this project, this idea, this creed, and it is impossible to convey it to the people.",
-   "terms": []
-  },
-  {
-   "start": 2455.77,
-   "end": 2466.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because if you do not take a stance on it, you might convey a matter that is in its favor or to its detriment.",
-   "terms": []
-  },
-  {
-   "start": 2466.77,
-   "end": 2473.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Is this clear to this point? This is the first axis that we must stop at.",
-   "terms": []
-  },
-  {
-   "start": 2473.77,
-   "end": 2481.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The second axis: What are those religions? Let us devote ourselves, God willing, to next week.",
-   "terms": []
-  },
-  {
-   "start": 2481.77,
-   "end": 2501.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What are those religions? When I say religions, I do not necessarily mean divine religions—meaning Christianity, Islam, and Judaism. No, no, no.",
-   "terms": []
-  },
-  {
-   "start": 2501.77,
-   "end": 2520.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Every religion that man has professed and believed in, whether divine or not, what are those religions that have come in their religious heritage, near or far, with the idea of the promised savior?",
-   "terms": []
-  },
-  {
-   "start": 2520.77,
-   "end": 2531.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "My dear ones, generally, they are eight.",
-   "terms": []
-  },
-  {
-   "start": 2531.77,
-   "end": 2545.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Generally, what are they? They are eight. What are these eight, my dear ones? These eight are as follows:",
-   "terms": []
-  },
-  {
-   "start": 2545.77,
-   "end": 2550.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Zoroastrianism, which is approximately its oldest, because it is about 1,000 to 1,200 years before Christ.",
+   "kind": "quran",
+   "text": "“We certainly sent Our messengers with clear proofs, and We sent down with them the Book and the Balance.” [al-Hadid 57:25]",
    "terms": [
-    "الزرادشتية"
+    "رسلنا",
+    "البينات",
+    "الكتاب",
+    "الميزان"
    ]
   },
   {
-   "start": 2550.77,
-   "end": 2553.77,
+   "start": 2326.77,
+   "end": 2346.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Hinduism,",
+   "text": "The two fundamental elements for establishing justice ('adl) were both present. What were they? Sending down the scriptures and dispatching whom? The messengers. Has justice been realized among humanity or has it not? What, then, is the impediment? Who is the impediment?",
+   "terms": [
+    "إقامة العدل",
+    "إنزال الكتب",
+    "إرسال الرسل",
+    "البشرية"
+   ]
+  },
+  {
+   "start": 2346.77,
+   "end": 2352.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "For the first element is, “We sent Our messengers,” and “We sent down with them.” [al-Hadid 57:25]",
+   "terms": [
+    "أرسلنا رسلنا",
+    "أنزلنا معهم"
+   ]
+  },
+  {
+   "start": 2352.77,
+   "end": 2368.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That means the Sacred Law (Shari'a) is complete, religion is complete, and the prophets and their successors are what? Divinely appointed. Is there any deficiency or dereliction of duty, or is there none? So where is the problem? With the people. For the verse says,",
+   "terms": [
+    "الشريعة",
+    "الأنبياء",
+    "خلفاؤهم",
+    "قصور وتقصير"
+   ]
+  },
+  {
+   "start": 2368.77,
+   "end": 2372.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“So that the people may uphold justice.” [al-Hadid 57:25]",
+   "terms": [
+    "ليقوم الناس بالقسط"
+   ]
+  },
+  {
+   "start": 2372.77,
+   "end": 2386.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The verse did not say, “So that they [the messengers] may establish justice.” The prophets' duty is subject to its requisite conditions. What is one of those conditions? Well?",
+   "terms": [
+    "القسط",
+    "وظيفة الأنبياء",
+    "شروطها"
+   ]
+  },
+  {
+   "start": 2386.77,
+   "end": 2387.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Acceptance.",
+   "terms": [
+    "القبول"
+   ]
+  },
+  {
+   "start": 2387.77,
+   "end": 2404.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The people's acceptance. Legitimacy conferred by the people. Otherwise, if this third pillar is absent, will it manifest itself or not? Well? Will it come into being or not? It will neither manifest itself nor come into being, my dear friends.",
+   "terms": [
+    "قبول الناس",
+    "مشروعية الناس",
+    "الركن الثالث"
+   ]
+  },
+  {
+   "start": 2404.77,
+   "end": 2422.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what conditions must be met? I wonder, is that clear, my dear friends? This is a set of ten to fifteen questions, if we wish to examine…",
+   "terms": [
+    "الشرائط"
+   ]
+  },
+  {
+   "start": 2422.77,
+   "end": 2442.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now those dear friends who follow our discussions will understand why, to this day, I have not presented the idea of Mahdism (mahdawiyya) to you. Because unless we take a position on these ten to fifteen issues,",
+   "terms": [
+    "المهدوية",
+    "المسائل"
+   ]
+  },
+  {
+   "start": 2442.77,
+   "end": 2467.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "it is impossible to understand this phenomenon, this project, this idea, this reality, this doctrine ('aqida), and it is impossible to convey it to people! Because if you have not taken a position on these issues, you may be conveying something that works to its advantage or to its detriment.",
+   "terms": [
+    "الظاهرة",
+    "المشروع",
+    "العقيدة"
+   ]
+  },
+  {
+   "start": 2467.77,
+   "end": 2483.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is everything clear so far? This is the first main topic that we must examine. The second main topic is, which religions… I will merely give you the heading and leave it until next week, God willing.",
+   "terms": [
+    "المحور الأول",
+    "المحور الثاني",
+    "الأديان"
+   ]
+  },
+  {
+   "start": 2483.77,
+   "end": 2502.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which religions are these? When I say religions, I do not necessarily mean divinely revealed religions, that is, Christianity, Islam and Judaism. No, no, no. I mean everything that human beings have professed and believed in, whether divine in origin or otherwise.",
+   "terms": [
+    "الأديان الإلهية",
+    "المسيحية",
+    "الإسلام",
+    "اليهودية"
+   ]
+  },
+  {
+   "start": 2502.77,
+   "end": 2521.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which religions are those in whose religious heritage (mawruth dini) the idea of the promised savior (al-munji al-maw'ud) figures, whether directly or remotely?",
+   "terms": [
+    "الموروث الديني",
+    "المنجي الموعود"
+   ]
+  },
+  {
+   "start": 2521.77,
+   "end": 2538.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, broadly speaking, there are eight. Broadly speaking, how many are there? There are eight. What are these eight, my dear friends? These eight are as follows.",
+   "terms": []
+  },
+  {
+   "start": 2538.77,
+   "end": 2551.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Zoroastrianism, which is more or less the oldest of them, since it dates back approximately 1,000 to 1,200 years before the Common Era. Hinduism. That makes two.",
+   "terms": [
+    "الزرادشتية",
+    "الهندوسية"
+   ]
+  },
+  {
+   "start": 2551.77,
+   "end": 2571.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Buddhism, Confucianism and Taoism, which are known as the Chinese religions. With these three, how many does that make? Five. Judaism, Christianity and Islam. How many does that make?",
+   "terms": [
+    "البوذائية",
+    "الكونفشيوسية",
+    "التاوية",
+    "الأديان الصينية"
+   ]
+  },
+  {
+   "start": 2571.77,
+   "end": 2572.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Eight.",
+   "terms": []
+  },
+  {
+   "start": 2572.77,
+   "end": 2588.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Eight. These religions, taking religion (din) in its general sense, not specifically divinely revealed religion, but in its general sense, meaning everything that human beings have professed. In the sense in which Pharaoh said,",
+   "terms": [
+    "الدين",
+    "الدين الإلهي",
+    "فرعون"
+   ]
+  },
+  {
+   "start": 2588.77,
+   "end": 2591.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“That he may change your religion.” [Ghafir 40:26]",
+   "terms": [
+    "أن يبدل دينكم"
+   ]
+  },
+  {
+   "start": 2591.77,
+   "end": 2607.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For he believed that what he was telling the people was what? It was the religion they were obliged to profess. How many, my dear sir? Eight. Zoroastrianism, Hinduism,",
+   "terms": [
+    "الدين",
+    "الزرادشتية",
+    "الهندوسية"
+   ]
+  },
+  {
+   "start": 2607.77,
+   "end": 2626.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the three Chinese religions and the well-known Abrahamic religions, Judaism, Christianity and Islam. For those dear friends who wish to consult a general treatment of this idea, although some of the information in the book is inaccurate, it is nevertheless useful.",
+   "terms": [
+    "الأديان الصينية",
+    "الأديان الإبراهيمية",
+    "اليهودية",
+    "المسيحية"
+   ]
+  },
+  {
+   "start": 2626.77,
+   "end": 2642.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Bahth 'an Munqidh, Dirasa Muqarana bayna Thamani Diyanat, “In Search of a Savior, a Comparative Study of Eight Religions,” my dear sir. It is a brief study, my dear sir. The book runs to 220 pages.",
+   "terms": [
+    "البحث عن منقذ",
+    "دراسة مقارنة بين ثماني ديانات"
+   ]
+  },
+  {
+   "start": 2642.77,
+   "end": 2666.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He begins, my dear sir, in the introduction, saying, “I have chosen eight religions for the study of this aspect. Hinduism, Buddhism, Zoroastrianism, Judaism, Christianity, Islam…” And these now have hundreds of millions of followers, where? All over the world.",
+   "terms": [
+    "الهندوسية",
+    "البوذية",
+    "الزرادشتية",
+    "اليهودية"
+   ]
+  },
+  {
+   "start": 2666.77,
+   "end": 2683.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what are the general characteristics of these religions? And what position does each religion take on what? On what? On the whole set of issues we raised earlier.",
+   "terms": [
+    "خصائص هذه الأديان",
+    "الإثارات"
+   ]
+  },
+  {
+   "start": 2683.77,
+   "end": 2701.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After all, we raised a whole set of what? Of issues. What does Hinduism say? In broad outline, mind you. We cannot examine this in detail, otherwise it would take years. I will just give you the general picture.",
    "terms": [
     "الهندوسية"
    ]
   },
   {
-   "start": 2553.77,
-   "end": 2561.77,
+   "start": 2701.77,
+   "end": 2718.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Buddhism, Confucianism, and Taoism, which are known as Chinese religions.",
+   "text": "And what will I focus on? The Islamic system, because that is what concerns us directly at present. And we shall see what interpretations are to be found where? Well? Within Islam.",
    "terms": [
-    "البوذية",
-    "الكونفوشيوسية",
-    "التاوية"
-   ]
-  },
-  {
-   "start": 2561.77,
-   "end": 2573.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "These are three, so how many are they? Five. Judaism, Christianity, and Islam. How many are they?",
-   "terms": [
-    "اليهودية",
-    "المسيحية",
+    "المنظومة الإسلامية",
+    "القراءات",
     "الإسلام"
    ]
   },
   {
-   "start": 2573.77,
-   "end": 2597.77,
+   "start": 2718.77,
+   "end": 2738.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "Eight. These religions, in the general sense of religion—not the divine religion in the general sense, meaning every religion that man has professed—mean what Pharaoh said: \"I fear that he will change your religion\" [Ghafir 40:26], because he believed that what he tells the people is the religion they must follow.",
-   "terms": []
-  },
-  {
-   "start": 2597.77,
-   "end": 2616.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "How much, Maulana? Eight: Zoroastrianism, Hinduism, the three Chinese religions, and the Abrahamic religions known as Judaism, Christianity, and Islam.",
-   "terms": []
-  },
-  {
-   "start": 2616.77,
-   "end": 2634.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Dear ones who want to review this comprehensively, even if some of the information in the book is not accurate, but it is useful: The search for a savior is a comparative study of the eight religions, Maulana.",
-   "terms": []
-  },
-  {
-   "start": 2634.77,
-   "end": 2641.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "In short, Maulana, the book is about 220 pages.",
-   "terms": []
-  },
-  {
-   "start": 2641.77,
-   "end": 2666.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So Maulana begins in the introduction by saying: I have chosen to study this aspect of the eight religions—Hinduism, Buddhism, Zoroastrianism, Judaism, Christianity, Islam—and they now have hundreds of millions of followers worldwide.",
-   "terms": []
-  },
-  {
-   "start": 2666.77,
-   "end": 2686.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Now, what are the characteristics of these religions generally, and what is the position of each religion? From what? From the set of things we have previously raised.",
-   "terms": []
-  },
-  {
-   "start": 2686.77,
-   "end": 2691.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "We have previously raised what? Things.",
-   "terms": []
-  },
-  {
-   "start": 2691.77,
-   "end": 2701.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What does Hinduism say? Generally, we cannot stand in detail, otherwise it would take years.",
-   "terms": []
-  },
-  {
-   "start": 2701.77,
-   "end": 2711.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Generally, I leave you in the picture only, and I place my hand on what? On the Islamic system.",
-   "terms": []
-  },
-  {
-   "start": 2711.77,
-   "end": 2720.77,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because it is our place of affliction now, and we see what the readings present where? In Islam.",
-   "terms": []
-  },
-  {
-   "start": 2720.77,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And when we reach Islam, we find that basically, Mahdism—pay attention—in the Quran and Sunna.",
+   "text": "When we come to Islam, we find that the fundamental question is Mahdism, pay close attention, in the Qur'an and the Sunna. What do the Qur'an and the Sunna say about the phenomenon of Mahdism? What does the Qur'an say? What? What? And what does the narration (riwaya) say?",
    "terms": [
-    "المهدوية"
+    "المهدوية",
+    "القرآن",
+    "السنة",
+    "الرواية"
    ]
   },
   {
-   "start": 2850.25,
-   "end": 2850.25,
+   "start": 2738.77,
+   "end": 2753.77,
    "speaker": "al-Haydari",
    "kind": "speech",
-   "text": "What does the Quran and Sunna say about the phenomenon of Mahdism?",
+   "text": "Are the two in harmony or in conflict? Alas for Islam! Surely no one can say that the Qur'an paid no attention to Mahdism. Can anyone say that?",
+   "terms": [
+    "المهدوية",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2753.77,
+   "end": 2771.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because it is considered one of the pillars of what? Well? Of Islam's system of knowledge. So what did the Qur'an say about it? And what broad outlines did it lay down? From there, where do we move on to? What? To the narrations.",
+   "terms": [
+    "المنظومة المعرفية للإسلام",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 2771.77,
+   "end": 2786.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is when you will discover the great calamities, plural, not just one great calamity! What does the Qur'anic system say, and what does the system of narrations say? What does it say?",
+   "terms": [
+    "الطامات الكبرى",
+    "المنظومة القرآنية",
+    "المنظومة الروائية"
+   ]
+  },
+  {
+   "start": 2786.77,
+   "end": 2807.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From there we move on to the political interpretation of Mahdism. For you know that this Mahdism dates back to the middle of the second century, my dear sir. Al-Mahdi, which one? The Abbasid. Do you imagine that this… I mean the political dimension. How was this phenomenon exploited politically?",
+   "terms": [
+    "القراءة السياسية",
+    "المهدوية",
+    "القرن الثاني",
+    "المهدي العباسي"
+   ]
+  },
+  {
+   "start": 2807.77,
+   "end": 2828.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The interpretation through mystical gnosis ('irfan) of what? Of Mahdism. The Sunni interpretation of Mahdism. And which other interpretation? The well-known, official Shi'i interpretation of what? Of Mahdism.",
+   "terms": [
+    "القراءة العرفانية",
+    "المهدوية",
+    "القراءة السنية",
+    "القراءة الشيعية"
+   ]
+  },
+  {
+   "start": 2828.77,
+   "end": 2835.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are all topics that we must examine, my dear friends. I wonder, is the matter clear? We will continue next week, God willing.",
    "terms": []
   },
   {
-   "start": 2850.25,
-   "end": 2850.25,
+   "start": 2835.77,
+   "end": 2837.77,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "What does the Quran say? What? What?",
-   "terms": []
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
   },
   {
-   "start": 2850.25,
+   "start": 2837.77,
    "end": 2850.25,
    "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And what does the narration say? Are they harmonious or contradictory?",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And Islam. Then no one can say that someone said the Quran did not care about Mahdism. Can anyone say this?",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because it is considered a pillar of what? The cognitive system of Islam.",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "So what did it say about it? And what are the broad lines that it said?",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And from it, we move where? To the narrations. At that time, you find the major dilemmas, not the major dilemmas.",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "That the Quranic system, what does it say? And the narrative system, what? What does it say?",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "And from it, we move to the political reading of Mahdism.",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "Because you know that this Mahdism began from the middle of—from—from—from the middle of the second century, Maulana, the Mahdi, what? The Abbasid. You imagine how? The political dimension, how was this political phenomenon benefited from?",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The gnostic reading, why? For Mahdism.",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The Sunni reading for Mahdism.",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "The reading—what? The Shi'i reading, famous, official—what? For Mahdism.",
-   "terms": []
-  },
-  {
-   "start": 2850.25,
-   "end": 2850.25,
-   "speaker": "al-Haydari",
-   "kind": "speech",
-   "text": "These are all titles that we must stop at. Is the matter clear, the issue? Its continuation, God willing, next week, and praise be to God, Lord of the Worlds.",
+   "kind": "other",
+   "text": "[Closing orchestral music]",
    "terms": []
   }
  ]
