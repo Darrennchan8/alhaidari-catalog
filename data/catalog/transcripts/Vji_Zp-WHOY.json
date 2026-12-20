@@ -1,0 +1,2547 @@
+{
+ "id": "Vji_Zp-WHOY",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-20T00:49:06.381710Z",
+ "duration": 3675.07,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 722.0501135,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T00:49:06.381710Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 722.0501135,
+   "end": 1439.8237305,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T00:49:06.381710Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 1439.8237305,
+   "end": 2159.3840364999996,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T00:49:06.381710Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 2159.3840364999996,
+   "end": 2873.7993085,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T00:49:06.381710Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2873.7993085,
+   "end": 3675.07,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T00:49:06.381710Z",
+   "problem": null,
+   "segment_count": 54
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 28.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 28.0,
+   "end": 33.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 33.0,
+   "end": 55.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God Almighty willing, with this discussion we shall endeavor to embark upon the arguments for establishing the existence (wujud) of a deity, or the arguments for establishing the existence of God. By way of introduction, however, we need to draw attention to something.",
+   "terms": [
+    "أدلة إثبات وجود الإله",
+    "وجود الله",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 55.0,
+   "end": 79.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have a request to make of those following these discussions, because I have received numerous messages saying, “Our Sayyid, there are certain scholarly terms that you use which are unfamiliar to us and whose meanings we do not know. If possible, could you explain the terminology or simplify the point under discussion?”",
+   "terms": [
+    "الاصطلاحات العلمية",
+    "الاصطلاح",
+    "المطلب"
+   ]
+  },
+  {
+   "start": 79.0,
+   "end": 97.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So I ask my dear friends to excuse me if you find that I explain a particular term at greater length than necessary. I do not necessarily have you in mind. I have in mind the many dear friends who listen to these discussions.",
+   "terms": [
+    "اصطلاح"
+   ]
+  },
+  {
+   "start": 97.0,
+   "end": 113.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of introduction, we must familiarize ourselves with the methodologies (manahij) that have been proposed in this context concerning the question of establishing God's existence, or the various positions on the matter.",
+   "terms": [
+    "المناهج",
+    "إثبات وجود الله",
+    "الاتجاهات"
+   ]
+  },
+  {
+   "start": 113.0,
+   "end": 138.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before we examine these positions and methodologies, however, I need to set out a preliminary point that is clear to my dear friends but nevertheless requires some clarification. We must distinguish carefully between the term “possibility” (imkan) and the term “actual occurrence” (wuqu').",
+   "terms": [
+    "الاتجاهات",
+    "المناهج",
+    "الإمكان",
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 138.0,
+   "end": 169.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, as they have stated in philosophical discussions, possibility is broader in scope than actual occurrence. That is to say, something may be possible, yet we have no evidence as to whether this possibility has been realized in external reality (al-kharij) or has not been realized there. Has it come into existence in external reality, or has it not?",
+   "terms": [
+    "الأبحاث الفلسفية",
+    "الإمكان",
+    "الوقوع",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If something is possible and has also actually occurred in external reality, we then say that the existence of this possible thing has been realized in external reality.",
+   "terms": [
+    "الممكن",
+    "الواقع الخارجي",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 204.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If, however, something is possible but has yet to occur, then the mere fact that it is possible does not entail what? That it has actually occurred in external reality.",
+   "terms": [
+    "الممكن",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 204.0,
+   "end": 224.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To give an example by way of clarification, suppose a human being has two heads, or that the fingers on his hand, instead of numbering five, number how many? Six, for example. Is this possible or impossible? Yes, my dear friends, what precludes a human being from having what? Two heads?",
+   "terms": [
+    "ممكن",
+    "غير ممكن",
+    "المحذور"
+   ]
+  },
+  {
+   "start": 224.0,
+   "end": 241.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or a human being having two hearts? Or a human being having six fingers on his hand, or more, or fewer? All of this is possible. But if something is possible, does it necessarily follow that it has occurred in external reality, or does it not? No, there is no necessary implication (mulazama).",
+   "terms": [
+    "ممكن",
+    "الواقع الخارجي",
+    "الملازمة"
+   ]
+  },
+  {
+   "start": 241.0,
+   "end": 266.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, not everything that is possible necessarily occurs in external reality and external existence. The converse, however, is true. That is, everything that actually occurs in external reality is what? Its possibility has already been established at a logically prior stage.",
+   "terms": [
+    "الواقع الخارجي",
+    "الوجود الخارجي",
+    "الإمكان",
+    "الرتبة السابقة"
+   ]
+  },
+  {
+   "start": 266.0,
+   "end": 285.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a preliminary point that we need in order to explain the various positions that exist on this matter. The first position concerning the question of the arguments for establishing God's existence.",
+   "terms": [
+    "الاتجاهات",
+    "أدلة إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 285.0,
+   "end": 303.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first position holds that—and pay close attention—it is possible to furnish a proof (dalil) of the existence of a deity, or of the existence of God. Thus, as far as possibility is concerned, what is it? It is possible.",
+   "terms": [
+    "إقامة الدليل",
+    "وجود الإله",
+    "وجود الله",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 303.0,
+   "end": 326.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And as far as actual occurrence is concerned, we also have one or more proofs of the existence of what? Of the existence of God. Thus, those who subscribe to the first position among the philosophers, the theologians (mutakallimun) and the theists believe, first, that it is possible to furnish a proof.",
+   "terms": [
+    "الوقوع",
+    "الفلاسفة",
+    "المتكلمين",
+    "الإلهيين"
+   ]
+  },
+  {
+   "start": 326.0,
+   "end": 346.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In addition to that, it is not merely possible. What do we have? We have a proof of His existence, of the existence of a deity, of the existence of God. Now, this encompasses the case of there being one proof, ten proofs or a hundred proofs.",
+   "terms": [
+    "الدليل",
+    "وجود الإله",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 346.0,
+   "end": 361.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The important thing is that even what would suffice? A single proof establishing God's existence. This is the first position. Thus, anyone wishing to embark upon this inquiry must make reference to this position.",
+   "terms": [
+    "إثبات وجود الله",
+    "الاتجاه الأول"
+   ]
+  },
+  {
+   "start": 361.0,
+   "end": 379.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second position holds that it is possible to furnish a proof of the existence of a deity, or of the existence of God, but we have no proof that He exists or that He does not exist.",
+   "terms": [
+    "الاتجاه الثاني",
+    "إقامة الدليل",
+    "وجود الإله",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 379.0,
+   "end": 404.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, the proponent of this position accepts the possibility of furnishing a proof. But is there evidence that this has actually been accomplished, or is there none? Because, let us suppose, all the arguments presented in their respective contexts to establish God's existence are unsound and inconclusive. Philosophers have raised objections to them, atheists have raised objections to them, and so forth.",
+   "terms": [
+    "إمكان إقامة الدليل",
+    "الوقوع",
+    "الفلاسفة",
+    "الملحدون"
+   ]
+  },
+  {
+   "start": 404.0,
+   "end": 428.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that has become clear. Thus, the second position accepts possibility and rejects what? It rejects actual occurrence. Its proponent says, “We have no proof of His existence. There is no proof of the existence of a deity or of the existence of God.”",
+   "terms": [
+    "الاتجاه الثاني",
+    "الإمكان",
+    "الوقوع",
+    "وجود إله"
+   ]
+  },
+  {
+   "start": 428.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? He says, “As for your first proof, here is the objection to it. As for your second proof…” And this is what we find in a number of statements by atheists, or those who are described as atheists. They say, “Here are your proofs. Here is the critique of the first proof, here is the critique of the second proof, and the third proof…”",
+   "terms": [
+    "الملاحدة",
+    "الإلحاد",
+    "الدليل",
+    "المناقشة"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 463.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As we shall point out in connection with Dawkins's book Wahm al-Ilah, my dear friend, he explicitly states there that the philosophers and theologians have four, five or ten proofs, and he goes through them, first, second, third, fourth. Is he speaking from the standpoint of the first position or the second? He is speaking from the standpoint of the second position.",
+   "terms": [
+    "وهم الإله",
+    "دوكنز",
+    "الفلاسفة",
+    "المتكلمين"
+   ]
+  },
+  {
+   "start": 463.0,
+   "end": 478.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, he has accepted the possibility of furnishing a proof of God's existence, but he rejects the claim that there is a proof of the existence of a deity. So much, then, for the second position.",
+   "terms": [
+    "إمكان إقامة الدليل",
+    "وجود الله",
+    "وجود الإله",
+    "الاتجاه الثاني"
+   ]
+  },
+  {
+   "start": 478.0,
+   "end": 495.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third position—keep your attention focused on what I am saying—the third position rejects the very possibility of furnishing a proof of the existence of a deity. Its proponent asks, “Is furnishing a proof possible in the first place, or is it impossible (mumtani')?” Impossible.",
+   "terms": [
+    "الاتجاه الثالث",
+    "إمكان إقامة الدليل",
+    "وجود الإله",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 495.0,
+   "end": 507.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He no longer needs to reject actual occurrence. Why? Because if something is not possible, then what is it? Necessarily, it cannot actually occur. I wonder whether that is clear. So these are three positions.",
+   "terms": [
+    "الوقوع",
+    "ممكن",
+    "بالضرورة",
+    "اتجاهات ثلاثة"
+   ]
+  },
+  {
+   "start": 507.0,
+   "end": 523.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must ask whether the person standing before us on the opposing side subscribes to the first position, subscribes to the second position, or subscribes to the third position.",
+   "terms": [
+    "الاتجاه الأول",
+    "الاتجاه الثاني",
+    "الاتجاه الثالث"
+   ]
+  },
+  {
+   "start": 523.0,
+   "end": 540.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as regards the third position—keep your attention very closely focused on what I am saying—those who reject the possibility have two arguments. As for the first argument that they have mentioned and advanced, they say the following.",
+   "terms": [
+    "الاتجاه الثالث",
+    "الإمكان",
+    "الدليل الأول"
+   ]
+  },
+  {
+   "start": 540.0,
+   "end": 559.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say that human reason ('aql) is incapable of doing what? Of coming to know God. Why? Because the deity is unlimited, whereas the human faculties of apprehension and human capacity are what? Limited.",
+   "terms": [
+    "العقل البشري",
+    "الإله",
+    "لا محدود",
+    "مدارك الإنسان"
+   ]
+  },
+  {
+   "start": 559.0,
+   "end": 571.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, what sense does it make to say that a human being can furnish a proof of what? Of the existence of an unlimited being. He himself is limited. How can he furnish a proof? I wonder whether that is clear.",
+   "terms": [
+    "وجود لا محدود",
+    "محدود",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 571.0,
+   "end": 591.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I would like these methodologies to be clear to my dear friends, so that when someone comes and stands before you and says, “I do not believe in the existence of God,” you can at least begin by asking him, “Where do you stand within this framework? In the third category, the second category or the first category? We need to know how to speak to you. What methodology should we follow in engaging with you?”",
+   "terms": [
+    "المناهج",
+    "وجود الله",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 591.0,
+   "end": 606.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. This is the first argument of these people, the proponents of the third position. Reason is incapable of what? Of furnishing a proof. Thus, the door to possibility is closed.",
+   "terms": [
+    "الدليل الأول",
+    "الاتجاه الثالث",
+    "العقل",
+    "باب الإمكان"
+   ]
+  },
+  {
+   "start": 606.0,
+   "end": 628.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second argument. They say that this deity whose existence you have furnished a proof for cannot possibly exist.",
+   "terms": [
+    "الدليل الثاني",
+    "الإله",
+    "يستحيل"
+   ]
+  },
+  {
+   "start": 628.0,
+   "end": 643.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How? How can that be? You want to furnish a proof of what? That this being exists. He says, “This very being whose existence you have furnished a proof for cannot possibly be what? Existent.” Let me give my dear friends an example so that the theory underlying this position becomes clear.",
+   "terms": [
+    "الدليل",
+    "موجود",
+    "النظرية",
+    "الاتجاه"
+   ]
+  },
+  {
+   "start": 643.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a relatively recent theory, a relatively recent one. It is referred to as the incompatibility of attributes (tanafi al-sifat). You furnish a proof. What is water, my dear friend? Is it a liquid or a solid? Well?",
+   "terms": [
+    "تنافي الصفات",
+    "الدليل",
+    "سائل",
+    "جامد"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 665.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A liquid.",
+   "terms": [
+    "سائل"
+   ]
+  },
+  {
+   "start": 665.0,
+   "end": 683.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then you furnish a proof that this liquid is a solid. Is that conceivable or inconceivable? Why? Because it is inconceivable that a solid should be a liquid, and that a liquid should be what? Is that conceivable, my dear friend? It is inconceivable, my dear friend.",
+   "terms": [
+    "سائل",
+    "جامد",
+    "معقول"
+   ]
+  },
+  {
+   "start": 683.0,
+   "end": 705.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, if you establish the existence of a deity possessing what sort of attributes? Contradictory (mutanaqida), contrary (mutadadda), mutually incompatible (mutanafiya) attributes. Have you then established His existence or have you failed to establish it? It is impossible to establish the existence of such a deity.",
+   "terms": [
+    "صفات",
+    "متناقضة",
+    "متضادة",
+    "متنافية"
+   ]
+  },
+  {
+   "start": 705.0,
+   "end": 722.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear or not. Now, what are the attributes which, if we ascribe them to the Real (al-Haqq)—pardon me, “the Real” is a term used by theists—what are the attributes which, if we ascribe them to the deity, entail what…?",
+   "terms": [
+    "الصفات",
+    "الحق",
+    "اصطلاح إلهي",
+    "الإله"
+   ]
+  },
+  {
+   "start": 722.05,
+   "end": 739.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mutual incompatibility (tanafi), contrariety (tadadd), and contradiction (tanaqud)? We shall discuss that later. By way of example, you establish that God is entirely goodness and what? Mercy.",
+   "terms": [
+    "التنافي",
+    "التضاد",
+    "التناقض",
+    "رحمة"
+   ]
+  },
+  {
+   "start": 739.05,
+   "end": 765.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when we come to His acts, what do we find them to be? What? No, all manner of evils. Earthquakes, diseases, tyranny, injustice, death, torment, and so on. We have yet to understand whether this God of yours is merciful or what? Or evil.",
+   "terms": [
+    "أفعاله",
+    "شرور",
+    "استبداد",
+    "ظلم"
+   ]
+  },
+  {
+   "start": 765.05,
+   "end": 789.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say that God has power over all things. But when we come to external reality, do we find that He has power over all things or that He does not? Well, if He has power over all things, why does He not act? Why does He not act? You have the power to fill this entire place with roses, yet you fill it entirely with thorns, my dear friend. So do you have the power or do you not?",
+   "terms": [
+    "قادر على كل شيء",
+    "الواقع الخارجي",
+    "قدرة"
+   ]
+  },
+  {
+   "start": 789.05,
+   "end": 807.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on, my dear friend. This is how the argument begins, my dear friend. This is what they call the theory of the mutual incompatibility of attributes, qualifications, parts, and the like. Call it whatever you wish. I wonder whether that is clear now, my dear friend.",
+   "terms": [
+    "تنافي الصفات",
+    "النعوت",
+    "الأجزاء"
+   ]
+  },
+  {
+   "start": 807.05,
+   "end": 831.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this theory, this argument, says that the deity cannot possibly exist, because if He existed, such and such would necessarily follow. The consequent (tali) is false, so the antecedent (muqaddam) is likewise false.",
+   "terms": [
+    "الإله",
+    "موجودا",
+    "التالي",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 831.05,
+   "end": 847.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, we shall explain this to you later. The atheists come along and say, “Do not use philosophy.” Well, what are they doing with all our logical and philosophical rules? Is this not an exceptive syllogism (qiyas istithna'i)? If He existed, the mutual incompatibility of the parts would necessarily follow.",
+   "terms": [
+    "الملاحدة",
+    "الفلسفة",
+    "قياس استثنائي",
+    "تنافي الأجزاء"
+   ]
+  },
+  {
+   "start": 847.05,
+   "end": 869.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The consequent is false, because is the mutual incompatibility of the parts admissible or impossible? Impossible. So what about the antecedent? The same applies to it. In other words, He does not exist. If He existed, a false consequence (lazim) would necessarily follow. So what would that make the proposition that entails it (malzum)? What? The proposition that entails it would also be false.",
+   "terms": [
+    "التالي",
+    "المقدم",
+    "اللازم",
+    "الملزوم"
+   ]
+  },
+  {
+   "start": 869.05,
+   "end": 887.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear now, my dear friends. The conclusion we reach from these three positions, and particularly from the third position with its two arguments, is this. Pay close attention to me. Impossibility...",
+   "terms": [
+    "الاتجاهات الثلاثة",
+    "الاتجاه الثالث",
+    "عدم الإمكان"
+   ]
+  },
+  {
+   "start": 887.05,
+   "end": 910.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or non-actualization (ʿadam al-wuquʿ). Non-actualization or impossibility. What did the first position maintain? Possibility (imkan) and actualization (wuquʿ). What did the second position maintain? Possibility without actualization.",
+   "terms": [
+    "عدم الوقوع",
+    "عدم الإمكان",
+    "الإمكان",
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 910.05,
+   "end": 932.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. Let us consider the second position. If I have no proof of actualization, does that mean that God does not exist, or does it fail to establish that? It fails to establish it. Perhaps I have as yet no proof of its actualization. Perhaps someone else has what? A proof.",
+   "terms": [
+    "الاتجاه الثاني",
+    "دليل",
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 932.05,
+   "end": 949.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the absence of proof is no proof of the absence of what? Of the deity's existence (wujud). We are clarifying these preliminary points so that tomorrow, when we come to the issue, suppose we have no proof whatsoever of what? Of the existence of the deity.",
+   "terms": [
+    "عدم وجود الدليل",
+    "وجود الإله",
+    "المقدمات",
+    "إثبات وجود الإله"
+   ]
+  },
+  {
+   "start": 949.05,
+   "end": 962.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that mean He does not exist, or that I have no proof of His existence? Well? I have no proof of His existence. It is not the case that I have proof of His nonexistence.",
+   "terms": [
+    "وجوده",
+    "عدم وجوده",
+    "دليل"
+   ]
+  },
+  {
+   "start": 962.05,
+   "end": 980.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one make a leap here, my dear friend, a leap, a leap in reasoning, and say, “So when you have no proof of existence, that constitutes proof of what? Of nonexistence.” No, we say there is no rational entailment (mulazama ʿaqliyya) here.",
+   "terms": [
+    "الطفرة",
+    "القفزة العلمية",
+    "عدم الوجود",
+    "ملازمة عقلية"
+   ]
+  },
+  {
+   "start": 980.05,
+   "end": 995.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You need only give the matter a moment's thought. Right now, you have no proof that this water is here. But someone else comes along and says what? “The water is here, and here is the proof of it for you,” and so on. Is that clear now?",
+   "terms": [
+    "الدليل"
+   ]
+  },
+  {
+   "start": 995.05,
+   "end": 1022.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So on the second position, on the second position, the absence of proof is no proof of His nonexistence. It is no proof of nonexistence. Let us turn to which position? The third.",
+   "terms": [
+    "الاتجاه الثاني",
+    "عدم وجود الدليل",
+    "العدم",
+    "الاتجاه الثالث"
+   ]
+  },
+  {
+   "start": 1022.05,
+   "end": 1046.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My reason (ʿaql) is incapable of establishing proof of His existence. Does it follow that God does not exist? Is there an entailment here or is there none? There is none. Perhaps He exists, but you are unable to do what? To apprehend Him, to apprehend Him, because this has to do with rational apprehension. To apprehend Him. Very good.",
+   "terms": [
+    "عقلي",
+    "الدليل",
+    "ملازمة",
+    "إدراك العقل"
+   ]
+  },
+  {
+   "start": 1046.05,
+   "end": 1063.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My failure to apprehend something, my inability to understand this reality or to establish this reality, is no proof of the absence of what? Of the existence of that reality.",
+   "terms": [
+    "عدم إدراكي",
+    "الحقيقة",
+    "إثبات هذه الحقيقة",
+    "وجود تلك الحقيقة"
+   ]
+  },
+  {
+   "start": 1063.05,
+   "end": 1081.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are all rules that you must commit to memory. That is why we have repeatedly told our dear friends that these discussions really do require explanation and precision if they are to become clear. Let us turn to the second argument. What is the second argument in the third position? That His parts are mutually contradictory. Pay close attention.",
+   "terms": [
+    "قواعد",
+    "الدليل الثاني",
+    "الاتجاه الثالث",
+    "متناقض الأجزاء"
+   ]
+  },
+  {
+   "start": 1081.05,
+   "end": 1097.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Contradictory in what respect? If it is established that His parts are mutually contradictory, this constitutes proof of His nonexistence. I wonder whether that is clear or not.",
+   "terms": [
+    "متناقض الأجزاء",
+    "عدم وجوده"
+   ]
+  },
+  {
+   "start": 1097.05,
+   "end": 1118.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if we accept that fluidity and solidity—can they coexist or can they not? They cannot coexist. Whiteness and blackness, can they coexist or can they not? Light and darkness, can they coexist or can they not? They cannot.",
+   "terms": [
+    "السيلان",
+    "الجمود",
+    "البياض والسواد",
+    "النور والظلمة"
+   ]
+  },
+  {
+   "start": 1118.05,
+   "end": 1139.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Power and incapacity, can they coexist or can they not? Knowledge and ignorance, can they coexist or can they not? They cannot coexist. So if we say that He exists and this entails both power and incapacity, light and darkness, and so forth, does He exist or does He not exist? He does not exist.",
+   "terms": [
+    "القدرة",
+    "العجز",
+    "العلم",
+    "الجهل"
+   ]
+  },
+  {
+   "start": 1139.05,
+   "end": 1158.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if this second argument to which they have alluded holds good, it will constitute proof of the absence of what? Of His nonexistence. So if the atheists have no proof of God's nonexistence, what are we doing for them here? What? Providing them with a proof of God's nonexistence in this way.",
+   "terms": [
+    "الدليل الثاني",
+    "الملاحدة",
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 1158.05,
+   "end": 1180.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But on condition that they establish for us that if this being exists, what necessarily follows? What? That He must possess contradictory, mutually incompatible attributes whose constituent elements cannot coexist with one another. Contrary attributes. Describe them however you like, because our discussion at present is not about terminology.",
+   "terms": [
+    "الموجود",
+    "صفات متناقضة",
+    "متنافية",
+    "متضاد"
+   ]
+  },
+  {
+   "start": 1180.05,
+   "end": 1201.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether the argument is clear, my dear friends. That is, if we say that fire is hot and burns, and that it is incompatible with what? With cold and snow, my dear friend. One and the same thing cannot be fire and what? What?",
+   "terms": [
+    "النار",
+    "محرقة",
+    "البرد",
+    "الثلج"
+   ]
+  },
+  {
+   "start": 1201.05,
+   "end": 1207.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Coolness and safety? Well?",
+   "terms": [
+    "بردا وسلاما"
+   ]
+  },
+  {
+   "start": 1207.05,
+   "end": 1210.05,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O fire, be coolness.” [al-Anbiya 21:69]",
+   "terms": [
+    "يا نار كوني بردا"
+   ]
+  },
+  {
+   "start": 1210.05,
+   "end": 1225.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is fire, and it is what? Can the two coexist or can they not? Either it is fire and burns, or it is coolness, in which case what? It is no longer fire. A thing cannot be both liquid and solid.",
+   "terms": [
+    "نار",
+    "محرقة",
+    "السائل",
+    "جامد"
+   ]
+  },
+  {
+   "start": 1225.05,
+   "end": 1240.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I shall prove to you that this is a solid liquid.” What would you say to him if someone said something like that to you? What would you say to him? You would say, “Between you and me, either you do not understand what liquid and solid mean, or, in all honesty before God, you lack the capacity to apprehend that being liquid cannot coexist with what? With being solid.”",
+   "terms": [
+    "السائل",
+    "الجامد",
+    "تدرك"
+   ]
+  },
+  {
+   "start": 1240.05,
+   "end": 1261.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But prove to me that if I establish God's existence for you, it necessarily follows that He is both powerful and incapable, knowing and ignorant, good and evil. If that is established, I say, yes indeed. Does this being, then, exist or does He not exist? He does not exist.",
+   "terms": [
+    "وجود الله",
+    "قادرا وعاجزا",
+    "عالما وجاهلا",
+    "خيرا وشريرا"
+   ]
+  },
+  {
+   "start": 1261.05,
+   "end": 1279.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now, my dear friends? So these are the positions. Of course, God willing, we shall examine them later. All these discussions are merely preliminary, my dear friends. So the three positions are now clear. The first position affirms possibility and actualization.",
+   "terms": [
+    "مقدمات",
+    "الاتجاهات الثلاثة",
+    "الإمكان",
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 1279.05,
+   "end": 1299.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second position affirms possibility without actualization. What about the third position? Impossibility, to say nothing of the absence of what? Of actualization. We have finished with that. Now, what are the principal ways of establishing that something exists or that it does what? That it does not exist?",
+   "terms": [
+    "الاتجاه الثاني",
+    "الاتجاه الثالث",
+    "عدم الإمكان",
+    "عدم الوقوع"
+   ]
+  },
+  {
+   "start": 1299.05,
+   "end": 1325.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the principal ways of establishing the existence of a thing? My dear friends, broadly speaking, we have three ways. The first way is for the thing to be perceptible to a human being through the senses (mahsus).",
+   "terms": [
+    "إثبات وجود الشيء",
+    "طرق ثلاث",
+    "الطريق الأول",
+    "محسوسا"
+   ]
+  },
+  {
+   "start": 1325.05,
+   "end": 1342.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this encompasses both what a person perceives through the external senses (al-hawass al-zahira) and what a person perceives through the internal senses (al-hawass al-batina). What are the external senses?",
+   "terms": [
+    "الحواس الظاهرة",
+    "الحواس الباطنة"
+   ]
+  },
+  {
+   "start": 1342.05,
+   "end": 1359.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Smell, hearing, touch, and so forth. What are the internal senses? Love, anger, hunger, thirst. These are things that a person cannot...",
+   "terms": [
+    "الشم",
+    "السمع",
+    "اللمس",
+    "الحواس الباطنة"
+   ]
+  },
+  {
+   "start": 1359.05,
+   "end": 1374.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, one can apprehend their manifestations. But what are they themselves, in their reality, connected with? With a person's inner awareness (wijdan). That is why we call them objects of immediate inner awareness (wijdaniyyat). What are these things? Things that a person senses. That is, when this child is in pain, or you yourself are in pain...",
+   "terms": [
+    "مظاهرها",
+    "وجدان الإنسان",
+    "الوجدانيات",
+    "محسوسة"
+   ]
+  },
+  {
+   "start": 1374.05,
+   "end": 1390.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I say, “Where is your pain? Where is your pain?” What would you say in reply? Can you show him the pain or can you not? Because it is something sensed internally. So the first way of establishing a given proposition (qadiyya)...",
+   "terms": [
+    "الألم",
+    "محسوس داخلي",
+    "الطريق الأول",
+    "قضية"
+   ]
+  },
+  {
+   "start": 1390.05,
+   "end": 1406.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the proposition at issue here? God exists. The deity exists. The first way is for you to perceive Him through the senses. How would you perceive Him, my dear friend?",
+   "terms": [
+    "الله موجود",
+    "الإله موجود",
+    "أن تحس به"
+   ]
+  },
+  {
+   "start": 1406.05,
+   "end": 1423.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One possibility is through external sensation (ihsas zahiri), as when you see Him. Suppose that God (glorified and exalted is He) is a body, has a form and a shape, my dear friend, is seated on a chair, and has a throne, my dear friend, as the proponents of corporeal vision claim.",
+   "terms": [
+    "إحساسا ظاهريا",
+    "جسم",
+    "عرش",
+    "أصحاب الرؤية الجسمية"
+   ]
+  },
+  {
+   "start": 1423.05,
+   "end": 1439.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So will God be seen on the Day of Resurrection or will He not be seen? He will be seen. Will any further proof be needed to establish His existence, or will none be needed? So if someone saw Him where? In this world, would he need proof or would he not? Just as you now need no proof that this is—what is this?",
+   "terms": [
+    "يوم القيامة",
+    "يرى",
+    "دليل",
+    "هذا العالم"
+   ]
+  },
+  {
+   "start": 1439.82,
+   "end": 1459.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A lamp, and that there is light in it. And is it daytime now or nighttime, my dear friend? It is daytime now. Does anyone ask you, “What is the proof that it is daytime?” You might say to me, “Sayyid…” Of course, these discussions pertain to epistemology (nazariyyat al-ma'rifa), but we need them here so that the issues become clear.",
+   "terms": [
+    "مصباح",
+    "نظرية المعرفة"
+   ]
+  },
+  {
+   "start": 1459.82,
+   "end": 1479.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say, “Who told you that the senses never err?” I say to him, “Yes, I know. What do the external senses (al-hawass al-zahiriyya) do? They err. And what do the internal senses (al-hawass al-batiniyya) also do? They err. But it has never been established for us that everything perceived by the senses is what? That it is erroneous.”",
+   "terms": [
+    "الحواس الظاهرية",
+    "الحواس الباطنية",
+    "المحسوس"
+   ]
+  },
+  {
+   "start": 1479.82,
+   "end": 1505.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has any such thing been established? All that has been established through the physical sciences and other sciences is that some sensory perceptions are what? Erroneous. But as they say, a particular affirmative proposition (al-mujiba al-juz'iyya) is one thing, and a universal affirmative proposition (al-mujiba al-kulliyya) is another. In other words, this is incomplete induction (istiqra' naqis). You cannot say that every sensory perception is erroneous, whether internal or external.",
+   "terms": [
+    "العلوم الفيزيائية",
+    "الموجبة الجزئية",
+    "الموجبة الكلية",
+    "استقراء ناقص"
+   ]
+  },
+  {
+   "start": 1505.82,
+   "end": 1525.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no doubt about the very existence of something perceived by the senses, even for the skeptic. There is no doubt that there is something perceptible. You say to me, “How so, Sayyid? What is your proof?” I say, “There is nothing to it. Let me ask you now, in all honesty before God, this wall in front of you, do you see it with your own eyes? Tell me.”",
+   "terms": [
+    "المحسوس",
+    "الشكاك"
+   ]
+  },
+  {
+   "start": 1525.82,
+   "end": 1546.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Perhaps there is no wall there.” He doubts it. Isn't that so? This is what the skeptic says. Perhaps what? There is no wall. I say to him, “Very well. Open that door. Can you get out of this room, out of this place, or can't you? Can you or can't you? If I open the door for you, can you get out or not?” You can.",
+   "terms": [
+    "الشكاك"
+   ]
+  },
+  {
+   "start": 1546.82,
+   "end": 1562.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. There is a possibility that this wall doesn't exist either. So go out through it, my dear friend! Can you or can't you? Why? Through sensory perception he tells you that there is something here, whereas over there, what is there? There is nothing. This is as straightforward as two plus two equals what? Four.",
+   "terms": [
+    "الحس"
+   ]
+  },
+  {
+   "start": 1562.82,
+   "end": 1580.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friend, I don't know whether you remember what they used to do to children when they wanted to punish them. What did they do to them? What was it called? Eh? Didn't they put a pen between the child's fingers and then do what? Squeeze them together. And what happened to the child? He would cry. All right? Now suppose this pen here…",
+   "terms": []
+  },
+  {
+   "start": 1580.82,
+   "end": 1597.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I tell you it exists, and you tell me, “I don't know whether it exists or not.” Well, what difference does it make whether it exists or not? Why do you feel pain when it exists, and when it doesn't exist, what happens? You feel no pain. What is there to doubt, my dear friend? So these are propositions known through immediate inner awareness (qadaya wijdaniyya). In reality, there is no doubt about the very existence of what is sensed, of perceptible things.",
+   "terms": [
+    "قضايا وجدانية",
+    "المحسوس",
+    "المحسوسات"
+   ]
+  },
+  {
+   "start": 1597.82,
+   "end": 1618.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, sometimes you may do what? You may err. I'm not denying that. But the fact that you err in some instances does not mean that what is perceived by the senses is… what? So the primary way of establishing something is for it to be what? For it to be perceptible, either through external sensation (ihsas zahiri), by means of the senses, or through what kind of sensation? Internal sensation (ihsas batini).",
+   "terms": [
+    "المحسوس",
+    "إحساسا ظاهريا",
+    "الحواس",
+    "إحساسا باطنيا"
+   ]
+  },
+  {
+   "start": 1618.82,
+   "end": 1642.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second way. The second way is for the thing itself to be imperceptible, but to have an effect (athar) and an attribute (sifa) perceptible to a human being. If I were to ask you, “Do you perceive this thing through your senses?” you would have no way of establishing its existence directly.",
+   "terms": [
+    "غير محسوس",
+    "أثر",
+    "صفة"
+   ]
+  },
+  {
+   "start": 1642.82,
+   "end": 1665.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But it has an effect. This effect tells us that what must be the case? That the thing in question exists. In other words, that which bears this attribute must exist. Now, if you were to put your hand over a fire, would you feel the fire or the heat of the fire?",
+   "terms": [
+    "الأثر",
+    "موصوف",
+    "الصفة",
+    "حرارة النار"
+   ]
+  },
+  {
+   "start": 1665.82,
+   "end": 1683.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is heat? Is it an effect or that which produces the effect (mu'aththir)? What produces the effect? The fire. Suppose, furthermore, my dear friend, that you are blind or something of the sort. So here, where do you arrive by proceeding from the effect? At that which produces the effect.",
+   "terms": [
+    "الحرارة",
+    "أثر",
+    "مؤثر",
+    "النار"
+   ]
+  },
+  {
+   "start": 1683.82,
+   "end": 1709.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you perceive that which produces the effect through your senses or not? Not at all. But the effect tells us that what must exist? Something that produces the effect. So the second way of establishing something is for the bearer of the attribute (al-mawsuf) to be imperceptible to either an external or an internal sense, but to have an effect. And where does this effect lead me? To establishing its existence (wujud).",
+   "terms": [
+    "الأثر",
+    "المؤثر",
+    "الموصوف",
+    "إثبات وجوده"
+   ]
+  },
+  {
+   "start": 1709.82,
+   "end": 1732.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what relationship exists between the effect and that which produces it? Pay attention. An attribute and its bearer. Heat and fire. What is the relationship between heat and fire, my dear friends? Fire is that which produces the effect, and heat is what? It is what is produced by it. It is the attribute.",
+   "terms": [
+    "الأثر والمؤثر",
+    "صفة وموصوف",
+    "حرارة",
+    "نار"
+   ]
+  },
+  {
+   "start": 1732.82,
+   "end": 1751.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which way is this? The second. The third way. This is a very interesting way, my dear friend. It is for there to be a phenomenon (zahira), an action, or something or other.",
+   "terms": [
+    "الطريق الثالث",
+    "ظاهرة",
+    "عمل"
+   ]
+  },
+  {
+   "start": 1751.82,
+   "end": 1771.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this phenomenon can only be explained and accounted for by the existence of something behind it that brought it into being. For example, my dear friend, suppose they put you on an airplane…",
+   "terms": [
+    "الظاهرة",
+    "تفسيرها",
+    "توجيهها",
+    "أوجدها"
+   ]
+  },
+  {
+   "start": 1771.82,
+   "end": 1790.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And set you down in the middle of what? A barren desert. There is absolutely nothing in it. You look to your right, you look to your left, you look ahead of you and behind you. What is the only thing you find? Shifting sands. So you set off. One hour, two hours, three, four, five…",
+   "terms": [
+    "صحراء قاحلة",
+    "الرمال المتحركة"
+   ]
+  },
+  {
+   "start": 1790.82,
+   "end": 1809.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And then, at some point, my dear friend, you suddenly come upon a vessel there containing food, and there is cold water. And this food has been cooked, cooked in the finest possible way. How do you account for this phenomenon?",
+   "terms": [
+    "إناء",
+    "الظاهرة",
+    "توجيهها"
+   ]
+  },
+  {
+   "start": 1809.82,
+   "end": 1830.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have one of two ways, and there is no third. Either you say that it came into being how? By chance (sudfa). Right or wrong? Or you say that half an hour or an hour ago there was a human being here who either brought the food or cooked it.",
+   "terms": [
+    "صدفة",
+    "الطريقين"
+   ]
+  },
+  {
+   "start": 1830.82,
+   "end": 1850.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps he forgot it, or left it for someone like me, my dear friend, and went away, and so on. So can this phenomenon, this vessel of food, or the food and the water, be explained without the existence of something that produced it, or is that impossible? Eh? It is impossible.",
+   "terms": [
+    "الظاهرة",
+    "الإناء",
+    "مؤثر"
+   ]
+  },
+  {
+   "start": 1850.82,
+   "end": 1871.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, the third way. Remember this way for me, so that when we come to the proofs for establishing the existence of God, we can identify which of these ways is being followed. Is it the first way, the second way, or the third way? Which of them?",
+   "terms": [
+    "الطريق الثالث",
+    "الأدلة",
+    "إثبات وجود الإله"
+   ]
+  },
+  {
+   "start": 1871.82,
+   "end": 1888.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, we shall classify the proofs. Whether there are five proofs, ten, twenty, we shall classify them. But we must know which of these ways each proof follows. Is it the first way, the second way, or the third way?",
+   "terms": [
+    "نصنف الأدلة",
+    "الطريق الأول",
+    "الطريق الثاني",
+    "الطريق الثالث"
+   ]
+  },
+  {
+   "start": 1888.82,
+   "end": 1918.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, to put it briefly, there is a phenomenon, something perceptible to the senses. What? There is a phenomenon, something perceptible to the senses, yet this phenomenon can only be accounted for by something that lies behind what? Behind that phenomenon. I don't know whether that is clear.",
+   "terms": [
+    "ظاهرة",
+    "أمرا محسوسا",
+    "توجيه",
+    "وراء تلك الظاهرة"
+   ]
+  },
+  {
+   "start": 1918.82,
+   "end": 1940.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you are asleep at night. I have given this example to you, my dear friends, before. You get up in the morning and find that everything is what? What is it? Wet with water. Can you explain it? I say to you, “Explain the phenomenon. You went to sleep at night, and all these things were dry. Now they are all what?”",
+   "terms": [
+    "الظاهرة",
+    "مبتل بالماء"
+   ]
+  },
+  {
+   "start": 1940.82,
+   "end": 1958.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You are entitled to say to me, “Sayyid, there are four possibilities.” The first possibility is that these things became wet all by themselves. If there is a rational person who accepts this, well, good luck to him! Can we still have a conversation with such a person or can't we?",
+   "terms": [
+    "أربعة احتمالات",
+    "عاقل"
+   ]
+  },
+  {
+   "start": 1958.82,
+   "end": 1974.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He too cannot have a conversation with us. Why? Because if he wants to deny the theory of the effect and that which produces it, then whom is he himself addressing in order to have an effect on him? So he undermines himself before he undermines what? So this notion that there is no causality (sababiyya), no cause and effect ('illa wa ma'lul)…",
+   "terms": [
+    "نظرية الأثر والمؤثر",
+    "السببية",
+    "علة ومعلول"
+   ]
+  },
+  {
+   "start": 1974.82,
+   "end": 1995.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No producer of an effect, and so on. Can reason ('aql) and sound human innate disposition (fitra) fundamentally accept this or not? That is why absolutely no one accepts the notion of absolute chance (al-sudfa al-mutlaqa), my dear friend. Bear that in mind. And if anyone does assert it, you can no longer converse with him. In other words, there is no longer any common bridge between you and him that would allow you to speak to him.",
+   "terms": [
+    "العقل",
+    "الفطرة الصحيحة الإنسانية",
+    "الصدفة المطلقة",
+    "مؤثر"
+   ]
+  },
+  {
+   "start": 1995.82,
+   "end": 2015.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear. Why? Because if he denies the theory of causation and its consequences, of cause and effect, he himself is presenting a proof to negate the existence of God. Well, what necessary connection (mulazama) is there between presenting the proof and what? The negation? There is no causation and no consequent effect! I don't know whether that is clear. So this possibility is ruled out.",
+   "terms": [
+    "السببية والمسببية",
+    "العلة والمعلول",
+    "نفي وجود الله",
+    "الملازمة"
+   ]
+  },
+  {
+   "start": 2015.82,
+   "end": 2029.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You are left with three or four other possibilities. What is the first possibility, my dear friend? Eh? No, everywhere. The first possibility is that the municipality decided to do what? That is one possibility.",
+   "terms": [
+    "الاحتمال الأول",
+    "البلدية"
+   ]
+  },
+  {
+   "start": 2029.82,
+   "end": 2049.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second possibility is that, in all honesty before God, some water pipe broke, my dear friend, and what did it do to this entire area? It soaked it. The third possibility is that it rained. So we must consider these possibilities. The phenomenon exists. Is it perceptible to the senses or imperceptible? It is perceptible.",
+   "terms": [
+    "الاحتمال الثاني",
+    "الاحتمال الثالث",
+    "الظاهرة",
+    "محسوسة"
+   ]
+  },
+  {
+   "start": 2049.82,
+   "end": 2065.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must explain the phenomenon. Then we see which of the explanations, which of the accounts, is more plausible and more rational than the other what? The other explanations.",
+   "terms": [
+    "التفاسير",
+    "التوجيهات",
+    "عقلانية"
+   ]
+  },
+  {
+   "start": 2065.82,
+   "end": 2082.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This world exists, with all its good and evil. Does this require an explanation or not? It does. Either you say that it came into existence without a cause. It did not exist, and then… This is the chance occurrence that we said was irrational. So what possibilities remain?",
+   "terms": [
+    "العالم",
+    "تفسير",
+    "علة",
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 2082.82,
+   "end": 2102.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either matter, or evolution, or God, or… Ultimately, it is one of these available possibilities. From what has preceded, my dear friends, it has become clear to you, and please pay attention to what I am saying, that the most important way, indeed, there is only one way of establishing the proposition…",
+   "terms": [
+    "المادة",
+    "التطور",
+    "الإله",
+    "إثبات القضية"
+   ]
+  },
+  {
+   "start": 2102.82,
+   "end": 2119.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Namely, that something be perceptible to the senses, my dear friend. What was the first way? Something perceptible. The second way? That the effect be perceptible, and from it we arrive at what? That which is imperceptible.",
+   "terms": [
+    "محسوس",
+    "الأثر",
+    "غير المحسوس"
+   ]
+  },
+  {
+   "start": 2119.82,
+   "end": 2138.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third way is for the phenomenon to be what? Perceptible, and explicable only by what lies behind it. Establishing the existence of God, which of these does it fall under? I don't know whether that is clear.",
+   "terms": [
+    "الطريق الثالث",
+    "الظاهرة",
+    "محسوسة",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 2138.82,
+   "end": 2159.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, which way do we want to follow in order to establish what? The existence of God. Is that clear or not? For example, where does the argument from the order of the world (dalil al-nazm) for establishing the existence of God fit in?",
+   "terms": [
+    "وجود الله",
+    "دليل النظم",
+    "العالم"
+   ]
+  },
+  {
+   "start": 2159.38,
+   "end": 2178.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Under the third way. The third way. Where does the argument from innate disposition (dalil al-fitra) fall? Under the first way. The first way. Something perceptible, but perceptible in what sense? Inwardly.",
+   "terms": [
+    "الطريق الثالث",
+    "دليل الفطرة",
+    "الطريق الأول",
+    "محسوس باطني"
+   ]
+  },
+  {
+   "start": 2178.38,
+   "end": 2197.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can you convey this inward perception (ihsas batini) to others or can you not? You cannot. This is why you will find that the arguments differ. Some of them can be conveyed to whom? To others. Others cannot. You say that they are matters of immediate inner awareness (wijdan). I have certainty that God is what? That God exists.",
+   "terms": [
+    "الإحساس الباطني",
+    "الأدلة",
+    "وجدانية",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2197.38,
+   "end": 2214.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I ask him, “What is your evidence?” He says, “I cannot convey it to you, but I know that God exists.” On what evidence? He says, “My innate disposition tells me so. My inner awareness tells me so.” God willing, we shall discuss this in detail, my dear friends. Which argument? The argument from innate disposition. We shall come to it.",
+   "terms": [
+    "الفطرة",
+    "وجداني",
+    "دليل الفطرة"
+   ]
+  },
+  {
+   "start": 2214.38,
+   "end": 2234.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what distinguishes—stay with me, my dear friends—this is what distinguishes the gnostics ('urafa') from the philosophers and theologians (mutakallimun). The gnostics say, “We have come to know Him through inward knowledge by presence ('ilm huduri).” What sort of thing is this? A matter of immediate inner awareness.",
+   "terms": [
+    "العرفاء",
+    "الفلاسفة",
+    "المتكلمين",
+    "علم حضوري داخلي"
+   ]
+  },
+  {
+   "start": 2234.38,
+   "end": 2256.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it belongs to the first way. But is it something perceived outwardly or perceived how? Inwardly. He says, “We perceive Him inwardly.” As for the arguments of the philosophers and the arguments of the theologians, generally speaking, they fall either under the second way or where? Under the third way.",
+   "terms": [
+    "الطريق الأول",
+    "محسوس",
+    "أدلة الفلاسفة",
+    "أدلة المتكلمين"
+   ]
+  },
+  {
+   "start": 2256.38,
+   "end": 2278.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is why, God Almighty willing, when we come to the arguments and the classification of the arguments for establishing the existence of God (wujud al-ilah), we shall say, “This one belongs to the first way, this one to the second way, and this one to which way? The third.” Is that clear now?",
+   "terms": [
+    "تصنيف الأدلة",
+    "إثبات وجود الإله",
+    "الطريق الثاني",
+    "الطريق الثالث"
+   ]
+  },
+  {
+   "start": 2278.38,
+   "end": 2300.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But will all the arguments we advance be connected with the first position or the second position? The second. The second! The first position affirms possibility (imkan) and what? Actual occurrence (wuqu'). The second position affirms possibility without actual occurrence.",
+   "terms": [
+    "الاتجاه الأول",
+    "الاتجاه الثاني",
+    "إمكان",
+    "وقوع"
+   ]
+  },
+  {
+   "start": 2300.38,
+   "end": 2323.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, for us to fall within the first position, we must establish actual occurrence. Pay close attention. Once actual occurrence has been established, we no longer need to establish possibility, because what does actual occurrence do? It establishes possibility at a logically prior stage. Is that clear now, my dear friends?",
+   "terms": [
+    "الاتجاه الأول",
+    "الوقوع",
+    "الإمكان",
+    "الرتبة السابقة"
+   ]
+  },
+  {
+   "start": 2323.38,
+   "end": 2344.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God Almighty willing, in our next discussion, what shall we embark upon? The classification of the arguments for establishing the existence of God. There are many such arguments, with a variety of classifications. Philosophers, theologians, Akhbaris, Usulis, whatever you please.",
+   "terms": [
+    "إثبات وجود الله",
+    "متكلمين",
+    "أخباريين",
+    "أصوليين"
+   ]
+  },
+  {
+   "start": 2344.38,
+   "end": 2359.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Each, in his own way, has tried to establish what? To establish the existence of God. But let us stop the discussion here. I want to move on to another discussion.",
+   "terms": [
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2359.38,
+   "end": 2380.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is this. “Sayyid, you previously said, ‘We advocate a form of modernity (hadatha).’ And you said that modernity is what?” What? No, it is different from that of the West.",
+   "terms": [
+    "الحداثة",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 2380.38,
+   "end": 2398.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, my dear friends, by way of introduction, I would like to draw attention to this point. I am not among those who deny the role of religion in human life.",
+   "terms": [
+    "الدين",
+    "حياة الإنسان"
+   ]
+  },
+  {
+   "start": 2398.38,
+   "end": 2414.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I believe that one of the most important factors, one of the most important factors in human survival, human advancement and the attainment of human perfection (takamul), is what factor? Religion.",
+   "terms": [
+    "بقاء الإنسان",
+    "رقي الإنسان",
+    "تكامل الإنسان",
+    "الدين"
+   ]
+  },
+  {
+   "start": 2414.38,
+   "end": 2433.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, you are entitled to ask, “Sayyid, if that is the case, then why do we find today that many religious societies, or societies associated with the Islamic religion, or Muslim societies, my dear sir, are they advanced or lagging behind?” Well? They are lagging behind, they are backward.",
+   "terms": [
+    "المجتمعات الدينية",
+    "الدين الإسلامي",
+    "المجتمعات الإسلامية",
+    "متخلفة"
+   ]
+  },
+  {
+   "start": 2433.38,
+   "end": 2448.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And societies that have washed their hands of religion, such as those of the West, have become what? Advanced. Is this not evidence that religion is the cause of backwardness?” The answer is no, a thousand times no!",
+   "terms": [
+    "الدين",
+    "الغرب",
+    "التخلف"
+   ]
+  },
+  {
+   "start": 2448.38,
+   "end": 2463.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the reason we indicated in the previous lesson. The problem did not lie in religion. Where, then, did the problem lie? In the reading (qira'a) of religion that was put forward.",
+   "terms": [
+    "الدين",
+    "القراءة"
+   ]
+  },
+  {
+   "start": 2463.38,
+   "end": 2480.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, consider this very same Islamic religion. At the very least, at the very least, I am not asking you to consider a very long period. Take the period after the Prophet (peace be upon him and his family) up to the time of the third caliph. How much time was available, my dear friends?",
+   "terms": [
+    "الدين الإسلامي",
+    "النبي",
+    "الخليفة الثالث"
+   ]
+  },
+  {
+   "start": 2480.38,
+   "end": 2498.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because after the third caliph, that is, in the time of the Imam, the Commander of the Faithful (Amir al-Mu'minin), what wars began? Internal wars, the Battle of the Camel, Siffin, the Kharijites and so forth. But up to the time of the third caliph, my dear sir, from the death of the Messenger of God up to the year 36 of the Hijra, how long an interval was that, my dear friend?",
+   "terms": [
+    "أمير المؤمنين",
+    "الجمل",
+    "صفين",
+    "الخوارج"
+   ]
+  },
+  {
+   "start": 2498.38,
+   "end": 2519.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? A quarter of a century. Correct or not? One of the miracles of Islam is that, in a quarter of a century, it was able to gain control of more than two-thirds of the empire that existed in its time.",
+   "terms": [
+    "معاجز الإسلام",
+    "الإمبراطورية"
+   ]
+  },
+  {
+   "start": 2519.38,
+   "end": 2534.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, there may be a negative view of the conquests (futuhat). I am not among those who hold it. I am not among those who take that view of these conquests. Yes, there were negative aspects accompanying them. I agree with you. But fundamentally, Islam expanded to this extent in a quarter of a century.",
+   "terms": [
+    "الفتوحات",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 2534.38,
+   "end": 2558.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, Islam was able to prepare the ground and lay the foundations for an empire that was not merely military, but also intellectual, cultural and civilizational. It became a source of enlightenment for whom? For the West and for the world, my dear sir.",
+   "terms": [
+    "الإسلام",
+    "إمبراطورية",
+    "حضارية",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 2558.38,
+   "end": 2575.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read the history yourselves. Now is not the time for me to dwell on this subject. After that, the stages of decline (inhitat) began in Muslim societies. So is the issue connected with religion or with the reading of religion? With the reading of religion.",
+   "terms": [
+    "الانحطاط",
+    "المجتمعات الإسلامية",
+    "الدين",
+    "القراءة الدينية"
+   ]
+  },
+  {
+   "start": 2575.38,
+   "end": 2596.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what I advocate can be expressed in a single sentence. What we need is not to banish religion from people's lives. What we need is a new reading of religion, my dear sir. This is a fundamental principle. And this is the modernity I advocate.",
+   "terms": [
+    "نفي الدين",
+    "قراءة جديدة",
+    "الدين",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 2596.38,
+   "end": 2619.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The modernity I believe in—I shall explain it now—does not mean that, frankly, we take the West's modernity and apply it where? No. We must offer a new reading of religion that is in harmony with our own convictions, our culture, our creed ('aqida), our Qur'an, our religion and so forth.",
+   "terms": [
+    "الحداثة",
+    "الغرب",
+    "عقيدتنا",
+    "قرآننا"
+   ]
+  },
+  {
+   "start": 2619.38,
+   "end": 2633.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me here. There are three or four principles that I shall mention briefly so that the point becomes clear. God willing, on another occasion I shall elaborate if the opportunity presents itself. The first principle.",
+   "terms": [
+    "أصول",
+    "الأصل الأول"
+   ]
+  },
+  {
+   "start": 2633.38,
+   "end": 2648.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not believe that Western modernity is universal (kawniyya), valid for every time and place and for all the peoples of the earth with their various cultures.",
+   "terms": [
+    "الحداثة الغربية",
+    "كونية",
+    "ثقافاتهم"
+   ]
+  },
+  {
+   "start": 2648.38,
+   "end": 2663.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, you might now say to me, “Sayyid, do we not believe in the universality of Islam ('alamiyyat al-Islam)? How can you say that?” I say that is another discussion. I do not believe in the universality of Western civilization. Western civilization!",
+   "terms": [
+    "عالمية الإسلام",
+    "عالمية الحضارة الغربية"
+   ]
+  },
+  {
+   "start": 2663.38,
+   "end": 2682.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second principle. Can it, then, be replicated in our societies or can it not? If we accept that Western civilization and its social order (madaniyya) are universal, then what must we also do in our societies, my dear sir? We must replicate them and apply them, my dear sir.",
+   "terms": [
+    "الأصل الثاني",
+    "الاستنساخ",
+    "الحضارة والمدنية الغربية",
+    "كونية"
+   ]
+  },
+  {
+   "start": 2682.38,
+   "end": 2702.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what some Arab and Muslim modernists (hadathawiyyun) have advocated, my dear sir. Namely, that we have no way forward except to become what? Another copy of whom? Of the West. This is what happened in Turkey, this is what happened in Iran, and this is what happened elsewhere. They saw that the West had advanced, so they said, “We have no way forward except to replicate that experience.”",
+   "terms": [
+    "الحداثويين",
+    "الغرب",
+    "تركيا",
+    "إيران"
+   ]
+  },
+  {
+   "start": 2702.38,
+   "end": 2717.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am among those who say that every society and every community (umma) has a culture, a religion and a body of thought peculiar to whom? To itself. That is part of the second principle.",
+   "terms": [
+    "مجتمع",
+    "أمة",
+    "ثقافة",
+    "دين"
+   ]
+  },
+  {
+   "start": 2717.38,
+   "end": 2739.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third principle is that modernity does not come into existence all at once. It is not a capsule that I swallow and tomorrow I become a modernist. It develops gradually and has a historical process of becoming (sayrura ta'rikhiyya), in accordance with the culture of that community and the reading of religion it has put forward within its own community.",
+   "terms": [
+    "الأصل الثالث",
+    "الحداثة",
+    "تدريجية",
+    "صيرورة تأريخية"
+   ]
+  },
+  {
+   "start": 2739.38,
+   "end": 2765.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might offer a reading of religion that causes the community to develop, or causes it to do what? To fall behind. To fall behind! So be on your guard, take great care. You must know the world and what is happening in the world so that you can offer a reading of religion that moves the community forward, that does not do what? That does not hold it back. I wonder whether that is clear now.",
+   "terms": [
+    "قراءة عن الدين",
+    "تطور الأمة",
+    "تخلف الأمة"
+   ]
+  },
+  {
+   "start": 2765.38,
+   "end": 2788.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth principle is that the modernity which I believe capable of achieving this has a source of authority (marja'iyya). It must have a religious source of authority founded on revelation (wahy), founded on religion, founded on what? Founded on the unseen (ghayb).",
+   "terms": [
+    "الأصل الرابع",
+    "مرجعية دينية",
+    "الوحي",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 2788.38,
+   "end": 2801.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not the product of whom? The product of human beings. Now you might say to me, “Sayyid, what is the evidence for this?” I say, “I am merely stating these principles by way of introduction.” The fifth principle.",
+   "terms": [
+    "إنتاج البشر",
+    "أصول",
+    "الأصل الخامس"
+   ]
+  },
+  {
+   "start": 2801.38,
+   "end": 2814.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The religion that I believe capable of this, mind you, is neither Christianity nor Judaism nor Buddhism nor Confucianism. What is it, then? Islam.",
+   "terms": [
+    "المسيحية",
+    "اليهودية",
+    "البوذية",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 2814.38,
+   "end": 2829.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, “Sayyid, do you believe in modernity?” I say, “Yes, I believe in it.” But which modernity, my dear sir? The one founded on these five foundations and principles, my dear friend.",
+   "terms": [
+    "الحداثة",
+    "الأسس",
+    "الأصول الخمسة"
+   ]
+  },
+  {
+   "start": 2829.38,
+   "end": 2849.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, Western civilization and its social order are not universal. Second, consequently, they cannot be replicated. Third, modernity does not come about all at once. It develops gradually. And this depends on the theory of religion that you espouse.",
+   "terms": [
+    "الحضارة والمدنية الغربية",
+    "كونية",
+    "استنساخها",
+    "تدريجية"
+   ]
+  },
+  {
+   "start": 2849.38,
+   "end": 2873.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sometimes your reading of religion is a cause of the community's advancement, and at other times your reading of religion is a cause of what? Of the community's falling behind. This is what happened in Islam. In the first three or four centuries, it was a cause of the advancement of what? Of the Muslim community. Subsequently, when we entered the downward slope of decline, it became a cause of what? Of the community's falling behind.",
+   "terms": [
+    "قراءتك للدين",
+    "تقدم الأمة",
+    "الإسلام",
+    "الانحطاط"
+   ]
+  },
+  {
+   "start": 2873.8,
+   "end": 2890.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fourth, it must have a religious frame of reference. In other words, it is not a reason ('aql) independent of religion. What kind of reason is it? One enlightened by religious knowledge. Fifth, what is this religion?",
+   "terms": [
+    "مرجعية دينية",
+    "العقل",
+    "معارف الدين"
+   ]
+  },
+  {
+   "start": 2890.8,
+   "end": 2913.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, concerning what I am saying, you might ask, “Are we perhaps not to benefit from Judaism?” I say, no, no, no! Why should we not benefit from it, my dear fellow? If we find in Western civilization something that benefits our reading, something that helps us advance, given that they have already tried it, my dear fellow, why should we not benefit from it? Whether in the natural sciences, the humanities, or any number of other fields.",
+   "terms": [
+    "اليهودية",
+    "المدنية الغربية",
+    "العلوم الإنسانية"
+   ]
+  },
+  {
+   "start": 2913.8,
+   "end": 2933.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Finally, my dear fellow, I shall make just one statement. Pay close attention to me. I shall make just one statement to my dear friends. Modernity (hadatha), my dear fellow, has its distinguishing features and its particular characteristics.",
+   "terms": [
+    "الحداثة",
+    "سمات",
+    "خصائص"
+   ]
+  },
+  {
+   "start": 2933.8,
+   "end": 2954.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the stages through which Arab and Islamic modernity has passed, as distinct from what modernity? Western modernity. For approximately how old is modernity in our Arab and Islamic societies, my dear fellow? Two centuries, my dear fellow. Two centuries.",
+   "terms": [
+    "الحداثة العربية والإسلامية",
+    "الحداثة الغربية"
+   ]
+  },
+  {
+   "start": 2954.8,
+   "end": 2973.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, since the early nineteenth century, my dear fellow, and we are now living in the early twenty-first century. So approximately how old is it? How old? Approximately two hundred years, roughly speaking, my dear fellow. And it has passed through several stages.",
+   "terms": [
+    "القرن التاسع عشر",
+    "القرن الواحد والعشرين"
+   ]
+  },
+  {
+   "start": 2973.8,
+   "end": 2991.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as for the West, my dear fellow, what stages has modernity gone through there? They have now reached postmodernity (ma ba'd al-hadatha). What are their characteristics? That is beside the point, because we do not want to replicate the experience. We benefit from it, but what? We do not replicate it. Stay with me.",
+   "terms": [
+    "الغرب",
+    "الحداثة",
+    "ما بعد الحداثة",
+    "استنساخ التجربة"
+   ]
+  },
+  {
+   "start": 2991.8,
+   "end": 3015.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These stages, I say, are as follows. Broadly speaking, Arab and Islamic modernity has passed through three stages. I shall give you the source now. Three stages. And we are currently living through the third stage of Arab and Islamic modernity,",
+   "terms": [
+    "الحداثة العربية والإسلامية",
+    "المرحلة الثالثة"
+   ]
+  },
+  {
+   "start": 3015.8,
+   "end": 3031.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which began around the middle of the twentieth century. We are now in the first or second decade of which century? The twenty-first. Those of you who wish to read up on this, my dear friends, can consult this book,",
+   "terms": [
+    "القرن العشرين",
+    "القرن الواحد والعشرين"
+   ]
+  },
+  {
+   "start": 3031.8,
+   "end": 3050.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Min al-Nahda ila al-Hadatha, published by the Centre for Arab Unity Studies, al-'Arab wa-l-Hadatha, the second installment, by Dr. 'Abd al-Ilah Balqaziz, my dear friends. There, on page twelve, my dear fellow, he says the following.",
+   "terms": [
+    "من النهضة إلى الحداثة",
+    "مركز دراسات الوحدة العربية",
+    "العرب والحداثة",
+    "عبد الإله بلقزيز"
+   ]
+  },
+  {
+   "start": 3050.8,
+   "end": 3067.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Three generations and three intellectual waves of modernity have been witnessed by Arab thought from the 1830s to the present day.” That is, approximately how long? Approximately two centuries.",
+   "terms": [
+    "الحداثة",
+    "الفكر العربي",
+    "ثلاثينيات القرن التاسع عشر"
+   ]
+  },
+  {
+   "start": 3067.8,
+   "end": 3090.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The first volume dealt with…” He says that we explained the first stage, what its characteristics were, and who its pioneers and leaders were. The second stage, what its characteristics were, and who its pioneers were. And now we are living through which stage? The third. What are its characteristics, and who are its pioneers?",
+   "terms": [
+    "المرحلة الأولى",
+    "المرحلة الثانية",
+    "المرحلة الثالثة",
+    "روادها"
+   ]
+  },
+  {
+   "start": 3090.8,
+   "end": 3112.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I am not concerned with that. That is not our subject at present. But he mentions the most important characteristics of the third wave of Arab-Islamic modernity, in keeping with the five principles I subscribe to. Mind you, my dear fellow, do not get the impression that I am advocating modernity without religion or without Islam. Do not let your thoughts run in that direction.",
+   "terms": [
+    "الموجة الثالثة",
+    "الحداثة العربية الإسلامية",
+    "الأصول الخمسة",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 3112.8,
+   "end": 3126.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep this in mind. Do not say to me, “Sayyid, you are a modernist, so you must be a follower of so-and-so or so-and-so.” Absolutely not! Absolutely not! I may agree with him on some particular point. For example, George Tarabishi also believes in modernity.",
+   "terms": [
+    "الحداثوي",
+    "جورج طرابيشي",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 3126.8,
+   "end": 3137.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But suppose he accepts a frame of reference. Is it the Islamic frame of reference or the Christian one, my dear fellow? His own Christian one. Or he may not believe in a religious frame of reference at all. Do not confuse these questions, my dear friends.",
+   "terms": [
+    "المرجعية الإسلامية",
+    "المرجعية المسيحية",
+    "مرجعية دينية"
+   ]
+  },
+  {
+   "start": 3137.8,
+   "end": 3153.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He writes, “Four features have characterized the third wave of modernity in contemporary Arab thought since its inception in the 1950s, in the last century.”",
+   "terms": [
+    "سمات أربع",
+    "الموجة الثالثة",
+    "الفكر العربي المعاصر",
+    "خمسينيات القرن العشرين"
+   ]
+  },
+  {
+   "start": 3153.8,
+   "end": 3173.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to point to just what? To one of its features, which is my own methodology. For, quite honestly, some of these remarks and comments arise from ignorance of the methodology I follow. The third of them. Pay close attention to me. The third of them, the third feature.",
+   "terms": [
+    "المنهج",
+    "السمة الثالثة"
+   ]
+  },
+  {
+   "start": 3173.8,
+   "end": 3196.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“A critical relationship,” a critical relationship, “with the two cultural frames of reference, that of the heritage (turath) and that of the West.” So do I believe that I should criticize our own heritage and turn to the West?",
+   "terms": [
+    "علاقة نقدية",
+    "المرجعين الثقافيين",
+    "التراثي",
+    "الغربي"
+   ]
+  },
+  {
+   "start": 3196.8,
+   "end": 3198.8,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Both of them together.",
+   "terms": []
+  },
+  {
+   "start": 3198.8,
+   "end": 3213.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I criticize both of what? Both bodies of inherited thought, both heritages. The Western and the what? The religious. The inherited religious tradition as well. You might ask, “What exactly are you trying to say?”",
+   "terms": [
+    "الموروثين",
+    "التراثين",
+    "الموروث الديني"
+   ]
+  },
+  {
+   "start": 3213.8,
+   "end": 3223.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, no. What I want to say is that through this approach I examine what is positive in it and take that from the West. What is positive in the inherited religious tradition? I take that, and from it I fashion a reading…",
+   "terms": [
+    "الغرب",
+    "الموروث الديني",
+    "قراءة"
+   ]
+  },
+  {
+   "start": 3223.8,
+   "end": 3224.8,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A new one.",
+   "terms": []
+  },
+  {
+   "start": 3224.8,
+   "end": 3247.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes. I wonder whether the project I am pursuing has now become clear. He says, “A critical relationship with the two cultural frames of reference, that of the heritage and that of the West, from both of which this elite draws its knowledge, while at the very same time subjecting both to questioning and criticism.”",
+   "terms": [
+    "علاقة نقدية",
+    "المرجعين الثقافيين",
+    "النخبة",
+    "مساءلة ونقد"
+   ]
+  },
+  {
+   "start": 3247.8,
+   "end": 3264.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The chronologically earlier, second generation of modernity was no less knowledgeable…” He says that one of the most important characteristics of the second generation of Arab-Islamic modernity was this. Generally speaking, were they versed in the heritage or were they not?",
+   "terms": [
+    "جيل الحداثة الثاني",
+    "الحداثة العربية الإسلامية",
+    "التراث"
+   ]
+  },
+  {
+   "start": 3264.8,
+   "end": 3279.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For they took it for granted that the heritage was the cause of backwardness. So did they then go and study it or did they not? Ah! I wonder whether that is clear. And now our traditional current, or our classical current, takes it for granted that…",
+   "terms": [
+    "التراث",
+    "التخلف",
+    "الخط التقليدي",
+    "الخط الكلاسيكي"
+   ]
+  },
+  {
+   "start": 3279.8,
+   "end": 3294.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the West possess any excellences, or does it possess none? So does one study it or not? One does not study it. And this is the cause of backwardness, because, in the final analysis, the other side is ahead of you, whether you like it or not.",
+   "terms": [
+    "الغرب",
+    "كمالات",
+    "التخلف"
+   ]
+  },
+  {
+   "start": 3294.8,
+   "end": 3313.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, it goes further than that. It is not simply that you do not go and study the West. You do not even study non-Shi'i Islamic thought. Now, if I were to ask you, in all honesty, what do you know about the Islamic ideas and theses to be found among the Sunnis (Ahl al-Sunna)?",
+   "terms": [
+    "الفكر الإسلامي",
+    "غير الشيعي",
+    "أهل السنة",
+    "الأطروحات الإسلامية"
+   ]
+  },
+  {
+   "start": 3313.8,
+   "end": 3328.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “All of that is error. Leave it alone. Those are books of misguidance (kutub al-dalal).” Well then, if you do not acquaint yourself with the other person, can you coexist with him or can you not? Can you understand him or can you not? What do you do, my dear fellow?",
+   "terms": [
+    "كتب الضلال",
+    "التعايش"
+   ]
+  },
+  {
+   "start": 3328.8,
+   "end": 3329.8,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "You write him off.",
+   "terms": [
+    "تلغيه"
+   ]
+  },
+  {
+   "start": 3329.8,
+   "end": 3341.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? You write him off, yes. You exclude him. Now, this is either intellectual exclusion, as we find in our seminaries (hawza), or physical exclusion, as practiced by the members of ISIS and al-Nusra, my dear fellow. Elimination, and that is that.",
+   "terms": [
+    "إقصاء فكري",
+    "حوزاتنا العلمية",
+    "إقصاء جسدي",
+    "الدواعش والنصرة"
+   ]
+  },
+  {
+   "start": 3341.8,
+   "end": 3358.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Elimination does not necessarily always mean physical elimination. Indeed, sometimes what kind of elimination? Intellectual elimination is far more severe than what? Than physical elimination. What causes exclusion? What is the cause of exclusion? What is it?",
+   "terms": [
+    "التصفية الجسدية",
+    "التصفية الفكرية",
+    "الإقصاء"
+   ]
+  },
+  {
+   "start": 3358.8,
+   "end": 3364.8,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“People are enemies of what they do not know.”",
+   "terms": [
+    "الناس أعداء ما جهلوا"
+   ]
+  },
+  {
+   "start": 3364.8,
+   "end": 3377.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Acquaint yourself with it! After that, say, “I do not accept it, firstly, secondly, thirdly,” giving your reasons. Do not say, without having acquainted yourself with it, what? “I do not accept it.”",
+   "terms": []
+  },
+  {
+   "start": 3377.8,
+   "end": 3399.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, look at my objections to religious institutions, Sunni before Shi'i, Shi'i before Sunni. What are they? I am speaking in general terms. Stay with me. First, they do not want to acquaint themselves with the intellectual output of humanity, so they remove that output from the equation.",
+   "terms": [
+    "المؤسسات الدينية",
+    "السنة",
+    "الشيعة",
+    "النتاج الإنساني"
+   ]
+  },
+  {
+   "start": 3399.8,
+   "end": 3413.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, they do not want to acquaint themselves with the output of what? Of other religions. You ask someone, “What do you know about Christianity? What about Buddhism? What about…?” “Oh, come on, all of that is error!” That is the second stage.",
+   "terms": [
+    "الأديان الأخرى",
+    "المسيحية",
+    "البوذية",
+    "ضلال"
+   ]
+  },
+  {
+   "start": 3413.8,
+   "end": 3431.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third stage. Each school is unwilling to acquaint itself with what the other currents of Islam have to offer. Do the Shi'a acquaint themselves with Sunni thought or not? Never. Do the Sunnis acquaint themselves with Shi'i thought? Never, my dear fellow.",
+   "terms": [
+    "المدرسة",
+    "الاتجاهات الإسلامية",
+    "الشيعة",
+    "السنة"
+   ]
+  },
+  {
+   "start": 3431.8,
+   "end": 3450.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is contrary to those first three centuries, which constituted the golden age of Islam. A Shi'i would study under a Sunni, and a Sunni would study under whom? Read up on this, all the way down to al-'Allama and others. Read it yourselves, my dear fellows. And no one would level accusations against anyone. It was only when the Akhbari methodology came to us that accusations began. Simply because al-'Allama had studied under someone, they accused him.",
+   "terms": [
+    "العصر الذهبي للإسلام",
+    "العلامة",
+    "المنهج الأخباري"
+   ]
+  },
+  {
+   "start": 3450.8,
+   "end": 3466.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the third form of exclusion. The fourth form of exclusion occurs within the Shi'i school itself. Are you supposed to study under someone who studies philosophy and mystical gnosis ('irfan), or are you not to study under him? I wonder whether that is clear or not.",
+   "terms": [
+    "الإقصاء الرابع",
+    "مدرسة الشيعة",
+    "فلسفة",
+    "عرفان"
+   ]
+  },
+  {
+   "start": 3466.8,
+   "end": 3482.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as you can now see the legal opinions (fatwas) being issued before your very eyes. “Do not go to so-and-so. Do not go to so-and-so.” Read the legal opinions, my dear fellow. Go on, read them! This reveals the intellectual horizons of those making these pronouncements. Truly, truly, I do not merely pity them. I must show them compassion,",
+   "terms": [
+    "الفتاوى",
+    "أفق هؤلاء المتكلمين"
+   ]
+  },
+  {
+   "start": 3482.8,
+   "end": 3500.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "as an adult shows compassion to a child, my dear fellow. But I mean an adult in learning and a child in learning. These people are children in learning! What do I mean by children? I mean that their intellectual horizons do not even belong to this age. To what age do their horizons belong? What age? Prehistory! Not the Middle Ages. Prehistory!",
+   "terms": [
+    "صغار علميا",
+    "ما قبل التاريخ",
+    "القرون الوسطى"
+   ]
+  },
+  {
+   "start": 3500.8,
+   "end": 3505.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And yet, what do the authoritative texts say?",
+   "terms": [
+    "النصوص المعتبرة"
+   ]
+  },
+  {
+   "start": 3505.8,
+   "end": 3510.8,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“One who knows his own times will not be taken unawares by confusing matters.”",
+   "terms": [
+    "العارف بزمانه",
+    "اللوابس"
+   ]
+  },
+  {
+   "start": 3510.8,
+   "end": 3528.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people, in all honesty, someone whose horizons are like this, does he know his own times? Someone who says, “Watch out!” You ask, “Where do you study?” He says, “I study under so-and-so.” He says, “No, no, no! That man teaches philosophy. Do not go to him. That man teaches mystical gnosis. Do not go to him. That man puts forward new opinions. Do not go to him.”",
+   "terms": [
+    "العارف بزمانه",
+    "فلسفة",
+    "عرفان",
+    "آراء جديدة"
+   ]
+  },
+  {
+   "start": 3528.8,
+   "end": 3535.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. So, generally speaking, how many forms of exclusion prevail in this traditional institution of ours, my dear fellow?",
+   "terms": [
+    "المؤسسة التقليدية",
+    "الإقصاء"
+   ]
+  },
+  {
+   "start": 3535.8,
+   "end": 3536.8,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Four.",
+   "terms": []
+  },
+  {
+   "start": 3536.8,
+   "end": 3555.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Four. The exclusion of humanity's heritage, the exclusion of the religious heritage in general, the exclusion of the Islamic heritage, and the exclusion of what? Of the schools or currents that exist within a single school.",
+   "terms": [
+    "التراث الإنساني",
+    "التراث الديني",
+    "التراث الإسلامي",
+    "المدرسة الواحدة"
+   ]
+  },
+  {
+   "start": 3555.8,
+   "end": 3570.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, pay attention. This is an answer to a question. I have given this entire introduction, lengthy though it has been for my dear friends, in response to a single question. “Sayyid, why do you not enter into a scholarly dialogue with whom? With these people?”",
+   "terms": [
+    "حوار علمي"
+   ]
+  },
+  {
+   "start": 3570.8,
+   "end": 3590.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In all honesty, I want to open myself up to humanity's heritage, to the religious heritage, to the Islamic heritage in all its different currents, and to the Shi'i heritage in all its different currents. When I come and sit down with someone whose horizons are closed, who is at this stage, are there any bridges between us or are there none?",
+   "terms": [
+    "التراث الإنساني",
+    "الديني",
+    "الإسلامي",
+    "الشيعي"
+   ]
+  },
+  {
+   "start": 3590.8,
+   "end": 3600.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, in all honesty, to use a familiar expression, what kind of dialogue does this become, my dear fellow? What? It becomes a dialogue of the deaf, my dear fellow. Or a dialogue of whom? Of the blind, my dear fellow.",
+   "terms": [
+    "حوار الطرشان",
+    "حوار العميان"
+   ]
+  },
+  {
+   "start": 3600.8,
+   "end": 3616.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he does not understand what I am saying in the first place, so how can he answer me? And I really do understand what he is saying. I really do understand what he is saying, because he lives within this horizon. This horizon. This is his horizon, this! He wants it that way. He believes that this is what is right.",
+   "terms": [
+    "الأفق"
+   ]
+  },
+  {
+   "start": 3616.8,
+   "end": 3634.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because to this very day he has it written down that it is impermissible to read books of misguidance. And what does he consider books of misguidance? I am not talking about the books of Kant, Descartes, and Spinoza being misguidance. Whose books? What does he consider Mulla Sadra's books? Books of misguidance! Well, can you talk to someone like that or can you not?",
+   "terms": [
+    "كتب الضلال",
+    "كانت",
+    "ديكارت",
+    "ملا صدرا"
+   ]
+  },
+  {
+   "start": 3634.8,
+   "end": 3652.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there a bridge between you or is there none? There is none, my dear fellow. That settles it. That is why I have said from day one that there is no way to engage in dialogue with the other unless we agree with the other on some common ground.",
+   "terms": [
+    "الحوار مع الآخر",
+    "مشتركات"
+   ]
+  },
+  {
+   "start": 3652.8,
+   "end": 3662.8,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God Almighty willing, next week, by God's leave, if we are still alive, we shall begin classifying the proofs for establishing the existence (wujud) of God.",
+   "terms": [
+    "تصنيف أدلة إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 3662.8,
+   "end": 3664.8,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3664.8,
+   "end": 3675.07,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

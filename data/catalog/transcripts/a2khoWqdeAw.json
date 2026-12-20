@@ -1,0 +1,1980 @@
+{
+ "id": "a2khoWqdeAw",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-20T16:47:37.699885Z",
+ "duration": 2703.73,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.0006920000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T16:47:37.699885Z",
+   "problem": null,
+   "segment_count": 47
+  },
+  {
+   "start": 720.0006920000001,
+   "end": 1440.500442,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T16:47:37.699885Z",
+   "problem": null,
+   "segment_count": 46
+  },
+  {
+   "start": 1440.500442,
+   "end": 2163.1487530000004,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T16:47:37.699885Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2163.1487530000004,
+   "end": 2703.73,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T16:47:37.699885Z",
+   "problem": null,
+   "segment_count": 30
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 28.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 28.0,
+   "end": 36.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 36.0,
+   "end": 55.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I need to make some preliminary remarks to connect our discussion today with our previous discussions. If you recall, my dear friends, we said that there are three levels.",
+   "terms": [
+    "مراتب ثلاث"
+   ]
+  },
+  {
+   "start": 55.0,
+   "end": 79.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first level is assent of the heart (al-tasdiq al-qalbi), which is what the Noble Qur'an calls faith (iman). In theology (kalam) generally, too, we say that this person is a believer and that person is not a believer.",
+   "terms": [
+    "التصديق القلبي",
+    "القرآن الكريم",
+    "الإيمان",
+    "علم الكلام"
+   ]
+  },
+  {
+   "start": 79.0,
+   "end": 102.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, broadly speaking, is meant by faith? Faith is a commitment of the heart ('aqd qalbi) that produces an effect. If it produces no effect, does that mean faith is present or absent? It is absent. That is the first level. Perhaps it will become clearer later.",
+   "terms": [
+    "الإيمان",
+    "عقد قلبي",
+    "أثر"
+   ]
+  },
+  {
+   "start": 102.0,
+   "end": 129.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second level is logical assent (al-tasdiq al-mantiqi). What is meant by it? The former was assent of the heart. This is logical assent. What is meant by logical assent? It means asking whether you have evidence (dalil) for that in which you have faith. Do you have evidence for it or do you have none?",
+   "terms": [
+    "التصديق المنطقي",
+    "التصديق القلبي",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 129.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If there is evidence for it, what does that mean is present? Logical assent. This is what we call knowledge ('ilm). That is, a person knows something, whether or not he has faith in it.",
+   "terms": [
+    "الدليل",
+    "التصديق المنطقي",
+    "العلم"
+   ]
+  },
+  {
+   "start": 150.0,
+   "end": 170.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, on the basis of these two levels, it becomes clear that knowledge may be present while what is absent? Faith and conviction (i'tiqad). The reverse may also be the case. There may be conviction, while what is absent? Any evidence whatsoever.",
+   "terms": [
+    "العلم",
+    "الإيمان",
+    "اعتقاد",
+    "دليل"
+   ]
+  },
+  {
+   "start": 170.0,
+   "end": 193.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask someone, “Why do you believe in this matter?” He says, “I do not know, but I believe in it.” So there is no necessary connection (mulazama) between these two levels, the level of faith in the heart and the level of logical assent.",
+   "terms": [
+    "ملازمة",
+    "الإيمان القلبي",
+    "التصديق المنطقي"
+   ]
+  },
+  {
+   "start": 193.0,
+   "end": 212.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, a person may attain logical assent, knowledge of something, and yet what happens? He does not believe in it. This is something the Noble Qur'an has emphasized in some of its verses. It says,",
+   "terms": [
+    "التصديق المنطقي",
+    "علم",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 212.0,
+   "end": 220.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They denied them, though their souls were certain of them, out of injustice and arrogance.” [al-Naml 27:14]",
+   "terms": [
+    "وجحدوا بها",
+    "واستيقنتها أنفسهم",
+    "ظلما وعلوا"
+   ]
+  },
+  {
+   "start": 220.0,
+   "end": 222.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention.",
+   "terms": []
+  },
+  {
+   "start": 222.0,
+   "end": 228.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And God led him astray despite his knowledge.” [al-Jathiya 45:23]",
+   "terms": [
+    "وأضله الله على علم"
+   ]
+  },
+  {
+   "start": 228.0,
+   "end": 252.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, in terms of his conduct, is he astray or rightly guided? He is astray. But in terms of knowledge, which is logical assent, what is his situation? No, he has not gone astray out of ignorance. He has gone astray knowingly. Thus, these two levels can be separate from one another.",
+   "terms": [
+    "ضال",
+    "مهتدي",
+    "التصديق المنطقي",
+    "علم"
+   ]
+  },
+  {
+   "start": 252.0,
+   "end": 271.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third level is conception (tasawwur). That is, when you set out to establish a proof for something, must you have a conception of it or need you have none? It makes no sense to say, “I want to establish a proof.” A proof of what?",
+   "terms": [
+    "التصور",
+    "إقامة الدليل"
+   ]
+  },
+  {
+   "start": 271.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the object to which the proof relates is unknown, there is no sense in establishing what? In establishing a proof. I ask you, do you want to establish a proof, or do you want to establish a proof of what? Of the existence (wujud) of something, or of the nonexistence of something? This is precisely the subject of our discussion.",
+   "terms": [
+    "المتعلق",
+    "إقامة الدليل",
+    "وجود شيء",
+    "نفي شيء"
+   ]
+  },
+  {
+   "start": 294.0,
+   "end": 317.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The subject of our discussion now is establishing the existence of God or, alternatively, what? Denying the existence of God. That is, establishing a proof that God exists, or establishing a proof of what? That God does not exist.",
+   "terms": [
+    "إثبات وجود الله",
+    "نفي وجود الله",
+    "إقامة الدليل"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 344.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it possible for you to have no conception of the deity, or of God, while setting out to establish a proof of His existence or His nonexistence? Is that possible or impossible? It is inconceivable that a person should have no conception of something and then set out to do what? To affirm or deny its existence. That is impossible.",
+   "terms": [
+    "تصور",
+    "الإله",
+    "الله",
+    "إقامة الدليل"
+   ]
+  },
+  {
+   "start": 344.0,
+   "end": 361.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the well-known maxim of logic that every assent (tasdiq) is preceded by what? By a conception. It is impossible for anyone to attain the level of logical assent",
+   "terms": [
+    "المقولة المنطقية",
+    "التصديق",
+    "التصور",
+    "التصديق المنطقي"
+   ]
+  },
+  {
+   "start": 361.0,
+   "end": 382.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "without possessing what? A conception. Whatever that conception may be, whether correct or mistaken, it does not matter. Whether general (ijmali) or detailed (tafsili), it makes no difference.",
+   "terms": [
+    "التصديق المنطقي",
+    "تصور",
+    "إجماليا",
+    "تفصيليا"
+   ]
+  },
+  {
+   "start": 382.0,
+   "end": 401.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must have a conception in order to set about doing what? Establishing the existence of that which you have conceived, or denying what? And this is one of the common errors in many books of theology.",
+   "terms": [
+    "تصور",
+    "المتصور",
+    "الكتب الكلامية"
+   ]
+  },
+  {
+   "start": 401.0,
+   "end": 420.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They proceed directly to discussing the proofs for the existence of God. What is God, such that you want to establish His existence or do what? Deny it? What is He? Now, go and look at the books of philosophy, the books of theology, on the question of God's existence.",
+   "terms": [
+    "أدلة إثبات وجود الله",
+    "الله",
+    "الكتب الفلسفية",
+    "الكتب الكلامية"
+   ]
+  },
+  {
+   "start": 420.0,
+   "end": 437.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Establishing the existence of God, the arguments and demonstrations (barahin) for God's existence, the demonstrations establishing God's existence. Is there a discussion of the conception preceding all of that or is there none? There is none whatsoever. This is one of the methodological errors. Something must precede all of that.",
+   "terms": [
+    "إثبات وجود الله",
+    "براهين وجود الله",
+    "التصور",
+    "الأخطاء المنهجية"
+   ]
+  },
+  {
+   "start": 437.0,
+   "end": 459.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we have repeatedly said in previous discussions. When we wish to enter into a discussion with another person, we must precisely define the point at issue (tahrir mahall al-niza'). I want to establish something. What is that thing? You want to deny something. What is that thing you want to deny?",
+   "terms": [
+    "تحرير محل النزاع",
+    "إثبات",
+    "نفي"
+   ]
+  },
+  {
+   "start": 459.0,
+   "end": 472.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, what we have established thus far is that, in methodological order, the first level is what? Conception. What is the second level?",
+   "terms": [
+    "الترتيب المنهجي",
+    "التصور",
+    "المرتبة الثانية"
+   ]
+  },
+  {
+   "start": 472.0,
+   "end": 474.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Assent of the heart.",
+   "terms": [
+    "التصديق القلبي"
+   ]
+  },
+  {
+   "start": 474.0,
+   "end": 488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Logical assent, meaning the establishment of a proof. The third level is when a person comes either to have faith or to have no faith. He is free to choose.",
+   "terms": [
+    "المنطقي",
+    "إقامة الدليل",
+    "إيمان",
+    "عدم إيمان"
+   ]
+  },
+  {
+   "start": 488.0,
+   "end": 505.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have said time and again that assent of the heart is a voluntary matter (amr ikhtiyari) for a human being, unlike conception and what kind of assent? Logical assent.",
+   "terms": [
+    "التصديق القلبي",
+    "أمر اختياري",
+    "التصور",
+    "التصديق المنطقي"
+   ]
+  },
+  {
+   "start": 505.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When someone places this book before you, is its image reflected in your mind or is it not? Well? Can you tell your mind, “Do not reflect this image,” or can you not? Yes, there is one way, which is to close your eyes.",
+   "terms": [
+    "صورة",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 524.0,
+   "end": 539.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if you open your eyes, the image is reflected. That is all there is to it. Is this a voluntary or an involuntary matter (idtirari)? Which is it? Involuntary. It is beyond your control.",
+   "terms": [
+    "الصورة",
+    "اختياري",
+    "اضطراري"
+   ]
+  },
+  {
+   "start": 539.0,
+   "end": 559.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you hear “two plus two,” the image of what is imprinted on your mind? Four. Can you tell your mind, “I will not accept your having the image of four imprinted on you. I want the image of what? The number five”? Can you do that or can you not?",
+   "terms": [
+    "الذهن",
+    "صورة الأربعة",
+    "العدد خمسة"
+   ]
+  },
+  {
+   "start": 559.0,
+   "end": 575.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we call these necessary truths (daruriyyat), meaning things that compel assent (idtirariyyat). I do not know whether this has become clear or not. Is it clear? Now, when the image is reflected, that is conception.",
+   "terms": [
+    "ضروريات",
+    "اضطراريات",
+    "الصورة",
+    "تصور"
+   ]
+  },
+  {
+   "start": 575.0,
+   "end": 596.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone might say to you that the senses (hawass) can err. Who says that this image reflected in your mind exists where? Where? In external reality (al-kharij). Here we reach the level of logical assent, establishing a proof that what is reflected in my mind exists where? In external reality.",
+   "terms": [
+    "الحواس",
+    "الخارج",
+    "التصديق المنطقي",
+    "إقامة الدليل"
+   ]
+  },
+  {
+   "start": 596.0,
+   "end": 610.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me give you an example. This wall. When I look at this section, a wall is reflected in my mind. Does this wall exist in external reality or does it not? Or is it one of the errors of the senses?",
+   "terms": [
+    "جدار",
+    "الذهن",
+    "الخارج",
+    "اشتباهات الحواس"
+   ]
+  },
+  {
+   "start": 610.0,
+   "end": 612.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It exists.",
+   "terms": []
+  },
+  {
+   "start": 612.0,
+   "end": 629.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who says so? Perhaps it is one of the errors of what? Do the senses err or do they not? Well? Do they err or not? Now, my dear fellow, take a vessel of water and put a pen in it. What? What? Put a pen in it.",
+   "terms": [
+    "الحواس",
+    "إناء من الماء",
+    "قلم"
+   ]
+  },
+  {
+   "start": 629.0,
+   "end": 633.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you see it as straight or at an angle?",
+   "terms": []
+  },
+  {
+   "start": 633.0,
+   "end": 634.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Bent.",
+   "terms": [
+    "منكسر"
+   ]
+  },
+  {
+   "start": 634.0,
+   "end": 642.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Bent at an angle. This bend at an angle is an image in the mind. Does it have a corresponding instance (misdaq) in external reality or does it have none? Well?",
+   "terms": [
+    "الانكسار بزاوية",
+    "صورة",
+    "الذهن",
+    "مصداق في الخارج"
+   ]
+  },
+  {
+   "start": 642.0,
+   "end": 660.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has no corresponding instance. The eye says that this bend exists. But touch it with your hand. Does the sense of touch (al-lamisa) say it exists or that it does not exist? Well? Which of the two am I to believe, my dear fellow, touch or sight (al-basira)? What do you say?",
+   "terms": [
+    "مصداق",
+    "الانكسار",
+    "اللامسة",
+    "الباصرة"
+   ]
+  },
+  {
+   "start": 660.0,
+   "end": 677.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When the senses conflict, which one carries evidentiary authority (hujjiyya)? This is a question in epistemology (nazariyyat al-ma'rifa). For here, does the sense of touch say that there is a bend or that there is no bend? There is no bend. What does sight say? There is a bend. Is that not so?",
+   "terms": [
+    "تعارضت الحواس",
+    "الحجية",
+    "نظرية المعرفة",
+    "الانكسار"
+   ]
+  },
+  {
+   "start": 677.0,
+   "end": 694.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you need logical assent to establish whether there is a bend or there is no bend. Thus, conception is one thing, and establishing a proof is another. Once you have established the proof, its conclusion is also involuntary.",
+   "terms": [
+    "التصديق المنطقي",
+    "التصور",
+    "إقامة الدليل",
+    "نتيجة الدليل"
+   ]
+  },
+  {
+   "start": 694.0,
+   "end": 712.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You cannot say, “I do not accept it,” insofar as logical assent is concerned. Here is where the soul (nafs), or faith, comes into play. You are free to believe or to do what? To deny or to disbelieve. That is up to you.",
+   "terms": [
+    "التصديق المنطقي",
+    "النفس",
+    "الإيمان",
+    "تكفر"
+   ]
+  },
+  {
+   "start": 712.0,
+   "end": 715.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why the Noble Qur'an has repeatedly emphasized,",
+   "terms": [
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 715.0,
+   "end": 718.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O you who believe, believe!” [al-Nisa' 4:136]",
+   "terms": [
+    "يا أيها الذين آمنوا آمنوا"
+   ]
+  },
+  {
+   "start": 718.0,
+   "end": 720.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is a matter of choice.",
+   "terms": [
+    "أمر اختياري"
+   ]
+  },
+  {
+   "start": 720.0,
+   "end": 743.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now, my dear friends? Now, by way of introduction—and I mentioned this introduction only so that we could arrive at this conclusion—before we come to the proofs for establishing God's existence (wujud) or denying God's existence, we must have a conception (tasawwur) of what? Of what?",
+   "terms": [
+    "إثبات وجود الله",
+    "نفي وجود الله",
+    "تصور"
+   ]
+  },
+  {
+   "start": 743.0,
+   "end": 744.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "God.",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 744.0,
+   "end": 759.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God. What is it that we want to establish? What is it that we want to deny? Is that clear, my dear friends, or not?",
+   "terms": [
+    "الله",
+    "نثبت",
+    "ننفي"
+   ]
+  },
+  {
+   "start": 759.0,
+   "end": 780.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this logical rule, mentioned in the discipline of logic ('ilm al-mantiq), is that assent (tasdiq) is impossible—that is, one cannot furnish a proof (dalil) without first forming a conception. There is no getting around this, even if it is only a general, rudimentary conception,",
+   "terms": [
+    "القاعدة المنطقية",
+    "علم المنطق",
+    "التصديق",
+    "تصور"
+   ]
+  },
+  {
+   "start": 780.0,
+   "end": 798.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "a vague, hazy one. But there must be something! There are characteristics, there are attributes that you want to affirm or what? Or deny. Is that clear now? Now we come to the subject of our discussion.",
+   "terms": [
+    "خصائص",
+    "صفات",
+    "تثبتها",
+    "تنفيها"
+   ]
+  },
+  {
+   "start": 798.0,
+   "end": 816.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The subject of our discussion, my dear friends, is God. The deity (al-ilah), or God. For what is our inquiry? Is there a proof for the existence of what? For the existence of God.",
+   "terms": [
+    "الله",
+    "الإله",
+    "دليل",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 816.0,
+   "end": 838.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, I want to begin with another brief and useful introduction. In this connection, as you know, there are now two schools of thought. One believes in the existence of God, and the other does not believe in the existence of God.",
+   "terms": [
+    "اتجاهان",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 838.0,
+   "end": 858.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Within this first school of thought, among those who affirm His existence, there are three theories. The first theory says that God—whatever conception you have formed of God—",
+   "terms": [
+    "الاتجاه الأول",
+    "ثلاث نظريات",
+    "التصور",
+    "الله"
+   ]
+  },
+  {
+   "start": 858.0,
+   "end": 881.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "can be proven to exist, and that proof has in fact been furnished. So the first theory says that it is possible to furnish a proof, and what else? That proof has been furnished. In other words, both possibility (imkan) and actuality (wuqu') together.",
+   "terms": [
+    "إقامة الدليل",
+    "الإمكان",
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 881.0,
+   "end": 900.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what those who believe in God's existence believe today. If you ask one of them, ‘Why do you believe in God's existence?’ he says, ‘I have proof of what? Of His existence.’ So he believes in the possibility, and he believes in what? In the actuality.",
+   "terms": [
+    "المؤمنون بوجود الله",
+    "الإمكان",
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 900.0,
+   "end": 917.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another school of thought, or another theory, says that it is possible to furnish a proof for God, but that so far there is no proof of His existence.",
+   "terms": [
+    "إقامة الدليل",
+    "وجوده"
+   ]
+  },
+  {
+   "start": 917.0,
+   "end": 939.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He does not say, ‘No, I have proof of His nonexistence.’ He says, ‘So far, you who say that God exists, is there a proof or is there no proof? There is none. Perhaps a proof will be furnished later. So far there is no proof.’ So this second theory accepts the possibility and rejects what?",
+   "terms": [
+    "عدمه",
+    "الله موجود",
+    "النظرية الثانية",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 939.0,
+   "end": 940.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The actuality.",
+   "terms": [
+    "الوقوع"
+   ]
+  },
+  {
+   "start": 940.0,
+   "end": 961.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The actuality. Well done. The third theory says that it is fundamentally impossible to furnish a proof for the existence of God. Reason ('aql) falls short of furnishing a proof for what? For the existence of God.",
+   "terms": [
+    "النظرية الثالثة",
+    "يستحيل",
+    "العقل",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 961.0,
+   "end": 980.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Reason cannot do it. It falls short! This is like—pay close attention to what I am saying—wanting to see with your ear. Is that possible or impossible? At least in our world. As for another world, that is no concern of ours. In our world it is impossible.",
+   "terms": [
+    "العقل",
+    "قاصر",
+    "الأذن"
+   ]
+  },
+  {
+   "start": 980.0,
+   "end": 993.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you want to see, what must you see with? With the faculty of sight, with the eye. And if you want to hear, what must you hear with? With the ear, with the faculty of hearing.",
+   "terms": [
+    "الباصرة",
+    "العين",
+    "الأذن",
+    "السامعة"
+   ]
+  },
+  {
+   "start": 993.0,
+   "end": 1014.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people say that human reason is designed in such a way that it is impossible for it to furnish a proof for the existence of what? For the existence of God. He is not saying, ‘No, God does not exist.’ No. He says, ‘I am incapable of furnishing a proof of His existence.’",
+   "terms": [
+    "العقل الإنساني",
+    "إقامة الدليل",
+    "وجود الله",
+    "قاصر"
+   ]
+  },
+  {
+   "start": 1014.0,
+   "end": 1021.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which side of the question is this? The side that affirms God's existence. So on the side that affirms God's existence, how many theories are there?",
+   "terms": [
+    "إثبات وجود الله",
+    "نظرية"
+   ]
+  },
+  {
+   "start": 1021.0,
+   "end": 1022.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Three.",
+   "terms": []
+  },
+  {
+   "start": 1022.0,
+   "end": 1041.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Three theories. On the other side, are there also theories or not? My dear friends, generally speaking, generally speaking, they say, ‘We have no proof of the existence of God.’",
+   "terms": [
+    "ثلاث نظريات",
+    "دليل",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1041.0,
+   "end": 1047.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is he denying God's existence, or is he saying, ‘You have no proof to establish it’?",
+   "terms": [
+    "ينفي",
+    "دليل",
+    "الإثبات"
+   ]
+  },
+  {
+   "start": 1047.0,
+   "end": 1048.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "There is no proof.",
+   "terms": [
+    "دليل"
+   ]
+  },
+  {
+   "start": 1048.0,
+   "end": 1064.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Right. He is not saying, ‘I have proof of God's nonexistence.’ No, he makes no such claim. I don't know whether I have managed to convey the point. Is the point clear?",
+   "terms": [
+    "عدم وجود الله",
+    "دليل"
+   ]
+  },
+  {
+   "start": 1064.0,
+   "end": 1065.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Clear.",
+   "terms": []
+  },
+  {
+   "start": 1065.0,
+   "end": 1086.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Recently, some atheists (malahida) have made an attempt to furnish a proof of the nonexistence of what? Of the nonexistence of God.",
+   "terms": [
+    "الملاحدة",
+    "إقامة الدليل",
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 1086.0,
+   "end": 1104.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear now. Furnishing a proof! Not the absence of proof, but proof of absence, proof in support of the denial. And this is far more dangerous than the first position.",
+   "terms": [
+    "إقامة الدليل",
+    "عدم الدليل",
+    "دليل على العدم",
+    "النفي"
+   ]
+  },
+  {
+   "start": 1104.0,
+   "end": 1126.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because at the first level, once you furnish a proof, what does he do? He says, ‘I concede.’ He used to say, ‘There is no proof.’ Now what? Here is the proof. You furnish him with the proof. Do you then need to make any further effort or not? You do not.",
+   "terms": [
+    "المرتبة الأولى",
+    "الدليل",
+    "سلمت"
+   ]
+  },
+  {
+   "start": 1126.0,
+   "end": 1145.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At this new level, however, it is insufficient for you to furnish a proof of His existence. He too has a proof of what? Of His nonexistence. So what must you refute? His proof of nonexistence.",
+   "terms": [
+    "إقامة الدليل",
+    "وجوده",
+    "تبطل",
+    "عدم الوجود"
+   ]
+  },
+  {
+   "start": 1145.0,
+   "end": 1165.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear. Have I managed to convey the point? Where does the danger now arise? Recently, some atheist thinkers have been making strenuous efforts in this direction. They say, ‘We are not saying that there is no proof of God's existence.",
+   "terms": [
+    "الخطورة",
+    "المفكرين الملاحدة",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1165.0,
+   "end": 1185.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are saying that we have a rational proof (dalil 'aqli) of God's nonexistence!’ So just as you have a proof of existence, I too have a proof of what? A proof of nonexistence. The two thus stand opposed to one another.",
+   "terms": [
+    "دليل عقلي",
+    "عدم وجود الله",
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1185.0,
+   "end": 1203.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is insufficient for you to furnish a proof of existence when I have a proof of what? A proof denying that very existence. You must refute my proof as well. Is it clear where the danger lies? Good.",
+   "terms": [
+    "دليل على الوجود",
+    "نفي هذا الوجود",
+    "تبطل",
+    "الخطورة"
+   ]
+  },
+  {
+   "start": 1203.0,
+   "end": 1224.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where did these people start? I shall merely indicate it. Of course, I am not going to go into the details. I just want to give you a picture of the situation. After that we shall discuss the proofs offered by those who affirm God's existence, that is, possibility and actuality. For we said there were possibility and actuality, possibility without actuality, and impossibility (istihala). That is on the affirmative side.",
+   "terms": [
+    "إثبات وجود الله",
+    "الإمكان",
+    "الوقوع",
+    "استحالة"
+   ]
+  },
+  {
+   "start": 1224.0,
+   "end": 1241.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the negative side, it is not merely that they have no proof of God's existence. They actually have a proof of His nonexistence.",
+   "terms": [
+    "النفي",
+    "وجود الله",
+    "عدم وجوده"
+   ]
+  },
+  {
+   "start": 1241.0,
+   "end": 1262.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me. Among the most important, the most important characteristics of the deity in whom those who affirm His existence believe are the following characteristics. These are among the most important characteristics.",
+   "terms": [
+    "خصائص الإله",
+    "القائلون بوجوده"
+   ]
+  },
+  {
+   "start": 1262.0,
+   "end": 1279.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First—of course, there are many characteristics, but these are the ones that concern me—first, does He possess knowledge ('ilm), or is He ignorant? He is knowing. Knowing.",
+   "terms": [
+    "علم",
+    "جاهل",
+    "عالم"
+   ]
+  },
+  {
+   "start": 1279.0,
+   "end": 1294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, your opponent has no quarrel with you over the existence of a beginningless existent (mawjud azali), namely matter. He has no problem with that. You say that this beginningless existent is what? Knowing or ignorant? Knowing. Stay with me.",
+   "terms": [
+    "موجود أزلي",
+    "المادة",
+    "عالم",
+    "جاهل"
+   ]
+  },
+  {
+   "start": 1294.0,
+   "end": 1312.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second characteristic, or the second attribute (sifa), is whether He is powerful or powerless. No, among the most important attributes of this deity in whom the theists (ilahiyyun) believe is that He is what? Powerful.",
+   "terms": [
+    "الصفة الثانية",
+    "قادر",
+    "عاجز",
+    "الإلهيون"
+   ]
+  },
+  {
+   "start": 1312.0,
+   "end": 1322.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Third, among His most important attributes, if indeed it does not govern all His attributes, is this. Is He good or evil?",
+   "terms": [
+    "صفاته",
+    "حاكمة",
+    "خير",
+    "شر"
+   ]
+  },
+  {
+   "start": 1322.0,
+   "end": 1323.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Good.",
+   "terms": [
+    "خير"
+   ]
+  },
+  {
+   "start": 1323.0,
+   "end": 1338.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Good, good. Then add to these attributes the following. Is His knowledge absolute (mutlaq) or restricted (muqayyad)?",
+   "terms": [
+    "الصفات",
+    "علمه",
+    "مطلق",
+    "مقيد"
+   ]
+  },
+  {
+   "start": 1338.0,
+   "end": 1357.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, does He know one thing and not know another, or does He know absolutely? Absolutely. Is He capable of one thing and incapable of another, or is He capable of everything? Which is it? No, He is capable of everything.",
+   "terms": [
+    "يعلم مطلقا",
+    "يقدر",
+    "يعجز",
+    "قادر على كل شيء"
+   ]
+  },
+  {
+   "start": 1357.0,
+   "end": 1374.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is He good in one instance and evil in what? In another instance? Or is He wholly good? Wholly good. I don't know whether that is clear now.",
+   "terms": [
+    "خير",
+    "شر",
+    "خير كله"
+   ]
+  },
+  {
+   "start": 1374.0,
+   "end": 1391.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So come with me now to these three attributes. He is knowing in the sense of a universal affirmative proposition (al-mujiba al-kulliyya). That is, His knowledge is absolute. In other words, does it have a limit or is it limitless? It is limitless.",
+   "terms": [
+    "الصفات الثلاث",
+    "عالم",
+    "الموجبة الكلية",
+    "مطلق"
+   ]
+  },
+  {
+   "start": 1391.0,
+   "end": 1411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We cannot say that He knows up to this point, and beyond that, what? He does not know. We cannot say that He has power up to this point, and beyond that, what? He has no power. We cannot say that He is good up to this point, and beyond that, what? Evil. I don't know whether that is clear now or not.",
+   "terms": [
+    "يعلم",
+    "يقدر",
+    "خير",
+    "شر"
+   ]
+  },
+  {
+   "start": 1411.0,
+   "end": 1429.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This question has occupied more than religious thought alone. It has occupied human thought ever since humanity first turned its attention to God, or to the deity.",
+   "terms": [
+    "الفكر الديني",
+    "الفكر الإنساني",
+    "الله",
+    "الإله"
+   ]
+  },
+  {
+   "start": 1429.0,
+   "end": 1440.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where did the original difficulty arise? They said, ‘If He is—’ Pay very close attention to what I am saying. ‘If He knows everything…’",
+   "terms": [
+    "الإشكالية الأصلية",
+    "عالما بكل شيء"
+   ]
+  },
+  {
+   "start": 1440.5,
+   "end": 1458.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And has power over everything, and is what? Absolutely good. Then why do we find these evils that exist in our world?",
+   "terms": [
+    "قادر",
+    "خير",
+    "الشرور"
+   ]
+  },
+  {
+   "start": 1458.5,
+   "end": 1478.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are there evils in our world or are there not? Well? Natural evils, evils pertaining to moral goodness and badness (husn wa-qubh), psychological evils, suffering, death, and the like.",
+   "terms": [
+    "شرور طبيعية",
+    "حسن وقبح",
+    "شرور نفسية",
+    "آلام"
+   ]
+  },
+  {
+   "start": 1478.5,
+   "end": 1503.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find that a number of philosophers and thinkers came along and said, is there one deity or are there two? What theory is this? The theory of dualism (thanawiyya). A deity of good and a deity of evil. What problem were they trying to resolve? This very problem of evil.",
+   "terms": [
+    "الفلاسفة",
+    "الثنوية",
+    "إله للخير",
+    "إله للشر"
+   ]
+  },
+  {
+   "start": 1503.5,
+   "end": 1527.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This problem of evil has truly preoccupied human thought in general. Of course, I mean human thought that believes in the existence (wujud) of a deity. As for someone who says that it is all blind, powerless matter, does this question even arise for him, my dear sir? The question simply does not arise.",
+   "terms": [
+    "مسألة الشرور",
+    "الفكر الإنساني",
+    "وجود إله",
+    "مادة عمياء عاجزة"
+   ]
+  },
+  {
+   "start": 1527.5,
+   "end": 1549.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When does the question arise? When you present a conception (tasawwur) of the deity whose existence you are seeking to establish. What conception have you presented of Him? A deity who is absolutely knowing, powerful and good.",
+   "terms": [
+    "التصور",
+    "الإله",
+    "عالم",
+    "نحو الإطلاق"
+   ]
+  },
+  {
+   "start": 1549.5,
+   "end": 1572.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So there is a great difference between portraying a limited deity to me and portraying what kind of deity? An absolute one. Do you portray a deity who knows, or a deity who is what? Ignorant. Do you portray a deity who is powerful, or a deity who is what? Powerless.",
+   "terms": [
+    "إله محدود",
+    "مطلق",
+    "جاهل",
+    "عاجز"
+   ]
+  },
+  {
+   "start": 1572.5,
+   "end": 1592.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you portray a deity who is good, or a deity who is what? Evil. It makes a tremendous difference. Indeed, the very proofs that must be furnished differ. What is it that you want to establish? Do you want to establish a deity with these characteristics, or do you want to establish some other deity?",
+   "terms": [
+    "خير",
+    "شر",
+    "الأدلة",
+    "المواصفات"
+   ]
+  },
+  {
+   "start": 1592.5,
+   "end": 1610.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one say to me what we ourselves used to say earlier, although that was at the beginning of the inquiry and we had not yet reached this point. We said that these people, too, affirm beginninglessness (azaliyya). They say, ‘Yes, we too say that matter is what? Beginningless. We affirm that. And everlasting (abadiyya)? We affirm that too.’",
+   "terms": [
+    "الأزلية",
+    "المادة",
+    "أزلية",
+    "أبدية"
+   ]
+  },
+  {
+   "start": 1610.5,
+   "end": 1627.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this is different from the deity you speak of. You say that this beginningless being is what? Knowing, powerful and good! I do not know whether the difficulty is clear.",
+   "terms": [
+    "الأزلي",
+    "عالم",
+    "قادر",
+    "خير"
+   ]
+  },
+  {
+   "start": 1627.5,
+   "end": 1649.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, in religious thought generally, and when I say religious thought I mean Judaism, Christianity and Islam, the monotheistic religions, they did not relate this problem of evil to the very fact of His existence. They related it to His attributes (sifat).",
+   "terms": [
+    "الفكر الديني",
+    "الأديان التوحيدية",
+    "الشرور",
+    "صفاته"
+   ]
+  },
+  {
+   "start": 1649.5,
+   "end": 1660.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said that evils are incompatible with divine justice (al-'adl al-ilahi). And is justice connected with the existence of the essence (dhat) or with the existence of the attributes?",
+   "terms": [
+    "العدل الإلهي",
+    "الذات",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1660.5,
+   "end": 1675.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said that evils are incompatible with divine wisdom (al-hikma al-ilahiyya). Is wisdom connected with the very existence of the essence, that is, with the complete existential use of ‘to be’ (kana al-tamma), or with its attributes, that is, with the incomplete copulative use of ‘to be’ (kana al-naqisa)? The incomplete use.",
+   "terms": [
+    "الحكمة الإلهية",
+    "أصل الذات",
+    "كان التامة",
+    "كان الناقصة"
+   ]
+  },
+  {
+   "start": 1675.5,
+   "end": 1690.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find that a number of the great Muslim scholars of theology (kalam) said, ‘It has not been established that God is what? Just. So how can you raise this objection against us?’ I do not know whether that is clear or not.",
+   "terms": [
+    "علماء الكلام المسلمين",
+    "عادل"
+   ]
+  },
+  {
+   "start": 1690.5,
+   "end": 1712.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for modern atheists, however, they have tried to relate this issue, namely the existence of evils, to the denial, not of one of the deity's attributes, but of what? His very existence.",
+   "terms": [
+    "المحدثين",
+    "الملاحدة",
+    "وجود الشرور",
+    "صفات الإله"
+   ]
+  },
+  {
+   "start": 1712.5,
+   "end": 1735.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. Have I managed to convey the point? That is, did they infer from the existence of evils in this world the existence of a deity who is knowing, powerful, wise and good? Or did they say that the two are incompatible? They are incompatible.",
+   "terms": [
+    "الشرور",
+    "إله",
+    "حكيم",
+    "خير"
+   ]
+  },
+  {
+   "start": 1735.5,
+   "end": 1756.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does such a deity exist or does He not? The atheist is seeking to deny the deity I have portrayed to him. What deity have I portrayed to him? What deity? One who is absolutely knowing, powerful and good!",
+   "terms": [
+    "الإله",
+    "عالم",
+    "قادر",
+    "خير مطلقا"
+   ]
+  },
+  {
+   "start": 1756.5,
+   "end": 1775.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask, ‘How are they incompatible?’ Pay attention. How are they incompatible? He says, ‘If He knows…’ In one instance you might say that this evil exists and that He Himself is evil. We would say, well, there is no problem. After all, from what alone does evil proceed? But what do you say He is? Good. Yet that is insufficient.",
+   "terms": [
+    "الشر",
+    "شرير",
+    "خير"
+   ]
+  },
+  {
+   "start": 1775.5,
+   "end": 1787.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In another instance you might say that He is good, but He is unaware of the evil that is taking place, so that He might do what? Remedy it. He is ignorant. But what do you say? That He knows.",
+   "terms": [
+    "الشر الواقع",
+    "جاهل",
+    "عالم"
+   ]
+  },
+  {
+   "start": 1787.5,
+   "end": 1800.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or you might say that He knows about the evil, and the evil is taking place, but is He capable of changing it or is He incapable? Well, He is incapable. And what do you say? That He has absolute power.",
+   "terms": [
+    "عالم بالشر",
+    "قادر",
+    "مطلق"
+   ]
+  },
+  {
+   "start": 1800.5,
+   "end": 1824.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, given your belief that God is absolutely knowing, powerful and good, there must be no evil. This is an exceptive syllogism (qiyas istithna'i). But the consequent (tali) is false, because does evil exist or does it not? Well? It exists. So does this deity exist or does He not? He does not exist.",
+   "terms": [
+    "قياس استثنائي",
+    "التالي",
+    "الشر",
+    "الإله"
+   ]
+  },
+  {
+   "start": 1824.5,
+   "end": 1846.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has that become clear or not? When you go back to what we have in writing, this difficulty goes back to Plato. What is the problem of evil? Evils and the manner in which they enter into the divine decree (al-qada' al-ilahi). You have already read about it in al-Bidaya, al-Nihaya and the philosophical works.",
+   "terms": [
+    "أفلاطون",
+    "القضاء الإلهي",
+    "البداية",
+    "النهاية"
+   ]
+  },
+  {
+   "start": 1846.5,
+   "end": 1868.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Two answers have been given to this objection (shubha). One answer is Plato's, and whose is the other? Aristotle's. But are the two sufficient or not? Up to that point we used to say they were sufficient. Now we say no. These two answers are what? Insufficient. We need other answers.",
+   "terms": [
+    "الشبهة",
+    "أفلاطون",
+    "أرسطو"
+   ]
+  },
+  {
+   "start": 1868.5,
+   "end": 1888.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there are many answers. God willing, if we enter into this inquiry, we might spend an entire year on it. Why? Because this is the most important argument advanced by those who maintain that God does not exist.",
+   "terms": [
+    "الدليل",
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 1888.5,
+   "end": 1905.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If I may go so far as to call it what? The most important argument. Not one of the most important arguments, but what? The most important argument. Come along with me, my dear friends. The atheists. Here is a book, my dear sir, Mulhidun Muhdathun wa-Mu'asirun, published by al-Intishar al-'Arabi.",
+   "terms": [
+    "أهم دليل",
+    "ملحدون محدثون ومعاصرون",
+    "الانتشار العربي"
+   ]
+  },
+  {
+   "start": 1905.5,
+   "end": 1929.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page, pay close attention, on page twenty-six, he says, ‘With the spread of wars and the advent of natural disasters, with the population explosion and acts of violence among the different races, modern man cannot believe…’",
+   "terms": [
+    "الحروب",
+    "الكوارث الطبيعية",
+    "الانفجار السكاني",
+    "الإنسان الحديث"
+   ]
+  },
+  {
+   "start": 1929.5,
+   "end": 1945.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What can he not believe? ‘In the existence of a deity who has power over everything.’ For if He had power over everything, would He allow these evils to occur or would He not? Unless you say, ‘No, He is powerful in one respect and powerless in what other respect?’",
+   "terms": [
+    "وجود إله",
+    "قادر على كل شيء",
+    "الشرور",
+    "عاجز"
+   ]
+  },
+  {
+   "start": 1945.5,
+   "end": 1963.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We might say that He sees the evils and knows about them. He is a fine being, a good person or a good being. But can He do anything or can He not? He cannot. Yet if we suppose that His power is what? Absolute, then you can no longer attribute this to a lack of power.",
+   "terms": [
+    "الشرور",
+    "موجود خير",
+    "قادر",
+    "عدم القدرة"
+   ]
+  },
+  {
+   "start": 1963.5,
+   "end": 1985.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘And whose mercy encompasses everything.’ Do you not say that He is merciful, good, compassionate, and so forth? Then why does He not change things? Why does He not change things? Why did He create a world containing what in the first place? These evils. Why?",
+   "terms": [
+    "رحمته",
+    "رحيم",
+    "رؤوف",
+    "الشرور"
+   ]
+  },
+  {
+   "start": 1985.5,
+   "end": 2010.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ultimately, this implies either a lack of knowledge, or a lack of power, or a lack of mercy, compassion, generosity and goodness. Yet the entire consequent is false according to your own claims. You say that He is absolutely knowing, absolutely powerful and merciful to what extent? Absolutely.",
+   "terms": [
+    "عدم العلم",
+    "عدم القدرة",
+    "الرحمة والرأفة",
+    "التالي"
+   ]
+  },
+  {
+   "start": 2010.5,
+   "end": 2028.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he says, ‘Modern man cannot believe in the existence of a deity who has power over everything and whose mercy encompasses everything, as theologians claimed in the past.’ That is the matter in brief.",
+   "terms": [
+    "الإنسان الحديث",
+    "وجود إله",
+    "رحمته",
+    "اللاهوتيون"
+   ]
+  },
+  {
+   "start": 2028.5,
+   "end": 2042.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for a detailed treatment of the subject, my dear friends, here is a book, my dear sir. It was translated in 2018. I do not know when it was originally printed. Al-Ilhad: Ta'lil Falsafi.",
+   "terms": [
+    "الإلحاد",
+    "تعليل فلسفي"
+   ]
+  },
+  {
+   "start": 2042.5,
+   "end": 2062.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question under discussion is not that there is no proof of God's existence. Rather, there is what? He says, ‘By means of rational proof (al-dalil al-'aqli), we establish what? His nonexistence.’",
+   "terms": [
+    "دليل",
+    "وجود الله",
+    "الدليل العقلي",
+    "عدم وجوده"
+   ]
+  },
+  {
+   "start": 2062.5,
+   "end": 2082.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is a far more serious stage than the preceding one. Turn with me, my dear friends, to page… It is a very large book, my dear sir, nine hundred pages.",
+   "terms": []
+  },
+  {
+   "start": 2082.5,
+   "end": 2099.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Turn with me to page… Yes, forty-eight. He says, ‘The aim of this book is not to make atheism (ilhad) a popular belief.’",
+   "terms": [
+    "الإلحاد",
+    "اعتقادا ذا شعبية"
+   ]
+  },
+  {
+   "start": 2099.5,
+   "end": 2113.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘It is no concern of ours whether people now become atheists or remain what? Believers in the existence of God. That is not our aim.’ Pay close attention. ‘I shall present…’ What, then, is your aim?",
+   "terms": [
+    "ملحدين",
+    "الإيمان بوجود الله"
+   ]
+  },
+  {
+   "start": 2113.5,
+   "end": 2133.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘Atheism has defenses and justifications.’ He does not merely speak of the absence of proof. What else does he have? ‘I shall present a comprehensive critique of the arguments in favor of God's existence.’",
+   "terms": [
+    "الإلحاد",
+    "دفاعات وتعليلات",
+    "عدم الدليل",
+    "الجدليات"
+   ]
+  },
+  {
+   "start": 2133.5,
+   "end": 2150.5,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do those who affirm God's existence say? What are their proofs? Pay attention. ‘And a defense of the arguments against God's existence, explaining in detail their connection with atheism.’",
+   "terms": [
+    "وجود الله",
+    "أدلتهم",
+    "الجدليات",
+    "الإلحاد"
+   ]
+  },
+  {
+   "start": 2150.5,
+   "end": 2163.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What else? Pay close attention. ‘To establish that my aim is to demonstrate’—pay attention, to demonstrate (barhana)—‘that atheism is a position…’",
+   "terms": [
+    "البرهنة",
+    "الإلحاد",
+    "موقف"
+   ]
+  },
+  {
+   "start": 2163.15,
+   "end": 2192.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...that is rational.” It is not simply that there is no proof. Rather, what does reason ('aql) say? Does God exist or does He not exist? He does not exist. “It is to demonstrate that atheism (ilhad) is a rational position and that belief in God is not rational.” Is that not so? And is your proof rational or irrational? Now pay attention to the angle from which he approaches us.",
+   "terms": [
+    "العقل",
+    "الإلحاد",
+    "البرهنة",
+    "العقلانية"
+   ]
+  },
+  {
+   "start": 2192.15,
+   "end": 2205.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I am fully aware that religious beliefs are not always founded on rationality.” I know that people in general believe in the existence (wujud) of God. But is that on the basis of rational proof, or is it a matter of “We found our fathers...” [al-Zukhruf 43:22]?",
+   "terms": [
+    "العقائد الإيمانية",
+    "العقلانية",
+    "وجود الله",
+    "دليل عقلي"
+   ]
+  },
+  {
+   "start": 2205.15,
+   "end": 2228.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “I have nothing to discuss with these people. With whom is my discussion? With those philosophers, thinkers and theologians (mutakallimun) who say that they have proof of God's existence. My contention is... I have confined my efforts to demonstrating the existence of a being... Excuse me, to demonstrating the irrationality of belief in the existence of the Hebrew, Christian and Islamic God.”",
+   "terms": [
+    "الفلاسفة",
+    "المتكلمين",
+    "البرهنة",
+    "الإله العبراني المسيحي الإسلامي"
+   ]
+  },
+  {
+   "start": 2228.15,
+   "end": 2243.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This God of whom these people speak, that is, the adherents of the revealed religions (al-diyanat al-samawiyya), this God of whom we speak, what are His attributes? Well? Knowing, powerful, good, merciful and so forth. Ah, my problem is with these people.",
+   "terms": [
+    "الديانات السماوية",
+    "صفات",
+    "عالم",
+    "قادر"
+   ]
+  },
+  {
+   "start": 2243.15,
+   "end": 2263.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not tell me that prime matter (al-madda al-ula) is eternal. What have you to do with matter? Do you believe in the god of prime matter, or do you believe in a God with these attributes? What else? “And He is a personal being (mutashakhkhis).” Personal means a person, an existent person. Are you a person or not?",
+   "terms": [
+    "المادة الأولى",
+    "أزلية",
+    "كائن متشخص",
+    "شخص"
+   ]
+  },
+  {
+   "start": 2263.15,
+   "end": 2292.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this a person or not? It is individuated. It has an existence, and there is something other than it. This is one existent, and this is something other than that existent. This is one existent, and this is something other than that existent. God willing, we shall subsequently come to some other conceptions. Because of this difficulty, some have said that God exists but is not a personal being. He has no personhood.",
+   "terms": [
+    "متشخص",
+    "وجود",
+    "غير",
+    "شخصية"
+   ]
+  },
+  {
+   "start": 2292.15,
+   "end": 2312.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, when we come to the Hegelian Absolute (al-mutlaq al-Higili), you will see it. It is close to the individual unity of existence (al-wahda al-shakhsiyya lil-wujud) espoused by the mystics ('urafa'). God willing, we shall discuss it in due course. Do not be impatient, if you have the patience to carry on. I really do ask my dear friends to attend these discussions regularly, because they genuinely raise doubts for them. I am telling you this from the outset.",
+   "terms": [
+    "المطلق الهيغلي",
+    "الوحدة الشخصية للوجود",
+    "العرفاء",
+    "شبهات"
+   ]
+  },
+  {
+   "start": 2312.15,
+   "end": 2329.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even those dear friends who follow these discussions must follow them carefully and in sequence. Otherwise, if a difficulty or a doubt arises in their minds, they themselves are responsible. He says, “And He is a personal being.” Pay close attention. What is this Hebrew, Christian and Islamic God?",
+   "terms": [
+    "شبهة",
+    "كائن متشخص",
+    "الإله العبراني المسيحي الإسلامي"
+   ]
+  },
+  {
+   "start": 2329.15,
+   "end": 2352.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Omniscient, omnipotent and perfectly good,” absolutely so, “and who created heaven and earth. I have done this for an obvious reason,” namely such and such, “namely that the debates between atheists and believers in our society revolve for the most part around whether a being with these attributes exists.”",
+   "terms": [
+    "كلي العلم والقدرة",
+    "خير بالكامل",
+    "الملحدين",
+    "المؤمنين"
+   ]
+  },
+  {
+   "start": 2352.15,
+   "end": 2372.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The discussion is not about just anything eternal (azali), even if it were what? Blind matter, so that you might say, “You believe in blind matter.” Indeed, what do we believe to be eternal? Matter. But that does not establish the existence of your God. Your God is different from what we believe in.",
+   "terms": [
+    "أزلي",
+    "مادة عمياء",
+    "أزلية المادة",
+    "إلهكم"
+   ]
+  },
+  {
+   "start": 2372.15,
+   "end": 2388.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In one case, when we discuss the matter with you, what is the point at issue (mahall al-niza')? The existence of something eternal, even if it is what? Ignorant, powerless, blind and lifeless. We have no problem with that. We can discuss it with you.",
+   "terms": [
+    "محل النزاع",
+    "وجود أزلي",
+    "جاهلاً",
+    "عاجزاً"
+   ]
+  },
+  {
+   "start": 2388.15,
+   "end": 2409.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In another case, what are we discussing with you? A God who is eternal, powerful, all-hearing, all-seeing, knowing and so on. Bear with me for two minutes, so that we do not interrupt the discussion, my dear friends. Pay close attention to me.",
+   "terms": [
+    "إله أزلي",
+    "قادر",
+    "سميع",
+    "بصير"
+   ]
+  },
+  {
+   "start": 2409.15,
+   "end": 2437.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, on page 745, he says, “I have argued”—this is the conclusion of the book—“I have argued that belief in a being who knows everything, is capable of everything, is wholly good and who has created the universe...” What is the status of this belief? Is it justified or unjustified?",
+   "terms": [
+    "الاعتقاد",
+    "كلي الخيرية",
+    "خلق الكون",
+    "مبرر"
+   ]
+  },
+  {
+   "start": 2437.15,
+   "end": 2458.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? In other words, do you have proof of the existence of such a God or do you not? Do not say, “We establish the existence of a god.” No! What must you establish for us? The existence of a God with these attributes.",
+   "terms": [
+    "دليل",
+    "إله",
+    "المواصفات"
+   ]
+  },
+  {
+   "start": 2458.15,
+   "end": 2478.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if you establish the existence of a God with these attributes, then tell us, what are these evils (shurur)? Are they compatible with that? Especially—keep your minds focused on what I am saying, keep your minds focused—this is now according to our own theological premises. Are knowledge and power attributes of action (al-sifat al-fi'liyya) or attributes of the essence (al-sifat al-dhatiyya)? What do you say?",
+   "terms": [
+    "الشرور",
+    "مبانينا الكلامية",
+    "الصفات الفعلية",
+    "الصفات الذاتية"
+   ]
+  },
+  {
+   "start": 2478.15,
+   "end": 2503.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are attributes of the essence. So what does denying an essential attribute entail? Denying the essence (dhat) itself. Thus, if we cannot find an explanation for these evils, what follows is not merely the denial of the attribute of knowledge. What does it entail denying? The essence itself.",
+   "terms": [
+    "صفة ذاتية",
+    "نفي الذات",
+    "الشرور",
+    "صفة العلم"
+   ]
+  },
+  {
+   "start": 2503.15,
+   "end": 2528.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in all honesty before God—and this is now a matter for us within the seminary (hawza)—in all honesty before God, when our young people today, our university students, our intellectuals and our seminary students hear these objections, these doubts or these questions, where in the seminary can one go to study them?",
+   "terms": [
+    "الحوزة",
+    "الإشكالات",
+    "الشبهات",
+    "التساؤلات"
+   ]
+  },
+  {
+   "start": 2528.15,
+   "end": 2545.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there anything in the seminary today that answers these questions? Well? Or do they relegate the study of theology (kalam), philosophy (falsafa) and the like to what sort of classes, my dear friends? To ancillary classes, my dear friends.",
+   "terms": [
+    "الحوزة",
+    "علم الكلام",
+    "الفلسفة",
+    "الدروس الجنبية"
+   ]
+  },
+  {
+   "start": 2545.15,
+   "end": 2562.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the very things that are keeping our young people awake at night. These are the very things that are now driving our young people to go off and say, “These people have no answers to our questions.” And rest assured, on every single point of our doctrine...",
+   "terms": [
+    "شبابنا",
+    "تساؤلاتنا",
+    "مفرداتنا العقدية"
+   ]
+  },
+  {
+   "start": 2562.15,
+   "end": 2585.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...from divine unity (tawhid) to prophethood (nubuwwa), the Imamate (imama) and the resurrection (ma'ad), there are questions of what sort? Of this very sort.",
+   "terms": [
+    "التوحيد",
+    "النبوة",
+    "الإمامة",
+    "المعاد"
+   ]
+  },
+  {
+   "start": 2585.15,
+   "end": 2606.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so, God Almighty willing, this is one conception. God Almighty willing—and keep your minds focused on what I am saying—I shall spend several weeks examining the various conceptions (tasawwurat) of God. If we conceive of Him in this way, what are the implications? If we conceive of Him in what way? In this way, what are the implications? If we conceive of Him in this way...",
+   "terms": [
+    "التصور",
+    "تصورات الله",
+    "لوازمه"
+   ]
+  },
+  {
+   "start": 2606.15,
+   "end": 2609.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now, you yourself, in all honesty before God...",
+   "terms": []
+  },
+  {
+   "start": 2609.15,
+   "end": 2612.15,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, man is a witness against himself.” [al-Qiyama 75:14]",
+   "terms": [
+    "بل الإنسان على نفسه بصيرة"
+   ]
+  },
+  {
+   "start": 2612.15,
+   "end": 2629.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What image do you have of God? Tonight, go and think it over by yourself. What image do you hold of God? In other words, when you hear the word “God,” what comes to mind? When you hear the word “water,” does an image come to mind or not?",
+   "terms": [
+    "صورة",
+    "الله",
+    "الماء"
+   ]
+  },
+  {
+   "start": 2629.15,
+   "end": 2648.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, this fluid, this liquid comes to mind. When you hear “human being,” this image of yourself, of a human being, comes to mind. When you hear “God,” what comes to mind, my dear friend? Well? A person or not a person? What do you say? Is He a person or is He not a person?",
+   "terms": [
+    "إنسان",
+    "الله",
+    "شخص"
+   ]
+  },
+  {
+   "start": 2648.15,
+   "end": 2668.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? A person? Is there something other than Him, or is there nothing other than Him? Is He limited or unlimited? Is He a body (jism) or is He not a body? And there are dozens of such questions that you must put to yourself.",
+   "terms": [
+    "شخص",
+    "غير",
+    "محدود",
+    "جسم"
+   ]
+  },
+  {
+   "start": 2668.15,
+   "end": 2686.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must have an image so that your proof accords with what? With the conception you hold. Otherwise, if you say, “I want to establish the existence of a god,” which god is that? This is something unknown. Can one establish a proof for something unknown or can one not? It is impossible to establish a proof for something unknown.",
+   "terms": [
+    "الدليل",
+    "التصور",
+    "إله",
+    "أمر مجهول"
+   ]
+  },
+  {
+   "start": 2686.15,
+   "end": 2693.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first conception of the God of the divinely revealed religions. Other conceptions will follow tomorrow, God willing.",
+   "terms": [
+    "التصور الأول",
+    "إله الأديان الإلهية"
+   ]
+  },
+  {
+   "start": 2693.15,
+   "end": 2695.15,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2695.15,
+   "end": 2703.73,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

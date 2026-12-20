@@ -1,0 +1,2454 @@
+{
+ "id": "nX5mSSXxxR0",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-20T04:45:04.338434Z",
+ "duration": 3477.1,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 714.0337985,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T04:45:04.338434Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 714.0337985,
+   "end": 1424.6444900000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T04:45:04.338434Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 1424.6444900000001,
+   "end": 2150.6318929999998,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T04:45:04.338434Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 2150.6318929999998,
+   "end": 2868.657698,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T04:45:04.338434Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 2868.657698,
+   "end": 3477.1,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T04:45:04.338434Z",
+   "problem": null,
+   "segment_count": 37
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Introductory sound effects and music]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 27.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. From Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 27.0,
+   "end": 33.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 33.0,
+   "end": 59.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our previous discussion, we examined this quite clear logical principle. When a person sets out to establish something in external reality (al-waqi' al-khariji), to establish that it is actually realized in external existence (al-wujud al-khariji),",
+   "terms": [
+    "القاعدة المنطقية",
+    "الواقع الخارجي",
+    "التحقق",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 59.0,
+   "end": 78.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he must have a conception (tasawwur) of that thing before adducing proof (dalil) to establish it. Otherwise, if the matter is unknown in every respect,",
+   "terms": [
+    "التصور",
+    "إقامة الدليل",
+    "مجهولا من كل جهة"
+   ]
+  },
+  {
+   "start": 78.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what exactly does he intend to adduce proof for? The very idea of adducing proof is inconceivable. Why? Because adducing proof presupposes that there is a claim (mudda'a). That claim requires proof if it is to be established.",
+   "terms": [
+    "إقامة الدليل",
+    "المدعى",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 103.0,
+   "end": 118.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, there must be something sought (matlub), so that through the proof we may arrive at the conclusion that what is sought and claimed exists in external reality.",
+   "terms": [
+    "المطلوب",
+    "المدعى",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 118.0,
+   "end": 141.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence the logical principle that every assent (tasdiq) depends upon what? Upon a conception. We explained what we mean by assent in the previous lesson and discussion as well. By assent we mean apprehending the truth of a given proposition (qadiyya).",
+   "terms": [
+    "القاعدة المنطقية",
+    "التصديق",
+    "التصور",
+    "القضية"
+   ]
+  },
+  {
+   "start": 141.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does truth (sidq) mean? It means that this proposition in the mind has a corresponding instance (misdaq) in external reality. This is the meaning of logical assent. It differs from the theological assent we mentioned, which is faith in the heart. That is another discussion, and we have already spoken about it.",
+   "terms": [
+    "الصدق",
+    "المصداق",
+    "التصديق المنطقي",
+    "التصديق الكلامي"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 185.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, my dear friends, the following question arises. Pay close attention to what I am saying. The question that arises here is whether there is, in the first place, a conception of God, or of the deity, or whether it is impossible for us to conceive of Him. Which of the two is it?",
+   "terms": [
+    "التصور",
+    "الله",
+    "الإله"
+   ]
+  },
+  {
+   "start": 185.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For someone might say, is defining God, conceiving of God, possible in the first place, or is it impossible? It is impossible, my dear friends. Then we have no conception of God. What do we want to establish? What do we want to establish? Is that clear?",
+   "terms": [
+    "تعريف الله",
+    "تصور الله",
+    "غير ممكن"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 229.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence studies have been undertaken to establish the truth of this matter. Is it possible in principle to form a conception of God, or is it impossible, inconceivable?",
+   "terms": [
+    "التصور عن الله",
+    "ممكن",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 229.0,
+   "end": 246.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Today, virtually all the studies and sources I have brought are Persian sources, my dear friends. Now, as for the brothers, I have told our dear friends time and again that they must learn Persian,",
+   "terms": [
+    "المصادر الفارسية",
+    "اللغة الفارسية"
+   ]
+  },
+  {
+   "start": 246.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because many of the books in Western thought have been translated into Persian. Perhaps they have also been translated into Arabic, but I am unaware of those translations, since the books are right here around me and I can consult them.",
+   "terms": [
+    "الفكر الغربي",
+    "اللغة الفارسية",
+    "اللغة العربية"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 287.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among these books, my dear friends, is this one, Khoda dar Tasavvor-e Ensan. Khoda dar Tasavvor-e Ensan, meaning God as conceived by human beings. Its author is one of the well-known professors specializing in this field,",
+   "terms": [
+    "خدا در تصور انسان",
+    "تصور الإنسان"
+   ]
+  },
+  {
+   "start": 287.0,
+   "end": 305.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Muhammad Hasan Qadrdan Qaramaliki. Is that right? Qaramaliki, yes. Muhammad Hasan Qadrdan Qaramaliki. Qaramalaki? Well, my apologies to the author himself for that too. In any case,",
+   "terms": [
+    "محمد حسن قدردان قراملكي"
+   ]
+  },
+  {
+   "start": 305.0,
+   "end": 325.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Khoda dar Tasavvor-e Ensan. With this book, my dear friends, you need only consult its table of contents. Look, my dear friends, for example, at the first part, Bakhsh-e Avval, Emkan-e Tasavvor va Shenakht-e Khoda, ‘The Possibility of Conceiving and Knowing God.’",
+   "terms": [
+    "خدا در تصور انسان",
+    "بخش اول",
+    "امکان تصور و شناخت خدا"
+   ]
+  },
+  {
+   "start": 325.0,
+   "end": 342.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first part. This first part contains several chapters, my dear friends. Chapter One asks whether it is possible to conceive of the Exalted Real (al-Haqq ta'ala), or to conceive of the deity, even if only in a general way, even if only through a general conception (tasawwur ijmali).",
+   "terms": [
+    "الحق تعالى",
+    "الإله",
+    "التصور الإجمالي"
+   ]
+  },
+  {
+   "start": 342.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is a general conception? You studied detailed conception (tasawwur tafsili) and general conception in the science of logic. Sometimes you know that this thing is water. At other times you do not know that it is water, but you know that it is a liquid. Well, what kind of liquid is it?",
+   "terms": [
+    "التصور الإجمالي",
+    "التصور التفصيلي",
+    "علم المنطق"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 376.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, you see something approaching from a distance. You do not know whether it is a human being, an animal, or a car. Something is moving toward you. You know that there is something there. Or someone knocks at the door. Well, let us not say someone. You hear a knock at the door.",
+   "terms": []
+  },
+  {
+   "start": 376.0,
+   "end": 399.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you hear that knock at the door, was it a human being who knocked at your door, or was it something else, a ball that fell against it, and so on? There is a general conception, but there is no detailed conception. Do we have a general conception of the deity, of God, or do we have none? That is Chapter One.",
+   "terms": [
+    "التصور الإجمالي",
+    "التصور التفصيلي",
+    "الإله",
+    "الله"
+   ]
+  },
+  {
+   "start": 399.0,
+   "end": 415.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Chapter Two, my dear friends, is Emkan-e Shenakht va Tasavvor-e Zat-e Khodavand, ‘The Possibility of Knowing and Conceiving the Essence of God.’ Here we have gone beyond merely having a general conception. Is it possible to know the essence of the Real (dhat al-Haqq), or is it impossible?",
+   "terms": [
+    "امکان شناخت و تصور ذات خداوند",
+    "التصور الإجمالي",
+    "ذات الحق"
+   ]
+  },
+  {
+   "start": 415.0,
+   "end": 434.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Chapter Three, my dear friends, is Estehale-ye Tasavvor va Shenakht-e Zat-e Khoda, ‘The Impossibility of Conceiving and Knowing the Essence of God.’ What is it fundamentally impossible for a human being to know? The essence of God, or the essence of the deity. And so on, my dear friends. There are detailed discussions in this field.",
+   "terms": [
+    "استحاله تصور و شناخت ذات خدا",
+    "ذات الله",
+    "ذات الإله"
+   ]
+  },
+  {
+   "start": 434.0,
+   "end": 455.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, in the second part, Bakhsh-e Dovvom, pay close attention, the second part is Ta'rif va Towsif-e Khoda, ‘Defining and Describing God.’ Can we define Him? Now, when we define a human being, we say, for example, a rational animal (hayawan natiq), an animal that is such and such, an animal, and so forth. Is that not so?",
+   "terms": [
+    "بخش دوم",
+    "تعریف و توصیف خدا",
+    "حيوان ناطق",
+    "التعريف"
+   ]
+  },
+  {
+   "start": 455.0,
+   "end": 473.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can we define the deity, or can we not? How, then, do we know Him if we cannot define Him? We come to know Him through His attributes (sifat). He is knowing, powerful, all-hearing, all-seeing, wise, and so forth.",
+   "terms": [
+    "الإله",
+    "الصفات",
+    "عالم",
+    "قادر"
+   ]
+  },
+  {
+   "start": 473.0,
+   "end": 489.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, our assumption here, our assumption, is that it is possible to conceive of the deity, even if only by way of description (tawsif). As opposed to what? By way of definition and knowledge of the essence? No, no, that is not what we mean.",
+   "terms": [
+    "تصور الإله",
+    "التوصيف",
+    "التعريف",
+    "الذات"
+   ]
+  },
+  {
+   "start": 489.0,
+   "end": 505.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of description, in terms of the attributes, what can we do? We can say that we want to establish a principle (mabda') whose attributes are such and such. That is, is He originated (hadith), or is He eternal (qadim)? These are among His attributes.",
+   "terms": [
+    "المبدأ",
+    "الصفات",
+    "حادث",
+    "قديم"
+   ]
+  },
+  {
+   "start": 505.0,
+   "end": 523.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is He knowing or is He not knowing? Is He powerful or is He not powerful? Is He a body (jism) or is He not a body? Is He finite (mutanahin), or what? Bounded, and so on.",
+   "terms": [
+    "عالم",
+    "قادر",
+    "جسم",
+    "متناه"
+   ]
+  },
+  {
+   "start": 523.0,
+   "end": 548.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the great majority of cases, what does the discussion concerning the conception of the deity revolve around? Around the attributes. That is, we take a particular existent (mawjud) among existents and try to ascertain its attributes. We ask whether there is an existent possessing these attributes or whether no such existent exists.",
+   "terms": [
+    "تصور الإله",
+    "الأوصاف",
+    "الموجود",
+    "الموجودات"
+   ]
+  },
+  {
+   "start": 548.0,
+   "end": 564.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And in the great majority of cases—now, I do not want to enter into this discussion here—is knowledge of essential properties (dhatiyyat) possible in the first place or is it impossible? In many instances, even take water. What is its true nature? Its true nature! What is the true nature of a human being?",
+   "terms": [
+    "معرفة الذاتيات",
+    "الحقيقة",
+    "حقيقة الإنسان"
+   ]
+  },
+  {
+   "start": 564.0,
+   "end": 583.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you know what the true nature of colors is? You do not know it. You know only their attributes. We therefore assume that a conception can be attained in some way or other, even if it is a conception arrived at through what? Through attributes and effects (athar).",
+   "terms": [
+    "حقيقة الألوان",
+    "التصور",
+    "الصفات",
+    "الآثار"
+   ]
+  },
+  {
+   "start": 583.0,
+   "end": 607.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For in a number of instances, even with attributes, we can ascertain that something has an effect. Take gravity, for example. Gravity, my dear friends, gravity has effects. We come to know that there is a material, corporeal reality, and these are its effects. What is its true nature? We do not know. Is that clear now? Very good.",
+   "terms": [
+    "الجاذبية",
+    "الآثار",
+    "حقيقة مادية جسمية"
+   ]
+  },
+  {
+   "start": 607.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once this is clear, my dear friends, it follows that we cannot embark on a discussion of the proofs for the existence of the deity, or a discussion of the proofs for the existence of God, until we have specified what? The conception we have in mind, whether arrived at through the attributes, through the effects, or the like.",
+   "terms": [
+    "أدلة وجود الإله",
+    "أدلة وجود الله",
+    "التصور",
+    "الصفات والآثار"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why, my dear friends? Stay with me. Why? Because I may have a deity in mind whose existence I wish to establish by adducing proof. Does the other person hold this conception, or does he hold a different conception? He holds a different conception.",
+   "terms": [
+    "الإله",
+    "التصور",
+    "إقامة الدليل",
+    "إثبات وجوده"
+   ]
+  },
+  {
+   "start": 650.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Will he then accept this deity or will he reject this deity, even if a thousand proofs are presented to him? Take, for example, those who believe that God is a body, that the deity is a body and that He has a form like the human form, and so forth.",
+   "terms": [
+    "الإله",
+    "الدليل",
+    "جسم",
+    "الصورة الإنسانية"
+   ]
+  },
+  {
+   "start": 669.0,
+   "end": 684.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for those who do not believe that, if you were to adduce a thousand proofs for this, would such a person accept it from you or would he refuse? He would say, ‘No. Whatever proof you adduce, I do not accept this—what?—deity. This deity I do not accept.’",
+   "terms": [
+    "الدليل",
+    "الإله"
+   ]
+  },
+  {
+   "start": 684.0,
+   "end": 703.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, this is an important issue, and we have drawn attention to it in these discussions from the very first day. We said that before we enter into a dialogue with an atheist, with someone who is not an atheist, with a believer, with someone who is not a believer,",
+   "terms": [
+    "الحوار",
+    "الملحد",
+    "المؤمن"
+   ]
+  },
+  {
+   "start": 703.0,
+   "end": 714.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whoever it may be, we must specify what we want to establish and what we want to negate.",
+   "terms": [
+    "الإثبات",
+    "النفي"
+   ]
+  },
+  {
+   "start": 714.03,
+   "end": 732.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that has become clear. Of course, this applies not only to the deity. What about prophethood (nubuwwa)? The same holds true there as well. Exactly the same argument applies. What kind of prophethood do you want to establish? With what characteristics? What kind of Imamate (imama) do you want to establish? With what characteristics?",
+   "terms": [
+    "الإله",
+    "النبوة",
+    "الإمامة"
+   ]
+  },
+  {
+   "start": 732.03,
+   "end": 746.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What kind of resurrection (ma'ad) do you want to establish? With what characteristics? A bodily resurrection or what kind of resurrection? A spiritual one? An infallible Imam (ma'sum), or what kind of Imam? Well? What kind?",
+   "terms": [
+    "المعاد",
+    "معاد جسماني",
+    "روحاني",
+    "إمام معصوم"
+   ]
+  },
+  {
+   "start": 746.03,
+   "end": 747.03,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "One who is not infallible.",
+   "terms": [
+    "غير معصوم"
+   ]
+  },
+  {
+   "start": 747.03,
+   "end": 757.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not merely one who is not infallible. He drinks wine, my dear fellow! He too is an Imam, because is obedience to him obligatory or is it not? These are those vested with authority (ulu al-amr), whom one is obliged to obey.",
+   "terms": [
+    "غير معصوم",
+    "الخمر",
+    "أولي الأمر",
+    "طاعتهم"
+   ]
+  },
+  {
+   "start": 757.03,
+   "end": 775.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, an important consideration in any scholarly dialogue is that, to use the terminology of the seminary (hawza), we must define precisely the point under discussion, the subject of inquiry, the point of disagreement.",
+   "terms": [
+    "الحوزة",
+    "محل الحوار",
+    "محل البحث",
+    "محل الاختلاف"
+   ]
+  },
+  {
+   "start": 775.03,
+   "end": 795.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For you may establish something that I do not deny, and you may deny something that I do not affirm. You establish something. Do I deny it or do I not? I do not deny it. There is no disagreement. Or you deny something. Do I affirm it or do I not? I do not affirm it, my dear fellow.",
+   "terms": [
+    "الإثبات",
+    "النفي",
+    "الخلاف"
+   ]
+  },
+  {
+   "start": 795.03,
+   "end": 809.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The dispute, as we would put it, or the disagreement, would thus be a verbal disagreement (ikhtilaf lafzi), not an actual, substantive disagreement, my dear friends. This is a fundamental point.",
+   "terms": [
+    "النزاع",
+    "اختلافا لفظيا",
+    "اختلافا واقعيا"
+   ]
+  },
+  {
+   "start": 809.03,
+   "end": 829.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, my dear friends, anyone who follows these discussions or wishes to enter into them should ask the other party, when he says, ‘I am an atheist. I do not accept religion. I do not accept prophethood. I do not accept the Imamate,’ what conception he holds of God, of the deity.",
+   "terms": [
+    "ملحد",
+    "الدين",
+    "النبوة",
+    "الإمامة"
+   ]
+  },
+  {
+   "start": 829.03,
+   "end": 849.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then we can say that if he says, ‘I do not accept a deity who is unjust, a deity who lacks wisdom, a deity who is such and such,’ well, do you yourself accept such a deity? Surely you would say, ‘I too do not accept such a deity.’ So is he denying a deity whom you affirm, or do you deny him too? You deny him too.",
+   "terms": [
+    "الإله",
+    "ظالم",
+    "غير حكيم"
+   ]
+  },
+  {
+   "start": 849.03,
+   "end": 870.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or suppose I want to establish a deity who is wise, compassionate, merciful, beautiful and good. He says, ‘I accept the deity, but not with these characteristics, my dear fellow. I accept him with what characteristics? With other characteristics.’",
+   "terms": [
+    "حكيما",
+    "رؤوفا",
+    "رحيما",
+    "خيرا"
+   ]
+  },
+  {
+   "start": 870.03,
+   "end": 884.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You want to establish that he is limited. What does the other person want? Well? No, no. He does not deny limitation. He too believes in limitation. Or that he is unlimited, and he too accepts what? And so on.",
+   "terms": [
+    "محدود",
+    "الحد",
+    "غير محدود"
+   ]
+  },
+  {
+   "start": 884.03,
+   "end": 903.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, this matter must be clear in any scholarly inquiry. Very good. If you recall, my dear friends, in the previous discussion, in the previous episode, we said that the conceptions of God were few or many, my dear fellow?",
+   "terms": [
+    "البحث العلمي",
+    "التصورات",
+    "الله"
+   ]
+  },
+  {
+   "start": 903.03,
+   "end": 922.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? What an abundance, God willing! What an abundance! One of the most important modern sources in this field is this work, my dear friends. This is a work that I would like those of you who read Persian to read. Otherwise, learn Persian!",
+   "terms": [
+    "المصادر الحديثة",
+    "الفارسية"
+   ]
+  },
+  {
+   "start": 922.03,
+   "end": 939.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Khuda dar Andisha-yi Faylasufan-i Gharb, that is, God in the Thought of Western Philosophers. It is very important, my dear friends. Extremely important. I shall now explain in what respect it is important.",
+   "terms": [
+    "خدا در اندیشه فیلسوفان غرب",
+    "الله",
+    "فلاسفة الغرب"
+   ]
+  },
+  {
+   "start": 939.03,
+   "end": 961.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For everything that we are currently studying in our seminaries and our religious institutions, whether Sunni, Shi'i, Wahhabi, Salafi or Ash'ari, such as al-Azhar, and so on and so forth—",
+   "terms": [
+    "حوزاتنا العلمية",
+    "وهابية",
+    "سلفية",
+    "أشاعرة"
+   ]
+  },
+  {
+   "start": 961.03,
+   "end": 980.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You know that the doctrinal foundations of al-Azhar are Ash'ari. By contrast, when we go, say, to other schools, we find other foundations. All of these have no bearing on the conceptions held by whom? By Western philosophers,",
+   "terms": [
+    "الأزهر",
+    "مبانيه العقائدية",
+    "أشعرية",
+    "فلاسفة الغرب"
+   ]
+  },
+  {
+   "start": 980.03,
+   "end": 1003.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whether they are religious or nonreligious, that is, Christian, Jewish and so forth, or fundamentally nonreligious. I do not mean atheists. No, nonreligious. When I say ‘nonreligious,’ I mean that they do in fact believe in a deity, but they are not Christians, as we shall explain later. Do not be in such a hurry.",
+   "terms": [
+    "متدينين",
+    "المسيحية",
+    "اليهودية",
+    "ملحد"
+   ]
+  },
+  {
+   "start": 1003.03,
+   "end": 1022.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By ‘religious’ I mean adherence to a religion, Christianity or Judaism. When you come to examine those conceptions, you find that in many instances they differ completely from what?",
+   "terms": [
+    "التدين",
+    "المسيحية",
+    "اليهودية",
+    "التصورات"
+   ]
+  },
+  {
+   "start": 1022.03,
+   "end": 1042.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From these conceptions of the deity whom we are seeking to establish, whose extramental existence (wujud khariji) we are seeking to establish. And which deity are many Western atheists denying, my dear fellow? Well?",
+   "terms": [
+    "الإله",
+    "وجوده الخارجي",
+    "ملاحدة الغرب"
+   ]
+  },
+  {
+   "start": 1042.03,
+   "end": 1061.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The deity put forward by the philosophers of the West, or by the philosophers of Christianity and Judaism. This is what that preliminary point I made was leading up to. So is he denying the deity in whom you believe or is he not? I do not mean to say that he affirms him, but what is he not setting out to do? To deny this deity.",
+   "terms": [
+    "فلاسفة المسيحية",
+    "اليهودية",
+    "الإله"
+   ]
+  },
+  {
+   "start": 1061.03,
+   "end": 1074.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the deity of whom you speak within the Islamic system of knowledge, in all its various dimensions, schools and orientations, is one with whom he is fundamentally unacquainted. How, then, could he deny him?",
+   "terms": [
+    "الإله",
+    "منظومة المعارف الإسلامية",
+    "مدارسها",
+    "اتجاهاتها"
+   ]
+  },
+  {
+   "start": 1074.03,
+   "end": 1091.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is like the following example, if you recall. Over there, people opposed Christianity and opposed the Church. A number of Muslim scholars said, ‘Our religious institutions are not in the same position as the Christian priesthood.’",
+   "terms": [
+    "المسيحية",
+    "الكنيسة",
+    "علماء المسلمين",
+    "الكهنوت المسيحي"
+   ]
+  },
+  {
+   "start": 1091.03,
+   "end": 1110.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Over there they had a problem with the Christian priesthood and the Christian churches. Our experience of the religious institution, if we accept this argument, is unlike that of the Christian churches. So his objections and criticisms are directed at the Church, not at the seminary.",
+   "terms": [
+    "الكهنوت المسيحي",
+    "الكنائس المسيحية",
+    "المؤسسة الدينية",
+    "الحوزة العلمية"
+   ]
+  },
+  {
+   "start": 1110.03,
+   "end": 1128.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the seminary, or the institution of al-Azhar, and so forth, has a different form, a different conception, different rules. This is where the importance of this book lies. I wonder whether that is clear.",
+   "terms": [
+    "الحوزة العلمية",
+    "مؤسسة الأزهر",
+    "قواعد"
+   ]
+  },
+  {
+   "start": 1128.03,
+   "end": 1142.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is as regards the subject of the inquiry, namely, God in the Thought of Western Philosophers. And it is three volumes, my dear friends, not one volume. In other words, it is among the most extensive works written in this field. That is the first point.",
+   "terms": [
+    "الله",
+    "فلاسفة الغرب",
+    "ثلاث مجلدات"
+   ]
+  },
+  {
+   "start": 1142.03,
+   "end": 1163.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now someone may say to me, ‘Sayyid, is the writer, the author of this book, the scholar who undertook the research for this book, a specialist or is he not? Must every title necessarily entice us and draw us in?’ No, certainly not. Not necessarily. The answer is as follows.",
+   "terms": [
+    "المؤلف",
+    "المحقق",
+    "المتخصصين"
+   ]
+  },
+  {
+   "start": 1163.03,
+   "end": 1179.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before I refer to the table of contents so that you can see it, my dear friends, the author, my dear friends, is Hans Küng. Hans Küng. Who is this Hans Küng, my dear friends?",
+   "terms": [
+    "فهرس الكتاب",
+    "هانز كونغ"
+   ]
+  },
+  {
+   "start": 1179.03,
+   "end": 1197.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me to the account of him in Hashim Salih's book, Ma'arik al-Tanwiriyyin wa-l-Usuliyyin fi Urubba, by Hashim Salih, my dear friends. Ma'arik al-Tanwiriyyin wa-l-Usuliyyin fi Urubba, by Hashim Salih, my dear friends.",
+   "terms": [
+    "هاشم صالح",
+    "معارك التنويريين والأصوليين في أوروبا"
+   ]
+  },
+  {
+   "start": 1197.03,
+   "end": 1213.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page sixteen, my dear friends, there is a brief biographical account of Hans Küng. Follow along with me. I shall read the entire relevant passage. This is important to me, and I shall explain its importance. Indeed, you yourselves will come to appreciate the importance of this man.",
+   "terms": [
+    "ترجمة مختصرة",
+    "هانز كونغ"
+   ]
+  },
+  {
+   "start": 1213.03,
+   "end": 1232.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘Hans is the Catholic theologian.’ So is he a religious man or an atheist? Is he reading the theological system (manzuma lahutiyya) from inside the house or from outside the house?",
+   "terms": [
+    "عالم اللاهوت الكاثوليكي",
+    "متدين",
+    "ملحد",
+    "المنظومة اللاهوتية"
+   ]
+  },
+  {
+   "start": 1232.03,
+   "end": 1250.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is very important. This is a fundamental point. Is he thoroughly acquainted with it, or does he view it from outside? No, he is thoroughly acquainted with it, and this is a fundamental point. And he is one of the leading scholars of what? Of German Catholic theology. ‘The great German Catholic theologian.’",
+   "terms": [
+    "علماء اللاهوت",
+    "الكاثوليك",
+    "الألمان"
+   ]
+  },
+  {
+   "start": 1250.03,
+   "end": 1267.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘He is considered one of the leading figures of renewal in the field of theology’—the reformers, my dear fellow—‘and religious studies. In the past he encountered some difficulties at the hands of conservative circles in the Vatican.’",
+   "terms": [
+    "المجددين",
+    "اللاهوت",
+    "العلوم الدينية",
+    "الفاتيكان"
+   ]
+  },
+  {
+   "start": 1267.03,
+   "end": 1274.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Exactly the same situation that we have here. Someone says, my dear fellow, ‘We must preserve the traditions, and we must do what?’",
+   "terms": [
+    "التقاليد"
+   ]
+  },
+  {
+   "start": 1274.03,
+   "end": 1275.03,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 1275.03,
+   "end": 1287.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God reward you. We must not depart from them, my dear fellow. In other words, the red lines. Here too, it is exactly the same. What did this man depart from? And for this reason he was dismissed, declared an unbeliever, branded a heretic. By whom?",
+   "terms": [
+    "الخطوط الحمر",
+    "فصل",
+    "كفر",
+    "زندق"
+   ]
+  },
+  {
+   "start": 1287.03,
+   "end": 1288.03,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "By the religious institution.",
+   "terms": [
+    "المؤسسة الدينية"
+   ]
+  },
+  {
+   "start": 1288.03,
+   "end": 1306.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By the very same religious institution. Well said. By the same institution. This is so that you may see whether human experiences are one and the same or manifold. That is why I said that its importance lies in this respect. Otherwise, there are many books available. Whom did I single out? Well? Hans Küng. Good.",
+   "terms": [
+    "المؤسسة الدينية",
+    "التجارب البشرية",
+    "هانز كونغ"
+   ]
+  },
+  {
+   "start": 1306.03,
+   "end": 1323.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘He is acquainted with the latest…’ Now, this is the religious dimension of the man. No one can call it into question. He is perhaps in his eighties now. He is still alive and participates in many conferences, my dear fellow, and he plays a major role, my dear fellow, in promoting",
+   "terms": [
+    "البعد الديني",
+    "مؤتمرات"
+   ]
+  },
+  {
+   "start": 1323.03,
+   "end": 1339.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the religious dimension and religious life, albeit according to his own interpretation. I shall come to that now. Perhaps our entire discussion today will be devoted to him, because he is a very important figure. And see whether his books have been translated into Arabic or not.",
+   "terms": [
+    "البعد الديني",
+    "الحياة الدينية",
+    "قراءته",
+    "اللغة العربية"
+   ]
+  },
+  {
+   "start": 1339.03,
+   "end": 1357.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘He is acquainted with the latest modern scientific and philosophical theories in the humanities. He does not confine himself to the traditional reading of religion.’ Rather, he has what kind of reading? A new one.",
+   "terms": [
+    "النظريات العلمية والفلسفية",
+    "العلوم الإنسانية",
+    "القراءة التقليدية",
+    "الدين"
+   ]
+  },
+  {
+   "start": 1357.03,
+   "end": 1373.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘Among his most famous books is such and such,’ and another book, such and such. For example, one of his fine books, my dear fellow, is al-Masihiyya wa-Adyan al-'Alam, al-Islam, al-Hindusiyya, al-Budhiyya. He is extraordinarily well informed. He has a book on Islam that is among the finest works ever written on Islam.",
+   "terms": [
+    "المسيحية وأديان العالم",
+    "الإسلام",
+    "الهندوسية",
+    "البوذية"
+   ]
+  },
+  {
+   "start": 1373.03,
+   "end": 1392.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For what is his specialty? Religions. ‘It is immensely enjoyable because in it he engaged in dialogue with leading German specialists in these three religions. Anyone who wishes to broaden his intellectual horizons and move beyond religious fanaticism and withdrawal into oneself should read this book.’ Good.",
+   "terms": [
+    "الأديان",
+    "الاختصاصيين الألمان",
+    "التعصب الديني",
+    "الانكفاء على الذات"
+   ]
+  },
+  {
+   "start": 1392.03,
+   "end": 1404.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘Professor Küng has also recently published a substantial book on Islam.’ But most regrettably, what is the situation to this day? This book has not been translated, to the best of my knowledge, mind you. It may in fact have been translated.",
+   "terms": [
+    "البروفسور كونغ",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 1404.03,
+   "end": 1412.03,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But since he reads these books in French, he has read it. Who? Hashim Salih.",
+   "terms": [
+    "اللغة الفرنسية",
+    "هاشم صالح"
+   ]
+  },
+  {
+   "start": 1412.03,
+   "end": 1424.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘We are still awaiting its translation into French so that we can acquaint ourselves with it.’ There are detailed reports available on the book. But he has other books in which he mentions what he did in that book.",
+   "terms": [
+    "الفرنسية",
+    "تقارير مفصلة"
+   ]
+  },
+  {
+   "start": 1424.64,
+   "end": 1444.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If only the Arabs would translate it, so that they might learn how a major religious thinker discusses the issues concerning Islam that currently preoccupy the world. Perhaps he might offer them some brilliant insights” — now you will see where the benefit lies — “and advice that would help them extricate themselves from the predicament in which they are floundering today.”",
+   "terms": [
+    "العرب",
+    "مفكر ديني",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 1444.64,
+   "end": 1458.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I say this particularly because the man is an expert on the history of Christianity,” and on how Western philosophers and Western thinkers managed to move beyond Christian thought.",
+   "terms": [
+    "تاريخ المسيحية",
+    "فلاسفة الغرب",
+    "الفكر المسيحي"
+   ]
+  },
+  {
+   "start": 1458.64,
+   "end": 1472.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have said repeatedly that we do not wish to move beyond religious thought or Islamic thought. What is it that we wish to offer? An alternative reading of religious thought and Islamic thought.",
+   "terms": [
+    "الفكر الديني",
+    "الفكر الإسلامي",
+    "قراءة أخرى"
+   ]
+  },
+  {
+   "start": 1472.64,
+   "end": 1488.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “He has a substantial book on Christianity and another on Judaism, both of which have been translated into French. Consequently, the man is a specialist in the monotheistic religions and speaks about them from within, as a believer, rather than from without, as an atheist.” Very well.",
+   "terms": [
+    "المسيحية",
+    "اليهودية",
+    "الأديان التوحيدية",
+    "ملحد"
+   ]
+  },
+  {
+   "start": 1488.64,
+   "end": 1505.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He is, however, an enlightened believer, equipped with the latest scientific and philosophical methodologies, as we have said. Consequently, his point of view merits attention, even if we do not subscribe to it in its entirety.” Naturally, that is true of any body of thought.",
+   "terms": [
+    "مؤمن مستنير",
+    "المنهجيات العلمية",
+    "الفلسفية"
+   ]
+  },
+  {
+   "start": 1505.64,
+   "end": 1523.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But can we ask a man of religion to display any greater openness to the sciences than that? If only we had a single Muslim shaykh like him!” No such person exists? Well, in all honesty before God, those people enjoy an open environment, so their scholarship spreads throughout the world.",
+   "terms": [
+    "رجل دين",
+    "العلوم",
+    "شيخاً إسلامياً"
+   ]
+  },
+  {
+   "start": 1523.64,
+   "end": 1541.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in our countries, in our seminaries (hawza), and in our institutions, what is the environment like? Closed. So when someone like that does exist among us, what do they immediately accuse him of? Unbelief (kufr), heresy (zandaqa), and going astray. Naturally, my dear fellow, he is afraid and keeps quiet. Otherwise, I believe such people do exist. Very good.",
+   "terms": [
+    "حوزاتنا",
+    "الكفر",
+    "الزندقة",
+    "الضلال"
+   ]
+  },
+  {
+   "start": 1541.64,
+   "end": 1557.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before referring to this book, Khuda dar Andisha-yi Faylasufan-i Gharb, I want to pause — pay close attention to me — over some of his writings. Now, for anyone who wants a brief account of this man's life...",
+   "terms": [
+    "خدا در اندیشه فیلسوفان غرب",
+    "كتاباته"
+   ]
+  },
+  {
+   "start": 1557.64,
+   "end": 1574.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This gentleman, Mr. Qanbari, Hasan Qanbari, appears to be a specialist in Hans — it is written here with a sin, whereas in Arabic we have written Hans with a zay. You know, that depends on the translation — Hans Küng.",
+   "terms": [
+    "حسن قنبري",
+    "هانز كونغ"
+   ]
+  },
+  {
+   "start": 1574.64,
+   "end": 1593.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, on pages 29 through 48 of Din va Akhlaq dar Nigah-i Hans Küng, my dear friends, in approximately twenty pages, he sets out his life, his works, and his principal intellectual project. All in twenty pages, for those brothers who wish to read up on him.",
+   "terms": [
+    "دین و اخلاق در نگاه هانس کونگ",
+    "حياته",
+    "آثاره",
+    "مشروعه الأصلي"
+   ]
+  },
+  {
+   "start": 1593.64,
+   "end": 1606.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of his most important studies in this field, my dear friends, is this study. Stay with me. This is the one I want to spend a little time on, my dear fellow. This book here.",
+   "terms": [
+    "دراساته"
+   ]
+  },
+  {
+   "start": 1606.64,
+   "end": 1625.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sahat-ha-yi Ma'navi-yi Adyan-i Jahan, meaning the spiritual dimensions common to all the religions of the world. When I say “religions,” do not let your thoughts turn exclusively to which religions? The monotheistic ones.",
+   "terms": [
+    "ساحت‌های معنوی ادیان جهان",
+    "الأبعاد المعنوية",
+    "الأديان التوحيدية"
+   ]
+  },
+  {
+   "start": 1625.64,
+   "end": 1646.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is to say, the Chinese religions are also included. The Indian religions are also included. The African religions are also included. When we say “religions,” do not let your thoughts turn exclusively to which ones? To Judaism, Christianity, and...",
+   "terms": [
+    "الصينية",
+    "الهندية",
+    "الأفريقية",
+    "اليهودية"
+   ]
+  },
+  {
+   "start": 1646.64,
+   "end": 1664.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, my dear friends, here is A'in-i Buda. This is the Buddhist religion. All its fundamental tenets are here. Its author is Nikkyō... He is Japanese, and I cannot pronounce his name at the moment. Translated by Pasha'i. That is one.",
+   "terms": [
+    "آیین بودا",
+    "الدين البوذائي",
+    "مبانيه",
+    "پاشایی"
+   ]
+  },
+  {
+   "start": 1664.64,
+   "end": 1674.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the good books available, my dear fellow, is Adyan va Falsafa-yi Afriqa'i, on African religions.",
+   "terms": [
+    "ادیان و فلسفه آفریقایی",
+    "الأديان الأفريقية"
+   ]
+  },
+  {
+   "start": 1674.64,
+   "end": 1694.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the books available — I told you, most regrettably, I do not know whether these... For these are books published by an important institution, Intisharat-i Danishgah-i Adyan va Madhahib, one of the important universities, one of the important institutions of higher learning in Qom, my dear friends. Danishgah-i Adyan, the University of Religions and Denominations.",
+   "terms": [
+    "انتشارات دانشگاه ادیان و مذاهب",
+    "قم",
+    "جامعة الأديان والمذاهب"
+   ]
+  },
+  {
+   "start": 1694.64,
+   "end": 1704.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It really does have some eminent specialists. All these books come under their supervision. Din-i Sikh-ha, the Sikhs, as we call them.",
+   "terms": [
+    "دین سیک‌ها",
+    "السيخ"
+   ]
+  },
+  {
+   "start": 1704.64,
+   "end": 1719.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in this book — stay with me — I want to spend a few minutes on this book, indeed even longer, because it deserves it. He says that the gist of this study is as follows. It is to discover the spiritual dimensions...",
+   "terms": [
+    "خلاصة هذه الدراسة",
+    "الأبعاد المعنوية"
+   ]
+  },
+  {
+   "start": 1719.64,
+   "end": 1736.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...and the universal principles of ethics (akhlaq) shared by all the religions of the world. What do they have in common? Little does he know that to this very day we have yet to find common ground even among the Shi'a, my dear fellow!",
+   "terms": [
+    "الأصول الكلية",
+    "الأخلاق",
+    "المشتركات",
+    "الشيعة"
+   ]
+  },
+  {
+   "start": 1736.64,
+   "end": 1753.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am not speaking merely of common ground between Sunnis and Shi'a. In all honesty before God, among the Shi'a themselves, do they kill one another or excommunicate (takfir) one another, or do they not? Sunnis likewise excommunicate one another. Sunnis excommunicate Shi'a, and Shi'a excommunicate Sunnis.",
+   "terms": [
+    "السنة",
+    "الشيعة",
+    "يكفر بعضهم بعضاً"
+   ]
+  },
+  {
+   "start": 1753.64,
+   "end": 1767.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at this man's breadth of vision. This breadth of vision is important. What has he set out to investigate? The common ground that exists, not merely among the divinely revealed, monotheistic religions, but among all religions.",
+   "terms": [
+    "المشتركات",
+    "الأديان الإلهية",
+    "التوحيدية"
+   ]
+  },
+  {
+   "start": 1767.64,
+   "end": 1782.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say to me, “Sayyid, what are these religions, then?” Turn with me to page nine. This is the introduction to the book, my dear friends, so that I can at least give you some idea of the book, and if it appeals to you, you can read it. He says, “Religions fall into three categories.”",
+   "terms": [
+    "مقدمة الكتاب",
+    "الأديان",
+    "ثلاثة أصناف"
+   ]
+  },
+  {
+   "start": 1782.64,
+   "end": 1803.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Religions of Indian origin, religions of Chinese origin, and religions of Semitic origin,” or those of the Near East, or the monotheistic religions. Those are the three.",
+   "terms": [
+    "منشأ هندي",
+    "منشأ صيني",
+    "منشأ سامي",
+    "الشرق الأدنى"
+   ]
+  },
+  {
+   "start": 1803.64,
+   "end": 1826.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the religions of Indian origin, examples are Hinduism and Buddhism. The Hindus and Buddhism. As for those of Chinese origin, they are Confucianism and Dao. I do not know exactly how this is pronounced.",
+   "terms": [
+    "الهندوس",
+    "البوذائية",
+    "الكونفشيوسية",
+    "داوو"
+   ]
+  },
+  {
+   "start": 1826.64,
+   "end": 1846.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the religions originating in Khavar-i Nazdik, the Near East, they are Judaism, Christianity, and Islam. You know where the original home of these religions is. It is this region. Call it the Middle East or the Near East, it is this region and nowhere else. Is that not so?",
+   "terms": [
+    "خاور نزدیک",
+    "اليهودية",
+    "المسيحية",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 1846.64,
+   "end": 1864.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the important thing is this. Look at this scholarly research. In three lines, in two or three lines, he gives you information that, you can be sure, you would be unable to acquire even if you spent five years reading. This shows you that he is a thorough researcher who has a comprehensive grasp of the subject and knows the map of the field.",
+   "terms": [
+    "البحث العلمي",
+    "محقق",
+    "الخريطة"
+   ]
+  },
+  {
+   "start": 1864.64,
+   "end": 1884.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what matters. It is not a question of possessing a great deal of information. I have mentioned this repeatedly. What must one possess? No, no, one must have a map of the field of inquiry. What does that mean? The map shows you that this is to the right, this to the left, that is north, this is south, this is small, and that is large. I do not know whether that is clear.",
+   "terms": [
+    "خريطة البحث",
+    "المعلومات"
+   ]
+  },
+  {
+   "start": 1884.64,
+   "end": 1903.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what he says. Consider what he says. He says, “The principal figure in the Indian religions is the gnostic ('arif).” That is to say, the axis around which what revolves? The various inquiries.",
+   "terms": [
+    "الشخصية الأصلية",
+    "الأديان الهندية",
+    "العارف",
+    "المحور"
+   ]
+  },
+  {
+   "start": 1903.64,
+   "end": 1925.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The principal and central figure in the Chinese religions is the human being.” There is really no question, in all honesty before God, of other inquiries. The human being, the human being as such. What does that mean? Confucianism and the others.",
+   "terms": [
+    "الشخصية المحورية",
+    "الأديان الصينية",
+    "الإنسان بما هو إنسان",
+    "الكونفشيوسية"
+   ]
+  },
+  {
+   "start": 1925.64,
+   "end": 1944.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The central figure in the monotheistic religions is the prophet.” Indeed, around whom do all the inquiries of the monotheistic religions revolve? Around prophethood (nubuwwa). In the other case they revolve around the human being, and in the remaining case, around what? Around the gnostic. I do not know whether that is clear.",
+   "terms": [
+    "الأديان التوحيدية",
+    "النبي",
+    "النبوة",
+    "العارف"
+   ]
+  },
+  {
+   "start": 1944.64,
+   "end": 1958.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, between you and me, how much would you have to read to acquire this information? Do you see my point? He says, “Although these three systems intersect and overlap with one another,” and so forth. Very well.",
+   "terms": [
+    "سه نظام",
+    "تداخل",
+    "همپوشانی"
+   ]
+  },
+  {
+   "start": 1958.64,
+   "end": 1974.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he goes on to say, “Rest assured, rest assured.” These are his words. I do not want to go on reading them out. I shall translate them into Arabic. He says, “All these religions to which we have referred,” meaning some seven, eight, or ten religions — pay close attention to me —",
+   "terms": [
+    "الأديان"
+   ]
+  },
+  {
+   "start": 1974.64,
+   "end": 1994.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“have passed through similar stages. They began in their primitive form, then they developed fully, then they attained their original perfection, and now they have entered into a struggle with modernity (hadatha).”",
+   "terms": [
+    "مراحل متشابهة",
+    "صورتها البدائية",
+    "كمالها الأصلي",
+    "الحداثة"
+   ]
+  },
+  {
+   "start": 1994.64,
+   "end": 2013.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does Western modernity want to do? To break their backs. Do we have this in Islam or do we not? Look now at what Western modernity is doing to Islamic thought, my dear fellow. That is why he says, “They are alike in these respects.”",
+   "terms": [
+    "الحداثة الغربية",
+    "الإسلام",
+    "الفكر الإسلامي"
+   ]
+  },
+  {
+   "start": 2013.64,
+   "end": 2033.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And all of them” — stay with me, my dear friends — “all of them are now experiencing the first stirrings, the preliminary developments, the indications of a transition from the existing official reading to a new reading.”",
+   "terms": [
+    "إرهاصات",
+    "مقدمات",
+    "القراءة الرسمية",
+    "قراءة جديدة"
+   ]
+  },
+  {
+   "start": 2033.64,
+   "end": 2052.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what you find me emphasizing, because this is the nature of religious thought, my dear friend. This is not something peculiar to Shi'ism (tashayyu'). Some people imagine, “Why Sayyid al-Haydari?” No, my dear friend, this is the very nature of it. Some people, however, understand it from its earliest beginnings, while others wait a hundred years before doing what? Before they understand it.",
+   "terms": [
+    "الفكر الديني",
+    "التشيع",
+    "السيد الحيدري"
+   ]
+  },
+  {
+   "start": 2052.64,
+   "end": 2074.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some become pioneers of this development and carry its banner. And what about others? Only when it has come about and is approaching its final stages do they finally notice that what has happened? That it has actually taken place, my dear fellow. I do not know whether that is clear.",
+   "terms": [
+    "رائد",
+    "روادها"
+   ]
+  },
+  {
+   "start": 2074.64,
+   "end": 2086.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence the saying, “The scout does not lie to his people.” Who is the pioneer? The one who looks ahead into the future, not the one who reads the past.",
+   "terms": [
+    "الرائد لا يكذب قومه",
+    "يستشرف المستقبل",
+    "الماضي"
+   ]
+  },
+  {
+   "start": 2086.64,
+   "end": 2107.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And today, in our seminaries and religious institutions, what is our entire concern? Advancing, to borrow that writer's expression. Advancing toward what? Toward the past, toward a thousand years ago. The further you advance, the nearer you get to the earliest days of Islam, the more of a scholar you are!",
+   "terms": [
+    "حوزاتنا",
+    "مؤسساتنا الدينية",
+    "الماضي",
+    "صدر الإسلام"
+   ]
+  },
+  {
+   "start": 2107.64,
+   "end": 2117.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what does this way of thinking say? It says that you should look ahead into the future as far as you possibly can, so that you can begin preparing for it now, my dear fellow.",
+   "terms": [
+    "تستشرف المستقبل"
+   ]
+  },
+  {
+   "start": 2117.64,
+   "end": 2133.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he believes that the third millennium is the millennium of the transformations leading to postmodernity (ma ba'd al-hadatha) and of a new reading across all these religions, denominations, and intellectual currents.",
+   "terms": [
+    "الألفية الثالثة",
+    "ما بعد الحداثة",
+    "القراءة الجديدة",
+    "المذاهب"
+   ]
+  },
+  {
+   "start": 2133.64,
+   "end": 2150.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, he is putting forward a theory. You may agree, and you may do what? You may disagree. Pay close attention. What matters to me is this. This is a very important point, and it is what I am striving for. I do not claim that I have already accomplished everything. No. I sense that we are living through the first stirrings of this...",
+   "terms": [
+    "نظرية",
+    "إرهاصات"
+   ]
+  },
+  {
+   "start": 2150.63,
+   "end": 2182.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…stage. So we must prepare ourselves. What for? To look ahead to the future, so that we know what our generation wants and what our coming generations want, my dear fellow. And if we want to keep them within the fold of religious, spiritual, and ethical knowledge and human dignity, we must offer them a religion that is compatible with what system of values? With this system of human values and with human dignity.",
+   "terms": [
+    "المعارف الدينية",
+    "المعنوية",
+    "الأخلاقية",
+    "الكرامة الإنسانية"
+   ]
+  },
+  {
+   "start": 2182.63,
+   "end": 2214.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me, my dear friends. Pay close attention. He says, “Today,” meaning in our own day, “all of them are caught up in a kind of transition to a new era.” What state are they all experiencing now? A new stage, the preliminaries and first stirrings of a new stage, namely postmodernity (ma ba'd al-hadatha).",
+   "terms": [
+    "إرهاصات",
+    "ما بعد الحداثة"
+   ]
+  },
+  {
+   "start": 2214.63,
+   "end": 2231.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any event, “Predicting their future in the third millennium is virtually impossible.” We cannot know what will happen to these religions over the next hundred years.",
+   "terms": [
+    "الأديان",
+    "هزاره سوم"
+   ]
+  },
+  {
+   "start": 2231.63,
+   "end": 2251.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“We are living through an exciting period of transition.” We are living through a stage that is really very, very stirring. “We are living through it with all its fears and hopes.” We really do not know what will happen.",
+   "terms": [
+    "دوره گذار",
+    "ترس‌ها",
+    "امیدها"
+   ]
+  },
+  {
+   "start": 2251.63,
+   "end": 2271.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he comes to this passage on page ten, which is very important to me. He says, “When, over the course of decades, I read all the studies, or the most important studies, on these religions…” Pay attention to this point, my dear friends. It is extremely important. Concentrate. It is extremely important.",
+   "terms": [
+    "الدراسات",
+    "الأديان"
+   ]
+  },
+  {
+   "start": 2271.63,
+   "end": 2298.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “I found that throughout recorded religious history”—whether that is four thousand years, three thousand years, less or more, across all these religions, all of them, my dear fellow—“I found that the questions they all ask are similar.” In other words, what sort of question do they ask? One and the same question. What is that question? Where did we come from?",
+   "terms": [
+    "التاريخ الديني المكتوب",
+    "الأديان",
+    "من أين جئنا"
+   ]
+  },
+  {
+   "start": 2298.63,
+   "end": 2319.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those of you who have read al-Asfar will remember this. On the very first page, he says, “The hadith says…” Actually, this is no hadith. What sort of dictum is it? A philosophical one. “Where did we come from, and where are we going?” This is the question that has perplexed human thought in all its varieties, my dear fellow. That is not the important point.",
+   "terms": [
+    "الأسفار",
+    "الحديث",
+    "مقولة فلسفية",
+    "الفكر البشري"
+   ]
+  },
+  {
+   "start": 2319.63,
+   "end": 2347.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, what does this reveal to you? That there are common features in what? In human beings. Otherwise, why do these people, despite the differences in their circumstances, cultures, and religions, ask what sort of questions? The very same ones. What does that mean? There are things that human beings have in common. Now, if you want to call it innate disposition (fitra), call it whatever you like. That is unimportant.",
+   "terms": [
+    "المشتركات",
+    "فطرة",
+    "الثقافات",
+    "الأديان"
+   ]
+  },
+  {
+   "start": 2347.63,
+   "end": 2369.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "More momentous still, he says, is that the answers to these questions are similar to the utmost degree. In other words, this person in his capacity as a gnostic ('arif), that one in his capacity as a prophet, and the other in his capacity as a human being give what sort of answer? A similar one.",
+   "terms": [
+    "عارف",
+    "نبي",
+    "إنسان"
+   ]
+  },
+  {
+   "start": 2369.63,
+   "end": 2388.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do you explain this on the basis of probability theory (nazariyyat al-ihtimal)? Presumably, if cultural, intellectual, and geographical circumstances differ, and some societies are primitive while others are urban, should the answer be the same or should there be different answers? Then why do these people agree on one answer?",
+   "terms": [
+    "نظرية الاحتمال",
+    "الظروف الثقافية",
+    "الفكرية",
+    "الجغرافية"
+   ]
+  },
+  {
+   "start": 2388.63,
+   "end": 2409.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, when we come to the arguments for establishing existence, this will be one of the arguments. On what basis? On the basis of probability theory. The law of probability dictates that the answers should be what? Diverse. Why? Because their circumstances are diverse.",
+   "terms": [
+    "أدلة الإثبات",
+    "نظرية الاحتمالات",
+    "قانون الاحتمال"
+   ]
+  },
+  {
+   "start": 2409.63,
+   "end": 2431.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He makes this point very clearly. Speaking of these people, he says—pay close attention—“It is also because people of different cultures often receive identical answers from them.” What sort of answers does he find?",
+   "terms": [
+    "فرهنگ‌های مختلف",
+    "پاسخ‌های یکسان"
+   ]
+  },
+  {
+   "start": 2431.63,
+   "end": 2459.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The person who has studied this issue best, my dear friend, is this author here, Stace, my dear fellow, Walter Stace, in his book al-Tasawwuf wa-l-Falsafa. This one has been translated into Arabic. You must read it, my dear friends. Al-Tasawwuf wa-l-Falsafa, by Walter Stace, translated, annotated, and introduced by Professor Imam 'Abd al-Fattah Imam. Look at what he says in the introduction to the book.",
+   "terms": [
+    "ولتر ستيس",
+    "التصوف والفلسفة",
+    "إمام عبد الفتاح إمام"
+   ]
+  },
+  {
+   "start": 2459.63,
+   "end": 2485.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “I surveyed eight religions, eight types of mystics throughout the world. Buddhism, Confucianism, Islam, Christianity, Judaism, Buddhism. I surveyed them all.” What do their mystics say when they experience unveiling (kashf) and have their own personal spiritual experiences?",
+   "terms": [
+    "المتصوفين",
+    "الكونفشيوسية",
+    "الكشف",
+    "التجربة الشخصية المعنوية"
+   ]
+  },
+  {
+   "start": 2485.63,
+   "end": 2504.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I found that despite all the differences between them, two thousand years ago and today, my dear fellow, they give what sort of answer?” What are the attributes of the being in whom they believe? One and the same. Pay close attention.",
+   "terms": [
+    "الموجود",
+    "صفاته"
+   ]
+  },
+  {
+   "start": 2504.63,
+   "end": 2529.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The author builds upon this a fundamental idea, namely that mystical experience (al-tajriba al-sufiyya) is one and the same for all mystics. For the mystical experiences recounted by Christians, Muslims, Jews, Hindus, Buddhists, and also by mystics who adhered to no particular religious creed are in agreement.”",
+   "terms": [
+    "التجربة الصوفية",
+    "المتصوفة",
+    "الهندوس",
+    "عقيدة دينية"
+   ]
+  },
+  {
+   "start": 2529.63,
+   "end": 2554.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are not religious at all in the technical sense of the term. That does not mean they are not monotheists. A person may be a monotheist (muwahhid) without professing any particular religion. Such people exist in the West today. He does not believe in prophethood (nubuwwa). Fundamentally, he believes in nothing. Yet when he undergoes a personal experience of mystical gnosis ('irfan), a mystical, spiritual experience, you find that when he emerges from it, you ask him, “Well, where did this experience of yours take you?” He says, “There is a being with such and such attributes, my dear fellow.”",
+   "terms": [
+    "موحد",
+    "النبوة",
+    "عرفانية",
+    "صوفية"
+   ]
+  },
+  {
+   "start": 2554.63,
+   "end": 2578.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They differ, however, in the way each mystic interprets his experiences intellectually, drawing upon the particular features of his…” What? His culture. In other words, when he explains it to you, he explains it in a particular way. The manner of expression differs, but what about the essence (jawhar)? It is one and the same. I wonder whether that is clear.",
+   "terms": [
+    "تأويل",
+    "المتصوف",
+    "الخصائص الثقافية",
+    "الجوهر"
+   ]
+  },
+  {
+   "start": 2578.63,
+   "end": 2604.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, my dear friends, this is by way of a preliminary to the arguments establishing what? The existence (wujud) of such a being. I do not necessarily mean to tell you that this is the being described by which Shi'is? The Akhbaris, or the Sufis, or… That is not what I am concerned with at all. What am I trying to establish? The existence of such a principle (mabda').",
+   "terms": [
+    "الوجود",
+    "الشيعة",
+    "الأخبارية",
+    "المبدأ"
+   ]
+  },
+  {
+   "start": 2604.63,
+   "end": 2629.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. Unfortunately, our time is running out. He says—this book I have here, this one, Sahat-ha-yi Ma'navi-yi Adyan-i Jahan, meaning the spiritual dimensions shared by which religions? The well-known world religions.",
+   "terms": [
+    "ساحت‌های معنوی ادیان جهان",
+    "الأبعاد المعنوية",
+    "الأديان العالمية"
+   ]
+  },
+  {
+   "start": 2629.63,
+   "end": 2647.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He gives the gist of his book. “But I want to give a concise account.” I want to give you what? A brief report. It is rather amusing. This brief report runs to about four hundred and fifty pages!",
+   "terms": [
+    "گزارش موجز",
+    "تقرير مختصر"
+   ]
+  },
+  {
+   "start": 2647.63,
+   "end": 2667.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet it really is a brief report, considering what he says the subject he wants to investigate is. Truly, may God reward him well for being able to give us such a report in four hundred and fifty pages. “I want to present a concise account of the religions.” All religions. I want to say what their spiritual dimensions are, what they have in common.",
+   "terms": [
+    "الأديان",
+    "الأبعاد المعنوية",
+    "مشتركاتها"
+   ]
+  },
+  {
+   "start": 2667.63,
+   "end": 2686.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tell me, in all honesty, if you wanted to read twenty pages about each of these, you would have to read twenty books, my dear fellow. Really, do you see? “To present a concise account of the religions, which is an urgent need today.”",
+   "terms": [
+    "گزارش موجز",
+    "ادیان",
+    "نیاز ضروری امروز"
+   ]
+  },
+  {
+   "start": 2686.63,
+   "end": 2703.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It truly is one of the most pressing needs human beings have, so that they can get to know the other person. Why keep issuing these judgments? “Unbeliever! Unbeliever! Unbelievers! Unbelievers! The abode of unbelief (dar al-kufr)! The abode of Islam (dar al-Islam)!” Yes, at one time we had the abode of unbelief and what else?",
+   "terms": [
+    "كافر",
+    "كفار",
+    "دار الكفر",
+    "دار الإسلام"
+   ]
+  },
+  {
+   "start": 2703.63,
+   "end": 2719.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Today we must have a different designation, a different classification. We should have the abode of justice and freedom (dar al-'adl wa-l-hurriyya) and the abode of injustice and tyranny (dar al-zulm wa-l-istibdad). Remember these words of mine.",
+   "terms": [
+    "دار العدل والحرية",
+    "دار الظلم والاستبداد"
+   ]
+  },
+  {
+   "start": 2719.63,
+   "end": 2729.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you mean, the abode of unbelief? You call it the abode of unbelief, yet you find that where does the whole of humanity want to go, my dear fellow? Where?",
+   "terms": [
+    "دار الكفر"
+   ]
+  },
+  {
+   "start": 2729.63,
+   "end": 2730.63,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The abode of unbelief.",
+   "terms": [
+    "دار الكفر"
+   ]
+  },
+  {
+   "start": 2730.63,
+   "end": 2743.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the abode of unbelief! You see it now. A man is prepared to risk his life at sea, to drown and die, just to get where? To the abode of the unbelievers. Where does he want to go, my dear fellow? To the abode of the unbelievers.",
+   "terms": [
+    "دار الكفر",
+    "دار الكفار"
+   ]
+  },
+  {
+   "start": 2743.63,
+   "end": 2759.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And honestly, there is not a single one of them who went to the abode of the unbelievers and said, “No, by God, their way of life affords neither dignity nor respect. In all honesty, I have come back to you, my dear fellow.” Except, of course, someone who returns for personal reasons and so on.",
+   "terms": [
+    "دار الكفار",
+    "حياة كريمة"
+   ]
+  },
+  {
+   "start": 2759.63,
+   "end": 2768.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Generally speaking, you see hundreds of thousands now. And if the door were opened, I imagine hundreds of millions of people would want to go where?",
+   "terms": []
+  },
+  {
+   "start": 2768.63,
+   "end": 2769.63,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The abode of unbelief.",
+   "terms": [
+    "دار الكفر"
+   ]
+  },
+  {
+   "start": 2769.63,
+   "end": 2792.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? That is my question. Why? Are all these people mad? The answer is that, to some degree, a person there feels what? His dignity as a human being, his freedom, his… I don't know, add whatever you like.",
+   "terms": [
+    "الكرامة الإنسانية",
+    "الحرية"
+   ]
+  },
+  {
+   "start": 2792.63,
+   "end": 2810.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you want to make a division now, divide the world into what? The abode of justice, freedom, and human dignity. And bear in mind that when I say justice ('adl), all these qualities are already present in it, including dignity and freedom.",
+   "terms": [
+    "دار العدل",
+    "الحرية",
+    "الكرامة الإنسانية",
+    "العدل"
+   ]
+  },
+  {
+   "start": 2810.63,
+   "end": 2828.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when God is described as just, what else is He described as possessing? All these attributes of perfection (al-sifat al-kamaliyya). And this is the society we await, my dear fellow, under Imam al-Hujja. What kind of society, my dear fellow? A society of justice. We are saying nothing else.",
+   "terms": [
+    "العدل",
+    "الصفات الكمالية",
+    "الإمام الحجة",
+    "مجتمع العدل"
+   ]
+  },
+  {
+   "start": 2828.63,
+   "end": 2836.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So divide human society into what? Into the abode of justice and the abode of what?",
+   "terms": [
+    "المجتمع البشري",
+    "دار العدل"
+   ]
+  },
+  {
+   "start": 2836.63,
+   "end": 2837.63,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Tyranny.",
+   "terms": [
+    "الاستبداد"
+   ]
+  },
+  {
+   "start": 2837.63,
+   "end": 2838.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, injustice.",
+   "terms": [
+    "الظلم"
+   ]
+  },
+  {
+   "start": 2838.63,
+   "end": 2839.63,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Injustice.",
+   "terms": [
+    "الظلم"
+   ]
+  },
+  {
+   "start": 2839.63,
+   "end": 2858.63,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well said. Because when injustice comes, what comes with it? The violation of people's dignity, tyranny, the suppression of freedoms, and countless other individual and social vices.",
+   "terms": [
+    "الظلم",
+    "هتك الكرامات",
+    "الاستبداد",
+    "الحريات"
+   ]
+  },
+  {
+   "start": 2858.63,
+   "end": 2868.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say to me, “Sayyid, then that concept belonged to that time. It was bound up with those circumstances. What has it got to do with me?” In fact, to use my own expression—my own expression, of course—I told my dear friends…",
+   "terms": [
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 2868.66,
+   "end": 2894.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In my view, this is a classification devised by the jurists (fuqaha'). Otherwise, we have no such classification in the Qur'anic verses, whereby humanity is divided into the abode of unbelief (dar al-kufr) and the abode of what? The abode of Islam (dar al-Islam). Where do we find that, my dear sir? Black and white! Where do we find that, my dear sir? We have no such thing. Whose understanding is this? The jurists' understanding. This is the jurists' classification, not religion's classification.",
+   "terms": [
+    "الفقهاء",
+    "دار الكفر",
+    "دار الإسلام",
+    "الدين"
+   ]
+  },
+  {
+   "start": 2894.66,
+   "end": 2918.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the correct classification? If you say that Islam is the religion of what? The religion of the innate human disposition (fitra). Then it is the religion of justice, the religion of brotherhood, the religion of respect, the religion of human dignity, the religion of accepting others even when you disagree with them.",
+   "terms": [
+    "الفطرة",
+    "العدل",
+    "الكرامة الإنسانية",
+    "قبول الآخر"
+   ]
+  },
+  {
+   "start": 2918.66,
+   "end": 2943.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know, is that clear, my dear friends? Accordingly, he comes to a page, my dear friends—this is the introduction, and I am reading you a portion of it. On this basis, he says, “And I have brought them together over the course of several decades.” Over the course of decades, what was I able to prepare for you? This concise account. Not over the course of months. Decades, not years!",
+   "terms": [
+    "المقدمة",
+    "عقود",
+    "المختصر"
+   ]
+  },
+  {
+   "start": 2943.66,
+   "end": 2965.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have spent tens of years working to produce this. “In fact, my entire life has found its way into this book.” Where will you find my entire intellectual life? In this book. So take a look. This book has been translated into Arabic, and it really is a book worth reading.",
+   "terms": [
+    "الكتاب",
+    "حياتي الفكرية",
+    "اللغة العربية"
+   ]
+  },
+  {
+   "start": 2965.66,
+   "end": 2988.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And in the end, I tried to show how this came about as concisely as possible.” I tried, my dear sir, to summarize this experience spanning decades for you in a few lines. Very well. Then, at the end, my dear friends, he concludes—give me four minutes to finish the discussion. I had wanted us to go into this. I brought all these along so that I could discuss them with you.",
+   "terms": [
+    "التجربة",
+    "عقود",
+    "البحث"
+   ]
+  },
+  {
+   "start": 2988.66,
+   "end": 3008.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. Ultimately, he tells you, “On the basis of my experience, I believe that this diversity of religions, ideas and other things is a human necessity.” God!",
+   "terms": [
+    "الاختلاف",
+    "الأديان",
+    "الأفكار",
+    "ضرورة إنسانية"
+   ]
+  },
+  {
+   "start": 3008.66,
+   "end": 3029.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This man has no connection with the Qur'an, mind you! God! When I read this statement—and I'll read it to you now—look at what the Qur'an says in Surat Hud, my dear sir, in the verse toward the end. Pay close attention to the verse.",
+   "terms": [
+    "القرآن",
+    "سورة هود",
+    "الآية"
+   ]
+  },
+  {
+   "start": 3029.66,
+   "end": 3035.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“In the name of God, the All-Merciful, the Ever-Merciful. Had your Lord willed, He would have made humankind a single community.” [Hud 11:118]",
+   "terms": [
+    "بسم الله الرحمن الرحيم",
+    "أمة واحدة"
+   ]
+  },
+  {
+   "start": 3035.66,
+   "end": 3039.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, in terms of their thinking.",
+   "terms": [
+    "الفكر"
+   ]
+  },
+  {
+   "start": 3039.66,
+   "end": 3041.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Yet they will continue to differ.” [Hud 11:118]",
+   "terms": [
+    "ولا يزالون مختلفين"
+   ]
+  },
+  {
+   "start": 3041.66,
+   "end": 3050.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, that was not what He willed. What, then, did He will? That they should differ.",
+   "terms": [
+    "مشيئته",
+    "مختلفين"
+   ]
+  },
+  {
+   "start": 3050.66,
+   "end": 3057.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And for that He created them.” [Hud 11:119]",
+   "terms": [
+    "ولذلك خلقهم"
+   ]
+  },
+  {
+   "start": 3057.66,
+   "end": 3082.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Verse 118. Look at what this man says, my dear friends. What does he say? Pay close attention to me. What does he say? He says, “I hope that after reading the book, readers will share the conviction that the goal of a kind of worldwide mutual understanding among religions cannot and should not be a single, uniform world religion.”",
+   "terms": [
+    "الآية",
+    "الأديان",
+    "تفاهم جهانی",
+    "دین یکپارچه جهانی"
+   ]
+  },
+  {
+   "start": 3082.66,
+   "end": 3103.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not expect humanity one day to arrive at a single religion. Religions and ideas will remain diverse, because how does the human being attain perfection? Through dialogue among religions. And this is another interpretation of the appearance of al-Hujja (peace be upon him).",
+   "terms": [
+    "تكامل الإنسان",
+    "حوار الأديان",
+    "ظهور الحجة"
+   ]
+  },
+  {
+   "start": 3103.66,
+   "end": 3123.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when al-Hujja appears, will there no longer be any other religion? No! Perhaps the prevailing religion will be Islam, but what does that not rule out? Take the present situation. Suppose that Iran today is predominantly Shi'i. Does that rule out the existence of Jews, Christians, Sunnis and Salafis?",
+   "terms": [
+    "الحجة",
+    "الدين الإسلامي",
+    "إيران",
+    "شيعة"
+   ]
+  },
+  {
+   "start": 3123.66,
+   "end": 3127.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it rule that out? No, it does not. Someone might say, “But He says…”",
+   "terms": []
+  },
+  {
+   "start": 3127.66,
+   "end": 3130.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“That He may make it prevail over all religion.” [al-Tawba 9:33]",
+   "terms": [
+    "ليظهره على الدين كله"
+   ]
+  },
+  {
+   "start": 3130.66,
+   "end": 3149.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, I say, yes, what will the prevailing situation be? But this does not mean excluding the other. That is why he holds this view. He says, “There is no sign of anything of the kind anywhere on the face of the earth.”",
+   "terms": [
+    "الحالة العامة",
+    "نفي الآخر",
+    "كرة الأرض"
+   ]
+  },
+  {
+   "start": 3149.66,
+   "end": 3168.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not get the idea that religion will become unified. “Even in the new millennium”—in the third millennium—“the plurality of religions can lead to their mutual enrichment.” What does it lead to? To their becoming enriched. What do they say nowadays?",
+   "terms": [
+    "الألف الثالث",
+    "تکثر ادیان",
+    "غنای متقابل"
+   ]
+  },
+  {
+   "start": 3168.66,
+   "end": 3191.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say that Iraq has a multiplicity of ethnicities, religious denominations and religions. Is this a source of strength or a source of weakness, my dear sir? Everyone says it is a source of strength. But unfortunately, what have they turned it into in Iraq? What? A source of conflict, killing, bloodshed, corruption, and so on and so forth.",
+   "terms": [
+    "تعدد القوميات",
+    "المذاهب",
+    "الأديان",
+    "العراق"
+   ]
+  },
+  {
+   "start": 3191.66,
+   "end": 3209.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And those poor people, too, the ones who vote, are at a loss as to what to do. A voter looks at his fellow, who says, “I am a Sunni,” or “I am a Shi'i,” or whatever else. He knows the man is corrupt, but because of his historical experience, he is afraid to give his vote to the other side. So he goes and votes for whom? He votes for that corrupt man.",
+   "terms": [
+    "الانتخابات",
+    "سني",
+    "شيعي",
+    "التجربة التاريخية"
+   ]
+  },
+  {
+   "start": 3209.66,
+   "end": 3233.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, from here, I earnestly appeal to everyone in Iraq. I appeal to them, when it comes to making a choice, first of all, to seek out people of integrity. Whom should you seek out? Seek out those who have a sense of patriotism, who want to serve Iraq and the interests of the Iraqi people in all their different ethnicities, religions, denominations and orientations.",
+   "terms": [
+    "الصالحين",
+    "حس وطني",
+    "الشعب العراقي",
+    "المذاهب"
+   ]
+  },
+  {
+   "start": 3233.66,
+   "end": 3252.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Seek out such people. Seek them out by whatever means you can. Seek them out! And if you cannot find them, leave it alone. Leave it alone. Do not vote. Do not vote, my dear friend. Do not tell me, “If I don't vote for so-and-so, such and such will happen.” Absolutely not! I am not telling anyone to stay away from the elections. Go!",
+   "terms": [
+    "الانتخابات",
+    "لا تنتخب"
+   ]
+  },
+  {
+   "start": 3252.66,
+   "end": 3273.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Go to the elections. But whom should you refrain from electing? Do not elect those whose corruption has been established, whose loathsome sectarianism has been established, the very sectarianism that has destroyed Iraq over the past decade and a half, my dear sir. Iraq has been devastated by this sectarian and ethnic dimension and so on and so forth.",
+   "terms": [
+    "الفساد",
+    "البعد الطائفي",
+    "العراق",
+    "القومي"
+   ]
+  },
+  {
+   "start": 3273.66,
+   "end": 3295.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Beware, I warn you! Beware, I warn you! And I say this plainly to all my children, my brothers, to everyone listening to these words of mine. Beware, I warn you, of those corrupt people, whether they belong to political blocs, are individual figures, represent particular labels or sectarian affiliations, or come under any label whatsoever.",
+   "terms": [
+    "الفاسدين",
+    "كتل",
+    "شخصيات",
+    "طائفيات"
+   ]
+  },
+  {
+   "start": 3295.66,
+   "end": 3312.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to name names, my dear sir. This label or that label, a label associated with a religious denomination, a label associated with some particular group, a label associated with a religious authority (marja'iyya)—all these count for nothing compared with the person's being a man of integrity and having a track record known to you.",
+   "terms": [
+    "المذهب",
+    "مرجعية",
+    "صالحا",
+    "تأريخ معروف"
+   ]
+  },
+  {
+   "start": 3312.66,
+   "end": 3333.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall conclude my remarks with these words of his. What he says is exceedingly precise, my dear sir. Pay close attention to me. Listen carefully. These four propositions I am quoting, my dear sir, come from this man's preface. He says, “No peace among nations is possible without peace among religions.”",
+   "terms": [
+    "المقولات الأربع",
+    "ديباجة",
+    "صلح",
+    "الأديان"
+   ]
+  },
+  {
+   "start": 3333.66,
+   "end": 3348.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There can be no reconciliation and peace among nations until there is reconciliation and peace among religions. So where does the fundamental problem begin? With religion and with religious institutions. That is the first point.",
+   "terms": [
+    "الصلح والسلام",
+    "الأمم",
+    "الدين",
+    "المؤسسات الدينية"
+   ]
+  },
+  {
+   "start": 3348.66,
+   "end": 3372.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And no peace among religions is possible without dialogue among religions.” Any reconciliation among religions and religious denominations can be achieved only through dialogue, not through excommunication (takfir), declaring others morally depraved (tafsiq), and exclusion, as we are all experiencing today.",
+   "terms": [
+    "الحوار",
+    "التكفير",
+    "التفسيق",
+    "الإقصاء"
+   ]
+  },
+  {
+   "start": 3372.66,
+   "end": 3389.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the second principle. So there can be no dialogue among the peoples of the world except through what? Dialogue among religions. And there can be no dialogue among religions until what happens? Only through dialogue, not through exclusion and refusal to accept others.",
+   "terms": [
+    "الأصل الثاني",
+    "شعوب العالم",
+    "الحوار بين الأديان",
+    "عدم القبول"
+   ]
+  },
+  {
+   "start": 3389.66,
+   "end": 3409.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And no dialogue among religions is possible without universal ethical standards.” Any dialogue among religions and religious denominations is possible only through shared moral values and respect for others. That is the third principle. And the fourth principle?",
+   "terms": [
+    "معیارهای اخلاقی جهانی",
+    "الأخلاق المشتركة",
+    "احترام الآخر",
+    "الأصل الثالث"
+   ]
+  },
+  {
+   "start": 3409.66,
+   "end": 3428.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so the conclusion is, “Our planet Earth cannot survive without a global ethic.” And this planet Earth cannot live in peace, security, prosperity and happiness except through what?",
+   "terms": [
+    "أخلاق جهانی",
+    "الكرة الأرضية",
+    "السلام",
+    "السعادة"
+   ]
+  },
+  {
+   "start": 3428.66,
+   "end": 3438.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Only through shared human moral values. And this is precisely what the Noble Qur'an has established for us. He said,",
+   "terms": [
+    "الأخلاق الإنسانية المشتركة",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 3438.66,
+   "end": 3442.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And indeed, you are of a moral character…” [al-Qalam 68:4]",
+   "terms": [
+    "وإنك لعلى خلق"
+   ]
+  },
+  {
+   "start": 3442.66,
+   "end": 3464.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of all the attributes of the Seal of the Prophets, He singled out this one attribute for emphasis. Did he possess other attributes or did he not? Was he not the most knowledgeable? Was he not… as we ourselves believe? But what did the Qur'an put its finger on? Moral character, because this is the attribute shared by all human beings, whatever their different levels.",
+   "terms": [
+    "خاتم الأنبياء",
+    "الأعلم",
+    "القرآن",
+    "الأخلاق"
+   ]
+  },
+  {
+   "start": 3464.66,
+   "end": 3467.66,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise is due to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3467.66,
+   "end": 3477.1,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing sound effects and instrumental music]",
+   "terms": []
+  }
+ ]
+}
