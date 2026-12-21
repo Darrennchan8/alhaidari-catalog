@@ -86,8 +86,9 @@ test("voice-over reads the segment being played and ducks the original audio", a
   const text = await playThirdSpeechSegment(page);
   await expect.poll(() => spokenText(page)).toContain(text.slice(0, 40));
   const rates = await page.evaluate(() => (window as any).speechSynthesis.spoken.map((u: any) => u.rate));
-  expect(Math.min(...rates)).toBeGreaterThanOrEqual(0.95);
-  expect(Math.max(...rates)).toBeLessThanOrEqual(1.7);
+  // Utterance rates are stored as 32-bit floats (0.95 reads back as 0.94999998...).
+  expect(Math.min(...rates)).toBeGreaterThanOrEqual(0.95 - 1e-6);
+  expect(Math.max(...rates)).toBeLessThanOrEqual(1.7 + 1e-6);
   expect((await yt(page)).muted).toBe(false);
 
   // Pausing stops the speech; turning it off restores the original volume.
