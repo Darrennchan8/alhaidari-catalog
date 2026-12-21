@@ -1,0 +1,2911 @@
+{
+ "id": "lTg84zS2eGc",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-20T23:44:14.858579Z",
+ "duration": 3292.16,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 719.742823,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T23:44:14.858579Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 719.742823,
+   "end": 1438.6486145,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T23:44:14.858579Z",
+   "problem": null,
+   "segment_count": 54
+  },
+  {
+   "start": 1438.6486145,
+   "end": 2158.716156,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T23:44:14.858579Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 2158.716156,
+   "end": 2877.2375105,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T23:44:14.858579Z",
+   "problem": null,
+   "segment_count": 58
+  },
+  {
+   "start": 2877.2375105,
+   "end": 3292.16,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-20T23:44:14.858579Z",
+   "problem": null,
+   "segment_count": 43
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 30.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. From Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 57.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of introduction, I would like to thank our dear friends who follow these discussions through the various websites. As I said in an earlier discussion, or in several earlier discussions, in all honesty and fairness, some of our dear friends' comments are useful, call for answers, and enrich the discussion.",
+   "terms": [
+    "الأبحاث",
+    "المواقع الإلكترونية",
+    "تعليقات"
+   ]
+  },
+  {
+   "start": 57.0,
+   "end": 71.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This applies particularly to the issue we raised concerning the conception (tasawwur) we have of God, glorified and exalted is He, in accordance with our beliefs.",
+   "terms": [
+    "التصور",
+    "الله",
+    "اعتقادنا"
+   ]
+  },
+  {
+   "start": 71.0,
+   "end": 88.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that there are a number of conceptions. The third conception is the one that affirms the individual unity of existence (al-wahda al-shakhsiyya lil-wujud), maintaining that there is no second existence (wujud).",
+   "terms": [
+    "التصورات",
+    "الوحدة الشخصية للوجود",
+    "وجود ثان"
+   ]
+  },
+  {
+   "start": 88.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence the following question was raised. What, then, is the relationship of these created beings to this existence that is the Creator?",
+   "terms": [
+    "المخلوقات",
+    "الوجود الخالق",
+    "نسبة"
+   ]
+  },
+  {
+   "start": 103.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To make the point more accessible to our dear friends, we drew upon, or tried to identify, an illustrative example (mithal), not a likeness (mithl). An illustrative example to make this idea more accessible.",
+   "terms": [
+    "مثال",
+    "مثل"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 136.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That example is the human soul (al-nafs al-insaniyya), the faculties of the human soul (quwa al-nafs al-insaniyya), and the constituent parts of the human being himself, or of the individual human being, Zayd, my dear friends.",
+   "terms": [
+    "النفس الإنسانية",
+    "قوى النفس الإنسانية",
+    "أجزاء",
+    "زيد"
+   ]
+  },
+  {
+   "start": 136.0,
+   "end": 155.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clearly, when you single out Zayd, this externally existing being before me, he has a reality (haqiqa) that constitutes his identity (huwiyya). What expression does he use to refer to that reality? He calls it “I.”",
+   "terms": [
+    "زيد",
+    "الموجود الخارجي",
+    "حقيقة",
+    "هويته"
+   ]
+  },
+  {
+   "start": 155.0,
+   "end": 173.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether he is in the first year of his life or a hundred years into his life, what does he say? “I.” And rest assured, the referent of this pronoun “I” is neither the cells, nor the organs, nor the faculties.",
+   "terms": [
+    "أنا",
+    "مرجع الضمير",
+    "الخلايا",
+    "القوى"
+   ]
+  },
+  {
+   "start": 173.0,
+   "end": 194.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For are all these things constant or changing? They change. Take the organs of the human being, for example, the hand, the eye, the ear, the organ of smell, the skin, and the cells. Do they change or remain constant? What has been scientifically established about them? They change.",
+   "terms": [
+    "أعضاء الإنسان",
+    "الخلايا",
+    "متغيرة",
+    "ثابتة"
+   ]
+  },
+  {
+   "start": 194.0,
+   "end": 212.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So take the person who said “I” ten years ago. Now, if the referent of the pronoun “I” were these parts and organs, could he say “I” or could he not? He could not, because this “I” is different from that “I.”",
+   "terms": [
+    "مرجع الضمير",
+    "أنا",
+    "الأجزاء",
+    "الأعضاء"
+   ]
+  },
+  {
+   "start": 212.0,
+   "end": 232.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence objections have also been raised against the materialist position (al-maddiyya). If a human being is the sum of these things, of what kind of things? Material things. Just this collection of things, the hand, the leg, the eye, and so on and so forth. After forty years, have these things changed or have they not?",
+   "terms": [
+    "المادية",
+    "مجموع",
+    "اليد",
+    "الرجل"
+   ]
+  },
+  {
+   "start": 232.0,
+   "end": 244.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose he committed an act for which he deserved to have his hand cut off, for example. If we arrested him forty years later, would we have the right to cut off his hand, or would we have no such right?",
+   "terms": [
+    "قطع اليد"
+   ]
+  },
+  {
+   "start": 244.0,
+   "end": 245.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "We would have no right.",
+   "terms": []
+  },
+  {
+   "start": 245.0,
+   "end": 254.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? On the material understanding, we would have no right. For was it this hand that stole, or was it another hand? Another hand.",
+   "terms": [
+    "البعد المادي",
+    "اليد"
+   ]
+  },
+  {
+   "start": 254.0,
+   "end": 276.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we say that Zayd's identity does not reside in his hand, that his identity resides in his soul, in his reality, that reality endures. And this very same reality is punished in the intermediate realm (barzakh). And where is this very same reality punished and rewarded? In the next mode of existence (al-nash'a al-ukhra).",
+   "terms": [
+    "هوية زيد",
+    "نفسه",
+    "البرزخ",
+    "النشأة الأخرى"
+   ]
+  },
+  {
+   "start": 276.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, according to the theory that this body, these organs, and these cells all become what? Well? What do they become after death? Dust. And they pass into another body. Is that not so?",
+   "terms": [
+    "البدن",
+    "الأعضاء",
+    "الخلايا",
+    "ترابا"
+   ]
+  },
+  {
+   "start": 294.0,
+   "end": 309.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the theory of the eater and the eaten (al-akil wa-l-ma'kul) in the discussion of resurrection (ma'ad), my dear friends, which we presented in Al-Ma'ad: Ru'ya Qur'aniyya, as well as in Al-Asfar. If we say that the human being is the sum of these parts, does he even exist anymore, or is this a case of a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu')?",
+   "terms": [
+    "الآكل والمأكول",
+    "المعاد رؤية قرآنية",
+    "الأسفار",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 309.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is, then, a reality. Pay close attention to me. All these inner faculties, all the outward parts, all these organs and the rest, and the cells, are parts. But what exists behind them? Well?",
+   "terms": [
+    "حقيقة",
+    "القوى الباطنية",
+    "الأجزاء الظاهرية",
+    "الأعضاء"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although they are many, they are one. But is their unity considered in relation to these parts or in relation to that reality? He is one in respect of that reality, and many in respect of what? Well? His parts.",
+   "terms": [
+    "كثيرة",
+    "واحدة",
+    "الحقيقة",
+    "أجزاء"
+   ]
+  },
+  {
+   "start": 353.0,
+   "end": 369.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether this point has become clear. Some of our dear friends asked about it, saying, “Well, the very same problem of limitlessness (la-mahdudiyya) arises here too.” No, no, it does not arise. I shall explain it to you now. Pay close attention, my dear friends.",
+   "terms": [
+    "اللامحدودية"
+   ]
+  },
+  {
+   "start": 369.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The soul, then, is the best illustrative example.",
+   "terms": [
+    "النفس",
+    "مثال"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 382.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“We shall show them Our signs on the horizons.” [Fussilat 41:53]",
+   "terms": [
+    "آياتنا",
+    "الآفاق"
+   ]
+  },
+  {
+   "start": 382.0,
+   "end": 384.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what else?",
+   "terms": []
+  },
+  {
+   "start": 384.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And within themselves.” [Fussilat 41:53]",
+   "terms": [
+    "أنفسهم"
+   ]
+  },
+  {
+   "start": 387.0,
+   "end": 392.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself has indeed known his Lord.”",
+   "terms": [
+    "من عرف نفسه",
+    "عرف ربه"
+   ]
+  },
+  {
+   "start": 392.0,
+   "end": 412.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But remember this very carefully, my dear friends. We have in no way whatsoever said that Zayd's soul is like God. No! What did we say, then? What? An illustrative example!",
+   "terms": [
+    "نفس زيد",
+    "مثل الله",
+    "مثال"
+   ]
+  },
+  {
+   "start": 412.0,
+   "end": 423.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And here is a general rule about illustrative examples that you must remember. An example brings you closer in one respect and takes you further away in what? In other respects.",
+   "terms": [
+    "المثال",
+    "قانون عام",
+    "يقرب",
+    "يبعد"
+   ]
+  },
+  {
+   "start": 423.0,
+   "end": 443.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I gave you an example, I did not mean to say that all the particular features present in the example are also present where? In the thing being illustrated (al-mumaththal). No, my dear friend. All I wanted to do through this example was to convey the idea to you.",
+   "terms": [
+    "المثال",
+    "الخصوصيات",
+    "الممثل"
+   ]
+  },
+  {
+   "start": 443.0,
+   "end": 467.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This world, with everything in it, material and immaterial, the arc of descent (qaws al-nuzul) and the arc of ascent (qaws al-su'ud), this world and the Hereafter, the intermediate realm, the corporeal realm (mulk) and the spiritual kingdom (malakut), and whatever other expressions you wish to use for it...",
+   "terms": [
+    "قوس النزول",
+    "قوس الصعود",
+    "ملك",
+    "ملكوت"
+   ]
+  },
+  {
+   "start": 467.0,
+   "end": 480.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The relationship of all these to this single individual existence is the relationship of the parts to this one whole.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "الأجزاء",
+    "الكل الواحد"
+   ]
+  },
+  {
+   "start": 480.0,
+   "end": 497.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This does not mean that this individual unity is the sum of these parts, as Spinoza said. This is precisely the difference between this theory and Spinoza's theory. Spinoza says there is nothing else. That is, if you asked him, “What is Zayd?” he would say, “The collection of these organs. There is nothing beyond that.”",
+   "terms": [
+    "الواحد الشخصي",
+    "مجموع هذه الأجزاء",
+    "سبينوزا",
+    "زيد"
+   ]
+  },
+  {
+   "start": 497.0,
+   "end": 511.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am not saying that the sum of these parts is what? Is God. No! What I want to say is that there is a reality. You might describe this reality as corresponding to the soul that Zayd possesses.",
+   "terms": [
+    "الأجزاء",
+    "الله",
+    "حقيقة",
+    "النفس"
+   ]
+  },
+  {
+   "start": 511.0,
+   "end": 514.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this entire world corresponds to what?",
+   "terms": [
+    "العالم"
+   ]
+  },
+  {
+   "start": 514.0,
+   "end": 515.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "His body.",
+   "terms": [
+    "جسده"
+   ]
+  },
+  {
+   "start": 515.0,
+   "end": 525.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? His body, as the brother says, consisting of his parts and organs. Has that become clear?",
+   "terms": [
+    "جسده",
+    "أجزاؤه",
+    "أعضاؤه"
+   ]
+  },
+  {
+   "start": 525.0,
+   "end": 543.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we come to the questions that were raised. There were approximately four or five questions, and they are good questions. The first question is this. If we say that every existent (mawjud) among all existing things is analogous to a part of this one existence...",
+   "terms": [
+    "الموجودات",
+    "الجزء",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 543.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...which is the Real (al-Haqq), do these parts possess freedom of choice (ikhtiyar), or do they have no choice? In other words, where is the individual's freedom of choice? Now, if you look at my hand, does it have a choice or does it have no choice?",
+   "terms": [
+    "الحق",
+    "الأجزاء",
+    "اختيار"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 575.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that it has no choice. Through whom does it exercise choice? Through me, through the “I.” But does it itself have a choice or does it have no choice? What do you say? I used the soul and the hand as my illustration.",
+   "terms": [
+    "اختيارها",
+    "أنا",
+    "النفس",
+    "اليد"
+   ]
+  },
+  {
+   "start": 575.0,
+   "end": 587.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It would then follow that all existing things have no choice. And where does that lead you? Into the realm of what? Into the realm of determinism (jabr), my dear friends. The answer is no. This is one of the respects in which the illustration takes us further away.",
+   "terms": [
+    "الموجودات",
+    "اختيار",
+    "الجبر",
+    "الجهات المبعدة"
+   ]
+  },
+  {
+   "start": 587.0,
+   "end": 604.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, each of these parts, if it is a living being, possesses what? Freedom of choice. But its choice is not independent of His choice.",
+   "terms": [
+    "الأجزاء",
+    "الموجودات الحية",
+    "اختيار",
+    "مستقل"
+   ]
+  },
+  {
+   "start": 604.0,
+   "end": 618.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, is its status? What is its status? Pay attention. Its choice subsists through His choice. Hence, if we wish to speak in Qur'anic language...",
+   "terms": [
+    "قائمة باختياره",
+    "لغة قرآنية"
+   ]
+  },
+  {
+   "start": 618.0,
+   "end": 623.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And you do not will unless God, the Lord of all worlds, wills.” [al-Takwir 81:29]",
+   "terms": [
+    "وما تشاؤون",
+    "يشاء الله",
+    "رب العالمين"
+   ]
+  },
+  {
+   "start": 623.0,
+   "end": 639.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if you do not will... Let us even suppose that this hand of mine has its own choice, that it possesses freedom of choice. But if I do not tell it, “Exercise your choice,” can it act independently or can it not? It cannot.",
+   "terms": [
+    "يدي",
+    "اختيارها",
+    "مستقلة"
+   ]
+  },
+  {
+   "start": 639.0,
+   "end": 657.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when we say that there is one existence and one choice, does that contradict the particular choices of the parts or does it not? It does not. The explanation is precisely the same as that of the matter between the two matters (al-amr bayn al-amrayn), which we discussed in detail at the end of the third volume of the book Al-'Adl al-Ilahi.",
+   "terms": [
+    "وجود واحد",
+    "اختيار واحد",
+    "الأمر بين الأمرين",
+    "العدل الإلهي"
+   ]
+  },
+  {
+   "start": 657.0,
+   "end": 673.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There we mentioned seven theories, my dear friends. In discussing one of those theories, we asked how the matter between the two matters is to be conceived on the basis of the individual unity of existence. Our dear friends can refer back to that discussion. God willing, I shall explain it in its proper place.",
+   "terms": [
+    "سبع نظريات",
+    "الوحدة الشخصية للوجود",
+    "الأمر بين الأمرين"
+   ]
+  },
+  {
+   "start": 673.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Moreover, who told you that the hand has no choice in this world? Who said so? What is it that you do not perceive at present? Its exercise of choice. Who told us that this skin has no choice?",
+   "terms": [
+    "اليد",
+    "العالم",
+    "اختيارها",
+    "الجلد"
+   ]
+  },
+  {
+   "start": 690.0,
+   "end": 709.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, in this world, while we are in this world, God, or its Creator, has told it, “O skin, whatever the soul tells you to do, what are you to do? Do it!” May you disobey? Do you have the right to disobey or do you have no such right?",
+   "terms": [
+    "الله",
+    "خالقها",
+    "النفس",
+    "الجلد"
+   ]
+  },
+  {
+   "start": 709.0,
+   "end": 715.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But on the day when the right to disobey becomes manifest, it will become apparent that it did possess freedom of choice.",
+   "terms": [
+    "حق المخالفة",
+    "اختيار"
+   ]
+  },
+  {
+   "start": 715.0,
+   "end": 719.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And they will say to their skins, ‘Why did you testify against us?’” [Fussilat 41:21]",
+   "terms": [
+    "جلودهم",
+    "لم شهدتم علينا"
+   ]
+  },
+  {
+   "start": 719.74,
+   "end": 725.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that they possessed knowledge. And what else were they? They were endowed with freedom of choice!",
+   "terms": [
+    "عالمة",
+    "مختارة"
+   ]
+  },
+  {
+   "start": 725.74,
+   "end": 731.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They will say, ‘God, who makes everything speak, has made us speak.’” [Fussilat 41:21]",
+   "terms": [
+    "أنطقنا الله"
+   ]
+  },
+  {
+   "start": 731.74,
+   "end": 746.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who says that these cannot…? And so, will these hands testify against us or will they not? Their hands will testify against them, their tongues, their skins. All of them will testify against us. I wonder, is that clear?",
+   "terms": [
+    "أيديهم",
+    "ألسنتهم",
+    "جلودهم"
+   ]
+  },
+  {
+   "start": 746.74,
+   "end": 758.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does this theory we have mentioned, namely the fourth interpretation of the individual unity of existence (wahdat al-wujud al-shakhsiyya), conflict with the freedom of choice of the parts or does it not? It does not. That is the answer in brief. The second question.",
+   "terms": [
+    "وحدة الوجود الشخصية",
+    "اختيار الأجزاء"
+   ]
+  },
+  {
+   "start": 758.74,
+   "end": 778.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It follows that the Real (al-Haqq), exalted is He, must be composite (murakkab). Yet you have said that God is what? What? Simple (basit). How is that conceivable? If this whole has parts, is it composite or is it not? The answer, in a single sentence.",
+   "terms": [
+    "الحق تعالى",
+    "مركب",
+    "بسيط",
+    "الأجزاء"
+   ]
+  },
+  {
+   "start": 778.74,
+   "end": 796.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consider your own selves. Your soul (nafs) is simple. But is that incompatible with its having parts, or is it compatible with its having parts? Are these parts connected with the very essence (dhat) of the soul? They are connected with its attributes (sifat) and its acts (af'al).",
+   "terms": [
+    "النفس",
+    "ذات النفس",
+    "صفاتها",
+    "أفعالها"
+   ]
+  },
+  {
+   "start": 796.74,
+   "end": 813.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In what respect has it been established that He, exalted is He, is simple? In His essence, not in His acts, His utterances and His attributes. I wonder, has that become clear?",
+   "terms": [
+    "ذاته",
+    "أفعاله",
+    "أقواله",
+    "صفاته"
+   ]
+  },
+  {
+   "start": 813.74,
+   "end": 826.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So God is simple. There must be a level among His levels that possesses simplicity (basata), while other levels possess what? They possess multiplicity (ta'addud) and composition (tarkib). The third question.",
+   "terms": [
+    "البساطة",
+    "مراتب",
+    "التعدد",
+    "التركيب"
+   ]
+  },
+  {
+   "start": 826.74,
+   "end": 844.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are these parts themselves also existents (wujudat), or are they not existents? If you say that they are not existents, it follows that they are figments of the imagination and illusions. And if you say that they are existents, pay close attention.",
+   "terms": [
+    "وجودات",
+    "خيالات",
+    "أوهام"
+   ]
+  },
+  {
+   "start": 844.74,
+   "end": 859.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you say that they are existents, it follows that what must be limited? Infinite existence (al-wujud al-la-mutanahi). That is your objection, is it not? The answer, pay close attention to the answer.",
+   "terms": [
+    "محدودية",
+    "الوجود اللامتناهي",
+    "إشكال"
+   ]
+  },
+  {
+   "start": 859.74,
+   "end": 882.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That would be so if these existents were distinct from the existence of the Real by what kind of distinction? A distinction of mutual separation (baynuna 'azliyya), meaning that one would have to end for the other to begin. But what if the parts are contained within the existence of what? Within this one existence. Let me give you an example.",
+   "terms": [
+    "وجود الحق",
+    "بينونة عزلية",
+    "الأجزاء",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 882.74,
+   "end": 903.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose we had an infinite expanse of water. You could put your finger on a portion of this water and ask, what is it? Is it finite or infinite? Does that contradict the infinity of the water or does it not? No, because this is a part of this… what?",
+   "terms": [
+    "لا متناهي",
+    "متناهي",
+    "جزء"
+   ]
+  },
+  {
+   "start": 903.74,
+   "end": 925.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose we had an infinite number of things. If you put your finger on any one of these numbers, would that contradict their infinity or would it not? The answer is that it would not. Why? Because it is part of this infinite whole. So does it contradict infinity or does it not? Nor does it entail any limitation.",
+   "terms": [
+    "عددا لا متناهيا",
+    "الأعداد",
+    "اللامتناهي",
+    "المحدودية"
+   ]
+  },
+  {
+   "start": 925.74,
+   "end": 945.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth question, my dear friends. On the basis of what you have said, it follows that some of His parts must be deficient, evil, harmful, unjust, and so on. Is that not so?",
+   "terms": [
+    "أجزائه",
+    "ناقصة",
+    "شريرة",
+    "ظالمة"
+   ]
+  },
+  {
+   "start": 945.74,
+   "end": 966.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does evil exist in this world or does it not? Does deficiency exist or does it not? Does injustice exist or does it not? Does illness exist or does it not? What follows from that? It follows that some parts of this one existence are what? Evil, deficiency, harm and so on.",
+   "terms": [
+    "الشر",
+    "النقص",
+    "الظلم",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 966.74,
+   "end": 985.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, which we shall examine when we discuss the problem of evils (al-shurur), is that no part whatsoever of this one, real existence is evil, harm, deficiency, injustice or illness.",
+   "terms": [
+    "بحث الشرور",
+    "الوجود الواحد الحق",
+    "نقص",
+    "ظلم"
+   ]
+  },
+  {
+   "start": 985.74,
+   "end": 995.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, when considered in relation to another part, what might it cause? It might cause evil. So is it relative (nisbi) or absolute (mutlaq)?",
+   "terms": [
+    "الشر",
+    "نسبي",
+    "مطلق"
+   ]
+  },
+  {
+   "start": 995.74,
+   "end": 996.74,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Relative.",
+   "terms": [
+    "نسبي"
+   ]
+  },
+  {
+   "start": 996.74,
+   "end": 1009.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who says that you have absolute evil, absolute harm, absolute injustice, absolute illness? There is no such thing whatsoever. And this happens even within the human being.",
+   "terms": [
+    "شر مطلق",
+    "ضرر مطلق",
+    "ظلم مطلق",
+    "مرض"
+   ]
+  },
+  {
+   "start": 1009.74,
+   "end": 1032.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now consider some parts of your own body. When you eat food, my dear sir, that has a high sugar content, does it harm other parts or does it not? Does it harm them or not? This does not mean that the food is harmful in itself. No, it is harmful to what? To other parts. So is that harm absolute or relative? Relative.",
+   "terms": [
+    "سكريات",
+    "ضرر",
+    "مطلق",
+    "نسبي"
+   ]
+  },
+  {
+   "start": 1032.74,
+   "end": 1046.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, in any given part, taken in itself, there is no deficiency, harm, evil, injustice or illness whatsoever. The fifth question. Pay close attention.",
+   "terms": [
+    "في نفسه",
+    "نقص",
+    "شر",
+    "ظلم"
+   ]
+  },
+  {
+   "start": 1046.74,
+   "end": 1065.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Sayyid, this entails an inquiry into the essence of God, and we have been forbidden to inquire into it.” The answer is, have we been inquiring into His essence, or what have we been inquiring into? His attributes, His acts, what He does and His utterances.",
+   "terms": [
+    "ذات الله",
+    "صفاته",
+    "أفعاله",
+    "أقواله"
+   ]
+  },
+  {
+   "start": 1065.74,
+   "end": 1082.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are a number of questions that I have gone over quickly. Now, as for the evidence supporting these conceptions, someone might say, “Sayyid, why have you mentioned only this particular set of conceptions? Are there no others?” There may well be other conceptions.",
+   "terms": [
+    "التساؤلات",
+    "شواهد",
+    "التصورات"
+   ]
+  },
+  {
+   "start": 1082.74,
+   "end": 1097.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But which are the principal conceptions found across all religions, schools of thought and sects? These very conceptions. The first conception. Is there evidence supporting it or is there none?",
+   "terms": [
+    "الأديان",
+    "المذاهب",
+    "النحل",
+    "التصور الأول"
+   ]
+  },
+  {
+   "start": 1097.74,
+   "end": 1119.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is that He is a person, personified in the form of a human being. My dear friends, I am not exaggerating when I say that 80 to 90 percent of the Qur'anic verses point to this conception",
+   "terms": [
+    "شخص مشخص",
+    "صورة إنسان",
+    "الآيات القرآنية"
+   ]
+  },
+  {
+   "start": 1119.74,
+   "end": 1143.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and to this reality. In the Noble Qur'an, you will not find as many verses supporting other conceptions as you find supporting this conception.",
+   "terms": [
+    "القرآن الكريم",
+    "التصورات",
+    "الآيات"
+   ]
+  },
+  {
+   "start": 1143.74,
+   "end": 1160.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That holds both for the Qur'anic verses and for the texts of the narrations. After all, does the Noble Qur'an explicitly state that God has a hand, or that He has no hand? He has a hand.",
+   "terms": [
+    "الآيات القرآنية",
+    "النصوص الروائية",
+    "القرآن الكريم",
+    "يد"
+   ]
+  },
+  {
+   "start": 1160.74,
+   "end": 1163.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Rather, both His hands are outstretched.” [al-Ma'ida 5:64]",
+   "terms": [
+    "يداه مبسوطتان"
+   ]
+  },
+  {
+   "start": 1163.74,
+   "end": 1169.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it explicitly state that God has a face, or that He has no face?",
+   "terms": [
+    "وجه"
+   ]
+  },
+  {
+   "start": 1169.74,
+   "end": 1172.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And the face of your Lord shall remain.” [al-Rahman 55:27]",
+   "terms": [
+    "وجه ربك"
+   ]
+  },
+  {
+   "start": 1172.74,
+   "end": 1192.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it explicitly state that God has a shin, or that He has no shin? Yes. It explicitly states that God is pleased and what else? He becomes angry. It explicitly states that God comes with the angels, rank upon rank.",
+   "terms": [
+    "ساق",
+    "يرضى",
+    "يغضب",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 1192.74,
+   "end": 1204.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are dozens of verses that address this matter. It explicitly states that God has what? A Seat (kursi).",
+   "terms": [
+    "الآيات",
+    "كرسي"
+   ]
+  },
+  {
+   "start": 1204.74,
+   "end": 1207.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“His Seat encompasses…” [al-Baqara 2:255]",
+   "terms": [
+    "وسع كرسيه"
+   ]
+  },
+  {
+   "start": 1207.74,
+   "end": 1225.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It explicitly states in numerous verses that God has a Throne ('arsh). Now you come along afterwards and say that the intended referent (misdaq) of the Throne is this unseen reality belonging to the celestial realm (malakut). That is exegesis (tafsir).",
+   "terms": [
+    "عرش",
+    "مصداق العرش",
+    "الملكوتي الغيبي",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 1225.74,
+   "end": 1229.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we are left with the Arabic language alone, what do we have? The Arabic language says,",
+   "terms": [
+    "اللغة العربية"
+   ]
+  },
+  {
+   "start": 1229.74,
+   "end": 1235.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“His Seat encompasses…” His Seat! [al-Baqara 2:255]",
+   "terms": [
+    "وسع كرسيه"
+   ]
+  },
+  {
+   "start": 1235.74,
+   "end": 1245.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is this Seat like? It is vast. How vast, my dear sir? How vast, according to the Verse of the Seat (Ayat al-Kursi)?",
+   "terms": [
+    "الكرسي",
+    "آية الكرسي"
+   ]
+  },
+  {
+   "start": 1245.74,
+   "end": 1247.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The heavens and the earth.” [al-Baqara 2:255]",
+   "terms": [
+    "السماوات والأرض"
+   ]
+  },
+  {
+   "start": 1247.74,
+   "end": 1265.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Remarkable! Now you come and tell me that the narration (riwaya) says, “What is meant by the Seat is His knowledge.” I say that we have now entered the discussion of narrations. What we are discussing at present is the Qur'an and the apparent meanings of the Qur'anic text (al-zawahir al-Qur'aniyya). Here is the Verse of the Seat, my dear sir.",
+   "terms": [
+    "الرواية",
+    "الكرسي",
+    "الظواهر القرآنية",
+    "آية الكرسي"
+   ]
+  },
+  {
+   "start": 1265.74,
+   "end": 1270.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God, there is no god but He, the Ever-Living, the Self-Subsisting.” [al-Baqara 2:255]",
+   "terms": [
+    "الحي",
+    "القيوم"
+   ]
+  },
+  {
+   "start": 1270.74,
+   "end": 1271.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Until He says,",
+   "terms": []
+  },
+  {
+   "start": 1271.74,
+   "end": 1277.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“His Seat encompasses the heavens and the earth.” [al-Baqara 2:255]",
+   "terms": [
+    "كرسيه",
+    "السماوات والأرض"
+   ]
+  },
+  {
+   "start": 1277.74,
+   "end": 1285.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. Does God grow weary or does He not, my dear sir? The Qur'an says, no, no, no, He does not grow weary.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 1285.74,
+   "end": 1288.74,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And preserving them both does not weary Him.” [al-Baqara 2:255]",
+   "terms": [
+    "ولا يؤوده حفظهما"
+   ]
+  },
+  {
+   "start": 1288.74,
+   "end": 1301.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we take a preliminary look at these attributes, what kind of attributes are they? Human attributes. Pay attention.",
+   "terms": [
+    "الصفات",
+    "صفات إنسانية"
+   ]
+  },
+  {
+   "start": 1301.74,
+   "end": 1324.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So someone who is far removed from the principles of reason ('aql), the principles of logic, the principles of mystical gnosis ('irfan) and the evidence furnished by narrations, if he wishes to adhere to the apparent meaning (zuhur) of the Qur'anic verses, where will he end up, my dear friends?",
+   "terms": [
+    "القواعد العقلية",
+    "القواعد المنطقية",
+    "القواعد العرفانية",
+    "الظهور"
+   ]
+  },
+  {
+   "start": 1324.74,
+   "end": 1334.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I tell my dear friends. Let me open a parenthesis here. My dear friends, his independent reasoning (ijtihad) has led him to this point. What is he to do?",
+   "terms": [
+    "اجتهاده"
+   ]
+  },
+  {
+   "start": 1334.74,
+   "end": 1350.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say to him, “And what do you say about the principles of reason? It is impossible for God to be a body.” He replies, “What are these principles of reason? No, these are products of human reasoning. They may be right and they may be wrong, and I do not rely on them.”",
+   "terms": [
+    "القواعد العقلية",
+    "جسما",
+    "اجتهادات البشر"
+   ]
+  },
+  {
+   "start": 1350.74,
+   "end": 1364.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that not what the Akhbaris say? It is not just the Salafis, not just Ibn Taymiyya, not just Ibn Hanbal. Do all the Akhbaris accept the principles of reason or do they not? They say, “No, these do not constitute contextual indicators (qara'in) for understanding the religious text (nass).”",
+   "terms": [
+    "الأخباريين",
+    "السلفيين",
+    "ابن تيمية",
+    "ابن حنبل"
+   ]
+  },
+  {
+   "start": 1364.74,
+   "end": 1381.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the Akhbaris have extricated themselves from the difficulty. They have stripped the entire Qur'an of its probative authority (hujjiyya) so that they would not have to face this objection. Otherwise, if the Qur'an were binding evidence against them and they did not accept the principles of reason, what would they do? I wonder, has that become clear?",
+   "terms": [
+    "الأخباريين",
+    "الحجية",
+    "حجة",
+    "القواعد العقلية"
+   ]
+  },
+  {
+   "start": 1381.74,
+   "end": 1401.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That covers the evidence for the first conception. The same holds at the level of narrations and statements. Come with me, my dear friends, to Bayan Talbis al-Jahmiyya by Ibn Taymiyya, volume one.",
+   "terms": [
+    "التصور الأول",
+    "الروايات",
+    "بيان تلبيس الجهمية",
+    "ابن تيمية"
+   ]
+  },
+  {
+   "start": 1401.74,
+   "end": 1418.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention, my dear friends. He says, pay close attention, “And if you mean that they described Him by the attributes known through transmitted reports (al-sifat al-khabariyya)…” What do they call these attributes in their terminology? Attributes known through transmitted reports.",
+   "terms": [
+    "الصفات الخبرية",
+    "اصطلاحهم"
+   ]
+  },
+  {
+   "start": 1418.74,
+   "end": 1427.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…such as the face and the hand, and that this entails division into parts (tajzi'a) and partition (tab'id)…”",
+   "terms": [
+    "الوجه",
+    "اليد",
+    "التجزئة",
+    "التبعيض"
+   ]
+  },
+  {
+   "start": 1427.74,
+   "end": 1438.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, on our premises there is no difficulty in that, because we believe that some of those who stand in the relation of a part to Him stand in the relation of what to Him? What? His face.",
+   "terms": [
+    "مبنانا",
+    "جزء له",
+    "وجهه"
+   ]
+  },
+  {
+   "start": 1438.65,
+   "end": 1459.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And some of those who stand in the relation of a part to Him stand in the relation of what to Him? His hand. And some of them… and so on and so forth, my dear friend. There is no difficulty with that. But these people said that God in His entirety is such that there is nothing beyond these parts.",
+   "terms": [
+    "الجزء",
+    "اليد",
+    "الأجزاء"
+   ]
+  },
+  {
+   "start": 1459.65,
+   "end": 1482.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is close to what Spinoza says. God is this aggregate of parts. There is nothing else. “Or that they described Him in terms that entail His being a body (jism).” And what is a body? “It is divisible into portions and parts, even if they did not say that He is a body.”",
+   "terms": [
+    "سبينوزا",
+    "جسم",
+    "متبعض",
+    "متجزئ"
+   ]
+  },
+  {
+   "start": 1482.65,
+   "end": 1504.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "According to this conception, I mean the first conception, he says that it is true that they did not call Him a body, but everything they say commits them to saying that God is what? A body. “The answer to him is…” Ibn Taymiyya says that whoever says this to us is to be told, “This is by no means peculiar to the Hanbalis.” This is not just the position of the Hanbalis.",
+   "terms": [
+    "ابن تيمية",
+    "الحنابلة",
+    "جسم",
+    "التصور الأول"
+   ]
+  },
+  {
+   "start": 1504.65,
+   "end": 1524.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, it is the doctrine of the vast majority of Muslims, and indeed of the adherents of the other religions, as well as the early generations (salaf) of the Muslim community (umma) and its leading authorities.” Pay close attention. Turn with me to page 359 of the book.",
+   "terms": [
+    "أهل الإسلام",
+    "أهل الملل",
+    "سلف الأمة",
+    "أئمتها"
+   ]
+  },
+  {
+   "start": 1524.65,
+   "end": 1545.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It is well known that the proposition that the Creator is not a body is not something that the innate disposition (fitra) recognizes self-evidently, nor through premises closely connected with the innate disposition.” You say that knowledge of God is what? What is it? Innate. Is the knowledge that He is not a body also innate?",
+   "terms": [
+    "البارئ",
+    "الفطرة",
+    "البديهة",
+    "معرفة الله"
+   ]
+  },
+  {
+   "start": 1545.65,
+   "end": 1564.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, I agree with you that knowledge of God, for every human being, is what? But that He is not a body, is that also innate? Well? Where did you get that from?",
+   "terms": [
+    "معرفة الله",
+    "جسم",
+    "فطري"
+   ]
+  },
+  {
+   "start": 1564.65,
+   "end": 1583.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he says, “The proposition that the Creator is not a body is not something that the innate disposition recognizes self-evidently, nor through premises closely connected with the innate disposition, nor through premises evident to the innate disposition.” It is through philosophical, rational premises, and those are of no value.",
+   "terms": [
+    "البارئ",
+    "الفطرة",
+    "مقدمات فلسفية",
+    "عقلية"
+   ]
+  },
+  {
+   "start": 1583.65,
+   "end": 1604.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Rather, it is through premises involving obscurity and lengthy reasoning. These premises are neither self-evident nor unanimously accepted by rational people,” meaning the rationalists. “Indeed, each group of rational people demonstrates that some of the premises by which its opponents have denied this are invalid, and that their invalidity is necessarily known upon reflection.”",
+   "terms": [
+    "مقدمات",
+    "العقلاء",
+    "العقليين",
+    "التأمل"
+   ]
+  },
+  {
+   "start": 1604.65,
+   "end": 1623.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And various groups… They say, indeed, that conclusive rational proofs establish the very opposite of the proposition sought.” That is, that He is a body. You have furnished demonstrations that He is not a body. We furnish demonstrations that He is what? A body.",
+   "terms": [
+    "القواطع العقلية",
+    "نقيض",
+    "براهين",
+    "جسم"
+   ]
+  },
+  {
+   "start": 1623.65,
+   "end": 1647.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Accordingly, we arrive at the following conclusion, as we see it. “Whatever is not a body can only be…” What? What? “…nonexistent.” In other words, what exists (al-mawjud) is equivalent to a body. That is the theory. I do not know whether that is clear or not.",
+   "terms": [
+    "جسم",
+    "معدوم",
+    "الموجود",
+    "النظرية"
+   ]
+  },
+  {
+   "start": 1647.65,
+   "end": 1666.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, my dear friends, he comes to page 399. “If you say, if He is a body, it necessarily follows that He is…” What? Temporally originated (hadith). No, no, he has no problem with occupying a place. He has the Footstool and the Throne. They are in the Qur'an!",
+   "terms": [
+    "حادث",
+    "مكان",
+    "كرسي",
+    "عرش"
+   ]
+  },
+  {
+   "start": 1666.65,
+   "end": 1685.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, what would He be? Every body is composite (murakkab), and everything composite is what? Temporally originated and dependent. He says, “There is no proof for your assertion that every body is temporally originated and requires an originator (muhdith).” Why?",
+   "terms": [
+    "مركب",
+    "حادث",
+    "محتاج",
+    "محدث"
+   ]
+  },
+  {
+   "start": 1685.65,
+   "end": 1703.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, because it is the bodies with which you are acquainted that require something temporally originated. Perhaps He is a body that is what? Beginninglessly eternal (qadim), from all eternity. That settles the matter. As for Ibn Taymiyya, do not imagine that he has no command of the principles of rational inquiry.",
+   "terms": [
+    "الأجسام",
+    "قديم",
+    "الأزل",
+    "ابن تيمية"
+   ]
+  },
+  {
+   "start": 1703.65,
+   "end": 1724.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not imagine that he is like our Akhbaris, my dear friend, who do not even know whether philosophy is spelled with a fa or a qaf. No! He knows philosophy very well, and he knows what the philosophical and logical principles are. Now, whether he drew correct conclusions or false ones, that is where we disagree with him. We say, no, what are your conclusions? False.",
+   "terms": [
+    "الأخباريين",
+    "الفلسفة",
+    "المباني الفلسفية",
+    "المنطقية"
+   ]
+  },
+  {
+   "start": 1724.65,
+   "end": 1745.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. He says, “All they establish, if they establish anything, is the beginningless eternity (qidam) of something that is a body or necessarily entails a body. And this is something I can accept.” I accept that God has a body, but a body that is what? Well? Beginninglessly eternal and not temporally originated.",
+   "terms": [
+    "قدم",
+    "جسم",
+    "قديم",
+    "حادث"
+   ]
+  },
+  {
+   "start": 1745.65,
+   "end": 1762.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Now, you who believe that He is a body, in the form of what? In the form of a human being. Turn to volume seven of his book, my dear friend, Bayan Talbis al-Jahmiyya fi Ta'sis Bida'ihim al-Kalamiyya. He says…",
+   "terms": [
+    "صورة إنسان",
+    "بيان تلبيس الجهمية",
+    "البدع الكلامية"
+   ]
+  },
+  {
+   "start": 1762.65,
+   "end": 1784.65,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He said, ‘I heard the Messenger of God’” — he saw this in his sleep — “‘relate that he had seen his Lord in a dream in the form of a young man with abundant hair, His feet amid greenery, wearing a pair of gold sandals, and upon His face a covering of…’” What? “‘Of gold,’” my dear friend.",
+   "terms": [
+    "رسول الله",
+    "المنام",
+    "شاب موفر",
+    "نعلان من ذهب"
+   ]
+  },
+  {
+   "start": 1784.65,
+   "end": 1800.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles the matter, my dear friend. What you are laughing at is the belief of the majority of Muslims. That settles it. None of them are agents of either the CIA or the Mossad, my dear friend. It was his erroneous independent reasoning (ijtihad) that led him to what?",
+   "terms": [
+    "جمهور المسلمين",
+    "الاجتهاد الخاطئ",
+    "الموساد"
+   ]
+  },
+  {
+   "start": 1800.65,
+   "end": 1817.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, when I say that his independent reasoning was erroneous, I mean in my view. Otherwise, in his own estimation, what is it? Is his independent reasoning erroneous or correct? Correct. And here Ibn Hanbal says, “And this is the hadith that Ahmad instructed people to transmit.” Tell the people!",
+   "terms": [
+    "الاجتهاد",
+    "ابن حنبل",
+    "أحمد",
+    "الحديث"
+   ]
+  },
+  {
+   "start": 1817.65,
+   "end": 1836.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Relate this hadith to the people! It is on page 224, my dear friends. He says, “The report transmitted by 'Ikrima from Ibn 'Abbas concerning the vision (ru'ya) is…” What? “Authentic (sahih).” Very well. In the name of God.",
+   "terms": [
+    "عكرمة",
+    "ابن عباس",
+    "الرؤية",
+    "صحيح"
+   ]
+  },
+  {
+   "start": 1836.65,
+   "end": 1853.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those of you who wish to look into this further, since I shall not dwell on it any longer, can consult his book Sharh Hadith al-Nuzul. He has a great many good discussions there, a great many good and detailed discussions, my dear friend. Pay attention to page 400.",
+   "terms": [
+    "شرح حديث النزول"
+   ]
+  },
+  {
+   "start": 1853.65,
+   "end": 1871.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And if the dead person's sitting up in his grave…” When they place a dead person in the burial niche (lahd), does he sit up or does he not? According to the narrations (riwayat) you have, does he sit up or not? Well? This burial niche, my dear friend, is fitted tightly over him. How can he sit up?",
+   "terms": [
+    "قعود الميت",
+    "القبر",
+    "اللحد",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1871.65,
+   "end": 1890.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, what do the narrations say? He sits up. Now, it need not be like the way you and I sit up, but he does sit up! Well? Say the same about God. Say that He sits down, is seated and stands, though unlike the way I sit down, am seated and stand. That settles the matter.",
+   "terms": [
+    "القعود",
+    "الجلوس",
+    "القيام",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1890.65,
+   "end": 1908.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Each according to his own nature. That settles the matter. Do not deny Him what? Sitting down. Do not deny that He is seated. Do not deny that He descends. Do not deny that He ascends.",
+   "terms": [
+    "القعود",
+    "الجلوس",
+    "النزول",
+    "الصعود"
+   ]
+  },
+  {
+   "start": 1908.65,
+   "end": 1912.65,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "But in accordance with “There is nothing like Him” [al-Shura 42:11].",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 1912.65,
+   "end": 1927.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? It does not mean that He does not sit down. He does sit down, though unlike… How extraordinary! Yet right up to the present day, we have been citing “There is nothing like Him” [al-Shura 42:11] to negate what?",
+   "terms": [
+    "القعود",
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 1927.65,
+   "end": 1946.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To negate the existential use of “to be” (kana al-tamma). He says, no, it has no bearing on negating the existential use of “to be.” It only negates the predicative use of “to be” (kana al-naqisa). The apparent sense of the verse does not tell you that “There is nothing like Him” [al-Shura 42:11] means that He does not sit down. Is that what it means?",
+   "terms": [
+    "كان التامة",
+    "كان الناقصة",
+    "ظاهر الآية",
+    "القعود"
+   ]
+  },
+  {
+   "start": 1946.65,
+   "end": 1969.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, He sits down, though unlike the way we sit down. That is why he says, “What has come down in the reports (athar) from the Prophet concerning God Most High, employing the expressions ‘sitting down’ and ‘being seated,’ as in the hadith of Ja'far, is all the more deserving of being understood as bearing no resemblance to the attributes of the bodies of His servants.”",
+   "terms": [
+    "الآثار",
+    "القعود",
+    "الجلوس",
+    "حديث جعفر"
+   ]
+  },
+  {
+   "start": 1969.65,
+   "end": 1987.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And among the best books to have addressed this issue is Ithbat al-Hadd li-llah, affirming a limit (hadd) for God, and affirming that He sits and is seated upon His Throne. That is why, my dear friend, one of his best commentators…",
+   "terms": [
+    "إثبات الحد لله",
+    "قاعد",
+    "جالس",
+    "عرشه"
+   ]
+  },
+  {
+   "start": 1987.65,
+   "end": 2010.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Muhammad ibn Salih al-'Uthaymin, my dear friend, in Sharh al-'Aqida al-Wasitiyya, explicitly says there, “The answer to them concerning the vision is that if seeing God Most High entails His being a body, then so be it.” What objection is there to that?",
+   "terms": [
+    "محمد بن صالح العثيمين",
+    "شرح العقيدة الواسطية",
+    "الرؤية",
+    "جسم"
+   ]
+  },
+  {
+   "start": 2010.65,
+   "end": 2025.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But a body that is what? Unlike other bodies. That settles it. That is why we made a note here. “But we know with absolute certainty ('ilm al-yaqin) that He does not resemble the bodies of created beings, because God says…”",
+   "terms": [
+    "الأجسام",
+    "علم اليقين",
+    "أجسام المخلوقين"
+   ]
+  },
+  {
+   "start": 2025.65,
+   "end": 2028.65,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 2028.65,
+   "end": 2046.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So “There is nothing like Him” serves not to negate corporeality (jismiyya), but to negate what? The particular manner of corporeality (kayfiyyat al-jismiyya). Well, now, go and consult the books of the Shi'i theologians (mutakallimun) today. See whether they have actually refuted this or not.",
+   "terms": [
+    "الجسمية",
+    "كيفية الجسمية",
+    "متكلمي الشيعة"
+   ]
+  },
+  {
+   "start": 2046.65,
+   "end": 2063.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rest assured, there is no refutation of it in the statements of the scholars. The Shi'i scholars imagine that the verse serves to negate what? To negate corporeality, even though there is no evidence that the verse serves to negate corporeality.",
+   "terms": [
+    "علماء الشيعة",
+    "الآية",
+    "نفي الجسمية"
+   ]
+  },
+  {
+   "start": 2063.65,
+   "end": 2081.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do you have left? You have rational proof (al-dalil al-'aqli). Whoever accepts rational proofs, well and good. What about someone who does not accept them? So, my dear friend, whether God is a body or is not a body, is this a self-evident matter (badihiyyat) or a matter of independent reasoning (ijtihadiyyat)? What do you say?",
+   "terms": [
+    "الدليل العقلي",
+    "الأدلة العقلية",
+    "البديهيات",
+    "الاجتهاديات"
+   ]
+  },
+  {
+   "start": 2081.65,
+   "end": 2102.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Well, it is obvious!” No, my dear friend, it is not obvious. Who says it is obvious? Who told you it was obvious? Who said, “Obvious, obvious! Self-evident, self-evident! Necessary, necessary! Universally admitted, universally admitted!” Where do these misleading expressions come from? These expressions, these very expressions, “obvious,” “universally admitted,” “self-evident,” “the rational proofs…” Absolutely not, my dear friend.",
+   "terms": [
+    "بديهي",
+    "ضروري",
+    "مسلم",
+    "الأدلة العقلية"
+   ]
+  },
+  {
+   "start": 2102.65,
+   "end": 2122.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as there are arguments supporting this position, there are what supporting that position? Arguments. You have taken the view that your supporting evidence and proofs indicate that He is not a body. He has taken the view that his supporting evidence and proofs indicate what? That He is a body. And if we recite the verse to him…",
+   "terms": [
+    "وجوه",
+    "شواهد",
+    "أدلة",
+    "جسم"
+   ]
+  },
+  {
+   "start": 2122.65,
+   "end": 2131.65,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Invite to the way of…” What? To the way of whom? “Your Lord.” [al-Nahl 16:125]",
+   "terms": [
+    "ادع إلى سبيل ربك"
+   ]
+  },
+  {
+   "start": 2131.65,
+   "end": 2146.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He invites people to the way of a Lord who is a body, and you invite people to the way of a Lord who is what? Who is not a body. That settles the matter. I do not know whether that is clear. The second conception.",
+   "terms": [
+    "رب",
+    "جسم",
+    "التصور الثاني"
+   ]
+  },
+  {
+   "start": 2146.65,
+   "end": 2158.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second conception, my dear friends, is the conception prevalent among the Imami scholars, my dear friends, and also among a number of Muslim scholars. It is that… Pay close attention to what I am saying, my dear friend.",
+   "terms": [
+    "التصور الثاني",
+    "علماء الإمامية",
+    "علماء المسلمين"
+   ]
+  },
+  {
+   "start": 2158.72,
+   "end": 2175.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is what is reported in al-Saduq's al-Tawhid, my dear friend. It is in al-Saduq's al-Tawhid. Come with me to al-Saduq's al-Tawhid, the al-Tawhid of Shaykh al-Saduq, page 37, my dear friends. He says, and pay close attention.",
+   "terms": [
+    "توحيد الصدوق",
+    "الشيخ الصدوق"
+   ]
+  },
+  {
+   "start": 2175.72,
+   "end": 2191.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He says, “Everything that subsists in something other than itself is an effect,” and so on. “It is through the intellects that belief in Him is formed, and in accordance with the innate disposition (fitra) God created creation. His distinctness from them consists in His being separate from their very being (inniyya).”",
+   "terms": [
+    "معلول",
+    "العقول",
+    "الفطرة",
+    "إنيتهم"
+   ]
+  },
+  {
+   "start": 2191.72,
+   "end": 2201.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the wording is not all that clear. But then he says, on another page, something clearer than this formulation, on page 41, my dear friends.",
+   "terms": []
+  },
+  {
+   "start": 2201.72,
+   "end": 2208.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whatever is found in creation is not to be found in its Creator.”",
+   "terms": [
+    "الخلق",
+    "خالقه"
+   ]
+  },
+  {
+   "start": 2208.72,
+   "end": 2218.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. Corporeality (jismiyya) is found in His creation. What, then, is He? This is why you go on to interpret the words…",
+   "terms": [
+    "الجسمية"
+   ]
+  },
+  {
+   "start": 2218.72,
+   "end": 2220.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 2220.72,
+   "end": 2233.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? He has no body. If you find attributes A, B and C here, whatever is here is absent from its Creator. This is a universal principle that Imam al-Rida elucidates. He says,",
+   "terms": [
+    "الصفات",
+    "أصل كلي",
+    "الإمام الرضا"
+   ]
+  },
+  {
+   "start": 2233.72,
+   "end": 2244.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whatever is found in creation is not to be found in its Creator, and whatever is possible in creation is impossible for its Maker.”",
+   "terms": [
+    "الخلق",
+    "خالقه",
+    "صانعه"
+   ]
+  },
+  {
+   "start": 2244.72,
+   "end": 2264.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles the matter. This is a universal principle. So are you understanding the Qur'anic verses independently, or through what sort of perspective? A perspective derived from narrations (riwayat), my dear friend. Here is the narration. And you are perfectly entitled to say, “What have my rational proofs led me to? To this.” There is no difficulty with that.",
+   "terms": [
+    "أصل كلي",
+    "الآيات القرآنية",
+    "رؤية روائية",
+    "أدلتي العقلية"
+   ]
+  },
+  {
+   "start": 2264.72,
+   "end": 2274.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was the second passage, my dear friends. The third passage is clearer than all of them, my dear friends. It is what is reported in al-Saduq's al-Tawhid. He says,",
+   "terms": [
+    "توحيد الصدوق"
+   ]
+  },
+  {
+   "start": 2274.72,
+   "end": 2286.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whatever you imagine anything to be, imagine God to be other than that.”",
+   "terms": [
+    "توهمتم",
+    "الله"
+   ]
+  },
+  {
+   "start": 2286.72,
+   "end": 2307.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do we still have any conception (tasawwur) of God, or do we not? Do we or do we not? None whatsoever. This door is closed. It is like your having proof that gravity is real. But what is the true nature of gravity? Do you know what it is? Not at all. Its very essence is unknown.",
+   "terms": [
+    "تصور",
+    "الله",
+    "الجاذبية",
+    "مجهولة الكنه"
+   ]
+  },
+  {
+   "start": 2307.72,
+   "end": 2318.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no conception of it. Hence some logicians have raised the question, “Who says that every logical assent (tasdiq) depends upon…”",
+   "terms": [
+    "المناطقة",
+    "تصديق منطقي",
+    "تصور"
+   ]
+  },
+  {
+   "start": 2318.72,
+   "end": 2319.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Conception.",
+   "terms": [
+    "تصور"
+   ]
+  },
+  {
+   "start": 2319.72,
+   "end": 2339.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Conception. But this proposal by some logicians is mistaken. Logical assent without a conception is inconceivable, even in the case of the Real (al-Haqq). However, the conception we have does not correspond to reality. It is not that we have no conception.",
+   "terms": [
+    "المناطقة",
+    "تصديق منطقي",
+    "الحق",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2339.72,
+   "end": 2361.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not that the rule that every assent depends upon a conception has been breached. No, the rule has not been breached. The rule stands as it is. But every assent depends upon a conception, even if reality is contrary to what? To that conception.",
+   "terms": [
+    "التصديق",
+    "التصور",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2361.72,
+   "end": 2380.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, follows from this? Do you know what follows? In logical assent, what exactly are you furnishing proof for? For what you have conceived, or for what actually exists in reality?",
+   "terms": [
+    "التصديق المنطقي",
+    "دليل",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2380.72,
+   "end": 2382.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "For what you have conceived, even if it is contrary to reality.",
+   "terms": [
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2382.72,
+   "end": 2400.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it have any value, or does it have no value? How do we solve this problem? I don't know whether that is clear. You conceive of A, and you know that what you have conceived is what? Is it the reality of this external thing, or is it something different?",
+   "terms": [
+    "تصور",
+    "الشيء الخارجي",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2400.72,
+   "end": 2407.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whatever you imagine, imagine God to be…” What? “Other than that!”",
+   "terms": [
+    "توهمتموه",
+    "الله"
+   ]
+  },
+  {
+   "start": 2407.72,
+   "end": 2430.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does my demonstration (burhan), my proof, establish what I have conceived, or does it establish that which is other than it? What does it establish? What I have conceived. And is that reality, or is it something other than reality? No. So have you established reality or have you failed to establish it?",
+   "terms": [
+    "برهاني",
+    "دليلي",
+    "المتصور",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2430.72,
+   "end": 2445.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do you propose to solve this problem? These are the fundamental premises! These are the Shi'a's own fundamental premises, the theological premises of the Shi'a. Let me go back over this once more. Keep your minds focused on what I am saying.",
+   "terms": [
+    "مباني الشيعة",
+    "المباني الكلامية"
+   ]
+  },
+  {
+   "start": 2445.72,
+   "end": 2459.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of our dear friends wrote to me, saying, “Sayyid, we were getting ourselves out of one predicament, and now we have landed in another.” I told him, “This is precisely what I mean by independent juristic reasoning (ijtihad), ijtihad!” You ask, “Why does he say that everything is open to discussion, that there are no red lines?” Pay attention.",
+   "terms": [
+    "الاجتهاد",
+    "خط أحمر"
+   ]
+  },
+  {
+   "start": 2459.72,
+   "end": 2466.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He says, “Whatever is found in creation is not to be found in its Creator.”",
+   "terms": [
+    "الخلق",
+    "خالقه"
+   ]
+  },
+  {
+   "start": 2466.72,
+   "end": 2489.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And does what I have in mind correspond to that Creator, or does it not? What, then, am I establishing? Am I establishing reality, or am I establishing what I have pictured to myself? What do you say?",
+   "terms": [
+    "الخالق",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2489.72,
+   "end": 2511.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Solve it tonight. Sit down by yourselves, my dear friends, and see whether you can solve it. The answer? In my view, it is solved. Who says that what is required of you is reality itself? What is required of you? The proof and what the proof establishes. That is it. The matter is settled. The matter is settled.",
+   "terms": [
+    "الواقع",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2511.72,
+   "end": 2530.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of our most important arguments for establishing whether what is required is reality itself or whether that is impossible. For if what was required were reality itself, by God, by His exalted right, who would be the very first for whom it would be impossible to furnish proof? The Real, exalted is He.",
+   "terms": [
+    "الدليل",
+    "الواقع",
+    "الحق تعالى"
+   ]
+  },
+  {
+   "start": 2530.72,
+   "end": 2556.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because can we conceive of Him or can we not? Can we or can we not? So is it possible to furnish proof or is it not? Is the way to establishing God as He really is, then, open or closed? Closed. That settles the matter. That settles the matter.",
+   "terms": [
+    "تصور",
+    "إقامة الدليل",
+    "إثبات الله كما هو"
+   ]
+  },
+  {
+   "start": 2556.72,
+   "end": 2576.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the question in epistemology (nazariyyat al-ma'rifa) is this. Who says that what is required of me is what? Reality itself. What is required of me? What I have been able to conceive, and I establish what I have conceived by means of proof.",
+   "terms": [
+    "نظرية المعرفة",
+    "الواقع",
+    "المتصور",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2576.72,
+   "end": 2593.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, God willing, what I have conceived will be close to the truth and close to reality, because it cannot be reality itself. Why? Because reality is infinite, whereas what I have conceived is what?",
+   "terms": [
+    "الحقيقة",
+    "الواقع",
+    "لا متناهي"
+   ]
+  },
+  {
+   "start": 2593.72,
+   "end": 2608.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you cannot say, “God willing, it is reality itself.” No! It is impossible for it to be reality itself. I am speaking, of course, of the Real, exalted is He. Is that clear now, my dear friends?",
+   "terms": [
+    "الواقع",
+    "الحق تعالى"
+   ]
+  },
+  {
+   "start": 2608.72,
+   "end": 2617.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These, too, are some of the supporting indications for what? Some of the supporting indications for the second conception, provided that we say that the words…",
+   "terms": [
+    "الشواهد",
+    "التصور الثاني"
+   ]
+  },
+  {
+   "start": 2617.72,
+   "end": 2620.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 2620.72,
+   "end": 2631.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…mean the negation of the existential use of kana (kana al-tamma). Otherwise, if we say that “There is nothing like Him” [al-Shura 42:11] concerns the copulative use of kana (kana al-naqisa), would it still constitute evidence for the second conception or would it not? It would not, my dear friends.",
+   "terms": [
+    "كان التامة",
+    "كان الناقصة",
+    "التصور الثاني"
+   ]
+  },
+  {
+   "start": 2631.72,
+   "end": 2650.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third conception. What is the evidence for the third conception, my dear friends? The evidence for the third conception may well be, and God knows best, this blessed verse. Indeed, the evidence may well be confined to this verse alone. In which surah is it? In Surat al-Hadid.",
+   "terms": [
+    "التصور الثالث",
+    "سورة الحديد"
+   ]
+  },
+  {
+   "start": 2650.72,
+   "end": 2660.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The opening verses of Surat al-Hadid. The Exalted says in Surat al-Hadid, and pay close attention, the Exalted says,",
+   "terms": [
+    "سورة الحديد"
+   ]
+  },
+  {
+   "start": 2660.72,
+   "end": 2671.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is the First and the Last, the Manifest and the Hidden.” [al-Hadid 57:3]",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 2671.72,
+   "end": 2692.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you put your hand on anything in this world, and the Real is its first, its last, its outward aspect and its inward aspect, then do I exist or do I not exist?",
+   "terms": [
+    "الحق",
+    "أوله",
+    "ظاهره",
+    "باطنه"
+   ]
+  },
+  {
+   "start": 2692.72,
+   "end": 2705.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is this, my dear friend? What is this? Is it a book or is it not a book? Well, what shall I apply to it? The verse. What does it say? I apply it to this.",
+   "terms": [
+    "الآية"
+   ]
+  },
+  {
+   "start": 2705.72,
+   "end": 2716.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He is the First,” meaning in everything. “He is the Last,” in everything. “He is the Manifest,” in everything. “He is the Hidden,” in everything. [al-Hadid 57:3] So does this exist or does it not exist?",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 2716.72,
+   "end": 2731.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence some interpretations have held that things are illusion and imagination (wahm wa-khayal). Everything in the cosmos is illusion or imagination. They adduced the verse concerning the shadow as evidence. They said,",
+   "terms": [
+    "التفسيرات",
+    "وهم",
+    "خيال",
+    "آية الظل"
+   ]
+  },
+  {
+   "start": 2731.72,
+   "end": 2735.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Have you not considered your Lord, how He extends the shadow?” [al-Furqan 25:45]",
+   "terms": [
+    "مد الظل"
+   ]
+  },
+  {
+   "start": 2735.72,
+   "end": 2751.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is a shadow something positive that exists (amr wujudi), or is it a privation (amr 'adami)? A privation. I don't know whether that is clear. This is one of the interpretations. So what is everything? He.",
+   "terms": [
+    "الظل",
+    "أمر وجودي",
+    "أمر عدمي",
+    "التفسيرات"
+   ]
+  },
+  {
+   "start": 2751.72,
+   "end": 2768.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one interpretation. Another interpretation is the one I have put forward, this interpretation of mine. I said, “No, everything is He, but it is not His very essence (dhat). It is a part of what? Of this one existence (wujud).” Yes, anything you put your hand on is what?",
+   "terms": [
+    "التفسير",
+    "ذاته",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 2768.72,
+   "end": 2784.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is God. But does “It is God” mean His very essence? It is just like when you put your hand on any part of me. Does that mean my very essence? No. It may be my hand, it may be my face, it may be my eye. But is it me or someone other than me? No, it is me.",
+   "terms": [
+    "الله",
+    "ذاته",
+    "ذاتي"
+   ]
+  },
+  {
+   "start": 2784.72,
+   "end": 2795.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because whose hand is this hand? My hand. Whose eye is this eye? My eye. Whose face is this face? My face. Therefore,",
+   "terms": []
+  },
+  {
+   "start": 2795.72,
+   "end": 2799.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is the First, He is the Last, He is the Manifest, He is the Hidden.” [al-Hadid 57:3]",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 2799.72,
+   "end": 2804.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "Or, to put it another way, “Wherever you turn, there is the Face of God.” [al-Baqara 2:115]",
+   "terms": [
+    "فثم وجه الله"
+   ]
+  },
+  {
+   "start": 2804.72,
+   "end": 2812.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, is that clear? This is one of the indications supporting the account I have given, my dear friends.",
+   "terms": [
+    "الشواهد",
+    "التصوير"
+   ]
+  },
+  {
+   "start": 2812.72,
+   "end": 2816.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Wherever you turn, there is the Face of God.” [al-Baqara 2:115]",
+   "terms": [
+    "فثم وجه الله"
+   ]
+  },
+  {
+   "start": 2816.72,
+   "end": 2827.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is nothing other than… I do not mean “other than God.” His face, His hand, His eye. Hence the narrations. Go and read them now. What did the Commander of the Faithful (Amir al-Mu'minin) use to say? He says,",
+   "terms": [
+    "وجهه",
+    "يده",
+    "عينه",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 2827.72,
+   "end": 2833.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I am the hand of God… I am the eye of God… I am, I am, I am…” And so on. That settles the matter.",
+   "terms": [
+    "يد الله",
+    "عين الله"
+   ]
+  },
+  {
+   "start": 2833.72,
+   "end": 2841.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, you should be aware of this. Is this exclusive to the Commander of the Faithful, or is it not exclusive to him? Not at all. What, then, are all existent things?",
+   "terms": [
+    "أمير المؤمنين",
+    "الموجودات"
+   ]
+  },
+  {
+   "start": 2841.72,
+   "end": 2844.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Wherever you turn…” “Wherever you turn…” [al-Baqara 2:115]",
+   "terms": [
+    "أينما تولوا"
+   ]
+  },
+  {
+   "start": 2844.72,
+   "end": 2853.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is why you find in the Noble Qur'an, in a clear and explicit verse, what did He say at the beginning of Surat al-Hadid? After saying,",
+   "terms": [
+    "القرآن الكريم",
+    "سورة الحديد"
+   ]
+  },
+  {
+   "start": 2853.72,
+   "end": 2856.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is the First and the Last, the Manifest and the Hidden.” [al-Hadid 57:3]",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 2856.72,
+   "end": 2864.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He said, “And He is with you wherever you may be.” [al-Hadid 57:4]",
+   "terms": [
+    "وهو معكم أينما كنتم"
+   ]
+  },
+  {
+   "start": 2864.72,
+   "end": 2877.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am here. Is God with me or is He not with me? Now you say that this is a togetherness through knowledge (ma'iyya 'ilmiyya). No, no, no, absolutely not! He Himself is with me, because I am a part of this existence, or occupy the position of a part. It is like…",
+   "terms": [
+    "الله",
+    "معية علمية",
+    "الوجود",
+    "الجزء"
+   ]
+  },
+  {
+   "start": 2877.24,
+   "end": 2892.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is Zayd's self (nafs) his hand, or is it not his hand? No, it is not his hand, because his self is the reality of his being, and this is Zayd's hand. But wherever Zayd's hand is, is Zayd himself, in his reality, present or absent?",
+   "terms": [
+    "نفس زيد",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 2892.24,
+   "end": 2903.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He is with you wherever you may be.” [al-Hadid 57:4] “And He is with you wherever you may be.” [al-Hadid 57:4]",
+   "terms": [
+    "وهو معكم أينما كنتم"
+   ]
+  },
+  {
+   "start": 2903.24,
+   "end": 2906.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In everything!",
+   "terms": []
+  },
+  {
+   "start": 2906.24,
+   "end": 2913.24,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O You who have filled”—what?—“everything!”",
+   "terms": [
+    "يا من ملأت كل شيء"
+   ]
+  },
+  {
+   "start": 2913.24,
+   "end": 2926.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what kind of togetherness (ma'iyya) is this? Please let me finish the discussion. Just give me another couple of minutes, because next week I want to move on to another discussion, my dear friends. I mean tomorrow, pardon me. What kind of togetherness is this?",
+   "terms": [
+    "المعية"
+   ]
+  },
+  {
+   "start": 2926.24,
+   "end": 2941.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, we read in al-Ihtijaj that this togetherness does not entail a distinction through separation (baynuna 'azliyya). Rather, it entails a distinction of what kind? A distinction of attributes (baynuna sifatiyya).",
+   "terms": [
+    "الاحتجاج",
+    "المعية",
+    "بينونة عزلية",
+    "بينونة صفتية"
+   ]
+  },
+  {
+   "start": 2941.24,
+   "end": 2953.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The Imam, the Commander of the Faithful, said, “The distinction is a distinction of attribute, not a distinction of separation.”",
+   "terms": [
+    "أمير المؤمنين",
+    "بينونة صفة",
+    "بينونة عزلة"
+   ]
+  },
+  {
+   "start": 2953.24,
+   "end": 2965.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But elsewhere the Commander of the Faithful (peace be upon him) explained it much more clearly. In al-Saduq's al-Tawhid, in al-Saduq's al-Tawhid, look at how he explained it. He said,",
+   "terms": [
+    "أمير المؤمنين",
+    "توحيد الصدوق"
+   ]
+  },
+  {
+   "start": 2965.24,
+   "end": 2970.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He Himself is within things.”",
+   "terms": [
+    "داخل في الأشياء"
+   ]
+  },
+  {
+   "start": 2970.24,
+   "end": 2981.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the distinction were one of separation, would He be within things or outside them? What do you say? If the distinction meant that one was isolated from the other, would He be within or not? No, He would be outside.",
+   "terms": [
+    "بينونة عزلة",
+    "داخل",
+    "خارج"
+   ]
+  },
+  {
+   "start": 2981.24,
+   "end": 2987.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He is within things, but not as one thing is within another.”",
+   "terms": [
+    "داخل في الأشياء"
+   ]
+  },
+  {
+   "start": 2987.24,
+   "end": 2988.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not let that idea spring to mind.",
+   "terms": []
+  },
+  {
+   "start": 2988.24,
+   "end": 2990.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 2990.24,
+   "end": 2995.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And He is outside things, but not as one thing emerges from another.”",
+   "terms": [
+    "خارج من الأشياء"
+   ]
+  },
+  {
+   "start": 2995.24,
+   "end": 2999.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, a distinction through separation.",
+   "terms": [
+    "البينونة العزلية"
+   ]
+  },
+  {
+   "start": 2999.24,
+   "end": 3015.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And He is outside things, not as one thing is outside another. Glory be to Him who is thus, and no one else is thus!”",
+   "terms": [
+    "خارج من الأشياء",
+    "سبحان من هو هكذا"
+   ]
+  },
+  {
+   "start": 3015.24,
+   "end": 3024.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What else, my dear sir? Come now to Nahj al-Balagha, my dear friends. He (peace be upon him) says the very same thing in Nahj al-Balagha. Look at what he says. He says,",
+   "terms": [
+    "نهج البلاغة"
+   ]
+  },
+  {
+   "start": 3024.24,
+   "end": 3035.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He is with everything, without juxtaposition (muqarana), and is other than everything, without separation (muzayala).”",
+   "terms": [
+    "مع كل شيء",
+    "مقارنة",
+    "غير كل شيء",
+    "مزايلة"
+   ]
+  },
+  {
+   "start": 3035.24,
+   "end": 3045.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Muhammad 'Abduh says that what is meant by “without separation” is “without being set apart (mubayana).” In other words, is the distinction one of separation or not? No!",
+   "terms": [
+    "محمد عبده",
+    "المزايلة",
+    "المباينة",
+    "بينونة عزلة"
+   ]
+  },
+  {
+   "start": 3045.24,
+   "end": 3053.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He is within things without intermingling (mumazaja), and outside them without separation.”",
+   "terms": [
+    "داخل في الأشياء",
+    "ممازجة",
+    "مزايلة"
+   ]
+  },
+  {
+   "start": 3053.24,
+   "end": 3065.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there are dozens of such statements. Is it clear thus far? So what we have established thus far is that we believe... Just another couple of sentences.",
+   "terms": []
+  },
+  {
+   "start": 3065.24,
+   "end": 3086.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So how many conceptions have we arrived at so far? Well? At least three fundamental conceptions. And for all of them we found supporting evidence of what kind? What kind? Qur'anic evidence, and what other evidence? Evidence from narrations (riwayat).",
+   "terms": [
+    "تصويرات أصلية",
+    "شواهد قرآنية",
+    "شواهد روائية"
+   ]
+  },
+  {
+   "start": 3086.24,
+   "end": 3101.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which of them has probative authority (hujja)? What has probative authority? The answer, my dear friend, is that it is up to you and your evidence.",
+   "terms": [
+    "الحجة",
+    "دليلك"
+   ]
+  },
+  {
+   "start": 3101.24,
+   "end": 3104.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If your evidence leads you to the first conception,",
+   "terms": [
+    "التصور الأول"
+   ]
+  },
+  {
+   "start": 3104.24,
+   "end": 3106.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Call to the way of your Lord.” [al-Nahl 16:125]",
+   "terms": [
+    "ادع إلى سبيل ربك"
+   ]
+  },
+  {
+   "start": 3106.24,
+   "end": 3109.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it leads you to the second conception,",
+   "terms": [
+    "التصور الثاني"
+   ]
+  },
+  {
+   "start": 3109.24,
+   "end": 3112.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Call to the way of your Lord.” [al-Nahl 16:125]",
+   "terms": [
+    "ادع إلى سبيل ربك"
+   ]
+  },
+  {
+   "start": 3112.24,
+   "end": 3118.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it leads you to the third conception, with its numerous interpretations,",
+   "terms": [
+    "التصور الثالث",
+    "تفاسيره المتعددة"
+   ]
+  },
+  {
+   "start": 3118.24,
+   "end": 3121.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Call to the way of your Lord.” [al-Nahl 16:125]",
+   "terms": [
+    "ادع إلى سبيل ربك"
+   ]
+  },
+  {
+   "start": 3121.24,
+   "end": 3136.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And all of us, every one of us, are in the same boat, my dear sir. Are these conceptions of ours reality itself, or are they other than reality? All of them are other than reality! So on what grounds do you declare me an unbeliever and I declare you an unbeliever, my dear sir?",
+   "terms": [
+    "تصوراتنا",
+    "الواقع",
+    "تكفرني",
+    "أكفرك"
+   ]
+  },
+  {
+   "start": 3136.24,
+   "end": 3155.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On what grounds, my dear sir, do I raise the sword, whether the sword of iron or the sword of the legal opinion (fatwa), and slaughter you? On what grounds? Why do you declare one another unbelievers? And why do you denounce one another?",
+   "terms": [
+    "السيف",
+    "سيف الفتوى",
+    "يكفر",
+    "يذم"
+   ]
+  },
+  {
+   "start": 3155.24,
+   "end": 3170.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is why, God Almighty willing, when I get to that point... I swear by all that is due to you, I hold a conviction about which I have absolutely no doubt. There is no one who denies God.",
+   "terms": [
+    "منكر لله"
+   ]
+  },
+  {
+   "start": 3170.24,
+   "end": 3183.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, he denies which God? The one you describe. You posit a God with these particular attributes, and he says, “What is this God?” But what is there in his mind? Another God.",
+   "terms": [
+    "الإله",
+    "المواصفات",
+    "إله آخر"
+   ]
+  },
+  {
+   "start": 3183.24,
+   "end": 3197.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, let him call it prime matter (al-madda al-ula). Let him call it the cell that evolved through Darwinian evolution. Whatever he wants to call it, let him call it that. It is of no concern to me. What concerns me is that he believes in beginningless eternity (azaliyya). That settles the matter.",
+   "terms": [
+    "المادة الأولى",
+    "الخلية",
+    "تطور داروين",
+    "الأزلية"
+   ]
+  },
+  {
+   "start": 3197.24,
+   "end": 3216.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because our religious texts—pay close attention—our religious texts, and this is something I cannot impose on others, but our religious texts say that He is incapable of being what? Can He be denied, or can He not be denied? He absolutely cannot be denied.",
+   "terms": [
+    "نصوصنا الدينية",
+    "الإنكار"
+   ]
+  },
+  {
+   "start": 3216.24,
+   "end": 3227.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? He says, “Because I created him in this fashion.” Can he deny Me or can he not? He cannot.",
+   "terms": [
+    "خلقته",
+    "ينكرني"
+   ]
+  },
+  {
+   "start": 3227.24,
+   "end": 3239.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the atheist (mulhid) who does not believe in a God such as the one you and I believe in will say of these words, “This is superstitious nonsense. We do not believe any of this.” I am not addressing him. I am speaking to you, just you and me.",
+   "terms": [
+    "الملحد",
+    "الإله",
+    "كلام خرافي"
+   ]
+  },
+  {
+   "start": 3239.24,
+   "end": 3243.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am saying that once we have established His existence, He says, “I created you.”",
+   "terms": [
+    "نثبته",
+    "خلقتك"
+   ]
+  },
+  {
+   "start": 3243.24,
+   "end": 3252.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The primordial nature (fitra) bestowed by God, according to which He fashioned humankind. There is no altering God's creation.” [al-Rum 30:30]",
+   "terms": [
+    "فطرة الله",
+    "فطر الناس عليها",
+    "لا تبديل لخلق الله"
+   ]
+  },
+  {
+   "start": 3252.24,
+   "end": 3267.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles it. “I created you this way.” End of the matter. But what is your conception of this created being? It could be this conception, that conception, or a thousand other conceptions.",
+   "terms": [
+    "التصور",
+    "المخلوق"
+   ]
+  },
+  {
+   "start": 3267.24,
+   "end": 3274.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tomorrow, God willing, with God's permission, we shall begin discussing the classifications of what? Of the proofs for His existence (wujud).",
+   "terms": [
+    "تصانيف الأدلة",
+    "إثبات وجوده"
+   ]
+  },
+  {
+   "start": 3274.24,
+   "end": 3276.24,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3276.24,
+   "end": 3292.16,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

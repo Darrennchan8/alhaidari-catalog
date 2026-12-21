@@ -1,0 +1,2880 @@
+{
+ "id": "Cign6YQ4gmQ",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-21T01:40:39.433247Z",
+ "duration": 3956.73,
+ "chunks": 6,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 719.1135035,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T01:40:39.433247Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 719.1135035,
+   "end": 1442.0008275,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T01:40:39.433247Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 1442.0008275,
+   "end": 2161.4106575,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T01:40:39.433247Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 2161.4106575,
+   "end": 2879.6925284999998,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T01:40:39.433247Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 2879.6925284999998,
+   "end": 3598.8237074999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T01:40:39.433247Z",
+   "problem": null,
+   "segment_count": 52
+  },
+  {
+   "start": 3598.8237074999997,
+   "end": 3956.73,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T01:40:39.433247Z",
+   "problem": null,
+   "segment_count": 25
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music and sound effects]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 26.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. From Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 26.0,
+   "end": 28.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 28.0,
+   "end": 33.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 33.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing the classification of the arguments for establishing the existence (wujud) of God. We finished explaining the first approach, then explained the substance of the second approach, and then moved on to the third approach.",
+   "terms": [
+    "تصنيف",
+    "أدلة إثبات وجود الله",
+    "الطريق الأول",
+    "الطريق الثالث"
+   ]
+  },
+  {
+   "start": 58.0,
+   "end": 77.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Concerning the third approach, we said that it has a number of distinctive characteristics. The first characteristic of this approach—and I mean the approach, not the individual argument. What are we discussing? The approach, under which there may be several different arguments.",
+   "terms": [
+    "الطريق الثالث",
+    "الخصائص",
+    "الدليل",
+    "أدلة متعددة"
+   ]
+  },
+  {
+   "start": 77.0,
+   "end": 100.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first characteristic is that this approach begins with external reality (al-waqi' al-khariji). In contrast to what? In contrast to the second approach, which began with reality or with conceptualization (tasawwur)? With conceptualization. This is a fundamental difference between the second and third approaches.",
+   "terms": [
+    "الواقع الخارجي",
+    "التصور",
+    "الطريق الثاني",
+    "الطريق الثالث"
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 123.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third approach begins with the external reality before us, the observable, the sensibly perceptible reality before us. The second characteristic is that this approach is founded upon the law of causality (qanun al-sababiyya).",
+   "terms": [
+    "الواقع الخارجي",
+    "المشهود",
+    "المحسوس",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 123.0,
+   "end": 147.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What this means is that if an existing thing was previously nonexistent and then came into existence, what does it require? It requires a cause (sabab), it requires an explanatory cause ('illa), it requires a reason (dalil), and so forth. Call it whatever you wish.",
+   "terms": [
+    "الشيء الموجود",
+    "سبب",
+    "علة",
+    "دليل"
+   ]
+  },
+  {
+   "start": 147.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, here you are now, seated before me. I tell you that proposition A is such and such and such. Then this proposition is conveyed to your mind.",
+   "terms": [
+    "المطلب",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 185.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this have a cause, this transmission to your mind? In other words, having been ignorant, what have you become? Knowledgeable. Does that have a cause or does it have no cause? Before I spoke, were you knowledgeable or ignorant? Ignorant. After I spoke, what happened to you? Something came into existence in your mind. Does this require a cause or does it require no cause?",
+   "terms": [
+    "الانتقال",
+    "ذهنك",
+    "جاهلاً",
+    "عالماً"
+   ]
+  },
+  {
+   "start": 185.0,
+   "end": 198.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The law of causality states that if something did not exist and then came into existence, what does it require? It requires a cause.",
+   "terms": [
+    "قانون السببية",
+    "سبب"
+   ]
+  },
+  {
+   "start": 198.0,
+   "end": 214.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a statement, my dear friends, that is extremely useful. It comes from one of the leading contemporary atheists. And here is a maxim: take wisdom even from whom? From an atheist.",
+   "terms": [
+    "الملاحدة",
+    "الحكمة",
+    "الملحد"
+   ]
+  },
+  {
+   "start": 214.0,
+   "end": 219.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "For “wisdom is the believer's lost possession.”",
+   "terms": [
+    "الحكمة ضالة المؤمن"
+   ]
+  },
+  {
+   "start": 219.0,
+   "end": 240.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is this piece of wisdom. In the book al-'Ilm wa-Wujud Allah, by John Lennox, he quotes a statement, my dear friends, in his discussion, on page twenty-five. Here it is.",
+   "terms": [
+    "العلم ووجود الله",
+    "جون لينوكس"
+   ]
+  },
+  {
+   "start": 240.0,
+   "end": 267.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From whom does he quote it? From Richard Dawkins, the well-known atheist who is alive today, our contemporary. He says, “Whenever anyone tells you that something is true, I suggest that you ask him, ‘What is the evidence for that?’”",
+   "terms": [
+    "ريتشارد دوكنز",
+    "الملحد",
+    "حق",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 283.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, God exists, or God what? Does not exist. The hereafter exists, or the hereafter does not exist. He says, “I suggest.” This is hardly a suggestion in the sense that you have a choice. No!",
+   "terms": [
+    "الله",
+    "الآخرة",
+    "موجود",
+    "غير موجود"
+   ]
+  },
+  {
+   "start": 283.0,
+   "end": 303.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What he means is that the logic of human reasoning requires you, whenever someone tells you something, to ask him about what? About the evidence. A question. Let us ask Dawkins a question, my dear fellow. What is the relationship between the evidence and what? The truth of that proposition. Is there a relationship or is there no relationship?",
+   "terms": [
+    "التعقل الإنساني",
+    "دوكنز",
+    "الدليل",
+    "حقانية ذلك المطلب"
+   ]
+  },
+  {
+   "start": 303.0,
+   "end": 318.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he denies causality, is there a relationship or is there no relationship? There is no relationship. He must therefore accept that there is a necessary ontological connection between adducing evidence and accepting what? That for which the evidence has been adduced.",
+   "terms": [
+    "السببية",
+    "رابطة وجودية ضرورية",
+    "إقامة الدليل",
+    "قبول"
+   ]
+  },
+  {
+   "start": 318.0,
+   "end": 339.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if you deny the ontological, necessary, invariably binding causal relationship between cause and effect (al-sabab wa-l-musabbab), would one stone still rest upon another, or would it not? It would not.",
+   "terms": [
+    "العلاقة السببية",
+    "الوجودية",
+    "الضرورية اللزومية",
+    "السبب والمسبب"
+   ]
+  },
+  {
+   "start": 339.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, then, is an explicit declaration. An explicit declaration that the law of causality is a principle that is what? Taken for granted. It is impossible for an entity that did not previously exist and then came into existence to come into existence without a cause.",
+   "terms": [
+    "قانون السببية",
+    "أصل",
+    "مفروغ عنه",
+    "بلا سبب"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 374.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, what stands in opposition to causality? The existence of something without a cause, that is, chance (sudfa). I wonder whether that has become clear, my dear friends. Pay attention.",
+   "terms": [
+    "السببية",
+    "بلا سبب",
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 374.0,
+   "end": 395.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “I suggest that you ask him, ‘What is the evidence for that?’ And if he is unable to provide a satisfactory answer, I hope that you will think long and hard before believing a single word he says.”",
+   "terms": [
+    "الدليل",
+    "إجابة شافية",
+    "تصدق"
+   ]
+  },
+  {
+   "start": 395.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have no right to believe him if he cannot provide it, even if what he says is true and corresponds to what? To reality. For what is the criterion? The evidence, irrespective of whether or not the assertion corresponds to reality.",
+   "terms": [
+    "حق",
+    "الواقع",
+    "الدليل",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 411.0,
+   "end": 427.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you might say, “I maintain that God exists.” He asks, “What is the evidence?” I say, “I have no evidence. It is possible that God exists, and perhaps it will subsequently become clear that God exists.” This is the argument from probability (dalil al-ihtimal), which, God willing, we shall discuss later. It is one of the fundamental approaches to establishing what?",
+   "terms": [
+    "وجود الله",
+    "الدليل",
+    "دليل الاحتمال"
+   ]
+  },
+  {
+   "start": 427.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, it establishes the consequences of God's existence, not God's existence itself. This is one of the most important differences between the theory of probability (nazariyyat al-ihtimal) and these approaches. Probability does not establish God's existence. I do not mean Muhammad Baqir al-Sadr's theory of probability. No, no. I mean the possibility of His existence.",
+   "terms": [
+    "أثر وجود الله",
+    "نظرية الاحتمال",
+    "محمد باقر الصدر",
+    "احتمال وجوده"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 465.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if you have not established evidence of His nonexistence, there remains the possibility that God what? Exists. Does this possibility establish God's existence or does it not? It does not. But the consequences of God's existence are established. For if, in reality, God exists, and He has a hereafter, a Paradise and a Hell, can their consequences be averted or can they not?",
+   "terms": [
+    "العدم",
+    "آثار وجود الله",
+    "الآخرة",
+    "جنة ونار"
+   ]
+  },
+  {
+   "start": 465.0,
+   "end": 480.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it has consequences. It does not establish—what do I mean? I mean the practical dimension of establishing God's existence, as distinct from the theoretical dimension. This is one of the approaches that we shall discuss in detail later, God willing.",
+   "terms": [
+    "البعد العملي",
+    "إثبات وجود الله",
+    "البعد النظري"
+   ]
+  },
+  {
+   "start": 480.0,
+   "end": 499.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that we are now examining ways of classifying the arguments for establishing God's existence. Very good. Hence, my dear friends, I would like to pause over these two concepts. Commit them to memory for us, because our subsequent arguments generally will depend upon understanding these two terms.",
+   "terms": [
+    "تصنيف",
+    "أدلة إثبات وجود الله",
+    "المقولتين",
+    "المفردتين"
+   ]
+  },
+  {
+   "start": 499.0,
+   "end": 517.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first term is causality. What is meant by causality? The second term is what stands in opposition to causality. And what is that? Chance.",
+   "terms": [
+    "السببية",
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 517.0,
+   "end": 532.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In broad outline, of course. We do not wish to delve into the subject, because it calls for an extensive discussion, and entire books have been written explaining what is meant by what? By causality, my dear friends. As for the first term, namely causality, my dear friends,",
+   "terms": [
+    "السببية"
+   ]
+  },
+  {
+   "start": 532.0,
+   "end": 552.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "there are two schools of thought concerning whether to accept causality. The first maintains that every entity that was nonexistent and then came into existence requires what? A cause.",
+   "terms": [
+    "السببية",
+    "موجود",
+    "معدوماً",
+    "سبب"
+   ]
+  },
+  {
+   "start": 552.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the philosophical school of thought. When I say the philosophical school, I do not mean specifically the Islamic school. I mean Islamic philosophy, Christian philosophy, and what other philosophy? Jewish philosophy. In other words, this is the rational approach. That is all.",
+   "terms": [
+    "الاتجاه الفلسفي",
+    "الاتجاه الإسلامي",
+    "الفلسفي المسيحي",
+    "الاتجاه العقلي"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 588.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Opposed to this school of thought, my dear friends, opposed to this school, there is another school which says—and this is, of course, founded upon the premise that whatever is not perceptible to the senses does not exist.",
+   "terms": [
+    "محسوساً",
+    "موجوداً"
+   ]
+  },
+  {
+   "start": 588.0,
+   "end": 604.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You will recall that one of the theories concerning the conception of God maintained that whatever is not a body (jism) does not exist. We read a passage from Ibn Taymiyya stating that if something is a body, it exists, and whatever is not a body does not exist.",
+   "terms": [
+    "تصور الله",
+    "جسم",
+    "ابن تيمية",
+    "موجود"
+   ]
+  },
+  {
+   "start": 604.0,
+   "end": 621.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This school of thought likewise says the following. Can causality be apprehended through the senses, or can it not be apprehended through the senses? It cannot. Indeed, all that you apprehend is the conjunction (iqtiran) of two phenomena.",
+   "terms": [
+    "السببية",
+    "الحواس",
+    "الاقتران",
+    "ظاهرتين"
+   ]
+  },
+  {
+   "start": 621.0,
+   "end": 633.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? It means that when you light a fire and then put something in it and it burns, what do you observe? Fire and what? The burning of the object.",
+   "terms": [
+    "النار",
+    "احتراق الشيء"
+   ]
+  },
+  {
+   "start": 633.0,
+   "end": 648.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But as for this being the actual ontological causal connection between the fire and the burning, can this be seen or can it not? Is it perceptible to the senses or imperceptible? Imperceptible. Therefore, it does not exist.",
+   "terms": [
+    "السبب الوجودي الواقعي",
+    "النار",
+    "الاحتراق",
+    "غير محسوس"
+   ]
+  },
+  {
+   "start": 648.0,
+   "end": 671.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a discussion related to epistemology (nazariyyat al-ma'rifa). Can one believe in what is not perceptible to the senses, or can one not? God willing, when we examine some of the theories of David Hume, or David Hume, my dear fellow, who died in 1776 CE, for he is among those who deny which law? The law of causality.",
+   "terms": [
+    "نظرية المعرفة",
+    "محسوساً",
+    "ديفيد هيوم",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 671.0,
+   "end": 692.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, which school of thought are we discussing? The first, as opposed to the school that denies causality. This demonstration (burhan), or this third approach, is founded upon belief in the law of causality and the law of causal dependence ('illiyya). We also alluded to this yesterday.",
+   "terms": [
+    "البرهان",
+    "الطريق الثالث",
+    "قانون السببية",
+    "قانون العلية"
+   ]
+  },
+  {
+   "start": 692.0,
+   "end": 711.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first point. Now, among those who affirm causality, that is, those who have accepted the law of causality, is this law an a priori proposition (qadiyya qabliyya) in human reason ('aql), or is it an inductive, a posteriori proposition (qadiyya istiqra'iyya ba'diyya) in human reason? Which of the two?",
+   "terms": [
+    "قانون السببية",
+    "قضية قبلية",
+    "العقل الإنساني",
+    "قضية استقرائية بعدية"
+   ]
+  },
+  {
+   "start": 711.0,
+   "end": 719.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, before we undertake any experiment whatsoever, what does reason believe?",
+   "terms": [
+    "تجربة",
+    "العقل"
+   ]
+  },
+  {
+   "start": 719.11,
+   "end": 742.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? In the law of causality (sababiyya). This is the Aristotelian position and that of his followers. By contrast, there is another position that says, “No, the law of causality is an inductive proposition (qadiyya istiqra'iyya).” That is, through induction (istiqra'), we arrived at the conclusion that every effect requires what? A cause.",
+   "terms": [
+    "قانون السببية",
+    "الاتجاه الأرسطي",
+    "قضية استقرائية",
+    "الاستقراء"
+   ]
+  },
+  {
+   "start": 742.11,
+   "end": 762.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what our teacher, the martyr al-Sadr, attempts to argue in al-Usus al-Mantiqiyya. What kind of law is it? An inductive law, not an a priori law. The terms used here are “a priori” (qabli) and “a posteriori” (ba'di). This is not the place to discuss that now. This disagreement is internal to those who believe in the law of causality. It does not extend beyond them.",
+   "terms": [
+    "الشهيد الصدر",
+    "الأسس المنطقية",
+    "قبلي",
+    "بعدي"
+   ]
+  },
+  {
+   "start": 762.11,
+   "end": 777.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the first classification, the disagreement concerned whether to accept it or reject it. In the second classification, where does the disagreement lie? Among those who affirm causality, my dear friends.",
+   "terms": [
+    "التقسيم الأول",
+    "التقسيم الثاني",
+    "السببية"
+   ]
+  },
+  {
+   "start": 777.11,
+   "end": 795.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. What is the content of this law? This is very important, my dear friends. Pay attention. What is its content? What does causality mean in the first place? Causality, my dear friends, means necessary entailment (luzum), necessity (darura). Is necessity something perceptible to the senses or imperceptible?",
+   "terms": [
+    "السببية",
+    "اللزوم",
+    "الضرورة",
+    "محسوس"
+   ]
+  },
+  {
+   "start": 795.11,
+   "end": 816.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Imperceptible, because it is a rational concept, a concept apprehended by the intellect and not sensed in the external world. It is necessary entailment. If this exists, what must necessarily exist? That.",
+   "terms": [
+    "مفهوم عقلاني",
+    "اللزوم",
+    "يدرك",
+    "يحس"
+   ]
+  },
+  {
+   "start": 816.11,
+   "end": 836.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To bring the point closer to your minds, my dear friends, take the example of four and evenness (zawjiyya). If the number is four, what then? Is it possible that it is even and also possible that it is odd, or must it necessarily be even? Which of the two?",
+   "terms": [
+    "الأربعة",
+    "الزوجية",
+    "زوجاً",
+    "فرداً"
+   ]
+  },
+  {
+   "start": 836.11,
+   "end": 856.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this necessary entailment is not there for me to see, my dear sir. I may see the four, in the form of the things counted in the external world, four books, my dear sir. Those are the things counted. As for evenness, I can also see the pair externally. But that this is a logical concomitant (lazim mantiqi) which it is impossible to separate from four—",
+   "terms": [
+    "اللزوم",
+    "المعدودات الخارجية",
+    "الزوجية",
+    "لازم منطقي"
+   ]
+  },
+  {
+   "start": 856.11,
+   "end": 874.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that something sensible or intelligible? Intelligible (ma'qul), my dear friends. Causality is necessary entailment, my dear friends. What is causality? It is not mere possibility (jawaz), where something may or may not happen.",
+   "terms": [
+    "محسوس",
+    "معقول",
+    "السببية",
+    "جواز"
+   ]
+  },
+  {
+   "start": 874.11,
+   "end": 892.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the cause exists, what must necessarily exist? The effect. And if the effect exists, what must it necessarily have? A cause that brought it into existence. There is a necessary correlation (talazum) here, my dear friends.",
+   "terms": [
+    "السبب",
+    "المسبب",
+    "تلازم"
+   ]
+  },
+  {
+   "start": 892.11,
+   "end": 914.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If a figure is a triangle, what does it have? Its angles add up to a hundred and eighty what? Degrees. Could they add up to a hundred and ninety or a hundred and seventy, my dear sir? No, that is impossible. If it is a triangle, what must its angles necessarily add up to? A hundred and eighty.",
+   "terms": [
+    "مثلث",
+    "زواياه",
+    "محال"
+   ]
+  },
+  {
+   "start": 914.11,
+   "end": 937.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if they do not add up to a hundred and eighty, is it still a triangle or is it no longer a triangle? It cannot be a triangle whose angles do not add up to a hundred and eighty. That would entail a contradiction (tanaqud). This is what is meant by what? By causality. Is that clear now? Is it clear what is meant by rational causality or philosophical causality? Call it whatever you wish.",
+   "terms": [
+    "التناقض",
+    "السببية العقلانية",
+    "السببية الفلسفية"
+   ]
+  },
+  {
+   "start": 937.11,
+   "end": 959.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, sometimes we cite particular instances (masadiq)—pay close attention—without paying attention to the characteristics of causality. Fire is a cause of burning. Does that mean that fire can be present while burning is absent, or is that impossible?",
+   "terms": [
+    "مصاديق",
+    "خصائص السببية",
+    "النار",
+    "الإحراق"
+   ]
+  },
+  {
+   "start": 959.11,
+   "end": 965.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say? Is it possible?",
+   "terms": []
+  },
+  {
+   "start": 965.11,
+   "end": 966.11,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It is impossible.",
+   "terms": []
+  },
+  {
+   "start": 966.11,
+   "end": 987.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, if we suppose that fire is the cause of burning in the same way that evenness is a necessary concomitant of four, can there then be a fire that does not burn, or not? So what happened in the case of Abraham, my dear sir?",
+   "terms": [
+    "النار",
+    "الإحراق",
+    "الزوجية",
+    "إبراهيم"
+   ]
+  },
+  {
+   "start": 987.11,
+   "end": 1002.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was it fire or was it not fire? The answer is that you have two alternatives. Either you say that fire is not an existential cause (sabab wujudi) of burning, as evidenced by the fact that God created it in such a way that it could be fire without what?",
+   "terms": [
+    "النار",
+    "سبباً وجودياً",
+    "الإحراق",
+    "الله"
+   ]
+  },
+  {
+   "start": 1002.11,
+   "end": 1021.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Without burning. That is possible. So it retained its character as fire, yet what happened? God did not will it to burn, by God's command. But if you say that it is like evenness and four, then it can no longer remain fire. It turns into coolness and what? And safety.",
+   "terms": [
+    "الإحراق",
+    "الزوجية",
+    "الأربعة",
+    "برد وسلام"
+   ]
+  },
+  {
+   "start": 1021.11,
+   "end": 1044.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It can no longer be fire without being what? Without being something that burns. So, in this discussion, do not let your mind turn to particular instances. Where should we confine ourselves? To the universal concept (mafhum kulli). At the level of the universal concept, it is inconceivable that there should be something that needs a cause and yet has what? No cause. That is impossible.",
+   "terms": [
+    "المصاديق",
+    "المفهوم الكلي",
+    "سبب",
+    "محال"
+   ]
+  },
+  {
+   "start": 1044.11,
+   "end": 1059.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear now. This is established either by an a priori proof, as Aristotelian logic maintains, or by an inductive proof, as what maintains? The logic of induction. Is that clear so far?",
+   "terms": [
+    "دليل قبلي",
+    "المنطق الأرسطي",
+    "دليل استقرائي",
+    "منطق الاستقراء"
+   ]
+  },
+  {
+   "start": 1059.11,
+   "end": 1083.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. What is the subject (mawdu') of the law of causality? This is one of the commonly encountered fallacies (mughalatat). Some people have imagined that every existent (mawjud) needs what? A cause.",
+   "terms": [
+    "موضوع قانون السببية",
+    "المغالطات",
+    "موجود",
+    "سبب"
+   ]
+  },
+  {
+   "start": 1083.11,
+   "end": 1102.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you say to him, “I exist, and therefore I need what? A cause.” Well, the one who created me is also my cause. What is he, too? What? An existent. So what does he need? And suppose the causal chain (silsilat al-sababiyya) continues. Whom does it reach?",
+   "terms": [
+    "موجود",
+    "سبب",
+    "سلسلة السببية"
+   ]
+  },
+  {
+   "start": 1102.11,
+   "end": 1117.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Creator. I am not saying “Allah,” but the deity. A question. Does he exist or does he not exist? He exists. So what does he, too, need? A cause. Does the matter come to an end or does it not? It does not come to an end.",
+   "terms": [
+    "الخالق",
+    "الله",
+    "الإله",
+    "سبب"
+   ]
+  },
+  {
+   "start": 1117.11,
+   "end": 1139.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does the law of causality solve the problem and establish the existence (wujud) of God for us, or does it fail to establish it? Because ultimately you arrive at the deity, or the Creator, and what does he, too, need? This is precisely the difficulty that confronted Hawking, my dear friends, in his book.",
+   "terms": [
+    "قانون السببية",
+    "وجود الله",
+    "الخالق",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 1139.11,
+   "end": 1159.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stephen Hawking, my dear sir, the well-known physicist who passed away some time ago, the one who was paralyzed, my dear sir, who used to sit on that thing. His scientific standing was very high indeed, because who had previously occupied the chair in physics that he held? Newton, my dear sir.",
+   "terms": [
+    "ستيفن هوكينغ",
+    "الفيزياء",
+    "نيوتن"
+   ]
+  },
+  {
+   "start": 1159.11,
+   "end": 1178.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He was also buried alongside these figures, my dear sir. A great intellect, for he was the proponent of the theory of black holes, my dear sir. In any case, in his book al-Tasmim al-'Azim, my dear friends, there on page 206, my dear friends—",
+   "terms": [
+    "نظرية الثقوب السود",
+    "التصميم العظيم"
+   ]
+  },
+  {
+   "start": 1178.11,
+   "end": 1193.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Tasmim al-'Azim, page 206. He says, “We have a set of questions. Why is there something rather than nothing?”",
+   "terms": [
+    "التصميم العظيم",
+    "شيء",
+    "لا شيء"
+   ]
+  },
+  {
+   "start": 1193.11,
+   "end": 1206.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do we now find that things exist or that they do not exist? Well, why were they not nonexistent? Why? Why did they come into existence? What stands opposite existence? Nonexistence ('adam). Originally, it was all nonexistence. Something came into existence.",
+   "terms": [
+    "الوجود",
+    "عدم"
+   ]
+  },
+  {
+   "start": 1206.11,
+   "end": 1226.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Some may contend that the answer to those questions is that there is a deity who chose to create the universe in this manner and with these laws. And it is reasonable to ask...” Pay close attention. What do you ask?",
+   "terms": [
+    "إله",
+    "خلق الكون",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 1226.11,
+   "end": 1242.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Who or what created the universe?” “Who created the universe?” means that the creator is a rational being. “Who” (man). But if we say, “What created the universe?” that means the creator is what?",
+   "terms": [
+    "من",
+    "ما",
+    "خلق الكون",
+    "عاقل"
+   ]
+  },
+  {
+   "start": 1242.11,
+   "end": 1262.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Matter. Blind matter. Is it rational or nonrational? For “who” is used for rational beings and “what” for nonrational beings. That is why he says, “It is reasonable to ask who or what created the universe.”",
+   "terms": [
+    "المادة العمياء",
+    "العاقل",
+    "غير العاقل",
+    "الكون"
+   ]
+  },
+  {
+   "start": 1262.11,
+   "end": 1281.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You may answer me, you the theist (ilahi), you who believe in the existence of a deity. “But if the answer is the deity”—ultimately you say that the Creator is the deity—“then the question will turn into the following question. And who created God?”",
+   "terms": [
+    "الإلهي",
+    "وجود الإله",
+    "الخالق",
+    "من خلق الله"
+   ]
+  },
+  {
+   "start": 1281.11,
+   "end": 1297.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is the problem resolved or is it not resolved? What is this conception based on? What is this question based on? That every existent needs what? A cause.",
+   "terms": [
+    "التصور",
+    "موجود",
+    "سبب"
+   ]
+  },
+  {
+   "start": 1297.11,
+   "end": 1318.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like saying that every four is, in its very essence, what? Even. Every triangle, by its very essence—can that property be separated from it or not? This man is saying that in the very essence of every existent there is a need for what? What does it need? A cause.",
+   "terms": [
+    "أربعة",
+    "زوج",
+    "مثلث",
+    "ذات كل موجود"
+   ]
+  },
+  {
+   "start": 1318.11,
+   "end": 1338.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “So you who subscribe to the theory of causality, have you resolved the difficulty or have you not? Well? You have not resolved the difficulty. You have merely moved it from one place to what? To another place.” For when you reach the Creator, we ask the same question about the Creator. Does the questioning stop or does it not? It does not stop.",
+   "terms": [
+    "نظرية السببية",
+    "الإشكال",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 1338.11,
+   "end": 1358.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear sir, you have money in your pocket. Where did it come from? He says, “My father gave it to me.” Now to whom do we transfer the question? Your father. Where did your father get it from? Well? You give a cause. To whom do we transfer the question?",
+   "terms": [
+    "سبب"
+   ]
+  },
+  {
+   "start": 1358.11,
+   "end": 1376.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A third person, a fourth, a fifth. Is the problem resolved or is it not? It is not resolved. So what is it that you cannot establish through the law of causality? What can you not establish? A deity who has no need of a cause.",
+   "terms": [
+    "قانون السببية",
+    "الإله",
+    "سبب"
+   ]
+  },
+  {
+   "start": 1376.11,
+   "end": 1388.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You want to establish for us a deity who is what? Without a cause. This contradicts your own law that every existent needs a cause.",
+   "terms": [
+    "إله",
+    "بلا سبب",
+    "نقض",
+    "كل موجود"
+   ]
+  },
+  {
+   "start": 1388.11,
+   "end": 1408.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I remember last year, when I mentioned this issue, I said, God willing, that had this man come to the subject having studied philosophy thoroughly, my dear sir, he would have known that those who affirm the law of causality do not say that every existent needs what? A cause.",
+   "terms": [
+    "الفلسفة",
+    "قانون السببية",
+    "كل موجود",
+    "سبب"
+   ]
+  },
+  {
+   "start": 1408.11,
+   "end": 1423.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we spoke of yesterday. What kind of conception? A correct conception (tasawwur) of the law. If you do not conceive of the law correctly, it can sometimes lead you into truly disastrous scholarly errors.",
+   "terms": [
+    "تصور صحيح",
+    "القانون",
+    "مهالك علمية"
+   ]
+  },
+  {
+   "start": 1423.11,
+   "end": 1442.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The person making this argument imagined that every existent needs a cause, just as every four is what? Even. Yet those who affirm the law of causality, whether they regard it as a priori or a posteriori, say that if a thing is...",
+   "terms": [
+    "كل موجود",
+    "قانون السببية",
+    "قبلياً",
+    "بعدياً"
+   ]
+  },
+  {
+   "start": 1442.0,
+   "end": 1460.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…nonexistent and then comes into existence, what does it need? A cause (sabab). If that is not the case, does it need a cause or does it not need a cause?",
+   "terms": [
+    "معدوماً",
+    "سبب"
+   ]
+  },
+  {
+   "start": 1460.0,
+   "end": 1481.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me. Stay with me. For that thing which has not undergone two successive states, a state of nonexistence ('adam) and a state of existence (wujud), admits of two possibilities. Pay attention. Either it is nonexistent. Does it need a cause to be nonexistent? No.",
+   "terms": [
+    "العدم",
+    "الوجود",
+    "حالتان",
+    "معدوماً"
+   ]
+  },
+  {
+   "start": 1481.0,
+   "end": 1504.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or it has existed from all eternity (azal), from the very outset of existence. Does it need a cause or does it not need a cause? Why does it need no cause? Because the cause would seek to bring it into existence, whereas we are assuming that it is what? Already existent! Please consider this carefully. It exists! So the cause would bring an existent into existence. That would amount to what? Bringing about what is already the case (tahsil al-hasil).",
+   "terms": [
+    "الأزل",
+    "الموجود",
+    "السبب",
+    "تحصيل الحاصل"
+   ]
+  },
+  {
+   "start": 1504.0,
+   "end": 1529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This cause seeks to bring what into existence? That which already exists! For, on our assumption, is its existence preceded by nonexistence or not preceded by nonexistence? It is not preceded by nonexistence. So the cause seeks to bring it into existence when it is what? When it already exists. That amounts to bringing about what is already the case.",
+   "terms": [
+    "الموجود",
+    "مسبوق بالعدم",
+    "تحصيل الحاصل"
+   ]
+  },
+  {
+   "start": 1529.0,
+   "end": 1547.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear? Now, when can a cause bring something into existence? When it is nonexistent and it wishes, or it is willed for it, to come into existence. Then what does it need? What? A cause.",
+   "terms": [
+    "السبب",
+    "معدوماً",
+    "يوجد"
+   ]
+  },
+  {
+   "start": 1547.0,
+   "end": 1567.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is the subject (mawdu') of this principle? What is its subject? The existent as such, or the existent with the qualification that it must have been preceded by what? By nonexistence. Which of the two?",
+   "terms": [
+    "القاعدة",
+    "الموضوع",
+    "الموجود",
+    "مسبوقاً بالعدم"
+   ]
+  },
+  {
+   "start": 1567.0,
+   "end": 1587.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we arrive at an existent that is not preceded by nonexistence, does the question remain, or does it cease to arise? It ceases to arise, because the question is, what is the cause of an existent preceded by what? By nonexistence.",
+   "terms": [
+    "موجود",
+    "العدم",
+    "السبب"
+   ]
+  },
+  {
+   "start": 1587.0,
+   "end": 1603.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for an existent that is not preceded by nonexistence, does this question arise in its case or not? It is a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu').",
+   "terms": [
+    "غير مسبوق بالعدم",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 1603.0,
+   "end": 1622.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I know this discussion is profound and subtle, but I hope, God willing, that our dear friends will follow it as best they can. Look, my dear friends, just by way of illustration, is this vessel of water on the table now or is it not? It is not. It is not here. But suppose this vessel of water comes to be where? On the table.",
+   "terms": [
+    "إناء الماء",
+    "المنضدة"
+   ]
+  },
+  {
+   "start": 1622.0,
+   "end": 1642.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was this preceded by nonexistence or not? That is, just one minute ago, was it there or was it not there? It was not there. So we ask, how did it move from here to here? But suppose that from the very outset, as soon as the table existed, this was its place right here. Would we still ask how it came to be here, or would we not ask?",
+   "terms": [
+    "مسبوق بالعدم",
+    "المنضدة"
+   ]
+  },
+  {
+   "start": 1642.0,
+   "end": 1665.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why would we not ask? Because it is there! It was not absent and then came to be there. If you were poor and then became what? What? Rich. Whatever kind of wealth it might be, material wealth, a wealth of knowledge, existential wealth, whatever it might be, whatever it might be.",
+   "terms": [
+    "فقيراً",
+    "غنى مادي",
+    "غنى علمي",
+    "غنى وجودي"
+   ]
+  },
+  {
+   "start": 1665.0,
+   "end": 1684.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then we are entitled to ask, what caused you to pass from poverty to wealth? But suppose that from all eternity, which has no beginning, I have been what? Rich. Would I still ask how I became rich, or would I not ask?",
+   "terms": [
+    "الفقر",
+    "الغنى",
+    "الأزل"
+   ]
+  },
+  {
+   "start": 1684.0,
+   "end": 1705.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If I did ask, would my question be valid or invalid? The question itself is meaningless. For when was I ever without wealth for you to ask me how I became what? Rich!",
+   "terms": [
+    "السؤال",
+    "غنياً"
+   ]
+  },
+  {
+   "start": 1705.0,
+   "end": 1721.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear, my dear friends, or not? Is this point clear? That is why, look, the very point I have spent the last ten minutes trying to explain is pinpointed by the Commander of the Faithful (peace be upon him), Ibn Abi Talib (peace be upon him), in this statement. Pay close attention.",
+   "terms": [
+    "أمير المؤمنين",
+    "ابن أبي طالب"
+   ]
+  },
+  {
+   "start": 1721.0,
+   "end": 1738.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In Nahj al-Balagha, my dear friends, in sermon 185, my dear friends, in Nahj al-Balagha, sermon 185, which is well known for its treatment of divine unity (tawhid), on divine unity. This sermon brings together fundamental principles of knowledge in a way that no other…",
+   "terms": [
+    "نهج البلاغة",
+    "الخطبة مئة وخمسة وثمانين",
+    "التوحيد",
+    "أصول العلم"
+   ]
+  },
+  {
+   "start": 1738.0,
+   "end": 1751.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, I do not wish to say that this is my proof, lest someone say to me, “Sayyid, how can you adduce Nahj al-Balagha as evidence? Our discussion is rational.” No, no. I want to say that the Imam drew attention to this rational point.",
+   "terms": [
+    "نهج البلاغة",
+    "الدليل",
+    "الإمام",
+    "الأمر العقلاني"
+   ]
+  },
+  {
+   "start": 1751.0,
+   "end": 1777.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose we find in a narration (riwaya) that the Imam (peace be upon him) says that two plus two makes four and that four is inseparable from evenness. I say, “And the proof is what the Commander of the Faithful said.” Is this an argument based on a narration? No! This is a rational matter. The Imam or the Qur'an drew attention to what? To this.",
+   "terms": [
+    "رواية",
+    "الزوجية",
+    "أمير المؤمنين",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 1777.0,
+   "end": 1800.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not wish to use the words of the Commander of the Faithful, Ali ibn Abi Talib, in Nahj al-Balagha as my proof. No. What do I want to do? To say that this explanation, this subtle rational point which reason ('aql) accepts, also occurs in whose words? In the words of Ali ibn Abi Talib, the Commander of the Faithful. He said, pay close attention, he said, listen carefully,",
+   "terms": [
+    "علي بن أبي طالب",
+    "نهج البلاغة",
+    "العقل",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1800.0,
+   "end": 1805.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“His being preceded all times.”",
+   "terms": [
+    "سبق الأوقات كونه"
+   ]
+  },
+  {
+   "start": 1805.0,
+   "end": 1825.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, His being and His existence. His being precedes what? If times preceded His being, He would need a cause. Take you and me, for example. A hundred years ago, did we exist or not? And now, what are we? We exist. So did time precede my existence or did it not?",
+   "terms": [
+    "كونه",
+    "وجوده",
+    "الأوقات",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 1825.0,
+   "end": 1847.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then I can be asked, how did you come into existence? What was the cause of what? But if time did not precede my being, would the question still be asked or would it not? When does one ask, “What is the cause?” When time precedes my being. The next phrase. He said,",
+   "terms": [
+    "الوقت",
+    "كوني",
+    "السبب"
+   ]
+  },
+  {
+   "start": 1847.0,
+   "end": 1851.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And His existence preceded nonexistence.”",
+   "terms": [
+    "والعدم وجوده"
+   ]
+  },
+  {
+   "start": 1851.0,
+   "end": 1867.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, His existence preceded nonexistence. What about you and me? Did our existence precede nonexistence, or did our nonexistence precede existence? Which of the two?",
+   "terms": [
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1867.0,
+   "end": 1889.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take any existent you can point to in the material world ('alam al-madda). It was not, and then it was. So what do we ask about? The cause. But if it is established that it was not preceded by nonexistence, then what? Do we still ask about the cause of its existence, or do we not?",
+   "terms": [
+    "الموجود",
+    "عالم المادة",
+    "السبب",
+    "مسبوقاً بالعدم"
+   ]
+  },
+  {
+   "start": 1889.0,
+   "end": 1912.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, those who recognized this law of causality (qanun al-sababiyya), in order to block the theists' path to proving the existence of the knowing, wise Creator, said, “Is matter preceded by nonexistence or not preceded by nonexistence?” Is it preceded or not? It is not preceded! So do not ask us who brought matter into existence.",
+   "terms": [
+    "قانون السببية",
+    "الإلهيين",
+    "الخالق العالم الحكيم",
+    "المادة"
+   ]
+  },
+  {
+   "start": 1912.0,
+   "end": 1927.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If matter did not exist and then came into existence, what would you be entitled to ask? What was the cause of its existence?",
+   "terms": [
+    "المادة",
+    "سبب وجودها"
+   ]
+  },
+  {
+   "start": 1927.0,
+   "end": 1947.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now this is where scientific, astronomical and physical inquiry comes in, to see whether matter is eternal (azaliyya) or whether matter is what? What? Temporally originated (haditha). Suppose it is established that matter is what? Scientifically established that matter is what? Eternal.",
+   "terms": [
+    "البحث العلمي",
+    "المادة",
+    "أزلية",
+    "حادثة"
+   ]
+  },
+  {
+   "start": 1947.0,
+   "end": 1963.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then we can no longer prove it. This route is no longer available. The law of causality cannot prove the existence of God. It proves the existence of what? Something eternal! And as for this eternity, you say it belongs to God, while he says it belongs to what? Matter.",
+   "terms": [
+    "قانون السببية",
+    "الإله",
+    "الأزلية",
+    "المادة"
+   ]
+  },
+  {
+   "start": 1963.0,
+   "end": 1980.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is a useful step, mind you, because we have been able to take one step together with the atheist (mulhid), namely that there must be an existent that is what? Eternal. Well done, well done, well done. Has that become clear, my dear friends?",
+   "terms": [
+    "الملحد",
+    "موجود أزلي"
+   ]
+  },
+  {
+   "start": 1980.0,
+   "end": 2001.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if modern science itself, the natural sciences themselves, say that matter cannot be what? Eternal. Then here again comes the scientific angel of death, my dear sir, causality! It says, “Then who brought matter into existence?”",
+   "terms": [
+    "العلم الحديث",
+    "العلوم الطبيعية",
+    "المادة",
+    "السببية"
+   ]
+  },
+  {
+   "start": 2001.0,
+   "end": 2015.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is it clear, my dear friends? Is the progression of the argument clear to you, my dear friends? Good. Stay with me, my dear friends. Stay with me.",
+   "terms": [
+    "تسلسل البحث"
+   ]
+  },
+  {
+   "start": 2015.0,
+   "end": 2029.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this fallacy (mughalata) that has been put forward, the claim that every existent needs a cause, does it stand up or does it not? What, then, is the correct formulation?",
+   "terms": [
+    "المغالطة",
+    "كل موجود",
+    "سبب"
+   ]
+  },
+  {
+   "start": 2029.0,
+   "end": 2047.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not use the term “contingent” (mumkin). Once you use the term “contingent,” you now have to explain what you mean by contingent. Is it contingency of quiddity (imkan mahawi) or existential contingency (imkan wujudi)? I could have used the term “contingent.” But how did I put it? I said, “Preceded by nonexistence or not preceded by nonexistence.” Of course I know, my dear sir, about contingency of quiddity or contingency by virtue of temporal origination (imkan huduthi).",
+   "terms": [
+    "ممكن",
+    "الإمكان الماهوي",
+    "إمكان وجودي",
+    "الإمكان الحدوثي"
+   ]
+  },
+  {
+   "start": 2047.0,
+   "end": 2065.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why Muhammad Baqir al-Sadr (may God sanctify his soul), our teacher Muhammad Baqir al-Sadr, in his book Falsafatuna, my dear friends, on page 348, says, “Why do existents, or things, need a cause ('illa)?”",
+   "terms": [
+    "محمد باقر الصدر",
+    "فلسفتنا",
+    "الموجودات",
+    "علة"
+   ]
+  },
+  {
+   "start": 2065.0,
+   "end": 2081.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Had he used the term “existents,” it would have been more precise, because the term “thing” can also apply to what is nonexistent, my dear friends. Is nonexistence a thing? Is the nonexistent a thing or is it not a thing? Yes, it is a thing, my dear sir, but a thing in the order of objective reality (nafs al-amr).",
+   "terms": [
+    "الموجودات",
+    "الشيء",
+    "المعدوم",
+    "نفس أمري"
+   ]
+  },
+  {
+   "start": 2081.0,
+   "end": 2098.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why the precise formulation is, “Why do what? Existents need a cause?” He says, “It is the answer to this question. Why do things need causes and explanatory grounds (asbab wa-'ilal), such that they cannot exist without them?",
+   "terms": [
+    "الموجودات",
+    "علة",
+    "أسباب وعلل"
+   ]
+  },
+  {
+   "start": 2098.0,
+   "end": 2111.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is the real reason that makes them dependent on those causes and explanatory grounds? This is a question that we naturally face after we have accepted the principle of causality (mabda' al-'illiyya).”",
+   "terms": [
+    "السبب الحقيقي",
+    "الأسباب والعلل",
+    "مبدأ العلية"
+   ]
+  },
+  {
+   "start": 2111.0,
+   "end": 2128.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you deny the principle of causality, I cannot do anything for you. But as I said, the door to dialogue between you and me is then closed. We cannot speak to one another. When can I speak to you and engage you in dialogue?",
+   "terms": [
+    "مبدأ العلية",
+    "الحوار"
+   ]
+  },
+  {
+   "start": 2128.0,
+   "end": 2141.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you accept that my words are a cause of your becoming convinced, or that your evidence is a cause of what? Of my becoming convinced. That means accepting the law of causality. If you deny the law of causality, the discussion comes to an end. In any case,",
+   "terms": [
+    "الدليل",
+    "الاقتناع",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 2141.0,
+   "end": 2152.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “For insofar as the things with which we coexist in this universe are generally subject to the principle of causality and exist in accordance with its laws…”",
+   "terms": [
+    "الأشياء",
+    "الكون",
+    "مبدأ العلية"
+   ]
+  },
+  {
+   "start": 2152.0,
+   "end": 2161.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what does he mean by “things”? Existents, not things in the broader sense that encompasses both existence and nonexistence. “We must therefore ask ourselves what accounts for their being subject to this principle.”",
+   "terms": [
+    "الموجودات",
+    "الأشياء",
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 2161.41,
+   "end": 2188.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is from here that these questions arose concerning the various theories. What is the first theory? The theory of existence (wujud). What does it say? It says that an existent requires a cause ('illa). Now whose words come into play here? Whose words? Hawking's. This God of whom you speak, does He exist or does He not exist? Then He requires a cause.",
+   "terms": [
+    "الوجود",
+    "الموجود",
+    "علة",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 2188.41,
+   "end": 2211.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This theory is unquestionably false. What is the second theory? The theory of temporal origination (huduth), which considers the need things have for a cause to be grounded in what? An explosion, motion, or heat, for instance, what does it need? What does it require?",
+   "terms": [
+    "الحدوث",
+    "الانفجار",
+    "الحركة",
+    "الحرارة"
+   ]
+  },
+  {
+   "start": 2211.41,
+   "end": 2235.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why one of the most important arguments belonging to this third approach is the argument from motion (dalil al-haraka). This thing was at rest. What has happened now? It has moved. Does it require a mover or does it not? This is the demonstration known as the demonstration from motion, which is Aristotle's demonstration.",
+   "terms": [
+    "دليل الحركة",
+    "محرك",
+    "برهان الحركة",
+    "أرسطو"
+   ]
+  },
+  {
+   "start": 2235.41,
+   "end": 2255.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. The demonstration from motion. The demonstration from temporal origination (burhan al-huduth). You and I did not exist. What about now? The earth did not exist three billion light-years ago, or whatever it was, perhaps ten billion, and so forth, or before what they call the Big Bang.",
+   "terms": [
+    "برهان الحركة",
+    "برهان الحدوث",
+    "الأرض",
+    "الانفجار العظيم"
+   ]
+  },
+  {
+   "start": 2255.41,
+   "end": 2272.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what happened? This explosion occurred. Does it require a cause or does it not? You face two alternatives. Either you accept the law of causality (qanun al-sababiyya), in which case what was its cause? Or you reject what? The law of causality. You say that it came about how? By chance.",
+   "terms": [
+    "قانون السببية",
+    "سبب",
+    "صدفة"
+   ]
+  },
+  {
+   "start": 2272.41,
+   "end": 2296.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now there is a question that, God willing, we shall examine later. It concerns science. We have said that causality is what kind of law? A rational one. Is it a priori (qabli) or a posteriori (ba'di)? What does science say about the law of causality? Does it establish it or deny it?",
+   "terms": [
+    "السببية",
+    "عقلاني",
+    "قبلي",
+    "بعدي"
+   ]
+  },
+  {
+   "start": 2296.41,
+   "end": 2316.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say? There are attempts being made today because those who wished to deny the existence of the Creator found that the only way open to them was to do away with what law? The law of causality. They said that science refutes the law of causality.",
+   "terms": [
+    "وجود الخالق",
+    "قانون السببية",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2316.41,
+   "end": 2331.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, do not rely on the law of causality to establish the existence of the Creator. I wonder whether that is clear, my dear friends. This too is a subject that I pray God will grant me the opportunity to examine.",
+   "terms": [
+    "قانون السببية",
+    "وجود الخالق"
+   ]
+  },
+  {
+   "start": 2331.41,
+   "end": 2356.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, my dear friends, is Ikhtiraq 'Aql, by Dr. Ahmad Ibrahim. On page 67, my dear friends, he says, “Since the argument from causality enjoys such a splendid prominence…” He considers it a rational proposition of what kind? A self-evident first principle (awwaliyya).",
+   "terms": [
+    "اختراق عقل",
+    "أحمد إبراهيم",
+    "دليل السببية",
+    "قضية عقلية أولية"
+   ]
+  },
+  {
+   "start": 2356.41,
+   "end": 2374.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…among all people, laymen and scholars alike, in the matter of establishing the existence of whom? The Creator, it has recently received the lion's share of the atheists' attempts to impugn…” To impugn what? The law of causality.",
+   "terms": [
+    "الخالق",
+    "الملاحدة",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 2374.41,
+   "end": 2396.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They found that if this law stands, is denial possible or impossible? It is impossible. The way is blocked. Because at some point one needs what? That is, at some stage in this chain, one needs what? A Creator who is Himself uncreated.",
+   "terms": [
+    "السلسلة",
+    "خالق غير مخلوق"
+   ]
+  },
+  {
+   "start": 2396.41,
+   "end": 2414.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “To impugn it or attempt to overthrow it, even by claiming that it cannot be universally applied.” We accept it, but we accept it in the form of a particular affirmative proposition (al-mujiba al-juz'iyya), in some instances. We do not accept it in every instance.",
+   "terms": [
+    "تعميمه",
+    "الموجبة الجزئية"
+   ]
+  },
+  {
+   "start": 2414.41,
+   "end": 2432.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In whatever form, sheltering in this behind the guise of…” What guise? The guise of science. This is the physical theory they call quantum mechanics (mikanika al-kamm). They say that quantum mechanics refutes what? The law of causality.",
+   "terms": [
+    "العلم",
+    "النظرية الفيزيائية",
+    "ميكانيكا الكم",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 2432.41,
+   "end": 2449.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is this law, quantum mechanics? What is this physical principle? God willing, we shall come to that. That is why he says, “The best-known of these attempts is that quantum mechanics has demolished…” What? The principle of causality. Is that clear, my dear friends? Good.",
+   "terms": [
+    "ميكانيكا الكم",
+    "الأصل الفيزيائي",
+    "أصل السببية"
+   ]
+  },
+  {
+   "start": 2449.41,
+   "end": 2471.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come along with us now, my dear friends, to the second term. What is the second term? That which stands opposed to causality. What stands opposed to causality, my dear friends? Chance (sudfa). My dear friends, do not confuse absolute chance (al-sudfa al-mutlaqa) with relative chance (al-sudfa al-nisbiyya).",
+   "terms": [
+    "السببية",
+    "الصدفة",
+    "الصدفة المطلقة",
+    "الصدفة النسبية"
+   ]
+  },
+  {
+   "start": 2471.41,
+   "end": 2496.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it is absolute chance that stands opposed to the law of causality, not what kind of chance? Relative chance. Absolute chance is incompatible with the law of causality. As for relative chance, what can we say about it? It is not merely possible. It actually occurs as well.",
+   "terms": [
+    "الصدفة المطلقة",
+    "قانون السببية",
+    "الصدفة النسبية"
+   ]
+  },
+  {
+   "start": 2496.41,
+   "end": 2509.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those of you who wish to look this up should consult al-Usus al-Mantiqiyya lil-Istiqra' by our teacher, the martyr al-Sadr (may God sanctify his soul). There, my dear friends, pay attention, for I do not have much time.",
+   "terms": [
+    "الأسس المنطقية للاستقراء",
+    "الشهيد الصدر"
+   ]
+  },
+  {
+   "start": 2509.41,
+   "end": 2529.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Chance is of two kinds, absolute chance and…” What kind of chance? “Relative chance.” What, then, is absolute chance? “It is for something to come into existence…” Pay attention.",
+   "terms": [
+    "الصدفة",
+    "صدفة مطلقة",
+    "صدفة نسبية"
+   ]
+  },
+  {
+   "start": 2529.41,
+   "end": 2550.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This phrase, “for something to come into existence,” means that it did not previously exist. It does not mean that what has existed from all eternity also requires a cause. I wonder whether that is clear. “For something to come into existence without any cause whatsoever, as would be the case if water were to boil without any cause.”",
+   "terms": [
+    "الموجود أزلاً",
+    "سبب",
+    "غليان الماء"
+   ]
+  },
+  {
+   "start": 2550.41,
+   "end": 2570.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or take this water container. It was not here, and then it was. We ask, “How did that happen?” He says, “By chance. It did so all by itself.” I wonder whether that is clear. You were ignorant. What have you become now? A learned man. I ask you, “How did you become learned?” What would you say?",
+   "terms": [
+    "صدفة",
+    "جاهلاً",
+    "عالماً"
+   ]
+  },
+  {
+   "start": 2570.41,
+   "end": 2591.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “Nothing at all. I became learned without a cause.” Without a cause, mind you, because someone might become what in his sleep? He might become learned through a dream. Is that possible? Through supplication (du'a), he might become what? Learned. But supplication is the cause of what? What is it? The cause of his knowledge. No! We mean without any cause whatsoever.",
+   "terms": [
+    "الرؤيا",
+    "الدعاء",
+    "سبب علمه"
+   ]
+  },
+  {
+   "start": 2591.41,
+   "end": 2613.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now what is relative chance? So which kind of chance concerns us in our discussion of the law of causality? Absolute chance. As for relative chance, “It is for a particular event to occur as a result of the presence of the cause specific to that event, and for it to happen to coincide with another event,” which has its own cause.",
+   "terms": [
+    "الصدفة النسبية",
+    "قانون السببية",
+    "الصدفة المطلقة",
+    "حادثة"
+   ]
+  },
+  {
+   "start": 2613.41,
+   "end": 2641.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear sir, take a friend whom you have not seen for years. You leave your house intending to attend the lesson. This man, too, has a reason for coming, quite apart from any coincidence. He has some business, my dear sir, with an institution located in our alley. Today he wanted to visit that institution. As soon as you entered the alley, whom did you meet?",
+   "terms": []
+  },
+  {
+   "start": 2641.41,
+   "end": 2661.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was this meeting between the two of you a coincidence or was it not? A coincidence. But that does not mean that your coming was without a cause, or that his coming to the alley was without a cause. Each had a cause. What, then, is the convergence of the two causes?",
+   "terms": [
+    "صدفة",
+    "سبب",
+    "التقاء السببين"
+   ]
+  },
+  {
+   "start": 2661.41,
+   "end": 2679.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this impossible or possible, my dear sir? Possible or impossible? This is possible, my dear friends. Aristotelian logic (al-mantiq al-Aristi) says that this is impossible. Keep that in mind.",
+   "terms": [
+    "محال",
+    "ممكن",
+    "المنطق الأرسطي"
+   ]
+  },
+  {
+   "start": 2679.41,
+   "end": 2693.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does inductive logic (al-mantiq al-istiqra'i) say about this? That it is possible and actually occurs. What does Aristotelian logic say? I do not want to take you into the details of logic.",
+   "terms": [
+    "المنطق الاستقرائي",
+    "المنطق الأرسطي"
+   ]
+  },
+  {
+   "start": 2693.41,
+   "end": 2709.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does Aristotelian logic say this? It says that chance does not recur. It can occur neither for the most part nor invariably. What it means is not absolute chance. It means relative chance.",
+   "terms": [
+    "المنطق الأرسطي",
+    "الصدفة المطلقة",
+    "الصدفة النسبية",
+    "أكثرية"
+   ]
+  },
+  {
+   "start": 2709.41,
+   "end": 2726.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When it says that chance cannot occur invariably or for the most part, does that mean that it is possible in an isolated instance or not? Yes, Aristotelian logic says that it is possible in an isolated instance. As for its occurring perpetually, that is impossible. Impossible. Is that clear now?",
+   "terms": [
+    "الصدفة",
+    "المنطق الأرسطي",
+    "دوامها"
+   ]
+  },
+  {
+   "start": 2726.41,
+   "end": 2750.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it has now become clear to us that when we say chance is impossible, what are we speaking of, my dear friends? Absolute chance. That is, something that requires a cause existing without one, something that did not previously exist coming into existence without what? A cause. Good. Stay with me, my dear friends. Of course…",
+   "terms": [
+    "الصدفة ممتنعة",
+    "الصدفة المطلقة",
+    "سبب"
+   ]
+  },
+  {
+   "start": 2750.41,
+   "end": 2765.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes? This is page 57, my dear sir. Consult the discussion there. It is very useful indeed. This concludes our discussion, my dear friends, of the third approach.",
+   "terms": [
+    "الطريق الثالث"
+   ]
+  },
+  {
+   "start": 2765.41,
+   "end": 2778.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But one of the most important features of this approach is that it establishes the existence of a beginningless being (mawjud azali). It establishes nothing beyond that.",
+   "terms": [
+    "موجوداً أزلياً"
+   ]
+  },
+  {
+   "start": 2778.41,
+   "end": 2800.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says that this temporally originated thing requires whom? What? A temporally originated existent (al-mawjud al-hadith) requires an existent of what kind? One that is not temporally originated. Is that not so? Is it knowing or is it not knowing? What do you say?",
+   "terms": [
+    "الحادث",
+    "الموجود الحادث",
+    "غير حادث",
+    "عالم"
+   ]
+  },
+  {
+   "start": 2800.41,
+   "end": 2820.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This argument is silent on that. Is it wise or is it not wise? Is it finite or infinite? None of this has any bearing on the argument. That is why, if someone were to say that matter is beginningless, then what comes to an end at that point? The questioning comes to an end.",
+   "terms": [
+    "حكيم",
+    "متناهي",
+    "غير متناهي",
+    "المادة أزلية"
+   ]
+  },
+  {
+   "start": 2820.41,
+   "end": 2836.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether it is clear why I enumerated and classified the approaches, so that the distinctive feature of each approach would become clear. The first approach is different in this respect. Excuse me, I mean the second approach. Which approach?",
+   "terms": [
+    "الطريق الأول",
+    "الطريق الثاني"
+   ]
+  },
+  {
+   "start": 2836.41,
+   "end": 2853.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The approach of that Christian saint who said, “From conception (tasawwur) we arrive at assent (tasdiq).” If that approach holds, it establishes that He is infinite. It establishes that His knowledge is infinite. It establishes that His power is infinite.",
+   "terms": [
+    "القديس المسيحي",
+    "التصور",
+    "التصديق",
+    "لا متناهي"
+   ]
+  },
+  {
+   "start": 2853.41,
+   "end": 2867.41,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All the attributes of perfection (al-sifat al-kamaliyya), in their highest degrees, what does it do? It establishes them. It does not merely establish that matter is beginningless.",
+   "terms": [
+    "الصفات الكمالية",
+    "المادة أزلية"
+   ]
+  },
+  {
+   "start": 2867.41,
+   "end": 2879.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. That is why we said that if that approach succeeds, meaning whose approach? Anselm's, my dear sir. Or is it Ansalam, or Anslim? I do not know the precise pronunciation, my dear sir.",
+   "terms": [
+    "أنسلم"
+   ]
+  },
+  {
+   "start": 2879.69,
+   "end": 2893.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Anselm, my dear sir. I told you, how many different ways is it written, my dear sir? Getting the pronunciation exactly right is unimportant for now. Getting the pronunciation of words or names right is no easy matter, especially foreign ones, my dear sir, because there are certain sounds that we simply cannot pronounce.",
+   "terms": [
+    "أنسلم"
+   ]
+  },
+  {
+   "start": 2893.69,
+   "end": 2914.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, when they want to pronounce our names, can they do so or not? They cannot. Why? Because these sounds, my dear friends, and their points of articulation are fundamentally organized within a particular language. The science of articulation, my dear sir, the science of the points of articulation of letters. I don't mean the science of exits, mind you! The science of the points of articulation of letters! [Laughs.] Very well.",
+   "terms": [
+    "مخارج الحروف",
+    "علم المخارج"
+   ]
+  },
+  {
+   "start": 2914.69,
+   "end": 2935.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth approach, my dear friends. I shall merely introduce it and leave it until next week, God willing. The fourth approach. One of the most important characteristics of this fourth approach, if we can rely upon it ... Of course, you should know that the third approach encompasses several arguments, my dear sir.",
+   "terms": [
+    "الطريق الرابع",
+    "الطريق الثالث",
+    "أدلة"
+   ]
+  },
+  {
+   "start": 2935.69,
+   "end": 2956.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One argument is based on temporal origination (huduth), another on motion (haraka), another on existential contingency (al-imkan al-wujudi), another on quiddative contingency (al-imkan al-mahawi), and so forth. So it is one approach, but what falls under it? One argument or several arguments? Several arguments.",
+   "terms": [
+    "الحدوث",
+    "الحركة",
+    "الإمكان الوجودي",
+    "الإمكان الماهوي"
+   ]
+  },
+  {
+   "start": 2956.69,
+   "end": 2973.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, we shall examine it. If this group continues to meet, rest assured that we shall spend years with you on this inquiry. Years with you, because, before God, the inquiry deserves it. If you spend five years studying the maxim, “Do not overturn certainty on account of doubt,” then tell me, before God, does proving God's existence not warrant five years of study?",
+   "terms": [
+    "لا تنقض اليقين بالشك",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 2973.69,
+   "end": 2987.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After all, nowadays, praise be to God, you spend twenty-five years studying the Book of Ritual Purity (Kitab al-Tahara), praise be to God, in the seminaries (hawzas). And what is it about, my dear sir? Whether you put your right foot forward first or your left foot, my dear sir, and so on. Yet what does the Commander of the Faithful say? He says,",
+   "terms": [
+    "كتاب الطهارة",
+    "الحوزات العلمية",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 2987.69,
+   "end": 2991.69,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The beginning of religion is knowledge of Him.”",
+   "terms": [
+    "أول الدين معرفته"
+   ]
+  },
+  {
+   "start": 2991.69,
+   "end": 3008.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, before God, devote a little, a few years of your lives, to what? To knowing Him, to proving His existence. Does that not deserve it? Indeed, it is the most excellent of deeds, my dear sir. At any rate, the fourth approach.",
+   "terms": [
+    "معرفته",
+    "إثبات وجوده",
+    "أفضل الأعمال",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 3008.69,
+   "end": 3034.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This approach, my dear friends, if it holds, establishes that He is what? Knowing, wise, powerful, all-hearing, all-seeing. Whatever you wish of God's names of perfection and beauty (al-asma' al-kamaliyya wa-l-jamaliyya), by what means are they established? By the fourth approach.",
+   "terms": [
+    "عالم",
+    "حكيم",
+    "قادر",
+    "الأسماء الكمالية والجمالية"
+   ]
+  },
+  {
+   "start": 3034.69,
+   "end": 3040.69,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause.]",
+   "terms": []
+  },
+  {
+   "start": 3040.69,
+   "end": 3061.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What distinguishes it from the third approach? That has become clear. That is the first distinguishing feature. The second feature. What do they have in common? The answer is that just as the third approach begins with external reality (al-waqi' al-khariji), this one too begins with external reality.",
+   "terms": [
+    "الطريق الثالث",
+    "وجه الاشتراك",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 3061.69,
+   "end": 3078.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what the third and fourth approaches have in common. Both begin with external reality. What distinguishes the fourth approach from the third? I have indicated the first distinguishing feature. The second distinguishing feature is this.",
+   "terms": [
+    "الطريق الثالث",
+    "الطريق الرابع",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 3078.69,
+   "end": 3100.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That one proceeds by way of the agent (fa'il) responsible for this reality. This one proceeds by way of the end (ghaya) of this reality. In other words, does this reality that has come into existence have an end or does it have no end? Does it have a purpose or does it have no purpose? What do you say?",
+   "terms": [
+    "فاعل",
+    "غاية",
+    "الواقع",
+    "هدف"
+   ]
+  },
+  {
+   "start": 3100.69,
+   "end": 3116.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sometimes you perform an act. As they say, take yourself, my dear sir. When you are walking, my dear sir, what do you do? [Demonstrates.] What is the purpose, my dear sir?",
+   "terms": [
+    "عمل",
+    "الغاية"
+   ]
+  },
+  {
+   "start": 3116.69,
+   "end": 3117.69,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Glorifying God.",
+   "terms": [
+    "تسبح"
+   ]
+  },
+  {
+   "start": 3117.69,
+   "end": 3128.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? No, you're not glorifying God. Sometimes you are glorifying God, yes. At other times you're simply walking along, completely oblivious, doing this. Does this have a purpose or does it have no purpose?",
+   "terms": [
+    "تسبح",
+    "غاية"
+   ]
+  },
+  {
+   "start": 3128.69,
+   "end": 3144.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, anyone who has read al-Bidaya and al-Nihaya will say that it has an end, although it is not a specifically human end. It has an end. That is unimportant for now. My dear sir, during prayer, too ... Isn't that so, my dear sir? What is the purpose, my dear sir?",
+   "terms": [
+    "البداية",
+    "النهاية",
+    "غاية إنسانية",
+    "الصلاة"
+   ]
+  },
+  {
+   "start": 3144.69,
+   "end": 3162.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the inquiry here is not into who the agent of this act is. Rather, what is the end of this act? What is it? And by establishing the end, we establish the need for what? For a creator (khaliq).",
+   "terms": [
+    "الفاعل",
+    "الفعل",
+    "الغاية",
+    "خالق"
+   ]
+  },
+  {
+   "start": 3162.69,
+   "end": 3182.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We do not establish the existence of the creator of the act by way of the act itself. Rather, through the end that follows from the act, what do we establish? The existence of the creator. This is what is referred to as the efficient cause (al-'illa al-fa'iliyya) and the final cause (al-'illa al-gha'iyya).",
+   "terms": [
+    "وجود الخالق",
+    "الغاية",
+    "العلة الفاعلية",
+    "العلة الغائية"
+   ]
+  },
+  {
+   "start": 3182.69,
+   "end": 3202.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether the difference between the third approach and the fourth approach has become clear. On the basis of the existence of an end for the act, you say that there must necessarily exist what? A creator and an agent. You do not infer this from the act itself.",
+   "terms": [
+    "الطريق الثالث",
+    "الطريق الرابع",
+    "الغاية",
+    "خالق وفاعل"
+   ]
+  },
+  {
+   "start": 3202.69,
+   "end": 3223.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For in the third approach we said that the act came into existence, so what does it need? A cause (sabab). Here we say that this act has what? Let me give you an example. You enter a house or a palace, and you really find that, in terms of its architectural design,",
+   "terms": [
+    "الفعل",
+    "سبب",
+    "البعد الهندسي"
+   ]
+  },
+  {
+   "start": 3223.69,
+   "end": 3249.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and the precision with which this house has been laid out and built, it simply boggles the mind. Something like that. Now, if someone were to ask, “Was this house brought into existence by someone who brought it into being?” You would say yes, because an act requires what? What? An agent.",
+   "terms": [
+    "موجد",
+    "الفعل",
+    "فاعل"
+   ]
+  },
+  {
+   "start": 3249.69,
+   "end": 3268.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is whether this agent is a capable engineer, knowledgeable about scientific and engineering principles, or blind matter. Which is it? Which is it? What do you say? It must be ... Why? You say, because this act,",
+   "terms": [
+    "الفاعل",
+    "مهندس قدير",
+    "الموازين العلمية والهندسية",
+    "مادة عمياء"
+   ]
+  },
+  {
+   "start": 3268.69,
+   "end": 3287.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "with these particular characteristics, does not establish the existence of just any agent. Rather, it establishes an agent of what kind? What? A particular kind of agent, namely an agent who imposes order, who is wise, knowledgeable,",
+   "terms": [
+    "فاعل خاص",
+    "الفاعل الناظم",
+    "الحكيم",
+    "العالم"
+   ]
+  },
+  {
+   "start": 3287.69,
+   "end": 3304.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "powerful, who directs things, and so on. What is the technical name for this? The argument from order (burhan al-nazm). So you proceed from the order, not from the act, not from the mere occurrence of the act.",
+   "terms": [
+    "القادر",
+    "المدير",
+    "برهان النظم",
+    "أصل الفعل"
+   ]
+  },
+  {
+   "start": 3304.69,
+   "end": 3321.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the order governing the act, whom do you want to arrive at? The one who orders the act. Has that become clear? There, you want to proceed from the act to the one who brought the act into existence. But here, what do you want to arrive at?",
+   "terms": [
+    "النظم",
+    "ناظم الفعل",
+    "موجد الفعل"
+   ]
+  },
+  {
+   "start": 3321.69,
+   "end": 3337.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not simply the one who brought it into existence, just anyone who brought it into existence, but one who brought it into existence and is what? Wise. What do they call this, my dear friends? The argument from order.",
+   "terms": [
+    "الموجد",
+    "حكيم",
+    "برهان النظم"
+   ]
+  },
+  {
+   "start": 3337.69,
+   "end": 3356.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Qur'an, of course, has another expression, one that is far more precise than this expression, my dear friends. Pay close attention. More precise, my dear friends, than this expression. Come, let me merely point out the verse, and God willing, we shall leave the rest of the inquiry until the coming days, my dear friends, meaning next week. The Exalted says, pay close attention, the Exalted says,",
+   "terms": [
+    "القرآن",
+    "الآية"
+   ]
+  },
+  {
+   "start": 3356.69,
+   "end": 3367.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And you see the mountains, thinking them motionless, while they pass by as the clouds pass by.” [al-Naml 27:88]",
+   "terms": [
+    "الجبال",
+    "جامدة",
+    "مر السحاب"
+   ]
+  },
+  {
+   "start": 3367.69,
+   "end": 3368.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention.",
+   "terms": []
+  },
+  {
+   "start": 3368.69,
+   "end": 3371.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The handiwork of God.” [al-Naml 27:88]",
+   "terms": [
+    "صنع الله"
+   ]
+  },
+  {
+   "start": 3371.69,
+   "end": 3389.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The handiwork of God” refers to the efficient principle (al-mabda' al-fa'ili). Which approach does that mean? The third. “The handiwork of God.” I made it. Well, is this work of Yours masterfully executed, or, as we would put it, my dear sir, is it a mess? Which is it?",
+   "terms": [
+    "صنع الله",
+    "المبدأ الفاعلي",
+    "الطريق الثالث",
+    "متقن"
+   ]
+  },
+  {
+   "start": 3389.69,
+   "end": 3409.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if there is no order, no wisdom, if some kill others, if corruption reigns everywhere and evils fill every place, then is the one who brought this act into existence, my dear sir, wise or is he not wise? I wonder whether that is clear.",
+   "terms": [
+    "نظم",
+    "حكمة",
+    "الفساد",
+    "الشرور"
+   ]
+  },
+  {
+   "start": 3409.69,
+   "end": 3426.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the problem of evil (mas'alat al-shurur) comes in. What do they want to disprove by means of it? Unfortunately, they imagine that they are disproving the Creator. They do not disprove the Creator. They disprove the Creator's wisdom. That is why the Qur'an ... I do want to tell our dear friends who are following along that I am not adducing this as proof. I merely want to say that this is how the argument is presented.",
+   "terms": [
+    "مسألة الشرور",
+    "الخالق",
+    "حكمة الخالق",
+    "استدلال"
+   ]
+  },
+  {
+   "start": 3426.69,
+   "end": 3431.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Who has perfected everything.” [al-Naml 27:88]",
+   "terms": [
+    "أتقن كل شيء"
+   ]
+  },
+  {
+   "start": 3431.69,
+   "end": 3444.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “This is My handiwork.” And what is My handiwork like? Masterfully executed! That is why we also call it the argument from perfection of workmanship (dalil al-itqan), which is also called the argument from order (dalil al-nazm).",
+   "terms": [
+    "صنعي",
+    "متقن",
+    "دليل الإتقان",
+    "دليل النظم"
+   ]
+  },
+  {
+   "start": 3444.69,
+   "end": 3448.69,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause.]",
+   "terms": []
+  },
+  {
+   "start": 3448.69,
+   "end": 3456.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What else? That is one instance, my dear friends. The second instance is at the beginning of Surat al-Mulk, my dear friends. At the beginning of Surat al-Mulk, He says,",
+   "terms": [
+    "سورة الملك"
+   ]
+  },
+  {
+   "start": 3456.69,
+   "end": 3465.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He who created seven heavens, one above another.” [al-Mulk 67:3]",
+   "terms": [
+    "سبع سماوات",
+    "طباقا"
+   ]
+  },
+  {
+   "start": 3465.69,
+   "end": 3481.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which argument is this? This is the third approach, the efficient principle. “I created the heavens and the earth.” This act requires a cause. Very well, You created it. How did He create it, my dear sir? Well or poorly? He says,",
+   "terms": [
+    "الطريق الثالث",
+    "المبدأ الفاعلي",
+    "السماوات والأرض",
+    "سبب"
+   ]
+  },
+  {
+   "start": 3481.69,
+   "end": 3489.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“You see no disparity in the creation of the All-Merciful.” [al-Mulk 67:3]",
+   "terms": [
+    "خلق الرحمن",
+    "تفاوت"
+   ]
+  },
+  {
+   "start": 3489.69,
+   "end": 3513.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "None whatsoever. All of it is masterfully executed, precise, in accordance with what? With what it ought to be. Perhaps you imagine that you are dazzled by Me and think what? God is speaking here. Perhaps you are dazzled and say, “Well done! Well done! Well done!” Yet perhaps if you take another look, what will you find? Why, there are a great many shortcomings!",
+   "terms": [
+    "متقن",
+    "دقيق",
+    "نواقص"
+   ]
+  },
+  {
+   "start": 3513.69,
+   "end": 3519.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“So turn your gaze back. Do you see any fissures?” [al-Mulk 67:3]",
+   "terms": [
+    "فارجع البصر",
+    "فطور"
+   ]
+  },
+  {
+   "start": 3519.69,
+   "end": 3523.69,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause.]",
+   "terms": []
+  },
+  {
+   "start": 3523.69,
+   "end": 3525.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You will not see any. Or perhaps you might.",
+   "terms": []
+  },
+  {
+   "start": 3525.69,
+   "end": 3530.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Then turn your gaze back twice.” [al-Mulk 67:4]",
+   "terms": [
+    "ثم ارجع البصر",
+    "كرتين"
+   ]
+  },
+  {
+   "start": 3530.69,
+   "end": 3540.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not mean twice. It means three times. What does that mean? It means that you do not stop at the first look. It means five times, it means a hundred times, it means a thousand times!",
+   "terms": [
+    "مرتين",
+    "كرتين"
+   ]
+  },
+  {
+   "start": 3540.69,
+   "end": 3554.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Do you see any fissures? Then turn your gaze back twice. Your gaze will return to you humbled and weary.” [al-Mulk 67:3–4]",
+   "terms": [
+    "فطور",
+    "كرتين",
+    "خاسئا",
+    "حسير"
+   ]
+  },
+  {
+   "start": 3554.69,
+   "end": 3556.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is that? Because He is the One",
+   "terms": []
+  },
+  {
+   "start": 3556.69,
+   "end": 3562.69,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Who has perfected everything.” [al-Naml 27:88]",
+   "terms": [
+    "أتقن كل شيء"
+   ]
+  },
+  {
+   "start": 3562.69,
+   "end": 3578.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whose claim is this? How would you describe it? The claim of the divine Book. Stay with me. [Pause.] Stay with me. Into whose hands should I place it?",
+   "terms": [
+    "ادعاء",
+    "الكتاب الإلهي"
+   ]
+  },
+  {
+   "start": 3578.69,
+   "end": 3598.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Into the hands of the natural sciences (al-'ulum al-tabi'iyya). Say to them, “Give us your considered judgment, and may you be rewarded. Does this world really exhibit perfection of workmanship, or does it exhibit no perfection of workmanship? Is there precision in it? Does it have a wise purpose? Or is some of it what?”",
+   "terms": [
+    "العلوم الطبيعية",
+    "إتقان",
+    "دقة",
+    "هدف حكيم"
+   ]
+  },
+  {
+   "start": 3598.82,
+   "end": 3623.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some of it kills other parts, and some of it brings other parts down. Which of the two is it? Here science encounters what? Religion. Does science, then, agree with this religious claim, or what? Or does it contradict it? What are we to say?",
+   "terms": [
+    "العلم",
+    "الدين",
+    "الدعوى الدينية"
+   ]
+  },
+  {
+   "start": 3623.82,
+   "end": 3647.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether this is clear. God willing, we shall examine the positions of science concerning which theory? Which theory? The theory of order (nazm)! Concerning the theory of perfection of workmanship (itqan)! What do we need to do with this? We need to dwell on it to see what science has to say. There are other verses as well.",
+   "terms": [
+    "المواقف العلمية",
+    "نظرية النظم",
+    "نظرية الإتقان"
+   ]
+  },
+  {
+   "start": 3647.82,
+   "end": 3658.82,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Had there been in the two of them gods other than God”—what would have happened?—“both would have fallen into ruin.” [al-Anbiya 21:22]",
+   "terms": [
+    "آلهة",
+    "الله",
+    "لفسدتا"
+   ]
+  },
+  {
+   "start": 3658.82,
+   "end": 3676.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the consequent (al-tali) is false. There is no ruin. You say, “Well then, what are we to do with all these evils, these diseases, these disasters, this poverty, all this...?” Good heavens! What is the world full of? Evils!",
+   "terms": [
+    "التالي",
+    "الفساد",
+    "الشرور",
+    "الكوارث"
+   ]
+  },
+  {
+   "start": 3676.82,
+   "end": 3697.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, given this external reality—and this is so that you may appreciate just how serious the argument from evil is, or rather, how serious the problem of evil is—we are not denying the existence (wujud) of God. No! What sort of God is it that you speak of in your religion? Well? The Wise,",
+   "terms": [
+    "الواقع الخارجي",
+    "برهان الشرور",
+    "مسألة الشرور",
+    "وجود الإله"
+   ]
+  },
+  {
+   "start": 3697.82,
+   "end": 3714.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the All-Knowing, the Perfect, the Powerful, the Benevolent! You say He is benevolent? What sort of benevolent being is this from whom all this emanates? Now, if you were to tell us that this God of yours is evil,",
+   "terms": [
+    "العالم",
+    "الكامل",
+    "القادر",
+    "الخيّر"
+   ]
+  },
+  {
+   "start": 3714.82,
+   "end": 3731.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that this God of yours is what? Ignorant! That this God of yours is what? Powerless! We would say, “Yes, He sees evil, but does He have the power or doesn't He? Well, He doesn't. What can He do, my dear sir?” Say that He is ignorant and has no knowledge of evil.",
+   "terms": [
+    "جاهل",
+    "عاجز",
+    "الشر",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 3731.82,
+   "end": 3749.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why the dualists (al-thanawiyya) solved the problem. They said, “Let's posit two gods and settle the matter, my dear sir! A god of good and a god of what? Well?” Do you realize what this problem of evil has done to human thought, my dear sir?",
+   "terms": [
+    "الثنوية",
+    "إله للخير",
+    "مسألة الشرور",
+    "الفكر الإنساني"
+   ]
+  },
+  {
+   "start": 3749.82,
+   "end": 3753.82,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct audience comment.]",
+   "terms": []
+  },
+  {
+   "start": 3753.82,
+   "end": 3759.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is also where the worshippers of Satan take their starting point! Those who nowadays worship whom?",
+   "terms": [
+    "عباد الشيطان"
+   ]
+  },
+  {
+   "start": 3759.82,
+   "end": 3760.82,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 3760.82,
+   "end": 3778.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Whom do they worship? Are there few worshippers of Satan in the world today? No, there are millions of worshippers of Satan in America, my dear sir. They have their own gatherings, their own churches and all sorts of other things. You put the question to one of them, and he says, “Yes, we find that this Satan, this Satan, stood up to whom?”",
+   "terms": [
+    "عباد الشيطان",
+    "أمريكا",
+    "الشيطان"
+   ]
+  },
+  {
+   "start": 3778.82,
+   "end": 3796.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? To whom? To God! And now, in the battle between the two of them, who has won the round? Satan! Who, then, deserves to be worshipped? Satan, then, is more powerful than whom? What?",
+   "terms": [
+    "الله",
+    "الشيطان",
+    "العبادة"
+   ]
+  },
+  {
+   "start": 3796.82,
+   "end": 3809.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Than this God in whom you believe and whom you describe. And the evidence for what we say is this. Look at the world, my dear sir. Are people following Satan or following this God you speak of?",
+   "terms": [
+    "الإله",
+    "الشيطان",
+    "الله"
+   ]
+  },
+  {
+   "start": 3809.82,
+   "end": 3827.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you see? These questions, these ideas, my dear friends, are what our young people are reading about. And are we answering them, or are we preoccupied with doubt as to whether it is the ninth or the twelfth, my dear sir? Which of the two? [Laughs.] By God, the worst calamity is the one that makes you laugh!",
+   "terms": [
+    "التساؤلات",
+    "الشك",
+    "التاسعة",
+    "الثانية عشرة"
+   ]
+  },
+  {
+   "start": 3827.82,
+   "end": 3839.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear fellow, we are preoccupied with doubts! Doubts in ritual prayer (salat), doubts in ritual prayer! The recommended acts (mustahabbat) of ritual purification (tahara)! The reprehensible acts (makruhat) of what? Of the lavatory!",
+   "terms": [
+    "شكوك الصلاة",
+    "مستحبات الطهارة",
+    "مكروهات",
+    "بيت الحمام"
+   ]
+  },
+  {
+   "start": 3839.82,
+   "end": 3854.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Frankly, I don't mean to say that we shouldn't study the Book of Ritual Purification and the Book of Prayer. I'm not saying that. What I am saying, my dear friends, is that you should devote a share of your attention to what? To these questions as well. Now, which argument is this?",
+   "terms": [
+    "كتاب الطهارة",
+    "الصلاة",
+    "التساؤلات",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 3854.82,
+   "end": 3867.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth approach. In fact, it might take us three or four sessions just to explain its distinctive features. I mean, I haven't finished even the general outline yet. What is the position of science on it? Is it sound or unsound? Fundamentally, as for Islam and the Qur'an, you should know that",
+   "terms": [
+    "الطريق الرابع",
+    "موقف العلم",
+    "الإسلام",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 3867.82,
+   "end": 3884.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Muhammad Baqir al-Sadr says in al-Usus al-Mantiqiyya that, to establish His existence, the Qur'an relied on no argument other than which one? The argument from order (burhan al-nazm) alone! This is a statement of very serious consequence. If what Muhammad Baqir al-Sadr says holds true, my dear friends, and someone raises an objection to the argument from order,",
+   "terms": [
+    "محمد باقر الصدر",
+    "الأسس المنطقية",
+    "برهان النظم",
+    "إثبات وجوده"
+   ]
+  },
+  {
+   "start": 3884.82,
+   "end": 3902.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "do we then have any argument left for establishing His existence? He says, “The empirical argument (al-dalil al-tajribi) for the existence of God is more readily accessible to human understanding and more capable of filling the human heart and mind with faith than philosophical demonstrations,” and so forth.",
+   "terms": [
+    "الدليل التجريبي",
+    "وجود الله",
+    "الإيمان",
+    "البراهين الفلسفية"
+   ]
+  },
+  {
+   "start": 3902.82,
+   "end": 3907.82,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“We shall show them Our signs on the horizons and within themselves.” [Fussilat 41:53]",
+   "terms": [
+    "آياتنا",
+    "الآفاق",
+    "أنفسهم"
+   ]
+  },
+  {
+   "start": 3907.82,
+   "end": 3928.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What argument is this? The argument from order, or, in the Qur'an's own terminology, the argument from perfection of workmanship (burhan al-itqan)! And what is this entire book intended to establish? What is all this for? What? To establish the argument from perfection of workmanship! To establish what? To establish the existence of God.",
+   "terms": [
+    "برهان النظم",
+    "القرآن",
+    "برهان الإتقان",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 3928.82,
+   "end": 3935.82,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if this loses its validity, that has all the implications it has. We shall come to that, God willing.",
+   "terms": [
+    "الاعتبار"
+   ]
+  },
+  {
+   "start": 3935.82,
+   "end": 3937.82,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise is due to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3937.82,
+   "end": 3956.73,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing sounds of water lapping and splashing.]",
+   "terms": []
+  }
+ ]
+}

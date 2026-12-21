@@ -1,0 +1,2402 @@
+{
+ "id": "IqJheJHip84",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-21T06:47:57.097273Z",
+ "duration": 3432.28,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 715.6818745,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T06:47:57.097273Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 715.6818745,
+   "end": 1432.1655205000002,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T06:47:57.097273Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 1432.1655205000002,
+   "end": 2153.3084580000004,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T06:47:57.097273Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 2153.3084580000004,
+   "end": 2876.576677,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T06:47:57.097273Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 2876.576677,
+   "end": 3432.28,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T06:47:57.097273Z",
+   "problem": null,
+   "segment_count": 32
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 31.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 31.0,
+   "end": 51.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing the approaches that can be employed to establish the existence (wujud) of a creator (khaliq), or the existence of a deity (ilah), or the existence of God.",
+   "terms": [
+    "وجود الخالق",
+    "وجود الإله",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 51.0,
+   "end": 69.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why do we put it this way? Because these approaches differ in what they establish and in the conclusions they yield. Some establish a creator, some establish a deity, and some establish God. That is why we use several different expressions.",
+   "terms": [
+    "الطرق",
+    "الخالق",
+    "الإله",
+    "الله"
+   ]
+  },
+  {
+   "start": 69.0,
+   "end": 86.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We had reached the fourth approach. We referred to the first approach, the second approach, and the third approach, and we arrived at the fourth. As regards the fourth approach, my dear friends,",
+   "terms": [
+    "الطريق الأول",
+    "الطريق الثاني",
+    "الطريق الثالث",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 86.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "there is a point of similarity between the third and fourth approaches, and there is also a point of difference between them. As for what they have in common,",
+   "terms": [
+    "وجه اشتراك",
+    "وجه اختلاف"
+   ]
+  },
+  {
+   "start": 103.0,
+   "end": 127.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in both approaches we proceed from external reality (al-waqi' al-khariji). In other words, just as the third approach takes external reality as its starting point, what does the fourth approach also take as its starting point? External reality. That is the first point. That is what they have in common.",
+   "terms": [
+    "الواقع الخارجي",
+    "الطريق الثالث",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 127.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A second point they have in common, my dear friends, is the law of causality (qanun al-sababiyya). That is to say, just as the third approach is founded upon acceptance of the law of causality, the fourth approach is likewise founded upon what law? Upon the law of causality.",
+   "terms": [
+    "قانون السببية",
+    "الطريق الثالث",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 150.0,
+   "end": 167.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as for the point of difference between them. What we have just discussed is the point of agreement, what the third and fourth approaches have in common. As for the point of difference, the difference is that",
+   "terms": [
+    "وجه الاختلاف",
+    "وجه الاتفاق",
+    "وجه الاشتراك"
+   ]
+  },
+  {
+   "start": 167.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the third approach seeks to establish that this existent (mawjud) has a principle that acts, creates, and brings it into existence.",
+   "terms": [
+    "الموجود",
+    "مبدأ",
+    "فاعلا",
+    "موجدا"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 206.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what is termed the efficient principle (al-mabda' al-fa'ili) in theology (kalam). This existent, which did not exist and then came into existence, which then came to be, does it have something that brought it into existence, or does it not?",
+   "terms": [
+    "علم الكلام",
+    "المبدأ الفاعلي",
+    "الموجود",
+    "موجد"
+   ]
+  },
+  {
+   "start": 206.0,
+   "end": 223.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear, my dear friends? This is the third approach. It proceeds by way of the efficient principle, by way of that which brings something into existence (al-mujid). This is where the difference lies. The fourth approach, however, says no.",
+   "terms": [
+    "الطريق الثالث",
+    "المبدأ الفاعلي",
+    "الموجد",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 223.0,
+   "end": 245.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We do not proceed by way of the efficient principle. Instead, if it is established that this world possesses a particular order (nazm), a particular perfection of workmanship (itqan), and a rational end (ghaya 'aqlaniyya),",
+   "terms": [
+    "المبدأ الفاعلي",
+    "النظم",
+    "الإتقان",
+    "غاية عقلانية"
+   ]
+  },
+  {
+   "start": 245.0,
+   "end": 260.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then, on the basis of the law of causality, we say that this order requires what? It requires an orderer (nazim).",
+   "terms": [
+    "قانون السببية",
+    "النظم",
+    "ناظم"
+   ]
+  },
+  {
+   "start": 260.0,
+   "end": 276.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So here, too, the law of causality comes into play, which is what the two approaches have in common. But to establish what? Not to establish a creator, but to establish the orderer who ordered this world,",
+   "terms": [
+    "قانون السببية",
+    "الخالق",
+    "الناظم",
+    "العالم"
+   ]
+  },
+  {
+   "start": 276.0,
+   "end": 300.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "who brought this world into existence in this manner, with this perfection, this perfection of workmanship, with this intelligent design (al-tasmim al-dhaki). These, too, are technical expressions. In theology, what approach is this called? The approach from order.",
+   "terms": [
+    "إتقان الصنع",
+    "التصميم الذكي",
+    "علم الكلام",
+    "طريق النظم"
+   ]
+  },
+  {
+   "start": 300.0,
+   "end": 319.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the terminology of modernists or scientists, it is called what kind of design? Intelligent design. This is the very same argument from order (burhan al-nazm), with certain differences. In Qur'anic terminology, how is it expressed? In terms of perfection of workmanship.",
+   "terms": [
+    "الحداثويين",
+    "التصميم الذكي",
+    "برهان النظم",
+    "الإتقان"
+   ]
+  },
+  {
+   "start": 319.0,
+   "end": 324.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Who perfected everything.” [al-Naml 27:88]",
+   "terms": [
+    "الذي أتقن كل شيء"
+   ]
+  },
+  {
+   "start": 324.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that has become clear, my dear friends. This is one point of difference. Another point of difference is that, through the third approach, we establish the existence of the creator, but we cannot proceed to the attributes (sifat) of this creator. What is he like?",
+   "terms": [
+    "وجه الاختلاف",
+    "الطريق الثالث",
+    "وجود الخالق",
+    "صفات الخالق"
+   ]
+  },
+  {
+   "start": 341.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is he a wise creator or a creator who acts without purpose? What sort of creator might he be? One who acts without purpose. Even a madman performs certain actions. But are the actions performed by a madman wise or unwise? Unwise.",
+   "terms": [
+    "خالق حكيم",
+    "خالق عابث",
+    "عبثيا",
+    "المجنون"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third approach establishes the existence of the creator, but it does not establish whether he is wise or unwise, whether he possesses knowledge or does not, whether he possesses power or does not, or whether he acts by free choice or does not.",
+   "terms": [
+    "حكيم",
+    "عالم",
+    "قادر",
+    "مختار"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 399.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth approach, by contrast, in addition to establishing that he is a designer (musammim), establishes for us that he is what sort of designer? One who possesses intellect, power, knowledge, and wisdom, who acts by free choice, and so forth.",
+   "terms": [
+    "مصمم",
+    "عاقل",
+    "حكيم",
+    "مختار"
+   ]
+  },
+  {
+   "start": 399.0,
+   "end": 415.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And here the problem of evil (ishkaliyyat al-shurur) arises. The problem of evil constitutes an objection to which approach? To the fourth approach. To the fourth approach, which says that this creator is what?",
+   "terms": [
+    "إشكالية الشرور",
+    "الطريق الرابع",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 415.0,
+   "end": 433.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Wise! That this creator is good, not evil. That this creator is what? Knowledgeable! That this creator is what? Powerful!",
+   "terms": [
+    "حكيم",
+    "خير",
+    "عالم",
+    "قادر"
+   ]
+  },
+  {
+   "start": 433.0,
+   "end": 452.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then the question is put to him. Someone says, if he possesses knowledge, if he possesses power, if he is good, if he acts by free choice, and if he is wise, then how do we account for this evil? Diseases. How do we account for earthquakes? How do we account for poverty?",
+   "terms": [
+    "مختارا",
+    "الشر",
+    "الأمراض",
+    "الزلازل"
+   ]
+  },
+  {
+   "start": 452.0,
+   "end": 468.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we encounter here must either originate from a creator who lacks knowledge, or, if he possesses knowledge, then he lacks power.",
+   "terms": [
+    "الخالق",
+    "غير عالم",
+    "غير قادر"
+   ]
+  },
+  {
+   "start": 468.0,
+   "end": 483.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if he possesses knowledge and power, then he lacks wisdom. And if he possesses wisdom, then he cannot be good. Indeed, he is evil. I wonder whether that is clear.",
+   "terms": [
+    "عالما",
+    "قادرا",
+    "غير حكيم",
+    "شرير"
+   ]
+  },
+  {
+   "start": 483.0,
+   "end": 505.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here we have the problem of evil. Of the most important objections raised against the approach from order, or the argument from order, or intelligent design, or the argument from perfection of workmanship (burhan al-itqan), which objection is the most important? The most important objection is what? Well? The objection concerning evil.",
+   "terms": [
+    "إشكالية الشرور",
+    "برهان النظم",
+    "التصميم الذكي",
+    "برهان الإتقان"
+   ]
+  },
+  {
+   "start": 505.0,
+   "end": 521.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what has truly occupied the minds and the thinking of those who believe in the existence of a creator who is all-knowing, powerful, wise, good, and acts by free choice.",
+   "terms": [
+    "وجود الخالق",
+    "العليم",
+    "الحكيم",
+    "المختار"
+   ]
+  },
+  {
+   "start": 521.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This problem of evil is indeed a problem that requires an answer capable of cutting it off at its roots. At the very least, one must answer this objection.",
+   "terms": [
+    "مشكلة الشرور",
+    "الإشكالية"
+   ]
+  },
+  {
+   "start": 535.0,
+   "end": 550.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. What is meant by order when we speak of order, when we speak of design, and when we speak of perfection of workmanship? Look, my dear friends.",
+   "terms": [
+    "النظم",
+    "التصميم",
+    "الإتقان"
+   ]
+  },
+  {
+   "start": 550.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If I wanted to explain this to you in terms of the part (juz') and the whole (kull), we sometimes single out each individual part of this world. That is, we single out water, we single out air, we single out the human being,",
+   "terms": [
+    "الجزء",
+    "الكل",
+    "العالم",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 586.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "we single out cattle, we single out other things, and so forth. What are we looking at here? Each part individually. At other times, we look at the sum of the parts, which we refer to as the world.",
+   "terms": [
+    "الجزء",
+    "مجموع الأجزاء",
+    "العالم"
+   ]
+  },
+  {
+   "start": 586.0,
+   "end": 610.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the world? What is the world? What is the natural, material world? The aggregate of the parts. The world is nothing over and above the aggregate of these parts and the relations that govern the interactions between these parts.",
+   "terms": [
+    "العالم الطبيعي",
+    "العالم المادي",
+    "مجموعة الأجزاء",
+    "العلاقات الحاكمة"
+   ]
+  },
+  {
+   "start": 610.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. To make the point more readily understandable to you, my dear friends, let us take the human being and the planet Earth. These are two parts. The human being is a part of this world. And what is the planet Earth? A part of this world.",
+   "terms": [
+    "الإنسان",
+    "الكرة الأرضية",
+    "جزء",
+    "العالم"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose we presented the planet Earth to a physicist and asked him, “What do you say? Is it perfectly fashioned or not?” He would say, “Yes, indeed. Its gases are such and such, its air is such and such, its physical laws are such and such.” Considered in itself, what is the Earth as an individual part? Perfectly fashioned, to the utmost degree of perfection.",
+   "terms": [
+    "الفيزيائي",
+    "الكرة الأرضية",
+    "القوانين الفيزيائية",
+    "الإتقان"
+   ]
+  },
+  {
+   "start": 650.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I say to him, “Take a look at the human being for me. This human being is composed of these billions of cells and parts. Is he perfectly fashioned or not?” He says, “Yes, exceedingly well fashioned.”",
+   "terms": [
+    "الإنسان",
+    "الخلايا",
+    "الأجزاء",
+    "متقن"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But between the human being and the planet Earth, is there harmony (insijam) or incompatibility (tanafur)? Which of the two? Well? The answer is that there is complete harmony. Why?",
+   "terms": [
+    "الإنسان",
+    "الكرة الأرضية",
+    "انسجام",
+    "تنافر"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 695.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the human being can live on Earth. He cannot live on what? On another planet. This means that this Earth, which is perfectly fashioned in itself, has been ordered in such a way that another part can live",
+   "terms": [
+    "الأرض",
+    "كوكب",
+    "المتقنة",
+    "تنظيما"
+   ]
+  },
+  {
+   "start": 695.0,
+   "end": 705.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "where? In it and upon it. So is it ordered in itself alone, or is it also ordered in relation to something else?",
+   "terms": [
+    "منظمة في نفسها",
+    "منظمة مع غيرها"
+   ]
+  },
+  {
+   "start": 705.0,
+   "end": 715.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we mean by considering the perfection of workmanship in each part individually, and considering the perfection of workmanship in what…?",
+   "terms": [
+    "الإتقان",
+    "جزء جزء"
+   ]
+  },
+  {
+   "start": 715.68,
+   "end": 735.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the world. That is to say, although these parts are each perfectly fashioned in themselves, they all lead to a single end and to what? A single objective. I wonder whether I have managed to convey the idea.",
+   "terms": [
+    "العالم",
+    "الأجزاء",
+    "غاية",
+    "هدف"
+   ]
+  },
+  {
+   "start": 735.68,
+   "end": 760.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, when these people speak of the argument from order (burhan al-nazm), God willing, I shall subsequently explain the criteria by which we say that this is ordered and that is not ordered. For what does this require? It requires a standard, a measuring rod, so that we can say, then, that this is ordered and that is what? Unordered.",
+   "terms": [
+    "برهان النظم",
+    "ضوابط",
+    "ميزان",
+    "منظم"
+   ]
+  },
+  {
+   "start": 760.68,
+   "end": 777.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, by what criterion (milak) do we say that this is ordered and that is what? Unordered. This is a discussion that will come later, when we examine the demonstration from order and the argument from order, my dear friends. Is that clear, my dear friends?",
+   "terms": [
+    "ملاك",
+    "برهان النظم",
+    "دليل النظم"
+   ]
+  },
+  {
+   "start": 777.68,
+   "end": 799.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we shall not go into it now. But, broadly speaking, there are just four hypotheses. Three of them favor the argument from order, and one of them is opposed to what? To the argument from order. The first hypothesis, or rather, the first three hypotheses.",
+   "terms": [
+    "فروض",
+    "برهان النظم",
+    "الفرض الأول"
+   ]
+  },
+  {
+   "start": 799.68,
+   "end": 821.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first hypothesis is that each and every part is ordered in itself, and that the parts are also ordered in relation to one another, perfectly fashioned and expressly designed to attain what? And this is the highest degree of what? Of order.",
+   "terms": [
+    "الأجزاء",
+    "منظمة",
+    "متقنة",
+    "النظم"
+   ]
+  },
+  {
+   "start": 821.68,
+   "end": 839.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me repeat. What is the first hypothesis? Each and every part is precisely fashioned in itself. That is, when you put your finger on any individual cell of the human body, what do you find it to be? Completely and perfectly fashioned. You find no flaw in it.",
+   "terms": [
+    "الفرض الأول",
+    "خلايا الإنسان",
+    "متقنة",
+    "فطور"
+   ]
+  },
+  {
+   "start": 839.68,
+   "end": 845.68,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Then look again, twice over.” [al-Mulk 67:4] “Do you see any flaw?” [al-Mulk 67:3] “Your gaze will return to you humbled.” [al-Mulk 67:4]",
+   "terms": [
+    "ارجع البصر",
+    "فطور",
+    "خاسئا"
+   ]
+  },
+  {
+   "start": 845.68,
+   "end": 862.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And who says this? We shall come to that later. That concerns the individual part. But what are these parts like in relation to one another? They are perfectly fashioned and ordered so as to bring about the life of this human being.",
+   "terms": [
+    "الأجزاء",
+    "متقنة",
+    "منظمة",
+    "حياة الإنسان"
+   ]
+  },
+  {
+   "start": 862.68,
+   "end": 880.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, on the first hypothesis, the parts are perfectly fashioned, and the relations between the parts are perfectly fashioned to attain a particular objective and end. The second hypothesis is that the parts are perfectly fashioned.",
+   "terms": [
+    "الفرض الأول",
+    "علاقات الأجزاء",
+    "غاية",
+    "الفرض الثاني"
+   ]
+  },
+  {
+   "start": 880.68,
+   "end": 896.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what about their relations with one another? Are they harmonious, or are they mutually incompatible, conflicting, and competing with one another, so that they lead to no objective? The second hypothesis says no. When we examine the parts individually, what do we find them to be?",
+   "terms": [
+    "منسجمة",
+    "متنافية",
+    "متعارضة",
+    "متزاحمة"
+   ]
+  },
+  {
+   "start": 896.68,
+   "end": 912.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perfectly fashioned. But what exists between them? Competition and conflict. So does this lead to the objective or does it not? It does not lead to the objective. The third hypothesis is that you examine the parts and find them to be what?",
+   "terms": [
+    "متقنة",
+    "تزاحم",
+    "تعارض",
+    "الفرض الثالث"
+   ]
+  },
+  {
+   "start": 912.68,
+   "end": 933.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are they like? Neither perfectly fashioned nor properly designed. Yet they are designed in such a way that they lead to a good end. Thus it is the world that is intelligently designed (tasmim dhaki), not the individual parts. These are three hypotheses.",
+   "terms": [
+    "متقنة",
+    "تصميم",
+    "غاية جيدة",
+    "تصميما ذكيا"
+   ]
+  },
+  {
+   "start": 933.68,
+   "end": 955.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All three of these hypotheses favor which argument? The argument from order. Whether you adopt the first hypothesis, the second hypothesis, or the third hypothesis, what do you need? What does the law of causality (qanun al-sababiyya) say? It says that there must be an orderer (nazim), and it is inconceivable that this should be a matter of chance.",
+   "terms": [
+    "برهان النظم",
+    "قانون السببية",
+    "ناظم",
+    "صدفة"
+   ]
+  },
+  {
+   "start": 955.68,
+   "end": 975.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth hypothesis. Pay attention. There is neither order in the parts nor order in the objective to which the parts lead. Now, under this fourth hypothesis, is it possible to establish the existence of an orderer, or is it impossible? It is impossible.",
+   "terms": [
+    "الفرض الرابع",
+    "نظم",
+    "الهدف",
+    "إثبات الناظم"
+   ]
+  },
+  {
+   "start": 975.68,
+   "end": 994.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we said that there are four hypotheses. Three of them favor the argument from order, and one of them does what? It does not favor the argument from order. My dear friends, this is one of the distinctive characteristics of human beings.",
+   "terms": [
+    "فروض",
+    "برهان النظم",
+    "خصائص الإنسان"
+   ]
+  },
+  {
+   "start": 994.68,
+   "end": 1017.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All these phenomena that exist in the world today, who discovers the laws governing them? The physical, mathematical, astronomical, geological, physiological, and medical laws? There are hundreds of branches of human knowledge.",
+   "terms": [
+    "الظواهر",
+    "القوانين",
+    "الفيزيائية",
+    "المعرفة الإنسانية"
+   ]
+  },
+  {
+   "start": 1017.68,
+   "end": 1038.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is it that discovers these laws day after day and grows in what respect? Who advances ever further, acquires ever more knowledge, and becomes ever more capable of harnessing what? This world. Who is it? Who? Human beings alone.",
+   "terms": [
+    "القوانين",
+    "تطورا",
+    "علما",
+    "تسخير"
+   ]
+  },
+  {
+   "start": 1038.68,
+   "end": 1056.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At least so far, it has never been established that the other animals, which see all these things and observe this natural world, are capable of explaining what? The laws of this world. This is one of the distinctive characteristics of human beings.",
+   "terms": [
+    "الحيوانات الأخرى",
+    "الطبيعة",
+    "قوانين هذا العالم",
+    "خصائص الإنسان"
+   ]
+  },
+  {
+   "start": 1056.68,
+   "end": 1079.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find that throughout history it is human beings who build civilizations and develop forms of civilized life, who evolve and advance toward perfection. But when you turn to the other animals, you find them following their instincts from the time they first existed down to this very day. And if there are changes, what sort of changes are they? Very limited indeed.",
+   "terms": [
+    "الحضارات",
+    "المدنيات",
+    "يتكامل",
+    "غريزتها"
+   ]
+  },
+  {
+   "start": 1079.68,
+   "end": 1101.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, my dear friend, there is a valuable observation by Paul Davies. Paul Davies, al-Ja'iza al-Kawniyya al-Kubra: Lughz Mula'amat al-Kawn lil-Hayat. On page twenty-one of the book, these are his words.",
+   "terms": [
+    "بول ديفيز",
+    "الجائزة الكونية الكبرى",
+    "لغز ملاءمة الكون للحياة"
+   ]
+  },
+  {
+   "start": 1101.68,
+   "end": 1122.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The other animals observe the very same phenomena.” As whom? As we do. “But the only creature on the surface of this planet that has been able to explain them” is who? It is the rational human being.",
+   "terms": [
+    "الحيوانات الأخرى",
+    "الظواهر",
+    "الكوكب",
+    "الإنسان العاقل"
+   ]
+  },
+  {
+   "start": 1122.68,
+   "end": 1137.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are not saying that no other being exists. But we are speaking about this planet. Among the other beings, we find no explanation of these phenomena or development in their thinking.",
+   "terms": [
+    "موجود آخر",
+    "الموجودات",
+    "الظواهر",
+    "أفكارها"
+   ]
+  },
+  {
+   "start": 1137.68,
+   "end": 1157.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. By what means can human beings understand these phenomena? Pay close attention. My dear friends, consider carefully what I am saying. We said that it is the human being who does what? What is his starting point, too? External reality (al-waqi' al-khariji).",
+   "terms": [
+    "الإنسان",
+    "الظواهر",
+    "منطلقه",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 1157.68,
+   "end": 1179.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By what means can he apprehend the laws of this world? Any law whatsoever, a mathematical law, an astronomical law, a geological law, any law whatsoever. All the natural sciences (al-'ulum al-tabi'iyya). And are we speaking of one science or hundreds, my dear friend?",
+   "terms": [
+    "قوانين هذا العالم",
+    "قانون رياضي",
+    "قانون فلكي",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 1179.68,
+   "end": 1200.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All the branches of knowledge within the natural sciences. Through the natural sciences, human beings can discover the laws governing what? These parts, and the connection of these parts with what? With the objective for which these parts were created or came into existence.",
+   "terms": [
+    "فروع المعرفة",
+    "العلوم الطبيعية",
+    "الأجزاء",
+    "الهدف"
+   ]
+  },
+  {
+   "start": 1200.68,
+   "end": 1219.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is where the natural sciences come in as a fundamental pillar of the fourth approach. This was not the case with the third approach, nor was it the case with the second approach, nor was it the case with the first approach.",
+   "terms": [
+    "العلوم الطبيعية",
+    "ركن أساسي",
+    "الطريق الرابع",
+    "الطريق الثالث"
+   ]
+  },
+  {
+   "start": 1219.68,
+   "end": 1237.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the natural sciences come in. In what capacity? What, in fact, is the very foundation of this approach? The natural sciences. And what does that mean? It means that the further we advance in the natural sciences, the more we are able to discover what?",
+   "terms": [
+    "العلوم الطبيعية",
+    "مقوم هذا الطريق"
+   ]
+  },
+  {
+   "start": 1237.68,
+   "end": 1259.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The laws of this world, the precision of these laws, and the perfection with which these laws are fashioned. I wonder whether that is clear so far, my dear friends. Now, my dear friends, keep your minds focused on what I am saying.",
+   "terms": [
+    "قوانين هذا العالم",
+    "دقة",
+    "إتقان"
+   ]
+  },
+  {
+   "start": 1259.68,
+   "end": 1279.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, my dear friends, at this point, scientific inquiry meets rational and philosophical inquiry. If we were to stop at scientific inquiry, we could never discover the existence of an orderer from the order we observe.",
+   "terms": [
+    "البحث العلمي",
+    "البحث العقلي",
+    "البحث الفلسفي",
+    "وجود ناظم"
+   ]
+  },
+  {
+   "start": 1279.68,
+   "end": 1299.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the function of science here is to say what? Either there is perfection of workmanship, precision, and design, or there is what? None of that exists. What is the function of science?",
+   "terms": [
+    "وظيفة العلم",
+    "إتقان",
+    "دقة",
+    "تصميم"
+   ]
+  },
+  {
+   "start": 1299.68,
+   "end": 1318.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the function of science and of the various sciences? It is to say whether or not there is perfection of workmanship and precision. There are powerful, deterministic laws, like those of mathematics, that do not change.",
+   "terms": [
+    "العلم",
+    "العلوم",
+    "قوانين حتمية",
+    "الرياضيات"
+   ]
+  },
+  {
+   "start": 1318.68,
+   "end": 1332.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But every instance of order requires what? What does it require? A wise orderer. Now, is that something science establishes, or is it established by rational and philosophical inquiry?",
+   "terms": [
+    "نظم",
+    "ناظم حكيم",
+    "البحث العقلي",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 1332.68,
+   "end": 1346.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is where scientific inquiry and philosophical inquiry overlap. If you stop at scientific inquiry, do you have a way of establishing the existence of the orderer, or do you have no way of doing so?",
+   "terms": [
+    "البحث العلمي",
+    "البحث الفلسفي",
+    "إثبات الناظم"
+   ]
+  },
+  {
+   "start": 1346.68,
+   "end": 1363.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, someone who says, as a matter of epistemology (nazariyyat al-ma'rifa), “I accept only what experiment establishes,” can he arrive at God by this route or can he not? Can he reach Him or can he not? He cannot. He cannot. Is that clear, my dear friends?",
+   "terms": [
+    "نظرية المعرفة",
+    "التجربة",
+    "الله"
+   ]
+  },
+  {
+   "start": 1363.68,
+   "end": 1382.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear friends, turn with me to the book al-Tafkir al-'Ilmi. I would like you to read it. As I have said before, this is an important book that you must read. Al-Tafkir al-'Ilmi, by Dr. Fu'ad Zakariyya, 'Alam al-Ma'rifa, number three.",
+   "terms": [
+    "التفكير العلمي",
+    "فؤاد زكريا",
+    "عالم المعرفة"
+   ]
+  },
+  {
+   "start": 1382.68,
+   "end": 1407.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, on page twenty-eight, my dear friends, these are his words, and they are important. He says, “In many cases, once science has arrived at a general theory,” meaning once it has discovered the laws of nature, “it resorts to rational deduction (al-istinbat al-'aqli).”",
+   "terms": [
+    "النظرية العامة",
+    "قوانين الطبيعة",
+    "الاستنباط العقلي"
+   ]
+  },
+  {
+   "start": 1407.68,
+   "end": 1422.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if someone wishes to arrive at the conclusion that this perfection of workmanship has a craftsman who perfected it, is that still scientific inquiry or is it rational inquiry? It is philosophical, rational inquiry.",
+   "terms": [
+    "الإتقان",
+    "متقن",
+    "بحث علمي",
+    "بحث فلسفي عقلي"
+   ]
+  },
+  {
+   "start": 1422.68,
+   "end": 1432.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For it takes the theory,” meaning the scientific theory, “and the laws it has discovered as a point of departure…”",
+   "terms": [
+    "النظرية العلمية",
+    "القوانين",
+    "نقطة ارتكاز"
+   ]
+  },
+  {
+   "start": 1432.17,
+   "end": 1463.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And from it,” from this point of departure, “it derives, by logical and mathematical methods, the conclusions that may follow from it.” Thus he says that this order requires an orderer, and that this orderer must be what? Knowledgeable or ignorant? He says that if he were ignorant, he would be incapable of this, unless you accept the theory of chance.",
+   "terms": [
+    "النظم",
+    "الناظم",
+    "نظرية الصدفة",
+    "أساليب منطقية ورياضية"
+   ]
+  },
+  {
+   "start": 1463.17,
+   "end": 1498.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. He is ignorant, yet he produces an effect that is knowledge through and through! This would imply that one who lacks something is what? Is this a scientific demonstration (burhan)? Is this scientific evidence or philosophical evidence, my dear sir? What is it that overlaps here? As I said, the fifth point is the overlap between empirical inquiry and what kind of inquiry? Philosophical, rational, abstract inquiry.",
+   "terms": [
+    "فاقد الشيء",
+    "البرهان",
+    "البحث التجريبي",
+    "البحث الفلسفي العقلي التجريدي"
+   ]
+  },
+  {
+   "start": 1498.17,
+   "end": 1526.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this is where the importance of science lies, my dear friends, and the importance of reason ('aql). Then, pay attention, from scientific premises he deduces what kind of conclusion? A rational one. But he then goes back and applies that rational conclusion as well. He puts it to the test of external reality to see whether what he has arrived at accords with external reality or does not, because he knows its laws.",
+   "terms": [
+    "العقل",
+    "مقدمات علمية",
+    "نتيجة عقلية",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 1526.17,
+   "end": 1543.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he finds that it accords with reality, he says that this conclusion is what? Correct. But if he finds that, on the contrary, it clashes with the laws of what? He says, “Then what I have arrived at is incorrect. I must change what? My method of reasoning.” Pay close attention.",
+   "terms": [
+    "طريقة الاستدلال",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 1543.17,
+   "end": 1574.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “When Einstein formulated the theory of relativity on the basis of previous particular observations and experiments conducted by him and other scientists, he derived the conclusions that followed from it by the method of rational deduction (al-istinbat al-'aqli). An experiment was necessary to establish whether these conclusions would be borne out in reality or not.”",
+   "terms": [
+    "إنشتاين",
+    "نظرية النسبية",
+    "الاستنباط العقلي",
+    "تجارب جزئية"
+   ]
+  },
+  {
+   "start": 1574.17,
+   "end": 1597.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was the theory of relativity at which he arrived consistent with reality or inconsistent with it? “And indeed, this experiment was conducted during the solar eclipse that occurred in the year '16, and it established the validity of the theory that Einstein had taken as a premise” for what? “For his deductions.”",
+   "terms": [
+    "النسبية",
+    "الكسوف الشمسي",
+    "إنشتاين",
+    "مقدمة"
+   ]
+  },
+  {
+   "start": 1597.17,
+   "end": 1622.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why Einstein says, “From the laws of the natural world I discover the mind of God.” How does He do what? How does He think? How does He impose order? How does He design? And how does He do what? How does He govern affairs?",
+   "terms": [
+    "إنشتاين",
+    "عالم الطبيعة",
+    "عقل الإله",
+    "يدبر"
+   ]
+  },
+  {
+   "start": 1622.17,
+   "end": 1627.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause, with a tapping sound.]",
+   "terms": []
+  },
+  {
+   "start": 1627.17,
+   "end": 1652.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But do not expect him to discover a God, my dear sir, such as the God you speak of according to your Akhbari, Usuli or philosophical conception. No, perhaps he has a different conception. But he cannot deny the existence of what? Of a God who imposes order. A God who does what? What? Who designs.",
+   "terms": [
+    "الأخباري",
+    "الأصولي",
+    "إله منظم",
+    "مهندس"
+   ]
+  },
+  {
+   "start": 1652.17,
+   "end": 1671.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A God whom you may call whatever you wish. That is why, as you have seen, we said that we must give priority to the discussion of conception (tasawwur) over the discussion of assent (tasdiq). We said that these were the general conceptions. And perhaps you will arrive at what conception? Your scientific evidence may lead you to a different conception of God.",
+   "terms": [
+    "التصور",
+    "التصديق",
+    "التصورات العامة",
+    "الدليل العلمي"
+   ]
+  },
+  {
+   "start": 1671.17,
+   "end": 1676.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, with sounds of handling papers.]",
+   "terms": []
+  },
+  {
+   "start": 1676.17,
+   "end": 1694.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This man, as you know, my dear sir, and who is he, my dear sir? In his own words, the most vehement... His book is Rihlat 'Aql: Hakadha Yaqudu al-'Ilm Ashrasa al-Malahida ila al-Iman, “A Mind's Journey: How Science Leads the Most Vehement of Atheists to Faith.” Who is he, my dear friends? Who?",
+   "terms": [
+    "رحلة عقل",
+    "الملاحدة",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 1694.17,
+   "end": 1703.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pages rustling. Someone coughs.]",
+   "terms": []
+  },
+  {
+   "start": 1703.17,
+   "end": 1709.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to give his exact name, my dear sir. What is his name, my dear sir?",
+   "terms": []
+  },
+  {
+   "start": 1709.17,
+   "end": 1716.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, with pages being turned.]",
+   "terms": []
+  },
+  {
+   "start": 1716.17,
+   "end": 1741.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“On the ninth of December 2004, the world was taken by surprise by a piece of news whose echoes continue to reverberate in philosophical, scientific, cultural and religious circles. Antony Flew announced, after reaching the age of eighty, that he had come to believe that there is a God.” On what basis?",
+   "terms": [
+    "أنتوني فلو",
+    "الإله"
+   ]
+  },
+  {
+   "start": 1741.17,
+   "end": 1764.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the basis of scientific evidence. I wonder whether that has become clear. That is why, my dear friends, he goes on to speak about Einstein. Pay close attention. He says, “As a starting point for presenting the conceptions of modern physicists, we shall find...” Albert Einstein, page eighty-four, my dear friends.",
+   "terms": [
+    "الشواهد العلمية",
+    "إنشتاين",
+    "علماء الفيزياء الحديثة"
+   ]
+  },
+  {
+   "start": 1764.17,
+   "end": 1794.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...no one better than Einstein.” Einstein says, “I want to know how God created the universe.” How do I come to know Him? By reasoning from cause to effect (limmi), or from effect to cause (inni)? From effect to cause. That is, I set out to discover the laws of what? Of what? Of nature. And from there I arrive at what? At the mind of God.",
+   "terms": [
+    "لميا",
+    "إنيا",
+    "قوانين الطبيعة",
+    "عقل الإله"
+   ]
+  },
+  {
+   "start": 1794.17,
+   "end": 1819.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How did God design this world? “I want to know God's thoughts, and the rest will be supplementary details.” I want to know the universals (kulliyyat), how He governs this world. But Einstein says this, of course, a hundred years ago. Perhaps if he were alive now, he would say something else, for example.",
+   "terms": [
+    "أفكار الإله",
+    "الكليات",
+    "إنشتاين"
+   ]
+  },
+  {
+   "start": 1819.17,
+   "end": 1846.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Einstein likens human knowledge of the universe,” in his own time, of course, “to a small child inside an enormous library filled with volumes written in numerous languages. The child knows with certainty that authors wrote these books.” It was no accident, was it?",
+   "terms": [
+    "إنشتاين",
+    "المعرفة الإنسانية",
+    "الكون",
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 1846.17,
+   "end": 1867.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But he does not know how they wrote them.” Does he know all their laws or not? “Nor does he understand the languages in which they were written.” For the laws governing nature have a language of their own. In other words, what do mathematical laws require? An understanding of jurisprudence (fiqh)?",
+   "terms": [
+    "القوانين الحاكمة في الطبيعة",
+    "القوانين الرياضية",
+    "فهم فقهي"
+   ]
+  },
+  {
+   "start": 1867.17,
+   "end": 1889.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, they require mathematical understanding, not an understanding of jurisprudence, the principles of jurisprudence (usul al-fiqh), or exegesis (tafsir). “He also realizes that the books have been arranged inside the library according to some system, but he does not know that system.” He finds everything perfectly executed. But how was it organized? He does not know.",
+   "terms": [
+    "إدراك رياضي",
+    "فقهي",
+    "أصولي",
+    "تفسيري"
+   ]
+  },
+  {
+   "start": 1889.17,
+   "end": 1919.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Einstein uses this example to illustrate the conception of God held by rational human beings. They perceive the astonishing order in the universe and realize that it follows natural laws, yet they understand very little of those laws. Hence they realize beyond any doubt that there is a hidden power behind all of this.” That is Einstein!",
+   "terms": [
+    "إنشتاين",
+    "العقلاء",
+    "قوانين طبيعية",
+    "قوة خفية"
+   ]
+  },
+  {
+   "start": 1919.17,
+   "end": 1942.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, my dear friends, the brothers will remember Aliha fi Matbakh al-Tarikh: Qira'a fi Tarikh Surat al-Fatiha. There, on page forty-eight, he quotes Einstein as saying, “I am not an atheist. I am a religious nonbeliever.”",
+   "terms": [
+    "آلهة في مطبخ التاريخ",
+    "سورة الفاتحة",
+    "إنشتاين",
+    "متدين غير مؤمن"
+   ]
+  },
+  {
+   "start": 1942.17,
+   "end": 1973.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? Is it a contradiction? What do you mean, you are religious? He says, “When I say ‘a believer,’ doesn't your mind turn to the Christian God, or to what God? The Jewish God, or the Islamic God? I believe in God, but is this your God or the God I conceive of through my laws?” I wonder whether that is clear. “So I am religious, but I am not” what? “A believer.”",
+   "terms": [
+    "الإله المسيحي",
+    "الإله اليهودي",
+    "الإله الإسلامي",
+    "متدين"
+   ]
+  },
+  {
+   "start": 1973.17,
+   "end": 1977.17,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause.]",
+   "terms": []
+  },
+  {
+   "start": 1977.17,
+   "end": 2004.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The paths to Him are as numerous as what? As the conceptions of the scholars. We do not say, “As numerous as the breaths of created beings.” For the path is one of reasoning from effect to cause. This effect (ma'lul), this created thing, reveals whose attributes? The attributes of the one who imposed order, the Creator, and so on. I do not want to go into the details of this discussion now.",
+   "terms": [
+    "تصورات العلماء",
+    "أنفاس الخلائق",
+    "الطريق إني",
+    "المعلول"
+   ]
+  },
+  {
+   "start": 2004.17,
+   "end": 2033.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, from here we arrive at this point. Scientific inquiry has now converged with what kind of inquiry? Philosophical inquiry. What are their principal characteristics? Scientific inquiry is empirical and sensory, apprehended through the senses. As for philosophical inquiry, what is it? Is it apprehended or not? It is intelligible (ma'qul), not sensible (mahsus).",
+   "terms": [
+    "البحث العلمي",
+    "البحث الفلسفي",
+    "معقول",
+    "محسوس"
+   ]
+  },
+  {
+   "start": 2033.17,
+   "end": 2055.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. Scientific inquiry does not investigate the purpose (ghaya). It investigates only the act, not the purpose of the act. What does philosophical inquiry investigate? Why did He create it in this particular manner and not in that one?",
+   "terms": [
+    "الغاية",
+    "الفعل",
+    "غاية الفعل",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 2055.17,
+   "end": 2077.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says there is perfection of workmanship (itqan) in the arrangement of these five fingers. Show them to a scientist and he will say that there is absolute perfection of workmanship here. The eye is perfectly fashioned. Well, why did He create it in this particular manner? These five fingers could have been created in what way? What? Say it with me. How?",
+   "terms": [
+    "الإتقان",
+    "الأصابع الخمسة",
+    "العين",
+    "الكيفية"
+   ]
+  },
+  {
+   "start": 2077.17,
+   "end": 2101.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In a different manner? Not merely in one other manner, but in a million different ways! Is that possible or not? Why did He choose this manner over all those other possibilities? This is what you read about in philosophy, knowledge of the best possible order (al-'ilm bi-l-nizam al-ahsan). Knowledge of the best possible order has to do with purpose, not with perfection of workmanship.",
+   "terms": [
+    "الفلسفة",
+    "العلم بالنظام الأحسن",
+    "الغاية",
+    "الإتقان"
+   ]
+  },
+  {
+   "start": 2101.17,
+   "end": 2118.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that has become clear. So what is the difference between scientific inquiry and philosophical inquiry? Scientific inquiry concerns what is experimentally tested and perceptible to the senses. Is that so? Rational inquiry, by contrast, is not like that.",
+   "terms": [
+    "البحث العلمي",
+    "البحث الفلسفي",
+    "محسوس",
+    "البحث العقلي"
+   ]
+  },
+  {
+   "start": 2118.17,
+   "end": 2126.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Scientific inquiry confines itself to the thing itself. And philosophical inquiry asks about what? What?",
+   "terms": [
+    "البحث العلمي",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 2126.17,
+   "end": 2127.17,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Its purpose.",
+   "terms": [
+    "الغاية"
+   ]
+  },
+  {
+   "start": 2127.17,
+   "end": 2153.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "About the purpose of that thing. Once it has arrived at the purpose, what does it ask? What? Who arranged the purpose in this particular way? This is what they call the final principle (al-mabda' al-gha'i), that is, arriving at the Creator through the efficient principle (al-mabda' al-fa'ili) or the final principle.",
+   "terms": [
+    "غاية ذلك الشيء",
+    "المبدأ الغائي",
+    "الخالق",
+    "المبدأ الفاعلي"
+   ]
+  },
+  {
+   "start": 2153.31,
+   "end": 2173.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Through the final principle (al-mabda' al-gha'i). Good. Now, my dear friends, I do not know how much time we have. God willing, our dear friends will give us fifteen or twenty minutes so that, God willing, we can proceed. Now we ask the following question. All of this has been preliminary to which approach? The fourth.",
+   "terms": [
+    "المبدأ الغائي",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 2173.31,
+   "end": 2202.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the substance of our inquiry, what is the position of science? It has now become clear, in broad outline, what we mean by science, namely the empirical sciences (al-'ulum al-tajribiyya), physics, mathematics and astronomy. What position do the sciences, or science, take on what? On establishing the existence (wujud) of God. Is it affirmative or negative?",
+   "terms": [
+    "العلم",
+    "العلوم التجريبية",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 2202.31,
+   "end": 2223.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. My dear friends, there are two positions here. The first position says, and pay close attention, that it is negative. It says that science militates against the existence of God.",
+   "terms": [
+    "العلم",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2223.31,
+   "end": 2232.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How so? It says that when we turn to the world, we find it filled with what? With what?",
+   "terms": [
+    "العالم"
+   ]
+  },
+  {
+   "start": 2232.31,
+   "end": 2233.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "With evil.",
+   "terms": [
+    "الشر"
+   ]
+  },
+  {
+   "start": 2233.31,
+   "end": 2252.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With evil. Can we then establish the existence of an orderer (nazim) who is wise, knowing and powerful? So what this person is denying is not the existence of an orderer as such. Which orderer is he denying?",
+   "terms": [
+    "الشر",
+    "ناظم",
+    "حكيم",
+    "قادر"
+   ]
+  },
+  {
+   "start": 2252.31,
+   "end": 2273.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The orderer, or Creator, of whom the divinely revealed religions speak, namely Christianity, Islam, Judaism and the like, or any other creed that believes the orderer to be what? Knowing. Pay close attention to what I am saying.",
+   "terms": [
+    "الخالق",
+    "الأديان الإلهية",
+    "نحلة",
+    "الناظم"
+   ]
+  },
+  {
+   "start": 2273.31,
+   "end": 2292.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An example. I shall give you only examples, my dear friends, because there is no time to mention or refer to all the books. Among the most important books in this field, my dear friends, is this book here, my dear friends. God...",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 2292.31,
+   "end": 2312.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who wrote this book, my friend? Victor John Stenger, a particle physicist. Translation and introduction by Dr. Kamal Tahir. Allah: al-Faradiyya al-Fashila, God: The Failed Hypothesis.",
+   "terms": [
+    "فيكتور جون ستينجر",
+    "فيزياء الجسيمات",
+    "كمال طاهر",
+    "الله الفرضية الفاشلة"
+   ]
+  },
+  {
+   "start": 2312.31,
+   "end": 2332.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why a failed hypothesis? He says there are two hypotheses. Either this order (nazm) requires an orderer, or it does not require what? An orderer. How Science Shows That God Does Not Exist. I do not know whether that is clear.",
+   "terms": [
+    "فرضيتان",
+    "النظم",
+    "ناظم",
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 2332.31,
+   "end": 2351.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He does not mean to say that science is neutral. Some might say that science is neutral, that it takes no position either way (la bi-shart). What does that mean? You ask science, or the sciences, ‘Do you establish the existence of God or deny the existence of God?’ It replies, ‘That is not my function. I neither affirm nor what? Deny.’ This is one position, and it does exist.",
+   "terms": [
+    "العلم",
+    "حيادي",
+    "لا بشرط",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2351.31,
+   "end": 2373.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This position here goes considerably further. He says, ‘No, the sciences negate the existence of God.’ Why? He says, ‘Let me define precisely for you the point at issue (mahall al-niza'). Mind you, the God whose existence I want to deny is the God of the religions.’ Why does he say the God of the religions? Why?",
+   "terms": [
+    "العلوم",
+    "محل النزاع",
+    "الله الأديان"
+   ]
+  },
+  {
+   "start": 2373.31,
+   "end": 2377.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because what is the God of the religions? What is He?",
+   "terms": [
+    "الله الأديان"
+   ]
+  },
+  {
+   "start": 2377.31,
+   "end": 2378.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Powerful.",
+   "terms": [
+    "قادر"
+   ]
+  },
+  {
+   "start": 2378.31,
+   "end": 2391.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowing, wise, good, possessed of free choice (mukhtar), and so on. Pay close attention. Turn with me to page twenty, my friend.",
+   "terms": [
+    "عالم",
+    "حكيم",
+    "خيّر",
+    "مختار"
+   ]
+  },
+  {
+   "start": 2391.31,
+   "end": 2417.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘In the three religions of divine unity (tawhid), God is regarded as a supreme, transcendent being beyond matter, time and space. Thus, when I use the word “God,” I mean the Jewish, Christian and Islamic God.’",
+   "terms": [
+    "أديان التوحيد الثلاث",
+    "كائناً فائقاً متعالياً",
+    "المادة",
+    "الزمان والمكان"
+   ]
+  },
+  {
+   "start": 2417.31,
+   "end": 2430.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, to put it in our own terms, what have you got against these people? He says, ‘No, it is because these people say that this world was created by an orderer who is what?’",
+   "terms": [
+    "العالم",
+    "ناظم"
+   ]
+  },
+  {
+   "start": 2430.31,
+   "end": 2431.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Knowing.",
+   "terms": [
+    "عالم"
+   ]
+  },
+  {
+   "start": 2431.31,
+   "end": 2447.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowing, powerful, all-hearing, all-seeing, wholly good, and so on. And when I look at what He has done, is it consistent with those attributes or inconsistent with them? It is inconsistent with them. I do not know whether that is clear, my dear friends.",
+   "terms": [
+    "قادر",
+    "سميع",
+    "بصير",
+    "خير كله"
+   ]
+  },
+  {
+   "start": 2447.31,
+   "end": 2467.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, he says in this book, ‘When I say “God,” whom do I mean? The God of the religions. But when I mean the others, I refer to them as “a god” or “gods.” The other gods will be distinguished by the word “god.”’",
+   "terms": [
+    "الله",
+    "إله",
+    "آلهة"
+   ]
+  },
+  {
+   "start": 2467.31,
+   "end": 2489.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘I shall use the traditional masculine pronouns.’ Ah, he is quite entitled to do so! He says, ‘Because what is your problem? What is this God of yours? Masculine! “He who...”’ This is something that we, in our discussions of the jurisprudence of women (fiqh al-mar'a), have done what with? We have resolved it.",
+   "terms": [
+    "ضمائر التذكير التقليدية",
+    "مذكر",
+    "فقه المرأة"
+   ]
+  },
+  {
+   "start": 2489.31,
+   "end": 2510.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘...in referring to God. Thus, this book is an investigation of the evidence concerning the existence of God, not of all gods.’ Let no one come and say to me such and such. ‘One might liken it’ — this book — ‘to a physicist investigating the existence of a charged particle with no mass.’",
+   "terms": [
+    "وجود الله",
+    "الآلهة",
+    "جسيم مشحون",
+    "كتلة"
+   ]
+  },
+  {
+   "start": 2510.31,
+   "end": 2530.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I deny something, I am not denying the gods. Whom am I denying? The God of the religions. I am saying that science negates whose existence? Whose? The God of the religions. That is why he says, ‘Today we have substantial empirical data and highly successful scientific models...’",
+   "terms": [
+    "الله الأديان",
+    "بيانات تجريبية",
+    "نماذج علمية"
+   ]
+  },
+  {
+   "start": 2530.31,
+   "end": 2553.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘...that bear on the question of the existence of God.’ Through what? Through scientific models. ‘The time has come to examine what these data and models tell us about the validity of’ — what? —",
+   "terms": [
+    "وجود الله",
+    "النماذج العلمية",
+    "البيانات"
+   ]
+  },
+  {
+   "start": 2553.31,
+   "end": 2570.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘...the hypothesis of the existence of a god’? No, no, no. The existence of God. He says, ‘I have reached this conclusion.’ He says that previously, in Has Science Found God? — he says, ‘I published a book in 2003 in which I said that science does not find’ — what?",
+   "terms": [
+    "فرضية وجود الإله",
+    "وجود الله",
+    "هل وجد العلم الله"
+   ]
+  },
+  {
+   "start": 2570.31,
+   "end": 2590.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Science looked for God. Did it find Him or did it fail to find Him? It failed to find Him. He says, ‘Now, in this book, I go one step further. I say that science says He does not exist.’ I do not know whether that is clear.",
+   "terms": [
+    "العلم",
+    "الله"
+   ]
+  },
+  {
+   "start": 2590.31,
+   "end": 2612.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘I critically examined the claims of scientific evidence for God and found them inconsistent.’ That is, they do not indicate that God exists. That is different from indicating what? That God does not exist. There is an enormous difference between the absence of evidence and the presence of evidence of absence.",
+   "terms": [
+    "الأدلة العلمية",
+    "وجود الله",
+    "عدم وجود الدليل",
+    "وجود الدليل على العدم"
+   ]
+  },
+  {
+   "start": 2612.31,
+   "end": 2639.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘In this book I shall go further and argue that, at this point in time, science has advanced sufficiently to issue an unequivocal judgment on the existence or nonexistence of God, who possesses the attributes traditionally associated with’ — which God? — ‘the Jewish, Christian and Islamic God.’",
+   "terms": [
+    "العلم",
+    "وجود الله",
+    "عدم وجود الله",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 2639.31,
+   "end": 2643.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What attributes does our God possess? What attributes?",
+   "terms": [
+    "صفات",
+    "إلهنا"
+   ]
+  },
+  {
+   "start": 2643.31,
+   "end": 2644.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Knowing, powerful.",
+   "terms": [
+    "عالم",
+    "قادر"
+   ]
+  },
+  {
+   "start": 2644.31,
+   "end": 2662.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. He says that science negates the existence of such a God. That is why I ask you to look at the title of the book. Does it say the nonexistence of a god (al-ilah) or the nonexistence of God (Allah)? Which is it?",
+   "terms": [
+    "العلم",
+    "عدم وجود الإله",
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 2662.31,
+   "end": 2679.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what did that fellow Dawkins write? He wrote Wahm al-Ilah, The God Delusion. What does this one write? Wahm Allah, the delusion of God, as opposed to Wahm al-Ilah, the delusion of a deity. Is that clear now, my dear friends? This is one example, and there are many more examples of the same kind.",
+   "terms": [
+    "دوكينز",
+    "وهم الإله",
+    "وهم الله"
+   ]
+  },
+  {
+   "start": 2679.31,
+   "end": 2696.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are books available today that say that science has, fundamentally, arrived at what? At the denial of the existence of... That is why there are so many books, my dear friends. Now, God willing, if you give me ten minutes, I shall read from a book here.",
+   "terms": [
+    "العلم",
+    "نفي وجود"
+   ]
+  },
+  {
+   "start": 2696.31,
+   "end": 2716.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, all the books have now gone in this direction. That is why this fourth approach, if I do not call it the most important approach, is certainly one of the most important. Look at this book. Allah — what? — wa-l-Fizya' al-Haditha, God and Modern Physics. God and what sort of physics? Modern.",
+   "terms": [
+    "الطريق الرابع",
+    "الله والفيزياء الحديثة"
+   ]
+  },
+  {
+   "start": 2716.31,
+   "end": 2723.31,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, sounds of books being moved]",
+   "terms": []
+  },
+  {
+   "start": 2723.31,
+   "end": 2743.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-'Ilm wa-Wujud Allah, Science and the Existence of God. Which approach do all these revolve around, my friend? Neither the first, nor the second, nor the third, nor the fifth, nor the sixth, nor the seventh, nor the eighth, nor the tenth. What is the central theme of all of them? The fourth approach.",
+   "terms": [
+    "العلم ووجود الله",
+    "الطريق الرابع"
+   ]
+  },
+  {
+   "start": 2743.31,
+   "end": 2765.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has science killed belief in the existence of God? Has science actually succeeded in doing away with this hypothesis and turning it into a delusion? In other words, what is the existence of a deity? A delusion among other delusions. Has it succeeded or has it not?",
+   "terms": [
+    "الإيمان بوجود الله",
+    "الفرضية",
+    "وجود الإله",
+    "وهم"
+   ]
+  },
+  {
+   "start": 2765.31,
+   "end": 2768.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Quiet, indistinct question]",
+   "terms": []
+  },
+  {
+   "start": 2768.31,
+   "end": 2769.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes?",
+   "terms": []
+  },
+  {
+   "start": 2769.31,
+   "end": 2770.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The existence of God.",
+   "terms": [
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2770.31,
+   "end": 2788.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, indeed, the existence of God. Yes, indeed, the existence of God. I told you that the battle today is not with just any deity whatsoever, even a material deity. With whom is the battle? With the revealed religions, which posit a deity of what kind?",
+   "terms": [
+    "وجود الله",
+    "إله مادي",
+    "الأديان السماوية"
+   ]
+  },
+  {
+   "start": 2788.31,
+   "end": 2802.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One with these attributes. With whom does he have a problem? With a deity possessing these attributes. If you tell him about a deity without these attributes, he says, ‘That is no concern of mine.’ Now, humanity today...",
+   "terms": [
+    "إله",
+    "المواصفات"
+   ]
+  },
+  {
+   "start": 2802.31,
+   "end": 2823.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Muslims number around one billion eight hundred million, roughly a third of the world. Christians account for more than a third of the world. The Jews number so many million, and then there are all these other religious communities. So when you look at the world, you find that eighty or ninety percent believe in which God?",
+   "terms": [
+    "المسلمين",
+    "المسيحية",
+    "اليهودية",
+    "ملل"
+   ]
+  },
+  {
+   "start": 2823.31,
+   "end": 2841.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is this tendency that atheism (ilhad) now wants to confront. But suppose you want to describe to him a deity such as, say, the one Ibn 'Arabi speaks of. He says, ‘I have no problem with that one. With whom do I have a problem? With this God whom you are portraying to me.’",
+   "terms": [
+    "الإلحاد",
+    "ابن عربي",
+    "الإله"
+   ]
+  },
+  {
+   "start": 2841.31,
+   "end": 2846.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You are the one who portrays God to me as",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 2846.31,
+   "end": 2853.31,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“the Creator of all things.” [al-Zumar 39:62]",
+   "terms": [
+    "خالق كل شيء"
+   ]
+  },
+  {
+   "start": 2853.31,
+   "end": 2856.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then who created all the evils?",
+   "terms": [
+    "الشرور"
+   ]
+  },
+  {
+   "start": 2856.31,
+   "end": 2857.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "God.",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 2857.31,
+   "end": 2858.31,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 2858.31,
+   "end": 2859.31,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "God.",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 2859.31,
+   "end": 2876.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do you go and do? You say, ‘Evils are privations (umur 'adamiyya).’ He says, ‘For God's sake, this world is full of diseases, full of earthquakes. We are having a hell of a time in this world, and you tell me that evil has no existence such that it would require a cause ('illa)? What am I supposed to say to you?’",
+   "terms": [
+    "الشرور",
+    "أمور عدمية",
+    "وجود",
+    "علة"
+   ]
+  },
+  {
+   "start": 2876.58,
+   "end": 2901.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what is our philosophical answer, after all? That it is a privation (amr 'adami). Does that mean it has an effect or has no effect? Does nonexistence ('adam) have an effect or not? But what about this nonexistence that preoccupies—what? What has it done? Is not the whole of humanity afflicted with what? With a privation!",
+   "terms": [
+    "الجواب الفلسفي",
+    "أمر عدمي",
+    "العدم"
+   ]
+  },
+  {
+   "start": 2901.58,
+   "end": 2919.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, if this theory is correct, it must be explained in a way that the other person can accept. You say to him, “My dear fellow, these diseases…” He tells you, “No, diseases are not something positively existent (amr wujudi).” You say to him, “What?”",
+   "terms": [
+    "النظرية",
+    "الأمر الوجودي",
+    "الأمراض"
+   ]
+  },
+  {
+   "start": 2919.58,
+   "end": 2941.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“These diseases, these germs, and all these other things that keep humanity awake at night—are these not positively existent things?” I wonder whether that is clear. What is it that you have read in Bidayat al-Hikma and Nihayat al-Hikma? “Evils are privations.” And that is the end of the matter!",
+   "terms": [
+    "الجراثيم",
+    "بداية الحكمة",
+    "نهاية الحكمة",
+    "الشر أعدام"
+   ]
+  },
+  {
+   "start": 2941.58,
+   "end": 2960.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we must pause there and examine what this answer really amounts to. To what extent can it answer the objections of others? I wonder whether that is clear, my dear friends. Very good. That is the first position.",
+   "terms": [
+    "إشكالات الآخرين",
+    "الموقف الأول"
+   ]
+  },
+  {
+   "start": 2960.58,
+   "end": 2985.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second position. This second position maintains that everything science discovers works in favor of what? Proving the existence (wujud) of God.",
+   "terms": [
+    "الموقف الثاني",
+    "العلم",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 2985.58,
+   "end": 3005.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Today, of course, before I discuss the second position and the tremendous significance and importance of the fourth approach, you can see from this why the martyred Sayyid wrote al-Usus al-Mantiqiyya lil-Istiqra'. By God, he was decades ahead of his time.",
+   "terms": [
+    "الموقف الثاني",
+    "الطريق الرابع",
+    "السيد الشهيد",
+    "الأسس المنطقية للاستقراء"
+   ]
+  },
+  {
+   "start": 3005.58,
+   "end": 3025.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, let me read you the title of the book so that you understand what he intended. In the preceding section, we reached the question of when scientific and philosophical inquiry overlap. Is that right or not?",
+   "terms": [
+    "البحث العلمي",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 3025.58,
+   "end": 3043.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are the methodology of the natural sciences and the methodology of the rational sciences one and the same, or are they distinct? They are certainly distinct. For what is the methodology of the natural sciences? Say it with me. What is it? Experimentation (tajriba). Experimentation, my dear friend.",
+   "terms": [
+    "منهج العلوم الطبيعية",
+    "العلوم العقلية",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 3043.58,
+   "end": 3060.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the fundamental methodology of the natural sciences? Experimentation in the laboratory and in nature. What is the methodology of the philosophical sciences? Experimentation as well. But where does this experimentation take place? In reason ('aql). Does it have anything to do with the natural sciences? Absolutely nothing.",
+   "terms": [
+    "العلوم الطبيعية",
+    "المختبر",
+    "العلوم الفلسفية",
+    "العقل"
+   ]
+  },
+  {
+   "start": 3060.58,
+   "end": 3079.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So these are two parallel methodologies. They proceed like this. Do they meet or do they not? Does either one reach the other? That is why everyone who, in epistemology (nazariyyat al-ma'rifa), subscribed to the scientific methodology and the empirical methodology said,",
+   "terms": [
+    "منهجان متوازيان",
+    "نظرية المعرفة",
+    "المنهج العلمي",
+    "المنهج التجريبي"
+   ]
+  },
+  {
+   "start": 3079.58,
+   "end": 3100.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Produce as many arguments as you like to prove God's existence. But they are all philosophical. If you are truthful, produce for us an argument grounded in what methodology? In the empirical methodology. That is something you cannot do.” This is precisely what David Hume insisted upon.",
+   "terms": [
+    "إثبات وجود الله",
+    "المنهج التجريبي",
+    "ديفيد هيوم"
+   ]
+  },
+  {
+   "start": 3100.58,
+   "end": 3126.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “You will never be able to do it.” What did the martyred Sayyid do? Pay close attention. He said, “A new study of induction (istiqra') aimed at discovering the logical foundation common to the natural sciences and belief in God Most High.”",
+   "terms": [
+    "السيد الشهيد",
+    "الاستقراء",
+    "الأساس المنطقي المشترك",
+    "الإيمان بالله تعالى"
+   ]
+  },
+  {
+   "start": 3126.58,
+   "end": 3141.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The methodology employed in the natural sciences and in proving God's existence—are there two methodologies or one? One. So if you accept that it yields results for you in the natural sciences, you must accept belief in God.",
+   "terms": [
+    "المنهج",
+    "العلوم الطبيعية",
+    "إثبات وجود الله",
+    "الإيمان بالله"
+   ]
+  },
+  {
+   "start": 3141.58,
+   "end": 3159.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if you deny it, on the grounds that it negates God's existence, then what else does it negate? You cannot draw a distinction between the natural sciences and belief in God. For are there several methodologies or just one?",
+   "terms": [
+    "وجود الله",
+    "العلوم الطبيعية",
+    "الإيمان بالله",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 3159.58,
+   "end": 3176.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For God's sake, a study like this was written decades ago, and to this day it is not even taught, at the very least, on a par with Hashiyat Mulla 'Abd Allah! I mean, do you still study Hashiyat Mulla 'Abd Allah in the seminary (hawza) or not? Do you study al-Muzaffar's al-Mantiq or not? God knows,",
+   "terms": [
+    "حاشية ملا عبد الله",
+    "الحوزة",
+    "منطق المظفر"
+   ]
+  },
+  {
+   "start": 3176.58,
+   "end": 3191.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I will never forget these words. He spoke them with such regret. After a lesson in the principles of jurisprudence (usul al-fiqh), we had left the al-Tusi Mosque and were heading home. I asked him some questions about al-Usus al-Mantiqiyya. He turned around and stopped. He stopped walking.",
+   "terms": [
+    "درس الأصول",
+    "مسجد الطوسي",
+    "الأسس المنطقية"
+   ]
+  },
+  {
+   "start": 3191.58,
+   "end": 3208.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “Are you really reading this book?” I said, “Yes, Sayyid, I am reading it.” He said, “And do you understand it?” I said, “Sayyid, what do my questions tell you?” He said, “Yes, I can see that you understand it. That is why…” He said, “But what I regret is that I wrote this book so that it would become a subject of study in the seminaries.”",
+   "terms": [
+    "الحوزات العلمية"
+   ]
+  },
+  {
+   "start": 3208.58,
+   "end": 3220.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But most regrettably, they have neglected this book, and here they are putting”—he gestured with his hand, God knows—“here they are putting Hashiyat Mulla 'Abd Allah under their arms and going here and there with it.”",
+   "terms": [
+    "حاشية ملا عبد الله"
+   ]
+  },
+  {
+   "start": 3220.58,
+   "end": 3232.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He did not mean to say—and I am speaking on his behalf—that you should abandon it. No! My dear fellow, here is a theory too. Come and read it. Either accept it or what? Criticize it! There is no problem with that.",
+   "terms": [
+    "النظرية"
+   ]
+  },
+  {
+   "start": 3232.58,
+   "end": 3254.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, tomorrow I want to spend some time on this book, my dear friends. It is one of the best concise treatments of the second position. Which position? The one that says that the more science advances, the more it favors what? The more it favors establishing the existence of design (tasmim) in the universe.",
+   "terms": [
+    "الموقف الثاني",
+    "العلم",
+    "إثبات التصميم",
+    "الكون"
+   ]
+  },
+  {
+   "start": 3254.58,
+   "end": 3275.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-'Ilm wa-Dalil al-Tasmim—Science and the Argument from Design—where? What? Say it with me. Where? In the universe. This design reveals to you that the designer is what?",
+   "terms": [
+    "العلم ودليل التصميم في الكون",
+    "التصميم",
+    "المصمم"
+   ]
+  },
+  {
+   "start": 3275.58,
+   "end": 3291.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowing, powerful, hearing, seeing, possessed of free choice, wise, good, and so on. You say, “Sayyid, what do you do about evils?” I say, “First secure the throne, then what? Then engrave it.”",
+   "terms": [
+    "مختار",
+    "حكيم",
+    "الشرور",
+    "ثبت العرش ثم انقش"
+   ]
+  },
+  {
+   "start": 3291.58,
+   "end": 3310.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, let us establish this point for you. At the very least, here I would address… God willing, tomorrow I will spend some time on this book so that you know what this book is. It is a very short book, my dear friends, but one of the most important works written on the subject, because the three distinguished scholars, the three researchers who wrote it, are leading authorities in this field.",
+   "terms": [
+    "الأعلام",
+    "المحققين"
+   ]
+  },
+  {
+   "start": 3310.58,
+   "end": 3328.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, my dear fellow, is authored by Michael Behe, William Dembski, and Stephen Meyer. Pay close attention. These three, my dear friends—Michael Behe received his doctorate in biochemistry from such-and-such a university in 1978.",
+   "terms": [
+    "مايكل بيهي",
+    "ويليام ديمبكسي",
+    "ستيفن ماير",
+    "الكيمياء الحيوية"
+   ]
+  },
+  {
+   "start": 3328.58,
+   "end": 3342.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is a professor of biological sciences at a university in the state of Pennsylvania. He is a member of such-and-such an institute. His book discusses such-and-such. William so-and-so holds a doctorate in mathematics from the University of Chicago,",
+   "terms": [
+    "العلوم البيولوجية",
+    "بنسلفانيا",
+    "الرياضيات",
+    "جامعة شيكاغو"
+   ]
+  },
+  {
+   "start": 3342.58,
+   "end": 3358.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "a doctorate in philosophy from such-and-such a university, and a master's degree in theology from such-and-such an institute. Among his most recent works… Stephen Meyer holds a doctorate in the history and philosophy of science from such-and-such a university, awarded in 1991 for his dissertation on the origin of life in biology.",
+   "terms": [
+    "الفلسفة",
+    "اللاهوت",
+    "تاريخ وفلسفة العلم",
+    "أصل الحياة"
+   ]
+  },
+  {
+   "start": 3358.58,
+   "end": 3380.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what are all these people? Our contemporaries. That means they have at their disposal the very latest findings of the natural sciences. Don't tell me, “Well, when did this man live, my dear fellow? A hundred years ago. He knew nothing of the advances in the natural sciences. Had he lived in our time, he would have known that science negates what? That it negates God's existence.” No, my dear friend, no. That is not how things stand.",
+   "terms": [
+    "العلوم الطبيعية",
+    "العلم",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 3380.58,
+   "end": 3399.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I will discuss this book and a number of other books in this field. At the very least, I have one sentence to address here to my dear friends—and I have the utmost respect for them—who believe that God does not exist.",
+   "terms": [
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 3399.58,
+   "end": 3415.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the very least, is there not a possibility that these people are what? That they are right and you are wrong? You cannot simply read two, three, or four books arguing against God's existence on scientific grounds and then say, “Therefore, there is no evidence.” No, that is not how it works.",
+   "terms": [
+    "نفي وجود الله",
+    "الناحية العلمية",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 3415.58,
+   "end": 3421.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read which side? The other side. Then decide whatever you wish.",
+   "terms": []
+  },
+  {
+   "start": 3421.58,
+   "end": 3423.58,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of all worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3423.58,
+   "end": 3432.28,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing electronic jingle and sound effects]",
+   "terms": []
+  }
+ ]
+}

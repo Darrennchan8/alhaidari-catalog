@@ -1,0 +1,2860 @@
+{
+ "id": "LzLjbPVHSmQ",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-21T08:49:41.966344Z",
+ "duration": 3475.98,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.920102,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T08:49:41.966344Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 721.920102,
+   "end": 1441.5632540000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T08:49:41.966344Z",
+   "problem": null,
+   "segment_count": 66
+  },
+  {
+   "start": 1441.5632540000001,
+   "end": 2161.0673695,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T08:49:41.966344Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 2161.0673695,
+   "end": 2881.808617,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T08:49:41.966344Z",
+   "problem": null,
+   "segment_count": 60
+  },
+  {
+   "start": 2881.808617,
+   "end": 3475.98,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T08:49:41.966344Z",
+   "problem": null,
+   "segment_count": 35
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 30.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 49.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The ninth approach, my dear friends. With respect to this ninth approach, my dear friends, in our previous discussions we established a general principle.",
+   "terms": [
+    "الطريق التاسع",
+    "أصلًا كليًا"
+   ]
+  },
+  {
+   "start": 49.0,
+   "end": 74.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that faith (iman) in the existence (wujud) of God, or faith in the existence of anything whatsoever, whether in the Hereafter, the intermediate realm (barzakh), or the angels, whatever it may be, makes no difference. Our concern at present is not what one has faith in. But the particular subject of our discussion is faith in God, faith in the existence of God.",
+   "terms": [
+    "الإيمان",
+    "وجود الله",
+    "البرزخ",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 74.0,
+   "end": 90.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that faith is contingent upon the presence of knowledge ('ilm) and evidence (dalil). If my dear friends recall, we previously said that there were three stages.",
+   "terms": [
+    "الإيمان",
+    "العلم",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 90.0,
+   "end": 106.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first stage is conceptualization (tasawwur). The second stage is logical assent (tasdiq mantiqi). The third stage is theological assent (tasdiq kalami). Is that not so?",
+   "terms": [
+    "التصور",
+    "التصديق المنطقي",
+    "التصديق الكلامي"
+   ]
+  },
+  {
+   "start": 106.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So theological assent, which is faith, is contingent upon what? It is contingent upon knowledge. And by knowledge here we do not mean conceptualization. What do we mean, then? The establishment of evidence for the content of the proposition (qadiyya).",
+   "terms": [
+    "التصديق الكلامي",
+    "الإيمان",
+    "العلم",
+    "القضية"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 141.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the subject of our inquiry? The existence of God. That is it. Very well. Hence we must distinguish between knowledge and faith. There are two fundamental differences.",
+   "terms": [
+    "وجود الله",
+    "العلم",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 141.0,
+   "end": 160.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first difference is that knowledge is involuntary. In contrast to what? In contrast to faith. When the evidence has been established for you, what must necessarily arise in you? Assent (tasdiq).",
+   "terms": [
+    "العلم",
+    "اختياريًا",
+    "الإيمان",
+    "التصديق"
+   ]
+  },
+  {
+   "start": 160.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you look at something, what sort of image do you acquire? An image in the mind. Can you tell the mind, ‘Do not take in an image’? It cannot do that. When you hear the number two added to two, you acquire knowledge that the result is what?",
+   "terms": [
+    "صورة",
+    "الذهن",
+    "علم"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 198.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Four. When you hear of the conjunction of two contradictories (ijtima' al-naqidayn), you acquire knowledge that it is what? Impossible. And so forth. Knowledge, then, is involuntary. In contrast to what? In contrast to faith, which is voluntary.",
+   "terms": [
+    "اجتماع النقيضين",
+    "ممتنع",
+    "العلم",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 198.0,
+   "end": 222.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have the right to believe, or rather, you are able to believe and you are able to refrain from believing. That is the first point. Secondly, knowledge of something does not entail any outward action. Faith is different, for when you believe, an outward effect follows from that belief.",
+   "terms": [
+    "العلم",
+    "عمل خارجي",
+    "الإيمان",
+    "الأثر الخارجي"
+   ]
+  },
+  {
+   "start": 222.0,
+   "end": 240.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find that a discussion arose among them concerning the relationship between knowledge and faith. Sayyid al-Tabataba'i (may God Most High have mercy upon him), in volume eighteen of al-Mizan, puts it in the following words.",
+   "terms": [
+    "العلم",
+    "الإيمان",
+    "السيد الطباطبائي",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 240.0,
+   "end": 263.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘Faith in something is not merely the knowledge one acquires of that thing.’ On what evidence? On what evidence? The evidence is that the two can occur separately (infikak). Knowledge may arise without faith arising, my dear friend.",
+   "terms": [
+    "الإيمان",
+    "العلم",
+    "الدليل",
+    "الانفكاك"
+   ]
+  },
+  {
+   "start": 263.0,
+   "end": 286.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘Thus, merely knowing something and being certain (jazm) that it is true does not suffice for faith to arise or for the person who has acquired that knowledge to be characterized by faith.’ That is, for the person who has acquired knowledge to be what? A believer.",
+   "terms": [
+    "العلم",
+    "الجزم",
+    "الإيمان",
+    "مؤمنًا"
+   ]
+  },
+  {
+   "start": 286.0,
+   "end": 305.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not everyone who knows is a believer. Indeed, someone may possess knowledge without being a believer. This is the best testimony to their separability. When, then, is someone a believer? He says that a believer is someone in whom faith produces its effects.",
+   "terms": [
+    "عالم",
+    "مؤمن",
+    "الانفكاك",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 305.0,
+   "end": 322.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘One must also commit oneself to what it entails and bind one's heart to what it signifies, in such a way that its practical effects follow from it.’ Is that clear now, my dear friends?",
+   "terms": [
+    "الالتزام",
+    "عقد القلب",
+    "آثاره العملية"
+   ]
+  },
+  {
+   "start": 322.0,
+   "end": 339.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, someone who acquires the knowledge that God Most High is a deity besides whom there is no other deity, and who commits himself to what this faith entails, which is what? Servitude ('ubudiyya) and worship ('ibada), is a believer.",
+   "terms": [
+    "الله تعالى",
+    "الإيمان",
+    "العبودية",
+    "العبادة"
+   ]
+  },
+  {
+   "start": 339.0,
+   "end": 354.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if he knows this without committing himself to it, he possesses knowledge but is not a believer. If this is clear, let us turn to which approach? To the ninth approach.",
+   "terms": [
+    "عالم",
+    "مؤمن",
+    "الطريق التاسع"
+   ]
+  },
+  {
+   "start": 354.0,
+   "end": 375.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The ninth approach maintains that there is no necessary connection (mulazama). Just as there is no necessary connection between knowledge and faith in what one knows, the converse is also true. There is no necessary connection between faith and what? And knowledge.",
+   "terms": [
+    "الطريق التاسع",
+    "الملازمة",
+    "العلم",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 375.0,
+   "end": 391.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, a person can have faith in God without possessing knowledge. In other words, he has no evidence for it. I do not know whether this approach has become clear or not.",
+   "terms": [
+    "مؤمنًا بالله",
+    "عالم",
+    "دليل"
+   ]
+  },
+  {
+   "start": 391.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did all the previous approaches maintain? They maintained that it makes no sense for faith to arise without what? Without logical assent, without evidence. Now, whether that evidence is philosophical, rational, or religious, describe it however you wish.",
+   "terms": [
+    "التصديق المنطقي",
+    "دليل فلسفي",
+    "دليل عقلي",
+    "دليل ديني"
+   ]
+  },
+  {
+   "start": 411.0,
+   "end": 432.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, the following question arises. Suppose that faith in the existence of God, faith in God, arises by whatever means it may, even if the approach is not one supported by argument or recognized as valid,",
+   "terms": [
+    "الإيمان",
+    "وجود الله",
+    "طريقًا مستدلًا",
+    "معتبرًا"
+   ]
+  },
+  {
+   "start": 432.0,
+   "end": 454.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whether scientifically, logically, philosophically, or religiously. It is not what? It is not a valid approach. Nevertheless, the person has acquired faith. Is that sufficient or insufficient? This approach declares that it is sufficient.",
+   "terms": [
+    "علميًا",
+    "منطقيًا",
+    "فلسفيًا",
+    "دينيًا"
+   ]
+  },
+  {
+   "start": 454.0,
+   "end": 468.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence it expressly states that there is no necessary connection between faith and knowledge. Either one can occur independently of the other.",
+   "terms": [
+    "الملازمة",
+    "الإيمان",
+    "العلم",
+    "ينفك"
+   ]
+  },
+  {
+   "start": 468.0,
+   "end": 485.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But my dear friends should be aware that, in the great majority of cases, this kind of approach, namely the ninth approach, has a personal dimension rather than a universal one.",
+   "terms": [
+    "الطريق التاسع",
+    "بعد شخصي",
+    "بعد عمومي"
+   ]
+  },
+  {
+   "start": 485.0,
+   "end": 501.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Approaches based on knowledge have a universal dimension. That is, whoever comes to know the evidence believes in it. Here that is not the case. Where do we encounter instances of this? I shall indicate some instances. Pay close attention to me. Just some instances.",
+   "terms": [
+    "الطرق العلمية",
+    "بعد عمومي",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 501.0,
+   "end": 521.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first approach is the answering of supplication (istijabat al-du'a). You find this particularly where, my dear friends? It happens when someone has a sick person in his care or is himself ill. Whom does he call upon? In accordance with his belief, he calls upon God, and God answers him.",
+   "terms": [
+    "استجابة الدعاء",
+    "اعتقاده",
+    "الله"
+   ]
+  },
+  {
+   "start": 521.0,
+   "end": 545.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, doctors have told him that this severe illness is incurable. So he goes, my dear friend, to an Imam, a sacred shrine ('ataba), or a friend of God (wali). He calls upon God there and seeks to draw near to Him through an intermediary (tawassul), and he leaves that place cured.",
+   "terms": [
+    "إمام",
+    "عتبة",
+    "ولي",
+    "يتوسل"
+   ]
+  },
+  {
+   "start": 545.0,
+   "end": 566.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask him, ‘Who cured you?’ What does he say? He says, ‘God.’ You say to him, ‘My brother, what necessary connection is there here?’ If you were to present him with ten arguments against the existence of God, would he believe you or not? Why? Because he has his own particular evidence, namely the answering of his supplication.",
+   "terms": [
+    "الملازمة",
+    "عدم وجود الله",
+    "دليله الخاص",
+    "استجابة الدعاء"
+   ]
+  },
+  {
+   "start": 566.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 570.0,
+   "end": 586.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answering of supplication, then, is an approach particular to the person whose supplication was answered. Yet it has led him to faith, faith in God. This is one of the approaches, and it is commonplace.",
+   "terms": [
+    "استجابة الدعاء",
+    "طريق خاص",
+    "الإيمان بالله"
+   ]
+  },
+  {
+   "start": 586.0,
+   "end": 609.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nowadays you find many people who go to sacred shrines, burial places, the Imams, and so forth. Such a person has no scholarly evidence that the matter is as he believes it to be. But he took his supplication there, or his supplication was answered there, and thus it becomes established for him that this person is what? One of the friends of God (awliya' Allah). Or the existence of God becomes established for him.",
+   "terms": [
+    "العتبات",
+    "المراقد",
+    "الأئمة",
+    "أولياء الله"
+   ]
+  },
+  {
+   "start": 609.0,
+   "end": 631.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second approach. Pay close attention to me. This is an extensive discussion, and I do not wish to dwell on it here now. But God willing, it will come up later, because one of the most important subjects debated by those who deny the existence of God is precisely these particular approaches.",
+   "terms": [
+    "الطريق الثاني",
+    "المنكرون لوجود الله",
+    "الطرق الخاصة"
+   ]
+  },
+  {
+   "start": 631.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among them is the breaking of the customary order (kharq al-'ada) and the ordinary laws, which in theology (kalam) we designate by what term? A prophetic miracle (mu'jiza), or we designate it as a saintly wonder (karama), for example.",
+   "terms": [
+    "خرق العادة",
+    "علم الكلام",
+    "المعجزة",
+    "الكرامة"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What rational, philosophical, or logical necessity connects the fact that a person performs an act that others are incapable of performing with the establishment of his being what?",
+   "terms": [
+    "الملازمة العقلية",
+    "الفلسفية",
+    "المنطقية"
+   ]
+  },
+  {
+   "start": 669.0,
+   "end": 670.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A friend of God.",
+   "terms": [
+    "ولي"
+   ]
+  },
+  {
+   "start": 670.0,
+   "end": 685.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A prophet! No, not a friend of God. A prophet! Now, if you were to ask Jesus or Moses, he would say, ‘I have been sent to you by God.’ You would ask him, ‘What is the evidence for that?’",
+   "terms": [
+    "نبي",
+    "ولي",
+    "عيسى",
+    "موسى"
+   ]
+  },
+  {
+   "start": 685.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘Look at what I am able to do.’ What do I do? Well? With your staff, the sea…",
+   "terms": [
+    "عصاك",
+    "البحر"
+   ]
+  },
+  {
+   "start": 690.0,
+   "end": 693.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Strike the sea with your staff,” and it parted. [al-Shu'ara 26:63]",
+   "terms": [
+    "اضرب بعصاك البحر",
+    "فانفلق"
+   ]
+  },
+  {
+   "start": 693.0,
+   "end": 707.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘I am capable of performing this act. Because I am capable of performing an act that you yourself are incapable of performing, you must therefore accept that I am what?’",
+   "terms": []
+  },
+  {
+   "start": 707.0,
+   "end": 721.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does being a prophet mean? By necessary implication, it means that there is a God who sent me. What do prophethood (nubuwwa) and messengership (risala) mean, my dear friends? What do prophethood and messengership mean? That there is a God who sent me. Does he therefore believe in the existence of God or not? He does.",
+   "terms": [
+    "نبي",
+    "النبوة",
+    "الرسالة",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 721.92,
+   "end": 744.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find Muslim theologians saying that a miracle (mu'jiza) is evidence of the veracity of a claim to prophethood (nubuwwa). The Jews say that it is evidence both of the authenticity of prophethood and of the existence of God. The Christians say, “No, this is direct evidence of the existence of God.” For what is Christ in their view?",
+   "terms": [
+    "متكلمي المسلمين",
+    "المعجزة",
+    "النبوة",
+    "المسيح"
+   ]
+  },
+  {
+   "start": 744.92,
+   "end": 745.92,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "God.",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 745.92,
+   "end": 765.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, he is one of the constituent pillars of the Godhead (uluhiyya). That is the difference. What does a miracle establish? For Muslims, it establishes the prophethood of a particular individual (al-nubuwwa al-khassa). For Jews, it establishes both the prophethood of a particular individual and the existence of God. For Christians, it establishes the existence of God directly.",
+   "terms": [
+    "الألوهية",
+    "المعجزة",
+    "النبوة الخاصة",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 765.92,
+   "end": 777.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the philosopher steps in and says, “I do not understand what connection there is between your being able to perform an act that I am unable to perform and the veracity of what?”",
+   "terms": [
+    "الفيلسوف"
+   ]
+  },
+  {
+   "start": 777.92,
+   "end": 778.92,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The claim.",
+   "terms": [
+    "الدعوى"
+   ]
+  },
+  {
+   "start": 778.92,
+   "end": 796.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Your claim. But for people in general, is this evidence of prophethood or is it not? Well? It is evidence of prophethood. Is it evidence establishing the existence of God or not? If you were to assess the matter philosophically, rationally and logically, there is no necessary connection (mulazama) between the two.",
+   "terms": [
+    "النبوة",
+    "إثبات وجود الله",
+    "ملازمة"
+   ]
+  },
+  {
+   "start": 796.92,
+   "end": 808.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But do people in general believe it or not? So is this faith (iman) accompanied by scientific, logical, philosophical evidence, or is it faith without evidence?",
+   "terms": [
+    "الإيمان",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 808.92,
+   "end": 809.92,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Without evidence.",
+   "terms": [
+    "دليل"
+   ]
+  },
+  {
+   "start": 809.92,
+   "end": 830.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Without evidence. That is to say, is the evidence valid or invalid? Invalid. Take, for instance, someone, my dear friend—pay close attention—who has seen something in his sleep. And how often this happens! Someone sees something in his sleep. Does he believe it or not, my dear friends? Yet does a vision, something seen in sleep, a dream, constitute authoritative proof (hujja) or not? It does not.",
+   "terms": [
+    "دليل معتبر",
+    "الرؤيا",
+    "الحلم",
+    "حجة"
+   ]
+  },
+  {
+   "start": 830.92,
+   "end": 834.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet he believes it. What else, my dear friend? Another avenue.",
+   "terms": []
+  },
+  {
+   "start": 834.92,
+   "end": 838.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 838.92,
+   "end": 855.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The occult sciences (al-'ulum al-ghariba). Magic (sihr), soothsaying (kahana), astrology (tanjim), palm reading, and dozens of other instances. For many people, this leads them to believe in what? To believe in something.",
+   "terms": [
+    "العلوم الغريبة",
+    "السحر",
+    "الكهانة",
+    "التنجيم"
+   ]
+  },
+  {
+   "start": 855.92,
+   "end": 875.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth avenue—pay close attention to what I am saying—is the collective mind (al-'aql al-jam'i), or consensus (ijma'). Very often you find someone who believes in the existence of God. You ask him, “What is your evidence for believing in the existence of God?”",
+   "terms": [
+    "العقل الجمعي",
+    "الإجماع",
+    "الإيمان بوجود الله"
+   ]
+  },
+  {
+   "start": 875.92,
+   "end": 892.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Are you saying that all these human beings understand nothing? All of them say that God is what? That He exists. Am I the only one whose mind can grasp the matter?” So when you ask him for his evidence, what constitutes evidence for him? The collective mind.",
+   "terms": [
+    "البشرية",
+    "العقل الجمعي",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 892.92,
+   "end": 906.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The consensus that prevails. Is this valid evidence or is it not? It is not valid evidence. Yet he has acquired faith through this evidence. The fifth avenue, which is one of the most important avenues, my dear friends,",
+   "terms": [
+    "الإجماع",
+    "دليل معتبر",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 906.92,
+   "end": 927.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is that a human being very often finds himself in particular circumstances that bring him to the brink of death. Is that possible or impossible? Well?",
+   "terms": [
+    "الموت"
+   ]
+  },
+  {
+   "start": 927.92,
+   "end": 933.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you remember, we previously read both the Qur'anic verses and the narrations (riwayat).",
+   "terms": [
+    "الآيات القرآنية",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 933.92,
+   "end": 936.92,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Have you ever been aboard a ship that broke apart?”",
+   "terms": [
+    "السفينة"
+   ]
+  },
+  {
+   "start": 936.92,
+   "end": 956.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you should go back and look at the history of atheists. It is said that when they approach death and see the signs of death, a certain state comes over them. What is it? They call it faith. Yet is being on the brink of death evidence for believing in the existence of God, or for believing in the existence of the Hereafter (akhira), my dear friend?",
+   "terms": [
+    "الملاحدة",
+    "علامات الموت",
+    "الإيمان",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 956.92,
+   "end": 966.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this particular state of fear, terror and agitation may lead him to what? To believe in something.",
+   "terms": [
+    "الخوف",
+    "الفزع",
+    "الاضطراب"
+   ]
+  },
+  {
+   "start": 966.92,
+   "end": 969.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause, faint tapping]",
+   "terms": []
+  },
+  {
+   "start": 969.92,
+   "end": 983.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence a number of psychologists have said that faith in God originates in what? It originates in fear. So once a person rids himself of fear… That is why, in all honesty before God, when do you remember God, my dear friend?",
+   "terms": [
+    "علماء النفس",
+    "الإيمان بالله",
+    "الخوف"
+   ]
+  },
+  {
+   "start": 983.92,
+   "end": 984.92,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In times of adversity.",
+   "terms": [
+    "الشدائد"
+   ]
+  },
+  {
+   "start": 984.92,
+   "end": 986.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? In times of adversity.",
+   "terms": [
+    "الشدائد"
+   ]
+  },
+  {
+   "start": 986.92,
+   "end": 989.92,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Or who answers the distressed one?” [al-Naml 27:62]",
+   "terms": [
+    "المضطر"
+   ]
+  },
+  {
+   "start": 989.92,
+   "end": 1001.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you find yourself in that state, where does your mind immediately turn? To an overpowering force capable of rescuing you from that state.",
+   "terms": [
+    "قوة قاهرة"
+   ]
+  },
+  {
+   "start": 1001.92,
+   "end": 1005.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1005.92,
+   "end": 1021.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Faith arises. Pay close attention. But does it arise on the basis of scientific evidence that one can rely upon, or not? No, it does not.",
+   "terms": [
+    "الإيمان",
+    "دليل علمي"
+   ]
+  },
+  {
+   "start": 1021.92,
+   "end": 1036.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence a number of thinkers have stated—and this approach, my dear friend, is very widespread among Western thinkers—that there is no necessary connection between faith and the establishment of evidence.",
+   "terms": [
+    "المفكرين الغربيين",
+    "ملازمة",
+    "الإيمان",
+    "قيام الدليل"
+   ]
+  },
+  {
+   "start": 1036.92,
+   "end": 1051.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Shaykh Jawadi, my dear friend, in his book Khuda, Tabyin-i Barahin-i Ithbat-i Khuda—Shaykh Jawadi Amuli—this is how he puts it there. He says,",
+   "terms": [
+    "الشيخ جوادي آملي",
+    "تبيين براهين إثبات خدا"
+   ]
+  },
+  {
+   "start": 1051.92,
+   "end": 1061.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages rustling]",
+   "terms": []
+  },
+  {
+   "start": 1061.92,
+   "end": 1080.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among the objections (shubuhat) that have also appeared in some Western theological works…” He describes it as an objection. What is it? “…is the contention that religion and faith have no direct connection with demonstration (burhan) and argumentation (istidlal).”",
+   "terms": [
+    "شبهات",
+    "آثار كلامي",
+    "برهان",
+    "استدلال"
+   ]
+  },
+  {
+   "start": 1080.92,
+   "end": 1098.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no relationship between faith and what? The establishment of evidence. Is that clear? Evidence may exist without faith, and faith may exist without evidence.",
+   "terms": [
+    "الإيمان",
+    "قيام الدليل"
+   ]
+  },
+  {
+   "start": 1098.92,
+   "end": 1119.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And I imagine that 99 percent of believers have arrived by which avenue, my dear friend? Even if they are students who have spent twenty years in the seminary (hawza), ask one of them, in all honesty before God, “You have come to believe that God exists, that this is the Messenger of God, that this is the truth, and that such and such and such is the case.”",
+   "terms": [
+    "المؤمنين",
+    "الحوزة",
+    "رسول الله",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1119.92,
+   "end": 1135.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What evidence does he have? What is his evidence for all that? If he can establish the proofs, then you are right, my dear friend. But what is it that calms him and sets his mind at ease? He says, “Is it conceivable that all these people understand nothing and that I alone understand?”",
+   "terms": [
+    "الأدلة",
+    "مطمئن النفس"
+   ]
+  },
+  {
+   "start": 1135.92,
+   "end": 1138.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 1138.92,
+   "end": 1140.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, what kind of evidence is this?",
+   "terms": [
+    "دليل"
+   ]
+  },
+  {
+   "start": 1140.92,
+   "end": 1141.92,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Consensus.",
+   "terms": [
+    "الإجماع"
+   ]
+  },
+  {
+   "start": 1141.92,
+   "end": 1150.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The collective mind, or the argument from consensus. Or what other argument, my dear friend? The argument from one's parents. So what do his parents do?",
+   "terms": [
+    "العقل الجمعي",
+    "دليل الإجماع",
+    "دليل الأبوين"
+   ]
+  },
+  {
+   "start": 1150.92,
+   "end": 1154.92,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“They make him a Jew, a Christian or a Magian.”",
+   "terms": [
+    "يهودانه",
+    "ينصرانه",
+    "يمجسانه"
+   ]
+  },
+  {
+   "start": 1154.92,
+   "end": 1171.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which of you, and which of us, generally speaking, my dear friend, who now adheres to a particular school, follows a particular path and holds a particular belief, has compelling evidence for what he believes? This applies to others as well as to us.",
+   "terms": [
+    "مذهب",
+    "اعتقاد",
+    "دليل محكم"
+   ]
+  },
+  {
+   "start": 1171.92,
+   "end": 1184.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Go to the Buddhists, go to the Confucians, go to the others, and so on. Did someone actually go and conduct research and then come to believe in the school of the Ahl al-Bayt (the Prophet's household)? Absolutely not.",
+   "terms": [
+    "البوذية",
+    "الكونفوشيوسية",
+    "مدرسة أهل البيت"
+   ]
+  },
+  {
+   "start": 1184.92,
+   "end": 1199.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which of you, my dear friends, those sitting here with me now and those listening to me, which of you has investigated this? Absolutely none. It is simply a postulate (asl mawdu'i) that we belong to the true school and the true sect.",
+   "terms": [
+    "أصل موضوعي",
+    "المدرسة الحقة",
+    "الفرقة الحقة"
+   ]
+  },
+  {
+   "start": 1199.92,
+   "end": 1211.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you were to ask him, in all honesty before God, whether the word al-haqq, “the truth,” is written with a ha' or a fa', he would say, “My dear fellow, I don't know.” And there the matter ends. I am saying this in jest, of course, but in all honesty before God, this is the reality we face.",
+   "terms": [
+    "الحق"
+   ]
+  },
+  {
+   "start": 1211.92,
+   "end": 1228.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even supposing that among the students in the seminary there are ten thousand, twenty thousand or fifty thousand who know, what about the hundreds of millions who belong to the school of the Ahl al-Bayt? Did they go and investigate, my dear friend, discover that the truth lies with the school of the Ahl al-Bayt, and then come to believe? No.",
+   "terms": [
+    "الحوزة",
+    "مدرسة أهل البيت",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1228.92,
+   "end": 1245.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why this ninth approach asks, “In all honesty before God, on what grounds have you gone and linked faith to what? To evidence, my dear friend.” But how does Jawadi describe this? He calls it an objection. Pay close attention.",
+   "terms": [
+    "الطريق التاسع",
+    "الإيمان",
+    "الدليل",
+    "الجوادي"
+   ]
+  },
+  {
+   "start": 1245.92,
+   "end": 1263.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “For many of those who, in their own estimation, possess scientific and demonstrative knowledge of the principles of religion lack religious faith.”",
+   "terms": [
+    "شناخت علمی و برهانی",
+    "مبادی دینی",
+    "ایمان دینی"
+   ]
+  },
+  {
+   "start": 1263.92,
+   "end": 1280.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this reveals something to you. He says that you find many people who possess evidence, but do they possess faith or not? They do not. This reveals to you that knowledge ('ilm) can be dissociated from faith. And you find the converse. What is it?",
+   "terms": [
+    "الدليل",
+    "انفكاك العلم عن الإيمان",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 1280.92,
+   "end": 1296.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Likewise, many believers are unable to furnish a demonstration or an argument for what they believe in.”",
+   "terms": [
+    "مؤمنان",
+    "اقامه برهان",
+    "استدلال"
+   ]
+  },
+  {
+   "start": 1296.92,
+   "end": 1310.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although he is a believer, can he establish evidence for the correctness of his faith or can he not? And this is the best testimony. What is the best evidence that something is possible? Its actual occurrence, my dear friend. And now you yourselves see that it has occurred.",
+   "terms": [
+    "صحة إيمانه",
+    "الإمكان",
+    "وقوعه"
+   ]
+  },
+  {
+   "start": 1310.92,
+   "end": 1315.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint handling sounds]",
+   "terms": []
+  },
+  {
+   "start": 1315.92,
+   "end": 1322.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has that become clear? Of course, after that he cites a number of narrations. This is not the place to discuss them. For example,",
+   "terms": [
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1322.92,
+   "end": 1326.92,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The believer did not come to believe until he had understood.”",
+   "terms": [
+    "المؤمن",
+    "عقل"
+   ]
+  },
+  {
+   "start": 1326.92,
+   "end": 1341.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning that knowledge precedes faith. Here reason ('aql) does not mean the faculty. What does it mean here? If you remember, we explained previously what is meant by reason as a faculty in our discussions of the jurisprudence (fiqh) of women.",
+   "terms": [
+    "العلم",
+    "الإيمان",
+    "العقل كقوة",
+    "فقه المرأة"
+   ]
+  },
+  {
+   "start": 1341.92,
+   "end": 1352.92,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“What reveals the worth of every individual?” What is it? “His knowledge and his reason.” “A person's religion is commensurate with his reason.”",
+   "terms": [
+    "قيمة كل امرئ",
+    "علمه",
+    "عقله",
+    "الدين"
+   ]
+  },
+  {
+   "start": 1352.92,
+   "end": 1368.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on. I do not want to enter into this discussion now. A question. Is faith without logical assent (tasdiq mantiqi) actually valid or invalid?",
+   "terms": [
+    "الإيمان",
+    "تصديق منطقي"
+   ]
+  },
+  {
+   "start": 1368.92,
+   "end": 1372.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1372.92,
+   "end": 1373.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say?",
+   "terms": []
+  },
+  {
+   "start": 1373.92,
+   "end": 1378.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint tapping]",
+   "terms": []
+  },
+  {
+   "start": 1378.92,
+   "end": 1395.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And suppose, furthermore, that this faith happens to correspond to reality. That is, you have come to believe in the existence of God even through what? Through two stones striking each other, as the saying goes, or through a vision you saw, or because your supplication (du'a) was answered,",
+   "terms": [
+    "الإيمان",
+    "مطابقا للواقع",
+    "اصطكاك حجرين",
+    "دعاؤك"
+   ]
+  },
+  {
+   "start": 1395.92,
+   "end": 1410.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or this, or that, or something else, and so on. Are these valid grounds of proof or invalid ones? These are invalid grounds of proof, whether from the standpoint of logic, science, philosophy, religion, or the principles of jurisprudence (usul al-fiqh), and so on.",
+   "terms": [
+    "أدلة معتبرة",
+    "منطقيا",
+    "فلسفيا",
+    "أصوليا"
+   ]
+  },
+  {
+   "start": 1410.92,
+   "end": 1423.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what has happened to you? As a result of this unscientific evidence, you have acquired faith, and your faith has turned out to correspond to what?",
+   "terms": [
+    "الدليل غير العلمي",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 1423.92,
+   "end": 1424.92,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Reality.",
+   "terms": [
+    "الواقع"
+   ]
+  },
+  {
+   "start": 1424.92,
+   "end": 1428.92,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To reality. Is it of any benefit or not?",
+   "terms": [
+    "الواقع"
+   ]
+  },
+  {
+   "start": 1428.92,
+   "end": 1432.92,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1432.92,
+   "end": 1441.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now move on to the other supposition, which is a serious one. It is that you come to believe in something without any evidence.",
+   "terms": [
+    "الفرض الآخر",
+    "إيمان",
+    "دليل"
+   ]
+  },
+  {
+   "start": 1441.56,
+   "end": 1466.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it was contrary to what? To reality. Is it of any benefit or not? Now, if it corresponds to reality, it is beneficial. What if it is contrary to reality? You grew up in a particular environment, as is overwhelmingly the case. This is both an epistemological and a religious question. This is not the place to discuss it now.",
+   "terms": [
+    "الواقع",
+    "قضية معرفية",
+    "قضية دينية"
+   ]
+  },
+  {
+   "start": 1466.56,
+   "end": 1489.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The ninth approach can be summed up as follows. You are mistaken in linking the question of faith (iman) in God to the existence of what? To the existence of evidence (dalil), my dear friend. That is all.",
+   "terms": [
+    "الطريق التاسع",
+    "الإيمان بالله",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 1489.56,
+   "end": 1493.56,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1493.56,
+   "end": 1512.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Especially when you enter into the question of evidence, the proponents of the ninth approach say, do we find you in agreement or disagreement over your arguments? One person says theoretical reason (al-'aql al-nazari) is effective, while another says theoretical reason is what? Ineffective.",
+   "terms": [
+    "أصحاب الطريق التاسع",
+    "الدليل",
+    "العقل النظري"
+   ]
+  },
+  {
+   "start": 1512.56,
+   "end": 1534.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One says the teleological argument (al-burhan al-gha'i) is effective, while another says it is ineffective, and so on. Are you in agreement or disagreement? In disagreement. So leave the matter to what? Well? To any path that leads you to faith in God Most High. That settles the matter.",
+   "terms": [
+    "البرهان الغائي",
+    "الإيمان بالله"
+   ]
+  },
+  {
+   "start": 1534.56,
+   "end": 1552.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And many, my dear friends, pay attention to me, many of the Western philosophers' critiques of the arguments for belief in God's existence (wujud) relate to this ninth approach and its various instances.",
+   "terms": [
+    "فلاسفة الغرب",
+    "أدلة الإيمان بوجود الله",
+    "الطريق التاسع"
+   ]
+  },
+  {
+   "start": 1552.56,
+   "end": 1559.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What questions do I mean? The question of prayers being answered. What else?",
+   "terms": [
+    "استجابة الدعاء"
+   ]
+  },
+  {
+   "start": 1559.56,
+   "end": 1560.56,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Departures from the ordinary course of events.",
+   "terms": [
+    "خرق العادة"
+   ]
+  },
+  {
+   "start": 1560.56,
+   "end": 1577.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consensus (ijma'), the question of departures from the ordinary course of events (kharq al-'ada). David Hume, for instance, my dear friend, examines the question of miracles (mu'jiza) in detail. He says, what is one of the arguments these people offer to establish God's existence? Miracles. And we shall subject it to a detailed critique. Here you are.",
+   "terms": [
+    "الإجماع",
+    "خرق العادة",
+    "ديفيد هيوم",
+    "المعجزة"
+   ]
+  },
+  {
+   "start": 1577.56,
+   "end": 1595.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now here is Aqa Jawadi, my dear friend, in this book. My dear friends, pay close attention. What is one of the demonstrations (barahin), my dear friends? Look here. Chapter Nine, The Argument from Miracles. A miracle is evidence for the existence of what?",
+   "terms": [
+    "آغا جوادي",
+    "البراهين",
+    "برهان المعجزة"
+   ]
+  },
+  {
+   "start": 1595.56,
+   "end": 1611.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the existence of God, whether directly or indirectly, my dear friends. I don't know whether that is clear. Which arguments have they singled out? David Hume, for instance, singled out miracles.",
+   "terms": [
+    "وجود الله",
+    "ديفيد هيوم",
+    "المعجزة"
+   ]
+  },
+  {
+   "start": 1611.56,
+   "end": 1618.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For instance, what does consensus mean? It is what you call the argument from innate disposition (fitra). What else is it? You say,",
+   "terms": [
+    "الإجماع",
+    "دليل الفطرة"
+   ]
+  },
+  {
+   "start": 1618.56,
+   "end": 1621.56,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Every child is born with the innate disposition.”",
+   "terms": [
+    "كل مولود يولد على الفطرة"
+   ]
+  },
+  {
+   "start": 1621.56,
+   "end": 1637.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, we find that every human being does what? Whom does he seek? He inquires into God's existence. They say, perhaps that is simply his condition. That is how people are. That is how they were created. That is how they were to begin with. That's all.",
+   "terms": [
+    "وجود الله",
+    "الفطرة"
+   ]
+  },
+  {
+   "start": 1637.56,
+   "end": 1651.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is this consensus, or innate disposition? Take the very claim that the conjunction of contradictories (ijtima' al-naqidayn) is impossible, my dear friend. Who says that is true, my dear friend? I ask you, what is the evidence that the conjunction of contradictories is what? Who said so?",
+   "terms": [
+    "الإجماع",
+    "الفطرة",
+    "اجتماع النقيضين",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 1651.56,
+   "end": 1660.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, anyone we ask, provided he is of sound mind. He inserts this qualification so that if someone denies it, he can tell him, “No, you're out of your mind!” [Audience laughter] Well said.",
+   "terms": [
+    "سوياً",
+    "القيد"
+   ]
+  },
+  {
+   "start": 1660.56,
+   "end": 1685.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because you insert that qualification. He says, “If you are of sound mind,” then what? The moment someone says, “No, my reason doesn't apprehend that,” what do they tell him? They tell him, “You're the problem.” Because you have no evidence that the conjunction of contradictories is what? All you have is what? Ever since humanity became aware of itself, if you say to someone, “The conjunction of contradictories,” what does he understand? That it is impossible. That settles it.",
+   "terms": [
+    "العقل",
+    "اجتماع النقيضين",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 1685.56,
+   "end": 1701.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now where else do we find this very same consensus, for instance? Suppose, for the sake of example, without disputing the minor premise (sughra), that it is found in establishing God's existence. They rely on this consensus. They say everyone understands that God is what? That He exists, my dear friend. That settles the matter.",
+   "terms": [
+    "الإجماع",
+    "صغروياً",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 1701.56,
+   "end": 1717.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do they challenge? This very point. They say that it originated in the fear human beings experienced in the early stages of their lives, and that one generation then inherited it from another. And the other side, meaning the atheists, says,",
+   "terms": [
+    "الخوف",
+    "الملاحدة"
+   ]
+  },
+  {
+   "start": 1717.56,
+   "end": 1736.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The evidence for this is that the more human beings were able to discover the laws of nature and the less fearful they became, the weaker their attachment to what? To God. And whenever fear returned, what returned? That attachment.” So what is the matter bound up with? I don't know whether that is clear.",
+   "terms": [
+    "قوانين الطبيعة",
+    "الخوف",
+    "الارتباط بالله"
+   ]
+  },
+  {
+   "start": 1736.56,
+   "end": 1752.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what we have arrived at thus far is the following, my dear friends. Keep your minds focused on what I am saying. I want to summarize the preceding classifications and divisions. The first classification, in brief, my dear friends. The first classification is this.",
+   "terms": [
+    "التصنيفات",
+    "التقسيمات",
+    "التصنيف الأول"
+   ]
+  },
+  {
+   "start": 1752.56,
+   "end": 1777.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we want to set out to establish God's existence, do we begin with a conception (tasawwur), or do we begin with external reality (al-waqi' al-khariji)? Which of the two? Some have said, that is, some arguments say, where do we begin? With a conception. And the other says, where do we begin? With external reality.",
+   "terms": [
+    "إثبات وجود الله",
+    "التصور",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 1777.56,
+   "end": 1800.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, in both cases there is ample scope for inquiry, investigation, and so forth. For who says your conception is correct? And who says there is an external reality? You first have to establish external reality. If someone says, “I have my doubts. There is no external reality,” what are you going to do for him?",
+   "terms": [
+    "التصور",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 1800.56,
+   "end": 1817.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why there is a presupposition (asl mawdu'i) in this classification. The first approach says we begin with a conception, and the other says we begin where? With external reality. That is the first classification.",
+   "terms": [
+    "أصل موضوعي",
+    "التصور",
+    "الواقع الخارجي",
+    "التصنيف الأول"
+   ]
+  },
+  {
+   "start": 1817.56,
+   "end": 1841.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second classification. If we begin with external reality, are we seeking to establish His existence by way of the efficient principle (al-mabda' al-fa'ili), or by way of the final principle (al-mabda' al-gha'i), my dear friends? The end, the purpose, the wisdom, the order, and the like.",
+   "terms": [
+    "التصنيف الثاني",
+    "المبدأ الفاعلي",
+    "المبدأ الغائي",
+    "النظم"
+   ]
+  },
+  {
+   "start": 1841.56,
+   "end": 1857.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This was another classification, if you recall. Having begun with external reality, do we want to establish the efficient principle, or do we establish order and purpose and thereby establish the existence of whom? The one who imposed that order (al-nazim).",
+   "terms": [
+    "الواقع الخارجي",
+    "المبدأ الفاعلي",
+    "النظم والغاية",
+    "الناظم"
+   ]
+  },
+  {
+   "start": 1857.56,
+   "end": 1877.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third classification. Whether we take as our basis a conception, external reality, the final principle, or the efficient principle, all of this rests on principles of theoretical reason.",
+   "terms": [
+    "التصنيف الثالث",
+    "المبدأ الغائي",
+    "المبدأ الفاعلي",
+    "العقل النظري"
+   ]
+  },
+  {
+   "start": 1877.56,
+   "end": 1899.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is theoretical reason capable of establishing God's existence or not? Do you see the postulates (al-usul al-mawdu'a) underlying the inquiry, my dear friends, or not? Someone like Kant might say that theoretical reason is incapable of establishing what? God's existence. Another says it is capable of establishing God's existence.",
+   "terms": [
+    "العقل النظري",
+    "الأصول الموضوعة",
+    "كانت",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1899.56,
+   "end": 1921.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the third classification concerns whether argumentation by theoretical reason can establish God's existence or not. On this basis, Kant said it cannot. We must therefore turn to what kind of reason? Practical reason (al-'aql al-'amali), my dear friend.",
+   "terms": [
+    "الاستدلال",
+    "العقل النظري",
+    "كانت",
+    "العقل العملي"
+   ]
+  },
+  {
+   "start": 1921.56,
+   "end": 1941.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now suppose, my dear friend, that someone followed Kant on the point that theoretical reason cannot establish God's existence. Then he turned to Kant's argument from practical reason, and it failed to establish God's existence for him. Does he still have an argument for God's existence or not? He has no argument for God's existence.",
+   "terms": [
+    "كانت",
+    "العقل النظري",
+    "العقل العملي",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1941.56,
+   "end": 1956.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does he do? On this question he says, “That is what Kant says.” And is Kant's argument from practical reason conclusive or inconclusive? Inconclusive. So does any argument for God's existence remain or not? Yes, Kant believes in God's existence. Why?",
+   "terms": [
+    "كانت",
+    "العقل العملي",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1956.56,
+   "end": 1976.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he himself says, “My argument from practical reason, or moral reason (al-'aql al-akhlaqi), can establish God's existence.” But that holds for Kant, for him personally. Let him believe! As far as I am concerned, however, is his argument conclusive or inconclusive? This is what it means for faith to be separable from what? From valid evidence (al-dalil al-mu'tabar).",
+   "terms": [
+    "العقل العملي",
+    "العقل الأخلاقي",
+    "الإيمان",
+    "الدليل المعتبر"
+   ]
+  },
+  {
+   "start": 1976.56,
+   "end": 1997.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether the picture is clear. The fourth classification. Suppose we concede that theoretical reason leads to belief in God's existence. Does it lead to that belief with certainty (yaqin), or in the sense of greater likelihood (arjahiyya) and a high degree of probability (quwwat al-ihtimal)? Which of the two?",
+   "terms": [
+    "التصنيف الرابع",
+    "اليقين",
+    "الأرجحية",
+    "قوة الاحتمال"
+   ]
+  },
+  {
+   "start": 1997.56,
+   "end": 2014.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear. This, too, was one of the approaches. We said that one approach claims to lead us to belief in God's existence with what degree of certainty? One hundred percent! What does the other say? It says, “No.”",
+   "terms": [
+    "الإيمان بوجود الله",
+    "مئة في المئة"
+   ]
+  },
+  {
+   "start": 2014.56,
+   "end": 2031.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It leads me to conclude that God's existence is highly probable as against His nonexistence.” Here, the strength in question pertains to the probability. Pay close attention. The fifth classification.",
+   "terms": [
+    "قوة احتمال وجود الله",
+    "عدم وجوده",
+    "الاحتمال",
+    "التصنيف الخامس"
+   ]
+  },
+  {
+   "start": 2031.56,
+   "end": 2038.56,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint handling noises]",
+   "terms": []
+  },
+  {
+   "start": 2038.56,
+   "end": 2062.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth classification. Is what is sought faith and inward conviction (al-i'tiqad al-qalbi) that God exists, or is what is sought that you live the life of someone who believes that God exists?",
+   "terms": [
+    "التصنيف الخامس",
+    "الإيمان",
+    "الاعتقاد القلبي",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2062.56,
+   "end": 2081.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the latter come down to the strength of the probability or the weight of what is at stake (quwwat al-muhtamal)? Well? We said that ultimately it comes down to the weight of what is at stake. He says, “I am not looking for evidence to establish God's existence, whether with certainty or in terms of greater likelihood.”",
+   "terms": [
+    "قوة الاحتمال",
+    "قوة المحتمل",
+    "اليقين",
+    "الأرجحية"
+   ]
+  },
+  {
+   "start": 2081.56,
+   "end": 2093.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But what is at stake tells me that I must live this way. [Pause] I must live this way.”",
+   "terms": [
+    "المحتمل"
+   ]
+  },
+  {
+   "start": 2093.56,
+   "end": 2110.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like this, my dear friend. Pay close attention to me. You want to travel to a certain region, and you do not know whether the temperature there is normal, so that you can go in the clothes you have on, or whether the temperature there is thirty degrees below zero.",
+   "terms": []
+  },
+  {
+   "start": 2110.56,
+   "end": 2130.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The moment you arrive, if you have made no preparations, what will happen to you there, my dear friend? Well? Will you freeze or not? Thirty degrees below zero! And you don't know. You have no certain knowledge ('ilm al-yaqin) that the weather is normal, nor do you have certain knowledge that it is what? Below zero.",
+   "terms": [
+    "علم اليقين"
+   ]
+  },
+  {
+   "start": 2130.56,
+   "end": 2145.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You simply have no evidence for this and no evidence for that, neither certainty nor probability. Yet you entertain the possibility, even if it is only one percent, that the temperature there might be how low?",
+   "terms": [
+    "الدليل",
+    "اليقين",
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 2145.56,
+   "end": 2161.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And is there a way back or is there no way back? There is no way back. In that situation, do you take precautions (ihtiyat) or not? What do you say? Really, if you fail to take precautions, would your conduct be reasonable ('uqala'i) or unreasonable? What would they say to you?",
+   "terms": [
+    "تحتاط",
+    "عقلائي",
+    "غير عقلائي"
+   ]
+  },
+  {
+   "start": 2161.07,
+   "end": 2184.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If, once you were there, you said, “I took no precautions,” what would they say to you? They would say, “You yourself are to blame, because you entertained the possibility that there might be something there. You should have taken along, my dear fellow, the clothes that would protect you from the cold. And if it had not been cold, would that have harmed you in any way? It would not have harmed you at all. So why did you not bring them?”",
+   "terms": [
+    "الاحتياط",
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 2184.07,
+   "end": 2201.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Would you be held accountable or not? By the standards of reasonable people ('uqala'), you would be held accountable. And this is what we said in discussing whose wager? Pascal's, my dear fellow. How am I to live? How am I to conduct myself in life?",
+   "terms": [
+    "عقلائيا",
+    "رهان باسكال"
+   ]
+  },
+  {
+   "start": 2201.07,
+   "end": 2221.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This has nothing to do with either theoretical reason (al-'aql al-nazari) or practical reason (al-'aql al-'amali), I mean, insofar as establishing God's existence (wujud) is concerned, whether with certainty (yaqin) or as a probability. What, then, does he base his life on? On his fear of what might possibly come to pass.",
+   "terms": [
+    "العقل النظري",
+    "العقل العملي",
+    "اليقين",
+    "المحتمل"
+   ]
+  },
+  {
+   "start": 2221.07,
+   "end": 2240.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is astonishing, my dear fellow, what this fear does to a human being. “I am only…” What does the Qur'an say? We have no verse in the Qur'an that says, “I am only a bearer of good tidings.” But in how many places do we have it saying, “I am only…” What?",
+   "terms": [
+    "القرآن",
+    "بشير",
+    "الخوف"
+   ]
+  },
+  {
+   "start": 2240.07,
+   "end": 2241.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A warner.",
+   "terms": [
+    "نذير"
+   ]
+  },
+  {
+   "start": 2241.07,
+   "end": 2245.07,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“A warner.” [al-Shu'ara 26:115]",
+   "terms": [
+    "نذير"
+   ]
+  },
+  {
+   "start": 2245.07,
+   "end": 2262.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A warner. Fear! So if fear moves people to act 99 percent of the time, how often do good tidings move them to act? One percent, or even less than one percent. What is it that moves people to act?",
+   "terms": [
+    "الخوف",
+    "البشارة"
+   ]
+  },
+  {
+   "start": 2262.07,
+   "end": 2263.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Fear.",
+   "terms": [
+    "الخوف"
+   ]
+  },
+  {
+   "start": 2263.07,
+   "end": 2270.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fear, my dear friends.",
+   "terms": [
+    "الخوف"
+   ]
+  },
+  {
+   "start": 2270.07,
+   "end": 2274.07,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“So that they may warn their people when they return to them.” [al-Tawba 9:122]",
+   "terms": [
+    "لينذروا قومهم"
+   ]
+  },
+  {
+   "start": 2274.07,
+   "end": 2291.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it not say? It does not say, “So that they may give their people good tidings.” “My good man, there is Paradise!” He says, “My good man, I can do without Paradise, but where are you going to send us?” Fear, fear! That is why you find that these people who deny God's existence say, “What is the origin of all these matters?”",
+   "terms": [
+    "الجنة",
+    "الخوف",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2291.07,
+   "end": 2311.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is it? Fear. We want to say to you, “We grant you that.” I want to speak in Pascal's terms. We grant you that it is fear. But is there a possibility that what we have been made to fear has what? That it has a reality. Well, if it does have a reality, what are we to do?",
+   "terms": [
+    "باسكال",
+    "الخوف",
+    "احتمال",
+    "واقع"
+   ]
+  },
+  {
+   "start": 2311.07,
+   "end": 2316.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And are we to suppose that there is a way back?",
+   "terms": [
+    "الرجوع"
+   ]
+  },
+  {
+   "start": 2316.07,
+   "end": 2318.07,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“My Lord, send me back!” [al-Mu'minun 23:99]",
+   "terms": [
+    "رب ارجعون"
+   ]
+  },
+  {
+   "start": 2318.07,
+   "end": 2321.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the answer? What is the answer?",
+   "terms": []
+  },
+  {
+   "start": 2321.07,
+   "end": 2331.07,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“By no means!” “By no means!” “And behind them is a barrier (barzakh) until the day they are resurrected.” [al-Mu'minun 23:100]",
+   "terms": [
+    "كلا",
+    "برزخ",
+    "يبعثون"
+   ]
+  },
+  {
+   "start": 2331.07,
+   "end": 2348.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A probability of one in a thousand. Indeed, let it be one in a hundred thousand. Indeed, let it be one in a million. Does reasonableness ('uqala'iyya) require that we take it into account or disregard it? Which of the two?",
+   "terms": [
+    "احتمال",
+    "العقلائية",
+    "الاعتناء"
+   ]
+  },
+  {
+   "start": 2348.07,
+   "end": 2368.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You cannot do it. I swear by you, even if you said aloud a million times, “I pay no heed to it,” you could not do it, my dear fellow, unless you struggled against yourself. Unless you did what? Unless you obstinately opposed your own self. Otherwise, you cannot dismiss it. Unless you attain what?",
+   "terms": [
+    "تغالب نفسك",
+    "تعاند نفسك"
+   ]
+  },
+  {
+   "start": 2368.07,
+   "end": 2386.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One hundred percent certainty of the falsity of all of what? All these propositions. And I have said time and again that neither by philosophical means, nor by scientific means, nor by any other means whatsoever can you arrive at an absolutely conclusive determination of the falsity of what?",
+   "terms": [
+    "يقين",
+    "القضايا",
+    "قطعية",
+    "بطلان"
+   ]
+  },
+  {
+   "start": 2386.07,
+   "end": 2402.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The hypothesis of God's existence, the hypothesis of the existence of the hereafter, the hypothesis of the existence of… Yes, you can undermine the evidence, but you cannot reach the point of what?",
+   "terms": [
+    "فرضية وجود الله",
+    "الآخرة",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 2402.07,
+   "end": 2403.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Certainty.",
+   "terms": [
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2403.07,
+   "end": 2422.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Certainty of nonexistence. Impossible! Impossible! Of course, I am speaking of my own conviction. Even someone who says, “I have reached that point,” in my view, he too, for whatever reason, does not wish to say it.",
+   "terms": [
+    "اليقين بالعدم",
+    "عقيدتي"
+   ]
+  },
+  {
+   "start": 2422.07,
+   "end": 2441.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is impossible, because the human being is constituted in such a way that he loves himself. Now, I do not know whether this constitution is divine or material. What does he love? What? He loves himself, and he loves the perfections of his own self.",
+   "terms": [
+    "التركيب",
+    "إلهي",
+    "مادي",
+    "كمالات نفسه"
+   ]
+  },
+  {
+   "start": 2441.07,
+   "end": 2456.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And does he accept pain or not? Never! He flees from it as he would flee from a lion. Is this classification clear now, my dear friends? The question is whether what is intended… This is the fifth classification, is it not?",
+   "terms": [
+    "الألم",
+    "التصنيف الخامس"
+   ]
+  },
+  {
+   "start": 2456.07,
+   "end": 2457.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The sixth.",
+   "terms": [
+    "السادس"
+   ]
+  },
+  {
+   "start": 2457.07,
+   "end": 2475.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know. Is what is intended faith (iman) and conviction in the heart (i'tiqad qalbi), or is what is intended that you live and deal with others in the manner of whom? That you live the life of believers, even if there is no faith?",
+   "terms": [
+    "الإيمان",
+    "الاعتقاد القلبي",
+    "المؤمنين"
+   ]
+  },
+  {
+   "start": 2475.07,
+   "end": 2496.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The next classification concerns whether conviction and faith fundamentally require evidence (dalil) or do not require evidence. Well? The answer, pay close attention, the answer is…",
+   "terms": [
+    "التصنيف",
+    "الاعتقاد",
+    "الإيمان",
+    "دليل"
+   ]
+  },
+  {
+   "start": 2496.07,
+   "end": 2511.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One position within this classification says, “Yes, it requires evidence, and the evidence lies latent within your very being.” That is, the argument from innate disposition (fitra). So you have no need of external evidence.",
+   "terms": [
+    "دليل الفطرة",
+    "وجودك",
+    "دليل من الخارج"
+   ]
+  },
+  {
+   "start": 2511.07,
+   "end": 2532.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For is God's existence something unknown to you or something known? Known! The sole function of the evidence is to draw attention to this innate element that lies latent within the human being. My dear friends will recall that we previously explained the meaning of innate disposition.",
+   "terms": [
+    "وجود الله",
+    "معلوم",
+    "الأمر الفطري",
+    "الفطرة"
+   ]
+  },
+  {
+   "start": 2532.07,
+   "end": 2558.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So in this sixth or seventh classification, the question is whether it requires theoretical evidence, whatever that evidence may be, or practical evidence, or any evidence at all, or whether there is no need for it because it is something innate in the very being of the human person. Is that clear now, my dear friends?",
+   "terms": [
+    "التصنيف",
+    "دليل نظري",
+    "دليل عملي",
+    "فطري"
+   ]
+  },
+  {
+   "start": 2558.07,
+   "end": 2578.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The final classification, pay close attention to me, the final classification is this. Who told you that faith in God's existence requires valid evidence? This is what we explained today in discussing the ninth approach. Who told you that?",
+   "terms": [
+    "التصنيف الأخير",
+    "الإيمان بوجود الله",
+    "دليل معتبر",
+    "الطريق التاسع"
+   ]
+  },
+  {
+   "start": 2578.07,
+   "end": 2597.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the contrary, and this is a theory that is now being put forward very forcefully in the West, my dear friends, the question of faith belongs to a category separate from that of knowledge ('ilm). And the more faith is without knowledge…",
+   "terms": [
+    "الغرب",
+    "الإيمان",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2597.07,
+   "end": 2614.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, the more completely faith is divorced from knowledge, the nobler it is in comparison with faith grounded in knowledge.",
+   "terms": [
+    "الإيمان",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2614.07,
+   "end": 2625.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What a remarkable theory! It now has many adherents in the West. They say that the very value of faith lies in its not arising from what? From knowledge.",
+   "terms": [
+    "الغرب",
+    "قيمة الإيمان",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2625.07,
+   "end": 2630.07,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, faint movement sounds]",
+   "terms": []
+  },
+  {
+   "start": 2630.07,
+   "end": 2650.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me give you an example, my dear friend. Stay with me. Suppose the infallible Imam (al-Imam al-ma'sum) came into your presence, and you knew that he was who? The infallible Imam. Would you show him respect and reverence or not?",
+   "terms": [
+    "الإمام المعصوم"
+   ]
+  },
+  {
+   "start": 2650.07,
+   "end": 2667.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Would you show him respect and reverence or not? Yes, if you believe in him, if you believe that this is the infallible Imam. Now, in all honesty, suppose that very same Imam came into your presence and you had absolutely no inkling that this was the infallible one.",
+   "terms": [
+    "الإمام المعصوم",
+    "المعصوم"
+   ]
+  },
+  {
+   "start": 2667.07,
+   "end": 2679.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet you showed him respect and honored him simply because he was a human being. Which is greater, my dear fellow? Your knowing or your not knowing?",
+   "terms": [
+    "إنسان",
+    "علمك",
+    "عدم علمك"
+   ]
+  },
+  {
+   "start": 2679.07,
+   "end": 2680.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Not knowing.",
+   "terms": [
+    "عدم العلم"
+   ]
+  },
+  {
+   "start": 2680.07,
+   "end": 2682.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is nobler?",
+   "terms": []
+  },
+  {
+   "start": 2682.07,
+   "end": 2683.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Not knowing.",
+   "terms": [
+    "عدم العلم"
+   ]
+  },
+  {
+   "start": 2683.07,
+   "end": 2684.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 2684.07,
+   "end": 2685.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Not knowing.",
+   "terms": [
+    "عدم العلم"
+   ]
+  },
+  {
+   "start": 2685.07,
+   "end": 2702.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people say that if knowledge is present, you are compelled to believe. Is it even a matter of your own choice or not? Whether you like it or not, what must you do? Believe! If you do not believe, that is another matter.",
+   "terms": [
+    "العلم",
+    "الإيمان",
+    "باختيارك"
+   ]
+  },
+  {
+   "start": 2702.07,
+   "end": 2709.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the value of faith does not lie in its being accompanied by evidence. The value of faith lies in its being what?",
+   "terms": [
+    "قيمة الإيمان",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2709.07,
+   "end": 2711.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Without knowledge.",
+   "terms": [
+    "من دون العلم"
+   ]
+  },
+  {
+   "start": 2711.07,
+   "end": 2726.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Without knowledge. That is why some of the proponents of this approach put it this way. They say that knowledge and evidence kill the value of faith and destroy faith itself. The value of faith lies solely in its being what?",
+   "terms": [
+    "العلم",
+    "الدليل",
+    "قيمة الإيمان"
+   ]
+  },
+  {
+   "start": 2726.07,
+   "end": 2744.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I mean its value in the eyes of the One in whom you believe, namely God. Its value lies in the fact that, without any evidence, you did what? You believed in Him and ordered your life on what basis? On that basis.",
+   "terms": [
+    "المؤمن به",
+    "الله",
+    "بلا دليل",
+    "آمنت به"
+   ]
+  },
+  {
+   "start": 2744.07,
+   "end": 2748.07,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2748.07,
+   "end": 2759.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why the proponents of this view, the proponents of this view, say, “Suppose you obeyed this person.” Who is he?",
+   "terms": [
+    "أصحاب هذا الاتجاه"
+   ]
+  },
+  {
+   "start": 2759.07,
+   "end": 2760.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "God.",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 2760.07,
+   "end": 2780.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, the Messenger of God. And if I asked you for the evidence, you would have no evidence. You would say, “But he is a human being who represents the very pinnacle of humanity. He embodies such lofty human values and moral values that nothing can rival him in them.”",
+   "terms": [
+    "رسول الله",
+    "الدليل",
+    "القيم الإنسانية",
+    "القيم الأخلاقية"
+   ]
+  },
+  {
+   "start": 2780.07,
+   "end": 2799.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. What drew you to him, then? Was it evidence or these values? They say that this faith is many degrees higher than the kind of faith where someone tells you, “Here is the evidence, and whether you like it or not, if you do not obey him, where will you go, my dear fellow? Into the fire of Hell!”",
+   "terms": [
+    "القيم",
+    "الدليل",
+    "الإيمان",
+    "نار جهنم"
+   ]
+  },
+  {
+   "start": 2799.07,
+   "end": 2804.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether I have managed to get the idea across to you, my dear friends.",
+   "terms": []
+  },
+  {
+   "start": 2804.07,
+   "end": 2824.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why in the West today, or in certain currents of thought there, people insist that faith is one category, while evidence, knowledge and logical assent (tasdiq mantiqi) constitute another.",
+   "terms": [
+    "الإيمان",
+    "الدليل",
+    "العلم",
+    "التصديق المنطقي"
+   ]
+  },
+  {
+   "start": 2824.07,
+   "end": 2843.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And they approach the matter from this angle. Once the evidence has been established, you are compelled to believe. If you have evidence, can you still set it aside? So is faith then voluntary (ikhtiyari) or compelled (idtirari)?",
+   "terms": [
+    "الدليل",
+    "الإيمان",
+    "اختياريا",
+    "اضطراريا"
+   ]
+  },
+  {
+   "start": 2843.07,
+   "end": 2844.07,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Compelled.",
+   "terms": [
+    "اضطراري"
+   ]
+  },
+  {
+   "start": 2844.07,
+   "end": 2860.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it have value or does it have no value? When does faith have value and nobility? When it is voluntary. And it can be voluntary only if it is divorced from what? From knowledge and logical evidence.",
+   "terms": [
+    "الإيمان",
+    "اختياريا",
+    "العلم",
+    "الدليل المنطقي"
+   ]
+  },
+  {
+   "start": 2860.07,
+   "end": 2863.07,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2863.07,
+   "end": 2881.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I am not setting out to say whether this is true or false, my dear friend. I simply want to say that these theories are being put forward today, and very forcefully indeed, in those intellectual worlds and circles. Is that clear now, my dear friends? So, up to this point, how many approaches have we mentioned, my dear friend?",
+   "terms": [
+    "النظريات",
+    "الجوامع الفكرية",
+    "طريق"
+   ]
+  },
+  {
+   "start": 2881.81,
+   "end": 2898.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Nine approaches, my dear friend. More or less. Perhaps we mentioned ten, did we not? So when we enter into this discussion, bear in mind, of course, that each of these approaches yields a different result from the others.",
+   "terms": [
+    "الطرق"
+   ]
+  },
+  {
+   "start": 2898.81,
+   "end": 2919.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, we said previously that the teleological argument (al-burhan al-gha'i), or the argument from purpose or order, establishes the existence of One who is wise, knowing, powerful, all-hearing, all-seeing and possessed of free choice. The argument from the efficient principle (al-mabda' al-fa'ili), however, does not establish that. I wonder whether that is clear now.",
+   "terms": [
+    "البرهان الغائي",
+    "الغاية",
+    "النظم",
+    "المبدأ الفاعلي"
+   ]
+  },
+  {
+   "start": 2919.81,
+   "end": 2951.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when someone like Dawkins, Richard Dawkins, comes along in his book Wahm al-Ilah, The God Delusion—pay close attention to me—if he wants to refute or examine the arguments advanced by those who affirm the existence (wujud) of God, how many arguments is it insufficient for him to examine? Two, three, four, five. What must he examine? And that is what he has failed to do in this book.",
+   "terms": [
+    "ريتشارد دوكينز",
+    "وهم الإله",
+    "الأدلة",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2951.81,
+   "end": 2975.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you turn, my dear friend, to the relevant pages, to chapter three, my dear friends, page seventy-eight, he speaks of the argument for the existence of God. He mentions three or four arguments and then says, ‘So, what about God? There is no evidence for His existence.’ The response is this. Is this complete or incomplete induction (istiqra'), my dear friend? This is incomplete induction.",
+   "terms": [
+    "وجود الله",
+    "الاستقراء",
+    "الاستقراء الناقص"
+   ]
+  },
+  {
+   "start": 2975.81,
+   "end": 3001.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if you now turn to this book by Shaykh Jawadi Amuli, Tabyin-e Barahin-e Esbat-e Khoda, my dear friend, pay close attention. The argument from contingency and necessity (al-imkan wa-l-wujub). Keep count, my dear friend. The argument from motion and temporal origination (huduth). The argument from existential dependence (al-imkan al-faqri). Anselm's ontological argument.",
+   "terms": [
+    "جوادي آملي",
+    "برهان الإمكان والوجوب",
+    "برهان الحركة والحدوث",
+    "الإمكان الفقري"
+   ]
+  },
+  {
+   "start": 3001.81,
+   "end": 3021.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The argument of the veracious (burhan al-siddiqin). The argument from order. The argument from miracles. The argument from religious experience. The moral arguments, among them Kant's argument. The argument from innate disposition (fitra). Pay close attention. Of course, reading this just now has reminded me of something, my dear friend.",
+   "terms": [
+    "برهان الصديقين",
+    "برهان النظم",
+    "التجربة الدينية",
+    "برهان الفطرة"
+   ]
+  },
+  {
+   "start": 3021.81,
+   "end": 3043.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the most important paths to faith in God is mystical unveiling (kashf), my dear friend. Now, does unveiling constitute authoritative evidence (hujja), my dear friend, or does it not? Do many people today deny the evidentiary authority (hujjiyya) of unveiling or do they not? But what about the individual himself? It establishes God's existence for him, even if he cannot furnish a proof.",
+   "terms": [
+    "الإيمان بالله",
+    "الكشف",
+    "حجية الكشف",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 3043.81,
+   "end": 3063.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘Through unveiling I came to know that He exists.’ You say to him, ‘My dear friend, perhaps it was a dream. Perhaps it was a hallucination. Perhaps you had been drinking something or other and this happened. Perhaps it was illness. Perhaps it was hunger.’ He says, ‘Look, you can say all those things. As for me, I am certain of what I saw.’",
+   "terms": [
+    "الكشف",
+    "رؤيا",
+    "هلوسة",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 3063.81,
+   "end": 3085.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is this an instance of? An instance of the separation of faith (iman) from what? From evidence (dalil). That is why you find that those who link faith to evidence are now trying with all their might to say that unveiling, too, is a form of evidence. I wonder whether that is clear.",
+   "terms": [
+    "انفكاك الإيمان",
+    "الدليل",
+    "الكشف",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 3085.81,
+   "end": 3103.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if they say that unveiling is not a form of evidence, then is this faith with evidence or without evidence, my dear friend? Without evidence. So what must such a person do? He must vindicate his underlying postulate (asl mawdu'i) by maintaining that, for the mystic ('arif), unveiling too is a form of evidence.",
+   "terms": [
+    "الكشف",
+    "الإيمان",
+    "الأصل الموضوعي",
+    "العارف"
+   ]
+  },
+  {
+   "start": 3103.81,
+   "end": 3126.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a question that, God willing, we shall examine if we have the opportunity. Fundamentally, the Prophet came to believe that he was a prophet and that the one who had come to him was whom? Gabriel. Was this on the basis of evidence or without evidence?",
+   "terms": [
+    "النبي",
+    "جبرئيل",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 3126.81,
+   "end": 3147.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Did he, in other words, sit down by himself and say, ‘In the name of God, the All-Merciful, the Compassionate. I must establish by proof that the one who has come to me is whom? That he is Gabriel’? And who sent him, my dear friend? Who sent him? God sent him.",
+   "terms": [
+    "جبرئيل",
+    "الله",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 3147.81,
+   "end": 3172.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So did he really come to believe that he had become a prophet on the basis of evidence, or through unveiling and knowledge by presence (al-'ilm al-huduri)? Pay attention to me, my dear friends. This really is a pivotal question. How did he know the truth of what he was told?",
+   "terms": [
+    "الكشف",
+    "العلم الحضوري",
+    "النبي",
+    "الصدق"
+   ]
+  },
+  {
+   "start": 3172.81,
+   "end": 3183.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who am I talking about? Neither you nor I. We read the Qur'an and, on that basis, say, ‘This book is a miracle (mu'jiza). What follows, then? This man is a prophet.’ How did he himself know that he was what?",
+   "terms": [
+    "القرآن",
+    "معجزة",
+    "نبي"
+   ]
+  },
+  {
+   "start": 3183.81,
+   "end": 3185.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Qur'an.",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 3185.81,
+   "end": 3187.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no. He himself, that he was a prophet.",
+   "terms": [
+    "نبي"
+   ]
+  },
+  {
+   "start": 3187.81,
+   "end": 3189.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Through unveiling.",
+   "terms": [
+    "الكشف"
+   ]
+  },
+  {
+   "start": 3189.81,
+   "end": 3208.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How did he know? He says, ‘This is Gabriel.’ Is that not so? ‘This is Gabriel doing what? Speaking to me.’ Is that not so? Well, how did he know that this was Gabriel? What is the only thing you have to offer?",
+   "terms": [
+    "جبرئيل"
+   ]
+  },
+  {
+   "start": 3208.81,
+   "end": 3210.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Unveiling.",
+   "terms": [
+    "الكشف"
+   ]
+  },
+  {
+   "start": 3210.81,
+   "end": 3225.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unveiling. Does unveiling constitute authoritative evidence or does it not? Who says that every unveiling corresponds to reality (mutabaqa li-l-waqi')? Where did you get that from?",
+   "terms": [
+    "الكشف",
+    "حجة",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 3225.81,
+   "end": 3245.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not say, ‘But he is infallible.’ My dear friend, you establish his infallibility ('isma) after establishing the Qur'an, not before the Qur'an. That would entail circular reasoning (dawr). You cannot establish his infallibility first. Only after establishing what? His prophethood (nubuwwa). You must first establish his prophethood, and after that you establish his infallibility. How do you establish his prophethood?",
+   "terms": [
+    "العصمة",
+    "القرآن",
+    "الدور",
+    "النبوة"
+   ]
+  },
+  {
+   "start": 3245.81,
+   "end": 3266.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, ‘I know that he is’—pay close attention—‘I know that he is truthful.’ We have repeatedly mentioned that truthfulness (sidq) is predicated in how many senses? Two senses. Either the truth of the report (sidq khabari) or the truthfulness of the person reporting it (sidq mukhbiri).",
+   "terms": [
+    "الصدق",
+    "صدق خبري",
+    "صدق مخبري"
+   ]
+  },
+  {
+   "start": 3266.81,
+   "end": 3286.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, he is sincere in his own mind. He feels that he is what? A prophet to whom someone has been sent, or that he himself has been commissioned. But if he feels that way, does that necessarily mean that it corresponds to reality? Or is the range of possibilities wider than that? I am not saying that it is contrary to reality. No, the possibilities are wider. What is at issue?",
+   "terms": [
+    "نبي",
+    "مبعوث",
+    "مطابق للواقع",
+    "مخالف للواقع"
+   ]
+  },
+  {
+   "start": 3286.81,
+   "end": 3307.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the truth of the report. The question is not whether the person reporting it is truthful. What about the person reporting it? I have mentioned this repeatedly. I said, suppose someone believed himself to be the most learned of all scholars, and he was sincere in his own mind. You ask him, ‘Between you and God?’ He says, ‘Yes, I swear that I am what? The most learned of all scholars.’",
+   "terms": [
+    "الصدق الخبري",
+    "المخبر",
+    "أعلم العلماء"
+   ]
+  },
+  {
+   "start": 3307.81,
+   "end": 3323.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But you ask the infallible Imam (al-Imam al-ma'sum), ‘Is so-and-so the most learned or is he not?’ He says, ‘No, he is not the most learned.’ Is this man truthful or is he lying? He is sincere in his own mind, but his sincerity does not necessarily mean that what he believes corresponds to reality.",
+   "terms": [
+    "الإمام المعصوم",
+    "أعلم",
+    "صادق",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 3323.81,
+   "end": 3346.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. When the Messenger of God says, ‘I believe that I am’—what? What?—‘a prophet sent to you,’ is he truthful or not? We must ask, ‘Truthful in which sense?’ If you mean the truthfulness of the person reporting, meaning that he is making a statement and is sincere, then indeed, he is the Truthful, the Trustworthy (al-Sadiq al-Amin).",
+   "terms": [
+    "رسول الله",
+    "نبي مرسل",
+    "الصدق المخبري",
+    "الصادق الأمين"
+   ]
+  },
+  {
+   "start": 3346.81,
+   "end": 3366.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But being the Truthful, the Trustworthy does not entail this. This is not truth in the logical sense (al-sidq al-mantiqi), meaning correspondence to what? To reality. So is his faith based on evidence or is it without evidence? He himself, the Prophet in person, is he a believer on the basis of evidence or without evidence?",
+   "terms": [
+    "الصادق الأمين",
+    "الصدق المنطقي",
+    "المطابقة للواقع",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 3366.81,
+   "end": 3368.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "His evidence is his unveiling.",
+   "terms": [
+    "الكشف"
+   ]
+  },
+  {
+   "start": 3368.81,
+   "end": 3383.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His evidence is his unveiling. And who says that every unveiling does what? Corresponds to reality? I wonder whether that is clear now. The answer is that we return to the evidence. Our evidence says such and such and such, and so it is established for him.",
+   "terms": [
+    "الكشف",
+    "مطابق للواقع",
+    "الدليل",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 3383.81,
+   "end": 3402.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, if you believe in him—pay close attention—and act accordingly, what does believing in him mean? It means that you follow what he says, even though you have no evidence that it corresponds to reality. Is this person nobler, or the one who has evidence that this man is a prophet? Which of the two is nobler? Well?",
+   "terms": [
+    "الإيمان",
+    "المطابقة للواقع",
+    "الدليل",
+    "نبي"
+   ]
+  },
+  {
+   "start": 3402.81,
+   "end": 3422.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My understanding is that the Messenger of God has greater respect for this person. What does he say to the one for whom the evidence has been established? ‘You were compelled. If you had not believed in me, where would you have gone? To the fire of Hell. So was your faith in me voluntary (ikhtiyari) or compelled (idtirari)?’ Well?",
+   "terms": [
+    "رسول الله",
+    "نار جهنم",
+    "اختياري",
+    "اضطراري"
+   ]
+  },
+  {
+   "start": 3422.81,
+   "end": 3441.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘As for the one who followed me without having any evidence, what sort of faith does he have? Well? Voluntary or ...? Yes, one hundred percent voluntary. His faith, then, is nobler than your faith.’ This is the line that some people are following now.",
+   "terms": [
+    "الإيمان",
+    "الدليل",
+    "اختياري"
+   ]
+  },
+  {
+   "start": 3441.81,
+   "end": 3460.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That concludes our discussion, my dear friends, of the classification of the arguments establishing God's existence. God Almighty willing, after this week—next week is a holiday, as we mentioned—after this week, God willing, we shall begin examining the arguments.",
+   "terms": [
+    "تصنيف الأدلة",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 3460.81,
+   "end": 3465.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, which argument shall we begin with? God willing, we shall come to that later. And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الدليل",
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3465.81,
+   "end": 3475.98,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}
