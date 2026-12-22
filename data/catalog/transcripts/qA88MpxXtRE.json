@@ -1,0 +1,2719 @@
+{
+ "id": "qA88MpxXtRE",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T00:39:04.963041Z",
+ "duration": 3899.28,
+ "chunks": 6,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 729.9438775,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T00:39:04.963041Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 729.9438775,
+   "end": 1450.12,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T00:39:04.963041Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 1450.12,
+   "end": 2170.943526,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T00:39:04.963041Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 2170.943526,
+   "end": 2889.6131975,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T00:39:04.963041Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 2889.6131975,
+   "end": 3608.830567,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T00:39:04.963041Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 3608.830567,
+   "end": 3899.28,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T00:39:04.963041Z",
+   "problem": null,
+   "segment_count": 22
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Introductory sound effects]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 32.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Especially Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family. O Allah, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الطيبين الطاهرين",
+    "عجل فرجهم"
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 55.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing the answer to the third question, namely, is it possible for something to come into existence without a cause (sabab), or is it impossible?",
+   "terms": [
+    "السبب",
+    "يوجد الشيء"
+   ]
+  },
+  {
+   "start": 55.0,
+   "end": 77.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what is technically called absolute chance (al-sudfa al-mutlaqa), as opposed to relative chance (al-sudfa al-nisbiyya). What is absolute chance, my dear friends? We have already touched upon it, but let us recall it.",
+   "terms": [
+    "الصدفة المطلقة",
+    "الصدفة النسبية"
+   ]
+  },
+  {
+   "start": 77.0,
+   "end": 101.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Usus al-Mantiqiyya lil-Istiqra', page 57, he says, “Chance is of two kinds, absolute and relative.” What is absolute chance? It is for something to come into existence.",
+   "terms": [
+    "الأسس المنطقية للاستقراء",
+    "الصدفة",
+    "مطلقة",
+    "نسبية"
+   ]
+  },
+  {
+   "start": 101.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, it did not previously exist. Otherwise, if it existed and its existence had not been preceded by nonexistence ('adam), what sense would there be in its needing someone to do what? To bring it into existence. This is what we have described as non-independent existence (wujud ghayr mustaqill),",
+   "terms": [
+    "العدم",
+    "وجود غير مستقل",
+    "يوجده"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 137.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or conditioned existence (wujud mashrut), or existence that is in need (wujud muhtaj). This is what is technically called contingent existence (al-wujud al-mumkin) in philosophy. I wonder, is that clear now?",
+   "terms": [
+    "وجود مشروط",
+    "وجود محتاج",
+    "الوجود الممكن",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 137.0,
+   "end": 162.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, what kind of existent requires a cause? One whose existence is non-independent, whose existence is conditioned, whose existence is what? What is it? In need. An existence that relies upon another.",
+   "terms": [
+    "السبب",
+    "الوجود غير المستقل",
+    "الوجود المشروط",
+    "الوجود المتكئ على الغير"
+   ]
+  },
+  {
+   "start": 162.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It cannot subsist independently by itself. In order to exist, upon whom must it rely? Upon another. Or, to use another technical expression, another word, an impoverished existence (al-wujud al-faqir). If it wants to become rich, what does it need? To be given something. Otherwise, what is it in itself? Poor. Is that clear now, my dear friends?",
+   "terms": [
+    "الغير",
+    "الوجود الفقير",
+    "غنيا",
+    "فقير"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 209.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Absolute chance, then, is for something to come into existence without any cause whatsoever, as in the boiling of water.” Here is this water in front of me. All of a sudden, what do we find? It has begun to boil.",
+   "terms": [
+    "الصدفة المطلقة",
+    "سبب",
+    "غليان الماء"
+   ]
+  },
+  {
+   "start": 209.0,
+   "end": 228.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We ask, “Why?” We say, “Without a cause.” In answer to this question, “Why?”, we say there is no cause. What happened all by itself? The boiling occurred. Is this conceivable or inconceivable? If someone says it is conceivable, we can no longer have a discussion with him.",
+   "terms": [
+    "سبب",
+    "الغليان",
+    "يعقل"
+   ]
+  },
+  {
+   "start": 228.0,
+   "end": 248.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether this is clear or not. For what we want to say by means of the argument, relying on the law of causality (qanun al-sababiyya), is that it needs what? A cause ('illa), a cause. Now, if he says, “No, although it did not exist and then came to exist,",
+   "terms": [
+    "الدليل",
+    "قانون السببية",
+    "علة",
+    "سبب"
+   ]
+  },
+  {
+   "start": 248.0,
+   "end": 267.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "it came into existence without a cause,” then the door to discussion with him is closed. He says, “As in the boiling of water, if it occurred without any cause.” Without any real cause whatsoever, as distinct from a cause of which we are unaware.",
+   "terms": [
+    "غليان الماء",
+    "سبب واقعي",
+    "السبب"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 287.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For we may be unaware of the cause, yet what do we know? Suppose, for example, that you hear a knock at the door just now. I ask, “Who is knocking at the door?” You say, “There is no one. The door was knocked on all by itself.” That is inconceivable. But I do not know who knocked at the door.",
+   "terms": [
+    "السبب",
+    "غير معقول"
+   ]
+  },
+  {
+   "start": 287.0,
+   "end": 309.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So I do not know the cause, but I know that a cause exists. This is the difference between establishing something in knowledge (ithbat) and its obtaining in reality (thubut), between reality and my knowledge of reality. Hence, pay close attention, when Sayyid al-Tabataba'i comes to define the law of causality, this is what he says, my dear friends. Listen carefully.",
+   "terms": [
+    "الإثبات",
+    "الثبوت",
+    "السيد الطباطبائي",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 309.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are his very words. He says, what is the law of causation (qanun al-'illiyya), the general law of causation? “When any given cause is realized, together with all the requisite and attendant conditions for its efficacy, in the absence of any impediment, the existence of what necessarily follows from it? Its effect (musabbab).”",
+   "terms": [
+    "قانون العلية العام",
+    "شرائط التأثير",
+    "مانع",
+    "مسببه"
+   ]
+  },
+  {
+   "start": 336.0,
+   "end": 354.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the end of the matter. There is a necessary concomitance (talazum) between the realization of the cause, the fulfillment of the conditions of the cause, the removal of impediments, and the realization of what? The effect. Is that clear?",
+   "terms": [
+    "تلازم",
+    "شرائط السبب",
+    "ارتفاع الموانع",
+    "المسبب"
+   ]
+  },
+  {
+   "start": 354.0,
+   "end": 378.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we single out B, which did not exist, and then find that it has come into existence, we ask, “What is its cause?” We say its cause is A. Now, whether we know the cause or what? Are ignorant of it, we have said that it must have a cause. But do we know it or do we not? We do not know it. This is causality. Pay close attention, my dear friends.",
+   "terms": [
+    "باء",
+    "ألف",
+    "السبب",
+    "السببية"
+   ]
+  },
+  {
+   "start": 378.0,
+   "end": 403.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, yesterday we raised an objection. They said that the theory of quantum mechanics (mikanika al-kamm), or quantum theory, had overturned which law? The law of causality. What does it mean to say that it has overturned the law of causality? It means that something can come into existence without a cause.",
+   "terms": [
+    "ميكانيكا الكم",
+    "نظرية الكمية",
+    "قانون السببية",
+    "سبب"
+   ]
+  },
+  {
+   "start": 403.0,
+   "end": 421.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday we pointed out to you, my dear friends, that causality, and this is the first answer, is not an empirical question (mas'ala tajribiyya) such that it could be established by experiment or refuted by what? By experiment.",
+   "terms": [
+    "السببية",
+    "مسألة تجريبية",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 421.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we read to you, my dear friends, from which book? Philipp Frank's Bayna al-Fizya' wa-l-Falsafa, page 26, my dear sir. Pay close attention. He says, “The law of causality, which is the foundation of every science, cannot be proved or refuted by experiment.”",
+   "terms": [
+    "فيليب فرانك",
+    "بين الفيزياء والفلسفة",
+    "قانون السببية",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 470.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the first objection, or the first observation, or the first criticism of this claim, made by whom? It appears in the book Ikhtiraq 'Aql by Ahmad Ibrahim, there on page 67, my dear friends. What did he say? “Quantum mechanics has demolished what? Causality.” What is the first answer?",
+   "terms": [
+    "اختراق عقل",
+    "أحمد إبراهيم",
+    "ميكانيكا الكم",
+    "السببية"
+   ]
+  },
+  {
+   "start": 470.0,
+   "end": 472.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 472.0,
+   "end": 489.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Causality is a rational concept (mafhum 'aqli) that experiment can neither establish nor what? Nor refute. That is the first observation. The second observation.",
+   "terms": [
+    "السببية",
+    "مفهوم عقلي",
+    "التجربة",
+    "إثباتها"
+   ]
+  },
+  {
+   "start": 489.0,
+   "end": 513.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us concede to you that causality can be established and refuted by what? By experiment and the natural sciences (al-'ulum al-tabi'iyya). This is the claim. We wish to concede it, even though, in our first objection, did we say it was sound or unsound? Unsound.",
+   "terms": [
+    "السببية",
+    "التجربة",
+    "العلوم الطبيعية",
+    "المدعى"
+   ]
+  },
+  {
+   "start": 513.0,
+   "end": 533.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, my dear friends, what do I think we need to do? We first need to acquaint ourselves with the history of this theory. I shall merely indicate the sources and give you the conclusions in the manner of legal opinions (fatawa), my dear friends. Turn with me to al-Mawsu'a al-'Arabiyya al-'Alamiyya, volume 24,",
+   "terms": [
+    "تاريخ هذه النظرية",
+    "فتاوى",
+    "الموسوعة العربية العالمية"
+   ]
+  },
+  {
+   "start": 533.0,
+   "end": 553.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "page 546. It says, “A historical sketch of quantum mechanics. In 1900, the German physicist Max Planck proposed the idea of quanta (al-kammat)",
+   "terms": [
+    "ميكانيكا الكم",
+    "ماكس بلانك",
+    "الكمات"
+   ]
+  },
+  {
+   "start": 553.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to explain the spectrum of light emitted by certain hot bodies. In 1905, the German physicist Einstein extended the scope of Planck's idea by…” and so on.",
+   "terms": [
+    "طيف الضوء",
+    "أجسام ساخنة",
+    "أينشتاين",
+    "بلانك"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 593.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then came those who followed them, my dear friends. “Bohr, the Danish physicist, proposed the theory of the electronic structure of the atom in 1913.” What else, my dear sir?",
+   "terms": [
+    "بور",
+    "التركيب الإلكتروني للذرة"
+   ]
+  },
+  {
+   "start": 593.0,
+   "end": 614.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Then the French physicist de Broglie proposed the idea of matter waves,” and so on, until we come to, “Since that time, such and such has been unified,” and so on. This is a brief account of what? The history of the theory.",
+   "terms": [
+    "بروغلي",
+    "موجات المادة",
+    "تاريخ النظرية"
+   ]
+  },
+  {
+   "start": 614.0,
+   "end": 632.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The importance of the theory. I am reading from the specialists, my dear friends. This is not my field of specialization, as I have repeatedly stated. And who bears responsibility for what is said? Who? Those upon whom I rely. Turn with me to Stephen Hawking, my dear sir,",
+   "terms": [
+    "أهمية النظرية",
+    "المتخصصين",
+    "ستيفن هوكينغ"
+   ]
+  },
+  {
+   "start": 632.0,
+   "end": 655.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "al-Tasmim al-'Azim, page 85, my dear friends. He says, “For the first two thousand years or so of scientific thought, intuition (hads) and ordinary experience formed the basis of theoretical explanation.”",
+   "terms": [
+    "التصميم العظيم",
+    "التفكير العلمي",
+    "الحدس",
+    "التفسير النظري"
+   ]
+  },
+  {
+   "start": 655.0,
+   "end": 675.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, the phenomena of the universe, the laws of physics, and so forth, what was their starting point, my dear friends? Intuition. And what else? Ordinary experience. “As technology improved and the range of phenomena we could observe expanded,",
+   "terms": [
+    "ظواهر الكون",
+    "قوانين الفيزياء",
+    "الحدس",
+    "تجارب عادية"
+   ]
+  },
+  {
+   "start": 675.0,
+   "end": 698.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "we began to find that nature behaved in ways that were less and less in keeping with our everyday experience and our intuition.” We found that, no, when it comes to the experiences we observe with the naked eye and our intuition, the mathematical and physical laws and the laws of nature have implications",
+   "terms": [
+    "الطبيعة",
+    "تجاربنا اليومية",
+    "حدسنا",
+    "القواعد الرياضية والفيزيائية والطبيعية"
+   ]
+  },
+  {
+   "start": 698.0,
+   "end": 715.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "other than the implications that we, what? That we are familiar with. Pay close attention. “As such-and-such experiments demonstrated. That experiment provides a typical example",
+   "terms": [
+    "الأحكام",
+    "التجربات",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 715.0,
+   "end": 729.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "of a class of natural phenomena that traditional science,” the science of people like Newton, “is unable to do what? To explain.”",
+   "terms": [
+    "الظواهر الطبيعية",
+    "العلم التقليدي",
+    "نيوتن"
+   ]
+  },
+  {
+   "start": 729.94,
+   "end": 752.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, if all we had were Newton’s laws of physics, could they explain the phenomenon or could they not? They could not. “But it can be described by what is known as quantum mechanics (mikanika al-kamm).” We found that, yes, the theory of quantum mechanics was able to do what? To explain these phenomena.",
+   "terms": [
+    "نيوتن",
+    "ميكانيكا الكم",
+    "الظواهر"
+   ]
+  },
+  {
+   "start": 752.94,
+   "end": 775.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In fact, so-and-so wrote ...” Now, speaking of quantum mechanics, he says that so-and-so initiated it, that it encompasses every mystery. “The principles of quantum mechanics developed in the early decades of the twentieth century,” that is, beginning in 1900 and thereafter, with Einstein and others.",
+   "terms": [
+    "ميكانيكا الكم",
+    "القرن العشرين",
+    "أينشتاين"
+   ]
+  },
+  {
+   "start": 775.94,
+   "end": 796.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“After it became apparent that Newton’s theory was inadequate to describe nature at the atomic and subatomic levels. The fundamental theories of physics describe the forces of nature and how things interact with the forces of nature.”",
+   "terms": [
+    "نظرية نيوتن",
+    "المستوى الذري",
+    "تحت الذري",
+    "قوى الطبيعة"
+   ]
+  },
+  {
+   "start": 796.94,
+   "end": 818.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Classical theories, such as Newton’s theory, were constructed within a framework and according to rules that reflect” what? “That reflect the experiences of everyday life.” Why? Because was technology advanced or was it not advanced? So they explained natural phenomena within the confines of the conventional rules.",
+   "terms": [
+    "النظريات الكلاسيكية",
+    "نظرية نيوتن",
+    "التكنولوجيا",
+    "ظواهر الطبيعة"
+   ]
+  },
+  {
+   "start": 818.94,
+   "end": 844.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In which material objects have an individual existence (wujud fardi) and occupy definite locations.” This is here. Can it also be somewhere else or can it not? Is that possible or impossible? According to our senses, our intuition and our experience, if something is here, can it be somewhere else? Well? What do you say? No, it cannot. Very well.",
+   "terms": [
+    "الأشياء المادية",
+    "وجود فردي",
+    "الحس",
+    "حدسنا"
+   ]
+  },
+  {
+   "start": 844.94,
+   "end": 864.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But some physical theories now say that it is possible. At this instant, at this very same instant, it can be where? In another place. Is that conceivable? That is what these theories say, and natural phenomena demonstrate it. This theory, quantum theory (nazariyyat al-kamm), has momentous implications.",
+   "terms": [
+    "النظريات الفيزيائية",
+    "الظواهر الطبيعية",
+    "نظرية الكم"
+   ]
+  },
+  {
+   "start": 864.94,
+   "end": 888.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me give you just one example. You are sitting here now, in Tehran, and you want to convey a piece of information to whom? To people sitting ten thousand kilometers away in the United States, or two thousand kilometers away, fifteen hundred, at the front, my dear sir. You have to get the information to them.",
+   "terms": [
+    "طهران",
+    "الولايات المتحدة",
+    "الجبهة"
+   ]
+  },
+  {
+   "start": 888.94,
+   "end": 905.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By what means do you convey this information? Either by wired communication or by what kind of communication? Well? Wireless. No, wired or wireless. Correct?",
+   "terms": [
+    "الاتصال السلكي",
+    "اللاسلكي"
+   ]
+  },
+  {
+   "start": 905.94,
+   "end": 920.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, with the surveillance currently carried out by satellites, whether the communication is wired or wireless, what can you do, my dear sir? You can gain access to it. So whatever orders you issue to your commands on the battlefronts, can the enemy learn of them or can he not?",
+   "terms": [
+    "التنصت",
+    "الأقمار الصناعية",
+    "الجبهات"
+   ]
+  },
+  {
+   "start": 920.94,
+   "end": 938.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now there are modern sciences, my dear sir, whereby you say something here, now, and at that very instant it is there, without what? How does that work? All of this is among the results of the theories of modern physics. So pay attention to his wording. He says,",
+   "terms": [
+    "علوم حديثة",
+    "الفيزياء الحديثة"
+   ]
+  },
+  {
+   "start": 938.94,
+   "end": 957.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Newton’s laws were formulated within a framework that reflects the experiences of life, in which material objects have an individual existence, occupy definite locations and follow” what kind of paths? “Definite paths.” All this falls within the theory of Newtonian physics.",
+   "terms": [
+    "قوانين نيوتن",
+    "وجود فردي",
+    "مسارات معينة",
+    "الفيزياء النيوتينية"
+   ]
+  },
+  {
+   "start": 957.94,
+   "end": 984.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Quantum mechanics gives us a framework for understanding how nature works at the atomic and subatomic levels. However,” and the details will follow, “it dictates to us a conceptual scheme that differs entirely” from what concepts? From Newtonian concepts, my dear sir.",
+   "terms": [
+    "ميكانيكا الكم",
+    "المستوى الذري",
+    "تحت الذري",
+    "المفاهيم النيوتينية"
+   ]
+  },
+  {
+   "start": 984.94,
+   "end": 999.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In which the position of an object, its path, and even its past and future are not precisely determined.” Now, set this sentence aside until we come to it.",
+   "terms": [
+    "موضع الشيء",
+    "مساره",
+    "ماضيه ومستقبله"
+   ]
+  },
+  {
+   "start": 999.94,
+   "end": 1018.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the single most important fundamental point in what? In quantum theory? My dear friends, the philosophical theory of causality (al-sababiyya) rests on two pillars.",
+   "terms": [
+    "نظرية الكم",
+    "نظرية السببية الفلسفية",
+    "ركنين"
+   ]
+  },
+  {
+   "start": 1018.94,
+   "end": 1035.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me, my dear friends. I mentioned to you in the previous discussion that our inquiries have begun to require a certain degree of precision, depth, reflection and careful consideration on the part of those dear friends who are following along. The philosophical theory of causality rests on two pillars.",
+   "terms": [
+    "نظرية السببية الفلسفية",
+    "تأمل",
+    "تدبر"
+   ]
+  },
+  {
+   "start": 1035.94,
+   "end": 1058.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first pillar is that if A exists, it requires what? What? A cause (sabab). If A exists, it requires a cause, which is B. Or if B exists, it requires a cause, which is A. Because this is the law of causality. This is the philosophical law.",
+   "terms": [
+    "الركن الأول",
+    "سبب",
+    "قانون السببية",
+    "قانون الفلسفة"
+   ]
+  },
+  {
+   "start": 1058.94,
+   "end": 1079.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second point, the second pillar. If A exists, then, inevitably and with certainty, what exists? B. So does the philosophical law of causality have one pillar or two?",
+   "terms": [
+    "الركن الثاني",
+    "قانون السببية الفلسفي",
+    "حتماً",
+    "يقيناً"
+   ]
+  },
+  {
+   "start": 1079.94,
+   "end": 1080.94,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Two pillars.",
+   "terms": [
+    "ركنان"
+   ]
+  },
+  {
+   "start": 1080.94,
+   "end": 1096.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Two pillars. What are they? That a phenomenon requires a cause, and that if the cause exists, you are certain of the existence of what? The effect (al-musabbab).",
+   "terms": [
+    "الظاهرة",
+    "السبب",
+    "اليقين",
+    "المسبب"
+   ]
+  },
+  {
+   "start": 1096.94,
+   "end": 1119.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So wherever you are able to bring the cause into existence, you are certain that what will exist? The effect. And this is called certainty (al-yaqin) about what? About what? About the effect, or determinism (al-hatmiyya).",
+   "terms": [
+    "السبب",
+    "المسبب",
+    "اليقين",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1119.94,
+   "end": 1137.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether I have managed to convey the idea to you, my dear friends. So we have two concepts. Do not confuse them. What are they? Causality and what? Or certainty, or determinism.",
+   "terms": [
+    "السببية",
+    "اليقين",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1137.94,
+   "end": 1154.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are determinism and certainty identical with causality, or are they among the properties of causality as the philosophers understand it? They are among its properties, among its necessary implications (lawazim).",
+   "terms": [
+    "الحتمية",
+    "اليقينية",
+    "السببية",
+    "لوازمها"
+   ]
+  },
+  {
+   "start": 1154.94,
+   "end": 1178.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. A question. Let me read a few passages so that you can understand what it fundamentally is. Turn with me, my dear friends, to the book Ikhtiraq ‘Aql, my dear sir, on page eighty-four.",
+   "terms": [
+    "اختراق عقل"
+   ]
+  },
+  {
+   "start": 1178.94,
+   "end": 1193.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to illustrate through examples what the difference is between causality and what? Determinism. What does determinism mean? It means certainty that if the cause exists, what exists?",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "اليقين",
+    "السبب"
+   ]
+  },
+  {
+   "start": 1193.94,
+   "end": 1194.94,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The effect.",
+   "terms": [
+    "المسبب"
+   ]
+  },
+  {
+   "start": 1194.94,
+   "end": 1218.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He begins by defining it as “a relationship governing things, which shows that the result depends on the cause,” irrespective of what? That the result requires what? As for whether it is inevitable or not ...",
+   "terms": [
+    "علاقة حاكمة",
+    "النتيجة",
+    "السبب",
+    "حتمي"
+   ]
+  },
+  {
+   "start": 1218.94,
+   "end": 1239.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is not whether causality is inevitable. No, is the result certain or is it not certain? What does philosophical causality say? That it is indeed so. “Causality, then, is a relationship that holds absolutely, irrespective of anything else.”",
+   "terms": [
+    "السببية الفلسفية",
+    "النتيجة",
+    "يقينية",
+    "السببية"
+   ]
+  },
+  {
+   "start": 1239.94,
+   "end": 1257.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me. What else, my dear sir? This is where the following discussion arose. What is the relationship between causality and determinism?",
+   "terms": [
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1257.94,
+   "end": 1272.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some said it is the relationship between a necessary implication and that which entails it (al-lazim wa-l-malzum). Others said, no, it is a relationship of partial overlap (‘umum wa-khusus min wajh). What does that mean?",
+   "terms": [
+    "اللازم والملزوم",
+    "عموم وخصوص من وجه"
+   ]
+  },
+  {
+   "start": 1272.94,
+   "end": 1288.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means that there can be causality without determinism. There can be determinism without causality. How is that conceivable? Keep that in mind. And there can be both causality and determinism!",
+   "terms": [
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1288.94,
+   "end": 1289.94,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct interjection]",
+   "terms": []
+  },
+  {
+   "start": 1289.94,
+   "end": 1309.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to me. Just examine this closely. Pay attention. In what case does determinism occur apart from causality? Suppose you have a computer so precise that it is never off by even one billionth of a second. It simply makes no errors whatsoever. Yes?",
+   "terms": [
+    "الحتمية",
+    "السببية",
+    "كمبيوتر"
+   ]
+  },
+  {
+   "start": 1309.94,
+   "end": 1324.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. And you set it to ring a bell at a particular hour. Pay close attention.",
+   "terms": [
+    "الجرس"
+   ]
+  },
+  {
+   "start": 1324.94,
+   "end": 1339.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When it rings, does that mean there is a rational causal connection (sababiyya ‘aqliyya) between the computer and the hour at which it rang? Or is there merely determinism, that it will ring at such-and-such an hour? Which of the two? Which one?",
+   "terms": [
+    "سببية عقلية",
+    "الحتمية",
+    "الكمبيوتر"
+   ]
+  },
+  {
+   "start": 1339.94,
+   "end": 1340.94,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Determinism.",
+   "terms": [
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1340.94,
+   "end": 1357.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose, my dear sir, that you want to travel by train, and they tell you that this train departs every day at ten in the morning from such-and-such a place. Is there certainty and determinism or is there not, that it departs at ten?",
+   "terms": [
+    "يقين",
+    "حتمية"
+   ]
+  },
+  {
+   "start": 1357.94,
+   "end": 1372.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is there causality between the train and ten o’clock or is there not? Well? So there can be determinism without what? Without causality. Is that clear or not?",
+   "terms": [
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1372.94,
+   "end": 1393.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Can there be causality without determinism? The answer is that this is what quantum theory seeks to establish. That there is no necessary concomitance (mulazama) between the law of causality and what? And determinism.",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "نظرية الكم",
+    "ملازمة"
+   ]
+  },
+  {
+   "start": 1393.94,
+   "end": 1409.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me. What? Is that possible? The answer is that this is what physics says today. You do not accept the natural sciences? Then do not accept them. All the best to you. Pay close attention to me. Pay attention to me. Pay close attention.",
+   "terms": [
+    "الفيزياء",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 1409.94,
+   "end": 1419.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So those who, either out of ulterior motives and a sickness of the heart or out of ignorance, said that quantum theory had demolished what?",
+   "terms": [
+    "نظرية الكم"
+   ]
+  },
+  {
+   "start": 1419.94,
+   "end": 1421.94,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The law of causality.",
+   "terms": [
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 1421.94,
+   "end": 1435.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Did it demolish the law of causality, or did it demolish one of the properties of the law of causality? It demolished determinism. And what did it leave intact? Causality.",
+   "terms": [
+    "قانون السببية",
+    "الحتمية",
+    "السببية"
+   ]
+  },
+  {
+   "start": 1435.94,
+   "end": 1450.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So come along with me. Stay with me. Come along with me. Look, this is the book Bayna al-Fizya’ wa-l-Falsafa. There, on page ... on page ...",
+   "terms": [
+    "بين الفيزياء والفلسفة"
+   ]
+  },
+  {
+   "start": 1450.12,
+   "end": 1470.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One hundred and thirty-one. Chapter Nine. Read it. Pay close attention. Determinism (al-hatmiyya), not causality (al-sababiyya)! “Determinism and Indeterminism in Modern Physics.” Newton believed in both causality and determinism.",
+   "terms": [
+    "الحتمية",
+    "اللاحتمية",
+    "السببية",
+    "نيوتن"
+   ]
+  },
+  {
+   "start": 1470.12,
+   "end": 1485.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Einstein, too, although he believed in relativity (al-nisbiyya), believed in causality and determinism. That is why he very severely criticized what theory? Quantum mechanics (mikanika al-kamm). He did not accept it.",
+   "terms": [
+    "أينشتاين",
+    "النسبية",
+    "السببية",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 1485.12,
+   "end": 1509.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The theory of quantum mechanics says that causality holds, but what is absent? Determinism. That is, you can know these premises (muqaddimat). You ask him, “Will these premises that you have identified produce result B or not?” He says, “There is a 70 percent probability that they will produce it.”",
+   "terms": [
+    "ميكانيكا الكم",
+    "السببية",
+    "الحتمية",
+    "المقدمات"
+   ]
+  },
+  {
+   "start": 1509.12,
+   "end": 1529.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, when the result is produced, even if only with a probability of 70 percent, is the law of causality operative or not? It is operative, because what did the premises produce? This result. But you cannot say with certainty (al-yaqin) what will happen.",
+   "terms": [
+    "قانون السببية",
+    "المقدمات",
+    "النتيجة",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 1529.12,
+   "end": 1531.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what are you denying?",
+   "terms": []
+  },
+  {
+   "start": 1531.12,
+   "end": 1532.12,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Determinism.",
+   "terms": [
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1532.12,
+   "end": 1546.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Determinism. I don't know whether that is clear. What is quantum theory seeking to deny? Determinism. It is seeking to deny certainty about the result.",
+   "terms": [
+    "نظرية الكم",
+    "الحتمية",
+    "اليقين بالنتيجة"
+   ]
+  },
+  {
+   "start": 1546.12,
+   "end": 1564.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is extremely important in epistemology (nazariyyat al-ma'rifa). God willing, we will discuss it in due course. You can adduce a thousand proofs that God is what? That He exists. This is in the human sciences. Can you then say, “Therefore, one hundred percent”? He says, “No, no, no. This is a conclusion that is in all probability what? Correct.”",
+   "terms": [
+    "نظرية المعرفة",
+    "الله",
+    "العلوم الإنسانية",
+    "الاحتمال الراجح"
+   ]
+  },
+  {
+   "start": 1564.12,
+   "end": 1585.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now leave that aside. We are dealing with the natural sciences. I have no business with the human sciences at present. He says, “When philosophers describe their views on the new theories” — new theories in what? In physics — “they usually adopt one of three positions.”",
+   "terms": [
+    "العلوم الطبيعية",
+    "العلوم الإنسانية",
+    "الفلاسفة",
+    "الفيزياء"
+   ]
+  },
+  {
+   "start": 1585.12,
+   "end": 1602.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He believes that causality necessarily goes hand in hand with what? Determinism. Modern physics comes along and says that there is causality, but there is no determinism. What position do philosophers take? He says there are three positions.",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "الفيزياء الحديثة",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 1602.12,
+   "end": 1625.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first position says, “What we say is correct, and all your physical theories are what? An illusion.” This is what he says here. “The new theory contradicts the correct philosophical system and is therefore false.” Is that clear?",
+   "terms": [
+    "النظريات الفيزيائية",
+    "النظام الفلسفي",
+    "وهم"
+   ]
+  },
+  {
+   "start": 1625.12,
+   "end": 1649.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, “The new theory provides excellent confirmation of the correct philosophical system.” What does that mean? It means that if science says this, what do we relinquish? What? Determinism. Because quantum theory did not negate causality. It negated determinism. We say that we were mistaken.",
+   "terms": [
+    "النظام الفلسفي",
+    "العلم",
+    "نظرية الكم",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1649.12,
+   "end": 1665.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that is clear. Third, “The new theory can be used to introduce modifications of greater or lesser importance to the correct philosophical system.”",
+   "terms": [
+    "النظرية الجديدة",
+    "النظام الفلسفي"
+   ]
+  },
+  {
+   "start": 1665.12,
+   "end": 1684.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, keep your minds focused on what I am saying. Follow along with me. One of the most important features of the theory of quantum mechanics is what is termed the uncertainty principle (mabda' al-riba). What does uncertainty mean? It means the absence of certainty ('adam al-yaqin).",
+   "terms": [
+    "ميكانيكا الكم",
+    "مبدأ الريبة",
+    "عدم اليقين"
+   ]
+  },
+  {
+   "start": 1684.12,
+   "end": 1690.12,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, sounds of movement and handling objects]",
+   "terms": []
+  },
+  {
+   "start": 1690.12,
+   "end": 1711.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come along with me. Follow along with me. “And it is considered...” Where is this? In al-Mawsu'a al-'Arabiyya, page 546. “The uncertainty principle” — that is, the absence of certainty — “is considered one of the other fundamental ideas in quantum mechanics.”",
+   "terms": [
+    "الموسوعة العربية",
+    "مبدأ الريبة",
+    "عدم اليقين",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 1711.12,
+   "end": 1728.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“According to this principle” — which principle? The uncertainty principle, the principle of the absence of certainty. The absence of determinism, not the absence of causality! — “the position of a given particle (jusaym)…”",
+   "terms": [
+    "مبدأ الريبة",
+    "عدم الحتمية",
+    "عدم السببية",
+    "جسيم"
+   ]
+  },
+  {
+   "start": 1728.12,
+   "end": 1753.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In a given place, and its velocity…” Pay close attention. Its position and its velocity. He says, “The two cannot be measured precisely at the same time.”",
+   "terms": [
+    "المكان",
+    "السرعة",
+    "الجسيم"
+   ]
+  },
+  {
+   "start": 1753.12,
+   "end": 1778.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either you can determine its position, or you can do what? What? Determine its velocity. You want to determine its position and its velocity together? He says the two cannot be combined. This is one of the laws of what? One of the provisions of quantum theory, my dear friends.",
+   "terms": [
+    "الموقع",
+    "السرعة",
+    "نظرية الكم"
+   ]
+  },
+  {
+   "start": 1778.12,
+   "end": 1795.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you want to determine its position, you can no longer know how fast this particle, or atom (dharra), or subatomic entity is moving. I will tell you in a moment what the implications are.",
+   "terms": [
+    "الجسيم",
+    "الذرة",
+    "ما تحت الذرة",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 1795.12,
+   "end": 1812.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you want to determine its velocity, what do you not know? Its position. Now, take an atom or something smaller than an atom. You have determined its position using the instruments available to you.",
+   "terms": [
+    "السرعة",
+    "المكان",
+    "الذرة",
+    "ما دون الذرة"
+   ]
+  },
+  {
+   "start": 1812.12,
+   "end": 1828.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But it has a velocity. By the time you come to know that this is its position, its velocity is such that it has moved where? To the same place or to another place? Does it even exist, or has it ceased to exist?",
+   "terms": [
+    "السرعة",
+    "المكان",
+    "موجود",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 1828.12,
+   "end": 1846.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps the knowledge that it exists has reached you, but in the very next instant, because it is moving faster than sound, my dear sir, is it still in the same place or not? That is why it is impossible to determine the position of a thing and its velocity together.",
+   "terms": [
+    "العلم",
+    "الآن الثاني",
+    "الصوت",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 1846.12,
+   "end": 1864.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And even if it were possible, would it be a matter of precision and certainty or a matter of probability (al-ihtimal)? I don't know whether that has become clear. So the law of causality governs, but is there a law of certainty regarding position and velocity, or is there not? There is not. I don't know whether that is clear.",
+   "terms": [
+    "اليقين",
+    "الاحتمال",
+    "قانون السببية",
+    "الموضع والسرعة"
+   ]
+  },
+  {
+   "start": 1864.12,
+   "end": 1887.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And this principle is correct.” Why? Because the atom has the properties of a body (jism), through which its position is determined, and it has the properties of a wave (mawja), which are associated with velocity. What are they not associated with? Position. Is that clear now?",
+   "terms": [
+    "الذرة",
+    "خواص الجسم",
+    "الموجة",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 1887.12,
+   "end": 1904.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The body and the wave each have their own particular laws, so the two cannot be combined at one and the same instant. I don't know whether I have managed to convey the idea to you, my dear friends.",
+   "terms": [
+    "الجسم",
+    "الموجة",
+    "أحكامهما"
+   ]
+  },
+  {
+   "start": 1904.12,
+   "end": 1920.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And this principle… because the particle has wave properties (khawass mawjiyya).” That is, every body, every atom, if you consider it in its corporeal aspect, its position is determined.",
+   "terms": [
+    "الجسيم",
+    "خواص موجية",
+    "الذرة",
+    "بعده الجسمي"
+   ]
+  },
+  {
+   "start": 1920.12,
+   "end": 1933.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you consider it in what aspect? Its wave aspect, what is determined? Its velocity. Can that be done at one and the same instant or not? No. He says these are two predicates applying to two different subjects. It cannot be done.",
+   "terms": [
+    "البعد الموجي",
+    "السرعة",
+    "حكمان",
+    "موضوعين"
+   ]
+  },
+  {
+   "start": 1933.12,
+   "end": 1951.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In addition, the method used to determine the particle's position and velocity does not allow for unlimited precision.” Consequently, what can you always achieve? Something determinate or indeterminate? Something certain or uncertain?",
+   "terms": [
+    "وضع الجسيم",
+    "السرعة",
+    "حتمي",
+    "يقيني"
+   ]
+  },
+  {
+   "start": 1951.12,
+   "end": 1966.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But this…” and so on. Keep your mind on what I am saying. Stay with me, my dear fellow. Come along with me to the book Ikhtiraq al-'Aql. Where is the problem, my dear friends? The problem lies here. “Electrons have…” Page 71. “Electrons have…”",
+   "terms": [
+    "اختراق العقل",
+    "الإلكترونات"
+   ]
+  },
+  {
+   "start": 1966.12,
+   "end": 1985.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“A Brief Account of the Marvels of Quantum Mechanics.” He says this is one of the marvels, and this is experimental physics. “Electrons have wave properties and” what? “Particle properties at the same time.”",
+   "terms": [
+    "عجائب ميكانيكا الكم",
+    "الفيزياء التجريبية",
+    "خواص موجية",
+    "جسمية"
+   ]
+  },
+  {
+   "start": 1985.12,
+   "end": 2005.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They therefore sometimes behave like a body and at other times” like what? “Like a wave.” To date, there are no instruments capable of determining position and velocity at one and the same instant. I don't know whether this is clear.",
+   "terms": [
+    "جسم",
+    "موجة",
+    "الموضع",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 2005.12,
+   "end": 2022.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Further, “in what is known as wave–particle duality (mathnawiyyat al-mawja wa-l-jusaym). This in itself may be a contradiction (tanaqud).” Why? Because a body is determinate and occupies a particular region of space.",
+   "terms": [
+    "مثنوية الموجة والجسيم",
+    "تناقض",
+    "الجسم",
+    "متحيز"
+   ]
+  },
+  {
+   "start": 2022.12,
+   "end": 2037.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And a wave, does it have a particular location or not? It is spread out, unbounded and not confined to a particular region of space. So can its location be determined or not? Well? It depends on its being…",
+   "terms": [
+    "الموجة",
+    "غير محدودة",
+    "غير متحيزة",
+    "المكان"
+   ]
+  },
+  {
+   "start": 2037.12,
+   "end": 2053.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this very atom sometimes manifests itself in the guise of a particle, and at other times it manifests itself in the guise of a wave and energy. So can you pinpoint it or can't you? You cannot.",
+   "terms": [
+    "الذرة",
+    "الجسيم",
+    "الموجة",
+    "الطاقة"
+   ]
+  },
+  {
+   "start": 2053.12,
+   "end": 2071.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But this is what has been observed about the nature of these subatomic entities, although the more precise description, which is always given in the more specialized physics books, is that they are waves alone.”",
+   "terms": [
+    "دون الذرية",
+    "الكتب الفيزيائية",
+    "موجات"
+   ]
+  },
+  {
+   "start": 2071.12,
+   "end": 2086.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says they usually describe them as waves, but they also have what properties? Particle properties. Ordinarily they are waves, energy. But sometimes they also do what? They assume the garb of corporeality (al-jismiyya).",
+   "terms": [
+    "موجات",
+    "خواص جسمية",
+    "طاقة",
+    "الجسمية"
+   ]
+  },
+  {
+   "start": 2086.12,
+   "end": 2101.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And there are absolutely no particles” — that is, in the waves — “and they also give reasons why that phenomenon is sometimes observed as particles.” Until he comes to this point, my dear sir. Follow along with me, my dear friends. Keep your minds on what I am saying.",
+   "terms": [
+    "جسيمات",
+    "الموجات",
+    "رصد"
+   ]
+  },
+  {
+   "start": 2101.12,
+   "end": 2117.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Now, if these points have become clear, come along with me. We have plenty of time. If these points have become clear, on page 82, “And now we return to answering the question…”",
+   "terms": []
+  },
+  {
+   "start": 2117.12,
+   "end": 2135.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Has quantum mechanics demolished causality?” Because if the natural and physical sciences have succeeded in demolishing causality, can you still rely on it to establish the Creator (al-Khaliq) or the cause ('illa), or can you not? It is invalid. Scientifically invalid.",
+   "terms": [
+    "ميكانيكا الكم",
+    "السببية",
+    "الخالق",
+    "العلة"
+   ]
+  },
+  {
+   "start": 2135.12,
+   "end": 2152.12,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence some have said that science has killed what? Belief in the existence of God. On what grounds? Well? On the grounds of the theory of quantum mechanics. I don't know whether that is clear.",
+   "terms": [
+    "العلم",
+    "الإيمان بوجود الله",
+    "نظرية ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 2152.12,
+   "end": 2170.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we previously read to you, “Has science killed belief in the existence of God, or has it not?” Which is it? He says, “The truth is that quantum physics has demolished determinism, but it has not demolished” what?",
+   "terms": [
+    "العلم",
+    "الإيمان بوجود الله",
+    "فيزياء الكم",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 2170.94,
+   "end": 2194.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Causality (al-sababiyya). And what is at issue in proving the existence (wujud) of God? Causality or determinism (al-hatmiyya)? We are relying on causality, not determinism. The distinction between the two is explained to us by the Nobel Prize-winning physicist Max Born, one of the founders of quantum mechanics, whose name we just read in the historical account.",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "ماكس بورن",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 2194.94,
+   "end": 2217.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In his book, such and such, he devoted a chapter at the beginning of the book, entitled such and such, to distinguishing between the meaning of determinism, which quantum mechanics demolished, and the meaning of causality, which still holds there. He took particular care to define the meaning of causality precisely and arrived at the very same meaning that I explained at the beginning of this chapter.",
+   "terms": [
+    "الحتمية",
+    "ميكانيكا الكم",
+    "السببية"
+   ]
+  },
+  {
+   "start": 2217.94,
+   "end": 2238.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, for an effect to come into existence, it requires a cause. I shall present some quotations from Max Born's book that clarify the matter. My dear friends, we are now citing these passages so that those of you who know English can consult the English original, and those who do not can consult this Arabic translation.",
+   "terms": [
+    "النتيجة",
+    "سبب",
+    "ماكس بورن"
+   ]
+  },
+  {
+   "start": 2238.94,
+   "end": 2256.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The assertion that physics has abandoned causality is entirely without foundation. Modern physics has abandoned and modified traditional ideas.”",
+   "terms": [
+    "الفيزياء",
+    "السببية",
+    "الفيزياء الحديثة",
+    "الأفكار التقليدية"
+   ]
+  },
+  {
+   "start": 2256.94,
+   "end": 2277.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, determinism is one of the necessary implications of what? Of philosophical causality. That does not matter. What do we need at present? Causality. What do we have no need of at present? The discussion of determinism is a separate matter. “But if physics were to cease investigating the causes of phenomena, it would then cease to be a science.”",
+   "terms": [
+    "الحتمية",
+    "السببية الفلسفية",
+    "أسباب الظواهر"
+   ]
+  },
+  {
+   "start": 2277.94,
+   "end": 2297.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if physics denied the law of causality, as distinct from determinism, would it still be a science or would it not? It is a science precisely because one of its most important foundations is belief in causality. Then he says, follow along with me, he says, “He gives examples illustrating the difference between causality and determinism.”",
+   "terms": [
+    "قانون السببية",
+    "الحتمية",
+    "السببية"
+   ]
+  },
+  {
+   "start": 2297.94,
+   "end": 2317.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He begins with causality and makes it a relation governing things, which shows that the effect depends upon the cause, irrespective of the specification of time and place.” Why irrespective of the specification of time and place? Because in quantum theory, if one wishes to determine the position, can one still do so or can one not?",
+   "terms": [
+    "السببية",
+    "النتيجة",
+    "السبب",
+    "نظرية الكم"
+   ]
+  },
+  {
+   "start": 2317.94,
+   "end": 2337.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But does this negate causality or does it not? It does not negate causality. Causality, then, is a relation that holds absolutely, irrespective of whether it is specified at a particular place or a particular time.",
+   "terms": [
+    "السببية",
+    "التعيين",
+    "مكان معين",
+    "زمان معين"
+   ]
+  },
+  {
+   "start": 2337.94,
+   "end": 2356.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he goes on to say, “We then gave an example of a deterministic, noncausal relation, namely a railway timetable.” It is deterministic, specified in time and place. But is there causality or is there no causality? There is none.",
+   "terms": [
+    "علاقة حتمية غير سببية",
+    "جدول مواعيد القطارات",
+    "السببية"
+   ]
+  },
+  {
+   "start": 2356.94,
+   "end": 2375.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Finally, he says quite explicitly, pay close attention, “Determinism is not causality. It is determinism that quantum mechanics has demolished, and causality is the investigation...” What is causality? It is the dependence of things for their existence on other things or on certain conditions.",
+   "terms": [
+    "الحتمية",
+    "السببية",
+    "ميكانيكا الكم",
+    "شروط معينة"
+   ]
+  },
+  {
+   "start": 2375.94,
+   "end": 2399.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And this still holds true in quantum physics. Can we be content to accept chance” — what kind of chance? Absolute chance, meaning the denial of causality — “as the supreme law of the physical world?” The answer is no, a thousand times no!",
+   "terms": [
+    "فيزياء الكم",
+    "المصادفة",
+    "الصدفة المطلقة",
+    "إنكار السببية"
+   ]
+  },
+  {
+   "start": 2399.94,
+   "end": 2419.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In answer to this question, this physicist says, “It is not causality, properly understood, that has fallen. What alone has fallen is” what? What is it? “The philosophical interpretation of it.”",
+   "terms": [
+    "السببية",
+    "التفسير الفلسفي"
+   ]
+  },
+  {
+   "start": 2419.94,
+   "end": 2440.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not the theory of causality, or the law of causality, that has fallen. It is the interpretation “which consists in identifying it with” what? That is, identifying causality with determinism. Yet causality is one thing and determinism is what? Their extensions partially overlap ('umum wa-khusus min wajh).",
+   "terms": [
+    "نظرية السببية",
+    "قانون السببية",
+    "الحتمية",
+    "عموم وخصوص من وجه"
+   ]
+  },
+  {
+   "start": 2440.94,
+   "end": 2457.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is causality without determinism, determinism without causality, and determinism together with causality. “I have made every effort to clarify that these two concepts are not identical. Causality, as I define it,” what is it?",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "المفهومين"
+   ]
+  },
+  {
+   "start": 2457.94,
+   "end": 2476.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is the hypothesis that a particular physical state depends on another. Causal inquiry means discovering this dependence. And this still holds true even in” what kind of physics? Quantum physics.",
+   "terms": [
+    "الفرضية",
+    "الحالة الفيزيائية",
+    "البحث السببي",
+    "فيزياء الكم"
+   ]
+  },
+  {
+   "start": 2476.94,
+   "end": 2496.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, here we move from Born's words to modern scientific research, which explicitly states that determinism is distinct from causality and that even if determinism has collapsed in quantum mechanics, causality still holds there. Indeed, it is the very first postulate of quantum mechanics. Fundamentally, what is one of the principles of quantum mechanics?",
+   "terms": [
+    "بورن",
+    "الحتمية",
+    "السببية",
+    "مسلمات ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 2496.94,
+   "end": 2515.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, pay close attention. If we deny causality, pay attention, if we deny causality in modern physics or in quantum theory, is there still a law, or does everything descend into chaos? Which is it? The answer is that the theory of quantum mechanics does not subscribe to what?",
+   "terms": [
+    "السببية",
+    "الفيزياء الحديثة",
+    "نظرية الكم",
+    "الفوضى"
+   ]
+  },
+  {
+   "start": 2515.94,
+   "end": 2535.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To chaos. It holds that a law exists. But does it say that the outcomes of this law are deterministic or nondeterministic? Yes. I do not know whether I have managed to convey the point to you, my dear friends.",
+   "terms": [
+    "ميكانيكا الكم",
+    "الفوضى",
+    "قانون",
+    "حتمية"
+   ]
+  },
+  {
+   "start": 2535.94,
+   "end": 2555.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your attention on what I am saying. He says, “In the field of the sciences, causality is invariably associated with the principle of cause and effect. It is frequently misconstrued in a naive manner and consequently regarded as synonymous with determinism.”",
+   "terms": [
+    "السببية",
+    "مبدأ السبب والنتيجة",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 2555.94,
+   "end": 2575.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“From this point of view, it may seem surprising that we should regard causality as the first postulate of quantum theory.” He says, you might be surprised if we were to say that the first postulate of the theory of quantum mechanics is what?",
+   "terms": [
+    "السببية",
+    "المسلمة الأولى",
+    "نظرية الكم"
+   ]
+  },
+  {
+   "start": 2575.94,
+   "end": 2592.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is causality. You say, “But how can that be? These people believe in the principle of uncertainty (mabda' al-riba), the principle of the absence of certainty.” He says, “You have confused causality with determinism.”",
+   "terms": [
+    "السببية",
+    "مبدأ الريبة",
+    "مبدأ عدم اليقين",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 2592.94,
+   "end": 2612.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “You may find it surprising that causality is the first axiom or postulate of quantum theory, which is famous for being the theory of the uncertainty principle.” The principle of what? Uncertainty. “Nevertheless, causality in our formulation is that the connections...” and so on.",
+   "terms": [
+    "السببية",
+    "البديهية",
+    "نظرية الكم",
+    "مبدأ عدم اليقين"
+   ]
+  },
+  {
+   "start": 2612.94,
+   "end": 2632.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“We derived...” and so on, until he comes to say, “Then came the experiments.” Pay close attention. Thus quantum physics, quantum physics has not overthrown causality, despite all the clamor that has been raised about this.",
+   "terms": [
+    "التجارب",
+    "فيزياء الكم",
+    "السببية"
+   ]
+  },
+  {
+   "start": 2632.94,
+   "end": 2653.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What has it overthrown? Determinism. Clear? Now, if you yourself assume that causality is identical with determinism, you will say that whoever has overthrown determinism has thereby overthrown causality, on the grounds that you tie determinism to time, and so forth. A question.",
+   "terms": [
+    "الحتمية",
+    "السببية",
+    "الوقت"
+   ]
+  },
+  {
+   "start": 2653.94,
+   "end": 2676.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear sir, these people are believers in God. So they say that causality is one thing and determinism is what? Something else, so that they can appeal to causality to prove what? The existence of God. If you are telling the truth, give us an example of an atheist (mulhid) who says this.",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "وجود الله",
+    "ملحد"
+   ]
+  },
+  {
+   "start": 2676.94,
+   "end": 2696.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is very important. What is he? An atheist. So we ask him, “What do you say about” what? “About the law of causality? Has the theory of quantum mechanics overthrown the law of causality, or has it not?”",
+   "terms": [
+    "ملحد",
+    "قانون السببية",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 2696.94,
+   "end": 2715.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the issue under discussion. The question is not whether it has overthrown determinism. We have conceded that there is no determinism. Whom would you like us to bring you as a witness from among these people? Here we are, my dear sir. Stephen Hawking, my dear sir.",
+   "terms": [
+    "الحتمية",
+    "ستيفن هوكينج"
+   ]
+  },
+  {
+   "start": 2715.94,
+   "end": 2735.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this man a believer in God or an atheist, my dear sir? An atheist. Does he have an equal in modern physics or does he not? After all, where did they give him Newton's chair? In Britain. And he was also buried in such and such a burial ground, and so on. Look at what he says.",
+   "terms": [
+    "ملحد",
+    "الفيزياء الحديثة",
+    "كرسي نيوتن",
+    "بريطانيا"
+   ]
+  },
+  {
+   "start": 2735.94,
+   "end": 2741.94,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pages rustling]",
+   "terms": []
+  },
+  {
+   "start": 2741.94,
+   "end": 2759.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For it...” Let me return to the passage from which I was reading. “For it,” the theory of quantum mechanics, “imposes upon us a scheme of entirely different concepts.” A scheme. What is this scheme? What constitutes it?",
+   "terms": [
+    "نظرية ميكانيكا الكم",
+    "مخطط",
+    "المفاهيم"
+   ]
+  },
+  {
+   "start": 2759.94,
+   "end": 2776.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In which the position of a thing and the trajectory of that thing...” Its position is its location. What is its trajectory? Its velocity. We said that its position is as a particle, and its trajectory as what? As a wave.",
+   "terms": [
+    "موضع الشيء",
+    "مسار الشيء",
+    "السرعة",
+    "جسيم"
+   ]
+  },
+  {
+   "start": 2776.94,
+   "end": 2796.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In which the position of a thing and its trajectory are not precisely determined.” So what is he denying? Is he denying causality or is he denying what? Determinism, precision. Uncertainty, the absence of certainty.",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "الريبة",
+    "عدم اليقين"
+   ]
+  },
+  {
+   "start": 2796.94,
+   "end": 2818.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And quantum theories of forces such as gravity,” and so on, “are encompassed within this framework.” That is, the framework of uncertainty, of indeterminism. “Can theories based on such a framework, so very alien to everyday experience...”",
+   "terms": [
+    "نظريات الكم",
+    "الجاذبية",
+    "عدم اليقين",
+    "عدم الحتمية"
+   ]
+  },
+  {
+   "start": 2818.94,
+   "end": 2836.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we look at it in terms of everyday experience and our rules, it is very strange indeed. “...explain events...” Now, I do not want to take up too much of your time, my dear friends. He says, “One of the beliefs...” Page eighty-nine.",
+   "terms": [
+    "الخبرة اليومية",
+    "المعتقدات"
+   ]
+  },
+  {
+   "start": 2836.94,
+   "end": 2855.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“One of the principal tenets of quantum mechanics is the principle of uncertainty,” or the principle of what? Indeterminacy (al-la-yaqin), “which Heisenberg formulated in 1926. The uncertainty principle tells us that there are...”",
+   "terms": [
+    "ميكانيكا الكم",
+    "مبدأ الريبة",
+    "اللايقين",
+    "هايزنبرغ"
+   ]
+  },
+  {
+   "start": 2855.94,
+   "end": 2872.94,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The wording is very precise. “The uncertainty principle tells us that there are limits to our ability.” Is it impossible, or is it that you are unable to do it?",
+   "terms": [
+    "مبدأ الريبة",
+    "حدود لقدرتنا"
+   ]
+  },
+  {
+   "start": 2872.94,
+   "end": 2889.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “By God, up to the present time, our technology and our physical sciences do not afford us the means to determine the position and to determine the trajectory and the velocity.”",
+   "terms": [
+    "تكنولوجيتنا",
+    "علومنا الفيزيائية",
+    "المسار",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 2889.61,
+   "end": 2906.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is quite possible that fifty years from now, what will happen? So it has overturned... Stay with me. Let me finish, because I want to draw the conclusion. What else, my dear sir? That is why he arrives at the following conclusion, which is precisely the passage I wish to cite.",
+   "terms": []
+  },
+  {
+   "start": 2906.61,
+   "end": 2928.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It may appear that quantum physics (fizya' al-kamm) undermines the idea that nature is governed by laws.” You might then imagine that the theory of quantum mechanics has done what? Has it upheld causality (al-sababiyya), or has it overturned causality? It has overturned it. So do we now have laws or chaos? He says that this is a misconception.",
+   "terms": [
+    "فيزياء الكم",
+    "ميكانيكا الكم",
+    "السببية",
+    "قوانين"
+   ]
+  },
+  {
+   "start": 2928.61,
+   "end": 2943.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For nature is governed by what? By laws. “It may appear...”",
+   "terms": [
+    "الطبيعة",
+    "قوانين"
+   ]
+  },
+  {
+   "start": 2943.61,
+   "end": 2959.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It may appear that quantum physics undermines the idea that nature is governed by laws. But this is not true.”",
+   "terms": [
+    "فيزياء الكم",
+    "الطبيعة",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 2959.61,
+   "end": 2969.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Since this is not printed in the copy I have here, which is a photocopy, I consulted the original edition and wrote down what appears in the original.",
+   "terms": []
+  },
+  {
+   "start": 2969.61,
+   "end": 2992.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Instead, quantum physics leads us to accept a new form of determinism (al-hatmiyya).” Not the determinism espoused by Newtonian philosophy or Newtonian physics. A new form! A new form.",
+   "terms": [
+    "فيزياء الكم",
+    "الحتمية",
+    "الفلسفة النيوتينية",
+    "الفيزياء النيوتينية"
+   ]
+  },
+  {
+   "start": 2992.61,
+   "end": 3002.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you see that he does not merely refrain from denying causality. What else does he refrain from denying? Determinism. He says that it gives us a new formulation of determinism.",
+   "terms": [
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 3002.61,
+   "end": 3026.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Given the state of a system at a particular time, the laws of nature determine the various probabilities for each of the past and future times, instead of determining a particular past and a particular future with certainty.”",
+   "terms": [
+    "حالة النظام",
+    "قوانين الطبيعة",
+    "الاحتمالات",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 3026.61,
+   "end": 3044.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the only thing it negates for us? What? Certainty (al-yaqin) and determinism. You might ask, “Well then, what conclusion do you reach?” Pay close attention. He says, “According to quantum physics, it does not matter how much information we obtain or how powerful our computational capabilities are.",
+   "terms": [
+    "اليقين",
+    "الحتمية",
+    "فيزياء الكم",
+    "قدراتنا الحاسوبية"
+   ]
+  },
+  {
+   "start": 3044.61,
+   "end": 3057.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The outcomes of physical processes cannot be predicted with confidence because they are not determined” how? How? “With certainty.” Stay with me.",
+   "terms": [
+    "العمليات الفيزيائية",
+    "التنبؤ",
+    "يقين"
+   ]
+  },
+  {
+   "start": 3057.61,
+   "end": 3076.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where have we arrived so far, my dears? First, stay with me. First, we said that the law of causality lies outside the natural sciences. Suppose we were to concede the point and say that causality falls within the domain of what? The natural sciences.",
+   "terms": [
+    "قانون السببية",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 3076.61,
+   "end": 3093.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is this. Has the theory of quantum mechanics overturned the law of causality or has it not? Well? Third, pay attention. Third...",
+   "terms": [
+    "نظرية ميكانيكا الكم",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 3093.61,
+   "end": 3114.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These laws that we have arrived at thus far in quantum mechanics, on what grounds do you say that they are the actual laws of physics? Perhaps you have arrived at them now while being what? What? Are you mistaken or are you not mistaken?",
+   "terms": [
+    "ميكانيكا الكم",
+    "القوانين الفيزيائية الواقعية"
+   ]
+  },
+  {
+   "start": 3114.61,
+   "end": 3135.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The evidence for what I am saying is that Newton, my dear sir, arrived at a physics of certainty in which time and space were absolute. Then Einstein came along. What did he do? He accepted certainty, but did he accept the absoluteness of time and space, or did he say they were relative? Relative.",
+   "terms": [
+    "نيوتن",
+    "أينشتاين",
+    "اليقينية",
+    "الزمان والمكان"
+   ]
+  },
+  {
+   "start": 3135.61,
+   "end": 3156.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then quantum mechanics came along. What did it refuse to accept? Well? Neither certainty nor what else? Nor deterministic relativity. What did it advocate instead? Indeterminism (ghayr al-hatmiyya). So what evidence do you have, my dear sir, that fifty years from now we will not have another theory?",
+   "terms": [
+    "ميكانيكا الكم",
+    "اليقينية",
+    "النسبية الحتمية",
+    "غير الحتمية"
+   ]
+  },
+  {
+   "start": 3156.61,
+   "end": 3173.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So go back to whose words? Well? Go back to whose words? Well? “The uncertainty principle (mabda' al-riba) tells us that there are limits to our ability.”",
+   "terms": [
+    "مبدأ الريبة",
+    "قدرتنا"
+   ]
+  },
+  {
+   "start": 3173.61,
+   "end": 3196.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This has to do with us, with the level of our knowledge, not with reality and the way things are in themselves (nafs al-amr)! “Limits to our ability to measure certain quantities simultaneously, such as the position of a particle and the velocity of that particle.”",
+   "terms": [
+    "الواقع",
+    "نفس الأمر",
+    "موضع الجسيم",
+    "سرعة الجسيم"
+   ]
+  },
+  {
+   "start": 3196.61,
+   "end": 3213.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that has become clear. On this basis, come with me to this man, who is likewise one of the leading figures in physics, Paul Davies. Turn with me to page twenty-eight of his book, and I shall conclude my discussion of the law of causality.",
+   "terms": [
+    "بول ديفيز",
+    "الفيزياء",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 3213.61,
+   "end": 3239.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “However, the more pertinent question is...” Pay very close attention to what I am saying. “Are the existing laws...” These are the laws of physics, the laws of mathematics, the laws of chemistry and the laws of astronomy.",
+   "terms": [
+    "القوانين الفيزيائية",
+    "القوانين الرياضية",
+    "القوانين الكيميائية",
+    "القوانين الفلكية"
+   ]
+  },
+  {
+   "start": 3239.61,
+   "end": 3254.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, which laws do you consider the most important? Mathematical laws, then physical laws, then chemical laws, and so on. Is that not so? “Are the laws found in the books,” meaning those we have discovered to the extent of our abilities,",
+   "terms": [
+    "قوانين رياضية",
+    "فيزيائية",
+    "كيميائية"
+   ]
+  },
+  {
+   "start": 3254.61,
+   "end": 3273.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“actually the real laws of physics, or are they merely our best judgments (ijtihadat) concerning them?” Which is it? Which is it? So, in all honesty before God,",
+   "terms": [
+    "قوانين الفيزياء الواقعية",
+    "الاجتهادات"
+   ]
+  },
+  {
+   "start": 3273.61,
+   "end": 3277.61,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“That is the extent of your knowledge.” [al-Najm 53:30]",
+   "terms": [
+    "ذلك مبلغكم من العلم"
+   ]
+  },
+  {
+   "start": 3277.61,
+   "end": 3292.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now some people say to me, “Sayyid, why do you say that our independent judgments contain no absolutes?” My dear friend, I do not even say that the natural sciences contain absolutes, so what would you expect of the human sciences? And they themselves state this explicitly!",
+   "terms": [
+    "اجتهاداتنا",
+    "مطلقات",
+    "العلوم الطبيعية",
+    "العلوم الإنسانية"
+   ]
+  },
+  {
+   "start": 3292.61,
+   "end": 3309.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The practitioners of the natural sciences say, “We have no” what? “Absolutes. These are our own judgments.” What else? “Only a very small handful of physicists...” He says these people are a minority, exceptional cases.",
+   "terms": [
+    "العلوم الطبيعية",
+    "مطلقات",
+    "اجتهاداتنا",
+    "علماء الفيزياء"
+   ]
+  },
+  {
+   "start": 3309.61,
+   "end": 3327.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...are the ones who claim that the laws found in books today are in their final form.” In other words, they are absolute, and we have established them so conclusively that nothing more can be added. He says it is a very small handful, or, as I would put it, an anomalous few,",
+   "terms": [
+    "القوانين",
+    "صورتها النهائية",
+    "مطلقة",
+    "قلة نادرة"
+   ]
+  },
+  {
+   "start": 3327.61,
+   "end": 3343.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "who say that what we have arrived at constitutes what? The laws of the universe. He says, absolutely not. No one who respects his intellect and his knowledge would say that. What would he say? “To the extent of my understanding and my capacity.”",
+   "terms": [
+    "قوانين الكون",
+    "عقله",
+    "علمه"
+   ]
+  },
+  {
+   "start": 3343.61,
+   "end": 3370.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For these laws are most probably only the closest approximation we have arrived at to the true laws.” We do not know the true laws, because those are reality and the way things are in themselves. This is the closest approximation. Which laws do we believe bring us closest to the true laws? Those that we have arrived at.",
+   "terms": [
+    "القوانين الحقيقية",
+    "الواقع",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 3370.61,
+   "end": 3389.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They are only the closest approximation we have arrived at to the true laws. However, physicists,” meaning the sensible ones among them, those who understand and have respect, “believe that as science progresses,",
+   "terms": [
+    "القوانين الحقيقية",
+    "علماء الفيزياء",
+    "تقدم العلم"
+   ]
+  },
+  {
+   "start": 3389.61,
+   "end": 3408.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“the laws found in books will converge in a single absolute law.” They say that until we succeed in discovering that absolute law, you can rest assured of this. Do all our laws correspond to reality one hundred percent, or are they approximations? Well?",
+   "terms": [
+    "قانون واحد مطلق",
+    "القانون المطلق",
+    "تقريبية"
+   ]
+  },
+  {
+   "start": 3408.61,
+   "end": 3426.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now whom shall we ask? Stay with me. Incidentally, so that you know, subsequently, under “Are the Laws Real?” he applies this to mathematical laws, my dear sir. He says that even mathematical laws... We say that two plus two equals how much? Well?",
+   "terms": [
+    "القوانين الرياضية",
+    "القوانين حقيقية"
+   ]
+  },
+  {
+   "start": 3426.61,
+   "end": 3428.61,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Probabilities.",
+   "terms": [
+    "احتمالات"
+   ]
+  },
+  {
+   "start": 3428.61,
+   "end": 3439.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? We say, according to the most probable view, how much does it come to? Four. That is why he gives this example. He says,",
+   "terms": [
+    "أرجح الأقوال"
+   ]
+  },
+  {
+   "start": 3439.61,
+   "end": 3456.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“These mathematical entities and relations began to acquire an independent existence (wujud mustaqill). Mathematicians believe that a statement such as” so-and-so, “three times five is fifteen, and the number is a number,” and so forth. He says that these were in fact things intended to help us understand other things,",
+   "terms": [
+    "الكيانات",
+    "العلاقات الرياضية",
+    "وجود مستقل",
+    "الرياضيون"
+   ]
+  },
+  {
+   "start": 3456.61,
+   "end": 3474.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but we considered them in their own right, so we conceived of them as independent and as what? Absolute. Yet they are not so. You might say, “Does that mean, Sayyid, that we should now cast doubt on things?” I say, no, no, no! What am I accountable for now? For what I have arrived at.",
+   "terms": [
+    "مستقلة",
+    "مطلقة"
+   ]
+  },
+  {
+   "start": 3474.61,
+   "end": 3488.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is what I am accountable for. I am not accountable for anything else. I do not know whether that has become clear. So, on this basis, as regards the laws of causality...",
+   "terms": [
+    "قوانين السببية"
+   ]
+  },
+  {
+   "start": 3488.61,
+   "end": 3504.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The law of causality, even if we accept the theory of quantum mechanics... First, the theory of quantum mechanics has not overturned the law of causality. What has it overturned? Determinism.",
+   "terms": [
+    "قانون السببية",
+    "نظرية ميكانيكا الكم",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 3504.61,
+   "end": 3523.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, this overturning is relative to what? Well? What? Our ability. And perhaps that will change. But whether it changes or does not change, does that do us any harm at present? It does us no harm, because what law are we concerned with? The law of causality.",
+   "terms": [
+    "قدرتنا",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 3523.61,
+   "end": 3542.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is the conclusion we arrive at? Do you see what I mean? What is it? Quantum physics, then, has not overturned causality, despite all the loud clamour to that effect. What it has overturned is determinism. And one can say that determinism... and so forth.",
+   "terms": [
+    "فيزياء الكم",
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 3542.61,
+   "end": 3557.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what we have established thus far, my dears, to sum up what has preceded, is that the law of causality is, first, rational ('aqli), and what is it not? Empirical (tajribi).",
+   "terms": [
+    "قانون السببية",
+    "عقلي",
+    "تجريبي"
+   ]
+  },
+  {
+   "start": 3557.61,
+   "end": 3575.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And even if we accept that it is empirical, the theory of quantum mechanics has not overturned causality. What has it overturned? Determinism. That concludes our discussion of the answer to which question? The third.",
+   "terms": [
+    "تجريبي",
+    "نظرية ميكانيكا الكم",
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 3575.61,
+   "end": 3589.61,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can something come into existence out of nonexistence ('adam), that is, by absolute chance (al-sudfa al-mutlaqa), or not? The answer is no, a thousand times no! That is why you find that all the efforts... Forgive me, just a minute or two.",
+   "terms": [
+    "العدم",
+    "الصدفة المطلقة"
+   ]
+  },
+  {
+   "start": 3589.61,
+   "end": 3608.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find that all the efforts of scientists, natural scientists, in physics and fields other than physics, have been concentrated on whether this world... Pay attention. Did this world come into existence without a cause, or did it come into existence with what?",
+   "terms": [
+    "علماء الطبيعة",
+    "الفيزياء",
+    "العالم",
+    "سبب"
+   ]
+  },
+  {
+   "start": 3608.83,
+   "end": 3623.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With a cause (sabab). For they take it for granted that this world requires what? A cause. They have therefore devoted themselves solely to discovering the laws governing this world. I wonder, is that clear or not?",
+   "terms": [
+    "سبب",
+    "العالم",
+    "قوانين"
+   ]
+  },
+  {
+   "start": 3623.83,
+   "end": 3642.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me now to what is it called? To The Design. Look at this man, Hawking, Stephen Hawking, my dear friends. Look, he has a separate chapter there with a very interesting title, my dear friends. Its title is “The Rule of Law.” Very interesting indeed. I like it.",
+   "terms": [
+    "هوكينغ",
+    "ستيفن هوكينغ",
+    "سيادة القانون"
+   ]
+  },
+  {
+   "start": 3642.83,
+   "end": 3659.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second chapter of his book, The Grand Design, is entitled “The Rule of Law.” He says that there is no nature without what? Law. It is simply impossible! Law! Law! What does that mean? It means causality (sababiyya).",
+   "terms": [
+    "التصميم العظيم",
+    "سيادة القانون",
+    "الطبيعة",
+    "السببية"
+   ]
+  },
+  {
+   "start": 3659.83,
+   "end": 3676.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, does this causality necessarily entail determinism (hatmiyya) or not? That is why he raises three fundamental questions. Pay attention to the fundamental questions he raises. These three fundamental questions. Pay close attention. Where did I write this down, my dear friends?",
+   "terms": [
+    "السببية",
+    "الحتمية",
+    "التساؤلات الأصلية"
+   ]
+  },
+  {
+   "start": 3676.83,
+   "end": 3692.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The chapter is quite extensive. I found that if I wanted to go into the discussion, my dear friends... Here it is, my dear friends. Here are the three laws. “What is the source of the laws?” This is the first question he raises.",
+   "terms": [
+    "القوانين",
+    "مصدر القوانين"
+   ]
+  },
+  {
+   "start": 3692.83,
+   "end": 3713.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, why is it that the world is governed by these laws and no others? Or why is it not without any law at all? Einstein has a very remarkable statement. He says, “One of the most important laws of this world is that its laws have been designed in such a way that you and I can understand them.”",
+   "terms": [
+    "العالم",
+    "القوانين",
+    "أينشتاين"
+   ]
+  },
+  {
+   "start": 3713.83,
+   "end": 3729.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, they might have been designed in such a way that we could understand them, or that we could not. Would we then be able to harness them or not? When can we harness nature? When we understand its laws. Pay close attention. That is the first question.",
+   "terms": [
+    "الطبيعة",
+    "قوانينها"
+   ]
+  },
+  {
+   "start": 3729.83,
+   "end": 3738.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second question is, “Are there exceptions to the law?” And this is precisely the problem of miracles (mu'jizat). We say that a miracle is a violation of...",
+   "terms": [
+    "القانون",
+    "المعجزات",
+    "المعجزة",
+    "خرق"
+   ]
+  },
+  {
+   "start": 3738.83,
+   "end": 3740.83,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The laws.",
+   "terms": [
+    "القوانين"
+   ]
+  },
+  {
+   "start": 3740.83,
+   "end": 3755.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of the laws. Here we really have a serious predicament that we must resolve. This is one of their objections to prophethood (nubuwwa), namely that the prophet says something contrary to the law. That is, he performs something miraculous that contravenes the laws.",
+   "terms": [
+    "القوانين",
+    "النبوة",
+    "النبي",
+    "المعجز"
+   ]
+  },
+  {
+   "start": 3755.83,
+   "end": 3771.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why some theologians (mutakallimun) have said that it is a departure from the customary course of events (kharq al-'ada), not a violation of the laws, not a violation of the law of causality ('illiyya). What did Sayyid al-Tabataba'i say? He said, “No! It is itself a law! A miracle is governed by law, but by laws unknown to us.” I wonder, is that clear? This is how they extricate themselves from the difficulty.",
+   "terms": [
+    "المتكلمين",
+    "خرق للعادة",
+    "قانون العلية",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 3771.83,
+   "end": 3784.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Is there only one possible set of laws? And what is a law?” He says, “These important questions have been posed in various ways by scientists and philosophers, and traditional answers have been offered...”",
+   "terms": [
+    "القوانين الممكنة",
+    "القانون",
+    "العلماء",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 3784.83,
+   "end": 3797.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...to the first question by the likes of Galileo, Descartes and Newton, to the effect that these laws are the work of God.” Because they are precisely ordered laws. This is a discussion that will be connected with our discussion of purpose (ghaya).",
+   "terms": [
+    "غاليليو",
+    "ديكارت",
+    "نيوتن",
+    "الغاية"
+   ]
+  },
+  {
+   "start": 3797.83,
+   "end": 3818.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when we come to the argument from what? What does an ordered reality require? It requires... a governor of what sort? And an orderer of what sort? One who is knowing, wise and powerful!",
+   "terms": [
+    "الواقع المنظم",
+    "مدبر",
+    "ناظم",
+    "عالم حكيم قادر"
+   ]
+  },
+  {
+   "start": 3818.83,
+   "end": 3831.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not prime matter (al-madda al-ula). God willing, what will we use that argument to rule out? Someone might say, “You say such and such, but we accept prime matter.” I say, no! Prime matter cannot be the cause of all this.",
+   "terms": [
+    "المادة الأولى",
+    "سبب"
+   ]
+  },
+  {
+   "start": 3831.83,
+   "end": 3848.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth question, which we shall take up next week, God willing, is whether all of them are independent (mustaqill), whether all of them are dependent, or whether some of them are independent and others dependent.",
+   "terms": [
+    "مستقلة",
+    "غير مستقلة",
+    "مستقل",
+    "غير مستقل"
+   ]
+  },
+  {
+   "start": 3848.83,
+   "end": 3866.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we must refute the proposition that all of them are what? Dependent. Because the other side says, “Let them all be what? Dependent.” Would the existence of an independent being (mawjud mustaqill) then be established or not? Well?",
+   "terms": [
+    "غير مستقلة",
+    "موجود مستقل"
+   ]
+  },
+  {
+   "start": 3866.83,
+   "end": 3883.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we suppose that the infinitely many beings (mawjudat) are all what? All of them are dependent! Would independent existence (wujud mustaqill) then be established? Yet what you are saying is that you want to establish for us an independent existence. So which alternative must we refute? Well?",
+   "terms": [
+    "الموجودات اللامتناهية",
+    "غير مستقلة",
+    "وجود مستقل",
+    "شق"
+   ]
+  },
+  {
+   "start": 3883.83,
+   "end": 3885.83,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "That all of them are dependent.",
+   "terms": [
+    "غير مستقلة"
+   ]
+  },
+  {
+   "start": 3885.83,
+   "end": 3887.83,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That all of them are dependent. And that is what we shall come to next.",
+   "terms": [
+    "غير مستقلة"
+   ]
+  },
+  {
+   "start": 3887.83,
+   "end": 3889.83,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3889.83,
+   "end": 3899.28,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

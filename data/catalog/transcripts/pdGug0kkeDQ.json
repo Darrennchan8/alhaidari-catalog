@@ -1,0 +1,1679 @@
+{
+ "id": "pdGug0kkeDQ",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T13:04:21.915688Z",
+ "duration": 2444.18,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 722.098515,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T13:04:21.915688Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 722.098515,
+   "end": 1443.0574715,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T13:04:21.915688Z",
+   "problem": null,
+   "segment_count": 49
+  },
+  {
+   "start": 1443.0574715,
+   "end": 2168.5177775,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T13:04:21.915688Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 2168.5177775,
+   "end": 2444.18,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T13:04:21.915688Z",
+   "problem": null,
+   "segment_count": 15
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 61.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 61.0,
+   "end": 67.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 67.0,
+   "end": 88.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Beginning today, God Almighty willing, we shall commence our study of this book, namely Sharh Fusus al-Hikam by al-Qaysari.",
+   "terms": [
+    "شرح فصوص الحكم",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 88.0,
+   "end": 122.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before embarking on an exposition of this introduction, however, I need to explain certain matters connected with this discipline. These concern, more specifically, the author of this book and this particular book, namely Fusus al-Hikam, rather than the foundations of the discipline itself.",
+   "terms": [
+    "المقدمة",
+    "فصوص الحكم"
+   ]
+  },
+  {
+   "start": 122.0,
+   "end": 159.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of introduction, you must know that Muhyi al-Din Ibn al-'Arabi, or Ibn 'Arabi, depending on the disagreement that exists—and I shall also explain the reason for that disagreement—Shaykh Muhyi al-Din attempted to bring together all his ideas concerning the theory of the unity of existence (wahdat al-wujud) and the questions that follow from it in this book, Fusus al-Hikam.",
+   "terms": [
+    "محيي الدين ابن العربي",
+    "ابن عربي",
+    "وحدة الوجود",
+    "فصوص الحكم"
+   ]
+  },
+  {
+   "start": 159.0,
+   "end": 175.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As you know, the origin of this book, the very foundation of this book, rests on a dream vision (ru'ya), as he himself claims.",
+   "terms": [
+    "الرؤيا"
+   ]
+  },
+  {
+   "start": 175.0,
+   "end": 195.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this book, the edition that we asked the brothers to try to obtain, namely Sharh Fusus al-Hikam, critically edited by Ayatollah Shaykh Hasan Zadeh Amuli, our teacher and master Shaykh Hasan Zadeh, there in volume one, page 189, these are his words.",
+   "terms": [
+    "شرح فصوص الحكم",
+    "حسن زاده آملي",
+    "تحقيق"
+   ]
+  },
+  {
+   "start": 195.0,
+   "end": 215.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the words of Shaykh Muhyi al-Din there. He says, “To proceed.” These are the Shaykh's words in the introduction to the Fusus. “To proceed, I saw the Messenger of God (peace be upon him and his family) in a vision conveying glad tidings (mubashshira).”",
+   "terms": [
+    "محيي الدين",
+    "مقدمة الفصوص",
+    "رسول الله",
+    "مبشرة"
+   ]
+  },
+  {
+   "start": 215.0,
+   "end": 232.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the expressions taken from the Most Noble Messenger (peace be upon him and his family). When he would come to the mosque in the morning, he would say,",
+   "terms": [
+    "الرسول الأعظم",
+    "المسجد"
+   ]
+  },
+  {
+   "start": 232.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Has anyone had any visions conveying glad tidings?”",
+   "terms": [
+    "مبشرات"
+   ]
+  },
+  {
+   "start": 235.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I was shown this vision during the last ten days of Muharram in the year 627, in the divinely protected city of Damascus. In his hand (peace be upon him and his family) was a book, and he said to me, ‘This is the book Fusus al-Hikam.’”",
+   "terms": [
+    "المحرم",
+    "محروسة دمشق",
+    "فصوص الحكم"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 276.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“‘Take it and bring it forth to the people so that they may benefit from it.’ I replied, ‘I hear and obey God, His Messenger and those vested with authority among us, as we have been commanded.’ So I fulfilled the wish and made my intention sincere.”",
+   "terms": [
+    "أولي الأمر",
+    "السمع والطاعة",
+    "النية"
+   ]
+  },
+  {
+   "start": 276.0,
+   "end": 295.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I devoted my purpose and spiritual resolve (himma) exclusively to bringing forth this book precisely as the Messenger of God (peace be upon him and his family) had prescribed it to me, without any addition or omission.”",
+   "terms": [
+    "القصد",
+    "الهمة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 295.0,
+   "end": 310.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the origin of this book. For the moment, we are setting aside the question of how one might rely on a dream vision, or whether one can do so at all. These are matters requiring detailed investigation, which we shall discuss later, God Almighty willing.",
+   "terms": [
+    "الرؤيا"
+   ]
+  },
+  {
+   "start": 310.0,
+   "end": 338.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the personality of Muhyi al-Din, the history of his life, his biography and some of his ideas, those who read Persian can, in fact, consult the following work for a general, succinct account. I have heard that some parts of it have also been translated into Arabic. It is Da'irat al-Ma'arif-i Buzurg-i Islami, the Great Islamic Encyclopedia.",
+   "terms": [
+    "محيي الدين",
+    "السيرة الذاتية",
+    "دائرة المعارف بزرگ إسلامي"
+   ]
+  },
+  {
+   "start": 338.0,
+   "end": 351.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Da'irat al-Ma'arif—here they have put in the alif and lam of the definite article, but when they come to buzurg, there is no alif. It ought to have been Da'irat Ma'arif-i Buzurg-i Islami, instead of Da'irat al-Ma'arif-i Buzurg-i Islami. In any case, the important point is this.",
+   "terms": [
+    "دائرة المعارف",
+    "الألف واللام",
+    "بزرگ"
+   ]
+  },
+  {
+   "start": 351.0,
+   "end": 371.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this work, volume four, page 226, there is a detailed study of Ibn 'Arabi. It says, “Abu 'Abd Allah Muhyi al-Din Muhammad ibn 'Ali ibn Muhammad ibn al-'Arabi al-Hatimi”—with the alif and lam.",
+   "terms": [
+    "ابن عربي",
+    "أبو عبد الله",
+    "محيي الدين محمد بن علي بن محمد بن العربي الحاتمي",
+    "الألف واللام"
+   ]
+  },
+  {
+   "start": 371.0,
+   "end": 390.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Born in the year 560, known as the Greatest Shaykh (al-Shaykh al-Akbar), a great thinker, gnostic ('arif) and Sufi of the Islamic world.” The Persian word vey means “he.” “In the East he is called Ibn 'Arabi, as opposed to Ibn al-'Arabi.” Why?",
+   "terms": [
+    "الشيخ الأكبر",
+    "عارف",
+    "صوفي",
+    "ابن عربي"
+   ]
+  },
+  {
+   "start": 390.0,
+   "end": 406.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, “So that he should not be confused with Abu Bakr ibn al-'Arabi, who was a judge (qadi), a hadith scholar (muhaddith), a jurist (faqih) and an Andalusian,” and so forth. Thus it becomes clear why he is called Ibn 'Arabi or Ibn al-'Arabi. In any event,",
+   "terms": [
+    "أبو بكر بن العربي",
+    "قاضي",
+    "محدث",
+    "فقيه"
+   ]
+  },
+  {
+   "start": 406.0,
+   "end": 429.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in this encyclopedia, the encyclopedia we have here, there is a detailed study. Of course, as those brothers who read it will appreciate, given the format of this edition, it could constitute a book in its own right. The study begins on page 226 and extends to page—yes, to page 286. Approximately sixty pages.",
+   "terms": [
+    "دائرة المعارف"
+   ]
+  },
+  {
+   "start": 429.0,
+   "end": 447.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a detailed study of Muhyi al-Din, his ideas, his theory and the methodology he follows in explaining questions of this kind. I really would recommend that those brothers who have the time read it.",
+   "terms": [
+    "محيي الدين",
+    "نظريته",
+    "منهجه"
+   ]
+  },
+  {
+   "start": 447.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If they cannot read extensive multivolume works on the personality of Muhyi al-Din, his views and his ideas, these sixty pages contain everything that a student or an educated reader needs in order to understand Muhyi al-Din and his fundamental premises (mabani). It is really very worthwhile consulting them, in volume four, page 226.",
+   "terms": [
+    "محيي الدين",
+    "مبانيه"
+   ]
+  },
+  {
+   "start": 469.0,
+   "end": 490.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Naturally, there have been many studies of the personality of Muhyi al-Din, and many books have been written about him. Today I shall try to read two passages. One is by a scholar of al-Azhar, or one of the scholars of Egypt, 'Uthman Yahya.",
+   "terms": [
+    "محيي الدين",
+    "الأزهر",
+    "عثمان يحيى"
+   ]
+  },
+  {
+   "start": 490.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other passage is by Shaykh Mutahhari (may God Almighty have mercy upon him), from his marginal notes in Sharh Mabsut al-Manzuma, so that you may get a picture of the matter. I recall that at the beginning of our discussions of Tamhid al-Qawa'id, I drew the brothers' attention to this point and explained it to them.",
+   "terms": [
+    "المطهري",
+    "شرح مبسوط المنظومة",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I said that our purpose here is to expound these books and these fundamental premises. We are not necessarily undertaking to accept or reject them. The question of acceptance or rejection is a separate matter.",
+   "terms": [
+    "المباني",
+    "تقريرها",
+    "القبول والرفض"
+   ]
+  },
+  {
+   "start": 524.0,
+   "end": 541.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At present, we are concerned with expounding and explaining these theories and ideas that have arisen within this school, known as the school of mystical gnosis ('irfan) or the Sufi school. I shall read two passages in this connection.",
+   "terms": [
+    "المدرسة العرفانية",
+    "المدرسة الصوفية"
+   ]
+  },
+  {
+   "start": 541.0,
+   "end": 564.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first passage occurs in an introduction to Nass al-Nusus fi Sharh—Al-Muqaddimat min Kitab Nass al-Nusus fi Sharh Fusus al-Hikam of Muhyi al-Din. The commentary is by Sayyid Haydar al-Amuli.",
+   "terms": [
+    "المقدمات",
+    "نص النصوص في شرح فصوص الحكم",
+    "محيي الدين",
+    "السيد حيدر الآملي"
+   ]
+  },
+  {
+   "start": 564.0,
+   "end": 585.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These books that I am referring to—the brothers should acquire them if they can, because the books I am identifying for you really are the primary sources. And when I call them primary sources, I do so on the guidance of our teachers, such as Shaykh Hasan Zadeh, Jawadi and others whose classes we attended. They used to place particular emphasis on these books.",
+   "terms": [
+    "المصادر الأصلية",
+    "حسن زاده",
+    "جوادي"
+   ]
+  },
+  {
+   "start": 585.0,
+   "end": 606.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book by Sayyid Haydar al-Amuli is distinct from his Jami' al-Asrar. It is Al-Muqaddimat min Kitab Nass al-Nusus fi Sharh Fusus al-Hikam, by Sayyid Haydar al-Amuli, and it contains scholarly editorial work by Henry Corbin, 'Uthman Isma'il Yahya and a group of professors.",
+   "terms": [
+    "حيدر الآملي",
+    "جامع الأسرار",
+    "هنري كوربان",
+    "عثمان إسماعيل يحيى"
+   ]
+  },
+  {
+   "start": 606.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the introduction to that book—now, to explain to you the importance of Fusus al-Hikam, I shall dwell a little on the introduction, even if only for a page or two, so that you may appreciate the role and influence this book has had in the history of religious thought and in the history of Islam generally, from the time it came into existence down to our own day.",
+   "terms": [
+    "فصوص الحكم",
+    "الفكر الديني",
+    "تاريخ الإسلام"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 647.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The book Fusus al-Hikam by the Greatest Shaykh”—this begins on page six of the introduction—“by the Greatest Shaykh Muhyi al-Din Ibn al-'Arabi,” with “Ibn 'Arabi” in parentheses, in keeping with the disagreement, or the point, that we mentioned earlier.",
+   "terms": [
+    "فصوص الحكم",
+    "الشيخ الأكبر",
+    "محيي الدين ابن العربي",
+    "ابن عربي"
+   ]
+  },
+  {
+   "start": 647.0,
+   "end": 667.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Despite its small size and the innocence of its subject matter, it has received a degree of attention that no other work in Arab Islamic history has received.” And when I say attention, that does not necessarily mean acceptance. What does it mean? It encompasses both acceptance and rejection, both commendation (ta'dil) and disparagement (tajrih).",
+   "terms": [
+    "التاريخ العربي الإسلامي",
+    "القبول والرفض",
+    "التعديل",
+    "التجريح"
+   ]
+  },
+  {
+   "start": 667.0,
+   "end": 685.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In the form of commentaries, annotations and appraisals. The commentaries on it currently known to us, copies of which are preserved in the collections of libraries…” Of course, he says, “I have not conducted an exhaustive survey. This incomplete survey of mine has brought me this far.”",
+   "terms": [
+    "شرح",
+    "تعليق",
+    "تعديل",
+    "دور الكتب"
+   ]
+  },
+  {
+   "start": 685.0,
+   "end": 699.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The known commentaries on it, held and preserved in libraries in the East and the West, written in the various languages of Islamic culture, Arabic, Persian, Turkish and others—I say that these commentaries and annotations at present number more than 120.”",
+   "terms": [
+    "الشروح",
+    "التعليقات",
+    "الثقافة الإسلامية"
+   ]
+  },
+  {
+   "start": 699.0,
+   "end": 713.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, go and investigate Qur'anic exegesis (tafsir) yourselves. See whether, to this day, we have 120 commentaries on the Qur'an or not. Some say that the number of commentaries on the Qur'an has reached, for example, 150 to 200.",
+   "terms": [
+    "تفسير القرآن",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 713.0,
+   "end": 722.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we know that the commentaries and exegetical works on the mighty Book of God have reached 200, then when the commentaries and annotations on Fusus al-Hikam exceed 120, and that on the basis of an incomplete survey, the importance of this work becomes clear, as does the pivotal role it has played in the history of what? In the history of Islamic thought generally.",
+   "terms": [
+    "كتاب الله",
+    "فصوص الحكم",
+    "الشروح والتعليقات",
+    "الفكر الإسلامي"
+   ]
+  },
+  {
+   "start": 722.1,
+   "end": 736.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, that does not necessarily mean accepting it, mind you. I simply want to make it clear that anyone who wishes to understand the roots of Islamic thought and the existing schools of thought cannot overlook this book, small though it is.",
+   "terms": [
+    "الفكر الإسلامي",
+    "المدارس"
+   ]
+  },
+  {
+   "start": 736.1,
+   "end": 750.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The same holds true of the critical works and defensive treatises of which the Fusus and its author were the direct objects.” So much for the commentaries, annotations and so forth.",
+   "terms": [
+    "الفصوص",
+    "كتب النقد",
+    "رسائل الدفاع",
+    "الشروح والتعليقات"
+   ]
+  },
+  {
+   "start": 750.1,
+   "end": 766.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for the religious legal opinions (fatawa) concerning this book and the scholarly opinions issued by the leading jurists, historians, exegetes, theologians and hadith scholars in Islamic circles…” Pay close attention to this statement.",
+   "terms": [
+    "الفتاوى الدينية",
+    "الفقهاء",
+    "المفسرين",
+    "علماء الكلام والحديث"
+   ]
+  },
+  {
+   "start": 766.1,
+   "end": 784.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is not coming from a Shi'i scholar, such that you might say, well, given who he is, there is a question mark over it, for example. No, no, no. “And especially among the Sunnis.” So it has become clear where the fiercest campaign against Muhyi al-Din came from. Where did it come from?",
+   "terms": [
+    "عالم شيعي",
+    "أهل السنة",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 784.1,
+   "end": 802.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, how you wish to interpret this, I do not know. Do you give it a positive reading or a negative one? They may have discerned Shi'i tendencies in this man's ideas, and so the campaign was particularly fierce coming from whom? From the other camp.",
+   "terms": [
+    "اتجاهات شيعية",
+    "الاتجاه الآخر"
+   ]
+  },
+  {
+   "start": 802.1,
+   "end": 812.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the positive reading. Or you might give it a negative reading. That is another matter. But these are the words of 'Uthman Yahya, who is one of the research scholars in this field.",
+   "terms": [
+    "عثمان يحيى",
+    "المحققين"
+   ]
+  },
+  {
+   "start": 812.1,
+   "end": 831.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Especially among the Sunnis, beginning in the seventh century AH and throughout the various cities and regions of the Islamic world, they are truly beyond counting or enumeration. We ourselves have traced what was amassed by Egypt's historian and critical hadith scholar…”",
+   "terms": [
+    "أهل السنة",
+    "القرن السابع الهجري",
+    "العالم الإسلامي",
+    "محدثها الناقد"
+   ]
+  },
+  {
+   "start": 831.1,
+   "end": 847.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, “…all of which converge on the book al-Fusus and the person of its author. We found that they numbered more than 130 legal opinions issued on the matter.”",
+   "terms": [
+    "كتاب الفصوص",
+    "فتوى"
+   ]
+  },
+  {
+   "start": 847.1,
+   "end": 868.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you find that in some of our circles one or two legal opinions are issued, how many have been issued concerning this man over the course of history up to now? How many? 130 legal opinions. And what is the overwhelming majority concerned with? Discrediting him (jarh), although some of these opinions are concerned with vindicating him (ta'dil).",
+   "terms": [
+    "فتوى",
+    "الجرح",
+    "التعديل"
+   ]
+  },
+  {
+   "start": 868.1,
+   "end": 886.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And that within the space of just two and a half centuries, or a little more. Taken together, these scholarly sources and religious documents, comprising commentaries, annotations, legal opinions and scholarly views, actually constitute…”",
+   "terms": [
+    "المصادر العلمية",
+    "الوثائق الدينية",
+    "شروح وتعليقات",
+    "فتاوى وآراء"
+   ]
+  },
+  {
+   "start": 886.1,
+   "end": 906.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In his day, that is, forty or fifty years ago, mind you. “…actually constitute a vast library in its own right, comprising hundreds of volumes.” All about this book, which, when printed separately, amounts to no more than a booklet in itself. Nothing more.",
+   "terms": [
+    "مكتبة",
+    "المجلدات"
+   ]
+  },
+  {
+   "start": 906.1,
+   "end": 924.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They represent a unique and original aspect of the history of Islamic civilization. The impact of all this manifests itself in two spheres, in the fields of philosophical thought, or, to be more precise, religious thought in general.”",
+   "terms": [
+    "الحضارة الإسلامية",
+    "التفكير الفلسفي",
+    "التفكير الديني"
+   ]
+  },
+  {
+   "start": 924.1,
+   "end": 943.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, you will no longer find a single field of religious knowledge in which Muhyi al-Din is not present, whether positively or what? Or negatively. Can you, then, study theology (kalam) without acquainting yourself with the foundations of the individual unity of existence (al-wahda al-shakhsiyya lil-wujud)?",
+   "terms": [
+    "المعرفة الدينية",
+    "محيي الدين",
+    "علم الكلام",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 943.1,
+   "end": 961.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Negatively or positively. It does not necessarily mean accepting it. No, no. Whether you accept it or reject it. Can you study philosophy without acquainting yourself with the foundations of the individual unity of existence or with Muhyi al-Din's principles? Can you study jurisprudence (fiqh), the principles of jurisprudence (usul al-fiqh), the religious sciences and the Qur'an without acquainting yourself with them?",
+   "terms": [
+    "الفلسفة",
+    "الوحدة الشخصية للوجود",
+    "الفقه",
+    "الأصول"
+   ]
+  },
+  {
+   "start": 961.1,
+   "end": 977.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “That is the first sphere.” Then he begins, and I do not want to go on at length now, my dear friends, on page 16, “Commentaries on Fusus al-Hikam over the Centuries.” He begins with the seventh century AH, the eighth century AH, the ninth century AH,",
+   "terms": [
+    "شروح فصوص الحكم",
+    "القرن السابع الهجري",
+    "القرن الثامن الهجري",
+    "القرن التاسع الهجري"
+   ]
+  },
+  {
+   "start": 977.1,
+   "end": 996.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the tenth century AH, the eleventh century AH, the twelfth, the thirteenth, the fourteenth. Then he comes to commentaries of unknown date. And how many of these commentaries does he enumerate? 112 commentaries, my dear friends.",
+   "terms": [
+    "القرن العاشر الهجري",
+    "الحادي عشر الهجري",
+    "شروح مجهولة التاريخ"
+   ]
+  },
+  {
+   "start": 996.1,
+   "end": 1008.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he comes to the abridgments. He begins at number 113. The abridgments of al-Fusus and its commentaries begin at 113 and run through 125.",
+   "terms": [
+    "مختصرات الفصوص",
+    "شروحها"
+   ]
+  },
+  {
+   "start": 1008.1,
+   "end": 1029.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he begins to set out the refutations of the book al-Fusus and of the author of al-Fusus, Muhyi al-Din. He begins at 126 and goes up to 161. That is approximately 35 commentaries devoted to refuting what? To refuting al-Fusus.",
+   "terms": [
+    "الرد على كتاب الفصوص",
+    "صاحب الفصوص",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1029.1,
+   "end": 1047.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he begins the defense of the book al-Fusus, from number 162 to 195. Thirty-three commentaries in defense of what? Or books in defense of al-Fusus.",
+   "terms": [
+    "الدفاع عن كتاب الفصوص"
+   ]
+  },
+  {
+   "start": 1047.1,
+   "end": 1065.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After that, my dear friends, he begins with the religious legal opinions and the views of scholars concerning the book al-Fusus and its author. He begins with legal opinions and views disparaging him, excommunicating him (takfir), declaring him morally corrupt (tafsiq), and saying that if this man is not an unbeliever, then there is not an unbeliever left on the face of the earth!",
+   "terms": [
+    "الفتاوى الدينية",
+    "التجريح",
+    "التكفير",
+    "التفسيق"
+   ]
+  },
+  {
+   "start": 1065.1,
+   "end": 1085.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the very expressions and headings used. Arranged by century, they begin at number one and go up to what number, my dear friends? 138 legal opinions setting out his unbelief, his moral corruption, his destructiveness, calling him the slayer of religion, and so on. God willing, what a wealth of expressions! They are all there.",
+   "terms": [
+    "كفر",
+    "فسق",
+    "تدمير",
+    "مميت الدين"
+   ]
+  },
+  {
+   "start": 1085.1,
+   "end": 1098.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he begins with the legal opinions and views vindicating him. Again he begins with the seventh century AH, starting at 139 and going up to 171.",
+   "terms": [
+    "فتاوى وآراء التعديل",
+    "القرن السابع الهجري"
+   ]
+  },
+  {
+   "start": 1098.1,
+   "end": 1113.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a brief overview through which we can gain some appreciation of the importance of this book. I do not want to use the expression “the greatness of this book,” lest they say that the Sayyid says this is a great book. No, no, no. I am speaking of the importance of this book,",
+   "terms": []
+  },
+  {
+   "start": 1113.1,
+   "end": 1133.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which has occupied such an extensive place in religious thought across the various fields of knowledge from the time it came into existence to this very day. And has the caravan reached the end of its journey, or has it yet to do so? Has it? It has yet to do so. It has yet to do so.",
+   "terms": [
+    "الفكر الديني",
+    "مجالات المعرفة"
+   ]
+  },
+  {
+   "start": 1133.1,
+   "end": 1136.1,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 1136.1,
+   "end": 1157.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, going back to page seven, he says that when we come to this form of knowledge for which he laid the foundations in the book al-Fusus and in works other than al-Fusus, he says, “A new form, a new mode of religious and philosophical thinking, emerged in Islam.”",
+   "terms": [
+    "كتاب الفصوص",
+    "التفكير الديني الفلسفي",
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 1157.1,
+   "end": 1176.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This began, to be quite precise, in the middle of the seventh century AH. This same historian, if he so wishes, can at the same time observe precisely the extent of the hold this new form of thought has exercised over the Islamic community.”",
+   "terms": [
+    "القرن السابع الهجري",
+    "الجماعة الإسلامية"
+   ]
+  },
+  {
+   "start": 1176.1,
+   "end": 1193.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, over the Muslim community (umma), from the time it came into existence to this very day. Whether a person knows it or not, whether he is conscious of it or not, he very often repeats the Shaykh's propositions, but without what? Without knowing where these statements have their roots.",
+   "terms": [
+    "الأمة الإسلامية",
+    "مقولات الشيخ"
+   ]
+  },
+  {
+   "start": 1193.1,
+   "end": 1209.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the depth of its penetration and the extent of its currency in the community's scholarly and literary circles, despite the diversity of Muslim society and the differences among its sects, schools of thought and intellectual inclinations.”",
+   "terms": [
+    "المجتمع الإسلامي",
+    "فرقه",
+    "مذاهبه",
+    "مشاربه"
+   ]
+  },
+  {
+   "start": 1209.1,
+   "end": 1223.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This new mode of religious thinking has distinctive, clearly discernible characteristics and specific features of its own that set it entirely apart from what had prevailed before.”",
+   "terms": [
+    "التفكير الديني"
+   ]
+  },
+  {
+   "start": 1223.1,
+   "end": 1240.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We can therefore take the appearance of this book and the emergence of this thought as a turning point separating what? Two stages in the development of religious thought in general, in all its various fields and branches of knowledge.",
+   "terms": [
+    "تطور الفكر الديني"
+   ]
+  },
+  {
+   "start": 1240.1,
+   "end": 1251.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Whether Greek philosophy…” Before that, “in the Islamic world.” “…that set it entirely apart from what had previously prevailed in the Islamic world, whether Greek philosophy or Mu'tazili and Ash'ari thought.”",
+   "terms": [
+    "العالم الإسلامي",
+    "فلسفة يونانية",
+    "فكر اعتزالي",
+    "أشعري"
+   ]
+  },
+  {
+   "start": 1251.1,
+   "end": 1267.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Yet this innovative form of thinking accords ever more closely with the early stirrings of the idea of mystical gnosis ('irfan), whose blossoms had sprung forth…” He goes on until he reaches this point. That is one aspect. On the other hand, he expresses his regret.",
+   "terms": [
+    "الفكرة العرفانية"
+   ]
+  },
+  {
+   "start": 1267.1,
+   "end": 1294.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It would be fitting for us to express our profound regret that this important phenomenon in the history of philosophy generally, and in the history of Islamic philosophy in particular, has not received from historians of human thought, Muslim and non-Muslim alike, the attention, study, research and criticism it deserves.”",
+   "terms": [
+    "تاريخ الفلسفة",
+    "الفلسفة الإسلامية",
+    "الفكر البشري",
+    "نقد"
+   ]
+  },
+  {
+   "start": 1294.1,
+   "end": 1312.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, in fact, with these few glimpses of this book, even if for only twenty minutes, no more, I think the brothers have come to appreciate the importance and greatness of this book. That is one point. Whose words were those?",
+   "terms": []
+  },
+  {
+   "start": 1312.1,
+   "end": 1328.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Uthman Yahya's. Now come with me to Shaykh al-Mutahhari (may God Most High have mercy on him). I am quoting this passage from Durus Falsafiyya fi Sharh al-Manzuma, by Shaykh al-Mutahhari, which has been published in Beirut in a translation by one of the translators.",
+   "terms": [
+    "عثمان يحيى",
+    "الشيخ المطهري",
+    "دروس فلسفية في شرح المنظومة",
+    "بيروت"
+   ]
+  },
+  {
+   "start": 1328.1,
+   "end": 1333.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The translator here… I don't know. It isn't written here. Yes?",
+   "terms": []
+  },
+  {
+   "start": 1333.1,
+   "end": 1334.1,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Malik Wahbi.",
+   "terms": [
+    "مالك وهبي"
+   ]
+  },
+  {
+   "start": 1334.1,
+   "end": 1335.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pardon?",
+   "terms": []
+  },
+  {
+   "start": 1335.1,
+   "end": 1336.1,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Malik Wahbi.",
+   "terms": [
+    "مالك وهبي"
+   ]
+  },
+  {
+   "start": 1336.1,
+   "end": 1343.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Malik Wahbi. Good. There, in volume one, page 132.",
+   "terms": [
+    "مالك وهبي"
+   ]
+  },
+  {
+   "start": 1343.1,
+   "end": 1349.1,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages rustling]",
+   "terms": []
+  },
+  {
+   "start": 1349.1,
+   "end": 1365.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are his words. First, he makes a preliminary observation. This preliminary observation is very important. He says that mystical gnosis in the Iranian and Persian milieu reached its zenith only at the hands of Shaykh al-Mawlawi.",
+   "terms": [
+    "العرفان",
+    "الواقع الإيراني والفارسي",
+    "الشيخ المولوي"
+   ]
+  },
+  {
+   "start": 1365.1,
+   "end": 1382.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And Shaykh al-Mawlawi was himself a pupil of Sadr al-Din al-Qunawi. And Sadr al-Din al-Qunawi was whose stepson? Muhyi al-Din's. Now, why do I mention this preliminary observation? I will explain that to you in a moment.",
+   "terms": [
+    "الشيخ المولوي",
+    "صدر الدين القونوي",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1382.1,
+   "end": 1397.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he comes to the figure of Muhyi al-Din. In discussing the figure of Muhyi al-Din, he says, who is Sadr al-Din? He pauses to discuss Sadr al-Din. He says, “It is said that he was originally,” that is, the well-known Sadr al-Din al-Qunawi, “that he was originally from Konya.”",
+   "terms": [
+    "محيي الدين",
+    "صدر الدين القونوي",
+    "قونية"
+   ]
+  },
+  {
+   "start": 1397.1,
+   "end": 1407.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I do not know precisely,” these are Shaykh al-Mutahhari's words, “whether he was from Konya or from somewhere else, whether he was a native of that town or not. But he was not Iranian.”",
+   "terms": [
+    "الشيخ المطهري",
+    "قونية",
+    "إيراني"
+   ]
+  },
+  {
+   "start": 1407.1,
+   "end": 1423.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The important point is this. Was Sadr al-Din al-Qunawi Iranian or was he not Iranian? He was not Iranian. That is one point. “In any event, he was not Iranian, just like Muhyi al-Din, who was not Iranian either, but was an Arab.”",
+   "terms": [
+    "صدر الدين القونوي",
+    "محيي الدين",
+    "إيراني",
+    "عربي"
+   ]
+  },
+  {
+   "start": 1423.1,
+   "end": 1435.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, first of all, in the name of God, the All-Merciful, the Ever-Merciful, my dear friends, this mystical gnosis that exists among Muslims has no Persian roots. What are its roots? Its roots are Arab.",
+   "terms": [
+    "العرفان",
+    "المسلمين",
+    "جذور فارسية",
+    "جذوره عربية"
+   ]
+  },
+  {
+   "start": 1435.1,
+   "end": 1443.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because one of the accusations made by certain people, of whom, quite honestly, all I can say is that one feels sorry for them…",
+   "terms": []
+  },
+  {
+   "start": 1443.06,
+   "end": 1462.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When they come to these teachings mentioned in the tradition of mystical gnosis ('irfan), they say that this is a consequence of Iranian thought infiltrating what? The ideas and teachings of the Ahl al-Bayt (the Prophet's household). We find this even among people we know, many of whom we know well, in their writings, in their sermons, and elsewhere.",
+   "terms": [
+    "الخط العرفاني",
+    "الفكر الإيراني",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 1462.06,
+   "end": 1491.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first point I want to establish by way of introduction. Mystical thought, the theory of the unity of existence (wahdat al-wujud), everything that followed from this theory, and the effects of this theory on the various branches of religious knowledge—what are their origins? Tell me, what are their origins? Their origins are Arab. Their roots are Arab. Their roots are not what? Iranian or Persian. That is one point.",
+   "terms": [
+    "الفكر العرفاني",
+    "وحدة الوجود",
+    "معارف الدين"
+   ]
+  },
+  {
+   "start": 1491.06,
+   "end": 1515.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “But he was not Iranian, just like Muhyi al-Din, who was not Iranian either, but was an Arab. Muhyi al-Din was a descendant of Hatim al-Ta'i.” He was not merely a descendant of Hatim al-Ta'i, my dear sir. In fact, he never reached the East. He lived either in al-Andalus, in Greater Syria, or in those regions. In other words, he never visited Iran for us to say that he was influenced by Iranian thought.",
+   "terms": [
+    "محيي الدين",
+    "حاتم الطائي",
+    "الأندلس",
+    "الشام"
+   ]
+  },
+  {
+   "start": 1515.06,
+   "end": 1534.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He was a Ta'i and an Andalusian.” Ta'i means that he was of Arab origin, and Andalusian means that he resided in al-Andalus. “He spent most of his life in the Islamic East and only a little of it in the Islamic West. And Muhyi al-Din…” Whose words are these? These are the words of the martyr Mutahhari.",
+   "terms": [
+    "طائي",
+    "أندلسي",
+    "المشرق الإسلامي",
+    "الشهيد المطهري"
+   ]
+  },
+  {
+   "start": 1534.06,
+   "end": 1551.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those earlier words were the words of 'Uthman Yahya, who belongs to the Egyptian school. These are from what school? From another school, the school of the Ahl al-Bayt (the most excellent blessings and peace be upon them). He says, “Muhyi al-Din was a great marvel.”",
+   "terms": [
+    "عثمان يحيى",
+    "مدرسة مصر",
+    "مدرسة أهل البيت",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1551.06,
+   "end": 1567.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, I also consulted the Persian text and found the translation accurate, because some translations are inaccurate. This is one of the accurate translations. It corresponds to the Persian original that I have. He says, “Muhyi al-Din was a great marvel, and so too was Mulla Sadra.”",
+   "terms": [
+    "النص الفارسي",
+    "محيي الدين",
+    "الملا صدرا"
+   ]
+  },
+  {
+   "start": 1567.06,
+   "end": 1583.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sometimes I really don't know! We're discussing Muhyi al-Din, and now Mulla Sadra enters the picture. Why? I don't know. Very well. “And so too was Mulla Sadra. Muhyi al-Din, like every genius…” Pay close attention to the principle he is indicating.",
+   "terms": [
+    "محيي الدين",
+    "الملا صدرا",
+    "النوابغ"
+   ]
+  },
+  {
+   "start": 1583.06,
+   "end": 1602.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that, as a rule, you cannot fit geniuses into a particular intellectual mold. Now, when we consider scholars, individuals, certain thinkers, certain writers, certain jurists (fuqaha'), certain scholars of the principles of jurisprudence (usuliyyun), each has a particular mold, particular frameworks within which he operates.",
+   "terms": [
+    "النوابغ",
+    "قالب فكري",
+    "الفقهاء",
+    "الأصوليين"
+   ]
+  },
+  {
+   "start": 1602.06,
+   "end": 1627.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says there is a group of geniuses, my dear brother, whom you simply cannot confine to a particular sphere, a particular framework, or particular lines of thought. You cannot say, “This is how he thinks and this is what he says.” No. At one moment he ascends so high that he reaches the heavenly assembly (al-mala' al-a'la), and at another he descends so far that he reaches the very depths. Why? You don't know. Why? You don't know.",
+   "terms": [
+    "النوابغ",
+    "الملأ الأعلى",
+    "الحضيض"
+   ]
+  },
+  {
+   "start": 1627.06,
+   "end": 1644.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, such people generally do not become religious authorities (maraji'). People like that do not become religious authorities. Why? Because a religious authority must have clear lines of thought and clear ideas. He says, “Likewise, Muhyi al-Din, like every genius, can only be described as extraordinary.”",
+   "terms": [
+    "مراجع",
+    "المرجع",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1644.06,
+   "end": 1665.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nothing else can be said. Most of these individuals cannot be confined to any mold. At times you see them at the very pinnacle of the heights, and at others in the very depths of the depths. That is why we find that people's opinions of them are contradictory.”",
+   "terms": [
+    "أوج الأوج",
+    "حضيض الحضيض"
+   ]
+  },
+  {
+   "start": 1665.06,
+   "end": 1687.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Never has there been disagreement over anyone comparable to the disagreement over Muhyi al-Din.” Pay attention to that statement. The disagreement is such that some consider him the Pole of the Saints (qutb al-awliya') and the Seal of Sainthood (khatam al-wilaya)—qualified sainthood here, not absolute sainthood, although he himself claims to be the Seal of what kind of sainthood? Absolute sainthood.",
+   "terms": [
+    "محيي الدين",
+    "قطب الأولياء",
+    "خاتم الولاية",
+    "الولاية المطلقة"
+   ]
+  },
+  {
+   "start": 1687.06,
+   "end": 1706.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Pole of the Saints! And on the other hand, he is deemed the slayer of religion, Mumit al-Din, and the Pole of Unbelief (qutb al-kufr). Truly, the difference is 180 degrees. “That is why we find that people's opinions of them are contradictory. Never has there been disagreement over anyone comparable to the disagreement over Muhyi al-Din.”",
+   "terms": [
+    "قطب الأولياء",
+    "مميت الدين",
+    "قطب الكفر",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1706.06,
+   "end": 1721.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Some counted him among the friends of God (awliya' Allah), regarded him as a Perfect Human Being (insan kamil) and the Supreme Pole (al-qutb al-akbar), while others considered him an unbeliever and an apostate. The same is true of his utterances.” It is not only his personality that is like this. What about his words as well?",
+   "terms": [
+    "أولياء الله",
+    "إنسانا كاملا",
+    "القطب الأكبر",
+    "كافرا مرتدا"
+   ]
+  },
+  {
+   "start": 1721.06,
+   "end": 1742.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some of his discussions attain the highest degrees of divine unity (tawhid), while other discussions in his works—what about them? Truly, there is no conceivable way to explain them away. “Some of the utterances heard from him are among the very basest, while others are among the most sublime. And Mulla Sadra…” Now it becomes clear why he mentioned Mulla Sadra.",
+   "terms": [
+    "التوحيد",
+    "الملا صدرا"
+   ]
+  },
+  {
+   "start": 1742.06,
+   "end": 1765.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Mulla Sadra, for example, showed no one the humility he showed him.” Indeed, when Muhyi al-Din is mentioned, you will never find a single place in al-Asfar, from beginning to end, where he takes issue with whom? Where he takes issue with Muhyi al-Din. Never.",
+   "terms": [
+    "الملا صدرا",
+    "محيي الدين",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1765.06,
+   "end": 1787.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He shows humility. He truly humbles himself before him. This is the very man who, when he comes to Ibn Sina, says what? “His mind grew dull on such and such a point.” He describes Ibn Sina as having grown dull of mind. Yet when he comes to Muhyi al-Din, he is a little schoolboy before Muhyi al-Din. Pay very close attention.",
+   "terms": [
+    "ابن سينا",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1787.06,
+   "end": 1806.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Mulla Sadra, for example, showed no one the humility he showed him. The likes of Abu 'Ali are nothing in comparison with Muhyi al-Din.” The likes of Abu 'Ali Ibn Sina are nothing in comparison with whom? Muhyi al-Din.",
+   "terms": [
+    "الملا صدرا",
+    "أبي علي",
+    "ابن سينا",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1806.06,
+   "end": 1822.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now pay attention to the words of an expert, a specialist. Someone like whom? Like Sayyid al-Tabataba'i (may God Most High have mercy upon him). These are his words. “And 'Allama al-Tabataba'i…” From whom is Mutahhari transmitting this? From his teacher, Sayyid al-Tabataba'i.",
+   "terms": [
+    "السيد الطباطبائي",
+    "العلامة الطباطبائي",
+    "مطهري"
+   ]
+  },
+  {
+   "start": 1822.06,
+   "end": 1841.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “'Allama al-Tabataba'i, for example, believes that no one has ever been able to write a single line in Islam like what Muhyi al-Din wrote.” No one could manage a single line!",
+   "terms": [
+    "العلامة الطباطبائي",
+    "الإسلام",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 1841.06,
+   "end": 1857.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, of course, it is clear that there is some exaggeration in this statement. But what is it intended to convey? It is intended to convey the greatness of this man.",
+   "terms": []
+  },
+  {
+   "start": 1857.06,
+   "end": 1873.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That, then, is the second statement. Of course, as you know, there is another discussion concerning whether or not he was a follower of the school of the Ahl al-Bayt. I think I shall address this question at the appropriate time.",
+   "terms": [
+    "مدرسة أهل البيت"
+   ]
+  },
+  {
+   "start": 1873.06,
+   "end": 1890.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is not our subject now. The issue at present is broader than whether or not he was a follower of the school of the Ahl al-Bayt. Why? Because those who championed him came from both communities and both schools. And those who opposed him likewise came from where? From both schools.",
+   "terms": [
+    "مدرسة أهل البيت",
+    "الطائفتين",
+    "المدرستين"
+   ]
+  },
+  {
+   "start": 1890.06,
+   "end": 1907.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The issue is not a sectarian one that would call for us to investigate why this community said such and such about him and why that school of thought said such and such about him. No, absolutely not. When you look at his followers, you find among them eminent figures from both sides, both tendencies, and both schools.",
+   "terms": [
+    "قضية طائفية",
+    "المذهب",
+    "الفريقين",
+    "المدرستين"
+   ]
+  },
+  {
+   "start": 1907.06,
+   "end": 1926.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when you look at his adversaries, his opponents, and those who speak negatively of him, they too come from both sides and both schools, not from one school to the exclusion of the other. So the issue is broader and more comprehensive than whether or not he was a follower of the school of the Ahl al-Bayt.",
+   "terms": [
+    "خصومه",
+    "مخالفيه",
+    "المدرستين",
+    "مدرسة أهل البيت"
+   ]
+  },
+  {
+   "start": 1926.06,
+   "end": 1948.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now suppose we concede that he was a follower of the school of the Ahl al-Bayt. Does that mean that all the followers of the school of the Ahl al-Bayt accepted him? That is not the case. His situation is unlike that of Shaykh al-Tusi. Do the followers of the school of the Ahl al-Bayt have any doubt about Shaykh al-Tusi's eminent standing, his learning, his faith, or his establishment of the foundations of the school? Do they doubt any of this? They do not.",
+   "terms": [
+    "مدرسة أهل البيت",
+    "الشيخ الطوسي",
+    "مباني المذهب"
+   ]
+  },
+  {
+   "start": 1948.06,
+   "end": 1969.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when it comes to Muhyi al-Din, no, that is not how things stand. There is no agreement, even on the assumption that he was a Shi'i. Likewise, on the assumption that he was a Sunni, the same holds true. The fact that people held him to be a Sunni does not mean that they all agreed with his ideas. Here too there are two tendencies, one accepting him and the other rejecting him. Very well.",
+   "terms": [
+    "محيي الدين",
+    "تشيعه",
+    "تسننه"
+   ]
+  },
+  {
+   "start": 1969.06,
+   "end": 1987.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I think this much suffices for appreciating the importance of this book and familiarizing ourselves with some of the points concerning this man. Now, as for Dawud al-Qaysari.",
+   "terms": [
+    "داود القيصري"
+   ]
+  },
+  {
+   "start": 1987.06,
+   "end": 2004.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dawud al-Qaysari. As you know, of course, the commentary (sharh) we intend to read is the commentary by Shaykh Dawud al-Qaysari. Regarding Dawud al-Qaysari, there is a published book entitled al-Rasa'il.",
+   "terms": [
+    "داود القيصري",
+    "الشرح",
+    "الرسائل"
+   ]
+  },
+  {
+   "start": 2004.06,
+   "end": 2024.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not have an original copy of it. Some of the brothers brought me a photocopy. I do not know whether this book has been published in Iran or not. I do not know. It is entitled al-Rasa'il. All the treatises attributed to Shaykh Mahmud al-Qaysari have been collected in this book. Yes?",
+   "terms": [
+    "الرسائل",
+    "الشيخ محمود القيصري",
+    "إيران"
+   ]
+  },
+  {
+   "start": 2024.06,
+   "end": 2025.06,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 2025.06,
+   "end": 2026.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has been published?",
+   "terms": []
+  },
+  {
+   "start": 2026.06,
+   "end": 2027.06,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 2027.06,
+   "end": 2040.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. Yes, very good. In any event, this is what I have. Here in the introduction, in the introduction to the book, there is a biographical notice on Dawud al-Qaysari.",
+   "terms": [
+    "مقدمة الكتاب",
+    "ترجمة",
+    "داود القيصري"
+   ]
+  },
+  {
+   "start": 2040.06,
+   "end": 2060.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “He is Dawud ibn Mahmud ibn Muhammad al-Rumi al-Qaysari. Those who wrote biographies of al-Qaysari unanimously agree on this form of his name, just as they agree that he was styled and given the honorific title Sharaf al-Din. The designation al-Qaysari refers to the city of Qaysariyya in Anatolia, where he was born.”",
+   "terms": [
+    "داود بن محمود بن محمد الرومي القيصري",
+    "شرف الدين",
+    "قيصرية",
+    "الأناضول"
+   ]
+  },
+  {
+   "start": 2060.06,
+   "end": 2082.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Sometimes another designation of origin (nisba) is added to this one.” That is unimportant. So much for his birth. He says, “After completing his studies in Qaysariyya, al-Qaysari went to Egypt to specialize in the religious sciences. He resided in Cairo for four years, occupying himself with study and research.”",
+   "terms": [
+    "نسبة",
+    "قيصرية",
+    "العلوم الدينية",
+    "القاهرة"
+   ]
+  },
+  {
+   "start": 2082.06,
+   "end": 2107.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Dawud al-Qaysari then met the renowned Sufi, 'Abd al-Razzaq ibn Kamal al-Din al-Qasani,” or al-Qashani, or al-Kashani. In any event, is it Kashan or Qasan? There is a difference of opinion on this concerning 'Abd al-Razzaq al-Kashani, who died in the year 730 of the Hijra.",
+   "terms": [
+    "داود القيصري",
+    "عبد الرزاق بن كمال الدين القاساني",
+    "القاشاني",
+    "الكاشاني"
+   ]
+  },
+  {
+   "start": 2107.06,
+   "end": 2126.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any event, “Under his guidance, he embarked upon the study of Sufism (tasawwuf), as al-Qaysari himself mentions.” God willing, when we come to al-Qaysari's introduction, he mentions this point and thanks God that God, glorified and exalted is He, provided him with a teacher in the science of Sufism such as 'Abd al-Razzaq—what was his name? Al-Qasani or al-Kashani.",
+   "terms": [
+    "علم التصوف",
+    "مقدمة القيصري",
+    "عبد الرزاق القاساني",
+    "الكاشاني"
+   ]
+  },
+  {
+   "start": 2126.06,
+   "end": 2146.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some historical sources mention that he was also a student of the renowned scholar and Sufi Sadr al-Din al-Qunawi. But the author questions this attribution. He says that this is because al-Qaysari's age is incompatible with the lifetime and period of Sadr al-Din al-Qunawi.",
+   "terms": [
+    "المصادر التاريخية",
+    "صدر الدين القونوي",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 2146.06,
+   "end": 2168.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After that he goes on to say, “His scholarly standing and influence.” This is an important point, as you can see, since we want to examine al-Qaysari's commentary, although numerous other commentaries are available. He says, “We read in the sources available to us that Dawud al-Qaysari acquired a thorough understanding of the rational and religious sciences under the foremost scholars.”",
+   "terms": [
+    "مكانته العلمية",
+    "شرح القيصري",
+    "العلوم العقلية والدينية",
+    "أئمة العلماء"
+   ]
+  },
+  {
+   "start": 2168.52,
+   "end": 2194.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, “There is no doubt that he was a great scholar, an accomplished Sufi, and a meticulous philosopher. He was among the foremost great thinkers.” He goes on to say, “The undisputed credit for laying the foundations of the philosophical development of the doctrine of the unity of existence (wahdat al-wujud) goes to Dawud al-Qaysari.”",
+   "terms": [
+    "داود القيصري",
+    "وحدة الوجود",
+    "متصوف",
+    "التطور الفلسفي"
+   ]
+  },
+  {
+   "start": 2194.52,
+   "end": 2213.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has thus become clear who made the first attempt to establish the unity of existence on rational, philosophical foundations. Who undertook it? Al-Qaysari did. And this, God willing, is what we shall examine in the introduction, in al-Qaysari's introduction to this book.",
+   "terms": [
+    "وحدة الوجود",
+    "أسس عقلانية فلسفية",
+    "القيصري",
+    "مقدمة القيصري"
+   ]
+  },
+  {
+   "start": 2213.52,
+   "end": 2228.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He is considered one of the finest exponents of this doctrine,” the doctrine of the unity of existence, “on a philosophical basis, clearly distinguishing himself from the other commentators on it.”",
+   "terms": [
+    "مذهب وحدة الوجود",
+    "أساس فلسفي"
+   ]
+  },
+  {
+   "start": 2228.52,
+   "end": 2247.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There is no doubt that al-Qaysari's commentary on Fusus al-Hikam ranks as the second fountainhead, after Fusus al-Hikam itself, for all the Sufis who came after him and those who wrote commentaries, marginal glosses, and annotations on it.”",
+   "terms": [
+    "شرح القيصري",
+    "فصوص الحكم",
+    "المتصوفين",
+    "حواشي وتعليقات"
+   ]
+  },
+  {
+   "start": 2247.52,
+   "end": 2262.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among the adherents of this doctrine,” meaning the doctrine of the unity of existence, which he established on rational foundations, “he occupies a position comparable to that of al-Baqillani and al-Ghazali” in which school? The Ash'ari school.",
+   "terms": [
+    "وحدة الوجود",
+    "الباقلاني",
+    "الغزالي",
+    "الأشاعرة"
+   ]
+  },
+  {
+   "start": 2262.52,
+   "end": 2283.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus far, then, we have come to appreciate, first, the importance of the book, namely Fusus al-Hikam. And what else has become clear to us? Why we select this particular commentary from among the commentaries, and why the eminent scholars among our teachers select this text as the medium through which to study Fusus al-Hikam, even though other commentaries are available.",
+   "terms": [
+    "فصوص الحكم",
+    "الشروح",
+    "المتن"
+   ]
+  },
+  {
+   "start": 2283.52,
+   "end": 2313.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, “Many Turkish, Persian, and Arab thinkers benefited from Dawud al-Qaysari. They quoted lengthy sections of his works in their own books, transmitted many of his statements and opinions, and attached” how much importance to them? “Great importance.”",
+   "terms": [
+    "داود القيصري",
+    "الأتراك",
+    "العجم",
+    "العرب"
+   ]
+  },
+  {
+   "start": 2313.52,
+   "end": 2333.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Foremost among these thinkers are…” He mentions a group of great thinkers whom he identifies as Turks. Then he says, “And Haydar ibn 'Ali al-'Alawi al-Amuli, Mulla Sadr al-Din al-Shirazi, Mir Damad, Haji Mulla Hadi al-Sabzawari,",
+   "terms": [
+    "حيدر بن علي العلوي الآملي",
+    "ملا صدر الدين الشيرازي",
+    "مير داماد",
+    "حاجي ملا هادي السبزواري"
+   ]
+  },
+  {
+   "start": 2333.52,
+   "end": 2355.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the distinguished scholar al-Lahiji, Aqa Muhammad Rida Qumsha'i, and al-Jami, among the Persians,” that is, the Iranians. These too were acquainted with al-Qaysari's fundamental principles. “And 'Abd al-Ghani al-Nabulsi, Baha' al-Din al-'Amili, Shams al-Din Muhammad ibn Nasr, and Shaykh 'Abd al-Qadir al-Jaza'iri, among the Arabs.”",
+   "terms": [
+    "المحقق اللاهيجي",
+    "آغا محمد رضا قمشه إي",
+    "عبد الغني النابلسي",
+    "عبد القادر الجزائري"
+   ]
+  },
+  {
+   "start": 2355.52,
+   "end": 2367.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Dawud al-Qaysari's influence on Muslim thinkers continues to this very day.” And what is the proof, my dear sir? This very gathering!",
+   "terms": [
+    "داود القيصري",
+    "المفكرين المسلمين"
+   ]
+  },
+  {
+   "start": 2367.52,
+   "end": 2386.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To this very day, you find that this text, written centuries ago, is still regarded as one of the finest texts, one of the finest commentaries and teaching texts for understanding the theory of Shaykh Muhyi al-Din and the conclusions that follow from it.",
+   "terms": [
+    "الشيخ محيي الدين",
+    "الشروح",
+    "المتون"
+   ]
+  },
+  {
+   "start": 2386.52,
+   "end": 2401.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He then proceeds to discuss the works of Dawud al-Qaysari. He says that his works fall into two categories. And among his most important works is his commentary on what? His commentary on Fusus al-Hikam.",
+   "terms": [
+    "مؤلفات داود القيصري",
+    "شرح فصوص الحكم"
+   ]
+  },
+  {
+   "start": 2401.52,
+   "end": 2423.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I think that what we have covered thus far is sufficient to appreciate the importance of the original text (matn) of the book, namely Fusus al-Hikam, and the importance of the commentary on this book, namely al-Qaysari's commentary, in addition to some of the other points we have indicated.",
+   "terms": [
+    "متن الكتاب",
+    "فصوص الحكم",
+    "شرح القيصري"
+   ]
+  },
+  {
+   "start": 2423.52,
+   "end": 2432.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I think this has been a sufficient introduction for us to begin, tomorrow, God willing, with the introduction proper. And praise be to God.",
+   "terms": [
+    "المقدمة",
+    "الحمد لله"
+   ]
+  },
+  {
+   "start": 2432.52,
+   "end": 2444.18,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

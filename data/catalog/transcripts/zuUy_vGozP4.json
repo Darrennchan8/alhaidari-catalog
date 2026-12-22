@@ -1,0 +1,2260 @@
+{
+ "id": "zuUy_vGozP4",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T04:33:33.042351Z",
+ "duration": 3382.52,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 711.930698,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T04:33:33.042351Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 711.930698,
+   "end": 1431.146302,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T04:33:33.042351Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 1431.146302,
+   "end": 2150.2631869999996,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T04:33:33.042351Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2150.2631869999996,
+   "end": 2869.08501,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T04:33:33.042351Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 2869.08501,
+   "end": 3382.52,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T04:33:33.042351Z",
+   "problem": null,
+   "segment_count": 27
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 32.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 38.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 38.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before embarking on an explanation of how to argue by means of this demonstration (burhan), now that we have established, or explained, those fundamental principles and rules—what are they? First, the conjunction of two contradictories (ijtima' al-naqidayn) is impossible.",
+   "terms": [
+    "البرهان",
+    "الأصول",
+    "القواعد الأساسية",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, circularity (dawr) is impossible. Third, chance in the philosophical sense, absolute chance in the philosophical sense (al-sudfa al-mutlaqa), is impossible.",
+   "terms": [
+    "الدور",
+    "الصدفة الفلسفية",
+    "الصدفة المطلقة",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 104.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And a thing that was nonexistent requires a cause (sabab) in order to come into existence (wujud). Thus, if we find that it has actually come into being, there must be someone who brought it into existence.",
+   "terms": [
+    "معدوما",
+    "سبب",
+    "يوجد",
+    "أوجده"
+   ]
+  },
+  {
+   "start": 104.0,
+   "end": 130.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for those objections raised against the law of causality (qanun al-sababiyya) on the basis of a number of scientific investigations, such as the theory of quantum mechanics, it has become clear that these do not negate causality. What they seek to negate is something else, namely determinism (hatmiyya), as we explained in our previous discussions.",
+   "terms": [
+    "قانون السببية",
+    "ميكانيكا الكم",
+    "الحتمية",
+    "البحوث العلمية"
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 151.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we have another important substantive principle that we must examine. It is this. In order for the natural sciences to arrive at a conclusion—pay close attention.",
+   "terms": [
+    "أصل",
+    "العلوم الطبيعية",
+    "نتيجة"
+   ]
+  },
+  {
+   "start": 151.0,
+   "end": 164.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I say the natural sciences, I mean the empirical sciences (al-'ulum al-tajribiyya). When I say the empirical sciences, I mean those that fall within the scope of human experimentation.",
+   "terms": [
+    "العلوم الطبيعية",
+    "العلوم التجريبية",
+    "تجربة الإنسان"
+   ]
+  },
+  {
+   "start": 164.0,
+   "end": 182.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In order to arrive at any conclusion whatsoever, whether affirmative or negative, can they dispense with rational and philosophical principles, or can they not?",
+   "terms": [
+    "إثباتا",
+    "نفيا",
+    "القواعد العقلية",
+    "الفلسفية"
+   ]
+  },
+  {
+   "start": 182.0,
+   "end": 203.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, can experimentation dispense with reason ('aql) and philosophy (falsafa), or can it not? This is the discussion that, as you dear friends will remember, we previously presented under the heading 'Which Comes First, Philosophy or Science?'",
+   "terms": [
+    "التجربة",
+    "العقل",
+    "الفلسفة",
+    "العلم"
+   ]
+  },
+  {
+   "start": 203.0,
+   "end": 229.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To answer this, my dear friends, we must examine this principle. We must therefore elucidate this principle. Do the findings of the natural sciences and the findings of the empirical sciences require philosophical inquiry, or do they not?",
+   "terms": [
+    "العلوم الطبيعية",
+    "العلوم التجريبية",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 229.0,
+   "end": 244.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, we previously touched on this question in general terms. Today I want to examine it insofar as it relates to our discussion.",
+   "terms": []
+  },
+  {
+   "start": 244.0,
+   "end": 268.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This book, my dear friends, is al-Tafkir al-'Ilmi, number three in the 'Alam al-Ma'rifa series, written by Dr. Fu'ad Zakariyya. Here, on page twenty-six, my dear friends, he says,",
+   "terms": [
+    "التفكير العلمي",
+    "عالم المعرفة",
+    "فؤاد زكريا"
+   ]
+  },
+  {
+   "start": 268.0,
+   "end": 290.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In any event, thanks to the efforts of its early pioneers and the contributions of subsequent scientists, modern science has succeeded in developing for itself a methodology (manhaj) that has come to be very closely associated with scientific study.",
+   "terms": [
+    "العلم الحديث",
+    "منهجا",
+    "الدراسة العلمية"
+   ]
+  },
+  {
+   "start": 290.0,
+   "end": 304.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Perhaps it would be useful, as we discuss the characteristic of systematic organization in science, to say a few brief words about this methodology.”",
+   "terms": [
+    "التنظيم المنهجي",
+    "العلم",
+    "المنهج"
+   ]
+  },
+  {
+   "start": 304.0,
+   "end": 320.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the scientific method? How do we define it, if we wish to define the scientific method? By science here we mean the natural sciences, the empirical sciences, as distinct from philosophical investigations and rational and philosophical conclusions.",
+   "terms": [
+    "المنهج العلمي",
+    "العلوم الطبيعية",
+    "العلوم التجريبية",
+    "الأبحاث الفلسفية"
+   ]
+  },
+  {
+   "start": 320.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “But only insofar as it is the methodology that has come to predominate in studies in the fields of natural science, without ruling out any other possible developments in the future.” That is, according to the point we have reached at present. He says we need five steps, my dear friends. Stay with me.",
+   "terms": [
+    "المنهج",
+    "العلم الطبيعي",
+    "خطوات خمس"
+   ]
+  },
+  {
+   "start": 336.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first step. “The scientific method begins with a stage of systematic observation (mulahaza) of the natural phenomena that one wishes to investigate.”",
+   "terms": [
+    "الخطوة الأولى",
+    "المنهج العلمي",
+    "ملاحظة منظمة",
+    "الظواهر الطبيعية"
+   ]
+  },
+  {
+   "start": 353.0,
+   "end": 370.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose we now have a question we wish to investigate. We must observe the surrounding phenomena. The example is clear, my dear friends. He says, “By way of example, a piece of stone can be studied from several angles.",
+   "terms": [
+    "الظواهر المحيطة",
+    "قطعة الحجر"
+   ]
+  },
+  {
+   "start": 370.0,
+   "end": 388.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It can be studied as a physical phenomenon if we focus our attention on its motion, the way it falls, its weight, and so on. It can be studied chemically by analyzing the minerals or salts.",
+   "terms": [
+    "ظاهرة فيزيائية",
+    "حركتها",
+    "المعادن",
+    "الأملاح"
+   ]
+  },
+  {
+   "start": 388.0,
+   "end": 401.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It can also be studied geologically by identifying the rock stratum to which it belongs.” One must consider the perspective from which one looks at it. That is the first step. The second step.",
+   "terms": [
+    "جيولوجيا",
+    "الطبقة الصخرية",
+    "الخطوة الثانية"
+   ]
+  },
+  {
+   "start": 401.0,
+   "end": 420.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do we study these phenomena? The answer is that it varies from one age to another. If we go back five centuries or ten centuries, we used to study these phenomena associated with a particular question in nature—",
+   "terms": [
+    "الظواهر",
+    "مسألة معينة"
+   ]
+  },
+  {
+   "start": 420.0,
+   "end": 439.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We studied them through our senses, through touch, sight, hearing, and the like. Is that not so? But when we reached, let us say, the age of Newton, our instruments had developed, and we were able to discover other things by means of them.",
+   "terms": [
+    "حواسنا",
+    "اللمس",
+    "البصر",
+    "نيوتن"
+   ]
+  },
+  {
+   "start": 439.0,
+   "end": 459.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we reached the age of Einstein and relativity, and when, in our previous discussion, we came to quantum theory, we said that our technological instruments had developed to the point where they could study what? The atom, what lies below the atomic level, and the forces governing them.",
+   "terms": [
+    "إنشتاين",
+    "النسبية",
+    "نظرية الكم",
+    "الذرة"
+   ]
+  },
+  {
+   "start": 459.0,
+   "end": 480.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are these studied through our natural senses or through something other than our natural senses? That is why he says, “Direct sensory observation is rarely used in contemporary science.” One can no longer interpret a phenomenon through the external senses. Why? Do these senses get it right or not? They may get it right, and they may get it wrong.",
+   "terms": [
+    "الحواس الطبيعية",
+    "الملاحظة الحسية المباشرة",
+    "العلم المعاصر",
+    "الحواس الظاهرية"
+   ]
+  },
+  {
+   "start": 480.0,
+   "end": 496.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is true that in the early modern period this was the means to which scientists resorted.” What does he mean? The external senses. But after four or five centuries, can we still rely on them or not? We cannot.",
+   "terms": [
+    "العصر الحديث",
+    "العلماء",
+    "الحواس الظاهرية"
+   ]
+  },
+  {
+   "start": 496.0,
+   "end": 515.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it was the means advocated by philosophers of science such as Bacon for gathering information about reality. But that was the prevailing situation before the invention of modern instruments of observation and monitoring.”",
+   "terms": [
+    "فلاسفة العلم",
+    "بيكن",
+    "الواقع",
+    "أجهزة الملاحظة والرصد"
+   ]
+  },
+  {
+   "start": 515.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The simplest example of this is to look at ancient medicine or modern medicine, my friend. In ancient medicine, when a physician wanted to make a diagnosis, he would do so from the color of the patient's skin, or the color of his eyes, or his pulse, and so on. That was ancient medicine.",
+   "terms": [
+    "الطب القديم",
+    "الطب الحديث",
+    "التشخيص",
+    "نبضه"
+   ]
+  },
+  {
+   "start": 535.0,
+   "end": 550.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But today, my friend, when a physician wants to diagnose a patient's condition, what does he use to diagnose it? Even previously there were some ordinary instruments. Today, my friend, he uses precision instruments of an extraordinarily high degree of precision.",
+   "terms": [
+    "حالات المريض",
+    "أجهزة عادية",
+    "أجهزة دقيقة"
+   ]
+  },
+  {
+   "start": 550.0,
+   "end": 563.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The more precise these instruments become, the more precisely you can identify the phenomenon. Do not forget Hawking's remarks either.",
+   "terms": [
+    "الأجهزة",
+    "الظاهرة",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 563.0,
+   "end": 585.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At present we are coming to know the world through these instruments of ours. Perhaps we are only halfway there. Fifty years from now, instruments may appear, and concerning everything we identified five hundred or a thousand years ago, they will say, 'You were what? What? You were mistaken! This was not the situation at all. The situation was something else entirely, but your instruments did not enable you to see that.'",
+   "terms": [
+    "العالم",
+    "أجهزتنا",
+    "مشتبهين"
+   ]
+  },
+  {
+   "start": 585.0,
+   "end": 600.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Apply everything I am saying about the natural sciences to the religious sciences and the humanities. That is the second stage, my dear friends, the second step. He says—and so, pay attention—“The simplest example of this is the physician's observation of the patient",
+   "terms": [
+    "العلوم الطبيعية",
+    "العلوم الدينية",
+    "الإنسانية",
+    "الخطوة الثانية"
+   ]
+  },
+  {
+   "start": 600.0,
+   "end": 615.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“in medically advanced countries, which has come to rely less on the hand or the stethoscope.” Which, even today, is what? It is still in use, my friend. He puts it in his ears and places it here. Hardly at all, my friend! It gets it right five percent of the time, ten percent. That is why it is so often mistaken.",
+   "terms": [
+    "سماعة الأذن",
+    "اليد"
+   ]
+  },
+  {
+   "start": 615.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it has come to rely increasingly on precision instruments for recording the heartbeat, on imaging with internal cameras, or on new kinds of radiation,” and so forth, my friend.",
+   "terms": [
+    "الأجهزة الدقيقة",
+    "ضربات القلب",
+    "كاميرات داخلية",
+    "الأشعة"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 645.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third step. After observation comes the stage of experimentation (tajriba). That is, you have this phenomenon occurring in nature in a particular way.",
+   "terms": [
+    "الخطوة الثالثة",
+    "الملاحظة",
+    "التجربة",
+    "الطبيعة"
+   ]
+  },
+  {
+   "start": 645.0,
+   "end": 660.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You bring it into the laboratory and manipulate the conditions surrounding it to see whether those phenomena remain the same or change. Let me give you an example. Water, water here on Earth—",
+   "terms": [
+    "المختبر",
+    "الظروف المحيطة",
+    "الظواهر",
+    "الماء"
+   ]
+  },
+  {
+   "start": 660.0,
+   "end": 677.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At what temperature does it evaporate, my friend? Or at what temperature does it boil? One hundred. Now the question is, does this hold wherever it may be? If we go beyond the Earth's atmosphere or go somewhere else, do the same laws still apply or not?",
+   "terms": [
+    "يتبخر",
+    "يغلي",
+    "الغلاف الجوي",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 677.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This no longer has anything to do with the first step. The first and second steps concern us while we are under these conditions. But changing the conditions—what does that relate to? To experimentation, my dear friends.",
+   "terms": [
+    "الخطوة الأولى",
+    "الثانية",
+    "تغيير الظروف",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 690.0,
+   "end": 711.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose someone here said to you, 'We cannot fly through the air just like that.' That is indeed the case. Can you, my friend, walk through the air now as you please? But go outside the system, my friend, beyond the atmosphere and gravity. Can you even stand still? Well?",
+   "terms": [
+    "الهواء",
+    "الغلاف الجوي",
+    "الجاذبية"
+   ]
+  },
+  {
+   "start": 711.93,
+   "end": 736.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My friend, you can fly as you please! After observation (mulahaza) comes the stage of experimentation (tajrib), in which phenomena are placed under conditions that can be controlled, varying these conditions whenever possible, to see whether they yield the same results or what? Whether they yield different results.",
+   "terms": [
+    "الملاحظة",
+    "التجريب",
+    "الظواهر",
+    "الظروف"
+   ]
+  },
+  {
+   "start": 736.93,
+   "end": 752.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you change the conditions and find that the same results obtain, you say that they are no longer contingent upon those conditions, that they are absolute to that extent. They are not absolutely unconditional. They are absolute to that extent. I do not know whether that is clear. Good.",
+   "terms": [
+    "الظروف",
+    "مطلقة"
+   ]
+  },
+  {
+   "start": 752.93,
+   "end": 780.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Scientific experiments, in turn, have become extremely complex in our present age. Nevertheless, they do not represent the final stage of science. They remain a preliminary stage because the laws at which we ultimately arrive at this stage are particular laws (qawanin juz'iyya), tied to the phenomenon in question, and relative laws, tied to these conditions.",
+   "terms": [
+    "التجارب العلمية",
+    "قوانين جزئية",
+    "نسبية",
+    "الظاهرة"
+   ]
+  },
+  {
+   "start": 780.93,
+   "end": 794.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is in the natural sciences. Now just imagine what the situation is in the human sciences and the religious sciences! So it is within these conditions that you understand things in this way. Good.",
+   "terms": [
+    "العلوم الطبيعية",
+    "العلوم الإنسانية",
+    "العلوم الدينية"
+   ]
+  },
+  {
+   "start": 794.93,
+   "end": 809.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is because the laws at which we ultimately arrive at this stage are particular laws that connect one phenomenon with another and give us knowledge of a limited aspect of the subject we wish to investigate.",
+   "terms": [
+    "قوانين جزئية",
+    "ظاهرة",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 809.93,
+   "end": 827.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the aggregate of experiments we acquire a large number of laws. But what sort of laws, as opposed to absolute ones? Particular laws, and what else? Relative laws, each of which appears to be independent. That is the third stage. Now the fourth stage.",
+   "terms": [
+    "التجارب",
+    "القوانين الجزئية",
+    "النسبية",
+    "المرحلة الرابعة"
+   ]
+  },
+  {
+   "start": 827.93,
+   "end": 848.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the next stage, science draws upon those particular laws that were arrived at during the experimental stage, that is, the third step, and brings them all together in a single theory (nazariyya).",
+   "terms": [
+    "القوانين الجزئية",
+    "المرحلة التجريبية",
+    "نظرية واحدة"
+   ]
+  },
+  {
+   "start": 848.93,
+   "end": 861.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It tries to say, 'Here this happened in such a way, here it happened in such a way, and here it happened in such a way. What connection is there between them that would allow us to bring them together under a single umbrella?'",
+   "terms": [
+    "وجه الارتباط"
+   ]
+  },
+  {
+   "start": 861.93,
+   "end": 878.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus Newton drew upon all the laws discovered through the experiments of Galileo, Pascal, and other scientists. Pay attention. He found that something fell. Surely he would not say, 'Therefore gravity has been established!'",
+   "terms": [
+    "نيوتن",
+    "غاليلو",
+    "باسكال",
+    "الجاذبية"
+   ]
+  },
+  {
+   "start": 878.93,
+   "end": 898.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, he went somewhere else and found that there too, what happened? It fell. He went into different conditions, and again what happened? But this cannot give him a law of what kind? So all that he has obtained, supposing he experimented and repeated it in a hundred cases, is that he can say, 'Water behaves like this, a stone behaves like this.'",
+   "terms": [
+    "الظروف",
+    "قانون",
+    "الماء",
+    "الحجر"
+   ]
+  },
+  {
+   "start": 898.93,
+   "end": 913.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He can therefore say, 'As regards these things that I have observed under these conditions, what must necessarily exist? Gravity.' He says, 'Thus he formulated the law of gravity.' Now, at this point...",
+   "terms": [
+    "الجاذبية",
+    "قانون الجاذبية"
+   ]
+  },
+  {
+   "start": 913.93,
+   "end": 934.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Up to this point, can he formulate the universal law of gravity, or only a law covering the cases he has examined inductively? Which is it? In other words, is his induction (istiqra') complete or incomplete? So what does that make the conclusion? Incomplete.",
+   "terms": [
+    "قانون الجاذبية العام",
+    "الاستقراء",
+    "استقراء كامل",
+    "استقراء ناقص"
+   ]
+  },
+  {
+   "start": 934.93,
+   "end": 952.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what the martyred Sayyid attempted to address. How do we move from the particular to what? To the general. So none of your four preceding scientific steps can bring you to what? To the general rule.",
+   "terms": [
+    "السيد الشهيد",
+    "الخاص",
+    "العام",
+    "القاعدة العامة"
+   ]
+  },
+  {
+   "start": 952.93,
+   "end": 973.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, moving from the particular to the general. For when you examine particular cases, is your induction complete or incomplete, my friend? It is partial, incomplete. Now how do we arrive at the general conclusion?",
+   "terms": [
+    "الخاص",
+    "العام",
+    "الاستقراء",
+    "النتيجة العامة"
+   ]
+  },
+  {
+   "start": 973.93,
+   "end": 990.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can experimentation bring you to a general conclusion or can it not? Whatever you do, all your experiments constitute what kind of induction? Let me give an example to make this more accessible to the brothers.",
+   "terms": [
+    "التجربة",
+    "نتيجة عامة",
+    "استقراء"
+   ]
+  },
+  {
+   "start": 990.93,
+   "end": 1010.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have before me seven billion human beings whom I have found to die at certain ages. You are entitled to say that these seven billion do what? But who says that the one who comes after the seven billion, number seven billion and one, will also die? On what grounds? Perhaps he is immortal. Do you have any proof?",
+   "terms": [
+    "سبعة مليار إنسان",
+    "خالد",
+    "دليل"
+   ]
+  },
+  {
+   "start": 1010.93,
+   "end": 1022.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have one of two avenues. Either there is a rational law (qanun 'aqli) that says that every human being does what? Dies. Or you believe in a religion that says...",
+   "terms": [
+    "قانون عقلي",
+    "كل إنسان",
+    "دين"
+   ]
+  },
+  {
+   "start": 1022.93,
+   "end": 1026.93,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Every soul shall taste death.” [Al 'Imran 3:185]",
+   "terms": [
+    "كل نفس ذائقة الموت"
+   ]
+  },
+  {
+   "start": 1026.93,
+   "end": 1040.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, experimentation itself cannot bring you to what conclusion? That every human being dies, my friend. Here we come to the fifth step.",
+   "terms": [
+    "التجربة",
+    "كل إنسان يموت",
+    "الخطوة الخامسة"
+   ]
+  },
+  {
+   "start": 1040.93,
+   "end": 1065.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, having arrived at a theory through particulars, science resorts to rational deduction (al-istinbat al-'aqli). You cannot arrive at a universal conclusion (natija kulliyya) without possessing what sort of principles? Rational and philosophical principles.",
+   "terms": [
+    "الجزئيات",
+    "الاستنباط العقلي",
+    "نتيجة كلية",
+    "قواعد عقلية وفلسفية"
+   ]
+  },
+  {
+   "start": 1065.93,
+   "end": 1088.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it takes the theory, the one it arrived at through the four steps, as a point of departure or a first premise (muqaddima ula), and uses logical and mathematical methods to derive from it whatever conclusions may follow from it. After that, it may once again undertake...",
+   "terms": [
+    "النظرية",
+    "نقطة ارتكاز",
+    "مقدمة أولى",
+    "أساليب منطقية ورياضية"
+   ]
+  },
+  {
+   "start": 1088.93,
+   "end": 1110.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is the upshot, my dear friends? Does scientific inquiry need philosophy (falsafa) in order to arrive at a general conclusion, or does it not? Does it need rational principles or does it not? So which comes first, philosophy or science?",
+   "terms": [
+    "البحث العلمي",
+    "نتيجة عامة",
+    "الفلسفة",
+    "القواعد العقلية"
+   ]
+  },
+  {
+   "start": 1110.93,
+   "end": 1129.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that philosophy comes first, and philosophy comes what? Last. Why? Because causality (sababiyya) is also one of the principles of philosophy. You will recall that we said previously that if there is no causality, experimentation cannot yield what? Results.",
+   "terms": [
+    "الفلسفة",
+    "مبادئ الفلسفة",
+    "السببية",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 1129.93,
+   "end": 1146.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So scientific and experimental inquiry begins with what? It begins with rational inquiry, and it yields results only through rational inquiry. That is why he says, 'And thus...'",
+   "terms": [
+    "البحث العلمي والتجريبي",
+    "البحث العقلاني"
+   ]
+  },
+  {
+   "start": 1146.93,
+   "end": 1165.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is to say, the experimental element and the rational element are intertwined and interact reciprocally. Now what does that mean? Each influences the other. How does each influence the other? Pay close attention.",
+   "terms": [
+    "العنصر التجريبي",
+    "العنصر العقلي",
+    "متداخلان",
+    "متبادلان"
+   ]
+  },
+  {
+   "start": 1165.93,
+   "end": 1181.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Through a series of particular experiments you have arrived at a certain theory. Then you have applied the rational law to it. Now you return to experimentation to ascertain whether it applies everywhere or not.",
+   "terms": [
+    "تجارب جزئية",
+    "نظرية",
+    "القانون العقلي",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 1181.93,
+   "end": 1200.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you find one or two cases in which it does not apply, was what you inferred from the rational law correct or false? It was false. So you must go back and start again. And this means there is what? An interconnection, with each side influencing the other and being influenced by it.",
+   "terms": [
+    "القانون العقلي",
+    "ترابط",
+    "تأثير",
+    "تأثر"
+   ]
+  },
+  {
+   "start": 1200.93,
+   "end": 1224.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence his wording, 'After that, science may once again conduct experiments of a new kind to ascertain whether the conclusions it has derived through reason ('aql) and deduction (istinbat) are correct or incorrect.' If the experiments establish the correctness of those conclusions, what do we then establish? That the rule is correct.",
+   "terms": [
+    "العلم",
+    "العقل",
+    "الاستنباط",
+    "القاعدة"
+   ]
+  },
+  {
+   "start": 1224.93,
+   "end": 1244.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But suppose we go back and find otherwise. For example, reason says that everything requires a cause (sabab). We go back to experimentation and see that in some instances things come into being without a cause. Is the rational rule then correct or incorrect? Incorrect. I do not know whether the discussion has become clear.",
+   "terms": [
+    "العقل",
+    "سبب",
+    "التجربة",
+    "القاعدة العقلية"
+   ]
+  },
+  {
+   "start": 1244.93,
+   "end": 1267.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he says, 'Thus the experimental element and the rational element are intertwined and interact reciprocally. Likewise, induction, in which we confine ourselves to observed phenomena, and deduction, in which we use our reason to go beyond these observed phenomena, are themselves intertwined.'",
+   "terms": [
+    "العنصر التجريبي",
+    "العنصر العقلي",
+    "الاستقراء",
+    "الاستنباط"
+   ]
+  },
+  {
+   "start": 1267.93,
+   "end": 1280.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Neither can be regarded as a substitute for the other.' Do not imagine that you can have reason without science, or science without reason. That is impossible.",
+   "terms": [
+    "العقل",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1280.93,
+   "end": 1302.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Empiricism (tajribiyya) and rationalism ('aqliyya) are therefore not two independent methodologies in science. They are two stages along a single path.' In other words, if you want to arrive at a conclusion, you cannot dispense with science, nor can you dispense with reason.",
+   "terms": [
+    "التجريبية",
+    "العقلية",
+    "منهجين مستقلين",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1302.93,
+   "end": 1319.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, there are certain propositions for which we can dispense with science. What is an example? The conjunction of two contradictories (ijtima' al-naqidayn) is impossible. Does this require experimentation? It does not. This is a self-evident first principle (qadiyya awwaliyya). If you accept it, you accept it. If you do not, I have no proof with which to persuade you. You simply have to accept it.",
+   "terms": [
+    "اجتماع النقيضين",
+    "ممتنع",
+    "تجربة",
+    "قضية أولية"
+   ]
+  },
+  {
+   "start": 1319.93,
+   "end": 1334.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Something nonexistent (ma'dum) cannot bring what into existence? Something else. If it is itself nonexistent, how can it bring anything into existence? In other words, one who lacks something cannot bestow it. You tell me, 'I do not accept that.' I say, 'May God grant you success, God willing.'",
+   "terms": [
+    "الشيء المعدوم",
+    "يوجد غيره",
+    "فاقد الشيء لا يكون معطيا"
+   ]
+  },
+  {
+   "start": 1334.93,
+   "end": 1354.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, when you say, 'I do not accept it,' pay close attention. There is no one we know of who denies the impossibility of circularity (dawr) or the impossibility of the conjunction of two contradictories. There is no one. Pay close attention. Yes, there may be someone who does so in the discussion of infinite regress (tasalsul). That is a discussion to come. I do not know whether the conclusion is clear.",
+   "terms": [
+    "استحالة الدور",
+    "اجتماع النقيضين",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 1354.93,
+   "end": 1373.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So there are two stages. 'In most cases, science is experimental at the beginning of its development. When it matures, it acquires, alongside that, a rational, deductive form.'",
+   "terms": [
+    "العلم",
+    "تجريبيا",
+    "الصيغة العقلية الاستنباطية"
+   ]
+  },
+  {
+   "start": 1373.93,
+   "end": 1390.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'In the first stage it gathers the greatest possible amount of knowledge, and in the second stage it arrives at the general principles that explain this knowledge.' He goes on to say... Bear in mind that this concerns the natural sciences. Pay close attention.",
+   "terms": [
+    "المعارف",
+    "المبادئ العامة",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 1390.93,
+   "end": 1407.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What about the human sciences? He says that the human sciences are still at the first stage. They have so far been unable to reach the second stage. All the human sciences. That includes even which sciences? The religious sciences.",
+   "terms": [
+    "العلوم الإنسانية",
+    "المرحلة الأولى",
+    "المرحلة الثانية",
+    "العلوم الدينية"
+   ]
+  },
+  {
+   "start": 1407.93,
+   "end": 1418.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why they say that objectivity (mawdu'iyya) is possible in the natural sciences, but where is objectivity impossible? In the human sciences.",
+   "terms": [
+    "الموضوعية",
+    "العلوم الطبيعية",
+    "العلوم الإنسانية"
+   ]
+  },
+  {
+   "start": 1418.93,
+   "end": 1431.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when you want to present him with an argument based exclusively on the rational sciences, the one who follows the rational methodology says, 'This is of no use to me. Bring me what sort of proof?'",
+   "terms": [
+    "استدلالا",
+    "علوم عقلية",
+    "المنهج العقلي",
+    "دليل"
+   ]
+  },
+  {
+   "start": 1431.15,
+   "end": 1453.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Scientific proof. But that does not mean that it is divorced from philosophy. He says, “As for the human sciences, in most cases they may still be passing through the empirical stage, in which knowledge is amassed in anticipation of the stage at which they mature sufficiently to discover general laws or principles.” Very well.",
+   "terms": [
+    "العلوم الإنسانية",
+    "المرحلة التجريبية",
+    "القوانين",
+    "المبادئ العامة"
+   ]
+  },
+  {
+   "start": 1453.15,
+   "end": 1478.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have said all this because we want to take what as our starting point? Reality. Our proof, the proof of contingency and necessity (burhan al-imkan wa-l-wujub), or necessity and contingency, where do we want it to begin? With reality. That is, through this reality we want to arrive at the demonstration of what? That it has a Creator.",
+   "terms": [
+    "الواقع",
+    "برهان الإمكان والوجوب",
+    "الوجوب والإمكان",
+    "خالق"
+   ]
+  },
+  {
+   "start": 1478.15,
+   "end": 1498.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So let no one come to me and say, “Bring me an investigation based on what? On purely empirical, scientific evidence.” My answer is that such a person really understands neither the empirical methodology nor the scientific methodology.",
+   "terms": [
+    "دليل تجريبي علمي",
+    "المنهج التجريبي",
+    "المنهج العلمي"
+   ]
+  },
+  {
+   "start": 1498.15,
+   "end": 1517.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you find someone who says, “If you invoke a philosophical principle in your argument, I will no longer agree,” then, really, do not enter into a discussion with him. Why? Because, my dear fellow, he does not know what the correct methodology is. I have said repeatedly that if you are to discuss something with someone, there must be common ground between you.",
+   "terms": [
+    "قاعدة فلسفية",
+    "المنهج الصحيح",
+    "جسور مشتركة"
+   ]
+  },
+  {
+   "start": 1517.15,
+   "end": 1531.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When he refuses to accept that, when he imagines that one can dispense with rational deduction (al-istinbat al-'aqli) and rational principles, he really is not worth addressing. He is not worth addressing.",
+   "terms": [
+    "الاستنباط العقلي",
+    "القواعد العقلية"
+   ]
+  },
+  {
+   "start": 1531.15,
+   "end": 1551.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear fellow, what are we to make of the statement some have made that philosophy is dead? Is that an accurate statement or an inaccurate one? Here is Stephen Hawking, my dear fellow, in his book al-Tasmim...",
+   "terms": [
+    "الفلسفة",
+    "ستيفن هوكينغ",
+    "التصميم"
+   ]
+  },
+  {
+   "start": 1551.15,
+   "end": 1566.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, what position did he adopt in this book? He professed atheism (ilhad) and said so. You will not find that in his earlier books. In this book, what does he profess? He professes atheism and believes in atheism. He says,",
+   "terms": [
+    "الإلحاد",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 1566.15,
+   "end": 1586.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Those were the traditional questions of philosophy.” Which questions? What are they? “How can we understand the reality in which we find ourselves? How does the universe behave? What is the nature of reality? Where did all this come from? Did the universe need a Creator?” He says, “Those were the questions of philosophy.”",
+   "terms": [
+    "الفلسفة",
+    "الواقع",
+    "الكون",
+    "خالق"
+   ]
+  },
+  {
+   "start": 1586.15,
+   "end": 1606.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But philosophy is dead.” My answer is that it is your thinking that has died. Has philosophy died? Philosophy cannot possibly do what? Die. It cannot. As long as the human being remains the human being that he is, what becomes of philosophy?",
+   "terms": [
+    "الفلسفة",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 1606.15,
+   "end": 1626.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is just that man deludes himself into thinking what? That philosophy is dead. That is why, when I hear some people saying, “Philosophy is forbidden,” really, all such a person suffers from is compound ignorance (jahl murakkab), nothing else. He lives philosophy. Indeed, what about all the conclusions he draws?",
+   "terms": [
+    "الفلسفة محرمة",
+    "جهل مركب",
+    "النتائج"
+   ]
+  },
+  {
+   "start": 1626.15,
+   "end": 1648.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They too are based on prior and subsequent philosophical principles. He simply does not want to call them what? Philosophy. Otherwise, he lives philosophy. And so, how does Hawking himself put it? He says, “Most of us spend our time worrying about those questions.”",
+   "terms": [
+    "قواعد فلسفية سابقة",
+    "فلسفية لاحقة",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 1648.15,
+   "end": 1666.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A human being cannot live without these questions, my dear friends. He cannot live. He cannot live. Stay with me, my dear friends. A question. Pay attention. Someone might say that science provides the answers.",
+   "terms": [
+    "العلم"
+   ]
+  },
+  {
+   "start": 1666.15,
+   "end": 1690.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in light of what we have established about scientific thinking, can it provide the answers or can it not? Well? This is what a number of prominent figures who doubt the existence (wujud) of the Creator or deny the existence of the Creator have explicitly stated. They said that science does not answer these questions. Science insofar as it is science.",
+   "terms": [
+    "التفكير العلمي",
+    "المشككين",
+    "وجود الخالق",
+    "العلم بما هو علم"
+   ]
+  },
+  {
+   "start": 1690.15,
+   "end": 1707.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not just I who am saying this. Subsequently, what sort of premises will this proof contain? Philosophical, rational premises. So let no one say to me, “Sayyid, we do not accept rational and philosophical arguments or premises.” Hence you find, and pay close attention here,",
+   "terms": [
+    "البرهان",
+    "مقدمات فلسفية عقلية",
+    "الأدلة",
+    "المقدمات العقلية والفلسفية"
+   ]
+  },
+  {
+   "start": 1707.15,
+   "end": 1730.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in the book Aqwa Barahin by Dr. John Lennox, on page 46, my dear friends, Medawar says, “That there is a limit to science...” Science has a definite limit beyond which it cannot go. What is its limit? Pay close attention.",
+   "terms": [
+    "أقوى براهين",
+    "جون لينتس",
+    "ميدوار",
+    "حد للعلم"
+   ]
+  },
+  {
+   "start": 1730.15,
+   "end": 1746.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...is evident from its inability to answer questions resembling those asked by primary school children.”",
+   "terms": [
+    "العلم",
+    "أطفال المرحلة الابتدائية"
+   ]
+  },
+  {
+   "start": 1746.15,
+   "end": 1765.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that even when primary school children ask certain questions, can science alone answer them or can it not? It cannot. Such as what? What are the questions? The beginnings of things, the ends of things. How did everything begin?",
+   "terms": [
+    "العلم",
+    "بدايات الأشياء",
+    "نهايات الأشياء"
+   ]
+  },
+  {
+   "start": 1765.15,
+   "end": 1782.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Why are we all here? What is the purpose (ghaya) of our existence here?” These are questions. Ask science. Science does not answer the question of purpose. It answers you by saying, “This is how the world exists.”",
+   "terms": [
+    "الغاية",
+    "وجودنا",
+    "العلم",
+    "كيفية وجوده"
+   ]
+  },
+  {
+   "start": 1782.15,
+   "end": 1806.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But why is it this way and not some other way? It says, “That is not my function. I answer the question of how the laws governing the universe came to be organized and ordered. I do not answer the question of why these laws came into existence.” There is a difference between the question of how and the question of what?",
+   "terms": [
+    "القوانين",
+    "الكون",
+    "الكيفية",
+    "لماذا"
+   ]
+  },
+  {
+   "start": 1806.15,
+   "end": 1822.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who says this? Hawking himself, my dear fellow. Tarikh Mujaz lil-Zaman. Pay close attention. Tarikh Mujaz lil-Zaman, page 150. He says that there are puzzling questions.",
+   "terms": [
+    "هوكينغ",
+    "تاريخ موجز للزمن"
+   ]
+  },
+  {
+   "start": 1822.15,
+   "end": 1841.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“We find ourselves in a bewildering world, and we want to make what we see, what our senses perceive, something intelligible.” Once again, to what has he turned? To reason ('aql).",
+   "terms": [
+    "العالم",
+    "حواسنا",
+    "معقولا",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1841.15,
+   "end": 1858.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And we ask, what is the nature of the universe? What is our place in it? Where did it come from, and where did we come from? Why is it the way it is?” This is on page 148. Then he comes to page 150 and says,",
+   "terms": [
+    "طبيعة الكون",
+    "الكون"
+   ]
+  },
+  {
+   "start": 1858.15,
+   "end": 1878.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Up to now, most scientists have been preoccupied with devising new theories describing what the universe is like.” As for why the universe came into existence, he says that this is simply not the function of science. Science is incapable of answering it.",
+   "terms": [
+    "العلماء",
+    "نظريات جديدة",
+    "الكون",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1878.15,
+   "end": 1899.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So much so that they have not asked why the universe came into existence,” and how it came to exist this way and not some other way. “On the other hand...” Who undertook the task of asking why? “Those individuals whose task it was to ask why, namely, the philosophers.”",
+   "terms": [
+    "الكون",
+    "لماذا",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 1899.15,
+   "end": 1917.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the respective domains are now perfectly clear. The domain of science or of scientists, meaning the natural sciences, and the domain of what? Philosophy. The natural sciences ask how. The philosophical sciences ask why.",
+   "terms": [
+    "العلوم الطبيعية",
+    "الفلسفة",
+    "العلوم الفلسفية",
+    "لماذا"
+   ]
+  },
+  {
+   "start": 1917.15,
+   "end": 1935.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, even the natural sciences, in order to arrive at generalizations, universals (kulliyyat), and laws, also need what? Philosophy. I wonder whether the point is clear thus far, my dear friends.",
+   "terms": [
+    "العلوم الطبيعية",
+    "العموميات",
+    "الكليات",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 1935.15,
+   "end": 1955.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we come to how the argument proceeds. All these preliminaries were intended to bring us to this point. Put your finger on it. You and I, if you recall, what was the fundamental assumption (al-asl al-mawdu'i) of this proof? That there is an objective reality, and that it is not mere imagination and illusion.",
+   "terms": [
+    "كيفية الاستدلال",
+    "الأصل الموضوعي",
+    "البرهان",
+    "واقع موضوعي"
+   ]
+  },
+  {
+   "start": 1955.15,
+   "end": 1974.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not everything in the universe is an illusion (wahm) or a figment of the imagination (khayal). Of course, I am using illusion and imagination in the sense employed by the Sophists, not in the sense employed in mystical gnosis ('irfan). For the gnostics say that everything in the universe is illusion or imagination, my dear fellow.",
+   "terms": [
+    "الوهم",
+    "الخيال",
+    "المعنى السفسطائي",
+    "المعنى العرفاني"
+   ]
+  },
+  {
+   "start": 1974.15,
+   "end": 1989.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what they mean by illusion and imagination is not illusion and imagination in the ordinary sense of something that has no reality. They have another meaning for illusion and imagination, my dear friends. So do not confuse the two technical usages.",
+   "terms": [
+    "الوهم",
+    "الخيال العرفي",
+    "حقيقة",
+    "الاصطلاحين"
+   ]
+  },
+  {
+   "start": 1989.15,
+   "end": 2009.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like logical certainty (al-yaqin al-mantiqi) and what other certainty? Ordinary certainty (al-yaqin al-'urfi). Logical certainty is one thing, and ordinary certainty is what? Something else. This is a confusion of terminology. How does the argument proceed? Is there an objective reality or is there not? We said that the very foundation of this proof rests on objective reality. Our discussion is with someone who believes that there is an objective reality.",
+   "terms": [
+    "اليقين المنطقي",
+    "اليقين العرفي",
+    "كيفية الاستدلال",
+    "الواقع الموضوعي"
+   ]
+  },
+  {
+   "start": 2009.15,
+   "end": 2030.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this objective reality might be a book, the sky, the earth, stars, galaxies, billions of galaxies, the universe. Call it whatever you wish. Whatever you put your finger on, does it have reality or does it have no reality? We are speaking with those who affirm that it does.",
+   "terms": [
+    "الواقع الموضوعي",
+    "المجرات",
+    "الكون",
+    "واقعية"
+   ]
+  },
+  {
+   "start": 2030.15,
+   "end": 2048.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either... Pay attention. This is a genuine disjunction (munfasila haqiqiyya), which brings us to the conjunction of contradictories, the first principle we established. Either it is independent (mustaqilla) and absolute (mutlaqa). I shall explain what absoluteness means. What does “absolute” mean?",
+   "terms": [
+    "منفصلة حقيقية",
+    "اجتماع النقيضين",
+    "مستقلة",
+    "مطلقة"
+   ]
+  },
+  {
+   "start": 2048.15,
+   "end": 2063.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means that it requires no condition (shart) or cause ('illa) in order to be actualized and to exist. Either it is like that...",
+   "terms": [
+    "شرط",
+    "علة",
+    "تتحقق",
+    "توجد"
+   ]
+  },
+  {
+   "start": 2063.15,
+   "end": 2086.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So say it with me. Either it is independent or it is what? Dependent. What does it mean to be dependent? What does it mean? It means that it requires a condition. It requires a cause. It requires a causal factor (sabab). It requires someone to bring it into existence.",
+   "terms": [
+    "مستقلة",
+    "غير مستقلة",
+    "علة",
+    "سبب"
+   ]
+  },
+  {
+   "start": 2086.15,
+   "end": 2104.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say, “Where did you get this genuine disjunction, as we call it in logic?” We say that this is because a genuine disjunction ultimately comes down to the conjunction of contradictories (ijtima' al-naqidayn) and the joint negation of contradictories (irtifa' al-naqidayn). It is impossible for one and the same thing to be independent of another,",
+   "terms": [
+    "المنطق",
+    "المنفصلة الحقيقية",
+    "اجتماع النقيضين",
+    "ارتفاع النقيضين"
+   ]
+  },
+  {
+   "start": 2104.15,
+   "end": 2123.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and to be what? Not independent of that other. For that would entail the conjunction of contradictories. And we said in the first principle that the conjunction of contradictories is what? Impossible. The joint negation of contradictories is what? Impossible. I wonder whether this is clear.",
+   "terms": [
+    "غير مستقل",
+    "اجتماع النقيضين",
+    "ارتفاع النقيضين",
+    "محال"
+   ]
+  },
+  {
+   "start": 2123.15,
+   "end": 2144.15,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, then, existing things, realities, the universe, the galaxies. Is this universe finite or infinite? I say, whichever it may be, finite or infinite, it is either independent or what? Dependent. Is that clear?",
+   "terms": [
+    "الموجودات",
+    "الواقعيات",
+    "متناهي",
+    "غير متناهي"
+   ]
+  },
+  {
+   "start": 2144.15,
+   "end": 2150.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us come to the first hypothesis. If you say that it is what?",
+   "terms": [
+    "الفرض الأول"
+   ]
+  },
+  {
+   "start": 2150.26,
+   "end": 2183.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Independent. What does independent (mustaqill) mean? It means absolute (mutlaq). What does absolute mean? Does it require a condition, a cause ('illa) that brings it into existence, or does it have no such need? It has no such need. So if it is independent, that is, absolute, that is, without need, that is, self-sufficient, then it is self-sufficient. Independent of what? Of a cause that brings it into existence.",
+   "terms": [
+    "مستقل",
+    "مطلق",
+    "علة",
+    "غني"
+   ]
+  },
+  {
+   "start": 2183.26,
+   "end": 2210.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If that is the case, then what we sought to prove has been established, namely that there exists a being. What sort of being, my dear friends? What sort? Can you ask who created it, or can you not? Why? Because this is a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu'). Did you assume that it was absolute or restricted? Absolute.",
+   "terms": [
+    "المطلوب",
+    "موجود",
+    "سالبة بانتفاء الموضوع",
+    "مقيد"
+   ]
+  },
+  {
+   "start": 2210.26,
+   "end": 2230.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Conditioned or absolute? In need or without need? You assumed that it was without need. So there is no sense in asking, “Then who created it?” The question “Who created it?” arises if you say that it was what? In need. But suppose you say that it is what? Without need.",
+   "terms": [
+    "مشروط",
+    "مطلق",
+    "محتاج",
+    "غير محتاج"
+   ]
+  },
+  {
+   "start": 2230.26,
+   "end": 2254.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this is the answer to the question that led Hawking, my dear sir, to become an atheist. Either you accept what? The existence (wujud) of an independent being. On page 206, my dear friends, page 206 of al-Tasmim al-'Azim: Ijabat Jadida 'ala As'ilat al-Kawn al-Kubra.",
+   "terms": [
+    "هوكينغ",
+    "ملحد",
+    "موجود مستقل",
+    "التصميم العظيم"
+   ]
+  },
+  {
+   "start": 2254.26,
+   "end": 2274.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The laws of nature tell us how, but they do not tell us why.” How the universe behaves. “But they do not answer the question of why.” Indeed, that is true. “These are the questions we posed at the beginning of the book.” What are the questions?",
+   "terms": [
+    "قوانين الطبيعة",
+    "الكيفية",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2274.26,
+   "end": 2292.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Why is there something rather than nothing? Why do we exist?” Rather than there being nothing at all, sheer nonexistence ('adam). Now, do I exist or am I nonexistent? Well, why do I exist? “Why do we exist? Why this particular set of laws?”",
+   "terms": [
+    "لا شيء",
+    "عدم",
+    "موجود",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 2292.26,
+   "end": 2314.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Some might claim that the answer to those questions is that there is a god who chose to create the universe in this way.” That is what the theists (ilahiyyun) say, those who affirm the existence of the Creator. “And it is reasonable to ask”—pay close attention—what do you ask?",
+   "terms": [
+    "إله",
+    "الإلهيون",
+    "الخالق",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2314.26,
+   "end": 2330.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Who or what created the universe?” And what answer do they give us? “But if the answer is God, then the question simply becomes, ‘And who created God?’”",
+   "terms": [
+    "الكون",
+    "الإله",
+    "الله"
+   ]
+  },
+  {
+   "start": 2330.26,
+   "end": 2350.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this question valid or mistaken, my dear sir? As they say, this contradicts the hypothesis (khulf al-fard). What does contradicting the hypothesis mean? It means that you assumed Him to be without need, and then you said that He was what? And what do you call combining being in need and being without need, my dear friend? The conjunction of contradictories (ijtima' al-naqidayn).",
+   "terms": [
+    "خلف الفرض",
+    "غير محتاج",
+    "محتاج",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 2350.26,
+   "end": 2370.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the conjunction of contradictories, we said, is what, as a postulate? Unless he says, “No, I do not accept this principle.” I say to him—pay attention—I say to him, “Do you exist now or are you nonexistent?” He says, “I exist.” I say, “Are you nonexistent or are you not nonexistent?” He says, “No, I am not nonexistent.” I strike you hard on the head, my dear sir, and you have no right to say, “That hurt!”",
+   "terms": [
+    "اجتماع النقيضين",
+    "أصل موضوعي",
+    "موجود",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 2370.26,
+   "end": 2394.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because your existence and your nonexistence are what? They are the same. That is why I say that for someone who says, “I do not accept it,” what is the remedy for this person, in Ibn Sina's words? Cauterization. And the remedy of last resort is cauterization. Strike him on the head, and if he says, “That hurt,” say to him, “Feeling pain and feeling no pain are what? One and the same.” I wonder whether that is clear.",
+   "terms": [
+    "الوجود",
+    "العدم",
+    "ابن سينا",
+    "الكي"
+   ]
+  },
+  {
+   "start": 2394.26,
+   "end": 2418.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This man's problem is that he imagined that for every existing being we must ask what? Who created it? Yet, by means of a genuine disjunction (munfasila haqiqiyya), we said that a being is either independent or what? Or it is not independent.",
+   "terms": [
+    "موجود",
+    "المنفصلة الحقيقية",
+    "مستقل",
+    "غير مستقل"
+   ]
+  },
+  {
+   "start": 2418.26,
+   "end": 2437.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either in need or without need. Either needy (faqir) or self-sufficient (ghani). Either conditioned (mashrut) or unconditioned. So if you accept that it is unconditioned, do not then ask who created it.",
+   "terms": [
+    "محتاج",
+    "فقير",
+    "غني",
+    "غير مشروط"
+   ]
+  },
+  {
+   "start": 2437.26,
+   "end": 2455.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For posing the question “Who created it?” means that you have assumed it to be conditioned, whereas you began by taking it to be what? Unconditioned. Being conditioned cannot coexist with the absence of conditionality. Is that clear? Hence he is entitled—pay close attention—what is Hawking entitled to say?",
+   "terms": [
+    "مشروط",
+    "غير مشروط",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 2455.26,
+   "end": 2476.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He can say, “No, there is no independent being. All existing beings are what? They are all dependent.” And this is the second hypothesis. For we said that reality (waqi'iyya) is either independent, in which case what has been established? What? What we sought to prove. What did we seek to prove?",
+   "terms": [
+    "موجود مستقل",
+    "الموجودات",
+    "الفرض الثاني",
+    "الواقعية"
+   ]
+  },
+  {
+   "start": 2476.26,
+   "end": 2500.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The existence of a being about which one does not ask, “Why? Who created it?” Is that not precisely what the Necessary Existent (wajib al-wujud) is? Those who affirm the existence of God, or the existence of the Necessary Existent, or the existence of a being who is a creator, mean nothing other than this. It is a being that has a cause (sabab) or has no cause?",
+   "terms": [
+    "واجب الوجود",
+    "وجود الله",
+    "خالق",
+    "سبب"
+   ]
+  },
+  {
+   "start": 2500.26,
+   "end": 2518.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now suppose you say, “We do not accept this hypothesis. Whatever we lay our hands on, is it independent or dependent?” Would that not be better, my dear sir? We would be rid of that theory of yours. Which theory? That of the Necessary Existent.",
+   "terms": [
+    "الفرض",
+    "مستقل",
+    "غير مستقل",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 2518.26,
+   "end": 2541.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we commit ourselves to the view—pay close attention—that everything we lay our hands on is dependent. What does dependent mean? It means conditioned. What does unconditioned mean? I mean conditioned. What does conditioned mean? It means that in order to exist it needs what? Something to bring it into existence (mujid). Is that not so?",
+   "terms": [
+    "غير مستقل",
+    "مشروط",
+    "غير مشروط",
+    "موجد"
+   ]
+  },
+  {
+   "start": 2541.26,
+   "end": 2562.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here there are three hypotheses. Please keep your attention on what I am saying. The first hypothesis is that it did not exist, because we have assumed it to be what? Conditioned. And what does conditioned mean? Well? It came into existence without a cause.",
+   "terms": [
+    "فروض",
+    "الفرض الأول",
+    "مشروط",
+    "بلا سبب"
+   ]
+  },
+  {
+   "start": 2562.26,
+   "end": 2584.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, chance of what kind? Absolute chance (al-sudfa al-mutlaqa). That is, something coming to be without a cause. This is the third principle, according to which we established that such a thing is what? Impossible (mumtani'). That settles it.",
+   "terms": [
+    "الصدفة المطلقة",
+    "تحقق الشيء",
+    "الأصل الثالث",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 2584.26,
+   "end": 2604.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you tell me, “I do not accept it,” then I have nothing further to discuss with you. We have already explained the grounds for this statement. And you should know that there is not a single scientist who subscribes to what? Absolute chance. That is, something coming to be although it had not existed, although it had been nonexistent in the philosophical sense of nonexistence.",
+   "terms": [
+    "العلماء",
+    "الصدفة المطلقة",
+    "معدوم",
+    "عدم فلسفي"
+   ]
+  },
+  {
+   "start": 2604.26,
+   "end": 2619.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, it was nothing, then it became something, but without a cause. There is no one who holds that view. Absolutely no one! Even the proponents of the Big Bang theory say, “We do not know what preceded it.” That is all.",
+   "terms": [
+    "لا شيء",
+    "سبب",
+    "نظرية الانفجار العظيم"
+   ]
+  },
+  {
+   "start": 2619.26,
+   "end": 2642.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second hypothesis is that they form a series that comes to no end. Who brought this one into existence? This one. Who brought this one into existence? This one. Who brought this one into existence? This one. Do we ever arrive at an endpoint or do we not? We do not.",
+   "terms": [
+    "الفرض الثاني",
+    "متسلسلة",
+    "لا إلى نهاية"
+   ]
+  },
+  {
+   "start": 2642.26,
+   "end": 2660.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is regress (tasalsul). Wherever you put your finger, the preceding one created it. So what are all existing beings? Well? No, no. What are all existing beings? Conditioned. They are all dependent.",
+   "terms": [
+    "التسلسل",
+    "الموجودات",
+    "مشروطة",
+    "غير مستقلة"
+   ]
+  },
+  {
+   "start": 2660.26,
+   "end": 2680.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the theory of a regress of causes ('ilal)—pay close attention—that proceeds “to no end” (la ila nihaya), not “to infinity” (ila la nihaya). This is one of the common errors in many books. They say, “to infinity.” It should be “to no end.”",
+   "terms": [
+    "التسلسل",
+    "العلل",
+    "لا إلى نهاية",
+    "إلى لا نهاية"
+   ]
+  },
+  {
+   "start": 2680.26,
+   "end": 2697.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because if you say “to infinity,” the word “to” (ila) indicates a terminus. And does the infinite have a terminus, or is there no terminus? So it makes no sense to combine “to” with “no terminus,” my dear sir. But it is a common error. We will read to you from the books now.",
+   "terms": [
+    "إلى",
+    "الانتهاء",
+    "اللانهاية",
+    "اللا انتهاء"
+   ]
+  },
+  {
+   "start": 2697.26,
+   "end": 2719.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do they always say? “To endlessness, to endlessness,” whereas it should be “to no end.” And this is what was attempted by those who accepted what? The principle that the conjunction of contradictories is impossible, the principle that circularity (dawr) is impossible, and the law of causality (qanun al-sababiyya).",
+   "terms": [
+    "لا إلى انتهاء",
+    "اجتماع النقيضين",
+    "الدور",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 2719.26,
+   "end": 2739.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They found that they had no way to deny the Creator except to maintain that conditioned beings form a regress that comes to no end. Would there then still be a need for a creator or would there be no need? There would be no need.",
+   "terms": [
+    "الخالق",
+    "تسلسل الموجودات",
+    "المشروطة",
+    "لا إلى نهاية"
+   ]
+  },
+  {
+   "start": 2739.26,
+   "end": 2760.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. Is it clear or not? The third hypothesis is that we say, “No, these conditioned things terminate in a being.” Conditioned or unconditioned? That is, dependent beings terminate in an independent being.",
+   "terms": [
+    "الفرض الثالث",
+    "المشروطات",
+    "غير مشروط",
+    "موجود مستقل"
+   ]
+  },
+  {
+   "start": 2760.26,
+   "end": 2779.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Beings in need terminate in a being without need. Restricted beings terminate in an absolute being. These are three hypotheses. Which do you choose? If you want to establish the third hypothesis, or to be convinced of the third hypothesis,",
+   "terms": [
+    "المحتاجات",
+    "المقيدات",
+    "موجود مطلق",
+    "الفرض الثالث"
+   ]
+  },
+  {
+   "start": 2779.26,
+   "end": 2800.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "you must refute the first hypothesis and the second hypothesis. Otherwise… Refuting the first hypothesis is an easy matter. It presents little difficulty, for the reasons we have explained. But where does the difficulty, the entire difficulty, lie? In refuting the second hypothesis. Very well.",
+   "terms": [
+    "إبطال الفرض الأول",
+    "الفرض الثاني"
+   ]
+  },
+  {
+   "start": 2800.26,
+   "end": 2820.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the first hypothesis, namely that something was nonexistent in the philosophical sense of nonexistence, that is, it was nothing, and then it came into existence without a cause, without an efficient cause, and without any grounds, this contradicts the third principle that we established earlier.",
+   "terms": [
+    "عدم فلسفي",
+    "سبب",
+    "علة",
+    "الأصل الثالث"
+   ]
+  },
+  {
+   "start": 2820.26,
+   "end": 2839.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we said that no one can deny the law of causality, my dear friends. I wonder whether that is clear. For if he denies the law of causality, it is not only my argument that collapses. His own argument, too, in which he seeks to draw a conclusion from premises (muqaddimat), also loses its validity.",
+   "terms": [
+    "قانون السببية",
+    "مقدمات",
+    "نتيجة",
+    "الاعتبار"
+   ]
+  },
+  {
+   "start": 2839.26,
+   "end": 2857.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He wants to proceed from scientific evidence or the theory of quantum mechanics to the conclusion that God does not exist. So he wants to posit a premise and a conclusion, my dear sir, a cause and an effect (musabbab). It is not only my argument that loses its validity. What happens to his argument too? It loses its validity. I wonder whether that is clear.",
+   "terms": [
+    "الدليل العلمي",
+    "نظرية ميكانيكا الكم",
+    "مقدمة ونتيجة",
+    "سبب ومسبب"
+   ]
+  },
+  {
+   "start": 2857.26,
+   "end": 2869.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But here you must be very precise. Nothingness (la-shay'iyya) has two technical senses. There is scientific nothingness, and there is philosophical, rational nothingness.",
+   "terms": [
+    "اللاشيئية",
+    "لاشيئية علمية",
+    "لاشيئية فلسفية عقلية"
+   ]
+  },
+  {
+   "start": 2869.09,
+   "end": 2899.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what are we discussing now? Philosophical nothingness (al-la-shay'iyya al-falsafiyya), as opposed to what kind of nothingness? Scientific nothingness. For in some writings one may find the statement that before the Big Bang of the universe there was nothing. But what they mean by ‘nothing’ is not nonexistence ('adam). What do they mean by ‘nothing’? The vacuum (faragh).",
+   "terms": [
+    "اللاشيئية الفلسفية",
+    "اللاشيئية العلمية",
+    "العدم",
+    "الفراغ"
+   ]
+  },
+  {
+   "start": 2899.09,
+   "end": 2918.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The vacuum. So come with me, my dear friends. Pay close attention. Turn with me to the book Ikhtiraq al-'Aql, page 105, my dear friends. He says, ‘Before answering the question, we ought to acquaint ourselves with the background to this subject.’ For some people say, ‘Who told you…’ Pay attention.",
+   "terms": [
+    "اختراق العقل",
+    "الفراغ"
+   ]
+  },
+  {
+   "start": 2918.09,
+   "end": 2942.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘Who told you that particles (jusaymat) do not emerge from nonexistence? They do emerge from nonexistence.’ But which nonexistence does he mean? The physical vacuum, as opposed to philosophical nothingness. ‘And we must know what is meant by nonexistence, the vacuum or nothing in the terminology of physics, and what particles are.’",
+   "terms": [
+    "الجسيمات",
+    "العدم",
+    "الفراغ الفيزيائي",
+    "اللاشيئية الفلسفية"
+   ]
+  },
+  {
+   "start": 2942.09,
+   "end": 2966.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘By way of introduction, we begin with a physics textbook. It says, “According to the uncertainty relation…”’ And so on until he says the following, which is precisely our point. ‘What is meant by the vacuum, nonexistence or nothing in the terminology of physics is the minimum level of energy that cannot be’—what?—‘calculated,’ my dear sir.",
+   "terms": [
+    "علاقة عدم الدقة",
+    "الاصطلاح الفيزيائي",
+    "الحد الأدنى من الطاقة",
+    "العدم"
+   ]
+  },
+  {
+   "start": 2966.09,
+   "end": 2987.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, can our instruments calculate this level of energy or can they not? This means that the instruments tell us, ‘There is a complete vacuum here. There is nothing. A vacuum.’ But what sort of vacuum does he mean by ‘vacuum’? Can the instruments detect what is there or can they not? They say, ‘There is nothing. There is absolutely nothing.’",
+   "terms": [
+    "الطاقة",
+    "الفراغ",
+    "الأجهزة"
+   ]
+  },
+  {
+   "start": 2987.09,
+   "end": 3010.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But twenty years later, my dear sir, an instrument comes along and tells you, ‘My dear sir, this very spot that you used to say was clean, medical science now tells us contains five million bacteria!’ Is that what it says today or is it not, my dear sir? In the past, did you imagine that once you washed your hands there would still be bacteria and germs? Now they tell you there are millions, my dear sir. Why? Because the instruments have advanced.",
+   "terms": [
+    "البكتيريا",
+    "الجراثيم",
+    "الأجهزة"
+   ]
+  },
+  {
+   "start": 3010.09,
+   "end": 3031.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, ‘What is meant by the vacuum, nonexistence or nothing in the terminology of physics is the minimum level of energy that cannot be’—what?—‘determined and ascertained. It is neither the absence of energy nor the true nonexistence indicated by the linguistic meaning of the word",
+   "terms": [
+    "الفراغ",
+    "اللاطاقة",
+    "العدم الحقيقي",
+    "المعنى اللغوي"
+   ]
+  },
+  {
+   "start": 3031.09,
+   "end": 3052.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and intended by philosophers when they say that if something nonexistent comes into existence, it requires a cause (sabab). The reason we believe that there is no true nonexistence in the universe and that some quantity of energy will always remain is this minimum level of energy.’",
+   "terms": [
+    "الفلاسفة",
+    "المعدوم",
+    "سبب",
+    "الحد الأدنى من الطاقة"
+   ]
+  },
+  {
+   "start": 3052.09,
+   "end": 3074.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, then, we learn something. There is no such thing as space that is one hundred percent empty in philosophical terminology, although science may say that it is how empty? One hundred percent empty. I wonder whether that is clear now.",
+   "terms": [
+    "فضاء فارغ",
+    "الاصطلاح الفلسفي",
+    "العلم"
+   ]
+  },
+  {
+   "start": 3074.09,
+   "end": 3096.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, on the first hypothesis, does he accept the law of causality (qanun al-sababiyya) or reject it? He rejects it. We move on to the second hypothesis. This is why you now find that atheists in general who respect rational and philosophical principles and understand them well have taken this approach.",
+   "terms": [
+    "الفرض الأول",
+    "قانون السببية",
+    "الملاحدة",
+    "القواعد العقلية والفلسفية"
+   ]
+  },
+  {
+   "start": 3096.09,
+   "end": 3122.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said, ‘In order to establish the necessity of a Creator, you must establish that these beings forming a series are’—what?—‘finite. Otherwise, if they are’—what?—‘infinite, then we have no need of a Creator. And peace be upon whoever follows…’",
+   "terms": [
+    "ضرورة الخالق",
+    "الموجودات المتسلسلة",
+    "متناهية",
+    "غير متناهية"
+   ]
+  },
+  {
+   "start": 3122.09,
+   "end": 3139.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, whose court do they put the ball in? In whose court? He says, ‘Prove to us that the world is’—what? What?—‘finite. Otherwise, if it is infinite…’",
+   "terms": [
+    "العالم",
+    "متناهي",
+    "غير متناهي"
+   ]
+  },
+  {
+   "start": 3139.09,
+   "end": 3160.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who created this universe? Another universe before it. Who created the universe before it? A universe. Does this succession of universes reach a limit or does it not? It does not. Why, then, do you assume that the existence of what is necessary? A Creator. And this is the theory of multiple universes (nazariyyat al-akwan al-muta'addida).",
+   "terms": [
+    "الكون",
+    "الخالق",
+    "نظرية الأكوان المتعددة"
+   ]
+  },
+  {
+   "start": 3160.09,
+   "end": 3178.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the theory of multiple universes. That is why they explicitly state that the world's past is beginningless (azali). That settles it. Who told you it had a beginning? I wonder whether I am managing to convey the point to you, my dear friends.",
+   "terms": [
+    "نظرية الأكوان المتعددة",
+    "ماضي العالم",
+    "أزلي"
+   ]
+  },
+  {
+   "start": 3178.09,
+   "end": 3192.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who told you that the world has a… What? A beginning? Where did you get this claim, my dear sir, that the world has a beginning?",
+   "terms": [
+    "العالم",
+    "بداية"
+   ]
+  },
+  {
+   "start": 3192.09,
+   "end": 3204.09,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages turning]",
+   "terms": []
+  },
+  {
+   "start": 3204.09,
+   "end": 3216.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall read you a single passage, God willing. [Pages turning] God willing, the discussion… next week…",
+   "terms": []
+  },
+  {
+   "start": 3216.09,
+   "end": 3224.09,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, papers rustling]",
+   "terms": []
+  },
+  {
+   "start": 3224.09,
+   "end": 3242.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘When physicists present models that speak of a beginningless quantum vacuum (faragh kammi azali) that produces universes at will through fluctuations or quantum tunneling (al-nafaq al-kammi), or models that speak of a spacetime (zamakan) arising from a previous spacetime, or posit an imaginary spacetime for this universe,",
+   "terms": [
+    "فراغ كمي أزلي",
+    "التذبذب",
+    "النفق الكمي",
+    "زمكان خيالي"
+   ]
+  },
+  {
+   "start": 3242.09,
+   "end": 3263.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or posit that this universe of ours is merely one of the universes in an infinite collection of multiple universes, all this raises a question. Is it really possible…?’ Let us continue, my dear sir, until we reach what, my dear friends? This point.",
+   "terms": [
+    "الأكوان المتعددة",
+    "لا نهائية"
+   ]
+  },
+  {
+   "start": 3263.09,
+   "end": 3289.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘Perhaps the real reason behind the attention given to the hypothesis of multiple universes is that it makes the universe one of an infinite collection of universes that have been coming into being and passing away from all eternity. And this precludes the argument that this world has’—what?—‘a Creator.’",
+   "terms": [
+    "فرضية الأكوان المتعددة",
+    "الأزل",
+    "الاستدلال",
+    "خالق"
+   ]
+  },
+  {
+   "start": 3289.09,
+   "end": 3307.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now, my dear friends? So what must we refute here? Infinite regress (tasalsul). As for circularity (dawr), I told you that no one maintains circularity in the first place. No rational person maintains it. What, then, is at issue? Infinite regress.",
+   "terms": [
+    "إبطال التسلسل",
+    "الدور",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 3307.09,
+   "end": 3322.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, my dear friends, we must investigate the following. First, do they have scientific evidence (dalil 'ilmi) that an infinite regress actually occurs, or at least that an infinite regress is possible, or do they have none?",
+   "terms": [
+    "دليل علمي",
+    "وقوع التسلسل",
+    "إمكان التسلسل"
+   ]
+  },
+  {
+   "start": 3322.09,
+   "end": 3345.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On our side, do we have a rational proof (dalil 'aqli) of the validity of infinite regress or of the impossibility of infinite regress, or do we have none? We demand scientific evidence from them, and what do they demand from us? What? Philosophical proof (dalil falsafi). I wonder whether that is clear.",
+   "terms": [
+    "دليل عقلي",
+    "صحة التسلسل",
+    "استحالة التسلسل",
+    "الدليل الفلسفي"
+   ]
+  },
+  {
+   "start": 3345.09,
+   "end": 3361.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God Almighty willing, let me give you an idea of where the discussion stands. Thus far, all the studies I have seen generally say that we must refute infinite regress (al-tasalsul al-la-mutanahi) in order to be able to establish what? The Creator.",
+   "terms": [
+    "التسلسل اللامتناهي",
+    "إثبات الخالق"
+   ]
+  },
+  {
+   "start": 3361.09,
+   "end": 3374.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, what we shall do is, first, we shall refute it. But if we are unable to refute it, even on the assumption of an infinite regress, we still need a Creator. That will come later, God willing.",
+   "terms": [
+    "الإبطال",
+    "التسلسل اللامتناهي",
+    "خالق"
+   ]
+  },
+  {
+   "start": 3374.09,
+   "end": 3382.52,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Outro music]",
+   "terms": []
+  }
+ ]
+}

@@ -1,0 +1,2548 @@
+{
+ "id": "kAcasbdErvw",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T11:07:46.505177Z",
+ "duration": 3405.72,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 719.223345,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T11:07:46.505177Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 719.223345,
+   "end": 1438.535714,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T11:07:46.505177Z",
+   "problem": null,
+   "segment_count": 49
+  },
+  {
+   "start": 1438.535714,
+   "end": 2159.875034,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T11:07:46.505177Z",
+   "problem": null,
+   "segment_count": 52
+  },
+  {
+   "start": 2159.875034,
+   "end": 2880.3849204999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T11:07:46.505177Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2880.3849204999997,
+   "end": 3405.72,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T11:07:46.505177Z",
+   "problem": null,
+   "segment_count": 36
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 15.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 15.0,
+   "end": 32.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing the first argument, or demonstration (burhan), for establishing the Necessary Existent (wajib al-wujud), in the terminology of the philosophers, or for establishing the existence of a being that does not require a cause ('illa) to bring it into existence.",
+   "terms": [
+    "البرهان",
+    "واجب الوجود",
+    "الفلاسفة",
+    "علة"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 78.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, my dear friends, the most important pillar of this argument and demonstration, or at least one of its most important pillars, is the law of causality (qanun al-sababiyya).",
+   "terms": [
+    "قانون السببية",
+    "البرهان"
+   ]
+  },
+  {
+   "start": 78.0,
+   "end": 104.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that a thing—pay close attention—if a thing did not exist, if it was pure nonexistence ('adam mahd), and then came into existence, it requires a cause (sabab), a cause that brings it into existence.",
+   "terms": [
+    "العدم المحض",
+    "سبب",
+    "علة"
+   ]
+  },
+  {
+   "start": 104.0,
+   "end": 121.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I qualify nonexistence as pure nonexistence, as opposed to physical nonexistence (al-'adam al-fizya'i). Later we shall indicate the difference between pure nonexistence and physical nonexistence.",
+   "terms": [
+    "العدم المحض",
+    "العدم الفيزيائي"
+   ]
+  },
+  {
+   "start": 121.0,
+   "end": 143.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pure nonexistence is non-thingness (al-la-shay'iyya). As opposed to what? Thingness (al-shay'iyya). Physical nonexistence, however, is not non-thingness. It is a vacuum (faragh), a vacuum. And it is a relative vacuum at that.",
+   "terms": [
+    "اللاشيئية",
+    "الشيئية",
+    "العدم الفيزيائي",
+    "الفراغ"
+   ]
+  },
+  {
+   "start": 143.0,
+   "end": 162.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, we shall discuss this when we speak about the Big Bang (al-infijar al-'azim), which occurred so many billions of years ago, in connection with astronomy or the order of the cosmos. This did not arise from philosophical nonexistence. What did it arise from, then? From a vacuum.",
+   "terms": [
+    "الانفجار العظيم",
+    "الفلكيات",
+    "العدم الفلسفي",
+    "الفراغ"
+   ]
+  },
+  {
+   "start": 162.0,
+   "end": 188.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, the discussion of this will come later. It is not my subject of inquiry now. For now, I merely wish to define the precise point at issue, my dear friends. The law of causality is one of the most important pillars of the demonstration from necessity and contingency (burhan al-wujub wa-l-imkan). If a thing did not exist and then came to exist, what does it require? A cause that brings it into existence, an effective agent that brought it into existence.",
+   "terms": [
+    "تحرير محل البحث",
+    "قانون السببية",
+    "برهان الوجوب والإمكان",
+    "سبب موجد"
+   ]
+  },
+  {
+   "start": 188.0,
+   "end": 205.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that this inquiry is fundamentally a rational inquiry (bahth 'aqlani) and has nothing to do with empirical inquiry (bahth tajribi). In other words, it concerns an a priori proposition (qadiyya qabliyya), not an a posteriori proposition (qadiyya ba'diyya).",
+   "terms": [
+    "بحث عقلاني",
+    "البحث التجريبي",
+    "قضية قبلية",
+    "قضية بعدية"
+   ]
+  },
+  {
+   "start": 205.0,
+   "end": 227.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the difference between the two? In the case of a priori propositions, we have no need of experience, of science, or of the natural and empirical sciences. Indeed, what are the natural and empirical sciences founded upon? Upon these very propositions, which are among their fundamental principles.",
+   "terms": [
+    "القضايا القبلية",
+    "التجربة",
+    "العلوم الطبيعية والتجريبية",
+    "مبادئها"
+   ]
+  },
+  {
+   "start": 227.0,
+   "end": 240.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In contrast, what do a posteriori propositions depend upon? Well? They depend upon experience. Is that clear now?",
+   "terms": [
+    "القضايا البعدية",
+    "التجربة"
+   ]
+  },
+  {
+   "start": 240.0,
+   "end": 261.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we suppose that causality is what kind of proposition? An a priori proposition, a philosophical a priori proposition, a logical a priori proposition, or, if you prefer to put it this way, a rational a priori proposition, then the natural sciences can neither establish it nor negate it. This is what we read previously.",
+   "terms": [
+    "السببية",
+    "قضية قبلية",
+    "عقلية قبلية",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 261.0,
+   "end": 282.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, suppose we make a concession, taking one step down, and say that we grant you that it is what kind of proposition? Well? An a posteriori proposition. In that case, the natural and physical sciences can establish it and can negate it.",
+   "terms": [
+    "قضية بعدية",
+    "العلوم الطبيعية والفيزيائية"
+   ]
+  },
+  {
+   "start": 282.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the following question arises. Does quantum theory (nazariyyat al-kamm), or quantum mechanics (mikanika al-kamm), negate causality or does it not negate causality? I wonder whether that is clear. This inquiry is of particular importance, my dear friends.",
+   "terms": [
+    "نظرية الكم",
+    "ميكانيكا الكم",
+    "السببية"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 317.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have found some people commenting, “Sayyid, when are we going to get to the argument?” My dear friends, what becomes of the argument if the question of causality has not been settled? For ultimately I say that this is something that originated (hadith). It did not exist and then came to exist, so it requires a cause, a causal agency.",
+   "terms": [
+    "الدليل",
+    "السببية",
+    "حادث",
+    "علة"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 337.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You respond, “But the theory of quantum mechanics has invalidated the need for what? For a cause.” And the entire demonstration collapses. That is the end of the matter. I wonder whether that is clear now, my dear friends. This is why one should not rush through these inquiries. We must examine their foundations.",
+   "terms": [
+    "نظرية ميكانيكا الكم",
+    "سبب",
+    "البرهان",
+    "مبانيها"
+   ]
+  },
+  {
+   "start": 337.0,
+   "end": 351.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This theory, my dear friends, namely the theory of quantum mechanics, is counted among the most important scientific achievements of the twentieth century.",
+   "terms": [
+    "نظرية ميكانيكا الكم",
+    "القرن العشرين"
+   ]
+  },
+  {
+   "start": 351.0,
+   "end": 373.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Arabic Encyclopedia, my dear friends, al-Mawsu'a al-'Arabiyya al-'Alamiyya, volume sixteen, page 381. Pay close attention. It says, “Science at the dawn of the twentieth century.”",
+   "terms": [
+    "الموسوعة العربية العالمية",
+    "العلم",
+    "القرن العشرين"
+   ]
+  },
+  {
+   "start": 373.0,
+   "end": 398.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The beginning of the twentieth century CE was distinguished by brilliant achievements in physics as a result of scientists continuing to challenge prevailing ideas. In 1900, the German physicist Max Planck put forward his theory, known as quantum theory,”",
+   "terms": [
+    "الفيزياء",
+    "ماكس بلانك",
+    "نظرية الكم"
+   ]
+  },
+  {
+   "start": 398.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“to explain the spectrum of emitted light. See…” and so forth. This is one reference, my dear friends. You can consult the discussion there, because we do not have time to read it all.",
+   "terms": [
+    "طيف الضوء المنبعث"
+   ]
+  },
+  {
+   "start": 411.0,
+   "end": 428.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the subject matter of this theory? Come with me, my dear friends, to the tenth volume of the encyclopedia, al-Mawsu'a al-'Arabiyya al-'Alamiyya, volume ten, page 644. The subject matter of this theory, in a word, is the following.",
+   "terms": [
+    "الموسوعة العربية العالمية",
+    "موضوع النظرية"
+   ]
+  },
+  {
+   "start": 428.0,
+   "end": 447.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Forces within the atom.” What is the atom (dharra), so that we might acquaint ourselves with what? With the forces within it. “The branch of physics known as quantum mechanics deals with the question of forces within the atom”",
+   "terms": [
+    "القوى داخل الذرة",
+    "الذرة",
+    "الفيزياء",
+    "الميكانيكا الكمية"
+   ]
+  },
+  {
+   "start": 447.0,
+   "end": 467.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“and the motion of particles below the”—what level?—“the atomic level. The study was inaugurated…” Quantum theory, the energy levels of electrons, my dear sir, and so on. The energy levels of electrons within the atom. God bless us, my dear sir, what a wealth of research there is!",
+   "terms": [
+    "الجسيمات تحت الذرية",
+    "نظرية الكم",
+    "مستويات طاقة الإلكترونات",
+    "الذرة"
+   ]
+  },
+  {
+   "start": 467.0,
+   "end": 485.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what question arises here, my dear friends? Pay attention to me. What question? It is that, in the case of these atoms, or the forces governing the interior of atoms, it is impossible to determine their position and velocity simultaneously.",
+   "terms": [
+    "الذرات",
+    "القوى الحاكمة",
+    "المكان",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 485.0,
+   "end": 499.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the velocity is determined, the position is unknown. If you ascertain the position, what is it impossible to determine? This is the lack of precision that we have referred to as indeterminacy (al-la-hatmiyya).",
+   "terms": [
+    "السرعة",
+    "المكان",
+    "عدم الدقة",
+    "اللاحتمية"
+   ]
+  },
+  {
+   "start": 499.0,
+   "end": 514.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is determinacy (al-hatmiyya)? It is that we cannot attain mathematical or physical precision in determining position and—well?—velocity. I wonder whether that is clear.",
+   "terms": [
+    "الحتمية",
+    "دقة رياضية أو فيزيائية",
+    "المكان",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 514.0,
+   "end": 531.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the theory upon which Hawking relied, my dear sir, in connection with the question of black holes (al-thuqub al-sud). Thus, in volume twenty-six, my dear sir, on page 252, we find “Hawking, Stephen.”",
+   "terms": [
+    "هوكينغ",
+    "الثقوب السود",
+    "ستيفن"
+   ]
+  },
+  {
+   "start": 531.0,
+   "end": 552.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "1942 was the year of his birth. And what has not been recorded? His death, because he had not yet died. He died recently, my dear sir. “A theoretical physicist who succeeded in making what is considered the most important discovery in the field of gravitation…”",
+   "terms": [
+    "هوكينغ",
+    "عالم فيزياء نظرية",
+    "الجاذبية"
+   ]
+  },
+  {
+   "start": 552.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, this is the point I want to explain. For, fundamentally, all of Newton's laws of gravitation, my dear sir, once we reach black holes, what happens to all these laws? They disappear, my dear sir. Nothing is known about them.",
+   "terms": [
+    "قوانين الجاذبية",
+    "نيوتن",
+    "الثقوب السود"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 580.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And they say that nine-tenths of knowledge lies in knowing the laws of what? Of black holes. And to this day, do we know anything about them or do we not? We know nothing about them.",
+   "terms": [
+    "قوانين الثقوب السود"
+   ]
+  },
+  {
+   "start": 580.0,
+   "end": 600.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…since the physicist Einstein devised relativity (al-nisbiyya),” meaning the modern theory of gravitation, as opposed to whose theory of gravitation? Newton's. “Hawking's theory lends support to the theory which holds that the universe came into being ten billion or twenty billion years ago.”",
+   "terms": [
+    "أينشتاين",
+    "النسبية",
+    "نيوتن",
+    "نظرية هوكينغ"
+   ]
+  },
+  {
+   "start": 600.0,
+   "end": 617.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ten billion or twenty billion years ago. And what was there before that? Was there nonexistence, or was there not? I wonder whether that is clear. Here, here lies the fundamental question.",
+   "terms": [
+    "العدم",
+    "البحث الأساسي"
+   ]
+  },
+  {
+   "start": 617.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say that we can speak about the laws of the universe going back how far? Twenty billion years. What about before that? Was there pure nonexistence, or what was there?",
+   "terms": [
+    "قوانين الكون",
+    "عدماً محضاً"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, later on we shall put this question to Hawking. What do you say about what preceded the cosmic explosion, or the Big Bang? I wonder whether that is clear. Our inquiry is important, my dear friends, because what do we have that is more important than the question of establishing God's existence (wujud Allah)? Is there any question more important than this one?",
+   "terms": [
+    "هوكينغ",
+    "الانفجار الكوني",
+    "الانفجار العظيم",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Hawking owes his fame to his theories concerning what are known as black holes,” al-thuqub al-sawda', which, as we said, should properly be called al-thuqub al-sud, “which are invisible bodies in space possessing such an immense gravitational pull that even light cannot escape them.”",
+   "terms": [
+    "هوكينغ",
+    "الثقوب السوداء",
+    "الثقوب السود",
+    "قوة جذب"
+   ]
+  },
+  {
+   "start": 669.0,
+   "end": 687.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, whatever you might wish to send in, if you want to learn about these holes, about what is inside them, how can you learn about them when they are black, one hundred percent dark, pitch-black? Well? What must you send into them? Light, so that you can find out what is there. And what do they do?",
+   "terms": [
+    "الثقوب",
+    "الضوء"
+   ]
+  },
+  {
+   "start": 687.0,
+   "end": 701.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They swallow up the radiance and the light, my dear sir. To this day they have been unable to discover the laws of black holes. And what was Hawking's specialty? Black holes. It says, “Hawking drew upon…”",
+   "terms": [
+    "قوانين الثقوب السود",
+    "هوكينغ",
+    "الثقوب السود"
+   ]
+  },
+  {
+   "start": 701.0,
+   "end": 716.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And how did he discover this theory? It says, “Hawking drew upon a field of physics known as quantum mechanics to demonstrate that a black hole emits atoms and radiation,” and so forth.",
+   "terms": [
+    "هوكينغ",
+    "ميكانيكا الكم",
+    "الثقب الأسود",
+    "ذرات وإشعاعات"
+   ]
+  },
+  {
+   "start": 716.0,
+   "end": 719.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So consider just how much quantum mechanics has…",
+   "terms": [
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 719.22,
+   "end": 741.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…importance. Good. These discussions constitute an introduction that we had not previously touched upon. Now, the question at which we left off in our previous discussion was this. Is quantum mechanics (mikanika al-kamm) concerned with denying the causal relation (sababiyya), or is it concerned with denying the relation of determinism (hatmiyya)?",
+   "terms": [
+    "ميكانيكا الكم",
+    "علاقة السببية",
+    "علاقة الحتمية"
+   ]
+  },
+  {
+   "start": 741.22,
+   "end": 752.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did we say in our previous discussion? We said that they insist that it does not negate causality. What, then, does it negate? Determinism. What else?",
+   "terms": [
+    "السببية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 752.22,
+   "end": 772.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does quantum mechanics negate the need for a cause on the part of that which is nonexistent in the philosophical sense (al-ma'dum al-falsafi), or does it not negate that need? What is the answer? It does not.",
+   "terms": [
+    "ميكانيكا الكم",
+    "المعدوم الفلسفي",
+    "سبب"
+   ]
+  },
+  {
+   "start": 772.22,
+   "end": 785.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. When quantum mechanics denies determinism, pay very close attention, does that mean that it subscribes to chaos (fawdawiyya)?",
+   "terms": [
+    "الحتمية",
+    "ميكانيكا الكم",
+    "الفوضوية"
+   ]
+  },
+  {
+   "start": 785.22,
+   "end": 786.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "No.",
+   "terms": []
+  },
+  {
+   "start": 786.22,
+   "end": 803.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, what stands opposite determinism? Chaos? We said that quantum mechanics does not subscribe to what? Determinism. What stands opposite determinism? Chaos? The answer is absolutely not.",
+   "terms": [
+    "الحتمية",
+    "الفوضوية",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 803.22,
+   "end": 821.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do the proponents of the theory of quantum mechanics themselves say? They say that it establishes another kind of determinism, different from the determinism founded upon classical physics (al-fiziya' al-klasikiyya).",
+   "terms": [
+    "نظرية ميكانيكا الكم",
+    "الحتمية",
+    "الفيزياء الكلاسيكية"
+   ]
+  },
+  {
+   "start": 821.22,
+   "end": 845.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether this is clear, my dear friends. Do not confuse the two things. The body of principles of Newtonian and Einsteinian physics established a certain kind of what? Determinism. Now quantum mechanics has negated that particular determinism. Does that mean it has established what? Chaos?",
+   "terms": [
+    "الفيزياء النيوتينية",
+    "الإنشتاينية",
+    "الحتمية",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 845.22,
+   "end": 863.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here before you, my dear friends, is al-Tasmim al-'Azim by Hawking, my dear sir. Pay attention to his words once again. Pay attention to his words, my dear friend. On page ninety-one, these are his words, quite clearly and explicitly. Pay close attention.",
+   "terms": [
+    "التصميم العظيم",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 863.22,
+   "end": 883.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It may appear…” On page ninety-one, which we read in the previous discussion. “It may appear that quantum physics undermines the idea that nature is governed by laws.” Some might imagine that the theory of quantum mechanics says that nature has laws, or that it has no laws? That is, that it is chaotic. Is that so?",
+   "terms": [
+    "فيزياء الكم",
+    "الطبيعة",
+    "القوانين",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 883.22,
+   "end": 900.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In that case, physics would collapse, and what would happen to chemistry? It would collapse. Astronomy would collapse. What would happen to all the natural sciences? For what are they founded upon? Laws and the discovery of those laws. “But this is not the case.”",
+   "terms": [
+    "الفيزياء",
+    "الكيمياء",
+    "الفلكيات",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 900.22,
+   "end": 927.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No. Does quantum mechanics undermine the idea that nature is governed by what? “This is not the case. Instead…” So what does the theory of quantum mechanics do? “Instead, it leads us to accept a new form of determinism.”",
+   "terms": [
+    "ميكانيكا الكم",
+    "الطبيعة",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 927.22,
+   "end": 942.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, the alternative to rejecting classical determinism is not chaos. What, then, is the alternative? Determinism of another kind.",
+   "terms": [
+    "الحتمية الكلاسيكية",
+    "الفوضوية",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 942.22,
+   "end": 943.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Another instance of it.",
+   "terms": [
+    "مصداق"
+   ]
+  },
+  {
+   "start": 943.22,
+   "end": 963.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very good. Yes, very good. May God reward you with goodness. “Given the state of a system at a particular time, the laws of nature determine the various probabilities for each of the past and future times, instead of determining…” And so forth.",
+   "terms": [
+    "حالة النظام",
+    "قوانين الطبيعة",
+    "الاحتمالات",
+    "الأزمنة الماضية والقادمة"
+   ]
+  },
+  {
+   "start": 963.22,
+   "end": 985.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, my dear friends, is where Einstein and the theory of quantum mechanics differ. Einstein insists upon which determinism? The one that he himself arrived at. And which determinism does he refuse to accept? The determinism of quantum mechanics.",
+   "terms": [
+    "إنشتاين",
+    "نظرية ميكانيكا الكم",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 985.22,
+   "end": 1002.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether it has become clear, my dear friends. Let me explain the point to you, my dear sir. Turn with us to the book Ikhtiraq al-'Aql, my dear friends. On page ninety-one, this is how they put it. He says, pay close attention,",
+   "terms": [
+    "اختراق العقل"
+   ]
+  },
+  {
+   "start": 1002.22,
+   "end": 1024.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Since Einstein,” on pages ninety and ninety-one, “viewed time from a profoundly deterministic perspective…” Which determinism is this? The determinism he subscribed to, based on the conception of time he held. “…for he held that the past, the present and the future all actually exist.” How extraordinary!",
+   "terms": [
+    "إنشتاين",
+    "الزمن",
+    "الحتمية",
+    "الماضي والحاضر والمستقبل"
+   ]
+  },
+  {
+   "start": 1024.22,
+   "end": 1039.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is this, my dear sir? What does Einstein believe? He says that, of the past, the present and the future, it is not the present alone that exists. What about the past, right now?",
+   "terms": [
+    "إنشتاين",
+    "الماضي",
+    "الحاضر",
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1039.22,
+   "end": 1040.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It exists.",
+   "terms": [
+    "موجود"
+   ]
+  },
+  {
+   "start": 1040.22,
+   "end": 1048.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You mean it is not nonexistent? He says, “No. You do not see it, but it exists in its own position.” And what about the future right now?",
+   "terms": [
+    "معدوم",
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1048.22,
+   "end": 1049.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In its own position.",
+   "terms": []
+  },
+  {
+   "start": 1049.22,
+   "end": 1069.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It exists in its own position, but you do not see it because you are bound to this particular time. Do you know how valuable this theory is? So if I tell you something about the future, am I telling you about nonexistence ('adam), or am I telling you about something existent whose existence (wujud) will come in its own time? Which of the two?",
+   "terms": [
+    "الزمن",
+    "المستقبل",
+    "العدم",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1069.22,
+   "end": 1089.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is an enormous difference. Einstein, my dear sir! And this is one of the most important principles we have in our philosophy. As for the past, the present and the future, is the past nonexistent, the future nonexistent, and the present existent?",
+   "terms": [
+    "إنشتاين",
+    "الفلسفة",
+    "الماضي والحال والمستقبل",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 1089.22,
+   "end": 1105.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that this is how it is for you and me, who are within time. But what about someone who is above time? What does he see? He encompasses, he encompasses the past, the present and…",
+   "terms": [
+    "الزمان",
+    "فوق الزمن",
+    "الماضي",
+    "الحاضر"
+   ]
+  },
+  {
+   "start": 1105.22,
+   "end": 1106.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The future.",
+   "terms": [
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1106.22,
+   "end": 1108.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Perpetuity (dahr)… [indistinct]",
+   "terms": [
+    "الدهر"
+   ]
+  },
+  {
+   "start": 1108.22,
+   "end": 1124.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Listen, do not be hasty. No, perpetuity relates to another world. We are talking about our world. In the terminology of al-Muhaqqiq al-Damad, perpetuity there is associated with the world of the unseen ('alam al-ghayb), not with the world of… We are talking about the world of physics, the world of matter.",
+   "terms": [
+    "الدهر",
+    "المحقق الداماد",
+    "عالم الغيب",
+    "عالم المادة"
+   ]
+  },
+  {
+   "start": 1124.22,
+   "end": 1141.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the world of matter, he says, it exists with real existence. So if we could conceive of a being above what? Above time, in our world, in our world, then just as he sees the present, what does he see? The past. And what else does he see?",
+   "terms": [
+    "عالم المادة",
+    "وجوداً حقيقياً",
+    "فوق الزمان",
+    "الماضي"
+   ]
+  },
+  {
+   "start": 1141.22,
+   "end": 1142.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The future.",
+   "terms": [
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1142.22,
+   "end": 1158.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The future. And if you were able, pay close attention, if you were able, whether a hundred years from now or two hundred years from now, to invent a machine, to discover a machine capable of reading the past, is the past nonexistent or existent?",
+   "terms": [
+    "المستقبل",
+    "الماضي",
+    "معدوم",
+    "موجود"
+   ]
+  },
+  {
+   "start": 1158.22,
+   "end": 1159.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Existent.",
+   "terms": [
+    "موجود"
+   ]
+  },
+  {
+   "start": 1159.22,
+   "end": 1178.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Would it then be capable of comprehending it or not? Would it be capable of showing it to you or not? I do not know whether that is clear. But if it were nonexistent, would it be capable of doing so or not? After all, it would be nonexistent. It would not exist.",
+   "terms": [
+    "الماضي",
+    "معدوم",
+    "موجود"
+   ]
+  },
+  {
+   "start": 1178.22,
+   "end": 1194.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the most important pillars of whose theory? Einstein's, my dear sir. Here he says, “It actually exists,” with real existence. “This view, therefore, could not be reconciled…”",
+   "terms": [
+    "إنشتاين",
+    "موجود بالفعل",
+    "وجوداً حقيقياً"
+   ]
+  },
+  {
+   "start": 1194.22,
+   "end": 1213.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, from this, pay close attention, stay with me. If the past exists, the present exists, and the future, what about it? It exists. And the present is born of what? The past. And the future is born of what? The present.",
+   "terms": [
+    "الماضي",
+    "الحاضر",
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1213.22,
+   "end": 1236.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, between the present and the past, and between the future and the past, is there probability (ihtimal), or is there inevitability of existence (hatmiyyat al-wujud)? Hence he said, “We cannot accept quantum mechanics, which rejects determinism.” I do not know whether this is clear.",
+   "terms": [
+    "احتمال",
+    "حتمية الوجود",
+    "ميكانيكا الكم",
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1236.22,
+   "end": 1256.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, someone who has come to know the past can, by means of the laws of the past, know what is happening now. And someone who has come to know the laws of the present can say with absolute certainty and decisiveness what will happen. This is what quantum mechanics does not agree with.",
+   "terms": [
+    "قوانين الماضي",
+    "قوانين الحاضر",
+    "الحتم والجزم",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 1256.22,
+   "end": 1274.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether I have managed to convey to you one of the differences between Einstein's relativity (nisbiyya) and quantum mechanics. For you to say that the present is probabilistic and that the measurement changes in the future…",
+   "terms": [
+    "النسبية",
+    "إنشتاين",
+    "ميكانيكا الكم",
+    "القياس"
+   ]
+  },
+  {
+   "start": 1274.22,
+   "end": 1295.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…is as though you were saying of something that actually happened in the past that it is probabilistic and subject to change. It is inconceivable that it should change, because it is determinate! And the present is determinate, arising out of what? The past. And the future is determinate, arising out of what? The present.",
+   "terms": [
+    "احتمالي",
+    "حتمي",
+    "الماضي",
+    "المستقبل"
+   ]
+  },
+  {
+   "start": 1295.22,
+   "end": 1314.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. Have I managed to convey the point to my dear friends? And this is undoubtedly madness, to say of the past that has actually occurred that it is probabilistic and subject to change. Can it change? No, it has happened! How could it change from what it is?",
+   "terms": [
+    "الماضي الواقع",
+    "احتمالي"
+   ]
+  },
+  {
+   "start": 1314.22,
+   "end": 1334.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps this was what caused the conflict to intensify between the proponents of the deterministic conception, foremost among them Einstein, and the proponents of the probabilistic conception adopted by the mechanics of what? Of quanta.",
+   "terms": [
+    "الفكرة الحتمية",
+    "إنشتاين",
+    "الفكرة الاحتمالية",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 1334.22,
+   "end": 1350.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. Now, if you were to say… Please stay with me, my dear friends. These discussions are unfamiliar to you because the words, expressions and technical terminology you have committed to memory are those of jurisprudence (fiqh), principles of jurisprudence (usul al-fiqh), theology (kalam) and exegesis (tafsir). That is why your mind quickly wanders away from me, my dear sir.",
+   "terms": [
+    "فقه",
+    "أصول",
+    "كلام",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 1350.22,
+   "end": 1367.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. Now, if you were to say, “Why, then, is the theory of quantum mechanics currently unable to determine velocity and position with certainty? It remains a matter of probability.”",
+   "terms": [
+    "نظرية ميكانيكا الكم",
+    "السرعة",
+    "المكان",
+    "احتمالي"
+   ]
+  },
+  {
+   "start": 1367.22,
+   "end": 1383.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which theory does this support? Does it support the theory of determinism or indeterminism ('adam al-hatmiyya)? Indeterminism. Yet you assert determinism. He replies, “Ah, how can you prove to me that you have discovered all the causes that bring the present or the future into being?”",
+   "terms": [
+    "نظرية الحتمية",
+    "عدم الحتمية",
+    "الأسباب",
+    "الحاضر"
+   ]
+  },
+  {
+   "start": 1383.22,
+   "end": 1398.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“You have discovered some of them, and so you cannot arrive at what? At determinism. Had you discovered them all, what then? You would have subscribed to the very determinism that I maintain.” I do not know whether that is clear. And that is why…",
+   "terms": [
+    "الحتمية",
+    "الأسباب"
+   ]
+  },
+  {
+   "start": 1398.22,
+   "end": 1406.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is why Einstein held that quantum mechanics was what? Incomplete. In other words, you have…",
+   "terms": [
+    "إنشتاين",
+    "ميكانيكا الكم",
+    "ناقصة"
+   ]
+  },
+  {
+   "start": 1406.22,
+   "end": 1414.22,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“You have grasped one thing, while many things have escaped you.”",
+   "terms": [
+    "حفظت شيئاً",
+    "غابت عنك أشياء"
+   ]
+  },
+  {
+   "start": 1414.22,
+   "end": 1433.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there are variables. What are they? Science has yet to reach them. They are hidden (mutaghayyirat khafiyya). If we knew them, we would arrive at the determinism that lies behind these probabilistic results.",
+   "terms": [
+    "متغيرات",
+    "خفية",
+    "الحتمية",
+    "النتائج الاحتمالية"
+   ]
+  },
+  {
+   "start": 1433.22,
+   "end": 1438.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is determinism, but what is the point? You do not know it.",
+   "terms": [
+    "الحتمية"
+   ]
+  },
+  {
+   "start": 1438.54,
+   "end": 1448.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know whether that has become clear. Who says this? Einstein. The proponents of the theory of quantum mechanics say, “No, we have discovered” what?",
+   "terms": [
+    "إنشتاين",
+    "ميكانيك الكم"
+   ]
+  },
+  {
+   "start": 1448.54,
+   "end": 1449.54,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "All of them.",
+   "terms": []
+  },
+  {
+   "start": 1449.54,
+   "end": 1469.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All of them. Pay close attention. He says, regarding what lies behind these phenomena that quantum mechanics speaks of, “The fact is that the dispute concerned determinism (hatmiyya) and had absolutely nothing to do with causality (sababiyya).” This is the fundamental point we have repeatedly made. “As some have supposed. And the best evidence for this is the statement of…” And so on.",
+   "terms": [
+    "الحتمية",
+    "السببية",
+    "ميكانيك الكم"
+   ]
+  },
+  {
+   "start": 1469.54,
+   "end": 1487.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Stay with me, my dear friends. Whom shall we ask? Hawking. Let us ask him as well. Let us say to him, “In all honesty, before God, have you reached the very end of your investigations into all the laws of physics?”",
+   "terms": [
+    "هوكينغ",
+    "القوانين الفيزيائية"
+   ]
+  },
+  {
+   "start": 1487.54,
+   "end": 1500.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can you now say, “We have investigated the matter so thoroughly that nothing more can be added”? Or are you at the beginning of the road, or halfway along it? What would you say? Now, if he says… After all, is he one of the people of knowledge (ahl al-dhikr) or isn't he?",
+   "terms": [
+    "أهل الذكر"
+   ]
+  },
+  {
+   "start": 1500.54,
+   "end": 1502.54,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“So ask the people of knowledge.” [al-Nahl 16:43]",
+   "terms": [
+    "أهل الذكر"
+   ]
+  },
+  {
+   "start": 1502.54,
+   "end": 1515.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is indeed one of the people of knowledge, my friend. If he says, “We have reached” what? “The very end of the road,” then who is right? Quantum mechanics. And who isn't?",
+   "terms": [
+    "أهل الذكر",
+    "ميكانيك الكم"
+   ]
+  },
+  {
+   "start": 1515.54,
+   "end": 1516.54,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Einstein.",
+   "terms": [
+    "إنشتاين"
+   ]
+  },
+  {
+   "start": 1516.54,
+   "end": 1527.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Einstein. But if he says, “No, my friend, we are at the beginning of the road. There are a great many laws we still know nothing about,” and so on and so forth, then who might be right? Who might be right?",
+   "terms": [
+    "القوانين"
+   ]
+  },
+  {
+   "start": 1527.54,
+   "end": 1528.54,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Einstein.",
+   "terms": [
+    "إنشتاين"
+   ]
+  },
+  {
+   "start": 1528.54,
+   "end": 1546.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Einstein. Come back with me once again to his book al-Tasmim al-'Azim. What are the questions that occupy every human being? Pay close attention. He says, “People usually ask…” This is on page thirteen of his book, my dear friends.",
+   "terms": [
+    "إنشتاين",
+    "التصميم العظيم"
+   ]
+  },
+  {
+   "start": 1546.54,
+   "end": 1567.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“People usually ask a number of questions, such as these. How can we understand the world in which we find ourselves? How does the universe behave? What is the nature of reality? Where did all this come from? Did the universe need a creator?”",
+   "terms": [
+    "العالم",
+    "الكون",
+    "حقيقة الواقع",
+    "خالق"
+   ]
+  },
+  {
+   "start": 1567.54,
+   "end": 1583.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Most of us…” Unless, of course, someone has no reason ('aql). He says “most of us,” meaning that there is a minority who do not think. Now, do these people have reason or don't they? Otherwise, what about a person who respects himself? He cannot possibly refrain from thinking.",
+   "terms": [
+    "العقل"
+   ]
+  },
+  {
+   "start": 1583.54,
+   "end": 1601.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Most of us spend our time worrying about these questions.” Rest assured, even if someone puts on a show of saying, “No, I am certain,” you can be sure that he is not certain. He deludes himself into thinking that he is certain.",
+   "terms": [
+    "متيقن"
+   ]
+  },
+  {
+   "start": 1601.54,
+   "end": 1621.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But all of us worry about them some of the time.” And we may arrive at what? At certainty (yaqin). “This book aims to present the answers dictated by contemporary discoveries and modern scientific theories.”",
+   "terms": [
+    "اليقين",
+    "الاكتشافات العصرية",
+    "النظريات العلمية الحديثة"
+   ]
+  },
+  {
+   "start": 1621.54,
+   "end": 1641.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It also leads us to a new picture of the universe.” Where does this new picture come from? Where? This new picture derives, first, from the theory of quantum mechanics and, second, from our lack of knowledge of the laws governing black holes, and so on and so forth.",
+   "terms": [
+    "الكون",
+    "نظرية ميكانيك الكم",
+    "الثقوب السود"
+   ]
+  },
+  {
+   "start": 1641.54,
+   "end": 1661.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we have a picture and information that give us a different view of the universe, one that neither Newton nor Einstein had. He says, “It differs entirely from that traditional picture. It even differs from the picture we might have drawn only a decade or two ago.”",
+   "terms": [
+    "نيوتن",
+    "إنشتاين",
+    "الصورة التقليدية",
+    "الكون"
+   ]
+  },
+  {
+   "start": 1661.54,
+   "end": 1678.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Yet we can trace the earliest outlines of this new understanding back nearly a century.” As we said, when did the theory of quantum mechanics begin? In 1900. So how long has it been, my friend? A century, my friend.",
+   "terms": [
+    "نظرية ميكانيك الكم"
+   ]
+  },
+  {
+   "start": 1678.54,
+   "end": 1698.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“According to the traditional conception of the universe, bodies move along precisely determined paths and histories.” That is, both position and time can be determined. “We can therefore determine their exact position at every moment in time.” This was the generally accepted view.",
+   "terms": [
+    "المفهوم التقليدي",
+    "المكان",
+    "الزمان",
+    "الموضع"
+   ]
+  },
+  {
+   "start": 1698.54,
+   "end": 1714.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is also what Einstein's theory entails. Why? Because the past, the present and the future constitute a single existent (mawjud), my friend. We can therefore specify, “Here is its position, and here is its velocity.”",
+   "terms": [
+    "نظرية إنشتاين",
+    "الماضي والحاضر والمستقبل",
+    "موجود واحد",
+    "السرعة"
+   ]
+  },
+  {
+   "start": 1714.54,
+   "end": 1735.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Although this explanation serves well enough for everyday purposes” — it is useful for ordinary matters — “in the 1930s it became apparent that this classical picture could not explain the seemingly strange behavior observable at the atomic and subatomic levels.”",
+   "terms": [
+    "الصورة الكلاسيكية",
+    "المستويات الذرية",
+    "ما دون الذرية"
+   ]
+  },
+  {
+   "start": 1735.54,
+   "end": 1751.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This emerged through the theories of quantum mechanics, which, as we said, study the forces at the atomic and subatomic levels. “Instead, it became necessary to adopt a different framework called quantum physics.”",
+   "terms": [
+    "ميكانيك الكم",
+    "الذرة",
+    "ما دون الذرة",
+    "فيزياء الكم"
+   ]
+  },
+  {
+   "start": 1751.54,
+   "end": 1766.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Quantum theory ultimately proved remarkably accurate in its predictions of events occurring at these levels.” He goes on to say, my friend, “Until the advent of modern physics…”",
+   "terms": [
+    "نظرية الكم",
+    "الفيزياء الحديثة"
+   ]
+  },
+  {
+   "start": 1766.54,
+   "end": 1787.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It was generally believed that it was possible to acquire every kind of knowledge about the world.” We could arrive at the natural and material truths about the world in what manner? Say it with me. In what manner? Deterministically!",
+   "terms": [
+    "المعارف",
+    "الحقائق الطبيعية والمادية",
+    "العالم",
+    "حتمي"
+   ]
+  },
+  {
+   "start": 1787.54,
+   "end": 1801.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was how we conceived of things. From Newton, indeed from Aristotle and Plato, down to our own day. “Things are as they appear to be, just as we perceive them.”",
+   "terms": [
+    "نيوتن",
+    "أرسطو",
+    "أفلاطون"
+   ]
+  },
+  {
+   "start": 1801.54,
+   "end": 1817.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But this astonishing success of modern physics, founded on concepts…” As concepts, has it demonstrated to us that this is possible or impossible? Now then, very good. Back when you used to maintain what?",
+   "terms": [
+    "الفيزياء الحديثة",
+    "مفاهيم"
+   ]
+  },
+  {
+   "start": 1817.54,
+   "end": 1835.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Say it with me. What did you used to maintain? That the Earth was stationary? That it was the center of the world, or that it revolved around something else? Which was it? What did people formerly believe the Earth to be?",
+   "terms": [
+    "الأرض",
+    "مركز العالم"
+   ]
+  },
+  {
+   "start": 1835.54,
+   "end": 1837.54,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The center of the world.",
+   "terms": [
+    "مركز العالم"
+   ]
+  },
+  {
+   "start": 1837.54,
+   "end": 1839.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The center of the world. Everything revolved around what?",
+   "terms": [
+    "مركز العالم"
+   ]
+  },
+  {
+   "start": 1839.54,
+   "end": 1840.54,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Around the Earth.",
+   "terms": [
+    "الأرض"
+   ]
+  },
+  {
+   "start": 1840.54,
+   "end": 1856.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Around the Earth, until Copernicus came along, my friend. Isn't that so? Isn't that so? And that the human being is the noblest of all the beings God has created.",
+   "terms": [
+    "كوبرنيكس",
+    "الإنسان",
+    "أشرف الموجودات"
+   ]
+  },
+  {
+   "start": 1856.54,
+   "end": 1870.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then along came, as we would put it, my friend — who came along? Darwin. He gave us a blow to the head like this and said, “What are you making such a fuss about yourselves for? Where did you come from, after all? From apes, my friend.”",
+   "terms": [
+    "داروين",
+    "القرود"
+   ]
+  },
+  {
+   "start": 1870.54,
+   "end": 1885.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't mean to say that this is correct, but what did it affect? The entire system. I don't mean to say that this is right or that is wrong. But what about this change? What is it? Say it with me. Is it fixed, or is it ongoing? Well?",
+   "terms": [
+    "المنظومة",
+    "التغيير"
+   ]
+  },
+  {
+   "start": 1885.54,
+   "end": 1890.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are these propositions we believe in fixed or subject to change?",
+   "terms": [
+    "القضايا"
+   ]
+  },
+  {
+   "start": 1890.54,
+   "end": 1891.54,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Subject to change.",
+   "terms": [
+    "متغيرة"
+   ]
+  },
+  {
+   "start": 1891.54,
+   "end": 1905.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are changing. Now, what else did Freud do? Let's leave that aside. Freud, I don't know what he did to us or where he took us. “In the history of science, we have discovered a succession of ever better theories and models.”",
+   "terms": [
+    "فرويد",
+    "تاريخ العلم",
+    "النظريات",
+    "النماذج"
+   ]
+  },
+  {
+   "start": 1905.54,
+   "end": 1922.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What have we found? Has science come to a standstill, or what? Well? It keeps going. “From Plato to Newton's classical theory, to the modern theories of the quantum.” Here is the central question.",
+   "terms": [
+    "أفلاطون",
+    "نيوتن",
+    "النظرية الكلاسيكية",
+    "النظريات الحديثة للكم"
+   ]
+  },
+  {
+   "start": 1922.54,
+   "end": 1943.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it is natural to ask…” Now, my friend, at the end of the twentieth century and the beginning of the twenty-first, what laws have we arrived at? The theories of quantum mechanics. We said, “Praise be to God, Lord of the worlds. We have investigated the matter so thoroughly that nothing more can be added.”",
+   "terms": [
+    "ميكانيك الكم",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 1943.54,
+   "end": 1959.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hawking, what do you say? Look, this is how a person who respects himself and respects his discipline speaks. He says, “Will this sequence…” Meaning the sequence of advances in knowledge in the natural sciences.",
+   "terms": [
+    "هوكينغ",
+    "التطور",
+    "المعرفة",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 1959.54,
+   "end": 1976.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Leave aside the humanities and the religious sciences. Leave them aside. They are of no concern to us here. “Will this sequence inevitably reach an endpoint, the ultimate theory of the universe?” That would mean we had discovered all the laws of the universe.",
+   "terms": [
+    "العلوم الإنسانية",
+    "العلوم الدينية",
+    "النظرية النهائية للكون",
+    "قوانين الكون"
+   ]
+  },
+  {
+   "start": 1976.54,
+   "end": 1988.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“A theory that will encompass all the forces and predict every observation we could possibly make?” That means determinism!",
+   "terms": [
+    "القوى",
+    "حتمية"
+   ]
+  },
+  {
+   "start": 1988.54,
+   "end": 2005.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Will it? Because if you could discover all the laws, you could say, “If such and such and such occur, then such and such will occur” — how? How? Necessarily! Is this a denial of causality or an application of the law of causality?",
+   "terms": [
+    "القوانين",
+    "السببية",
+    "قانون السببية"
+   ]
+  },
+  {
+   "start": 2005.54,
+   "end": 2023.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, what do these conditions produce? This causal factor (muqtadi), together with the requisite condition (shart) and the absence of an impediment ('adam al-mani'), produces what? The existent. Can we do this or can't we? “Or will we go on forever finding better theories?”",
+   "terms": [
+    "المقتضي",
+    "الشرط",
+    "عدم المانع",
+    "الموجود"
+   ]
+  },
+  {
+   "start": 2023.54,
+   "end": 2042.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Today we have reached this point. And we still don't know whether we are on the first step, with how many left to go? Ninety-nine steps, or nine hundred and ninety-nine steps. Or are we on the nine hundred and ninety-ninth step, with what still left to go? We don't know.",
+   "terms": []
+  },
+  {
+   "start": 2042.54,
+   "end": 2055.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do you stand, my friend, in relation to the whole system of the natural sciences? How much of it have you discovered? I don't know whether you're following me. Who is asking this question? A scientist, a specialist.",
+   "terms": [
+    "العلوم الطبيعية",
+    "عالم",
+    "متخصص"
+   ]
+  },
+  {
+   "start": 2055.54,
+   "end": 2066.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And one of the foremost specialists in the theories of modern physics, my friend. There is no doubt about that.",
+   "terms": [
+    "نظريات الفيزياء الحديثة"
+   ]
+  },
+  {
+   "start": 2066.54,
+   "end": 2084.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Or will we go on forever finding better theories without finding this theory that admits of no modification?” And no human being, however far he advances, can arrive at a theory about which he can say, “And now…” What? What?",
+   "terms": [
+    "النظرية",
+    "تعديلها"
+   ]
+  },
+  {
+   "start": 2084.54,
+   "end": 2097.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The last of the practitioners of independent juristic reasoning (khatimat al-mujtahidin).” There is no one after him. In physics, is there such a thing as the last of the physicists or isn't there? He says, “Without finding this theory that admits of no modification.”",
+   "terms": [
+    "خاتمة المجتهدين",
+    "الفيزياء",
+    "خاتمة الفيزيائيين"
+   ]
+  },
+  {
+   "start": 2097.54,
+   "end": 2108.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. This is his answer. It is an important and momentous question, my dear friends. “So far, we have no definite answer to this question.”",
+   "terms": []
+  },
+  {
+   "start": 2108.54,
+   "end": 2125.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As a theoretical physicist and a specialist, I cannot say that I have reached the very end of… “But we do have a candidate theory.”",
+   "terms": [
+    "عالم فيزياء نظرية",
+    "نظرية مرشحة"
+   ]
+  },
+  {
+   "start": 2125.54,
+   "end": 2137.54,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? We propose this theory. A proposal. A hypothesis (faradiyya). We hypothesize it. Now, God Almighty willing, in twenty years, in thirty years…",
+   "terms": [
+    "اقتراح",
+    "فرضية"
+   ]
+  },
+  {
+   "start": 2137.54,
+   "end": 2159.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as with relativity (nisbiyya), who proposed it or posited it? Einstein. Tens of years later, indeed, several decades later, they said that what he had said was what? Correct. Because we now have scientific instruments and scientific technology capable of proving what?",
+   "terms": [
+    "النسبية",
+    "إنشتاين",
+    "الأدوات العلمية",
+    "التكنولوجيا العلمية"
+   ]
+  },
+  {
+   "start": 2159.88,
+   "end": 2180.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That hypothesis (faradiyya). I do not know whether that is clear. From this, my dear friends, you can understand very well what we read in our previous discussion from Paul Davies's al-Ja'iza al-Kawniyya al-Kubra: Lughz Mula'amat al-Kawn lil-Hayat. What did we say there, on page thirteen, my dear friends?",
+   "terms": [
+    "الفرضية",
+    "الجائزة الكونية الكبرى",
+    "ملاءمة الكون للحياة",
+    "بول ديفيز"
+   ]
+  },
+  {
+   "start": 2180.88,
+   "end": 2202.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said, “The more pertinent question is whether the laws found in books are actually the laws of physics or whether they are our best judgments concerning the laws of physics.” Which of the two? Now, what does Hawking say? He says these are our best judgments, our best understanding of the laws of this world.",
+   "terms": [
+    "قوانين الفيزياء",
+    "الاجتهادات",
+    "هوكينغ"
+   ]
+  },
+  {
+   "start": 2202.88,
+   "end": 2221.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, everyone acknowledges that this world is governed by what? What is it? By chance or by laws? But what we know of these laws may correspond to them, and it may do what? It may fail to correspond to them.",
+   "terms": [
+    "الصدفة",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 2221.88,
+   "end": 2248.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So much for that, my dear friends. Hence you find sustained efforts to address the question of how we can bridge the gulf between Einsteinian determinism (hatmiyya) and quantum determinism, or quantum mechanics (mikanika al-kamm). We said that the latter, too, is a kind of determinism, did we not?",
+   "terms": [
+    "الحتمية الإنشتاينية",
+    "الحتمية الكمية",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 2248.88,
+   "end": 2276.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very complex books have been written in the hope that we might arrive at a theory that does what? That brings the two together. One of the most important books in this field, my dear friends, is al-Nazariyya al-Shamila: Namudhaj li-Nazariyyat Kull Shay'. Al-Nazariyya al-Shamila, a model for a theory of what? Everything.",
+   "terms": [
+    "النظرية الشاملة",
+    "نظرية كل شيء"
+   ]
+  },
+  {
+   "start": 2276.88,
+   "end": 2297.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday, one of the dear people who follow me, from Morocco or Algeria, called me, my dear fellow. His entire question was this. He said, “Our Sayyid…” I do not know, perhaps he was a Shi'i. Apparently he was a Shi'i, because he said “Our Sayyid,” and Sunnis generally do not say “Our Sayyid.” Yes, indeed. You see what I mean?",
+   "terms": [
+    "المغرب",
+    "الجزائر",
+    "الشيعة",
+    "السنة"
+   ]
+  },
+  {
+   "start": 2297.88,
+   "end": 2315.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“My only question is this. First, how do you obtain these sources? Second, how do you read them? Because we find that you take a line from page seven and connect it with a line from page seventy-five and another line from page two hundred and five.”",
+   "terms": [
+    "المصادر"
+   ]
+  },
+  {
+   "start": 2315.88,
+   "end": 2334.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“How do you connect these things? Even if you have read the book, when you read page two hundred and fifty, how do you remember the phrase you read how long ago?” Rest assured, my dear friends, do not let it occur to you that this is something extraordinary. Absolutely not. It is practice, my dear friends, practice.",
+   "terms": [
+    "ممارسة"
+   ]
+  },
+  {
+   "start": 2334.88,
+   "end": 2354.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like physical exercise, my dear fellow. If you do not exercise, you cannot reach the level of someone who lifts four hundred kilograms over what? If I were to give you twenty or fifty kilograms right now, could you lift it over your head? Could you or could you not? So what does this man do, my dear fellow, the one who lifts two hundred kilograms?",
+   "terms": [
+    "الرياضة"
+   ]
+  },
+  {
+   "start": 2354.88,
+   "end": 2373.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday, I do not know whether you were watching the weightlifting in Iran, my dear friends. A man came along, lifted two hundred and thirty-one kilograms and raised it like this! For God's sake, that means you and I and three or four others together, he could just do this and lift us! For God's sake, how is that possible?",
+   "terms": [
+    "رفع الأثقال",
+    "إيران"
+   ]
+  },
+  {
+   "start": 2373.88,
+   "end": 2388.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is practice, practice, my dear friends. It is training, exercise. But is it physical exercise or intellectual exercise? Come with me, my dear friends, to this book. In the introduction he says the following. He says, “In this book I put forward a concept…”",
+   "terms": [
+    "ممارسة",
+    "تمرين",
+    "رياضة بدنية",
+    "رياضة علمية"
+   ]
+  },
+  {
+   "start": 2388.88,
+   "end": 2409.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…that can reintroduce objective truth (al-haqiqa al-mawdu'iyya) as a tool for probing the depths of reality. I believe that this model…” That is, the theory of everything, a theory that brings together what? “This model has the capacity to take us back to a deterministic world.”",
+   "terms": [
+    "الحقيقة الموضوعية",
+    "الواقع",
+    "نظرية كل شيء",
+    "عالم حتمي"
+   ]
+  },
+  {
+   "start": 2409.88,
+   "end": 2427.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because what does quantum mechanics seek to do? It seeks to take determinism away from us. He says, “No, this theory that I am putting forward takes us back to what? To determinism once again,” although it is necessarily another instance (misdaq) of determinism. He goes on to say, and pay close attention,",
+   "terms": [
+    "ميكانيكا الكم",
+    "الحتمية",
+    "مصداق"
+   ]
+  },
+  {
+   "start": 2427.88,
+   "end": 2445.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The effort to formulate an explanation for what has remained unexplained forms part of the long quest to attain the scope of a theory of everything. What is called a theory of everything aims…” What is this theory?",
+   "terms": [
+    "تفسير",
+    "نظرية كل شيء"
+   ]
+  },
+  {
+   "start": 2445.88,
+   "end": 2460.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…to resolve the discrepancies between Einstein's relativity (nisbiyya), which explains gravity, and quantum physics (fizya' al-kamm), which deals with subatomic particles.”",
+   "terms": [
+    "النسبية",
+    "إنشتاين",
+    "الجاذبية",
+    "فيزياء الكم"
+   ]
+  },
+  {
+   "start": 2460.88,
+   "end": 2478.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do we reconcile Einstein, whose theory leads to determinism, with quantum physics, which does what? Which negates this determinism. Pay close attention. “For these two branches of our knowledge conflict with one another.”",
+   "terms": [
+    "إنشتاين",
+    "الحتمية",
+    "فيزياء الكم"
+   ]
+  },
+  {
+   "start": 2478.88,
+   "end": 2495.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“However, the different explanations offered by these two theories for the shape of space are incompatible.” Einstein is presenting an explanation of the universe, and what does the theory of quantum physics present? An explanation.",
+   "terms": [
+    "شكل الفضاء",
+    "إنشتاين",
+    "الكون",
+    "فيزياء الكم"
+   ]
+  },
+  {
+   "start": 2495.88,
+   "end": 2513.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“A theory of everything is supposed to eliminate the contradictions and encompass the concepts of quantum mechanics and general relativity (al-nisbiyya al-'amma) within one grand theory.”",
+   "terms": [
+    "نظرية كل شيء",
+    "التعارضات",
+    "ميكانيكا الكم",
+    "النسبية العامة"
+   ]
+  },
+  {
+   "start": 2513.88,
+   "end": 2531.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what, pay close attention, this is what Stephen Hawking spent perhaps the last decades of his life trying to arrive at. What is that overarching theory that does what? That removes the conflict between the one and the other?",
+   "terms": [
+    "ستيفن هوكينغ",
+    "النظرية الأم",
+    "التعارض"
+   ]
+  },
+  {
+   "start": 2531.88,
+   "end": 2551.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me to his book Tarikh Mujaz lil-Zaman, my dear friends. These are his words there. These are his words there. He says, “In any event, if we were to discover a complete theory…”",
+   "terms": [
+    "تاريخ موجز للزمان",
+    "نظرية كاملة"
+   ]
+  },
+  {
+   "start": 2551.88,
+   "end": 2572.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “complete” mean? It means a theory that governs, that puts Einstein's theory in its proper place, and quantum mechanics too, what? And encompasses them both. “Then, in time, it should be possible for every individual to understand it…”",
+   "terms": [
+    "نظرية إنشتاين",
+    "ميكانيكا الكم"
+   ]
+  },
+  {
+   "start": 2572.88,
+   "end": 2596.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…and for its understanding to extend beyond a mere handful of scientists. Then all of us, philosophers, scientists and ordinary people, will be able to contribute to the discussion of the question of why we and the universe exist.” Who brought us into existence?",
+   "terms": [
+    "فلاسفة",
+    "علماء",
+    "وجودنا",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2596.88,
+   "end": 2613.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so long as we have not arrived at that theory? It is still beyond our reach to say who brought us into existence. I do not know whether that is clear.",
+   "terms": []
+  },
+  {
+   "start": 2613.88,
+   "end": 2628.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And if we were to find the answer to that question…” Which question? The one that brings all these things together. “That would be the ultimate triumph of human reason ('aql).”",
+   "terms": [
+    "العقل البشري",
+    "الانتصار النهائي"
+   ]
+  },
+  {
+   "start": 2628.88,
+   "end": 2651.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have mentioned repeatedly that the translation… He said, “For then we would know the mind of God.” At that point we would understand that we can do what? Understand how God created this world, how He orders it and how He governs it.",
+   "terms": [
+    "عقل الإله",
+    "الله",
+    "العالم"
+   ]
+  },
+  {
+   "start": 2651.88,
+   "end": 2667.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now this very man, pay close attention to me, this man says, “I propose this theory.” Which theory? This one. He says, “So far we have no definite answer to the question.”",
+   "terms": [
+    "النظرية"
+   ]
+  },
+  {
+   "start": 2667.88,
+   "end": 2685.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But we have a candidate theory that could be the…” What kind of theory? “…the ultimate theory of everything.” A single theory capable of explaining what? Everything. “If such a theory actually exists.”",
+   "terms": [
+    "نظرية مرشحة",
+    "نظرية نهائية لكل شيء"
+   ]
+  },
+  {
+   "start": 2685.88,
+   "end": 2702.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is if we accept that such a theory exists. Otherwise, it may not exist. I am merely making a proposal, my dear fellow! History will establish it, and the sciences, technology and progress will establish whether it exists or not. What is this theory? It is what is known, my dear friends, as M-theory.",
+   "terms": [
+    "العلوم",
+    "التكنولوجيا",
+    "نظرية إم"
+   ]
+  },
+  {
+   "start": 2702.88,
+   "end": 2722.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which theory? “Im” or “Em”? This is “Em.” “M-theory is not a theory in the usual sense.” This is the one he proposes. “It is an entire family of different theories,” all under a single umbrella.",
+   "terms": [
+    "النظرية إم",
+    "عائلة كاملة من النظريات"
+   ]
+  },
+  {
+   "start": 2722.88,
+   "end": 2735.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Each of them provides a good description of the observations only within the context of certain physical situations. It bears some resemblance to a map.”",
+   "terms": [
+    "الملاحظات",
+    "الحالات الفيزيائية",
+    "الخريطة"
+   ]
+  },
+  {
+   "start": 2735.88,
+   "end": 2752.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The globe, my dear friends. Keep your mind on the example so that I can bring this idea closer to your understanding, the idea that it is a collection of what? Of theories, but what? Within a single framework and a single theory. Is the Earth spherical or not?",
+   "terms": [
+    "الكرة الأرضية",
+    "النظريات",
+    "إطار",
+    "نظرية واحدة"
+   ]
+  },
+  {
+   "start": 2752.88,
+   "end": 2769.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you wanted to make a map of it, would the map be flat or spherical? Flat, usually on a sheet of paper, my dear fellow. So how much of this globe can you show? All of it or part of it? Why?",
+   "terms": [
+    "الخريطة",
+    "الكرة الأرضية"
+   ]
+  },
+  {
+   "start": 2769.88,
+   "end": 2788.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because when you show the upper surface, what about its lower surface? Can you show it or can you not? So what must you do? You take a map from below, a map from the side, a map from the right, from the left, from the front, from the back, from above. Then you put them alongside one another and say,",
+   "terms": [
+    "السطح الأعلى",
+    "السطح الأسفل",
+    "خريطة"
+   ]
+  },
+  {
+   "start": 2788.88,
+   "end": 2808.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This is a map of what? Of the globe.” Is that not so? Is that not so? He says M-theory is like that too. It is a collection of what? Maps, so that we can arrive at the master map. Pay close attention.",
+   "terms": [
+    "الكرة الأرضية",
+    "نظرية إم",
+    "خرائط",
+    "الخريطة الأم"
+   ]
+  },
+  {
+   "start": 2808.88,
+   "end": 2824.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As is well known, no one can show the entire surface of the Earth on a single map.” He says, “It renders the regions in the far north and south… but it does not cover the poles. To draw an accurate map of the entire Earth…”",
+   "terms": [
+    "سطح الأرض",
+    "خريطة واحدة",
+    "القطبين"
+   ]
+  },
+  {
+   "start": 2824.88,
+   "end": 2842.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…a collection of maps must be used, each of which covers a…” What kind of region? “…a specific region. When the maps are fitted together, they will show the matter…” And M-theory resembles this.",
+   "terms": [
+    "مجموعة من الخرائط",
+    "منطقة محددة",
+    "النظرية إم"
+   ]
+  },
+  {
+   "start": 2842.88,
+   "end": 2861.88,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A collection of theories, but under a single map. Hence… How many minutes do we have? How much time do we have, my dear fellow? Hence a person must… By God, the very reason I present these discussions is so that one may be humble in one's pursuit of knowledge.",
+   "terms": [
+    "مجموعة النظريات",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2861.88,
+   "end": 2880.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so that, when someone arrives at something, he does not say that the truth has come to be where? In his pocket. And on the basis of this truth, what does he do? He slaughters, kills, issues legal opinions (fatawa), discredits others and pronounces them unbelievers (takfir). Why? Because he believes he has arrived at…",
+   "terms": [
+    "الحقيقة",
+    "الفتاوى",
+    "يسقط",
+    "يكفر"
+   ]
+  },
+  {
+   "start": 2880.38,
+   "end": 2896.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The truth. And this occurs not only in the religious sciences, but in the natural sciences as well. Did they not pronounce Newton an unbeliever? Did they not pronounce Galileo an unbeliever? Did they not pronounce Copernicus an unbeliever? And so on. They pronounced them unbelievers. And what did the Church do? It pronounced them unbelievers.",
+   "terms": [
+    "العلوم الدينية",
+    "العلوم الطبيعية",
+    "نيوتن",
+    "الكنيسة"
+   ]
+  },
+  {
+   "start": 2896.38,
+   "end": 2916.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, my dear friends, I would like you to consider this concern that is now troubling humanity. By troubling it, I mean that its overriding concern is this. How can we discover the code that will enable us to solve all the problems of the universe and answer all the questions?",
+   "terms": [
+    "البشرية",
+    "الشفرة",
+    "الكون"
+   ]
+  },
+  {
+   "start": 2916.38,
+   "end": 2935.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Deciphering the code of the universe. Deciphering the code of this universe. Notice what they are doing without even realizing it. A question. Keep it in mind. Who ever said that this universe has a code?",
+   "terms": [
+    "فك شفرة الكون",
+    "الشفرة"
+   ]
+  },
+  {
+   "start": 2935.38,
+   "end": 2951.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, it is his innate disposition (fitra) that tells him that this universe has what? A code. If you discover it, if you discover that law, you can come to know all its secrets. Who is it that tells man that such a thing exists? After all, has the code been discovered to date or has it not? Who, then, told you that it exists?",
+   "terms": [
+    "الفطرة",
+    "الشفرة",
+    "القانون"
+   ]
+  },
+  {
+   "start": 2951.38,
+   "end": 2969.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hawking, who told you that there exists a theory that explains everything? It is his innate disposition that tells him this. Why? Because he finds that everything rests upon wisdom (hikma), that everything rests upon law, and that everything rests upon purposeful ordering (tadbir).",
+   "terms": [
+    "هوكينغ",
+    "الفطرة",
+    "الحكمة",
+    "التدبير"
+   ]
+  },
+  {
+   "start": 2969.38,
+   "end": 2975.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed We... Well?",
+   "terms": []
+  },
+  {
+   "start": 2975.38,
+   "end": 2982.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He who gave everything its creation, then guided it.” [Ta Ha 20:50]",
+   "terms": [
+    "أعطى كل شيء خلقه",
+    "هدى"
+   ]
+  },
+  {
+   "start": 2982.38,
+   "end": 3000.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is it. Full stop. Begin a new line, my dear fellow. He proceeds instinctively in accordance with this law, namely that every created thing has what? Its own particular law. And all of them together have what?",
+   "terms": [
+    "مخلوق",
+    "القانون الخاص"
+   ]
+  },
+  {
+   "start": 3000.38,
+   "end": 3020.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not want to turn this into a Qur’anic discussion. Nor are my remarks addressed to those who believe neither in the Qur’an nor in... That is not what I am discussing. I simply want to say, look at what the Qur’an says. Look at what it says. We have read the first verse. Now turn with me to which surah? Al Imran, my dear fellow.",
+   "terms": [
+    "القرآن",
+    "الآية",
+    "آل عمران"
+   ]
+  },
+  {
+   "start": 3020.38,
+   "end": 3036.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Those who remember God standing, sitting and lying on their sides, and reflect upon the creation of the heavens and the earth. Our Lord, You have not created...” [Al Imran 3:191]",
+   "terms": [
+    "يذكرون الله",
+    "يتفكرون",
+    "خلق السماوات والأرض"
+   ]
+  },
+  {
+   "start": 3036.38,
+   "end": 3049.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it hadhihi, ‘these,’ or hadha, ‘this’? The heavens and the earth — should it be hadhihi or hadha? Which should it be? What must the pronoun refer back to? Why, then, does the Qur’an say this?",
+   "terms": [
+    "هذه",
+    "هذا",
+    "الضمير",
+    "السماوات والأرض"
+   ]
+  },
+  {
+   "start": 3049.38,
+   "end": 3070.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says this because it is one. One law. Fundamentally, a single secret governs it. To use his expression, a single code governs what? What? The entire universe. So whoever discovers it has discovered what?",
+   "terms": [
+    "قانون واحد",
+    "سر واحد",
+    "شفرة واحدة",
+    "الكون"
+   ]
+  },
+  {
+   "start": 3070.38,
+   "end": 3075.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, suppose you believe that when the Imam of the Age (Imam al-Zaman) emerges, he knows what?",
+   "terms": [
+    "إمام الزمان"
+   ]
+  },
+  {
+   "start": 3075.38,
+   "end": 3076.38,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The code.",
+   "terms": [
+    "الشفرة"
+   ]
+  },
+  {
+   "start": 3076.38,
+   "end": 3083.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That code. Then what will the entire universe be? What will it be, my dear fellow? Well?",
+   "terms": [
+    "الشفرة",
+    "الكون"
+   ]
+  },
+  {
+   "start": 3083.38,
+   "end": 3084.38,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "At his disposal.",
+   "terms": [
+    "بين يديه"
+   ]
+  },
+  {
+   "start": 3084.38,
+   "end": 3092.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It will be entirely subject to him, my dear fellow. He puts it wherever he wishes.",
+   "terms": [
+    "مسخر بين يديه"
+   ]
+  },
+  {
+   "start": 3092.38,
+   "end": 3106.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. Now, that discussion relates to the doctrine of the Mahdi (al-Mahdawiyya). Let us leave it aside. Turn with me to this introduction. It is a very valuable introduction. At the very least, if you do not have time to read the entire book, my dear fellow...",
+   "terms": [
+    "المهدوية",
+    "المقدمة"
+   ]
+  },
+  {
+   "start": 3106.38,
+   "end": 3126.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, the questions that have occupied humanity and will inevitably continue to occupy it. “This book presents a perspective on modern man's endeavor to explain the natural phenomena he encounters and to overcome the difficulties he faces.",
+   "terms": [
+    "الإنسانية",
+    "الإنسان الحديث",
+    "الظواهر الطبيعية"
+   ]
+  },
+  {
+   "start": 3126.38,
+   "end": 3146.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For there is no greater pleasure than solving the mysteries of the universe. How did it begin? How did it take shape? Why have things proceeded, and why do they continue to proceed, in this manner? What laws govern the movement of its constituent parts? What fate awaits it?",
+   "terms": [
+    "ألغاز الكون",
+    "القوانين",
+    "حركة أجزائه"
+   ]
+  },
+  {
+   "start": 3146.38,
+   "end": 3169.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are there other universes besides this universe? What is the nature of life? Does it have a purpose? Are there other lives” — hayawat is the plural of hayat, ‘life’ — “and how can we, as human beings, explain the inexplicable, where our instruments of knowledge break down?”",
+   "terms": [
+    "أكوان",
+    "طبيعة الحياة",
+    "حيوات",
+    "أدواتنا المعرفية"
+   ]
+  },
+  {
+   "start": 3169.38,
+   "end": 3190.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, when we put these questions before whom? Before mathematics, before physics, before chemistry, before the natural sciences, how does science stand? Well? It does more than stand helpless. It raises the white flag, my dear fellow.",
+   "terms": [
+    "الرياضيات",
+    "الفيزياء",
+    "الكيمياء",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 3190.38,
+   "end": 3206.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, ‘I cannot answer these questions. But I can take you into the realm of illusion, superstition and myths. Here are some suggestions for you. Perhaps one of them will turn out to be right, my dear fellow.’",
+   "terms": [
+    "الوهم",
+    "الخرافة",
+    "الأساطير"
+   ]
+  },
+  {
+   "start": 3206.38,
+   "end": 3226.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention, my dear friends. The answer is very interesting. Notice what he says. He says, “Where our instruments of knowledge break down, from mathematical equations to the laws of physics, even the principles and foundations upon which science itself rests,",
+   "terms": [
+    "أدواتنا المعرفية",
+    "المعادلات الرياضية",
+    "القوانين الفيزيائية",
+    "المبادئ والأسس"
+   ]
+  },
+  {
+   "start": 3226.38,
+   "end": 3245.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "as happens in black holes” — all our rules are incapable of explaining them — “or at the moment preceding the Big Bang.” From the Big Bang to the present day, what have we discovered? The laws. And even in this we are only at the beginning of the road.",
+   "terms": [
+    "الثقوب السوداء",
+    "الانفجار العظيم",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 3245.38,
+   "end": 3263.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what existed before the Big Bang? He says, what happens to science? It is helpless. “Human consciousness may regress.” It retreats. To what does it retreat? “To the stage of imagination (takhayyul), mental conception (tasawwur) and imagining things to be so (tawahhum).”",
+   "terms": [
+    "الوعي البشري",
+    "التخيل",
+    "التصور",
+    "التوهم"
+   ]
+  },
+  {
+   "start": 3263.38,
+   "end": 3280.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what does he start claiming? Well? ‘This is how humanity was created. This is how it was created.’ Perhaps this is the very reason why the Noble Qur’an did not give a definitive judgment on these matters. Otherwise, we believe that if it had wanted to give an account of how man was created, could it have done so or could it not?",
+   "terms": [
+    "البشرية",
+    "القرآن الكريم",
+    "رأيا قاطعا",
+    "خلق الإنسان"
+   ]
+  },
+  {
+   "start": 3280.38,
+   "end": 3299.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, it could. How the universe was created — could it have done so? But what did it make its expressions? Open-ended in meaning. With every scientific theory, you ask, ‘What did the Qur’an mean?’ And what will man continue to do? Will he stand still or will he pant in pursuit of the truth? He will pant in pursuit of it.",
+   "terms": [
+    "خلق الكون",
+    "مفتوحة الدلالة",
+    "نظرية علمية",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 3299.38,
+   "end": 3320.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that has become clear. He says, “This is the stage that is subject to conditioning more than it is subject to the objectivity of our consciousness, and myth may catch its breath again.” Then we have no solution left but to go where? To myth, so that we can solve... [laughs]",
+   "terms": [
+    "الشروط",
+    "موضوعية وعينا",
+    "الأسطورة"
+   ]
+  },
+  {
+   "start": 3320.38,
+   "end": 3341.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And myth may catch its breath again after its long spell of panting under the blows of science...” Then, “under the blows of science that have followed one another over thousands of years. But science remains and will continue to be a beacon for our human consciousness.”",
+   "terms": [
+    "الأسطورة",
+    "العلم",
+    "وعينا الإنساني"
+   ]
+  },
+  {
+   "start": 3341.38,
+   "end": 3353.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have no other solution. We cannot say, ‘Since science has proved incapable, let us set science aside.’ We must continue. What else are we to do? What comes next, my dear fellow?",
+   "terms": [
+    "العلم"
+   ]
+  },
+  {
+   "start": 3353.38,
+   "end": 3375.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It will continue to be a beacon guiding our human consciousness toward a human knowledge that elevates us and fulfills our aspirations for a life worthy of the miracle of our existence (wujud) as living creatures that, to this day, are capable of reshaping the world in which they live.",
+   "terms": [
+    "وعينا الإنساني",
+    "معرفة بشرية",
+    "معجزة وجودنا",
+    "مخلوقات حية"
+   ]
+  },
+  {
+   "start": 3375.38,
+   "end": 3388.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this book, the author attempts to answer these questions by drawing upon the latest theories of human knowledge, represented by information theory.”",
+   "terms": [
+    "المعرفة الإنسانية",
+    "نظرية المعلومات"
+   ]
+  },
+  {
+   "start": 3388.38,
+   "end": 3395.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, after that, if there is time tomorrow, God willing, we shall see whether they succeeded in doing so or whether they did not.",
+   "terms": []
+  },
+  {
+   "start": 3395.38,
+   "end": 3397.38,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3397.38,
+   "end": 3405.72,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Water splashing and birds calling]",
+   "terms": []
+  }
+ ]
+}

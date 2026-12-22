@@ -1,0 +1,2241 @@
+{
+ "id": "w0Y6t-fxwcc",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-21T19:18:57.686257Z",
+ "duration": 3439.06,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.692834,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T19:18:57.686257Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 720.692834,
+   "end": 1441.0075055000002,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T19:18:57.686257Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 1441.0075055000002,
+   "end": 2160.989297,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T19:18:57.686257Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 2160.989297,
+   "end": 2877.9637185,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T19:18:57.686257Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 2877.9637185,
+   "end": 3439.06,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-21T19:18:57.686257Z",
+   "problem": null,
+   "segment_count": 29
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 16.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro sound effects]",
+   "terms": []
+  },
+  {
+   "start": 16.0,
+   "end": 31.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Compassionate, the All-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 31.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, we were discussing the fourth of the approaches mentioned by the world's philosophers, going back, let us say, to Aristotle, my friends. That is, from four or five centuries before the Common Era down to the present day.",
+   "terms": [
+    "الطريق الرابع",
+    "فلاسفة العالم",
+    "أرسطو"
+   ]
+  },
+  {
+   "start": 58.0,
+   "end": 89.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, my dear friends, many of these approaches did not originate with Muslim philosophers or Muslim theologians (mutakallimun). They are also found among Christian theologians, Jewish theologians, or philosophers who subscribe to neither Christianity nor Judaism nor Islam, but who believe that rational argument (al-dalil al-'aqli) leads them to establish the existence (wujud) of a deity.",
+   "terms": [
+    "فلاسفة المسلمين",
+    "متكلمي المسلمين",
+    "الدليل العقلي",
+    "وجود الإله"
+   ]
+  },
+  {
+   "start": 89.0,
+   "end": 110.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, this must be clear. Consequently, this classification is not confined to the sphere of Islamic Sacred Law (Shari'a), the Islamic religion, Judaism, or Christianity. No, no. It is general, my dear friends. Later I shall explain the classification, and if time permits, I shall present a summary.",
+   "terms": [
+    "التصنيف",
+    "الشريعة الإسلامية",
+    "اليهودية",
+    "المسيحية"
+   ]
+  },
+  {
+   "start": 110.0,
+   "end": 130.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This fourth approach, my dear friends, is known as intelligent design (al-tasmim al-dhaki), the argument from order (burhan al-nazm), the argument from perfection of workmanship (dalil al-itqan), or the final cause (al-'illa al-gha'iyya). Call it whatever you wish.",
+   "terms": [
+    "التصميم الذكي",
+    "برهان النظم",
+    "دليل الإتقان",
+    "العلة الغائية"
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 147.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is among the most widespread and widely employed approaches, in both the West and the East, among Muslims and non-Muslims alike, my dear friends.",
+   "terms": [
+    "الطرق",
+    "مسلمين",
+    "غير مسلمين"
+   ]
+  },
+  {
+   "start": 147.0,
+   "end": 166.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, some have claimed that the Noble Qur'an has drawn upon no other argument to establish God's existence as extensively as it has drawn upon the argument from what? From order, wisdom (hikma), purpose (ghaya), and an objective.",
+   "terms": [
+    "القرآن الكريم",
+    "إثبات وجود الله",
+    "النظم والحكمة",
+    "الغاية والهدف"
+   ]
+  },
+  {
+   "start": 166.0,
+   "end": 184.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The martyred Sayyid (may God sanctify his soul), at the end of al-Usus al-Mantiqiyya lil-Istiqra', uses the following words, my dear friends. You can consult them on page 579. These are his words.",
+   "terms": [
+    "السيد الشهيد",
+    "الأسس المنطقية للاستقراء"
+   ]
+  },
+  {
+   "start": 184.0,
+   "end": 207.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The fact is that the logical foundations upon which all scientific inferences rest” — meaning in the experimental and natural sciences — “which are derived from observation and experimentation, are” — these very logical foundations — “the same logical foundations upon which rests the inference”",
+   "terms": [
+    "الأسس المنطقية",
+    "الاستدلالات العلمية",
+    "العلوم التجريبية والطبيعية",
+    "الملاحظة والتجربة"
+   ]
+  },
+  {
+   "start": 207.0,
+   "end": 225.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“that establishes the existence of a Maker who governs this world.” Look at his wording. He is not seeking to establish God as such. What is he seeking to establish? A Maker who governs (sani' mudabbir).",
+   "terms": [
+    "الصانع المدبر",
+    "إثبات الصانع",
+    "الله"
+   ]
+  },
+  {
+   "start": 225.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By what means? What is the approach? Pay close attention. “Through the manifestations of wisdom and governance (tadbir) that characterize the world.” Which argument is this, my dear friends? Which approach? This is the approach of order, the approach of wisdom, the approach of governance, the approach of a rationally intelligible purpose.",
+   "terms": [
+    "مظاهر الحكمة والتدبير",
+    "النظم",
+    "الحكمة",
+    "الغاية المعقولة"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not the argument proceeding from a rational principle, or the argument from innate disposition (fitra), the innate disposition bestowed by God, or the argument according to which we proceed from conception (tasawwur) to what? To assent (tasdiq). No, no, absolutely not.",
+   "terms": [
+    "المبدأ العقلي",
+    "الدليل الفطري",
+    "التصور",
+    "التصديق"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 283.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For this inference, like any other scientific inference, is inductive (istiqra'i) in nature.” That is, establishing the proposition in question. Consequently, the martyred Sayyid does not believe that this argument is based on purely rational, philosophical proofs. It is an inductive argument.",
+   "terms": [
+    "الاستدلال العلمي",
+    "استقرائي",
+    "أدلة عقلية فلسفية محضة",
+    "برهان استقرائي"
+   ]
+  },
+  {
+   "start": 283.0,
+   "end": 303.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Man, then, faces two alternatives,” and so on, until he comes to this passage. “The Noble Qur'an, as the culminating formulation of the heavenly religions, was destined to begin fulfilling its religious role as humanity began to aspire to scientific knowledge.”",
+   "terms": [
+    "القرآن الكريم",
+    "الصيغة الخاتمة",
+    "أديان السماء",
+    "العلم"
+   ]
+  },
+  {
+   "start": 303.0,
+   "end": 319.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we said was one of the most important characteristics of this argument. The interweaving of what? Philosophical inquiry with scientific inquiry. He says this because humanity had attained advanced levels of scientific knowledge.",
+   "terms": [
+    "البحث الفلسفي",
+    "البحث العلمي",
+    "العلم"
+   ]
+  },
+  {
+   "start": 319.0,
+   "end": 338.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And to engage with a humanity that had begun to build its knowledge on the basis of science and experimentation, and to determine its position in every field through this knowledge.” Including what? Establishing the existence of a deity, or establishing the existence of a Maker who governs.",
+   "terms": [
+    "العلم والتجربة",
+    "المعرفة",
+    "وجود الإله",
+    "الصانع المدبر"
+   ]
+  },
+  {
+   "start": 338.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It was therefore natural for the Qur'an to turn to the argument from intention (qasd) and wisdom.” Intention. What do we call this? What? Intelligent design. That is, it proceeds from an agent who exercises choice (mukhtar), rather than from blind matter. “To intention and wisdom.”",
+   "terms": [
+    "دليل القصد والحكمة",
+    "التصميم الذكي",
+    "مختار",
+    "مادة عمياء"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 380.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, this argument does more than establish the existence of a deity. It also establishes that He is what? Wise. And it establishes that He is what? Knowing, powerful, hearing, seeing, and possessed of free choice. “As the argument that exemplifies the true methodology of scientific inference.”",
+   "terms": [
+    "حكيم",
+    "عالم",
+    "مختار",
+    "الاستدلال العلمي"
+   ]
+  },
+  {
+   "start": 380.0,
+   "end": 395.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This is in addition to the fact that…” Now pay attention. “And to give it preference over all the other philosophical formulations of the argument for the existence of God Most High.” This is what the martyred Sayyid believes.",
+   "terms": [
+    "الصيغ الفلسفية",
+    "الاستدلال على وجود الله",
+    "السيد الشهيد"
+   ]
+  },
+  {
+   "start": 395.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He believes that the best formulation of the argument for God's existence is which approach, my dear friends? The fourth approach. “This is in addition to the fact that the empirical argument (al-dalil al-tajribi) for God's existence is more readily accessible to ordinary human understanding.”",
+   "terms": [
+    "الطريق الرابع",
+    "الدليل التجريبي",
+    "وجود الله",
+    "الفهم البشري العام"
+   ]
+  },
+  {
+   "start": 411.0,
+   "end": 431.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I said it is more widespread. Everyone can, in the course of his life, look at what? At some part of this world and discover in it governance, wisdom, perfection of workmanship, and so on and so forth.",
+   "terms": [
+    "التدبير",
+    "الحكمة",
+    "إتقان الصنع"
+   ]
+  },
+  {
+   "start": 431.0,
+   "end": 451.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And is better able to fill the human heart…” He says this is better suited to bringing a person to believe. My dear friends, God willing, I shall explain later that empirical, sensory matters are fundamentally better able to do what? To convince a person.",
+   "terms": [
+    "وجدان الإنسان",
+    "الأمور التجريبية الحسية",
+    "إقناع الإنسان"
+   ]
+  },
+  {
+   "start": 451.0,
+   "end": 467.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "More so than what kinds of matters? Purely rational, abstract, theoretical matters. Why? Because these things are perceptible to the senses. He sees them right before him. That settles it.",
+   "terms": [
+    "العقلية التجريدية المحضة",
+    "النظرية",
+    "محسوسة"
+   ]
+  },
+  {
+   "start": 467.0,
+   "end": 491.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, God willing, when we subsequently discuss the classifications, we shall explain the differences between the rational argument and what other argument? The empirical argument. This is one of the most important differences. He says, “with faith than philosophical demonstrations cast in abstract theoretical formulations, whose influence is largely confined to the minds and thoughts of philosophers.”",
+   "terms": [
+    "الدليل العقلي",
+    "الدليل التجريبي",
+    "البراهين الفلسفية",
+    "الصيغ النظرية المجردة"
+   ]
+  },
+  {
+   "start": 491.0,
+   "end": 508.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very good. As they say, these are not mutually exclusive (mani'at al-jam'), my friends. What objection could there be to one approach being suitable for one group, another for another group, and the gnostics ('urafa') having yet another approach, and so on and so forth?",
+   "terms": [
+    "مانعة الجمع",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 508.0,
+   "end": 525.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God has never said, “I want you to reach Me exclusively by this approach.” He said, “What matters is that you reach” whom? “Me.” That you reach Him. Now you may be able to reach Him through mystical gnosis ('irfan) and unveiling (kashf), while someone else reaches Him through what? Through intention and wisdom.",
+   "terms": [
+    "العرفان",
+    "الكشف",
+    "القصد والحكمة"
+   ]
+  },
+  {
+   "start": 525.0,
+   "end": 541.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another through what? Contingency and necessity (al-imkan wa-l-wujub). A fourth through dependence and self-sufficiency (al-faqr wa-l-ghina). A fifth through conception and assent. And a sixth, a seventh, a tenth, a twentieth, a hundredth, my friends. God willing, we shall discuss this later.",
+   "terms": [
+    "الإمكان والوجوب",
+    "الفقر والغنى",
+    "التصور والتصديق"
+   ]
+  },
+  {
+   "start": 541.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who says we must restrict it, saying that either a person takes this particular approach or it will not be accepted from him? No, no, absolutely not. In fact, my dear friends, a person may come to believe in the existence of an extraordinary power that governs things without possessing any proof. Does this happen or does it not, my dear friend?",
+   "terms": [
+    "إيمان",
+    "قوة خارقة مدبرة",
+    "دليل"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 583.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How many instances of this does one encounter in life? In fact, ninety percent of humanity is like this. A person believes in God's existence. If you ask him, “Do you have a proof?” he replies, “I have no proof.” He says, “My friend, such and such a thing happened to me. If God did not exist, how could I have…?” Some personal experience he underwent became, for him, evidence of what? Of His existence. What objection is there? Let it be so.",
+   "terms": [
+    "وجود الله",
+    "دليل",
+    "قضية شخصية"
+   ]
+  },
+  {
+   "start": 583.0,
+   "end": 600.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, a number of eminent scholars have mentioned that there are multiple approaches and that some of these approaches are personal. Such as what? They say, for instance, the answering of supplication (istijabat al-du'a). A person raises his hands, my friends, saying, “O God…” And after a while his supplication is answered.",
+   "terms": [
+    "الأعلام",
+    "طرق شخصية",
+    "استجابة الدعاء"
+   ]
+  },
+  {
+   "start": 600.0,
+   "end": 616.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “God exists.” You tell him… He replies, “Well, if these are natural laws, natural laws could never have done this for me. So there must be a power of what kind? An extraordinary power.” The answering of supplication. Deliverance from what? From a predicament, my friends. This is one approach.",
+   "terms": [
+    "قوانين طبيعية",
+    "قوة خارقة",
+    "استجابة الدعاء",
+    "الخلاص من مأزق"
+   ]
+  },
+  {
+   "start": 616.0,
+   "end": 623.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "So the one thing that is exempted from the need for proof is God Himself? That is, even without proof one can…",
+   "terms": [
+    "دلیل",
+    "خدا"
+   ]
+  },
+  {
+   "start": 623.0,
+   "end": 639.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rest assured, rest assured, that is indeed the case. God willing, as I said, later we shall… Some people say, “Sayyid, get into the arguments themselves.” No, my dear friend, this classification of the arguments is very important, so that you know by which approach, by which approach.",
+   "terms": [
+    "تصنيف الأدلة",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 639.0,
+   "end": 660.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mr. Mutahhari, my friends, the words of Mutahhari, the martyr Mutahhari. The previous speaker was the martyr al-Sadr. This is the martyr Mutahhari, my friends, in Majmu'at al-Athar, volume one, my dear friends, on page 537. He says, “The argument from order,” or what we have called intelligent design,",
+   "terms": [
+    "الشهيد المطهري",
+    "الشهيد الصدر",
+    "مجموعة الآثار",
+    "برهان النظم"
+   ]
+  },
+  {
+   "start": 660.0,
+   "end": 676.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“is the simplest and most generally accessible argument advanced for the existence of God.” The easiest approach and the most what? The most widely accessible approach. Why? Why?",
+   "terms": [
+    "برهان نظم",
+    "وجود خداوند",
+    "أسهل طريق",
+    "أوسع طريق"
+   ]
+  },
+  {
+   "start": 676.0,
+   "end": 694.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mind you, it is not the most rigorous approach. I do not agree that it is what? The most rigorous approach, the most profound approach. No, no, no, no. The most what? The most widely accessible approach. Because you can engage with it directly.",
+   "terms": [
+    "أتقن طريق",
+    "أعمق طريق",
+    "أوسع طريق"
+   ]
+  },
+  {
+   "start": 694.0,
+   "end": 710.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "People in general can engage with it. “It is the argument from order. The Noble Qur'an presents the beings of the world as signs (ayat),”",
+   "terms": [
+    "برهان نظم",
+    "قرآن کریم",
+    "موجودات جهان",
+    "آیات"
+   ]
+  },
+  {
+   "start": 710.0,
+   "end": 714.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "meaning indications, “and tokens.” Is that clear? He says that it always says,",
+   "terms": [
+    "علائم",
+    "نشانه‌ها"
+   ]
+  },
+  {
+   "start": 714.0,
+   "end": 717.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And among His signs…” [al-Rum 30:20] “And among His signs…” [al-Rum 30:21]",
+   "terms": [
+    "ومن آياته"
+   ]
+  },
+  {
+   "start": 717.0,
+   "end": 720.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that all these are indications that lead us to what?",
+   "terms": [
+    "علائم"
+   ]
+  },
+  {
+   "start": 720.69,
+   "end": 724.69,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“And in everything there is a sign of Him.”",
+   "terms": [
+    "آية"
+   ]
+  },
+  {
+   "start": 724.69,
+   "end": 750.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is commonly said that the order and organization of things are evidence that an ordering force is at work. What does this order, this wisdom, call for the existence of? It necessarily entails the existence of a wise being and the existence of what? An orderer. There is a distinction here that I shall explain later, God willing.",
+   "terms": [
+    "النظم",
+    "الحكمة",
+    "حكيم",
+    "ناظم"
+   ]
+  },
+  {
+   "start": 750.69,
+   "end": 778.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, my dear friends, virtually all those who have sought to cast doubt on the existence (wujud) of God have subjected which argument to detailed scrutiny? The argument from design (burhan al-nazm). I wonder whether that is clear. That is why, God willing, we shall examine it as thoroughly as we can. At the very least, we shall examine their objections.",
+   "terms": [
+    "وجود الله",
+    "برهان النظم",
+    "إشكالات"
+   ]
+  },
+  {
+   "start": 778.69,
+   "end": 805.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the most important figures to have undertaken a detailed investigation and raised numerous objections to the argument from design, my dear friends, was David Hume. David Hume is reckoned among the very first rank of Western philosophers, for philosophers, too, have their different ranks.",
+   "terms": [
+    "ديفيد هيوم",
+    "برهان النظم",
+    "فلاسفة الغرب"
+   ]
+  },
+  {
+   "start": 805.69,
+   "end": 826.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does this man rank? Among the very first rank of Western philosophers. His ideas have three distinguishing characteristics. The first is the clarity with which he presents his ideas. That is how they came to circulate so widely, my dear friend.",
+   "terms": [
+    "ديفيد هيوم",
+    "فلاسفة الغرب",
+    "الوضوح"
+   ]
+  },
+  {
+   "start": 826.69,
+   "end": 849.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this, my dear friends, is among the advantages and dangers of clear exposition. Its advantage is that you can understand him. Its disadvantages? The general public, my dear friends. If someone speaks the way the eminent scholar al-Damad does in al-Qabasat, well, nobody understands him, my dear friends.",
+   "terms": [
+    "البيان الواضح",
+    "عوام الناس",
+    "المحقق الداماد",
+    "القبسات"
+   ]
+  },
+  {
+   "start": 849.69,
+   "end": 867.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, in all honesty before God, however much philosophy people study, which book do they leave unread? Al-Qabasat. Why? Because it is incomprehensible. It is incomprehensible! Yet they read the Bidaya, the Nihaya, the Asfar and the Manzuma, because they can understand them.",
+   "terms": [
+    "القبسات",
+    "بداية",
+    "نهاية",
+    "أسفار"
+   ]
+  },
+  {
+   "start": 867.69,
+   "end": 887.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was the first characteristic? Clarity of exposition. That is why his ideas spread so widely throughout Europe, and indeed beyond Europe as well. The second characteristic is that he is a logician of the first order. When he embraces an idea, he follows it through to its very last implications.",
+   "terms": [
+    "الوضوح",
+    "منطقي",
+    "لوازم"
+   ]
+  },
+  {
+   "start": 887.69,
+   "end": 910.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He does not stop halfway. If the implications lead him to zero, where does he end up? You and I sometimes embrace an idea, but when you tell someone, “Well, this implies such and such, and that in turn implies such and such, and that implies such and such,” he says, “Oh, give us a break! Just let us…” I wonder whether that is clear.",
+   "terms": [
+    "اللوازم"
+   ]
+  },
+  {
+   "start": 910.69,
+   "end": 934.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whose thinking is this characteristic of? David Hume's. When he commits himself to something logically, he follows it through to the very last of its what? Its implications. And what did this lead him to? The third characteristic, namely that he is the foremost of the skeptics (al-shakkakin), my dear friends, in recent centuries.",
+   "terms": [
+    "ديفيد هيوم",
+    "لوازمه",
+    "إمام الشكاكين"
+   ]
+  },
+  {
+   "start": 934.69,
+   "end": 954.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If in earlier times we had Fakhr al-Razi and so-and-so and others of that sort, of this man they say that the third stage, the profoundest and most rigorous stage of skepticism (tashkik) in the West, had its foundations laid by whom? David Hume, my dear friends.",
+   "terms": [
+    "الفخر الرازي",
+    "التشكيك",
+    "ديفيد هيوم"
+   ]
+  },
+  {
+   "start": 954.69,
+   "end": 975.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, generally speaking, where do the doubts raised about religious, ethical and philosophical questions have their origins? In the thought of David Hume. Yet although this man is a skeptic, he is a relative skeptic, not an absolute skeptic.",
+   "terms": [
+    "القضايا الدينية",
+    "القضايا الأخلاقية",
+    "ديفيد هيوم",
+    "شكاك نسبي"
+   ]
+  },
+  {
+   "start": 975.69,
+   "end": 995.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For skeptics fall into two categories. One category calls everything into question, even the principles of mathematics, even the principles of logic, to say nothing of ethical and religious principles, and so forth.",
+   "terms": [
+    "المشككين",
+    "القواعد الرياضية",
+    "القواعد المنطقية",
+    "القواعد الأخلاقية"
+   ]
+  },
+  {
+   "start": 995.69,
+   "end": 1011.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other category accepts—pay close attention—accepts certainty (yaqin) in mathematics and logic, but calls matters of religion and ethics into question. David Hume belongs to this second category, not the first. Yes?",
+   "terms": [
+    "اليقين",
+    "الرياضيات",
+    "المنطق",
+    "ديفيد هيوم"
+   ]
+  },
+  {
+   "start": 1011.69,
+   "end": 1032.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does he accept certainty? Only in mathematical and logical propositions. Take a proposition such as “God exists.” He says this is neither mathematical nor what? Nor logical. This is a religious proposition. Goodness and badness (al-husn wa-l-qubh)—what kind of question is that? An ethical one. And so on.",
+   "terms": [
+    "القضايا الرياضية",
+    "القضايا المنطقية",
+    "الله موجود",
+    "الحسن والقبح"
+   ]
+  },
+  {
+   "start": 1032.69,
+   "end": 1055.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, my dear friends, we need to dwell on this fourth approach, particularly the objections he raised against the argument from design. For which argument did he single out? He said, “Which is one of the most important arguments advanced by religious believers?” The argument from design. So he began…",
+   "terms": [
+    "الطريق الرابع",
+    "برهان النظم",
+    "المتدينين"
+   ]
+  },
+  {
+   "start": 1055.69,
+   "end": 1076.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the martyred Sayyid (may God Most High have mercy on him) wrote his book al-Usus al-Mantiqiyya precisely because one of the most important things that prompted him to do so was whose objections? David Hume's objections to the argument from design. That is why he focused on what? On establishing the argument from design.",
+   "terms": [
+    "السيد الشهيد",
+    "الأسس المنطقية",
+    "ديفيد هيوم",
+    "برهان النظم"
+   ]
+  },
+  {
+   "start": 1076.69,
+   "end": 1097.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in all honesty before God, some of my dear friends say, “Sayyid, cut it short, cut it short!” What are we to cut out of all this? If you want a scholarly investigation, a proper investigation… If you want a pulpit discourse, then yes, I can mount the pulpit and say, “These people are such and such, these people haven't understood a thing, their eyes are such and such…” That would cease to be a scholarly investigation. What would it become?",
+   "terms": [
+    "بحثا علميا",
+    "بحثا منبريا",
+    "المنبر"
+   ]
+  },
+  {
+   "start": 1097.69,
+   "end": 1112.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A pulpit discourse intended to persuade a certain section of the public. That is why, as far as we can, God willing, we shall examine the objections, or some of the objections, raised by whom? By David Hume against the argument from design, my dear friends. The fifth approach.",
+   "terms": [
+    "ديفيد هيوم",
+    "برهان النظم",
+    "الطريق الخامس"
+   ]
+  },
+  {
+   "start": 1112.69,
+   "end": 1134.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That concludes our discussion in summary form. There were further matters to discuss concerning the argument from design, but we have passed over them. The fifth approach. This approach, my dear friends, is among the most dangerous approaches to proving God's existence and one with the most negative consequences.",
+   "terms": [
+    "برهان النظم",
+    "الطريق الخامس",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 1134.69,
+   "end": 1155.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say, “Sayyid, if it is one of the approaches to proving God's existence, why describe it as what? As the most dangerous of the approaches with negative consequences for proving God's existence?” This approach, my dear friends, was the one adopted by Kant. And what can convey to you the stature of Kant?",
+   "terms": [
+    "إثبات وجود الله",
+    "كانت"
+   ]
+  },
+  {
+   "start": 1155.69,
+   "end": 1176.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, you know that modern philosophy—who laid its foundations two and a half centuries ago, my dear friends? Kant. This man—pay close attention to me—this man came along and subjected the fundamental arguments for proving God's existence to critical examination.",
+   "terms": [
+    "الفلسفة الحديثة",
+    "كانت",
+    "الأدلة الأساسية",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1176.69,
+   "end": 1196.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What were the fundamental arguments? Do you remember? If you recall, how many approaches have we mentioned so far? Leave aside the discussion of innate disposition (fitra). We mentioned three approaches. The first proceeds from conception (tasawwur) to assent (tasdiq). The second is the principle of efficient causation (al-mabda' al-fa'ili). The third is the principle of final causation (al-mabda' al-gha'i). Is that not so?",
+   "terms": [
+    "الفطرة",
+    "التصور إلى التصديق",
+    "المبدأ الفاعلي",
+    "المبدأ الغائي"
+   ]
+  },
+  {
+   "start": 1196.69,
+   "end": 1213.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said that these three approaches are founded upon the principles of theoretical reason (al-'aql al-nazari). And are they all valid or invalid? They are all invalid.",
+   "terms": [
+    "العقل النظري",
+    "الطرق الثلاث"
+   ]
+  },
+  {
+   "start": 1213.69,
+   "end": 1235.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have a question for you, Kant. These approaches are unsound, but might there be another approach within theoretical reason that leads to Him? He said, “No! Theoretical reason is incapable of proving God's existence.” Is that a grave matter or is it not?",
+   "terms": [
+    "كانت",
+    "العقل النظري",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 1235.69,
+   "end": 1256.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fundamentally, he is speaking of human reason ('aql) in its theoretical dimension, as distinct from which dimension? Its practical dimension. What does its practical dimension mean, my dear friends? What is meant by the practical dimension is that when a human being is given the choice between telling the truth and lying, he finds within himself an inclination to do what?",
+   "terms": [
+    "العقل الإنساني",
+    "البعد العملي",
+    "الصدق",
+    "الكذب"
+   ]
+  },
+  {
+   "start": 1256.69,
+   "end": 1275.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To tell the truth or to lie, my dear friends? Leaving aside what? External factors. Trustworthiness or betrayal? Which way does a human being incline? Toward being trustworthy or treacherous? Well? He says, what does a human being's innate disposition tell him? To be trustworthy, to be truthful,",
+   "terms": [
+    "العوامل الخارجية",
+    "أمانة",
+    "خيانة",
+    "فطرة الإنسان"
+   ]
+  },
+  {
+   "start": 1275.69,
+   "end": 1295.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to be good, to be benevolent, to be perfect, to be this and to be that. This is what is termed practical reason (al-'aql al-'amali). He says that theoretical reason has no means of proving God's existence. The point extends beyond these particular arguments that you have mentioned.",
+   "terms": [
+    "العقل العملي",
+    "العقل النظري",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 1295.69,
+   "end": 1318.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Reason is fundamentally not designed to do what? To comprehend God's existence, to prove God's existence. Yes, through practical reason, what do we establish? God's existence. We establish not only God's existence, but the hereafter (al-akhira) as well. Pay close attention.",
+   "terms": [
+    "العقل العملي",
+    "وجود الله",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 1318.69,
+   "end": 1340.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now consider what this entails. If someone were to come along and challenge Kant's arguments from practical reason for proving God's existence, would there still be any way of proving God's existence or would there not? Would there be or wouldn't there? There would be none. Therein lies the danger of this approach. That is the first point.",
+   "terms": [
+    "العقل العملي",
+    "كانت",
+    "إثبات وجود الله"
+   ]
+  },
+  {
+   "start": 1340.69,
+   "end": 1359.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But it does have one advantage, and a very interesting advantage it is. Pay close attention to me. What is the advantage? He says that just as human theoretical reason cannot prove God's existence, it cannot disprove God's existence either.",
+   "terms": [
+    "العقل النظري الإنساني",
+    "إثبات وجود الله",
+    "نفي وجود الله"
+   ]
+  },
+  {
+   "start": 1359.69,
+   "end": 1379.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as it is incapable of affirmation, what else is it incapable of? Negation. So he took up all the claims… Let no one come along, my dear friends, and take only the proposition that theoretical reason cannot prove it, and forget what? Well?",
+   "terms": [
+    "الإثبات",
+    "النفي",
+    "العقل النظري"
+   ]
+  },
+  {
+   "start": 1379.69,
+   "end": 1400.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This fallacy (mughalata) is found among some atheists. They say, “What did Kant subject to criticism? All the arguments of theoretical reason for proving God's existence.” But that does not lead you to the negation of God's existence. Why? Because he also said that reason is incapable of disproving God's existence.",
+   "terms": [
+    "المغالطة",
+    "الملاحدة",
+    "كانت",
+    "العقل النظري"
+   ]
+  },
+  {
+   "start": 1400.69,
+   "end": 1415.69,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where does that leave God's existence, my dear friends? Well? Where does that leave it? It becomes fifty-fifty. It becomes a matter of doubt. And this is very useful to us. Stay with me.",
+   "terms": [
+    "وجود الله",
+    "مشكوك"
+   ]
+  },
+  {
+   "start": 1415.69,
+   "end": 1441.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even if we do not accept Kant's moral arguments for proving God's existence, the approach Kant chose is still extremely useful, because it brings you to a stage where you take what position? Does He exist? You say, “I do not know.” Does He not exist? What does reason say?",
+   "terms": [
+    "براهين كانت الأخلاقية",
+    "إثبات وجود الله",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1441.01,
+   "end": 1458.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It says, “I do not know. I cannot.” It can neither prove nor disprove it. Is this useful or not? God willing, we shall come to that. Is it useful to us or not? We shall come to that, my dear friends.",
+   "terms": [
+    "الإثبات",
+    "النفي"
+   ]
+  },
+  {
+   "start": 1458.01,
+   "end": 1476.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, my dear friends who wish to consult the sources, turn with us to 'Abd al-Rahman Badawi, my dear friends, Dr. 'Abd al-Rahman Badawi, Mawsu'at al-Falsafa, volume two, page 281, my dear friends.",
+   "terms": [
+    "عبد الرحمن بدوي",
+    "موسوعة الفلسفة"
+   ]
+  },
+  {
+   "start": 1476.01,
+   "end": 1497.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Theoretical Theology. In the section on theoretical theology (al-lahut al-nazari), Kant criticizes the three possible demonstrations of God's existence (wujud) by rational means.” Which kind of reason ('aql), my dear friend? Theoretical reason (al-'aql al-nazari), not practical, moral reason (al-'aql al-'amali al-akhlaqi).",
+   "terms": [
+    "اللاهوت النظري",
+    "كانت",
+    "العقل النظري",
+    "العقل العملي الأخلاقي"
+   ]
+  },
+  {
+   "start": 1497.01,
+   "end": 1513.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the three demonstrations? What are they? Well? What are they? The first demonstration proceeds from conception (tasawwur) to assent (tasdiq). It is that of Anselm, the Christian saint. The second demonstration concerns the efficient principle (al-mabda' al-fa'ili). What is the third demonstration? Well?",
+   "terms": [
+    "التصور",
+    "التصديق",
+    "أنسلم",
+    "المبدأ الفاعلي"
+   ]
+  },
+  {
+   "start": 1513.01,
+   "end": 1514.01,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The final principle.",
+   "terms": [
+    "المبدأ الغائي"
+   ]
+  },
+  {
+   "start": 1514.01,
+   "end": 1532.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The final principle (al-mabda' al-gha'i), or the argument from order (burhan al-nazm). “The physico-theological demonstration, the cosmological demonstration, that is, the demonstration from the cosmos, and the ontological demonstration.” Whose ontological demonstration is this? This is the first approach we mentioned.",
+   "terms": [
+    "المبدأ الغائي",
+    "برهان النظم",
+    "البرهان الكوني",
+    "البرهان الوجودي"
+   ]
+  },
+  {
+   "start": 1532.01,
+   "end": 1559.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He elaborates on this critique and concludes…” Pay attention! His conclusion is not that these arguments are invalid, leaving open the possibility that there might be a fourth argument, a fourth or fifth approach. He concludes “that it is impossible for theoretical reason to demonstrate God's existence by means of theoretical rational inquiry.”",
+   "terms": [
+    "النقد",
+    "العقل النظري",
+    "البرهنة",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 1559.01,
+   "end": 1575.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. He says, “But if it is impossible for theoretical reason to demonstrate God's existence by means of theoretical rational inquiry, this does not establish that it is possible to demonstrate God's nonexistence.”",
+   "terms": [
+    "العقل النظري",
+    "وجود الله",
+    "عدم وجود الله"
+   ]
+  },
+  {
+   "start": 1575.01,
+   "end": 1592.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Just as reason”—theoretical reason—“is incapable of establishing existence, it is incapable of” what? “Of negating existence, of establishing nonexistence. The impossibility thus applies to both contradictory propositions.”",
+   "terms": [
+    "العقل النظري",
+    "نفي الوجود",
+    "عدم الوجود",
+    "القضيتين المتناقضتين"
+   ]
+  },
+  {
+   "start": 1592.01,
+   "end": 1612.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Establishing God's existence by means of theoretical reason and establishing God's nonexistence by means of theoretical reason. Thus the Kantian critique ultimately rejects the position of those who deny God's existence.” He tells them, “Do not say that there is an argument for God's nonexistence.”",
+   "terms": [
+    "العقل النظري",
+    "النقد الكانتي",
+    "المنكرين لوجود الله"
+   ]
+  },
+  {
+   "start": 1612.01,
+   "end": 1629.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you should take note that some of those who appeal to Kant try to do what? How far do they go along with Kant? As far as the conclusion that it is impossible to prove God's existence! But what else does he say? That it is impossible to disprove it.",
+   "terms": [
+    "كانت",
+    "الإثبات",
+    "النفي"
+   ]
+  },
+  {
+   "start": 1629.01,
+   "end": 1647.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mind you, remember this. Remember this principle. Be very careful lest you fall into these people's fallacy (mughalata). So what is the way forward? He says, “The way forward lies in the conclusion reached by the Critique of Practical Reason, where he will establish…” That is, by means of which demonstration?",
+   "terms": [
+    "مغالطة",
+    "نقد العقل العملي",
+    "البرهان"
+   ]
+  },
+  {
+   "start": 1647.01,
+   "end": 1666.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the summary that 'Abd al-Rahman Badawi gives here in Mawsu'at al-Falsafa. He also has a detailed book on Immanuel Kant, my dear friends, Dr. 'Abd al-Rahman Badawi does. There, my dear friends, he says, “Demonstrations of God's Existence,” on page 328, my dear friends.",
+   "terms": [
+    "عبد الرحمن بدوي",
+    "موسوعة الفلسفة",
+    "إيمانويل كانت",
+    "براهين وجود الله"
+   ]
+  },
+  {
+   "start": 1666.01,
+   "end": 1684.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Either the demonstration begins with the nature of the sensible world (al-'alam al-mahsus)”—that is one approach—“or the demonstration begins with a concept, or else…” and so forth. Kant attempts to set out the ontological demonstration of Anselm, my dear friends, and examines it critically.",
+   "terms": [
+    "العالم المحسوس",
+    "مفهوم",
+    "البرهان الوجودي",
+    "أنسلم"
+   ]
+  },
+  {
+   "start": 1684.01,
+   "end": 1705.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what does he turn to, my dear friends? The cosmological demonstration. Where does it begin? With the contingent (mumkin) and the necessary (wajib), which we said begins with external reality, the efficient principle. And likewise the third demonstration, my dear friends, the physical demonstration. What does that involve? Well? The natural sciences. He examines all of them critically.",
+   "terms": [
+    "البرهان الكوني",
+    "الممكن والواجب",
+    "المبدأ الفاعلي",
+    "العلوم الطبيعية"
+   ]
+  },
+  {
+   "start": 1705.01,
+   "end": 1722.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now, my dear friends? The sixth approach. Now, pay very close attention to me. Let no one come along tomorrow and say, “We have dealt with all the arguments for God's existence…” They have to examine all these arguments critically.",
+   "terms": [
+    "الطريق السادس",
+    "أدلة وجود الله"
+   ]
+  },
+  {
+   "start": 1722.01,
+   "end": 1742.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear or not? If someone wants us to believe that God does not exist, what must he do with all the arguments accepted by someone who believes in God's existence? He must refute them, if he wants to be scholarly. If he wants to be one of those people on satellite television or, I don't know, on websites, that is another matter. This is what scholarly inquiry entails.",
+   "terms": [
+    "عدم وجود الله",
+    "الأدلة",
+    "البحث العلمي"
+   ]
+  },
+  {
+   "start": 1742.01,
+   "end": 1768.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The seventh approach. Excuse me, the sixth approach. This is the approach that leads the person making the inference (mustadill), or the person pursuing this approach, to the greater likelihood (rujhan) of God's existence, rather than to certainty (yaqin) of God's existence.",
+   "terms": [
+    "الطريق السادس",
+    "المستدل",
+    "رجحان وجود الله",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 1768.01,
+   "end": 1788.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the most important differences between this approach and the preceding approaches. Where were the preceding approaches intended to lead you? God's existence, one hundred percent, and His nonexistence, zero.",
+   "terms": [
+    "الطرق السابقة",
+    "وجود الله",
+    "عدم وجوده"
+   ]
+  },
+  {
+   "start": 1788.01,
+   "end": 1806.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, black and white. In other words, one of the two contradictories (naqidan) to the exclusion of the other. This approach says, “No, no, no, no. We look at all the phenomena of this universe. Any phenomenon whatsoever!”",
+   "terms": [
+    "النقيضين",
+    "ظواهر هذا الكون"
+   ]
+  },
+  {
+   "start": 1806.01,
+   "end": 1828.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the time we first came to know the universe down to the present day, and a hundred years from now, and a thousand years from now. We find all these phenomena, the beautiful and the ugly, the good and the evil. We do not say that it is all what? Good. We do not say that.",
+   "terms": [
+    "الظواهر",
+    "حسنها وقبيحها",
+    "خيرها وشرها"
+   ]
+  },
+  {
+   "start": 1828.01,
+   "end": 1848.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those who hold to certainty say that it is all what? Good. Don't they say that? Here we say, “No, no. There is good and there is evil.” We want to offer an explanation capable of accounting for all these phenomena.",
+   "terms": [
+    "أصحاب اليقين",
+    "خير",
+    "شر",
+    "تفسير"
+   ]
+  },
+  {
+   "start": 1848.01,
+   "end": 1866.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Generally speaking, there are several explanations. The first explanation is sheer chance upon chance (sudfa). I ask, “How did human beings come to walk on two legs?” He says, “Chance.” “How did that other animal come to walk on four?” He says, “Chance.”",
+   "terms": [
+    "التفسير الأول",
+    "صدفة"
+   ]
+  },
+  {
+   "start": 1866.01,
+   "end": 1880.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“How did that one come to walk on forty-four legs?” He says, “Chance.” “Why is the sun precisely this far from the earth?” He says, “Chance.” And so on. How does he want to explain everything? By chance.",
+   "terms": [
+    "الصدفة",
+    "الشمس",
+    "الأرض"
+   ]
+  },
+  {
+   "start": 1880.01,
+   "end": 1900.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this a reasonable hypothesis (faradiyya) or an unreasonable one? I mean as a hypothesis. The second hypothesis is that these phenomena are explained in terms of an origin and a first principle (mabda') that has no knowledge,",
+   "terms": [
+    "فرضية",
+    "أصل",
+    "مبدأ",
+    "علم"
+   ]
+  },
+  {
+   "start": 1900.01,
+   "end": 1912.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "no thought, no power, no wisdom, and no freedom of choice. In other words, what kind of matter?",
+   "terms": [
+    "فكر",
+    "قدرة",
+    "حكمة",
+    "مختار"
+   ]
+  },
+  {
+   "start": 1912.01,
+   "end": 1913.01,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Blind matter.",
+   "terms": [
+    "العمياء"
+   ]
+  },
+  {
+   "start": 1913.01,
+   "end": 1932.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Blind matter. Prime matter (al-madda al-ula), or eternal matter (al-madda al-azaliyya). You say, “If that is so, how did all this proceed from it in this way?” He says, “Evolution,” and so on. Whatever the theory may be, it does not matter. What matters is what the first principle is. What is it?",
+   "terms": [
+    "المادة العمياء",
+    "المادة الأولى",
+    "المادة الأزلية",
+    "تطور"
+   ]
+  },
+  {
+   "start": 1932.01,
+   "end": 1933.01,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Matter.",
+   "terms": [
+    "المادة"
+   ]
+  },
+  {
+   "start": 1933.01,
+   "end": 1951.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Matter. The third hypothesis is that it is an eternal being (mawjud azali) that has no need of anyone to bring it into existence, because it has existed from all eternity. A thing needs someone to bring it into existence if its existence was preceded by nonexistence ('adam).",
+   "terms": [
+    "الفرضية الثالثة",
+    "موجود أزلي",
+    "الأزل",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1951.01,
+   "end": 1965.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if it has existed from all eternity, could it still need someone to bring it into existence, or does it have no such need? Just as you yourselves say about matter! I ask you, “Does matter have no such need?” You say, “No, it is eternal.” What do we say about this being? That it is eternal.",
+   "terms": [
+    "موجد",
+    "المادة",
+    "أزلية",
+    "الموجود"
+   ]
+  },
+  {
+   "start": 1965.01,
+   "end": 1980.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as you say that in that case there is no need for an agent (fa'il), what about this one here? Do not say that in that case there is no need, but in this case there is. That is precisely the fallacy. “Who created Him?” Well, if you say it is matter, then who created matter?",
+   "terms": [
+    "فاعل",
+    "المغالطة",
+    "من خلقه",
+    "المادة"
+   ]
+  },
+  {
+   "start": 1980.01,
+   "end": 2000.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you accept in that case that what is eternal has no need of a principle to bring it into existence, God likewise has no need of a principle to do what? To bring Him into existence. But He is knowing, powerful, all-hearing, all-seeing, wise, and so on and so forth, to the end of the list.",
+   "terms": [
+    "الأزلي",
+    "مبدأ",
+    "عالم",
+    "حكيم"
+   ]
+  },
+  {
+   "start": 2000.01,
+   "end": 2021.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, how many hypotheses have we mentioned? Three. Add to them the hypothesis of multiple parallel universes. Add hypothesis Qaf. Add hypothesis—well?—Dal. Add another five hypotheses for me. Add another ten hypotheses.",
+   "terms": [
+    "فرضية",
+    "الأكوان المتعددة المتوازية",
+    "قاف",
+    "دال"
+   ]
+  },
+  {
+   "start": 2021.01,
+   "end": 2046.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, the proponents of this sixth approach—or the fifth, I'm not sure anymore. It is the sixth approach, isn't it? Well? The proponents of this approach say that the most probable and the best of the hypotheses is the hypothesis of a God who is the Maker, who is knowing, wise and powerful.",
+   "terms": [
+    "الطريق السادس",
+    "أرجح",
+    "أفضل الفرضيات",
+    "الإله الصانع"
+   ]
+  },
+  {
+   "start": 2046.01,
+   "end": 2061.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They do not rule out the other hypotheses. What do they say about them? Is such a hypothesis more probable (rajiha) or less probable (marjuha)? Which of the two? More probable or less probable? Less probable.",
+   "terms": [
+    "الفرضيات الأخرى",
+    "راجحة",
+    "مرجوحة"
+   ]
+  },
+  {
+   "start": 2061.01,
+   "end": 2079.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the probability of that less likely hypothesis might be two percent, it might be five percent, it might be forty percent. But which is the more probable hypothesis? This one. Well? I don't know whether that is clear or not.",
+   "terms": [
+    "مرجوحيتها",
+    "الفرضية الراجحة"
+   ]
+  },
+  {
+   "start": 2079.01,
+   "end": 2098.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Richard Dawkins, my dear friends, in his book Wahm al-Ilah, there on page 62, says that those who believe in God's existence fall into several categories, or those who deny God's existence.",
+   "terms": [
+    "ريتشارد دوكنز",
+    "وهم الإله",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2098.01,
+   "end": 2115.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A complete believer, one hundred percent confident of the probability of God's existence. In other words, he has what? Certainty. And what is the probability of the opposite? Zero. Then someone who regards it as probable, but at less than one hundred percent.",
+   "terms": [
+    "مؤمن",
+    "احتمال وجود الله",
+    "يقين",
+    "الاحتمال المقابل"
+   ]
+  },
+  {
+   "start": 2115.01,
+   "end": 2129.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we mean by greater likelihood. Now, this greater likelihood itself admits of degrees. It starts at ninety-nine and goes down to what? To fifty-one. That depends on you and your evidence.",
+   "terms": [
+    "الرجحان",
+    "درجات",
+    "دليلك"
+   ]
+  },
+  {
+   "start": 2129.01,
+   "end": 2149.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third possibility, lower still, is precisely fifty percent. This is what Kant said. He said that reason is neither capable of proving it nor capable of what? So if someone adopts a Kantian methodology, what happens, my dear friends? For him, the two possibilities carry equal weight as far as theoretical reason is concerned.",
+   "terms": [
+    "الاحتمال الثالث",
+    "كانت",
+    "منهجه كانتي",
+    "العقل النظري"
+   ]
+  },
+  {
+   "start": 2149.01,
+   "end": 2160.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth possibility is less than fifty percent. He says, “The probability of God's existence is forty percent.” And His nonexistence? Well? Sixty.",
+   "terms": [
+    "الاحتمال الرابع",
+    "وجوده",
+    "عدم وجوده"
+   ]
+  },
+  {
+   "start": 2160.99,
+   "end": 2178.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The last possibility is that the probability of God's existence is low, five percent. The very last possibility is that it is one hundred percent certain that what? That He does not exist.",
+   "terms": [
+    "الاحتمال",
+    "وجود الله"
+   ]
+  },
+  {
+   "start": 2178.99,
+   "end": 2196.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that this last possibility has no actual instance (misdaq). This is very interesting, very interesting indeed, because there is no way of establishing the negation with one hundred percent certainty. There is none. Now, you might say that there is no way of proving His existence with what degree of certainty? One hundred percent.",
+   "terms": [
+    "مصداق",
+    "النفي",
+    "إثبات وجوده"
+   ]
+  },
+  {
+   "start": 2196.99,
+   "end": 2220.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The approach to which we referred says that this is the most probable of the hypotheses. What is? The affirmation of His existence. Last year, or the year before, I gave you, my dear friends, an example. I said that you might enter a place and find something, and entertain various possibilities as to why this thing came into being.",
+   "terms": [
+    "أرجح الفرضيات",
+    "إثبات وجوده"
+   ]
+  },
+  {
+   "start": 2220.99,
+   "end": 2243.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say that one hypothesis is that it came into being out of nothing, without an agent (fa'il). That is possible. What other hypothesis? Well, for instance, as they put it, you went out into a desert and there, my dear friend, you found a watch, or you found a mobile phone, one of the most sophisticated modern devices, lying in the dust.",
+   "terms": [
+    "فرضية",
+    "العدم",
+    "فاعل"
+   ]
+  },
+  {
+   "start": 2243.99,
+   "end": 2269.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who brought it here? One possibility, you say, is that over billions of years, what came into being out of the dust? What sort of device? You have no rational grounds for ruling it out. But it is a possibility. Or what else? At that very moment, my dear friend, thunderbolts in the atmosphere, thunder and lightning, collided and produced what? This device.",
+   "terms": [
+    "نفي عقلي",
+    "احتمال"
+   ]
+  },
+  {
+   "start": 2269.99,
+   "end": 2288.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another possibility, my dear friend, is that this was a road along which someone had passed, and what did he have in his bag? A mobile phone, and it fell out. Now suppose that from a rational, logical, philosophical standpoint, you cannot attain one hundred percent certainty.",
+   "terms": [
+    "الناحية العقلية",
+    "المنطقية",
+    "الفلسفية"
+   ]
+  },
+  {
+   "start": 2288.99,
+   "end": 2309.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But which explanation carries the most weight? Which explanation? Well? The last explanation. And they usually give an example. I gave you this example, my dear friends. I said, suppose you got up in the morning and found everything everywhere wet with water. You remember this from previous years.",
+   "terms": [
+    "أرجح التفسيرات",
+    "ترجيح"
+   ]
+  },
+  {
+   "start": 2309.99,
+   "end": 2329.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How many hypotheses are there? The first hypothesis, my dear friend, is that what happened to all the pipes in town at once? They burst and broke, my dear friend, and all this water came pouring out. The second hypothesis is that the municipality wanted to spray water and wash all the houses, the rooftops, and so forth.",
+   "terms": [
+    "الفرضية الأولى",
+    "الفرضية الثانية"
+   ]
+  },
+  {
+   "start": 2329.99,
+   "end": 2347.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third hypothesis is simply that it rained and that was it. Which is the best of the hypotheses? This is how this approach proceeds. But its outcome is not the attainment of certainty (yaqin). What does it attain? The more probable possibility (al-ihtimal al-rajih).",
+   "terms": [
+    "الفرضية الثالثة",
+    "اليقين",
+    "الاحتمال الراجح"
+   ]
+  },
+  {
+   "start": 2347.99,
+   "end": 2365.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The next approach. Which approach is this? The seventh. That was the sixth, wasn't it? This is the seventh. Degrees of perfection (darajat al-kamal). This is a very interesting approach. It requires little effort, as we put it, or as I put it. It requires little effort. What is it?",
+   "terms": [
+    "الطريق السابع",
+    "درجات الكمال",
+    "سهل المؤونة"
+   ]
+  },
+  {
+   "start": 2365.99,
+   "end": 2388.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you come to say that knowledge ('ilm) is a perfection (kamal), what is ignorance (jahl)? Is it a perfection or a deficiency (naqs)? On what evidence? On the evidence that if you were to attribute ignorance to someone, would it distress him, my dear friend, or would it make him happy? Well? It would distress him. Now attribute what to him? Knowledge. What happens then?",
+   "terms": [
+    "العلم",
+    "الجهل",
+    "الكمال",
+    "النقص"
+   ]
+  },
+  {
+   "start": 2388.99,
+   "end": 2395.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "That is why Ali ibn Abi Talib (peace be upon him) says in his short sayings, “It is glory enough for knowledge that even one who possesses no knowledge lays claim to it.”",
+   "terms": [
+    "علي بن أبي طالب",
+    "كلماته القصار",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2395.99,
+   "end": 2415.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If knowledge were not a perfection, why would he lay claim to it? So what does that reveal it to be? A perfection. What about power (qudra)? What is it? A perfection or a deficiency? What about beauty? A perfection or a deficiency? Well? The means of living in comfort, are they a perfection or a deficiency?",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "الجمال",
+    "الكمال"
+   ]
+  },
+  {
+   "start": 2415.99,
+   "end": 2434.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you can go on like this. Everything that is considered a perfection. What about truthfulness? A perfection or a deficiency? Trustworthiness, a perfection or a deficiency? And so on and so forth. I told you, take anything you suppose to be a perfection. You then proceed to distinguish between individuals.",
+   "terms": [
+    "الكمال",
+    "الصدق",
+    "الأمانة",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 2434.99,
+   "end": 2455.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “This person's knowledge is greater than that person's. This person is more beautiful than that one. This person is more trustworthy than that one.” With reference to what are you saying “less” and “more”?",
+   "terms": [
+    "العلم",
+    "الجمال",
+    "الأمانة",
+    "أقل وأكثر"
+   ]
+  },
+  {
+   "start": 2455.99,
+   "end": 2477.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With reference to what? Against what are you measuring it? I mean, suppose we say that this one is longer and that one is shorter. Well, in the case of length, what can we do? Suppose we have a length of a hundred centimeters or a hundred meters. We say that this one is longer and that one is…",
+   "terms": [
+    "القياس",
+    "الطول"
+   ]
+  },
+  {
+   "start": 2477.99,
+   "end": 2500.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is to say, you must have something in external reality against which to measure it in order to say that this one is longer and that one is what? But if there is no third thing against which to measure it, can you say “longer” and “shorter,” or can you not? Can you or can't you? Well? When can you say that this one is longer and that one is what? Shorter?",
+   "terms": [
+    "الخارج",
+    "أمر ثالث",
+    "أطول وأقصر"
+   ]
+  },
+  {
+   "start": 2500.99,
+   "end": 2525.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you measure it against a third thing. That is in quantitative matters (al-qadaya al-kammiyya). In qualitative matters (al-qadaya al-kayfiyya), when you say that this person is more truthful, or stronger, or more knowledgeable, or more beautiful, there must be a perfect being, beautiful, truthful, knowing, against whom you can measure the degrees of perfection.",
+   "terms": [
+    "القضايا الكمية",
+    "القضايا الكيفية",
+    "موجود كامل",
+    "درجات الكمال"
+   ]
+  },
+  {
+   "start": 2525.99,
+   "end": 2545.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is that being? This is referred to as the approach of the degrees of perfection. It is also found in a number of statements by Muslim scholars. It is found in the West as well, but it is most frequently found in the statements of Muslim scholars.",
+   "terms": [
+    "طريق درجات الكمال",
+    "علماء المسلمين",
+    "الغرب"
+   ]
+  },
+  {
+   "start": 2545.99,
+   "end": 2566.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The point is that when you make a comparison, what does that require of you? Well? A third thing against which to measure. And this, if you recall, my dear friends, we discussed in detail in the chapter on origination and eternality (huduth and qidam), in the chapter on priority and posteriority (taqaddum and ta'akhkhur). The divisions of what? Of priority.",
+   "terms": [
+    "الحدوث والقدم",
+    "التقدم والتأخر",
+    "أقسام التقدم",
+    "أمر ثالث"
+   ]
+  },
+  {
+   "start": 2566.99,
+   "end": 2586.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that when we speak of something being prior or posterior… Now, are you, sir, ahead or behind? What, sitting here? Which is it? I say that if you take the door as the criterion (milak), then you are behind, and what about the brother here? He is ahead, because he is closer to the door, and you are what? Farther away.",
+   "terms": [
+    "متقدم",
+    "متأخر",
+    "الملاك"
+   ]
+  },
+  {
+   "start": 2586.99,
+   "end": 2606.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if you take this table as the standard of measurement (miqyas), what do you become? And what does the brother become? He is behind. So invariably, in matters of priority and posteriority, more knowledgeable and less knowledgeable, knowledgeable and ignorant, truthful and untruthful, more truthful and untruthful, what is required?",
+   "terms": [
+    "المقياس",
+    "التقدم والتأخر",
+    "أعلم وغير أعلم",
+    "عالم وجاهل"
+   ]
+  },
+  {
+   "start": 2606.99,
+   "end": 2625.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Something against which to measure. What is that against which the comparison is made? Call it whatever you please. The eighth approach. Which approach? The eighth. Well done. The eighth approach.",
+   "terms": [
+    "المقيس إليه",
+    "الطريق الثامن"
+   ]
+  },
+  {
+   "start": 2625.99,
+   "end": 2645.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For this approach, God willing, my dear friends will give me about ten minutes, God willing, since we are running late with today's lesson. This approach, my dear friends, says that we are not concerned with proving God's existence, whether with certainty or with what? With a preponderance of probability (rujhan). Not at all.",
+   "terms": [
+    "إثبات وجود الله",
+    "يقينا",
+    "رجحانا"
+   ]
+  },
+  {
+   "start": 2645.99,
+   "end": 2665.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is not what I am concerned with. You say, “What, then, are you concerned with?” I mean that I do not seek to prove God's existence with one hundred percent certainty, nor do I seek to prove God's existence with a probability of seventy percent.",
+   "terms": [
+    "إثبات وجود الله",
+    "احتمال"
+   ]
+  },
+  {
+   "start": 2665.99,
+   "end": 2685.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “What, then, do you want to arrive at?” He says, “What I want to ask is, how am I to live? Am I to live on the hypothesis that God exists, or without adopting the hypothesis that God exists?”",
+   "terms": [
+    "فرضية وجود الله"
+   ]
+  },
+  {
+   "start": 2685.99,
+   "end": 2705.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, is this the practical dimension or the theoretical dimension? Which one? In practice! My dear friend, if you believe that there is a God who will call people to account on the Day of Resurrection and consign some people to the Fire, are you like someone who does not believe this in terms of conduct, or do you differ?",
+   "terms": [
+    "البعد العملي",
+    "البعد النظري",
+    "يوم القيامة",
+    "السلوك"
+   ]
+  },
+  {
+   "start": 2705.99,
+   "end": 2725.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Do you differ or don't you? Obviously, you differ. An example. Let us take an example from this world. You now consider it possible that the moment you walk out the door, there is a chance—pay close attention to what I am saying—",
+   "terms": [
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 2725.99,
+   "end": 2745.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "a one percent chance that you will be killed. One percent, mind you! Will you go out or won't you? Or will you take precautions (ihtiyat)? One percent! Why do you pay any attention to it? No, no, isn't it just one percent?",
+   "terms": [
+    "واحد بالمئة",
+    "تحتاط",
+    "تعتني"
+   ]
+  },
+  {
+   "start": 2745.99,
+   "end": 2765.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In another context, my dear friend, do probabilities of one percent have any effect or don't they? When you go into business, is there a possibility of a loss or isn't there? Why go into it, then? Here, however, it is one percent. Will you go out or won't you? You won't go out. Why? What is the difference between the two?",
+   "terms": [
+    "الاحتمالات",
+    "التجارة",
+    "احتمال الخسارة"
+   ]
+  },
+  {
+   "start": 2765.99,
+   "end": 2789.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? If what governs our decision is how high or low the probability is, then this probability is one in what? In a hundred! One in a thousand! Yet what do you do? You take precautions. Whereas there, in business, the probability of loss is thirty percent, forty percent, and yet what? Do you go ahead or don't you? You go ahead.",
+   "terms": [
+    "قوة الاحتمال",
+    "ضعف الاحتمال",
+    "احتمال الخسارة",
+    "تحتاط"
+   ]
+  },
+  {
+   "start": 2789.99,
+   "end": 2812.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is it that when the probability is one percent, you do not go ahead, whereas when the probability is forty percent, what do you do? You go ahead. What is the difference between the two? The answer lies in what the possible outcome (al-muhtamal) is, as distinct from the probability (al-ihtimal).",
+   "terms": [
+    "المحتمل",
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 2812.99,
+   "end": 2833.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the possible outcome? What is it? Because sometimes the possible outcome is something one can bear. I might catch a cold, my dear friend. Someone tells me, “If you go out of the house without putting something over your nose, for example, and so forth, what will you come down with? A cold.”",
+   "terms": [
+    "المحتمل",
+    "الزكام"
+   ]
+  },
+  {
+   "start": 2833.99,
+   "end": 2853.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How great is the probability? He tells you there is a five percent chance. Do you pay any attention to it or not? You don't. You don't pay any attention to it. Five percent! But if they tell you that you will be killed, even if the probability is only one percent, do you go out or take precautions? Why? In the other case, at five percent, you go out, whereas here, at one percent, what do you do? You don't go out.",
+   "terms": [
+    "الاحتمال",
+    "تحتاط"
+   ]
+  },
+  {
+   "start": 2853.99,
+   "end": 2877.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that the possible outcome is momentous. So, my dear friends, we studied this in the principles of jurisprudence (usul al-fiqh). Sometimes we consider the strength of the probability, and at other times we consider the importance of what? Of the matter that you regard as possible, or to which the probability attaches, which they call the possible outcome.",
+   "terms": [
+    "علم الأصول",
+    "قوة الاحتمال",
+    "القضية",
+    "المحتمل"
+   ]
+  },
+  {
+   "start": 2877.96,
+   "end": 2902.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear now. Suppose you have five vessels before you, and there is a possibility that one of these vessels—and you are thirsty, extremely thirsty—someone tells you that the water in one of these vessels may be slightly contaminated. You might catch a cold, contract a bacterial infection, or something of that sort. You say, “Well, if I don't drink the water, I'll die of thirst. What would be the best thing for me to do? Drink.” Even though there is a possibility of illness, isn't there?",
+   "terms": [
+    "الاحتمال",
+    "الأواني"
+   ]
+  },
+  {
+   "start": 2902.96,
+   "end": 2930.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But they might tell you that among a hundred vessels there is one whose contents, if you drink them, will kill you by poisoning. Would you give it to your son or wouldn't you? Even though the probability (ihtimal) here is exceedingly low, what about the possible outcome (muhtamal)? What is it? Extremely grave! Extremely grave! Extremely grave!",
+   "terms": [
+    "الاحتمال",
+    "المحتمل",
+    "السم"
+   ]
+  },
+  {
+   "start": 2930.96,
+   "end": 2954.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what is meant when we say that our concern here is not whether or not we can establish the existence (wujud) of God. Suppose the probability of His existence were one in a thousand. Is the probability a hundred percent? No. Is the probability seventy percent? No. How great is the probability, my dear friend?",
+   "terms": [
+    "إثبات وجود الإله",
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 2954.96,
+   "end": 2978.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what Dawkins expressed. What did he say? Extremely low. But the possible outcome is grave. If it turns out that He exists, that there is an afterlife, that there is a reckoning and punishment, and that there is eternity, ought I to live the life of a believer or the life of someone who does not believe? Which of the two? What does reason ('aql) say?",
+   "terms": [
+    "دوكنز",
+    "الآخرة",
+    "الأبدية",
+    "العقل"
+   ]
+  },
+  {
+   "start": 2978.96,
+   "end": 3001.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I should live the life of someone who believes. I am not saying that I should believe! Live the life of whom? Someone who believes, even if I have no evidence for it. This, my dear friends, is what is known in their writings as Pascal's wager (rihan Baskal).",
+   "terms": [
+    "الدليل",
+    "رهان باسكال"
+   ]
+  },
+  {
+   "start": 3001.96,
+   "end": 3026.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, what is this matter like, my dear friend? It is like gambling, like a game of chance (maysir). If you wager on nonexistence and live on the assumption of nonexistence, what you stand to lose may be more than fifty years. What do you stand to lose? Well? You stand to lose eternity.",
+   "terms": [
+    "القمار",
+    "الميسر",
+    "عدم الوجود",
+    "الأبدية"
+   ]
+  },
+  {
+   "start": 3026.96,
+   "end": 3048.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why it is called whose wager? Pascal's wager. For those of you who would like to read further, this book is very useful, Baskal wa-Falsafat al-Insan. There, on the page headed “The Wager Argument” (Hujjat al-Rihan). It really is a wager.",
+   "terms": [
+    "رهان باسكال",
+    "باسكال وفلسفة الإنسان",
+    "حجة الرهان"
+   ]
+  },
+  {
+   "start": 3048.96,
+   "end": 3071.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “I am unconcerned with whether there is a philosophical demonstration (burhan falsafi) or there is no philosophical demonstration, whether there is a high probability or there is no high probability, whether there is a low probability or there is no such probability. What is my entire concern? What is it? The matter we regard as possible, namely, the possible outcome.”",
+   "terms": [
+    "البرهان الفلسفي",
+    "احتمال قوي",
+    "احتمال ضعيف",
+    "المحتمل"
+   ]
+  },
+  {
+   "start": 3071.96,
+   "end": 3092.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is exceedingly grave and I pay it no heed, and it turns out that, even with a probability of one in a thousand, it turns out to be what? A reality. Have I then lost the wager or have I not lost the wager?",
+   "terms": [
+    "المحتمل",
+    "الرهان"
+   ]
+  },
+  {
+   "start": 3092.96,
+   "end": 3114.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why Dawkins, in his book, sets out this argument very well, my dear friends. He presents the argument in the following manner. He says, “Pascal's Wager,” on page 105. “Pascal's Wager. According to the great French mathematician Pascal,”",
+   "terms": [
+    "دوكنز",
+    "البرهان",
+    "رهان باسكال",
+    "باسكال"
+   ]
+  },
+  {
+   "start": 3114.96,
+   "end": 3137.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“however scant the evidence for God's existence may be”—suppose the evidence is weak to begin with, weak—“the penalty awaiting the wrong choice is greater.” It is exceedingly grave!",
+   "terms": [
+    "الدلائل",
+    "وجود الله",
+    "العقوبة",
+    "الاختيار الخاطئ"
+   ]
+  },
+  {
+   "start": 3137.96,
+   "end": 3160.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The wisest course is to believe”—in what?—“to believe in God. Because if you are right,” and it turns out, however low the probability, that God exists, that there is a deity, that there is One who calls us to account, that there is an afterlife, that there is blessing and that there is retribution,",
+   "terms": [
+    "الإيمان بالله",
+    "إله",
+    "محاسب",
+    "آخرة"
+   ]
+  },
+  {
+   "start": 3160.96,
+   "end": 3181.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that there is Paradise and that there is Hell, then what have you won? The wager. “And if you are wrong, it will make no difference.” Why? Because in what respect will you be alike? Granted, what sort of life did he lead?",
+   "terms": [
+    "جنة",
+    "نار",
+    "الرهان"
+   ]
+  },
+  {
+   "start": 3181.96,
+   "end": 3202.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He lived a life in which he drank wine. And you? You do not drink wine. He used to lie. And you? Because what religion tells you is not simply, “Do not drink.” It tells you, “Do not drink what?” After all, ninety-nine percent of beverages are lawful (muhallal). Only one percent is forbidden (muharram).",
+   "terms": [
+    "الخمر",
+    "الدين",
+    "محلل",
+    "محرم"
+   ]
+  },
+  {
+   "start": 3202.96,
+   "end": 3220.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you treat it as forbidden. Don't drink it. I wonder whether that is clear. If we want to consider the symbolic story of Adam and his wife in the Garden, God made everything in the Garden lawful for him except what?",
+   "terms": [
+    "القصة الرمزية",
+    "آدم",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 3220.96,
+   "end": 3243.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is precisely it. This is an illustration of what happens in the case of a religious person. That is why we said there that this story is what? Symbolic, my dear friend, not an actual event. In other words, He says, “I have made everything in the Garden lawful for you.” Now, you are permitted to marry, to eat, to drink, to ride, but do not commit injustice, do not lie, do not betray a trust, and so forth.",
+   "terms": [
+    "المتدين",
+    "رمزية",
+    "الجنة",
+    "المحللات"
+   ]
+  },
+  {
+   "start": 3243.96,
+   "end": 3265.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you reckon these up against the things that are lawful, how much do they amount to, my dear friend? So if the wager was right, there would have been no difference between you and them except for one percent. But if your wager was mistaken and you were wrong, who would be the greater loser, my dear friend? You or them? You would be the loser.",
+   "terms": [
+    "المحللات",
+    "الرهان"
+   ]
+  },
+  {
+   "start": 3265.96,
+   "end": 3286.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Whereas if you do not believe in God and you are wrong, you are condemned to damnation”—even if the probability is one in a thousand!—“and if you are right, it will make no difference whatsoever. Accordingly, the decision requires no great intelligence.”",
+   "terms": [
+    "الإيمان بالله",
+    "لعنة",
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 3286.96,
+   "end": 3305.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“You should believe in God.” It is not that you have to believe. Live the life of whom? Someone who believes. So this approach does not seek to establish existence. Its aim is to change the way one conducts oneself in life.",
+   "terms": [
+    "الإيمان بالله",
+    "إثبات الوجود",
+    "السلوك"
+   ]
+  },
+  {
+   "start": 3305.96,
+   "end": 3324.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Wasn't one of the objections raised against this that they said, “This does not establish God's existence”? The answer is, who told you that Pascal was trying to establish what? God's existence? No. He wants to tell you how to live. This is a subject that, God willing, if we are granted the opportunity, we shall examine in its proper place.",
+   "terms": [
+    "الإشكالات",
+    "وجود الله",
+    "باسكال"
+   ]
+  },
+  {
+   "start": 3324.96,
+   "end": 3346.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is whether matters of faith are sought for their own sake or for the practical consequences that follow from them. Which of the two? Some people imagine that doctrinal propositions are sought for what purpose? For their own sake, even if what follows from them? Even if they have no practical consequence whatsoever.",
+   "terms": [
+    "المسائل الإيمانية",
+    "الآثار العملية",
+    "القضايا العقائدية",
+    "أثر عملي"
+   ]
+  },
+  {
+   "start": 3346.96,
+   "end": 3365.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that consistent with the logic of religion or is it not? The answer is that it is absolutely inconsistent with it. He says, “I wanted you to believe for what purpose? So that your conduct would differ from that of those who do not believe.”",
+   "terms": [
+    "المنطق الديني",
+    "السلوك",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 3365.96,
+   "end": 3368.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which approach is this? Well?",
+   "terms": []
+  },
+  {
+   "start": 3368.96,
+   "end": 3369.96,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The eighth.",
+   "terms": []
+  },
+  {
+   "start": 3369.96,
+   "end": 3389.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The eighth, or the ninth? I'm not sure. The eighth. Is everything clear so far? After that, my dear friends, beyond these eight approaches we have mentioned, there is a ninth approach, and there is a tenth approach. After that, God willing, tomorrow,",
+   "terms": [
+    "الطرق الثمان",
+    "طريق تاسع",
+    "طريق عاشر"
+   ]
+  },
+  {
+   "start": 3389.96,
+   "end": 3408.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I shall give you a summary of what? Of these classifications we have mentioned, and of some of the important differences between them, so that, God Almighty willing, when we begin examining the arguments the following week, we shall know which of these approaches we are dealing with.",
+   "terms": [
+    "التصنيفات",
+    "الأدلة",
+    "الطرق"
+   ]
+  },
+  {
+   "start": 3408.96,
+   "end": 3427.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is it that we want to arrive at? Certainty (yaqin)? Do we want to arrive at a preponderant probability (al-ihtimal al-rajih)? Do we want to arrive at the possible outcome? Which of these? For each of these approaches differs in the results that follow from it.",
+   "terms": [
+    "اليقين",
+    "الاحتمال الراجح",
+    "المحتمل",
+    "النتائج"
+   ]
+  },
+  {
+   "start": 3427.96,
+   "end": 3430.96,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And all praise is due to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3430.96,
+   "end": 3439.06,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music]",
+   "terms": []
+  }
+ ]
+}

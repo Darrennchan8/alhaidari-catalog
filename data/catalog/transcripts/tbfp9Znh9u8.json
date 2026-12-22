@@ -1,0 +1,2733 @@
+{
+ "id": "tbfp9Znh9u8",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T18:10:20.846437Z",
+ "duration": 3599.78,
+ "chunks": 5,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 723.2933645,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T18:10:20.846437Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 723.2933645,
+   "end": 1441.9874479999999,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T18:10:20.846437Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 1441.9874479999999,
+   "end": 2161.740062,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T18:10:20.846437Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 2161.740062,
+   "end": 2883.338708,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T18:10:20.846437Z",
+   "problem": null,
+   "segment_count": 48
+  },
+  {
+   "start": 2883.338708,
+   "end": 3599.78,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T18:10:20.846437Z",
+   "problem": null,
+   "segment_count": 43
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 33.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music]",
+   "terms": []
+  },
+  {
+   "start": 33.0,
+   "end": 51.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "الفرج"
+   ]
+  },
+  {
+   "start": 51.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that there are two objections here, both of which we pointed out in the previous discussion. The first objection concerns circular reasoning (dawr).",
+   "terms": [
+    "إشكال الدور"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 88.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that a great many of the narrations (riwayat) identifying the individuals to whom the statement “The successors after me are twelve” applies do not occur in the words of the Noble Prophet (peace be upon him and his family), nor in the words of the Imam, the Commander of the Faithful, through their channels of transmission or even through our own.",
+   "terms": [
+    "الروايات",
+    "مصاديق",
+    "الخلفاء من بعدي اثنا عشر",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 88.0,
+   "end": 107.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They occur in the words of Imam al-Baqir, in the words of Imam al-Rida, in the words of Imam al-Jawad, and so on, my dear friends. Can we rely on them? Our discussion is still an internal one, within the school itself. Outside what? We are not discussing it outside the school.",
+   "terms": [
+    "الإمام الباقر",
+    "الإمام الرضا",
+    "الإمام الجواد",
+    "المدرسة"
+   ]
+  },
+  {
+   "start": 107.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Except that in another discussion, God willing, I shall explain that if we can construct an argument combining reason ('aql) and transmitted sources (naql), that argument will also be applicable externally and will no longer be merely internal. For now, in addressing the objection of circularity, the issue concerns what? Our own internal position, that is, within the school of the Ahl al-Bayt (the Prophet's household).",
+   "terms": [
+    "العقل",
+    "النقل",
+    "إشكال الدور",
+    "مدرسة أهل البيت"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 142.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose a Shi'i theologian were to ask how we can appeal to the words of Imam al-Baqir to establish his own Imamate. He himself is saying, “I am the Imam.” As we read in the narration yesterday,",
+   "terms": [
+    "عالما كلاميا شيعيا",
+    "الإمام الباقر",
+    "إمامته",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 142.0,
+   "end": 147.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“It was specifically us whom He meant,” for example, by “those vested with authority,” and other narrations of this kind.",
+   "terms": [
+    "إيانا عنى خاصة",
+    "أولي الأمر"
+   ]
+  },
+  {
+   "start": 147.0,
+   "end": 158.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In order to answer this, I need to give an example. Pay close attention, my dear friends. I shall present two examples, two illustrative cases.",
+   "terms": []
+  },
+  {
+   "start": 158.0,
+   "end": 162.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And these are the examples We set forth for people.” [al-'Ankabut 29:43]",
+   "terms": [
+    "وتلك الأمثال نضربها للناس"
+   ]
+  },
+  {
+   "start": 162.0,
+   "end": 183.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For an example really does clarify the issue. The first example, my dear friends, is one that occurs in the words of the Noble Prophet (peace be upon him and his family), where he said, and pay close attention here,",
+   "terms": [
+    "النبي الأكرم"
+   ]
+  },
+  {
+   "start": 183.0,
+   "end": 196.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "where he said, as recorded in al-Albani's Sahih al-Jami' al-Saghir, edited by Zuhayr al-Shawish, in this well-known and widely circulated narration,",
+   "terms": [
+    "صحيح الجامع الصغير",
+    "الألباني",
+    "زهير الشاويش"
+   ]
+  },
+  {
+   "start": 196.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The sky has never shaded, nor has the earth ever borne, anyone more truthful in speech than Abu Dharr.”",
+   "terms": [
+    "ما أظلت الخضراء",
+    "أقلت الغبراء",
+    "أصدق",
+    "أبي ذر"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 226.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this narration, pay close attention to what it says, is reliable in its chain of transmission (sanad) according to their own principles. Whose truthfulness have we established through this narration, my dear friends? Whose? Abu Dharr's truthfulness.",
+   "terms": [
+    "معتبرة سندا",
+    "مبانيهم",
+    "صدق أبي ذر"
+   ]
+  },
+  {
+   "start": 226.0,
+   "end": 245.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, suppose Abu Dharr were to come forward and say, “I am the most knowledgeable of the Companions (sahaba).” Would we accept that from him or would we not? Well? Why? Does it entail circular reasoning?",
+   "terms": [
+    "أبو ذر",
+    "أعلم الصحابة",
+    "الدور"
+   ]
+  },
+  {
+   "start": 245.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that it does not entail circular reasoning. Why? Because at a logically prior stage we established his truthfulness. We established his truthfulness. When I say that his truthfulness follows, I mean that we must heed what he says. It need not necessarily correspond to reality. Perhaps he himself believes that he is the most knowledgeable of the Companions.",
+   "terms": [
+    "الرتبة السابقة",
+    "صدقه",
+    "مطابق للواقع",
+    "أعلم الصحابة"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 282.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But he is truthful. Does what he says correspond to reality or not? No, it may fail to correspond to reality. His infallibility ('isma) has not been established. What has been established? That he does not lie, meaning that he does not deliberately tell a lie. Not deliberately telling a lie is one thing, and what he says corresponding to reality is what? Another thing.",
+   "terms": [
+    "عصمته",
+    "لا يتعمد الكذب",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 282.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clear? Is this clear so far? Second, keep your attention on what I am saying. The second possibility is that he says, “The Messenger of God said such and such about me.” Is he to be believed or not? Here too he is to be believed. Why?",
+   "terms": [
+    "رسول الله",
+    "يصدق"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 315.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the Messenger (peace be upon him and his family) established his truthfulness, and he is reporting that the Messenger of God said what about him? Such and such. I wonder, is that clear? Is the issue clear?",
+   "terms": [
+    "الرسول",
+    "صدقه",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 315.0,
+   "end": 328.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we have four hypotheses. Pay attention. I gave an example, but there are four hypotheses. How many hypotheses, how many cases do we have, my dear friends? Remember these cases for me, because we have some work to do with them.",
+   "terms": [
+    "فروض",
+    "الحالات"
+   ]
+  },
+  {
+   "start": 328.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first case is that someone about whom we know nothing comes forward and says, “I am the most truthful of all people.” Is he to be believed or not? Well? This entails begging the question (musadara), and it entails circular reasoning, because his truthfulness depends upon his own truthfulness.",
+   "terms": [
+    "أصدق الناس",
+    "المصادرة",
+    "الدور",
+    "صدقه"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 369.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Accepting his statement depends upon accepting his statement. The probative authority (hujjiyya) of his statement depends upon the probative authority of his statement. Thus it entails circular reasoning. That is the first case. Remember it for us.",
+   "terms": [
+    "قبول كلامه",
+    "حجية كلامه",
+    "الدور"
+   ]
+  },
+  {
+   "start": 369.0,
+   "end": 395.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second case is that after it has been established, pay attention, after his moral probity ('adala) has been established, his truthfulness has been established, on the grounds that he is a Companion, for example, he comes forward and says, “I am such and such.” Is that accepted or not? That is the second case. Let us enumerate the cases.",
+   "terms": [
+    "عدالته",
+    "صدقه",
+    "صحابي"
+   ]
+  },
+  {
+   "start": 395.0,
+   "end": 417.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third case is that after his truthfulness and moral probity have been established by independent evidence, he says, “The Messenger of God said such and such about me.” I wonder, is that clear? That is the third case.",
+   "terms": [
+    "صدقه",
+    "عدالته",
+    "دليل خارجي",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 417.0,
+   "end": 434.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth case, my dear friends, is that his infallibility is established at a logically prior stage, and then he speaks about himself. I wonder, is this clear?",
+   "terms": [
+    "عصمته",
+    "رتبة سابقة"
+   ]
+  },
+  {
+   "start": 434.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let us apply these four cases to whom? To the Commander of the Faithful, considering that he was one of the foremost Companions of the Messenger of God. The first case, keep your attention on what I am saying.",
+   "terms": [
+    "أمير المؤمنين",
+    "صحابة رسول الله"
+   ]
+  },
+  {
+   "start": 449.0,
+   "end": 472.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the first case, we know nothing about 'Ali ibn Abi Talib (peace be upon him) except that he is a Companion of whom? A Companion of the Messenger of God. Then he comes forward and says, “I am the most knowledgeable of all people. I am the most God-fearing of all people. I am, I am, I am, I am, I am.” Is that accepted or not? Because it entails circular reasoning.",
+   "terms": [
+    "علي بن أبي طالب",
+    "صحابي رسول الله",
+    "أعلم الناس",
+    "الدور"
+   ]
+  },
+  {
+   "start": 472.0,
+   "end": 493.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On another occasion, he comes forward and says, “Know, O people, that the Messenger of God said such and such about me, and said such and such about me, and said such and such about me.” Is that accepted from him or not? He himself is saying it. It is not another Companion who is saying it. He himself is. Is it accepted or not? Well? It is not accepted.",
+   "terms": [
+    "رسول الله",
+    "صحابي"
+   ]
+  },
+  {
+   "start": 493.0,
+   "end": 510.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because we must establish his truthfulness at a logically prior stage before we can say that when he says, “The Messenger of God said,” we do what? We believe him. Just as we illustrated in the example of whom? In the example of Abu Dharr.",
+   "terms": [
+    "صدقه",
+    "الرتبة السابقة",
+    "رسول الله",
+    "أبي ذر"
+   ]
+  },
+  {
+   "start": 510.0,
+   "end": 525.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come along with us as we apply this case. Pay close attention. This is the book Khasa'is Amir al-Mu'minin 'Ali ibn Abi Talib, by the hadith master (hafiz), the Imam and hadith master, who? Al-Nasa'i.",
+   "terms": [
+    "خصائص أمير المؤمنين علي بن أبي طالب",
+    "الحافظ",
+    "النسائي"
+   ]
+  },
+  {
+   "start": 525.0,
+   "end": 547.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I would like to pause briefly over al-Nasa'i, so that you may know that this matter of paying a price for coming to someone's defense, my dear sir, or for such things, is nothing new. Here is his biographical entry in Siyar A'lam al-Nubala', volume fourteen, page, my dear friends, page 125.",
+   "terms": [
+    "النسائي",
+    "سير أعلام النبلاء",
+    "المجلد الرابع عشر"
+   ]
+  },
+  {
+   "start": 547.0,
+   "end": 565.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Nasa'i, my dear sir. “The Imam, the hadith master, the Shaykh of Islam, the critic of hadith, al-Nasa'i, the well-known author of al-Sunan.” My dear friends, this is the scholarly standing of this man. He says, “I say.” Who is speaking? Al-Dhahabi. Al-Dhahabi, the author of Siyar A'lam al-Nubala', is speaking.",
+   "terms": [
+    "النسائي",
+    "شيخ الإسلام",
+    "ناقد الحديث",
+    "الذهبي"
+   ]
+  },
+  {
+   "start": 565.0,
+   "end": 586.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I say this because Ibn Yunus was a hadith master who studied under al-Nasa'i, and he was so-and-so.” He says, “At the turn of the year 300, no one had a greater command of hadith from memory than al-Nasa'i. He was more expert in hadith, its hidden defects ('ilal), and its transmitters (rijal) than Muslim.”",
+   "terms": [
+    "ابن يونس",
+    "النسائي",
+    "علل الحديث",
+    "مسلم"
+   ]
+  },
+  {
+   "start": 586.0,
+   "end": 601.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. “And than Abu Dawud and Abu 'Isa. He was running in the same field as al-Bukhari.” Where does he rank? Alongside al-Bukhari. “And Abu Zur'a.” Later we shall explain to you who Abu Zur'a was.",
+   "terms": [
+    "أبو داود",
+    "أبو عيسى",
+    "البخاري",
+    "أبو زرعة"
+   ]
+  },
+  {
+   "start": 601.0,
+   "end": 617.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet, my dear sir, what happened to him? He was relegated to the rear. Why? He says, “Because there was a slight Shi'i inclination (tashayyu') in him.” Now what was this Shi'i inclination of his, my dear sir?",
+   "terms": [
+    "تشيع"
+   ]
+  },
+  {
+   "start": 617.0,
+   "end": 635.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was it that he believed in the infallibility of the Imams? No! He did not love Mu'awiya. Pay attention, my dear friends, to what the standards were. “And an aversion to the adversaries of Imam 'Ali, such as Mu'awiya and 'Amr.”",
+   "terms": [
+    "عصمة الأئمة",
+    "معاوية",
+    "الإمام علي",
+    "عمرو"
+   ]
+  },
+  {
+   "start": 635.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“May God pardon him.” May God forgive him on the Day of Resurrection! Otherwise they will stop him on the Bridge (sirat) and say to him, “How could you fail to love one of God's friends (awliya')? Someone like whom? Like Mu'awiya!” That was the culture of that age.",
+   "terms": [
+    "يوم القيامة",
+    "الصراط",
+    "أولياء الله",
+    "معاوية"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 668.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And for the sake of this book, what did he pay? He paid for it with his life. Abu so-and-so related... Where did he go? “Al-Nasa'i left Egypt toward the end of his life and went to Damascus,” my dear sir, Damascus.",
+   "terms": [
+    "النسائي",
+    "مصر",
+    "دمشق"
+   ]
+  },
+  {
+   "start": 668.0,
+   "end": 685.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There he was asked about Mu'awiya.” They said to him, “Look here, you have written Khasa'is Amir al-Mu'minin 'Ali ibn Abi Talib. Surely you must write what? The distinctive merits of whom? Of the Commander of the Faithful Mu'awiya!” “And about what had been transmitted concerning his virtues (fada'il).”",
+   "terms": [
+    "معاوية",
+    "خصائص أمير المؤمنين علي بن أبي طالب",
+    "فضائله"
+   ]
+  },
+  {
+   "start": 685.0,
+   "end": 699.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although elsewhere some have reported that he said, “I know of no virtue of his other than ‘May God never fill his belly.’” Then he said, who? Al-Nasa'i.",
+   "terms": [
+    "فضيلة",
+    "لا أشبع الله بطنه",
+    "النسائي"
+   ]
+  },
+  {
+   "start": 699.0,
+   "end": 713.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, he said it to himself, but those around him heard him. He said, “Is he not content to be on an equal footing?” He will not accept being on a par with whom? With 'Ali ibn Abi Talib. “Must he even be given preference?” No, they want to give him preference over whom?",
+   "terms": [
+    "رأسا برأس",
+    "علي بن أبي طالب",
+    "يفضل"
+   ]
+  },
+  {
+   "start": 713.0,
+   "end": 723.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “They kept shoving him in his sides until he was driven out of the mosque. He was then carried to Mecca, where he died,” my dear sir.",
+   "terms": [
+    "المسجد",
+    "مكة"
+   ]
+  },
+  {
+   "start": 723.29,
+   "end": 734.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he says, “Al-Daraqutni said, ‘He set out on pilgrimage, was put to the test in Damascus, and attained martyrdom there.’”",
+   "terms": [
+    "الدارقطني",
+    "دمشق",
+    "الشهادة"
+   ]
+  },
+  {
+   "start": 734.29,
+   "end": 759.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I mentioned this so that you would understand the culture prevalent among ordinary people. Those who died harboring hatred for 'Ali, in all honesty before God, are they destined for Hell? Or was it, in all honesty before God, the prevailing climate, the scholars, and so on and so forth? The poor fellow was hardly some great research scholar, my dear sir, capable of investigating the matter. Well, he died holding that view.",
+   "terms": [
+    "بغض علي",
+    "جهنم",
+    "العلماء"
+   ]
+  },
+  {
+   "start": 759.29,
+   "end": 771.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, I do not want to enter into this discussion now. They will say, “Now he wants to come to the defense of the Umayyads!” Here is the narration (riwaya), one of his narrations, under the heading “The Difference Between the Believer and the Hypocrite.”",
+   "terms": [
+    "بني أمية",
+    "الرواية",
+    "المؤمن",
+    "المنافق"
+   ]
+  },
+  {
+   "start": 771.29,
+   "end": 790.29,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "All these narrations are transmitted from Zirr ibn Hubaysh, from 'Ali, who said, “By Him who split the grain and created the living soul, this is indeed the pledge the unlettered Prophet made to me. None but a believer will love me, and none but a hypocrite will hate me.”",
+   "terms": [
+    "زر بن حبيش",
+    "علي",
+    "النبي الأمي",
+    "منافق"
+   ]
+  },
+  {
+   "start": 790.29,
+   "end": 808.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is in the chain of transmission (sanad), my dear sir? 'Ali ibn Abi Talib. Is his testimony accepted or not? If we want to establish through this narration that this is his station, that he is the supreme discerner between truth and falsehood (al-Faruq al-A'zam), what follows? Circular reasoning (dawr).",
+   "terms": [
+    "السند",
+    "علي بن أبي طالب",
+    "الفاروق الأعظم",
+    "الدور"
+   ]
+  },
+  {
+   "start": 808.29,
+   "end": 825.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what must we do? At a logically prior stage, we say that his infallibility ('isma) has been established, for example, by the Verse of Purification. Or it has been established that among his virtues is this, “'Ali is with the truth, and the truth is with 'Ali.” We establish these things concerning 'Ali. What do we do after that?",
+   "terms": [
+    "العصمة",
+    "آية التطهير",
+    "الفضائل",
+    "الحق"
+   ]
+  },
+  {
+   "start": 825.29,
+   "end": 843.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? What do we do? This is a hadith, after all. For are these his own words, or whose words are they? They are the words of the Messenger of God. But who is the narrator? So suppose he is a trustworthy narrator (rawin thiqa), my dear sir.",
+   "terms": [
+    "حديث",
+    "رسول الله",
+    "الراوي",
+    "ثقة"
+   ]
+  },
+  {
+   "start": 843.29,
+   "end": 860.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Ali, then, is a trustworthy narrator, and a trustworthy person's word is accepted. But his trustworthiness (wathaqa) is not established by this narration. How is his trustworthiness established? By independent evidence. I wonder, is that clear, my dear friends?",
+   "terms": [
+    "علي",
+    "راو ثقة",
+    "وثاقته",
+    "دليل من الخارج"
+   ]
+  },
+  {
+   "start": 860.29,
+   "end": 878.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does this constitute authoritative evidence (hujja) or not? Well? Is it authoritative evidence or not? It is authoritative evidence, my dear sir. Indeed, even if he did not transmit it from the Messenger of God, but said, “Whoever loves me is a believer, and whoever hates me is a hypocrite,”",
+   "terms": [
+    "حجة",
+    "رسول الله",
+    "مؤمن",
+    "منافق"
+   ]
+  },
+  {
+   "start": 878.29,
+   "end": 888.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that is because the Messenger of God said, “Whatever he tells you, do what? Obey him.” For the truth is with whom? With 'Ali.",
+   "terms": [
+    "رسول الله",
+    "أطيعوه",
+    "الحق",
+    "علي"
+   ]
+  },
+  {
+   "start": 888.29,
+   "end": 903.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, there is a distinction. If his infallibility has been established, then what he says about himself corresponds to reality. But if his infallibility has not been established, we are obliged to obey what he says, even if we do not know whether or not it corresponds to reality.",
+   "terms": [
+    "عصمته",
+    "مطابق للواقع",
+    "طاعته"
+   ]
+  },
+  {
+   "start": 903.29,
+   "end": 920.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like the case of a scholar, my dear sir, during the Occultation (ghayba). If the Imam, the Proof of God (al-Hujja), says that one must obey him, we obey him whether what he says accords with reality or runs counter to it. I wonder, has that become clear thus far?",
+   "terms": [
+    "العالم",
+    "عصر الغيبة",
+    "الإمام الحجة",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 920.29,
+   "end": 936.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now we come to the Commander of the Faithful (Amir al-Mu'minin), peace be upon him. Of course, regarding these narrations and their chains of transmission, my dear sir, I would like you to get this edition if you wish to acquire Khasa'is Amir al-Mu'minin, because it contains very extensive annotations.",
+   "terms": [
+    "أمير المؤمنين",
+    "السند",
+    "خصائص أمير المؤمنين",
+    "تعليقات"
+   ]
+  },
+  {
+   "start": 936.29,
+   "end": 951.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what he says. When he cites narration number one hundred, he says, “Its chain of transmission is sound (sahih). It was recorded by Muslim, Ibn Abi Shayba, Ibn Maja, Ibn Abi 'Asim,” and so on. The second hadith, “Its chain of transmission is sound. It was recorded by Ahmad.” For these routes of transmission are what, my dear friends? They are multiple.",
+   "terms": [
+    "إسناده صحيح",
+    "مسلم",
+    "ابن أبي شيبة",
+    "الطرق"
+   ]
+  },
+  {
+   "start": 951.29,
+   "end": 975.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if we add to that, my dear friends, keep your minds focused on what I am saying, if we add to that what has been reported concerning 'Ali, peace be upon him, pay close attention, in Fath al-Bari bi-Sharh Sahih al-Bukhari, we put this together with that. We add it to it. Look at what al-'Asqalani, Ibn Hajar al-'Asqalani, says.",
+   "terms": [
+    "علي",
+    "فتح الباري",
+    "صحيح البخاري",
+    "ابن حجر العسقلاني"
+   ]
+  },
+  {
+   "start": 975.29,
+   "end": 999.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Ahmad, Isma'il al-Qadi, al-Nasa'i, and Abu 'Ali al-Naysaburi said, ‘Concerning none of the Companions (sahaba) have more reports come down through good chains of transmission than have come down concerning 'Ali.’”",
+   "terms": [
+    "إسماعيل القاضي",
+    "النسائي",
+    "أبو علي النيسابوري",
+    "الأسانيد الجياد"
+   ]
+  },
+  {
+   "start": 999.29,
+   "end": 1015.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what have we established at the logically prior stage? Well? We have established his moral uprightness ('adala), his trustworthiness, his piety (taqwa), and his truthfulness (sidq), all to the highest degree, whatever designation one uses.",
+   "terms": [
+    "عدالته",
+    "وثاقته",
+    "تقواه",
+    "صدقه"
+   ]
+  },
+  {
+   "start": 1015.29,
+   "end": 1034.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So at that point, pay close attention to me, at that point, if he says, “The Messenger of God said concerning me,” what is that, then? Well? It is sound. Or he himself makes a statement about whom? About himself. With what? With a distinction.",
+   "terms": [
+    "رسول الله",
+    "صحيح",
+    "عن نفسه"
+   ]
+  },
+  {
+   "start": 1034.29,
+   "end": 1057.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he says, “The Messenger of God said concerning me,” it corresponds to reality, because the Messenger of God is what? Infallible. But if he himself makes a statement about himself, and his infallibility has not been established at a logically prior stage, one must obey him even if we do not know that it corresponds to reality.",
+   "terms": [
+    "رسول الله",
+    "معصوم",
+    "عصمته",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 1057.29,
+   "end": 1073.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, are these issues clear, my dear friends? If we have established at a logically prior stage that he is infallible, nothing further is required. Whether he attributes it to the Messenger of God or to himself, it corresponds to reality. But if we have not, and he simply says, “I say such and such,”",
+   "terms": [
+    "معصوم",
+    "رسول الله",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 1073.29,
+   "end": 1084.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "it is like the case of the most learned scholar (al-a'lam). Suppose he tells us that Imam al-Sadiq said concerning Zurara, “To whom, then, should you turn? To Zurara.”",
+   "terms": [
+    "الأعلم",
+    "الإمام الصادق",
+    "زرارة"
+   ]
+  },
+  {
+   "start": 1084.29,
+   "end": 1092.29,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“From whom should I learn the teachings of my religion?” He said, “Learn them from Yunus ibn 'Abd al-Rahman. Learn them from Zurara. Learn them from Muhammad ibn Muslim.”",
+   "terms": [
+    "معالم ديني",
+    "يونس بن عبد الرحمن",
+    "زرارة",
+    "محمد بن مسلم"
+   ]
+  },
+  {
+   "start": 1092.29,
+   "end": 1107.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. Does this mean that he is infallible? Well? No, he is by no means infallible. There is no necessary implication (mulazama). Has the discussion become clear thus far, my dear friends?",
+   "terms": [
+    "معصوم",
+    "ملازمة"
+   ]
+  },
+  {
+   "start": 1107.29,
+   "end": 1123.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, then, it has become clear to us thus far where the objection arises and where it does not. If the Imam himself, that is, Imam al-Baqir,",
+   "terms": [
+    "الإشكال",
+    "الإمام الباقر"
+   ]
+  },
+  {
+   "start": 1123.29,
+   "end": 1140.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "without any independent evidence whatsoever, says, “I am one of those vested with authority (ulu al-amr) whom God has made it obligatory to obey,” is that accepted or not? Well? Is it accepted or not? It is not accepted. Why? Because it begs the question (musadara 'ala al-matlub).",
+   "terms": [
+    "دليل خارجي",
+    "أولي الأمر",
+    "فرض الله طاعتهم",
+    "المصادرة على المطلوب"
+   ]
+  },
+  {
+   "start": 1140.29,
+   "end": 1165.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But suppose we can establish at a logically prior stage that these men are at the very pinnacle of truthfulness, at the very pinnacle of moral uprightness, at the very pinnacle of worship, and at the very pinnacle of trustworthiness. We have established this by an independent means, whatever that means may be, whatever it may be.",
+   "terms": [
+    "الصدق",
+    "العدالة",
+    "العبادة",
+    "الوثاقة"
+   ]
+  },
+  {
+   "start": 1165.29,
+   "end": 1181.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear? Then he transmits from the Messenger of God that he said such and such concerning him. Is that accepted or not? Well? It is accepted.",
+   "terms": [
+    "رسول الله",
+    "نقل"
+   ]
+  },
+  {
+   "start": 1181.29,
+   "end": 1203.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if it is established with certainty (qat'), this hadith we are transmitting, pay close attention to me, this hadith we are transmitting from Imam al-Rida, if it is established with certainty for us, then when he says, “The Messenger of God said concerning me,” does this merely entail the obligation to obey, or does it correspond to reality? It corresponds to reality.",
+   "terms": [
+    "القطع",
+    "الحديث",
+    "الإمام الرضا",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 1203.29,
+   "end": 1221.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, if it is a solitary report (khabar ahad), what is the difficulty? It lies in our attributing it to Imam al-Rida. Because it is a solitary report, we do not know whether he said it or not. If he said it, what is it? It corresponds to reality. But if we are certain that Imam al-Rida said it, then it corresponds to reality.",
+   "terms": [
+    "خبر آحاد",
+    "الإمام الرضا",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 1221.29,
+   "end": 1237.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But on condition that he attributes it to whom? To the Messenger of God. He must not simply say on his own authority, “He meant us specifically.” For if he says, “He meant us specifically,” what alone is established? What is it?",
+   "terms": [
+    "رسول الله",
+    "إيانا عنى خاصة"
+   ]
+  },
+  {
+   "start": 1237.29,
+   "end": 1258.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His truthfulness as a reporter (al-sidq al-mukhbiri), or the truth of the report (al-sidq al-khabari)? His truthfulness as a reporter, not the truth of the report. In other words, his ethical truthfulness (al-sidq al-akhlaqi) is established, not logical truth (al-sidq al-mantiqi).",
+   "terms": [
+    "المخبري",
+    "الخبري",
+    "صدقه الأخلاقي",
+    "صدقه المنطقي"
+   ]
+  },
+  {
+   "start": 1258.29,
+   "end": 1276.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His ethical truthfulness means that we know he is not lying. Why? Because of the stations we have established for him. He certainly does not lie. It is like someone who says, “I am the most learned,” and we know that he is truthful and does not lie. But that does not entail that his statement corresponds to reality. He believes that he is the most learned. Very well.",
+   "terms": [
+    "صدقه الأخلاقي",
+    "مقاماته",
+    "أعلم",
+    "مطابق للواقع"
+   ]
+  },
+  {
+   "start": 1276.29,
+   "end": 1296.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if he himself says this about himself, we establish his truthfulness in what sense? But does this constitute authoritative evidence or not? Well? Is it binding evidence for us or not?",
+   "terms": [
+    "صدقه",
+    "حجة"
+   ]
+  },
+  {
+   "start": 1296.29,
+   "end": 1313.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Think about it. I want you to analyze it. The answer is that it is not binding evidence for us. Why? Because who said that we are obliged to obey him? We know he is truthful. But who told us that we are obliged to do what? To obey him?",
+   "terms": [
+    "حجة",
+    "طاعته",
+    "صادق"
+   ]
+  },
+  {
+   "start": 1313.29,
+   "end": 1329.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if he transmits something from the Messenger of God, and his truthfulness has been established at a logically prior stage, does circular reasoning still follow or not? Circular reasoning does not follow.",
+   "terms": [
+    "رسول الله",
+    "صدقه",
+    "الرتبة السابقة",
+    "الدور"
+   ]
+  },
+  {
+   "start": 1329.29,
+   "end": 1356.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear, my dear friends? Is the general principle clear thus far? So when does the objection arise, my dear friends? When his infallibility has not been established at a logically prior stage, and his trustworthiness has not been established at what stage? At a logically prior stage. If we then want to establish this station for him by means of his own claim, circular reasoning follows.",
+   "terms": [
+    "الأصل الكلي",
+    "عصمته",
+    "وثاقته",
+    "الدور"
+   ]
+  },
+  {
+   "start": 1356.29,
+   "end": 1377.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if his trustworthiness and moral uprightness have been established at a logically prior stage, then if he reports something on his own authority, meaning that he himself says, “He meant us specifically,” without attributing it to the Messenger of God, that too is of no use to us in the present discussion. Why?",
+   "terms": [
+    "وثاقته",
+    "عدالته",
+    "إيانا عنى خاصة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1377.29,
+   "end": 1396.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he believes that he is one of those to whom the expression “those vested with authority” in the verse applies. But we have not been commanded to follow him in this, because I have no narration from the Messenger of God saying, “Say...” Yes, in the case of 'Ali we have one. But in the case of Imam al-Kazim, do I have one or not? No, I have none from the Messenger of God.",
+   "terms": [
+    "مصاديق أولي الأمر",
+    "رسول الله",
+    "علي",
+    "الإمام الكاظم"
+   ]
+  },
+  {
+   "start": 1396.29,
+   "end": 1412.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if he attributes it to the Messenger of God, his moral uprightness having been established at a logically prior stage, and he transmits it from whom? From the Messenger of God. Is he to be believed or not? Consider him, my dear sir, consider him to be like Abu Dharr.",
+   "terms": [
+    "رسول الله",
+    "عدالته",
+    "الرتبة السابقة",
+    "أبي ذر"
+   ]
+  },
+  {
+   "start": 1412.29,
+   "end": 1428.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once his truthfulness has been established, and it has been established that he is the most truthful in speech, he says, “The Messenger of God said what? Such and such concerning me.” Does circular reasoning still follow or not? It does not follow. Has that become clear?",
+   "terms": [
+    "صدقه",
+    "أصدق لهجة",
+    "رسول الله",
+    "الدور"
+   ]
+  },
+  {
+   "start": 1428.29,
+   "end": 1441.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let us apply it to the case at hand. Beginning with whom? From Imam al-Sajjad to Imam al-'Askari, so that we may see that these men...",
+   "terms": [
+    "الإمام السجاد",
+    "الإمام العسكري"
+   ]
+  },
+  {
+   "start": 1441.99,
+   "end": 1462.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When they transmitted it—pay close attention to me—when they said, “It was us whom He meant,” were these their own words or whose words? The words of the Messenger of God. So if we can establish that what they said was whose words? The words of the Messenger of God.",
+   "terms": [
+    "إيانا عنى",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1462.99,
+   "end": 1479.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then these men, even if their infallibility ('isma) has not been established, are at the very least transmitters of the highest degree of moral probity ('adala) and truthfulness. They are no less, no less than Abu Dharr in what respect? In truthfulness of speech.",
+   "terms": [
+    "العصمة",
+    "رواة",
+    "العدالة",
+    "أبي ذر"
+   ]
+  },
+  {
+   "start": 1479.99,
+   "end": 1503.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here we must open up a subject. Stay with me. God willing, when I come to establish the rational proof, I shall go into this subject in detail. But for now, accept as a postulate that Muslim scholars are unanimous in saying that, from Imam al-Sajjad to Imam al-Hasan al-'Askari, these men were among the foremost leaders of the Muslims.",
+   "terms": [
+    "الدليل العقلي",
+    "أصل موضوعي",
+    "الإمام السجاد",
+    "الإمام الحسن العسكري"
+   ]
+  },
+  {
+   "start": 1503.99,
+   "end": 1521.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They did not accept their infallibility, but they described them as being among the Successors (tabi'un), the Successors of the Successors, the eminent figures of the Ahl al-Bayt (the Prophet's household), the leaders of the Muslims, the most learned people of their time, the Commanders of the Faithful, and so on and so forth.",
+   "terms": [
+    "التابعين",
+    "تابعي التابعين",
+    "أهل البيت",
+    "أمراء المؤمنين"
+   ]
+  },
+  {
+   "start": 1521.99,
+   "end": 1542.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, at a logically prior stage, what have we established? We have established their truthfulness, their moral probity and their trustworthiness (wathaqa) to the highest degree. On whose authority? Keep your minds on what I am saying. On whose authority? On the authority of those who do not believe in their Imamate or their infallibility.",
+   "terms": [
+    "الرتبة السابقة",
+    "وثاقتهم",
+    "إمامتهم",
+    "عصمتهم"
+   ]
+  },
+  {
+   "start": 1542.99,
+   "end": 1567.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these were people who had lived in their own time. In other words, this was no exercise of independent judgment on their part. Was it testimony based on inference and independent judgment, or testimony based on direct observation? Testimony based on direct observation. God willing, later on, when I come to establish the rational proof, I shall set out in detail what they said about al-Sajjad, what they said about al-Baqir, and so on. Very good.",
+   "terms": [
+    "اجتهاد",
+    "شهادة حدس",
+    "شهادة حس",
+    "الباقر"
+   ]
+  },
+  {
+   "start": 1567.99,
+   "end": 1581.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first premise. So where did the proof of their moral probity come from? From outside, not from these very... Their standing was established independently. That is one point.",
+   "terms": [
+    "المقدمة الأولى",
+    "عدالتهم",
+    "مقامهم"
+   ]
+  },
+  {
+   "start": 1581.99,
+   "end": 1600.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, my dear friends, let us turn to the texts that have come down to us. But the first premise comes from the Sunnis. Where does the second premise come from? From the Shi'a. Consequently, the conclusion can only be internal to the school. Stay with me. Let us turn to al-Kafi, to...",
+   "terms": [
+    "النصوص الواردة",
+    "أهل السنة",
+    "الشيعة",
+    "الكافي"
+   ]
+  },
+  {
+   "start": 1600.99,
+   "end": 1614.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ikhtiyar Ma'rifat al-Rijal. In Ikhtiyar Ma'rifat al-Rijal, my dear friends, there is a valuable narration (riwaya) on page 240. This narration has a reliable chain of transmission (sanad). Pay close attention.",
+   "terms": [
+    "اختيار معرفة الرجال",
+    "رواية",
+    "معتبرة سندا"
+   ]
+  },
+  {
+   "start": 1614.99,
+   "end": 1629.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When the martyred Sayyid (may God Most High have mercy upon him) comes to this narration in Sayyid al-Ha'iri's record of his lectures, my dear friends, volume two of the second part, written by Sayyid Kazim al-Ha'iri, my dear sir, on page 376, he says,",
+   "terms": [
+    "السيد الشهيد",
+    "تقريرات السيد الحائري",
+    "السيد كاظم الحائري"
+   ]
+  },
+  {
+   "start": 1629.99,
+   "end": 1646.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In concluding our discussion, we shall turn to a narration mentioned in the book of al-Kashshi in order to examine certain particulars. It is what he transmitted through an entirely sound chain of transmission from Muhammad ibn 'Isa ibn 'Ubayd.”",
+   "terms": [
+    "الكشي",
+    "سند تام",
+    "محمد بن عيسى بن عبيد"
+   ]
+  },
+  {
+   "start": 1646.99,
+   "end": 1667.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, there is a slight disagreement over this narration because al-Najashi and al-Kashshi deemed this Muhammad ibn 'Isa ibn 'Ubayd trustworthy, whereas the Shaykh deemed him weak. Al-Najashi and al-Kashshi are right. I shall not enter into the discussion of the science of narrators ('ilm al-rijal) now. It belongs elsewhere. But the leading scholars say that who is right? Al-Najashi and al-Kashshi.",
+   "terms": [
+    "النجاشي",
+    "الكشي",
+    "الشيخ",
+    "البحث الرجالي"
+   ]
+  },
+  {
+   "start": 1667.99,
+   "end": 1679.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the narration? Stay with me, my dear friends. What is the narration? This narration is long, very long. Here is the narration, my dear friend. Here it is. Follow along with me. Here is the narration.",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1679.99,
+   "end": 1694.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“From Abu 'Abd Allah, who said ... in the books of the companions ... so do not accept ...” From whom is the narration, my dear friends? “That one of our companions said, ‘O Abu Muhammad,’” and so on. Here is the narration. “In the books of my father's hadith ... that it should be ...”",
+   "terms": [
+    "أبي عبد الله",
+    "أصحابنا",
+    "أبا محمد",
+    "أحاديث أبي"
+   ]
+  },
+  {
+   "start": 1694.99,
+   "end": 1705.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I subsequently presented them to Abu al-Hasan al-Rida, and he denied that a number of the hadith among them were among the hadith of Abu 'Abd Allah. And he said to me ...”",
+   "terms": [
+    "أبي الحسن الرضا",
+    "أبي عبد الله"
+   ]
+  },
+  {
+   "start": 1705.99,
+   "end": 1708.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is speaking? Imam al-Rida.",
+   "terms": [
+    "الإمام الرضا"
+   ]
+  },
+  {
+   "start": 1708.99,
+   "end": 1715.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Abu al-Khattab falsely attributed statements to Abu 'Abd Allah,” until he said, “And they interpolate ...” and so on. “So do not accept ...”",
+   "terms": [
+    "أبا الخطاب",
+    "أبي عبد الله",
+    "يدسون"
+   ]
+  },
+  {
+   "start": 1715.99,
+   "end": 1716.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the words of Imam al-Rida.",
+   "terms": [
+    "الإمام الرضا"
+   ]
+  },
+  {
+   "start": 1716.99,
+   "end": 1721.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“So do not accept anything attributed to us that contradicts the Qur'an, for we ...”",
+   "terms": [
+    "خلاف القرآن"
+   ]
+  },
+  {
+   "start": 1721.99,
+   "end": 1731.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is the pertinent passage. “For when we relate something ...” This is not confined to this particular hadith. In every hadith we relate, how do we relate it? Pay attention.",
+   "terms": [
+    "محل الشاهد",
+    "الحديث"
+   ]
+  },
+  {
+   "start": 1731.99,
+   "end": 1744.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“We relate it in conformity with the Qur'an and in conformity with the Sunna. Indeed, it is on the authority of God and His Messenger that we transmit.”",
+   "terms": [
+    "موافقة القرآن",
+    "موافقة السنة",
+    "عن الله وعن رسوله"
+   ]
+  },
+  {
+   "start": 1744.99,
+   "end": 1761.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he says, “It was specifically us whom He meant,” is he saying this himself, or is he transmitting it from the Messenger of God? Is it authoritative evidence (hujja) or is it not? Does circular reasoning (dawr) follow or does it not? Circular reasoning does not follow.",
+   "terms": [
+    "إيانا عنى خاصة",
+    "رسول الله",
+    "حجة",
+    "الدور"
+   ]
+  },
+  {
+   "start": 1761.99,
+   "end": 1781.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A transmitter is reporting it. Now suppose it were not Imam al-Rida. Who might it be? Any other Companion (sahabi). Suppose any Companion were transmitting from the Messenger of God that he said of al-Rida that he was what? One of those vested with authority (ulu al-amr), my dear sir. Would we accept it or not? Surely Imam al-Rida is no less than any other Companion.",
+   "terms": [
+    "الإمام الرضا",
+    "صحابي",
+    "رسول الله",
+    "أولي الأمر"
+   ]
+  },
+  {
+   "start": 1781.99,
+   "end": 1784.99,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 1784.99,
+   "end": 1788.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“For we ... and we do not say, ‘So-and-so and so-and-so said,’” and so on.",
+   "terms": []
+  },
+  {
+   "start": 1788.99,
+   "end": 1806.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the status of this narration? Its chain of transmission is reliable. Remember it. Of course, I myself do not attach much importance to these things, but I am speaking on the premises of the methodology based on chains of transmission. My own approach is to bring together corroborating indications (qara'in). I do not agree with the chain-based methodology, because, God knows, it has any number of problems. That is the first narration.",
+   "terms": [
+    "معتبرة سندا",
+    "المنهج السندي",
+    "جمع القرائن"
+   ]
+  },
+  {
+   "start": 1806.99,
+   "end": 1821.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second narration is in al-Kafi, my dear friends. Follow along with me. The second narration is in al-Kafi, volume one, page 148. Page 148. The narration reads,",
+   "terms": [
+    "الكافي"
+   ]
+  },
+  {
+   "start": 1821.99,
+   "end": 1834.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“A man asked Abu 'Abd Allah about a question, and he answered him. The man then said, ‘What do you think? If such and such were the case, what would the ruling on it be?’”",
+   "terms": [
+    "أبا عبد الله",
+    "أرأيت"
+   ]
+  },
+  {
+   "start": 1834.99,
+   "end": 1851.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What do you think?” Whose opinion was he asking him for? His own opinion. It appears that the term “personal opinion” (ra'y) was equivalent at that time to independent juristic reasoning (ijtihad). The proponents of personal opinion, my dear sir, the school of personal opinion. See how this sentence provoked the Imam.",
+   "terms": [
+    "الرأي",
+    "الاجتهاد",
+    "أصحاب الرأي",
+    "مدرسة الرأي"
+   ]
+  },
+  {
+   "start": 1851.99,
+   "end": 1868.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He said to him, ‘Enough! Whatever answer I have given you on any matter comes from the Messenger of God. We have nothing whatsoever to do with this “What do you think?”’”",
+   "terms": [
+    "رسول الله",
+    "أرأيت"
+   ]
+  },
+  {
+   "start": 1868.99,
+   "end": 1878.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is it that we have no place for? Personal opinion and independent juristic reasoning. When we say something, who said it? The Messenger of God said it.",
+   "terms": [
+    "رأي",
+    "اجتهاد",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 1878.99,
+   "end": 1895.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now I shall no longer examine the chain of transmission, because we already have a reliable chain. So all these narrations reinforce that one. That is the first narration. The third narration, my dear friends, is in al-Kafi, volume one, page 131. Here is the narration, my dear friends.",
+   "terms": [
+    "السند",
+    "معتبر",
+    "الكافي"
+   ]
+  },
+  {
+   "start": 1895.99,
+   "end": 1921.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I heard Abu 'Abd Allah say, ‘My hadith is my father's hadith, and my father's hadith is my grandfather's hadith. My grandfather's hadith is al-Husayn's hadith, and al-Husayn's hadith is al-Hasan's hadith. Al-Hasan's hadith is the hadith of the Commander of the Faithful, and the hadith of the Commander of the Faithful is the hadith of the Messenger of God. The hadith of the Messenger of God is the word of God, Mighty and Majestic.’”",
+   "terms": [
+    "أبا عبد الله",
+    "الحسين",
+    "الحسن",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1921.99,
+   "end": 1931.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here too, what is meant is hadith as a category, not this particular hadith. In other words, everything we have related to you, from whom have we related it? From the Messenger of God. So they are transmitters. They transmit.",
+   "terms": [
+    "جنس الحديث",
+    "رسول الله",
+    "رواة"
+   ]
+  },
+  {
+   "start": 1931.99,
+   "end": 1951.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is our theory that the Imams are transmitters. Some people find this statement very provocative. “You mean you want to put them on the same level as what? Ordinary transmitters?” What is the origin of this theory? Texts such as these. For now, this much suffices for us. This much for now. Whether they have other stations established by other proofs is a separate discussion. It is not the subject of our inquiry.",
+   "terms": [
+    "الأئمة رواة",
+    "الرواة العاديين",
+    "النصوص",
+    "مقامات"
+   ]
+  },
+  {
+   "start": 1951.99,
+   "end": 1970.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the second narration. The third narration, my dear friends—that was the third. The fourth narration, my dear friends, is in al-Amali. Al-Amali, Tartib al-Amali, my dear friends, volume one, page 179, my dear friends.",
+   "terms": [
+    "الأمالي",
+    "ترتيب الأمالي"
+   ]
+  },
+  {
+   "start": 1970.99,
+   "end": 1980.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Page 179. It comes from the Amali, my dear friends, the Amali of al-Mufid, the fifth session, the tenth hadith. The narration is long. He says, on the authority of Jabir,",
+   "terms": [
+    "أمالي المفيد",
+    "المجلس خمسة",
+    "الحديث العاشر",
+    "جابر"
+   ]
+  },
+  {
+   "start": 1980.99,
+   "end": 1987.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I said to Abu Ja'far al-Baqir, ‘When you relate a hadith to me, give me its chain of transmission.’”",
+   "terms": [
+    "أبي جعفر الباقر",
+    "فأسنده لي"
+   ]
+  },
+  {
+   "start": 1987.99,
+   "end": 2001.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “Do such and such. Do not do it.” O son of the Messenger of God, what is your chain of transmission? On one occasion you might say, “God told me.” On another you might say, “I exercised independent juristic reasoning.” On another you might say, “Gabriel, my dear sir, revealed it to me.”",
+   "terms": [
+    "ابن رسول الله",
+    "سندك",
+    "اجتهدت",
+    "جبرئيل"
+   ]
+  },
+  {
+   "start": 2001.99,
+   "end": 2012.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He said, ‘My father related it to me from my grandfather, from the Messenger of God, from Gabriel, from God, Mighty and Majestic. Everything I relate to you is through this chain of transmission (isnad).’”",
+   "terms": [
+    "رسول الله",
+    "جبرئيل",
+    "الله عز وجل",
+    "الإسناد"
+   ]
+  },
+  {
+   "start": 2012.99,
+   "end": 2022.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Everything I have related to you, what is its chain of transmission? This very chain. I do not know, is that clear, my dear friends? That is the fourth narration, my dear sir.",
+   "terms": [
+    "الإسناد",
+    "الرواية الرابعة"
+   ]
+  },
+  {
+   "start": 2022.99,
+   "end": 2031.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth narration is in al-Kafi, my dear friends. Al-Kafi, volume one, page 106, my dear sir.",
+   "terms": [
+    "الكافي"
+   ]
+  },
+  {
+   "start": 2031.99,
+   "end": 2036.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Never have I recalled a hadith that I heard from Ja'far ibn Muhammad ...”",
+   "terms": [
+    "جعفر بن محمد"
+   ]
+  },
+  {
+   "start": 2036.99,
+   "end": 2045.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is saying this? Ibn Shubruma, who was one of... His position is clear. In any case, “without my almost ...” Ibn Shubruma says,",
+   "terms": [
+    "ابن شبرمة"
+   ]
+  },
+  {
+   "start": 2045.99,
+   "end": 2055.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Without my heart almost splitting asunder. He said, ‘My father related to me from my grandfather, from the Messenger of God.’”",
+   "terms": [
+    "يتصدع قلبي",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2055.99,
+   "end": 2076.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is saying, because when I hear this hadith, it is as though I were hearing it from whom? From the Messenger of God. In other words, the prevailing outlook was such that when these figures spoke, people regarded it as though who were speaking? As though 'Ali were speaking, as though the Messenger of God were speaking, as though the two masters of the youths of Paradise were speaking.",
+   "terms": [
+    "الثقافة العامة",
+    "علي",
+    "رسول الله",
+    "سيدا شباب أهل الجنة"
+   ]
+  },
+  {
+   "start": 2076.99,
+   "end": 2086.99,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Ibn Shubruma said, “I swear by God, his father never falsely attributed anything to his grandfather, nor did his grandfather falsely attribute anything to the Messenger of God.”",
+   "terms": [
+    "ابن شبرمة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2086.99,
+   "end": 2106.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was what people believed in those days. If only we had fostered this outlook among Muslims in their actual lives, instead of coming along and saying, “Either you believe in infallibility or you are a Nasibi (one hostile to the Ahl al-Bayt)!” These beliefs existed, and the Imams of the Ahl al-Bayt used to insist on these matters. They did not insist on what other matters?",
+   "terms": [
+    "العصمة",
+    "ناصبي",
+    "أئمة أهل البيت"
+   ]
+  },
+  {
+   "start": 2106.99,
+   "end": 2121.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, in the first three centuries, they never—and if it did happen, it was exceedingly rare—explicitly declared what to their companions? Their own infallibility. Never! Why? Because they knew whether or not people could bear such an outlook.",
+   "terms": [
+    "القرون الثلاثة الأولى",
+    "أصحابهم",
+    "عصمتهم"
+   ]
+  },
+  {
+   "start": 2121.99,
+   "end": 2141.99,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why they said, “For now, the outcome is the same. We want people to come under whose banner? Under the banner of 'Ali and the family of 'Ali.” That is what matters. Now, if someone can believe in their infallibility, blessed is he. If he cannot believe in their infallibility, is he under the banner of 'Ali or under the banner of Abu Hurayra?",
+   "terms": [
+    "راية علي",
+    "آل علي",
+    "عصمتهم",
+    "أبي هريرة"
+   ]
+  },
+  {
+   "start": 2141.99,
+   "end": 2161.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what did those who lacked expertise do? I do not want to call them people with ulterior motives, although I believe there were also hands at work. They came along and kept elevating the stations of the Imams to the point where could the public at large accept it or not? They could not accept it. So naturally, what will happen ...",
+   "terms": [
+    "المغرضين",
+    "مقامات الأئمة",
+    "الوضع العام"
+   ]
+  },
+  {
+   "start": 2161.74,
+   "end": 2180.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What will happen? Little by little, what will they do? They will turn away from 'Ali and his sons and go elsewhere. Because you are telling someone, “Either you accept that he is superior to all the preceding prophets, including the prophets of steadfast resolve (ulu al-'azm), or what are you? You are remiss in acknowledging his due.”",
+   "terms": [
+    "علي",
+    "أولو العزم",
+    "مقصر"
+   ]
+  },
+  {
+   "start": 2180.74,
+   "end": 2196.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or, my dear fellow, “You are deficient in your disavowal (tabarri) of their enemies.” I don't know whether that is clear. “Either you curse them, or what? You are no Shi'i.” Yet this has no place in the culture of the Ahl al-Bayt (the Prophet's household). This is a culture that arose after the Ahl al-Bayt.",
+   "terms": [
+    "التبري",
+    "شيعي",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2196.74,
+   "end": 2208.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I am giving them the benefit of the doubt, although many of them... For the narration (riwaya) of Imam al-Rida, which has a reliable chain of transmission (sanad), in 'Uyun Akhbar al-Rida says, “No, no, no! These people exaggerated our status, my dear fellow. It was our enemies who did that.” It is an explicit narration with an authentic chain of transmission.",
+   "terms": [
+    "الإمام الرضا",
+    "عيون أخبار الرضا",
+    "معتبرة سندا",
+    "صحيحة السند"
+   ]
+  },
+  {
+   "start": 2208.74,
+   "end": 2227.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that those who wanted to elevate us above the station we actually occupy were whom? Our adversaries! Our adversaries, our enemies! So that little by little, what would people do? They would disperse and leave us. He goes on, and so forth. That was from the fifth narration, my dear fellow, the fifth narration.",
+   "terms": [
+    "خصومنا",
+    "أعداؤنا",
+    "الرواية الخامسة"
+   ]
+  },
+  {
+   "start": 2227.74,
+   "end": 2241.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The sixth narration is in Ikhtiyar Ma'rifat al-Rijal, page 383. Page 383. Here is the narration. Pay close attention to what a delightful narration this is.",
+   "terms": [
+    "اختيار معرفة الرجال",
+    "الرواية السادسة"
+   ]
+  },
+  {
+   "start": 2241.74,
+   "end": 2250.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Sawra ibn Kulayb relates, “Zayd ibn 'Ali said to me, ‘Sawra, how did you come to know that your master is as you describe him?’”",
+   "terms": [
+    "سورة بن كليب",
+    "زيد بن علي"
+   ]
+  },
+  {
+   "start": 2250.74,
+   "end": 2256.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, you went to Imam al-Baqir and did not come to whom? To me.",
+   "terms": [
+    "الإمام الباقر"
+   ]
+  },
+  {
+   "start": 2256.74,
+   "end": 2271.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “I replied, ‘You have come to the very man who knows.’ He said, ‘Tell me, then.’ I said to him, ‘We used to come to your brother Muhammad ibn 'Ali’”–that is, Imam al-Baqir–“‘and ask him questions, and he would say, “The Messenger of God said…”’”",
+   "terms": [
+    "محمد بن علي",
+    "الإمام الباقر",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2271.74,
+   "end": 2286.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And did people accept that? They would say, “Yes, indeed.” They had no doubt whose words these were. That was the prevailing culture. And the age of al-Baqir was the age of the Umayyads!",
+   "terms": [
+    "الباقر",
+    "بني أمية"
+   ]
+  },
+  {
+   "start": 2286.74,
+   "end": 2296.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “He would say, ‘The Messenger of God said,’ and ‘God, Mighty and Majestic, said in His Book,’ until your brother passed away. Then we came to you.”",
+   "terms": [
+    "رسول الله",
+    "كتاب الله"
+   ]
+  },
+  {
+   "start": 2296.74,
+   "end": 2303.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, until Imam al-Baqir passed away. “Then we came to you, the family of Muhammad, and you were among those to whom we came.”",
+   "terms": [
+    "الإمام الباقر",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 2303.74,
+   "end": 2319.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because this matter was not clear. Was there a clear, explicit designation (nass) of who was to come after al-Baqir? Imam al-Sadiq? Absolutely not, my dear fellow! It was by their knowledge that people distinguished who was the designated legatee (wasi) and successor and who was not the legatee. It was not a question of explicit designation. It was a question of knowledge.",
+   "terms": [
+    "النص",
+    "الإمام الصادق",
+    "الوصي",
+    "الخليفة"
+   ]
+  },
+  {
+   "start": 2319.74,
+   "end": 2338.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “You would tell us some things, but you would not tell us everything we asked you about. We found that you knew some things and were ignorant of others. Then we came to your nephew Ja'far, and he told us just what his father had told us.”",
+   "terms": [
+    "جعفر"
+   ]
+  },
+  {
+   "start": 2338.74,
+   "end": 2346.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We found that with him it was different. Whatever we asked him, he answered, “The Messenger of God said,” “God said,” “The Messenger of God said,” “God said.”",
+   "terms": [
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2346.74,
+   "end": 2353.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“‘The Messenger of God said,’ and ‘He, the Exalted, said.’ Zayd smiled.”",
+   "terms": [
+    "زيد",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2353.74,
+   "end": 2355.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. Pay attention!",
+   "terms": []
+  },
+  {
+   "start": 2355.74,
+   "end": 2365.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Zayd smiled and said, ‘By God, if that is what you say, then indeed the books of 'Ali are in his possession.’”",
+   "terms": [
+    "زيد",
+    "كتب علي"
+   ]
+  },
+  {
+   "start": 2365.74,
+   "end": 2385.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear fellow, when these people transmit something, what do they have at their disposal? Are they transmitting something of their own or something from the Messenger of God and 'Ali? The gateway to the city of the Messenger's knowledge is in their hands. Well, what are we to do? Is this the culture of the Shi'a? This is the culture of the Muslims, not the culture of the Shi'a!",
+   "terms": [
+    "رسول الله",
+    "علي",
+    "باب مدينة علم الرسول",
+    "الشيعة"
+   ]
+  },
+  {
+   "start": 2385.74,
+   "end": 2403.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the project I am advocating. And what is it? That we broaden the scope of the banner of the Ahl al-Bayt (the most excellent blessings and peace be upon them). What is the matter with you? Why do we narrow its scope?",
+   "terms": [
+    "راية أهل البيت"
+   ]
+  },
+  {
+   "start": 2403.74,
+   "end": 2420.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By God, I do not want to accuse anyone, but many of these people are ignorant! They keep narrowing the scope of what? Of the banner. Every day they add a new condition for what? For being a Shi'i. There used to be ten conditions. Now there are 135 conditions, my dear fellow!",
+   "terms": [
+    "التشيع",
+    "الراية"
+   ]
+  },
+  {
+   "start": 2420.74,
+   "end": 2440.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And as for someone who does not believe in them, what is the upshot? It is no longer just the Muslims who have become enemies of the Ahl al-Bayt (nawasib). What are the Shi'a themselves becoming? You can see it now on some satellite channels. What are the foremost Shi'i scholars becoming, my dear fellow? What? They are becoming nawasib!",
+   "terms": [
+    "نواصب",
+    "الشيعة",
+    "علماء الشيعة"
+   ]
+  },
+  {
+   "start": 2440.74,
+   "end": 2456.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the foremost preachers from the pulpit, men like Dr. al-Wa'ili (may God Almighty have mercy on him), becoming, my dear fellow? If only it stopped at their having left the school of thought! They have left the religion! Unbelievers! Heretics!",
+   "terms": [
+    "أهل المنبر",
+    "الدكتور الوائلي",
+    "كفار",
+    "زنادقة"
+   ]
+  },
+  {
+   "start": 2456.74,
+   "end": 2475.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for me, well, what more is there to say? If you listen to them, my dear fellow, go ahead… The very word “heresy” (zandaqa) is inadequate, my dear fellow. Because on top of all those things, what have they added? The question of the unity of existence (wahdat al-wujud), my dear fellow! Well, that one… Everything else can be answered except the question of the unity of existence! In any case, very well.",
+   "terms": [
+    "الزندقة",
+    "وحدة الوجود"
+   ]
+  },
+  {
+   "start": 2475.74,
+   "end": 2491.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That too is a narration, my dear friends. The seventh narration, my dear friends, is in al-Najashi. Of course, there are dozens of narrations. I am selecting for you those with a particular content. The seventh narration is in al-Najashi, my dear friends, page 360.",
+   "terms": [
+    "النجاشي",
+    "الرواية السابعة"
+   ]
+  },
+  {
+   "start": 2491.74,
+   "end": 2511.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Here is the narration. He says, “I was with al-Hakam ibn 'Utayba in the presence of Abu Ja'far. Al-Hakam began questioning him, and Abu Ja'far held him in great esteem. They disagreed about something, and Abu Ja'far said, ‘My son, get up and bring out the book of 'Ali.’”",
+   "terms": [
+    "الحكم بن عتيبة",
+    "أبو جعفر",
+    "كتاب علي"
+   ]
+  },
+  {
+   "start": 2511.74,
+   "end": 2529.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He brought out a great rolled-up document, opened it, and began looking through it until he found the matter in question. Abu Ja'far said, ‘This is 'Ali's handwriting, dictated by the Messenger of God.’”",
+   "terms": [
+    "أبو جعفر",
+    "خط علي",
+    "إملاء رسول الله"
+   ]
+  },
+  {
+   "start": 2529.74,
+   "end": 2551.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He turned to al-Hakam and said, ‘Abu Muhammad, go wherever you please, you and Salama and Abu al-Miqdam, to the right and to the left. By God, you will find no knowledge more trustworthy than that held by a people to whom Gabriel used to descend’” (peace be upon them).",
+   "terms": [
+    "الحكم",
+    "سلمة",
+    "أبو المقدام",
+    "جبرئيل"
+   ]
+  },
+  {
+   "start": 2551.74,
+   "end": 2569.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we transmit something, from whom do we transmit it? We transmit it from the Messenger of God, and Gabriel would descend in the house of the Messenger of God. I told you, these are transmitters, after all. Now listen. If Abu Dharr transmits something to you, if Salman transmits something to you, if 'Ammar transmits something to you, do you accept it or not?",
+   "terms": [
+    "رسول الله",
+    "أبو ذر",
+    "سلمان",
+    "عمار"
+   ]
+  },
+  {
+   "start": 2569.74,
+   "end": 2581.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, for now, put these men on a par with whom? With those men. Although they are beyond comparison, I am saying this now for the purposes of scholarly inquiry. That is another instance, my dear friends.",
+   "terms": []
+  },
+  {
+   "start": 2581.74,
+   "end": 2600.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The last instance, my dear friends, is in Basa'ir al-Darajat. I left it until last because, as you know, there is a great deal of debate about it, my dear fellow. Yes, here is Basa'ir al-Darajat. It has a chapter devoted specifically to this. It has a chapter. He says, “Chapter…” Volume one, page 532. Yes.",
+   "terms": [
+    "بصائر الدرجات"
+   ]
+  },
+  {
+   "start": 2600.74,
+   "end": 2614.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This too, my dear friends, is the edition of the Imam al-Mahdi Foundation, critically edited by the Imam al-Mahdi Foundation. There are several editions. “Chapter concerning the Imams, that they possess the foundations of knowledge that they inherited from the Prophet and do not speak on the basis of their own opinion.”",
+   "terms": [
+    "مؤسسة الإمام المهدي",
+    "الأئمة",
+    "أصول العلم",
+    "الرأي"
+   ]
+  },
+  {
+   "start": 2614.74,
+   "end": 2633.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration is from al-Baqir. He said, “Jabir, if we were to relate things to you on the basis of our own opinion and inclination, we would be among those who perish. But we relate to you hadiths from the Messenger of God that we treasure up just as these people treasure up their gold and silver.”",
+   "terms": [
+    "الباقر",
+    "جابر",
+    "أحاديث",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2633.74,
+   "end": 2648.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The second narration, from al-Baqir, “Had we related things on the basis of our own opinion, we would have gone astray just as those before us went astray. But we have related things on the strength of clear evidence from our Lord, which He made clear to His Prophet, and we in turn made it clear.”",
+   "terms": [
+    "الباقر",
+    "رأينا",
+    "بينة"
+   ]
+  },
+  {
+   "start": 2648.74,
+   "end": 2664.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The third narration, my dear fellow, from al-Sadiq, “If we were to issue legal opinions to people on the basis of our own opinion and inclination, we would be among those who perish. But these are reports handed down from the Messenger of God and knowledge inherited by one eminent figure from another.”",
+   "terms": [
+    "الصادق",
+    "نفتي",
+    "آثار",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2664.74,
+   "end": 2680.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on and so forth. Dozens and dozens. Now, as regards Basa'ir al-Darajat, even if the authenticity of the book itself were called into question, it would still serve as what? As corroborating evidence and support for what has been established elsewhere. Because we have no conclusive proof that the book is inauthentic.",
+   "terms": [
+    "بصائر الدرجات",
+    "شاهدا",
+    "مؤيدا",
+    "دليل قطعي"
+   ]
+  },
+  {
+   "start": 2680.74,
+   "end": 2695.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do we lack conclusive proof of? Of the book's authenticity. But that does not rule out the possibility of what? And on the basis of probability theory and the accumulation of probabilities, the accumulation of presumptions, is this useful or not? Very useful indeed.",
+   "terms": [
+    "صحة الكتاب",
+    "نظرية الاحتمال",
+    "تراكم الاحتمالات",
+    "تراكم الظنون"
+   ]
+  },
+  {
+   "start": 2695.74,
+   "end": 2710.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find–pay close attention to me–that is why you find that the prevailing Islamic culture at that time rested on this foundation. What does that mean? It means that when people came to the Imams,",
+   "terms": [
+    "الثقافة العامة الإسلامية",
+    "الأئمة"
+   ]
+  },
+  {
+   "start": 2710.74,
+   "end": 2726.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "even though their firmly established understanding was that the Imams transmitted only from whom? From the Messenger of God. They would ask them, “Please relate to us a narration from whom? From the Messenger of God.”",
+   "terms": [
+    "المرتكز",
+    "رسول الله",
+    "رواية"
+   ]
+  },
+  {
+   "start": 2726.74,
+   "end": 2741.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, a question. What about the narrations found in the Musnad of Ahmad and the Musnad of al-Bukhari and Muslim? Are they not from the Messenger of God? But the reason is that this chain–which chain? The chain of the Imams of the Ahl al-Bayt–",
+   "terms": [
+    "مسند أحمد",
+    "البخاري",
+    "مسلم",
+    "أئمة أهل البيت"
+   ]
+  },
+  {
+   "start": 2741.74,
+   "end": 2759.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is among the loftiest, most precise, most exact, most trustworthy and most truthful of what? Of chains of transmission. That is why, when they wanted to hear a hadith that they could be confident had issued from the Messenger of God, to whom did they come? To the Imams of the Ahl al-Bayt.",
+   "terms": [
+    "السلاسل",
+    "حديث",
+    "رسول الله",
+    "أئمة أهل البيت"
+   ]
+  },
+  {
+   "start": 2759.74,
+   "end": 2772.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, from whom are all the hadiths found in the two Sahihs of al-Bukhari and Muslim, the Musnad collections and the Sunan collections? From the Messenger of God, of course. But who is there among the transmitters in the chain?",
+   "terms": [
+    "صحيحي البخاري ومسلم",
+    "المسانيد",
+    "السنن",
+    "رواة السند"
+   ]
+  },
+  {
+   "start": 2772.74,
+   "end": 2788.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can they be compared with Imam al-Rida, Imam al-Kazim, Imam al-Sadiq, Imam al-Baqir, Imam al-Rida, Imam al-Hasan, Imam al-Husayn and Imam 'Ali ibn Abi Talib, or can they not be compared? At the very least, these men stand several ranks above them, my dear fellow. That is why people came to them.",
+   "terms": [
+    "الإمام الرضا",
+    "الإمام الكاظم",
+    "الإمام الصادق",
+    "علي بن أبي طالب"
+   ]
+  },
+  {
+   "start": 2788.74,
+   "end": 2806.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me cite one hadith for you in this connection. The narration, my dear friends, is widely transmitted and well known. It appears in the book Fayd al-Qadir, my dear friends. Fayd al-Qadir by al-Munawi, my dear friends, volume four, page 641.",
+   "terms": [
+    "فيض القدير",
+    "المناوي"
+   ]
+  },
+  {
+   "start": 2806.74,
+   "end": 2823.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration is taken from al-Hakim's Tarikh Naysabur, “When 'Ali, that is, 'Ali al-Rida ibn Musa al-Kazim ibn Ja'far al-Sadiq, entered Nishapur, he was in a curtained litter mounted on a gray mule.”",
+   "terms": [
+    "تاريخ نيسابور",
+    "الحاكم",
+    "علي الرضا",
+    "موسى الكاظم"
+   ]
+  },
+  {
+   "start": 2823.74,
+   "end": 2836.74,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“As he made his way through the marketplace on it, two imams and master hadith scholars (huffaz), Abu Zur'a al-Razi and Ibn Aslam al-Tusi, intercepted him.”",
+   "terms": [
+    "الحافظان",
+    "أبو زرعة الرازي",
+    "ابن أسلم الطوسي"
+   ]
+  },
+  {
+   "start": 2836.74,
+   "end": 2853.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just so you know who Abu Zur'a al-Razi was, my dear fellow, come with me to Siyar A'lam al-Nubala'. The narration is well known and famous. Here is Abu Zur'a al-Razi, entry number 48. He says, “The imam, the foremost of the master hadith scholars, al-Razi,” my dear fellow.",
+   "terms": [
+    "أبو زرعة الرازي",
+    "سير أعلام النبلاء",
+    "سيد الحفاظ"
+   ]
+  },
+  {
+   "start": 2853.74,
+   "end": 2869.74,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “He was a godly imam, a master hadith scholar of great precision, a prolific transmitter,” my dear fellow. What else? “And he was…” My dear fellow, Ibn Abi Shayba says, “I have never seen anyone with a greater command of hadith from memory than Abu Zur'a.” What else? Further on,",
+   "terms": [
+    "إماما ربانيا",
+    "حافظا متقنا",
+    "ابن أبي شيبة",
+    "أبو زرعة"
+   ]
+  },
+  {
+   "start": 2869.74,
+   "end": 2883.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Abu Zur'a was likened to Ahmad ibn Hanbal.” Honestly, as God is my witness, this Abu Zur'a was a veritable pillar of scholarship. Now pay close attention. Who is this? That is just Abu Zur'a. Ibn Aslam was likewise. The narration too, my dear fellow…",
+   "terms": [
+    "أبو زرعة",
+    "أحمد بن حنبل",
+    "ابن أسلم"
+   ]
+  },
+  {
+   "start": 2883.34,
+   "end": 2903.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, there is an addition in it. This addition is absent here. It is absent. Where the author of Kashf al-Ghumma got it from, I do not know. It appears in Makatib al-A'imma by Ahmad al-Miyanji, my dear fellow, volume five. He says, “He was in a litter on a gray mule.”",
+   "terms": [
+    "كشف الغمة",
+    "مكاتيب الأئمة",
+    "أحمد الميانجي",
+    "بغلة شهباء"
+   ]
+  },
+  {
+   "start": 2903.34,
+   "end": 2923.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is in Kashf al-Ghumma. Now he says that the author of Tarikh Naysabur recorded it. So where is he too transmitting the narration (riwaya) from? From Tarikh Naysabur. Here in al-Fayd, that is, Fayd al-Qadir, this addition is absent, but he transmits it. I leave the matter to you. He may well be right. I merely want to convey the relevant passage.",
+   "terms": [
+    "كشف الغمة",
+    "تاريخ نيسابور",
+    "فيض القدير",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 2923.34,
+   "end": 2945.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“On it was a saddle of pure silver.” If you go back to the history of the Imams, honestly, as God is my witness, their mounts were like that, their clothing was like that, and the Messenger of God's mount was also like that, my dear fellow. This claim that has arisen, that they lived wearing torn clothes and so forth, by God, whom does it insult? It insults the Ahl al-Bayt (the Prophet's household) (the finest blessings and peace be upon them).",
+   "terms": [
+    "فضة خالصة",
+    "الأئمة",
+    "رسول الله",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2945.34,
+   "end": 2967.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why sometimes, when I see some of these television episodes, which you know and must have seen, my dear fellow, when they portray the Imam, the Commander of the Faithful, with his shoes all torn like this, his outer robe all torn like this, or his garment all torn like this, by God, I weep. By God, I say, “O Commander of the Faithful, look how they portray you!” Now which of our young people, which educated person, would say, honestly, “Do they want us to emulate something like this?”",
+   "terms": [
+    "أمير المؤمنين",
+    "الجبة",
+    "نقتدي"
+   ]
+  },
+  {
+   "start": 2967.34,
+   "end": 2971.34,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 2971.34,
+   "end": 2989.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether that is clear. Yes, they may have worn only the most austere clothing, but surely not in this fashion! Is that clear? There is a difference between that and clothes that are threadbare, torn and patched. Now you will say to me, “Ah, but ‘I kept patching it.’” Who says that is authentic?",
+   "terms": [
+    "أزهد الثياب",
+    "مرقعة",
+    "ما زلت أرقعها"
+   ]
+  },
+  {
+   "start": 2989.34,
+   "end": 3009.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The moment you say something to him, what does he say to you? “I kept patching it.” Who told you that was authentic? What, then, of “Three things from your world are dear to me, perfume…”? Indeed, the Messenger of God would never go out without what? Without wearing perfume. So how would he go out, my dear fellow? Well? Perfumed, perfumed!",
+   "terms": [
+    "ما زلت أرقعها",
+    "أحب من دنياكم ثلاث",
+    "الطيب",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 3009.34,
+   "end": 3016.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, honestly, does this culture exist or not? In any case, let us leave this narration aside for now. I shall read the narration from here.",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 3016.34,
+   "end": 3041.34,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration reads, “As he made his way through the crowd, the two imams and master hadith scholars, Abu Zur'a and al-Tusi, approached him, accompanied by countless scholars and hadith specialists. The two said, ‘O illustrious Sayyid, descendant of the noble Imams, we implore you by your most pure fathers and your most noble forebears to show us your blessed face and relate to us a hadith through your fathers from your grandfather.’”",
+   "terms": [
+    "أبو زرعة",
+    "الطوسي",
+    "الحافظان",
+    "أهل العلم والحديث"
+   ]
+  },
+  {
+   "start": 3041.34,
+   "end": 3058.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, was that not readily available? It was readily available in the marketplace of hadith, my dear fellow. The answer is, where can one find a hadith that he transmits whose chain consists of whom? Well? Who constitutes its chain? Who is in the chain?",
+   "terms": [
+    "الحديث",
+    "السلسلة"
+   ]
+  },
+  {
+   "start": 3058.34,
+   "end": 3080.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Its chain is such that, honestly, as God is my witness, a number of eminent scholars say that this chain itself is a snuff to revive the insane! A snuff to revive the insane! Or consider what is attributed to Ahmad ibn Hanbal, that if this chain were recited over an insane person, what would happen? He would regain his senses or be cured. This is what is known as the Golden Chain (al-silsila al-dhahabiyya).",
+   "terms": [
+    "عطوس المجانين",
+    "أحمد بن حنبل",
+    "السلسلة الذهبية"
+   ]
+  },
+  {
+   "start": 3080.34,
+   "end": 3096.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although, as I told you, all the hadiths of the Messenger of God are in their books, this one differs from those. In other words, from their standpoint, is there still any room to investigate whether it is truthful or not? There is none. There is none. He says, pay close attention,",
+   "terms": [
+    "أحاديث رسول الله"
+   ]
+  },
+  {
+   "start": 3096.34,
+   "end": 3126.34,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“‘We implore you to show us…’ So he had his attendants halt and ordered the canopy to be drawn back, delighting the eyes of the multitude with the sight of his countenance. He had two locks of hair hanging down over his shoulders. People of every rank stood gazing at him, some weeping, some crying out, some rolling in the dust, and some kissing the hoof of his mule. The uproar grew louder, and the eminent imams cried out…”",
+   "terms": [
+    "المظلة",
+    "ذؤابتان",
+    "حافر بغلته",
+    "الأئمة الأعلام"
+   ]
+  },
+  {
+   "start": 3126.34,
+   "end": 3132.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By then no one could hear whose voice? The voice of Imam al-Rida. So the eminent scholars said,",
+   "terms": [
+    "الإمام الرضا"
+   ]
+  },
+  {
+   "start": 3132.34,
+   "end": 3143.34,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“‘People, be silent and listen to what will benefit you. Do not trouble us with your shouting.’ Those taking down the dictation (al-mustamli) were Abu Zur'a and al-Tusi.”",
+   "terms": [
+    "المستملي",
+    "أبو زرعة",
+    "الطوسي"
+   ]
+  },
+  {
+   "start": 3143.34,
+   "end": 3147.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was he doing? He too was holding a pen, my dear fellow, ready to write.",
+   "terms": []
+  },
+  {
+   "start": 3147.34,
+   "end": 3168.34,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Al-Rida said, ‘My father Musa al-Kazim related to us from his father Ja'far al-Sadiq, from his father Muhammad al-Baqir, from his father Ali Zayn al-Abidin, from his father, the martyr of Karbala, from his father Ali al-Murtada, who said, “My beloved and the delight of my eyes, the Messenger of God, related to me, saying, ‘Gabriel related to me, saying, “The Lord of Might related to me,",
+   "terms": [
+    "موسى الكاظم",
+    "جعفر الصادق",
+    "محمد الباقر",
+    "علي زين العابدين"
+   ]
+  },
+  {
+   "start": 3168.34,
+   "end": 3190.34,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "‘The declaration “There is no god but Allah” is My fortress. Whoever utters it enters My fortress, and whoever enters My fortress is safe from My punishment.’”’”’ Then he lowered the curtain over the domed litter and went on his way. Those with inkwells and notebooks who had been writing were counted, and they numbered more than twenty thousand.”",
+   "terms": [
+    "لا إله إلا الله",
+    "حصني",
+    "أمن من عذابي",
+    "المحابر والدواوين"
+   ]
+  },
+  {
+   "start": 3190.34,
+   "end": 3206.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not the four thousand they speak of from the pulpits. That is how the narration goes. “And he said…” and so on. Now pay close attention. I gave this example to make clear what the prevailing understanding was.",
+   "terms": [
+    "المنابر",
+    "الرواية",
+    "الثقافة العامة"
+   ]
+  },
+  {
+   "start": 3206.34,
+   "end": 3224.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When he said, “My father said,” it was as though he had said what? “The Messenger of God said.” And these people were not among his Shi'a, my dear friend. These were scholars of the Muslims, my dear fellow. So what have we established thus far, my dear friends? There are many pieces of evidence, my dear fellow, many pieces of evidence.",
+   "terms": [
+    "قال أبي",
+    "قال رسول الله",
+    "شيعته",
+    "علماء المسلمين"
+   ]
+  },
+  {
+   "start": 3224.34,
+   "end": 3241.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what have we established thus far? Does the objection of circular reasoning (al-dawr) apply or not? Well? Has it been resolved, God willing, Shaykh? Good, praise be to God. Did you not ask me yesterday, “Sayyid, is there a solution to it?” I told you, “Be patient. God willing, a solution will be found.”",
+   "terms": [
+    "شبهة الدور",
+    "الدور"
+   ]
+  },
+  {
+   "start": 3241.34,
+   "end": 3257.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we have established thus far that circularity arises only… This is a reply, if the statement did indeed come from Salim al-Bishri, or to the assertion that you have no right to cite your own Imams as evidence. The answer is that this assertion is mistaken.",
+   "terms": [
+    "الدور",
+    "سليم البشري",
+    "الاستدلال بأئمتكم"
+   ]
+  },
+  {
+   "start": 3257.34,
+   "end": 3282.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, if the ranks, merits and attributes of the Imams of the Ahl al-Bayt had not been established by Muslim scholars who have no affiliation with whom? With the Ahl al-Bayt. If they had not been established, and we wanted to use the narration to establish what? That rank for them, then what would follow? Begging the question (al-musadara) and circular reasoning. But we do not do that.",
+   "terms": [
+    "مقامات",
+    "فضائل",
+    "المصادرة",
+    "الدور"
+   ]
+  },
+  {
+   "start": 3282.34,
+   "end": 3297.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even if it were not established that their hadith is the hadith of the Messenger of God, what status would their word have? Well? Is their word authoritative proof (hujja) or not? Yes, it is authoritative proof.",
+   "terms": [
+    "حديث رسول الله",
+    "قولهم",
+    "حجة"
+   ]
+  },
+  {
+   "start": 3297.34,
+   "end": 3314.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is to say, when weighing competing authorities (tarjih), if Ahmad ibn Hanbal were to say something, given that Ahmad ibn Hanbal was a contemporary, having died in 241 AH, whose contemporary was he, my dear fellow? He was a contemporary of al-Kazim, al-Rida and al-Jawad, was he not?",
+   "terms": [
+    "الترجيح",
+    "أحمد بن حنبل",
+    "الكاظم",
+    "الجواد"
+   ]
+  },
+  {
+   "start": 3314.34,
+   "end": 3333.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If Imam al-Rida said, “I am the most knowledgeable among you concerning the hadith of my grandfather, the Messenger of God,” and Ahmad ibn Hanbal said, “I am the most knowledgeable among you concerning the hadith of my grandfather, the Messenger of God,” to whom should preference be given? Well? I do not know whether that is clear.",
+   "terms": [
+    "الإمام الرضا",
+    "أحمد بن حنبل",
+    "حديث جدي رسول الله",
+    "الترجيح"
+   ]
+  },
+  {
+   "start": 3333.34,
+   "end": 3349.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I meant when I said that we want to do what? We want to learn our religion. Now you will say to me, “Sayyid, this does not entail infallibility ('isma).” I say, “That is not necessary.” This is the lowest degree of faith, my dear friends.",
+   "terms": [
+    "الدين",
+    "العصمة",
+    "مراتب الإيمان"
+   ]
+  },
+  {
+   "start": 3349.34,
+   "end": 3369.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is why we give preference to this blessed group, the Imams of the Ahl al-Bayt, over others. We are not seeking to establish whether this is the actual reality or not. For what are we required to pursue, the actual reality or the evidence?",
+   "terms": [
+    "الترجيح",
+    "أئمة أهل البيت",
+    "الواقع",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 3369.34,
+   "end": 3386.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when there is a conflict (tazahum) and disagreement, to whom should preference be given, my dear fellow? Preference should be given to these Imams to a degree that admits of no comparison with the other imams. Has that become clear, my dear friends?",
+   "terms": [
+    "التزاحم",
+    "الاختلاف",
+    "الترجيح",
+    "الأئمة"
+   ]
+  },
+  {
+   "start": 3386.34,
+   "end": 3403.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus the objection of circularity, praise be to God, Lord of the worlds, is entirely inapplicable to our arguments based on the Imams. But pay close attention to me. If we can establish that their hadith is the hadith of their grandfather,",
+   "terms": [
+    "شبهة الدور",
+    "الاستدلال",
+    "الأئمة"
+   ]
+  },
+  {
+   "start": 3403.34,
+   "end": 3420.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the Messenger of God, even on the basis of Sunni sources, then just as they are an authoritative proof for us, they are an authoritative proof for whom? For them. But what if we can establish that only through what?",
+   "terms": [
+    "رسول الله",
+    "مصادر أهل السنة",
+    "حجة"
+   ]
+  },
+  {
+   "start": 3420.34,
+   "end": 3439.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Through our own books. That all their hadith is whose hadith? For this narration that we read from Imam al-Rida is an unquantified proposition (qadiyya muhmala). From whom was this particular hadith transmitted? From the Messenger of God. Perhaps the rest are what? They may not be from the Messenger of God.",
+   "terms": [
+    "الإمام الرضا",
+    "قضية مهملة",
+    "الحديث",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 3439.34,
+   "end": 3447.34,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "As for “All our hadith, whatever we relate to you, is the hadith of the Messenger of God,” that comes from our own sources.",
+   "terms": [
+    "كل حديثنا",
+    "حديث رسول الله",
+    "مصادرنا"
+   ]
+  },
+  {
+   "start": 3447.34,
+   "end": 3464.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we can establish that Muslim scholars accept this general rule, then just as they are authoritative proof for us, the Imams of the Ahl al-Bayt are authoritative proof for whom? For them. But if we cannot, and this is the subject of considerable debate…",
+   "terms": [
+    "القاعدة العامة",
+    "علماء المسلمين",
+    "أئمة أهل البيت",
+    "حجة"
+   ]
+  },
+  {
+   "start": 3464.34,
+   "end": 3481.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For, as we shall see later, God willing, Fakhr al-Razi says that these narrations that say, “My hadith is the hadith of the Messenger of God,” are fabrications of the Shi'a intended to lend credibility to their Imams. That is what he says in al-Mahsul, my dear fellow. God willing, tomorrow we shall bring you the report.",
+   "terms": [
+    "الفخر الرازي",
+    "موضوعات الشيعة",
+    "المحصول",
+    "حديث رسول الله"
+   ]
+  },
+  {
+   "start": 3481.34,
+   "end": 3499.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the matter is not quite so clear to the other side. That concludes our discussion of the objection of circularity. What remains for discussion now? Well? The second objection, namely that these are isolated reports (akhbar ahad),",
+   "terms": [
+    "شبهة الدور",
+    "الشبهة الثانية",
+    "أخبار آحاد"
+   ]
+  },
+  {
+   "start": 3499.34,
+   "end": 3518.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "as we related yesterday. Can this problem be resolved or not? God Almighty willing, starting tomorrow we shall embark upon the argument that I myself subscribe to, which, in all sincerity before God, is an argument composed, first of all, of premises drawn from transmitted sources (naql) and rational premises ('aql).",
+   "terms": [
+    "الدليل",
+    "مقدمات نقلية",
+    "مقدمات عقلية"
+   ]
+  },
+  {
+   "start": 3518.34,
+   "end": 3533.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if this argument is established, it is universal. It establishes the binding authority (hujjiyya) of the statements of the twelve Imams, not only for the Shi'a, but for the Shi'a and the Sunnis alike.",
+   "terms": [
+    "حجية",
+    "الأئمة الاثني عشر",
+    "الشيعة",
+    "السنة"
+   ]
+  },
+  {
+   "start": 3533.34,
+   "end": 3547.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, to whom can the hadiths stating, “The caliphs after me are twelve,” possibly refer except whom? Except these eleven. You will say to me, “And the twelfth?” I say, “We shall come to him. Do not be impatient.”",
+   "terms": [
+    "الخلفاء من بعدي اثنا عشر",
+    "الأحد عشر",
+    "الثاني عشر"
+   ]
+  },
+  {
+   "start": 3547.34,
+   "end": 3563.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This chain, this very chain, is the concrete referent (misdaq) of what? Of the massively transmitted (mutawatir) reports, “The caliphs after me…” They were searching for the referent. We shall furnish them with proof that it can refer to none other than whom? But we shall not do so through their hadiths,",
+   "terms": [
+    "السلسلة",
+    "مصداق",
+    "الخلفاء من بعدي",
+    "متواترة"
+   ]
+  },
+  {
+   "start": 3563.34,
+   "end": 3584.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "lest he himself say what? “Are these hadiths binding upon me or are they not binding upon me? They are not binding upon me.” Through what, then? Through a rational premise. Not through an independent rational argument, but through a rational premise.",
+   "terms": [
+    "أحاديثهم",
+    "حجة",
+    "مقدمة عقلية",
+    "دليل عقلي مستقل"
+   ]
+  },
+  {
+   "start": 3584.34,
+   "end": 3591.34,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This will take a day or two, God willing. I pray to God that I can bring the discussion together in two days, for it is otherwise quite extensive. And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 3591.34,
+   "end": 3599.78,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Sound of water lapping and splashing, with birds calling]",
+   "terms": []
+  }
+ ]
+}
