@@ -1,0 +1,1797 @@
+{
+ "id": "y93HLfQ1DG0",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T19:55:11.375031Z",
+ "duration": 2705.64,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 735.2918935,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T19:55:11.375031Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 735.2918935,
+   "end": 1457.109921,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T19:55:11.375031Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 1457.109921,
+   "end": 2176.6018365,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T19:55:11.375031Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2176.6018365,
+   "end": 2705.64,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T19:55:11.375031Z",
+   "problem": null,
+   "segment_count": 28
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 61.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 61.0,
+   "end": 67.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 67.0,
+   "end": 89.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The commentator's introduction. He says, “Praise be to God, who determined the entities (a'yan) through His most holy, most primordial effusion (al-fayd al-aqdas), who ordained them through His knowledge in the hidden recesses of His Essence (dhat) and brought them to completion,",
+   "terms": [
+    "مقدمة الشارح",
+    "الأعيان",
+    "الفيض الأقدس",
+    "غيب ذاته"
+   ]
+  },
+  {
+   "start": 89.0,
+   "end": 109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "who graciously sprinkled upon them the light of self-disclosure (tajalli) and bestowed His blessings upon them, and who, with the keys to the treasuries of bounty and generosity, brought them forth from the hidden recesses of the unseen and the abodes of nonexistence ('adam).”",
+   "terms": [
+    "نور التجلي",
+    "خزائن الجود والكرم",
+    "مكامن الغيوب",
+    "العدم"
+   ]
+  },
+  {
+   "start": 109.0,
+   "end": 133.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This introduction that the commentator presents before entering into the detailed discussions, particularly these opening passages, is such that, in fact, every single one of these words entails extensive discussions.",
+   "terms": [
+    "المقدمة",
+    "الشارح",
+    "المباحث التفصيلية"
+   ]
+  },
+  {
+   "start": 133.0,
+   "end": 152.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These discussions will come up in detail in the commentator's introduction, and they will also come up when we enter into the discussions of what he has set forth in Fusus al-Hikam.",
+   "terms": [
+    "مقدمة الشارح",
+    "فصوص الحكم"
+   ]
+  },
+  {
+   "start": 152.0,
+   "end": 169.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, we shall of course refrain from dwelling on their details, since they will come up one after another. We shall, however, indicate them in general terms. Take, for instance, the question of praise (hamd), “Praise be to God.”",
+   "terms": [
+    "الحمد",
+    "الحمد لله"
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 185.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You will find on page 173 of this very book that he says, “The words of the Shaykh, ‘Praise be to God, who sends down the wisdoms.’”",
+   "terms": [
+    "الشيخ",
+    "الحمد لله",
+    "منزل الحكم"
+   ]
+  },
+  {
+   "start": 185.0,
+   "end": 203.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Since praise and laudation (thana') follow upon perfection (kamal), and since all perfection belongs to God and proceeds from God alone, praise belongs exclusively to God.”",
+   "terms": [
+    "الحمد",
+    "الثناء",
+    "الكمال"
+   ]
+  },
+  {
+   "start": 203.0,
+   "end": 222.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This raises the question of whether there can be any object of praise other than God, glorified and exalted is He, or whether there cannot. Clearly, on the basis of the individual unity of existence (al-wahda al-shakhsiyya lil-wujud), there is no object of praise other than God, glorified and exalted is He.",
+   "terms": [
+    "المحمود",
+    "الوحدة الشخصية للوجود",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 222.0,
+   "end": 238.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He then proceeds to explain the divisions of praise. He says, “It is verbal, enacted, and expressed through one's state.” This is, of course, the widely held view in their writings, namely that praise falls into three categories.",
+   "terms": [
+    "أقسام الحمد",
+    "قولي",
+    "فعلي",
+    "حالي"
+   ]
+  },
+  {
+   "start": 238.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, when you turn to the writings of Mirza Mahdi al-Ashtiyani, whether in the introduction to his gloss on the logic of al-Manzuma or in the introduction to his gloss and marginal notes on the philosophy of al-Manzuma, he indicates there that the categories number more than three.",
+   "terms": [
+    "ميرزا مهدي الآشتياني",
+    "منطق المنظومة",
+    "حكمة المنظومة",
+    "أقسام الحمد"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 283.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, for example, in his gloss on al-Sabzawari's Manzumat al-Hikma, on page two, he says, “We have already mentioned in our commentary on the opening discourse of the Logic” — he discussed it in detail there —",
+   "terms": [
+    "منظومة الحكمة",
+    "السبزواري",
+    "خطبة المنطق"
+   ]
+  },
+  {
+   "start": 283.0,
+   "end": 305.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“that praise consists in making manifest that the object of praise possesses the attributes of perfection and the qualities of beauty (jamal) and majesty (jalal), whether in return for His beneficence and the blessings He bestows or because of His intrinsic deservingness.”",
+   "terms": [
+    "الحمد",
+    "أوصاف الكمال",
+    "الجمال والجلال",
+    "الاستحقاق الذاتي"
+   ]
+  },
+  {
+   "start": 305.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As I said, this discussion too will come up. Is praise of God, glorified and exalted is He, praise offered because He deserves praise, or praise for His excellences and His favors? Is it praise for the blessings He has made manifest or bestowed, or is it because of His complete and perfect intrinsic deservingness?",
+   "terms": [
+    "الحمد لله",
+    "فضائله وفواضله",
+    "النعم",
+    "استحقاقه الذاتي"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 343.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And whether the one who makes this praise manifest is the very object of praise or someone other than” — other than whom? — “the object of praise. And whether it is” — pay close attention now to the divisions of praise —",
+   "terms": [
+    "المحمود",
+    "أقسام الحمد"
+   ]
+  },
+  {
+   "start": 343.0,
+   "end": 362.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“in the language of essence and preparedness (isti'dad),” one, “or in the language of one's state (hal),” two, “or in the language of action,” three, “or in the language of speech,” four, “or in the language of rank (martaba),” five, “or in the language of judgment (hukm),” six,",
+   "terms": [
+    "لسان الذات والاستعداد",
+    "لسان الحال",
+    "لسان المرتبة",
+    "لسان الحكم"
+   ]
+  },
+  {
+   "start": 362.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“or in the language of the oneness of the synthesis of perfections (ahadiyyat al-jam' al-kamali),” seven. And at the beginning of the Logic, he indicates how many? Eight categories. All of this, God willing, will come up in our discussions of praise.",
+   "terms": [
+    "أحدية الجمع الكمالي",
+    "المنطق",
+    "أقسام الحمد"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 392.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, for now, we are merely pointing these matters out, or at least indicating the references and sources so that the brothers can consult them later, God willing. That is as far as praise is concerned.",
+   "terms": [
+    "المراجع والمصادر",
+    "الحمد"
+   ]
+  },
+  {
+   "start": 392.0,
+   "end": 412.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as we have said, praise belongs exclusively to God, glorified and exalted is He. What do they mean by “God,” this blessed word?",
+   "terms": [
+    "الحمد",
+    "الله",
+    "اللفظ المبارك"
+   ]
+  },
+  {
+   "start": 412.0,
+   "end": 430.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the writings of the gnostics ('urafa'), where mistakes and confusion may frequently arise, this blessed word is used in two ways.",
+   "terms": [
+    "العرفاء",
+    "اللفظة المباركة"
+   ]
+  },
+  {
+   "start": 430.0,
+   "end": 446.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sometimes this word, this expression, is applied with the intention of referring to one of the Names (asma'), albeit the greatest of the Names.",
+   "terms": [
+    "الأسماء",
+    "أعظم الأسماء"
+   ]
+  },
+  {
+   "start": 446.0,
+   "end": 462.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, does this expression point to the Essence insofar as it is the Essence, or does it point to one of the determinations (ta'ayyunat) of the Essence? The answer, according to this first technical usage, is that",
+   "terms": [
+    "الذات بما هي ذات",
+    "تعين",
+    "تعينات الذات",
+    "الاصطلاح الأول"
+   ]
+  },
+  {
+   "start": 462.0,
+   "end": 483.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“God” is an expression that denotes one of the Names of God, glorified and exalted is He. What Name is this technically called? The Greatest Name (al-ism al-a'zam). They refer to this as “God” in the attributive sense (Allah al-wasfi), which is a description.",
+   "terms": [
+    "أسماء الله",
+    "الاسم الأعظم",
+    "الله الوصفي",
+    "وصف"
+   ]
+  },
+  {
+   "start": 483.0,
+   "end": 500.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In contrast to this, they have another technical usage of “God,” in which it is a proper name ('alam) for the Sacred Essence, the Essence insofar as it is the Essence.",
+   "terms": [
+    "الله",
+    "علم",
+    "الذات المقدسة",
+    "الذات بما هي ذات"
+   ]
+  },
+  {
+   "start": 500.0,
+   "end": 521.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, if you find in their writings that sometimes an author says, “God is one of the Names, indeed the greatest of the Names,” and at other times he says, “It is a proper name for the Essence as such,” this is because, in their terminology, they employ “God” in these two ways.",
+   "terms": [
+    "الله",
+    "أعظم الأسماء",
+    "علم للذات",
+    "الذات بما هي هي"
+   ]
+  },
+  {
+   "start": 521.0,
+   "end": 537.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“God” in the attributive sense, and “God” in what sense? In the essential sense (Allah al-dhati). We distinguished fully between these two in our discussions of Tamhid al-Qawa'id.",
+   "terms": [
+    "الله الوصفي",
+    "الله الذاتي",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 537.0,
+   "end": 555.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, in this discussion, or in this book, this topic will come up, God willing, on page 175. On page 175, he addresses this question. He says,",
+   "terms": []
+  },
+  {
+   "start": 555.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the Shaykh mentioned...” Turn with me to page 175, approximately halfway down the page. Page 175, in the middle of the page. “And the Shaykh mentioned the Name ‘God’ because it is a name for the Essence.”",
+   "terms": [
+    "الشيخ",
+    "الاسم الله",
+    "الذات"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 594.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers who studied the Tamhid know very well that when these scholars wish to speak of a Name in the gnostic sense (al-ism al-'irfani), which is the Essence together with one of its determinations, what do they say by way of honoring and glorifying it?",
+   "terms": [
+    "التمهيد",
+    "الاسم العرفاني",
+    "الذات",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 594.0,
+   "end": 611.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do they say ism al-Raziq, “the name of the Provider,” or al-ism al-Raziq, “the Name, the Provider”? What do they add to it? They make it definite with the alif and lam. Now, here in the lithographed edition, the text reads, “And the Shaykh mentioned ism Allah,” the name of God.",
+   "terms": [
+    "اسم الرازق",
+    "الاسم الرازق",
+    "الألف واللام",
+    "النسخة الحجرية"
+   ]
+  },
+  {
+   "start": 611.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Shaykh Hasan-Zada Amuli made it definite with what? With the alif and lam, on the grounds that leaving out the alif and lam is contrary to the technical convention. Likewise, our teacher, Shaykh Jawadi Amuli, when he came to this passage and corrected it, said that it must read al-ism, “the Name.”",
+   "terms": [
+    "الشيخ حسن زاده آملي",
+    "الشيخ جوادي آملي",
+    "الألف واللام",
+    "الاسم"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 646.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The correct reading, however, is without the alif and lam. Why? Because what he wishes to say is that this name has two usages. One is its use as a Name in the gnostic sense, in which case it would be al-ism, “the Name.”",
+   "terms": [
+    "الألف واللام",
+    "الاسم العرفاني",
+    "الاسم"
+   ]
+  },
+  {
+   "start": 646.0,
+   "end": 662.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, what he wants to say is that this expression has how many usages? Two usages. In one usage, it is one of the gnostic Names, according to the terminology of mystical gnosis ('irfan). On this basis, it takes the alif and lam.",
+   "terms": [
+    "الأسماء العرفانية",
+    "الاصطلاح العرفاني",
+    "الألف واللام"
+   ]
+  },
+  {
+   "start": 662.0,
+   "end": 677.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the other usage, it is not one of the Names. Does it take the alif and lam or does it not? It does not. Thus, he does not intend to make definite the word “name” in the sense of a gnostic Name that is divided into two categories.",
+   "terms": [
+    "الأسماء",
+    "الألف واللام",
+    "اسم عرفاني"
+   ]
+  },
+  {
+   "start": 677.0,
+   "end": 694.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It makes no sense for the term being divided (maqsam) to be divided into two categories, one of which is this very thing and the other what? Something else. Hence, “And the Shaykh mentioned the name of God because, in one respect, it is a name for the Essence as such.”",
+   "terms": [
+    "المقسم",
+    "اسم الله",
+    "الذات من حيث هي هي"
+   ]
+  },
+  {
+   "start": 694.0,
+   "end": 709.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what is technically called “God” in the essential sense. “And it is its name insofar as it encompasses” — meaning a name for the Essence — “and it is its name insofar as it encompasses all the Names and Attributes (sifat),”",
+   "terms": [
+    "الله الذاتي",
+    "الذات",
+    "الأسماء والصفات",
+    "إحاطتها"
+   ]
+  },
+  {
+   "start": 709.0,
+   "end": 722.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“in” what respect? “Another respect.” This is what is technically called “God” in the attributive sense, which consists in the Essence being characterized by the divine rank (al-martaba al-ilahiyya).",
+   "terms": [
+    "الله الوصفي",
+    "المرتبة الإلهية"
+   ]
+  },
+  {
+   "start": 722.0,
+   "end": 735.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has thus become clear that this expression may be used to point to a determination, to one of the ranks, namely the divine rank. It is therefore the greatest and noblest of the Names.",
+   "terms": [
+    "تعين",
+    "المرتبة الإلهية",
+    "أعظم الأسماء",
+    "أشرفها"
+   ]
+  },
+  {
+   "start": 735.29,
+   "end": 756.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, when he says here in the introduction, “Praise be to God,” we must ascertain whether by “God” he means God in the essential sense (Allah al-dhati) or God in what sense? In the attributive sense (Allah al-wasfi). As I said, I am merely outlining the discussion. The actual discussions will come later.",
+   "terms": [
+    "الحمد لله",
+    "الله الذاتي",
+    "الله الوصفي"
+   ]
+  },
+  {
+   "start": 756.29,
+   "end": 775.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the answer, in a single sentence, is this. Who is the one offering praise? If the one offering praise is A, to whom is his praise directed? To God in the essential sense. Take, for example, the Perfect Human Being (al-insan al-kamil). When he offers praise, whom does he praise?",
+   "terms": [
+    "الحامد",
+    "الله الذاتي",
+    "الإنسان الكامل"
+   ]
+  },
+  {
+   "start": 775.29,
+   "end": 798.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone whose station is that exalted station, when he offers praise, does not praise any one of the ranks. Rather, he praises God, which is a name for the Essence (dhat) as such. But you and I sometimes say, admittedly, “Praise be to God,” whereas what we are actually saying is, “Praise be to the Provider,” “Praise be to the Expander,” “Praise be to the Giver.”",
+   "terms": [
+    "المقام",
+    "الذات بما هي هي",
+    "الرازق",
+    "الباسط"
+   ]
+  },
+  {
+   "start": 798.29,
+   "end": 818.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is what we are saying, but what does our tongue articulate? It articulates “God.” Some of us also say, “Praise be to God,” meaning God in the attributive sense. Otherwise, none of us, apart from the being who possesses this capacity, can offer praise to the Essence insofar as it is the Essence.",
+   "terms": [
+    "المعطي",
+    "الله الوصفي",
+    "الذات"
+   ]
+  },
+  {
+   "start": 818.29,
+   "end": 820.29,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct question about the Perfect Human Being.]",
+   "terms": [
+    "الإنسان الكامل"
+   ]
+  },
+  {
+   "start": 820.29,
+   "end": 835.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, that is possible, indeed, considering that, God Almighty willing, the Perfect Human Being apprehends the Essence in one respect. Very well. This is not the place to discuss that now. Are we discussing the Perfect Human Being now? That belongs to the discussion of the Perfect Human Being, my dear shaykh, not here.",
+   "terms": [
+    "الإنسان الكامل",
+    "الذات"
+   ]
+  },
+  {
+   "start": 835.29,
+   "end": 855.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Praise be to God, who determined the entities (a'yan).” So, my dear sayyid, God willing, either come at the beginning of the session so that this does not happen, all right, or else sit back there by the door, so that this situation does not arise.",
+   "terms": [
+    "عين الأعيان",
+    "الأعيان"
+   ]
+  },
+  {
+   "start": 855.29,
+   "end": 874.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Praise be to God, who determined the entities.” Now, you know that one of the fundamental topics in theoretical mystical gnosis (al-'irfan al-nazari) is the question of the entities. What entities? The immutable entities (al-a'yan al-thabita).",
+   "terms": [
+    "عين الأعيان",
+    "العرفان النظري",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 874.29,
+   "end": 894.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question of the immutable entities involves a number of detailed discussions. I shall merely outline them, so that those brothers who wish to write a dissertation on the immutable entities will have a clear outline of the research before them.",
+   "terms": [
+    "الأعيان الثابتة",
+    "فهرس البحث"
+   ]
+  },
+  {
+   "start": 894.29,
+   "end": 911.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first topic. What is the difference between the immutable entities of the gnostics ('urafa') and the eternally subsistent entities (al-thabitat al-azaliyya) of the Mu'tazila? This is one of the fundamental discussions, because very often the gnostics are accused of holding what view?",
+   "terms": [
+    "الأعيان الثابتة",
+    "العرفاء",
+    "الثابتات الأزلية",
+    "المعتزلة"
+   ]
+  },
+  {
+   "start": 911.29,
+   "end": 932.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of subscribing to the Mu'tazilite theory of eternally subsistent entities, because their accusers have been unable to distinguish properly between the immutable entities of the gnostic and the eternally subsistent entities of whom? Of the Mu'tazilite.",
+   "terms": [
+    "نظرية الثابتات الأزلية",
+    "المعتزلة",
+    "الأعيان الثابتة",
+    "العارف"
+   ]
+  },
+  {
+   "start": 932.29,
+   "end": 959.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second topic. What is the relationship between the divine Names (al-asma' al-ilahiyya), in the technical usage of mystical gnosis, meaning the Essence together with one of its determinations (ta'ayyunat) ... What is the relationship between the Names, in the technical usage of mystical gnosis, and the immutable entities? What is the connection? That is the second topic.",
+   "terms": [
+    "الأسماء الإلهية",
+    "الاصطلاح العرفاني",
+    "التعينات",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 959.29,
+   "end": 977.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third topic. Are the immutable entities what the philosophers call quiddities (mahiyyat), albeit in the divine domain (al-suq' al-rububi), or are they something else?",
+   "terms": [
+    "الأعيان الثابتة",
+    "الماهيات",
+    "الفلاسفة",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 977.29,
+   "end": 997.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. In theoretical mystical gnosis, when we come to examine the entire order of existence (wujud), we divide it into two realms. The realm of the divine domain and the realm of cosmic manifestations (al-mazahir al-kawniyya).",
+   "terms": [
+    "العرفان النظري",
+    "منظومة الوجود",
+    "الصقع الربوبي",
+    "المظاهر الكونية"
+   ]
+  },
+  {
+   "start": 997.29,
+   "end": 1020.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To which realm do the immutable entities belong? They belong to the divine domain. They are connected with the Face of God (wajh Allah). They do not lie outside what? Outside the divine domain. The question is whether the entities are what philosophy calls quiddities or whether they are something else.",
+   "terms": [
+    "الأعيان الثابتة",
+    "الصقع الربوبي",
+    "وجه الله",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 1020.29,
+   "end": 1046.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth topic. Are the entities divisible into universals (kulliyyat) and particulars (juz'iyyat), just as quiddities are divisible into universals and particulars, or are they not? We have universal and particular quiddities. A universal would be something like the human being. Particulars would be Zayd, 'Amr and Bakr, the individual instances of this quiddity. Are the immutable entities likewise divisible into universals and particulars, or are they not?",
+   "terms": [
+    "الأعيان",
+    "كلية",
+    "جزئية",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1046.29,
+   "end": 1069.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fifth topic. Are the entities made (maj'ula) or unmade? Made or unmade? We had precisely the same discussion concerning quiddities, namely, whether quiddities are made or what? Or unmade.",
+   "terms": [
+    "الأعيان",
+    "مجعولة",
+    "غير مجعولة",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 1069.29,
+   "end": 1084.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The sixth topic. What does it mean to say that the entities have never so much as caught the scent of existence? What does it mean that these entities do not catch the scent of existence and have never caught the scent of existence at all?",
+   "terms": [
+    "الأعيان",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1084.29,
+   "end": 1102.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The seventh topic. What is the relationship that obtains between the immutable entities, on the one hand, and cosmic manifestations, on the other?",
+   "terms": [
+    "الأعيان الثابتة",
+    "المظاهر الكونية"
+   ]
+  },
+  {
+   "start": 1102.29,
+   "end": 1123.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are seven fundamental discussions pertaining to what subject? To the subject of the immutable entities according to the gnostics. In all truth and fairness, even if I stop short of saying that one could write an entire independent book on them, one could at least produce a valuable dissertation on the immutable entities according to the gnostics.",
+   "terms": [
+    "الأعيان الثابتة",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1123.29,
+   "end": 1144.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What I wish to indicate here is just one sentence. I mean one topic, and even that in the manner of a juristic ruling (fatwa), without going into detail. The answer, the proposition in question, is as follows. The immutable entities are ...",
+   "terms": [
+    "الفتوى",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1144.29,
+   "end": 1160.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "... the content and import of the divine Names. Consider how quiddity (mahiyya) discloses to us the mode and content of a particular existence.",
+   "terms": [
+    "الأسماء الإلهية",
+    "الماهية",
+    "الوجود الخاص"
+   ]
+  },
+  {
+   "start": 1160.29,
+   "end": 1184.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is an existence before me. What is the content of this existence? How do we ascertain the content of external existence (al-wujud al-khariji)? We ascertain it through quiddity. Quiddity thus determines and discloses to us the mode of a particular external existence. The immutable entities likewise disclose to us the content of the divine Names in the divine domain.",
+   "terms": [
+    "الوجود الخارجي",
+    "الماهية",
+    "الأعيان الثابتة",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1184.29,
+   "end": 1204.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For you know that when we come to the realm of the Names, are the divine Names one or multiple? Multiple. And their being multiple means that each Name has its own distinctive delimitation (hadd), its own distinctive content, its effect and its own necessary concomitants (lawazim).",
+   "terms": [
+    "عالم الأسماء",
+    "الأسماء الإلهية",
+    "حده الخاص",
+    "لوازمه"
+   ]
+  },
+  {
+   "start": 1204.29,
+   "end": 1228.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Each of these Names has its own distinctive delimitation. What is this delimitation called? The immutable entity (al-'ayn al-thabita). Thus, the relationship that obtains between the Names and the entities is the relationship that exists between existence and what? And quiddity.",
+   "terms": [
+    "العين الثابتة",
+    "الأسماء",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1228.29,
+   "end": 1248.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Are they made or unmade? Well? The answer has become clear. Are the divine Names made or unmade? Unmade. Naturally, then, are the entities likewise made or unmade? Unmade.",
+   "terms": [
+    "مجعولة",
+    "غير مجعولة",
+    "الأسماء الإلهية",
+    "الأعيان"
+   ]
+  },
+  {
+   "start": 1248.29,
+   "end": 1270.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the apparent sense of the wording seems to give off a scent of what? A scent of making (ja'l), because he says, “Praise be to God, who determined the entities.” How, then, do we reconcile their being unmade with their being what? Made?",
+   "terms": [
+    "ظاهر العبارة",
+    "الجعل",
+    "عين الأعيان",
+    "غير مجعولة"
+   ]
+  },
+  {
+   "start": 1270.29,
+   "end": 1291.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This too will be discussed in detail in this book, which we have mentioned repeatedly, the book of Shaykh Hasanzada, that is, Sharh al-Qaysari, edited by Shaykh Hasanzada Amuli. On page eighty-one of the book, chapter three, “On the Immutable Entities and Drawing Attention to the Manifestations of the Names.”",
+   "terms": [
+    "شرح القيصري",
+    "حسن زاده آملي",
+    "الأعيان الثابتة",
+    "المظاهر الأسمائية"
+   ]
+  },
+  {
+   "start": 1291.29,
+   "end": 1306.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Know that the divine Names have intelligible forms (suwar ma'qula) in His knowledge, exalted is He,” which are such and such. The detailed discussion, God Almighty willing, will come there. Very well.",
+   "terms": [
+    "الأسماء الإلهية",
+    "صور معقولة",
+    "علمه تعالى"
+   ]
+  },
+  {
+   "start": 1306.29,
+   "end": 1323.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Praise be to God, who determined the entities through His most holy, most primordial effusion (fayd).” Before I address this second point, or the second part of the author's wording, the commentator's wording in the introduction, consider this.",
+   "terms": [
+    "عين الأعيان",
+    "فيضه الأقدس الأقدم",
+    "الشارح",
+    "المقدمة"
+   ]
+  },
+  {
+   "start": 1323.29,
+   "end": 1342.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has now become clear to you that anyone who has not studied philosophy thoroughly, I genuinely advise him against embarking on the discussions of theoretical mystical gnosis. You have just seen, in a single sentence, that I did not explain the nature of the relationship that exists between existence and quiddity.",
+   "terms": [
+    "الفلسفة",
+    "العرفان النظري",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1342.29,
+   "end": 1360.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I merely said that the relationship between the Name and the immutable entity is the relationship between existence and quiddity. If someone does not know the nature of that relationship, can he understand this discussion or can he not? There is no sense in expecting him to grasp it if he has not fathomed the depth of the philosophical discussion.",
+   "terms": [
+    "الاسم",
+    "العين الثابتة",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1360.29,
+   "end": 1377.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And how many parallels there are to this! Why? Because, brothers, as regards the discussions of mystical gnosis, the proponents of this theory claim that these are matters of unveiling (kashf), which they have arrived at through mystical unveilings (mukashafat). Thus, when they wish to speak to us, they must speak to us in a language we understand.",
+   "terms": [
+    "الأبحاث العرفانية",
+    "أمور كشفية",
+    "المكاشفات"
+   ]
+  },
+  {
+   "start": 1377.29,
+   "end": 1398.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what language could convey theoretical mystical gnosis more effectively than that of philosophical discussions? Thus, philosophical discussions serve to bring those truths disclosed through unveiling closer to our understanding. Through what? Through the language of philosophy.",
+   "terms": [
+    "العرفان النظري",
+    "الأبحاث الفلسفية",
+    "الحقائق الكشفية",
+    "اللغة الفلسفية"
+   ]
+  },
+  {
+   "start": 1398.29,
+   "end": 1419.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So unless a person has a thorough grasp of the philosophical discussion, he cannot have a thorough grasp of the discussions of mystical gnosis. Very well. The other point in this text. He says, “Who determined the entities through His most holy effusion (al-fayd al-aqdas).”",
+   "terms": [
+    "البحث الفلسفي",
+    "المباحث العرفانية",
+    "عين الأعيان",
+    "فيضه الأقدس"
+   ]
+  },
+  {
+   "start": 1419.29,
+   "end": 1438.29,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The picture that the gnostic presents of the order of this world, as I said in the introduction, rests on two pillars. The first pillar is the realm of the divine domain.",
+   "terms": [
+    "العارف",
+    "منظومة هذا العالم",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1438.29,
+   "end": 1457.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second pillar is the realm of the manifestations of creation and of the cosmos. As regards the realm of the divine domain, broadly speaking, they depict for us three ranks there.",
+   "terms": [
+    "المظاهر الخلقية",
+    "الكونية",
+    "الصقع الربوبي",
+    "مراتب ثلاث"
+   ]
+  },
+  {
+   "start": 1457.11,
+   "end": 1480.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first rank, though there is a certain looseness in calling it a rank, as we shall explain, is the station of the divine Essence (al-dhat al-ilahiyya) considered in and of itself. This is what is termed the unconditioned as the common ground of division (la bi-shart al-maqsami).",
+   "terms": [
+    "الذات الإلهية",
+    "اللا بشرط المقسمي",
+    "المرتبة الأولى"
+   ]
+  },
+  {
+   "start": 1480.11,
+   "end": 1504.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second rank is the rank of the first determination (al-ta'ayyun al-awwal). The third rank is the rank of the second determination (al-ta'ayyun al-thani). Thus the first and second determinations are among the ranks of the divine domain (al-suq' al-rububi).",
+   "terms": [
+    "التعين الأول",
+    "التعين الثاني",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1504.11,
+   "end": 1526.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the relationship between the first and second determinations? Are they really two ranks, or are they a single rank with an outward and an inward aspect, the inward rank being that of absolute oneness (al-ahadiyya) and the outward rank that of inclusive unity (al-wahidiyya)?",
+   "terms": [
+    "التعين الأول",
+    "التعين الثاني",
+    "الأحدية",
+    "الواحدية"
+   ]
+  },
+  {
+   "start": 1526.11,
+   "end": 1546.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what is the relationship between these two ranks and the Essence considered as the unconditioned common ground of division? These are questions we shall discuss later. What matters, however, is that the transition from the first determination, which is the rank of absolute oneness,",
+   "terms": [
+    "الذات",
+    "اللا بشرط المقسمي",
+    "التعين الأول",
+    "الأحدية"
+   ]
+  },
+  {
+   "start": 1546.11,
+   "end": 1565.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to the second determination, which is the rank of inclusive unity, takes place through what effusion? The most holy effusion (al-fayd al-aqdas). Thus this transition, this passage, this realization through which we pass from the first determination, which is absolute oneness,",
+   "terms": [
+    "التعين الثاني",
+    "الواحدية",
+    "الفيض الأقدس",
+    "الأحدية"
+   ]
+  },
+  {
+   "start": 1565.11,
+   "end": 1584.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to the second determination, which is inclusive unity. And the immutable entities (al-a'yan al-thabita) are simply the necessary concomitants of the Names at what station? At the station of inclusive unity. The immutable entities are the necessary concomitants of the divine Names at the station of the second determination, that is, inclusive unity.",
+   "terms": [
+    "الأعيان الثابتة",
+    "لوازم الأسماء الإلهية",
+    "التعين الثاني",
+    "الواحدية"
+   ]
+  },
+  {
+   "start": 1584.11,
+   "end": 1607.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, when he says, “He determined the entities through His most holy effusion,” what does this mean? At the station of absolute oneness, are there entities or are there no entities? There are no entities. Is there multiplicity (kathra) or is there no multiplicity? There is no multiplicity. So what sort of station is absolute oneness? It is the station of unity, the station of simplicity (basata).",
+   "terms": [
+    "الفيض الأقدس",
+    "الأحدية",
+    "الكثرة",
+    "البساطة"
+   ]
+  },
+  {
+   "start": 1607.11,
+   "end": 1630.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the station of inclusive unity, what sort of station is it? The station of multiplicity, the station of differentiation (tafsil). But at what level does this differentiation still take place? At the level of the divine domain. If I wanted to speak in the language of philosophy, this is the station of “That which is simple in its reality is” what? “All things.”",
+   "terms": [
+    "الواحدية",
+    "التفصيل",
+    "الصقع الربوبي",
+    "بسيط الحقيقة كل الأشياء"
+   ]
+  },
+  {
+   "start": 1630.11,
+   "end": 1646.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, in our discussions of the Tamhid, we said that this principle pertains to what station? To the station of the second determination, the station of inclusive unity, neither to the first determination nor to the station of the Essence considered as the unconditioned common ground of division.",
+   "terms": [
+    "التمهيد",
+    "التعين الثاني",
+    "الواحدية",
+    "اللا بشرط المقسمي"
+   ]
+  },
+  {
+   "start": 1646.11,
+   "end": 1668.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is so that you may appreciate that Transcendent Philosophy (al-hikma al-muta'aliya), for all its strenuous efforts, succeeded in depicting the knowledge of the Real (al-Haqq), glorified and exalted is He, only at what level? At the level of the second determination. The gnostics, however, have a discussion of what? Of the first determination, and a discussion of what? Of what precedes the first determination.",
+   "terms": [
+    "الحكمة المتعالية",
+    "علم الحق",
+    "التعين الثاني",
+    "التعين الأول"
+   ]
+  },
+  {
+   "start": 1668.11,
+   "end": 1689.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any event, his wording is, “Who determined the entities through His most holy and most primordial effusion.” Now why is this effusion described as “most holy”? And why is it described as “most primordial”?",
+   "terms": [
+    "الأعيان",
+    "الفيض الأقدس",
+    "الأقدم"
+   ]
+  },
+  {
+   "start": 1689.11,
+   "end": 1712.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are various explanations, and we shall discuss this in detail as well. This discussion concerning the most holy effusion and the holy effusion (al-fayd al-muqaddas) will come later, God Almighty willing. Let me explain the holy effusion.",
+   "terms": [
+    "الفيض الأقدس",
+    "الفيض المقدس"
+   ]
+  },
+  {
+   "start": 1712.11,
+   "end": 1733.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That concludes what we have to say about the most holy effusion. What is it? The transition from the first determination to the second determination. What, then, is the holy effusion? The transition from the second determination, which lies within the divine domain, to what? To the manifestations of creation, to what manifestations? The cosmic manifestations.",
+   "terms": [
+    "الفيض المقدس",
+    "التعين الثاني",
+    "المظاهر الخلقية",
+    "المظاهر الكونية"
+   ]
+  },
+  {
+   "start": 1733.11,
+   "end": 1757.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Turn with us again to the book, page eighty-two. He says in the fourth line, “For the divine effusion” — the third line — “For the divine effusion is divided into the most holy effusion and the holy effusion. Through the former, the immutable entities and their original predispositions (isti'dadat) come to be.”",
+   "terms": [
+    "الفيض الإلهي",
+    "الفيض الأقدس",
+    "الأعيان الثابتة",
+    "استعداداتها الأصلية"
+   ]
+  },
+  {
+   "start": 1757.11,
+   "end": 1776.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do they come to be? They come to be in knowledge. So there is multiplicity, but what kind of multiplicity? A multiplicity in knowledge (kathra 'ilmiyya). As for “through the latter,” meaning the holy effusion, “through the latter, those entities come to be in external reality.”",
+   "terms": [
+    "الكثرة العلمية",
+    "الفيض المقدس",
+    "الأعيان",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 1776.11,
+   "end": 1799.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, external to the divine domain. Otherwise, those too have external reality. I mean that even in the most holy effusion they have external reality. But external to what? External to the divine domain. “In external reality, together with their necessary concomitants and their consequences.” Very well.",
+   "terms": [
+    "الصقع الربوبي",
+    "الفيض الأقدس",
+    "لوازمها",
+    "توابعها"
+   ]
+  },
+  {
+   "start": 1799.11,
+   "end": 1817.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Praise be to God, who determined the entities through His most holy effusion.” Now, holier than all multiplicity, than all contingency (imkan), and so on and so forth. His explanations will come later. I shall not go into them now. Why “most primordial” (aqdam) rather than “primordial” (qadim)?",
+   "terms": [
+    "الفيض الأقدس",
+    "الإمكان",
+    "الأقدم",
+    "القديم"
+   ]
+  },
+  {
+   "start": 1817.11,
+   "end": 1837.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because it is the holy effusion that is primordial. What do we believe? Is the effusion from Him interrupted or continuous? “The effusion from Him is perpetual and continuous.” This is what the perpetuity of effusion (dawam al-fayd) means. So the holy effusion is primordial.",
+   "terms": [
+    "الفيض المقدس",
+    "القديم",
+    "دوام الفيض"
+   ]
+  },
+  {
+   "start": 1837.11,
+   "end": 1859.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what is this one? More primordial than that which is primordial, because it is the cause of all these blessings present in the holy effusion. It is the wellspring of these effusions and these blessings present where? In the holy effusion.",
+   "terms": [
+    "أقدم",
+    "الفيض المقدس",
+    "الفيوضات",
+    "النعم"
+   ]
+  },
+  {
+   "start": 1859.11,
+   "end": 1882.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Praise be to God, who determined the entities through His most holy and most primordial effusion, and assigned them their measures” — these entities — “and assigned them their measures through His knowledge in the hidden depths of His Essence, and brought them to completion.”",
+   "terms": [
+    "الأعيان",
+    "فيضه الأقدس الأقدم",
+    "قدرها بعلمه",
+    "غيب ذاته"
+   ]
+  },
+  {
+   "start": 1882.11,
+   "end": 1903.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As you know, when the assignment of measures (taqdir) enters in, what comes with it? Unity or multiplicity? Multiplicity comes with it. From this contextual indication we discover that the realm of the immutable entities is connected with what realm? The realm of multiplicity, rather than the realm of unity.",
+   "terms": [
+    "التقدير",
+    "الأعيان الثابتة",
+    "عالم الكثرة",
+    "عالم الوحدة"
+   ]
+  },
+  {
+   "start": 1903.11,
+   "end": 1923.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The immutable entities are connected with inclusive unity, not with absolute oneness. But what kind of multiplicity is this? Is it concrete multiplicity in external reality, or multiplicity in knowledge? The evidence is there in the wording. He says, “And assigned them their measures through His knowledge.”",
+   "terms": [
+    "الواحدية",
+    "الأحدية",
+    "الكثرة الخارجية العينية",
+    "الكثرة العلمية"
+   ]
+  },
+  {
+   "start": 1923.11,
+   "end": 1939.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where did He assign them their measures? Where are these measures assigned? Where are they differentiated? Where are they multiple? Where does their multiplicity lie? He says, “In the hidden depths of His Essence.” For when the realm of the first determination is considered in relation to the manifestations of creation, the former is the unseen (ghayb), and what is the latter? The seen (shahada).",
+   "terms": [
+    "غيب ذاته",
+    "التعين الأول",
+    "المظاهر الخلقية",
+    "الشهادة"
+   ]
+  },
+  {
+   "start": 1939.11,
+   "end": 1954.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For, as we have repeatedly mentioned, the unseen and the seen are relative matters. Certainly, when the second determination is considered in relation to the first determination, it is outwardly manifest, and what is the first determination? Inwardly hidden.",
+   "terms": [
+    "الغيب والشهادة",
+    "التعين الثاني",
+    "التعين الأول",
+    "باطن"
+   ]
+  },
+  {
+   "start": 1954.11,
+   "end": 1973.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when the first determination is considered in relation to the manifestations of creation and cosmic existents, it is the unseen, and what are these? The seen. It is inwardly hidden, and these are outwardly manifest.",
+   "terms": [
+    "التعين الأول",
+    "المظاهر الخلقية",
+    "الوجودات الكونية",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 1973.11,
+   "end": 1992.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And assigned them their measures through His knowledge in the hidden depths of His Essence.” So it becomes clear whether the realm of the entities pertains to the station of the divine domain or lies outside the divine domain. Look, pay attention. “Through His knowledge in the hidden depths of His Essence.” So where are we still situated?",
+   "terms": [
+    "عالم الأعيان",
+    "الصقع الربوبي",
+    "بعلمه",
+    "غيب ذاته"
+   ]
+  },
+  {
+   "start": 1992.11,
+   "end": 2007.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this picture, we are still within the divine domain. But the divine domain has ranks. One of its ranks is the Essence, another is the first determination, and another is what determination? The second determination.",
+   "terms": [
+    "الصقع الربوبي",
+    "الذات",
+    "التعين الأول",
+    "التعين الثاني"
+   ]
+  },
+  {
+   "start": 2007.11,
+   "end": 2012.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To allay the sense that this is far-fetched, in our discussions of the Tamhid I have repeatedly mentioned that",
+   "terms": [
+    "التمهيد"
+   ]
+  },
+  {
+   "start": 2012.11,
+   "end": 2015.11,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself has indeed known his Lord.”",
+   "terms": [
+    "من عرف نفسه فقد عرف ربه"
+   ]
+  },
+  {
+   "start": 2015.11,
+   "end": 2035.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consider yourself. You too have an essence, and this essence has ranks. One rank is the rational faculty (quwwa 'aqila), another is imagination (khayal), another is sense perception (hiss), another comprises the external senses, and another comprises what senses? The internal senses. But what are they all? They are all Zayd.",
+   "terms": [
+    "قوة عاقلة",
+    "خيال",
+    "حواس ظاهرية",
+    "حواس باطنية"
+   ]
+  },
+  {
+   "start": 2035.11,
+   "end": 2051.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God, glorified and exalted is He. When we analyze this reality too, or when we seek to apprehend it intellectually, we can discern a similar ordering of these matters within it.",
+   "terms": [
+    "الله سبحانه وتعالى",
+    "الحقيقة",
+    "عقلا"
+   ]
+  },
+  {
+   "start": 2051.11,
+   "end": 2067.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, we have said that these ranks correspond to the spiritual journey (suluk) of the gnostic ('arif), the wayfarer toward God. He reaches the first determination, he reaches the imaginal realm (mithal), he reaches the intellect ('aql), then the first determination, then what determination? The second.",
+   "terms": [
+    "سلوك العارف",
+    "السالك إلى الله",
+    "المثال",
+    "العقل"
+   ]
+  },
+  {
+   "start": 2067.11,
+   "end": 2086.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But these are no figments of the imagination. They are real matters, objectively so in themselves (nafs amriyya). They are no imaginary constructs devoid of reality. “And assigned them their measures through His knowledge in the hidden depths of His Essence, and brought them to completion.” It was more than an assignment of measures. In what manner were their measures assigned?",
+   "terms": [
+    "أمور حقيقية نفس أمرية",
+    "اعتبارات وهمية",
+    "غيب ذاته",
+    "التقدير"
+   ]
+  },
+  {
+   "start": 2086.11,
+   "end": 2106.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In a manner characterized by completeness and perfection. “And He showed subtle kindness.” Here the holy effusion begins for us, after the second determination. The transition from the second determination, or from the divine domain, to external reality, that is, to the manifestations of creation,",
+   "terms": [
+    "التمام والكمال",
+    "الفيض المقدس",
+    "التعين الثاني",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 2106.11,
+   "end": 2127.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "takes place through what effusion? The holy effusion. “And He showed subtle kindness.” Thus it appears that through His Name, the Subtly Kind (al-Latif), we have passed from what? We have passed from the realm of the divine domain to what realm? To the realm of external entities and external existents.",
+   "terms": [
+    "اللطيف",
+    "الصقع الربوبي",
+    "الأعيان الخارجية",
+    "الوجودات الخارجية"
+   ]
+  },
+  {
+   "start": 2127.11,
+   "end": 2149.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And He showed subtle kindness by sprinkling upon them the light of self-disclosure (tajalli), and bestowed His blessings.” We have repeatedly mentioned to the brothers that these thinkers believe that the relationship between the Creator and the creature, between the Necessary (al-wajib) and the contingent (al-mumkin),",
+   "terms": [
+    "نور التجلي",
+    "الخالق والمخلوق",
+    "الواجب",
+    "الممكن"
+   ]
+  },
+  {
+   "start": 2149.11,
+   "end": 2167.11,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is established through what? Through self-disclosure. God discloses Himself. The meaning of self-disclosure differs from that of bringing into existence (ijad). We have already discussed this in the Tamhid, and God Almighty willing, we shall discuss it in detail later.",
+   "terms": [
+    "التجلي",
+    "الإيجاد",
+    "التمهيد"
+   ]
+  },
+  {
+   "start": 2167.11,
+   "end": 2176.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And He showed subtle kindness by sprinkling upon them the light of self-disclosure, and bestowed His blessings, and made them manifest.” What did He make manifest? He made those immutable entities manifest.",
+   "terms": [
+    "نور التجلي",
+    "أظهرها",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 2176.6,
+   "end": 2207.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He made them manifest. They had been in the unseen (ghayb), and now where does He wish to place them? In the realm of the witnessed (shahada), in the manifest. That is why I said that this is connected with the sacred effusion (al-fayd al-muqaddas). “And He made those entities manifest.” How did He make them manifest? Directly or through an intermediary? How did He make them manifest? Without an intermediary or through one? He says that He made them manifest through an intermediary. What is this intermediary? “Through the keys to the treasuries of bounty and generosity.”",
+   "terms": [
+    "الغيب",
+    "الشهادة",
+    "الفيض المقدس",
+    "مفاتيح خزائن الجود والكرم"
+   ]
+  },
+  {
+   "start": 2207.6,
+   "end": 2213.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus the meaning of this blessed verse becomes clear, in which He says,",
+   "terms": []
+  },
+  {
+   "start": 2213.6,
+   "end": 2221.6,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing whose treasuries are not with Us, and We send it down only in a known measure.” [al-Hijr 15:21]",
+   "terms": [
+    "خزائنه",
+    "بقدر معلوم"
+   ]
+  },
+  {
+   "start": 2221.6,
+   "end": 2241.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God, glorified and exalted is He, now wishes to bring forth what is in the treasuries of His Essence (dhat), that is, the immutable entities (al-a'yan al-thabita), the first determination (al-ta'ayyun al-awwal). He wishes to bring them forth into the realm of the manifest, into the realm of existent entities and creaturely manifestations (al-mazahir al-khalqiyya). Through an intermediary or without one? Through an intermediary. What is the intermediary?",
+   "terms": [
+    "خزائن ذاته",
+    "الأعيان الثابتة",
+    "التعين الأول",
+    "المظاهر الخلقية"
+   ]
+  },
+  {
+   "start": 2241.6,
+   "end": 2265.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Through the keys.” The word means a key (miftah), as indicated by the accompanying word “treasuries.” That is, these treasuries require keys, the plural of “key.” Now, what are these keys? Among the clearest instances of them are the divine names (al-asma' al-ilahiyya), for it is they that serve as intermediaries in making those immutable entities manifest in what manifestations? In creaturely manifestations.",
+   "terms": [
+    "مفاتيح",
+    "خزائن",
+    "الأسماء الإلهية",
+    "المظاهر الخلقية"
+   ]
+  },
+  {
+   "start": 2265.6,
+   "end": 2288.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And He made them manifest through the keys to the treasuries of bounty and generosity.” He made them manifest. From where did He make them manifest? Where had they been? He says, “From the hidden recesses of the unseen realms.” They had been concealed, veiled, latent in the unseen, in the unseen depths of the Essence, “and the abodes of nonexistence ('adam).”",
+   "terms": [
+    "مكامن الغيوب",
+    "غيب الذات",
+    "مقار العدم",
+    "الجود والكرم"
+   ]
+  },
+  {
+   "start": 2288.6,
+   "end": 2308.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that mean that they were nonexistent? The answer is no. For otherwise, if they were nonexistent, does nonexistence have an abode or does it have no abode? It has no abode. Yet he says, “He made them manifest from the abodes of nonexistence.” So it becomes apparent that this nonexistence is what? Absolute nonexistence (al-'adam al-mutlaq) or relative nonexistence (al-'adam al-nisbi)?",
+   "terms": [
+    "مقار العدم",
+    "العدم المطلق",
+    "العدم النسبي"
+   ]
+  },
+  {
+   "start": 2308.6,
+   "end": 2338.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These entities existed with an existence in knowledge (wujud 'ilmi), but these entities did not exist with an extramental existence (wujud 'ayni). That is why he says, “And He made them manifest from the hidden recesses of the unseen realms and the abodes of nonexistence, and bestowed upon each of them,” each of these entities, “what its preparedness (isti'dad) could receive, and thus was generous.”",
+   "terms": [
+    "وجود علمي",
+    "وجود عيني",
+    "الأعيان",
+    "استعداده"
+   ]
+  },
+  {
+   "start": 2338.6,
+   "end": 2353.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this question of preparedness is an extensive subject. God Almighty willing, it will come up in the subsequent discussions. “And He brought into existence those of these entities that were possible.”",
+   "terms": [
+    "الاستعداد",
+    "الأعيان",
+    "ممكنا"
+   ]
+  },
+  {
+   "start": 2353.6,
+   "end": 2370.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Give me your attention. These subjects that I am now mentioning and discussing in advance will be examined in due course. But I am presenting in advance what is necessary for understanding theoretical mystical gnosis (al-'irfan al-nazari). Possibility (imkan) for the gnostics differs from possibility for the philosophers.",
+   "terms": [
+    "العرفان النظري",
+    "الإمكان",
+    "العرفاء",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 2370.6,
+   "end": 2388.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Possibility for the philosophers is clear. It is one of the three modalities (al-mawadd al-thalath), alongside necessity (wujub) and alongside what? Alongside impossibility (imtina'). But when these gnostics say, “Those of them that were possible,” what do they mean by possibility? The answer is as follows.",
+   "terms": [
+    "المواد الثلاث",
+    "الوجوب",
+    "الامتناع",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 2388.6,
+   "end": 2416.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The divine names and the immutable entities that speak through the language of preparedness (lisan al-isti'dad) and seek to emerge from the hidden recesses of the unseen realms and the abodes of nonexistence into the realm of extramental existence and creaturely manifestations—these immutable entities fall into two categories.",
+   "terms": [
+    "الأسماء الإلهية",
+    "الأعيان الثابتة",
+    "لسان الاستعداد",
+    "الوجود العيني"
+   ]
+  },
+  {
+   "start": 2416.6,
+   "end": 2438.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One category of them seeks manifestation in the extramental realm ('alam al-'ayn), and another category does not seek manifestation in the extramental realm. What does one category of them request through the language of its preparedness? To come into the extramental realm. These are called possible entities (a'yan mumkina).",
+   "terms": [
+    "الظهور",
+    "عالم العين",
+    "لسان استعدادها",
+    "أعيان ممكنة"
+   ]
+  },
+  {
+   "start": 2438.6,
+   "end": 2456.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what are the possible entities? The intended distinction is not that possible entities mean, for example, the human being, and impossible entities (al-a'yan al-mumtani'a) mean a partner to the Creator. Who told you that what is rationally impossible has an immutable entity? This question will be examined later, God willing.",
+   "terms": [
+    "الأعيان الممكنة",
+    "الأعيان الممتنعة",
+    "شريك الباري",
+    "عين ثابتة"
+   ]
+  },
+  {
+   "start": 2456.6,
+   "end": 2476.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do things that are intrinsically impossible (al-mumtani'at bi-l-dhat), such as a partner to the Creator or the conjunction of two contradictories (ijtima' al-naqidayn), have immutable entities in the divine domain (al-suq' al-rububi), or do they have no entities? We shall examine this later. For now, speaking in general terms, we ask, who told you that intrinsically impossible things have entities? And yet what we are discussing here is entities.",
+   "terms": [
+    "الممتنعات بالذات",
+    "شريك الباري",
+    "اجتماع النقيضين",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 2476.6,
+   "end": 2494.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We say that entities are either possible or what? Or impossible. That is, what is the subject of the division (maqsam)? The immutable entities. And on the assumption in question, do intrinsically impossible things have entities or do they have no entities? They therefore fall outside the subject of the division.",
+   "terms": [
+    "الأعيان الثابتة",
+    "المقسم",
+    "الممتنعات بالذات"
+   ]
+  },
+  {
+   "start": 2494.6,
+   "end": 2522.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, when he says, “And He brought into existence those of these entities that were possible,” he means those whose very state spoke of a request for what? A request for manifestation. By contrast, there are those entities whose state does not speak of a request for what? For manifestation. These are technically designated as what entities? As impossible entities.",
+   "terms": [
+    "لسان حاله",
+    "طلب الظهور",
+    "الأعيان الممتنعة"
+   ]
+  },
+  {
+   "start": 2522.6,
+   "end": 2542.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has the point become clear? Thus possibility here differs from the possibility we study in philosophy. He says, “And He brought into existence those of them that were possible, and perfected His work by making manifest the garments of His names in pre-eternity (qidam).”",
+   "terms": [
+    "الإمكان",
+    "الفلسفة",
+    "ملابس أسمائه",
+    "القدم"
+   ]
+  },
+  {
+   "start": 2542.6,
+   "end": 2566.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These names, the divine names, are pre-eternal. But each of these names, if it wishes to become manifest, requires a garment. What is this garment? The locus of manifestation (mazhar) of that name. Thus, when he says, “And perfected His work by making manifest the garments of His names,” what does he mean by the garments? He means the loci of manifestation.",
+   "terms": [
+    "الأسماء الإلهية",
+    "لباس",
+    "مظهر",
+    "ملابس أسمائه"
+   ]
+  },
+  {
+   "start": 2566.6,
+   "end": 2585.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The name, then, is that which is manifest (al-zahir), which pertains to the divine domain, while the locus of manifestation pertains to what realm? To the extramental realm and creaturely manifestations. “And He perfected His work by making manifest the garments of His names in pre-eternity, and governed them.”",
+   "terms": [
+    "الظاهر",
+    "الصقع الربوبي",
+    "المظهر",
+    "العالم العيني"
+   ]
+  },
+  {
+   "start": 2585.6,
+   "end": 2605.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That earlier instance of kana was the complete verb (kana al-tamma). What kind of kana is this one? The incomplete verb (kana al-naqisa). “And He governed them.” That is, after bringing them into existence, what did He now do? He governed them. He became their Lord. That is, whose role comes into play here? The role of the Lord of the worlds.",
+   "terms": [
+    "كان التامة",
+    "كان الناقصة",
+    "دبرها",
+    "رب العالمين"
+   ]
+  },
+  {
+   "start": 2605.6,
+   "end": 2625.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And He governed them through His wisdom, thus bringing His work to perfection and making it firm.” Up to this point, up to this sentence, we have completed the praise of God (hamd). He said, “Praise be to God.” Now, after that, what did he say? “Glory be, then, to Him who…”",
+   "terms": [
+    "بحكمته",
+    "الحمد الإلهي",
+    "الحمد لله",
+    "فسبحان الذي"
+   ]
+  },
+  {
+   "start": 2625.6,
+   "end": 2631.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For can praise be separated from glorification (tasbih) and the declaration of divine transcendence (tanzih), or is it inseparable from them?",
+   "terms": [
+    "الحمد",
+    "التسبيح",
+    "التنزيه"
+   ]
+  },
+  {
+   "start": 2631.6,
+   "end": 2638.6,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing that does not glorify Him with praise.” [al-Isra' 17:44]",
+   "terms": [
+    "يسبح بحمده"
+   ]
+  },
+  {
+   "start": 2638.6,
+   "end": 2654.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This expression, “glorifies Him with praise,” holds throughout the Qur'an, except in certain instances where we say that this is not the case. “Glorifies Him with praise” throughout the Qur'an. Can praise be severed from glorification, or can it not be severed? It cannot be severed.",
+   "terms": [
+    "يسبح بحمده",
+    "القرآن",
+    "الحمد",
+    "التسبيح"
+   ]
+  },
+  {
+   "start": 2654.6,
+   "end": 2665.6,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here we find that immediately after “Praise be to God,” what comes next? Glorification comes next. So he said, “Glory be to Him who disclosed Himself.” We shall discuss this later, God Almighty willing.",
+   "terms": [
+    "الحمد لله",
+    "التسبيح",
+    "سبحان الذي تجلى"
+   ]
+  },
+  {
+   "start": 2665.6,
+   "end": 2667.6,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2667.6,
+   "end": 2705.64,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Closing music with wordless choral vocals]",
+   "terms": []
+  }
+ ]
+}

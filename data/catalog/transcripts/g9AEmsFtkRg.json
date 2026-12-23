@@ -1,0 +1,2242 @@
+{
+ "id": "g9AEmsFtkRg",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-22T21:49:19.078621Z",
+ "duration": 2655.94,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 717.9562245,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T21:49:19.078621Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 717.9562245,
+   "end": 1439.001043,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T21:49:19.078621Z",
+   "problem": null,
+   "segment_count": 49
+  },
+  {
+   "start": 1439.001043,
+   "end": 2162.2249659999998,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T21:49:19.078621Z",
+   "problem": null,
+   "segment_count": 47
+  },
+  {
+   "start": 2162.2249659999998,
+   "end": 2655.94,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-22T21:49:19.078621Z",
+   "problem": null,
+   "segment_count": 50
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 93.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Glory be to Him who disclosed Himself through His Essence to His Essence, thereby bringing Adam into manifestation, and appointed him His vicegerent over the loci of manifestation (mazahir) of His Names, collectively designated as the cosmos. He gathered together in him all realities in an undifferentiated and implicit manner, so that he might be the form of His all-comprehensive, mighty and most noble Name.”",
+   "terms": [
+    "التجلي",
+    "آدم",
+    "مظاهر أسمائه",
+    "اسمه الجامع"
+   ]
+  },
+  {
+   "start": 93.0,
+   "end": 110.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that in the Noble Qur'an praise (hamd) is coupled with glorification (tasbih). We explained the exegetical rationale underlying this fact in our discussions of Qur'anic exegesis (tafsir).",
+   "terms": [
+    "القرآن الكريم",
+    "الحمد",
+    "التسبيح",
+    "الأبحاث التفسيرية"
+   ]
+  },
+  {
+   "start": 110.0,
+   "end": 137.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that since this praise proceeds from a contingent being (mumkin), it is unworthy of the Necessary Being (wajib), glorified and exalted is He. For the praise offered by anyone who praises, provided that he is himself a contingent being, is commensurate with his own rank.",
+   "terms": [
+    "الحمد",
+    "الممكن",
+    "الواجب",
+    "مرتبته"
+   ]
+  },
+  {
+   "start": 137.0,
+   "end": 154.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If his praise is commensurate with his rank, it is clear that this rank arises from knowledge (ma'rifa). Now, does this knowledge amount to knowing Him as He truly deserves to be known, or does it fall short of knowing Him as He deserves?",
+   "terms": [
+    "المعرفة",
+    "حق معرفته",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 154.0,
+   "end": 159.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“We have not known You as You deserve to be known.”",
+   "terms": [
+    "حق معرفتك"
+   ]
+  },
+  {
+   "start": 159.0,
+   "end": 165.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If, then, this knowledge falls short of true knowledge, that is to say,",
+   "terms": [
+    "حق المعرفة"
+   ]
+  },
+  {
+   "start": 165.0,
+   "end": 169.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They have not esteemed God as He deserves to be esteemed.” [al-An'am 6:91]",
+   "terms": [
+    "وما قدروا الله حق قدره"
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 193.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then the praise resulting from that knowledge will likewise be of the same degree. God, glorified and exalted is He, ought to be declared transcendent (tanzih) even above praise of this kind, or at the very least, above the deficiency inherent in this degree of praise.",
+   "terms": [
+    "الحمد",
+    "ينزه",
+    "النقص"
+   ]
+  },
+  {
+   "start": 193.0,
+   "end": 214.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one point. The second point is this. Why did he introduce glorification? Why did he introduce glorification here in connection with the loci of manifestation? For the text says, “Glory be to Him who disclosed Himself through His Essence to His Essence.”",
+   "terms": [
+    "التسبيح",
+    "المظاهر",
+    "تجلى بذاته لذاته"
+   ]
+  },
+  {
+   "start": 214.0,
+   "end": 231.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why does glorification occur at the point of self-disclosure (tajalli)? The answer is to declare God, glorified and exalted is He, above any possibility of deficiency or need when He brings the loci of manifestation into being.",
+   "terms": [
+    "التجلي",
+    "تنزيه الله",
+    "النقص",
+    "الحاجة"
+   ]
+  },
+  {
+   "start": 231.0,
+   "end": 251.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone might imagine that when He brings the loci of manifestation into being, He stands in need of what? Of the locus of manifestation. What do we find here, then? We find glorification, so that the Real (al-Haqq) may be declared above every need and every deficiency.",
+   "terms": [
+    "المظهر",
+    "التسبيح",
+    "الحق",
+    "النقص"
+   ]
+  },
+  {
+   "start": 251.0,
+   "end": 279.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, what is the point of placing glorification precisely where self-disclosure is mentioned? The answer is that, as we shall see later, God willing, at the beginning of the discussion of the Adamic chapter, the Shaykh will explain there that “when the Real, glorified is He, willed, in respect of His Most Beautiful Names…” This is on page 210 of the book.",
+   "terms": [
+    "التسبيح",
+    "التجلي",
+    "الفص الآدمي",
+    "أسماؤه الحسنى"
+   ]
+  },
+  {
+   "start": 279.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“When the Real, glorified is He, willed, in respect of His Most Beautiful Names, which are beyond enumeration, to behold their very entities (a'yan)…” Well, why would God, glorified and exalted is He, wish to behold their very entities?",
+   "terms": [
+    "الحق",
+    "أسماؤه الحسنى",
+    "أعيانها"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 314.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Or, if you wish, you may say, to behold His own very entity in an all-comprehensive being encompassing the whole affair.” That is, to behold His Essence in a more perfect locus of manifestation.",
+   "terms": [
+    "عينه",
+    "كون جامع",
+    "ذاته",
+    "مظهر أتم"
+   ]
+  },
+  {
+   "start": 314.0,
+   "end": 334.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For God, glorified and exalted is He, beholds His Essence in one respect through His Essence, and in another respect He beholds His Essence through what? Through the mirror and the manifestation of the Greatest Name (al-ism al-a'zam). There is a passage there. These are his very words. He says,",
+   "terms": [
+    "ذاته",
+    "المرآة",
+    "مظهرية الاسم الأعظم"
+   ]
+  },
+  {
+   "start": 334.0,
+   "end": 364.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For a thing's seeing itself through itself is unlike its seeing itself in something else that serves as a mirror. For its own self appears to it in a form imparted by the locus into which it looks, a form that would never have appeared to it without the existence of that locus and its self-disclosure to it.”",
+   "terms": [
+    "رؤية الشيء نفسه",
+    "المرآة",
+    "المحل المنظور فيه",
+    "تجليه"
+   ]
+  },
+  {
+   "start": 364.0,
+   "end": 379.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here arises the suspicion of what? What is it? The suspicion of need. And what does he wish to do here? To declare the Real, glorified and exalted is He, above any such need. That is why he said, “Glory be to Him.”",
+   "terms": [
+    "شبهة الحاجة",
+    "الحق",
+    "ينزه"
+   ]
+  },
+  {
+   "start": 379.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Naturally, we shall leave that discussion until we come to it. I merely wish to explain why, when the subject reaches the question of self-disclosure, we find that praise gives way to what? To glorification. “Glory be to Him who disclosed Himself through His Essence to His Essence.”",
+   "terms": [
+    "التجلي",
+    "الحمد",
+    "التسبيح",
+    "تجلى بذاته لذاته"
+   ]
+  },
+  {
+   "start": 400.0,
+   "end": 419.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which self-disclosure is this? This is essential self-disclosure (al-tajalli al-dhati). Well, is there only one kind of self-disclosure, or are there several kinds? The answer will come in detail, God willing, on page 61 of this book, where it will be explained in detail that self-disclosures are of more than one kind.",
+   "terms": [
+    "التجلي الذاتي",
+    "التجليات"
+   ]
+  },
+  {
+   "start": 419.0,
+   "end": 430.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have self-disclosures of the Essence, self-disclosures of the Names, self-disclosures of the Attributes, and self-disclosures of what? Of the Acts.",
+   "terms": [
+    "تجليات ذاتية",
+    "تجليات أسمائية",
+    "تجليات صفاتية",
+    "تجليات أفعالية"
+   ]
+  },
+  {
+   "start": 430.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, when he says here, “He disclosed Himself through His Essence to His Essence, thereby bringing Adam into manifestation,” Adam is the locus of manifestation of the Essence's self-disclosure to the Essence, of this particular kind of self-disclosure, not of self-disclosures without qualification.",
+   "terms": [
+    "آدم",
+    "مظهر تجلي الذات للذات",
+    "التجليات"
+   ]
+  },
+  {
+   "start": 449.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the self-disclosures of the Names have their own loci of manifestation. The self-disclosures of the Acts have their own loci of manifestation. The self-disclosures of the Attributes have what? Their own loci of manifestation. Of what, then, is Adam the locus of manifestation? He is the locus of manifestation of this particular kind of self-disclosure, namely, the self-disclosure of the Essence to the Essence.",
+   "terms": [
+    "التجليات الأسمائية",
+    "التجليات الأفعالية",
+    "التجليات الصفاتية",
+    "تجلي الذات للذات"
+   ]
+  },
+  {
+   "start": 469.0,
+   "end": 485.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “He disclosed Himself through His Essence to His Essence, thereby bringing into manifestation” what? “Thereby bringing Adam into manifestation.” Here I would like to pause briefly over the question of Adam.",
+   "terms": [
+    "تجلى بذاته لذاته",
+    "آدم"
+   ]
+  },
+  {
+   "start": 485.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, the detailed discussion of Adam will come in the very first chapter, the Adamic chapter. In the terminology of the mystics ('urafa'), in the vast majority of cases, when Adam is mentioned, what is meant is not Adam the individual, but Adam the station (maqam).",
+   "terms": [
+    "الفص الآدمي",
+    "العرفاء",
+    "آدم الشخص",
+    "آدم المقام"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 526.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must distinguish between these two things. Adam the individual is one thing. He is Adam, the father of humankind, Adam, the father of humankind who is also the father of the prophets. The Noble Qur'an refers to some of his stations, degrees and distinctive characteristics.",
+   "terms": [
+    "آدم الشخص",
+    "أبو البشر",
+    "أبو الأنبياء",
+    "مقاماته"
+   ]
+  },
+  {
+   "start": 526.0,
+   "end": 544.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And then we have Adam in what sense? Here we are speaking of something other than Adam the father of humankind, the individual. Which Adam do we have here? Adam the station. Adam the station is no longer tied to any particular individual. It is one of the stations.",
+   "terms": [
+    "آدم أبو البشر",
+    "آدم المقام",
+    "المقامات"
+   ]
+  },
+  {
+   "start": 544.0,
+   "end": 565.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This station is what I have termed, in my discussions of Qur'anic exegesis, the Adam of the unseen dominion (malakut), to distinguish him from the Adam of the corporeal realm (mulk). The Adam whom we number among the prophets is which Adam? The Adam of the corporeal realm, the Adam of the visible world ('alam al-shahada).",
+   "terms": [
+    "آدم الملكوت",
+    "آدم الملك",
+    "عالم الشهادة",
+    "الأنبياء"
+   ]
+  },
+  {
+   "start": 565.0,
+   "end": 578.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the one of whom the Qur'an says that he descended, that he lived, that he acted, that he went, that he was guided, and so on, all these details that occur in the Qur'an.",
+   "terms": [
+    "القرآن",
+    "اهتدى"
+   ]
+  },
+  {
+   "start": 578.0,
+   "end": 589.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what else do we find indicated in the Noble Qur'an? We find a reference to Adam as the station, or the Adam of the unseen dominion, whom the Noble Qur'an speaks of in the words,",
+   "terms": [
+    "آدم المقام",
+    "آدم الملكوت",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 589.0,
+   "end": 593.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, I am placing a vicegerent on earth.” [al-Baqara 2:30]",
+   "terms": [
+    "خليفة",
+    "الأرض"
+   ]
+  },
+  {
+   "start": 593.0,
+   "end": 603.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the one referred to in “placing a vicegerent on earth” is a locus of manifestation of that Adam, the Adam of the unseen dominion. The Qur'an speaks of that Adam, the Adam of the unseen dominion, saying,",
+   "terms": [
+    "خليفة",
+    "مظهر",
+    "آدم الملكوت"
+   ]
+  },
+  {
+   "start": 603.0,
+   "end": 611.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names.” [al-Baqara 2:31]",
+   "terms": [
+    "آدم",
+    "الأسماء كلها"
+   ]
+  },
+  {
+   "start": 611.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. He learned all the names. Now, there are several possible interpretations in the Noble Qur'an, or in the words of the exegetes. Which names are these? My answer is that you should at least allow as one possibility that these are the divine Names. Why take them to mean the names of things? They are, in fact, what names?",
+   "terms": [
+    "الأسماء",
+    "المفسرين",
+    "الأسماء الإلهية",
+    "أسماء الأشياء"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 633.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To God belong the Most Beautiful Names.” [al-A'raf 7:180]",
+   "terms": [
+    "الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 633.0,
+   "end": 639.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And all these things are loci of manifestation of what? Loci of manifestation of those Names.",
+   "terms": [
+    "مظاهر",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 639.0,
+   "end": 642.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names.” [al-Baqara 2:31]",
+   "terms": [
+    "آدم",
+    "الأسماء كلها"
+   ]
+  },
+  {
+   "start": 642.0,
+   "end": 662.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we accept this meaning, pay attention to this point, if we accept this understanding of “He taught Adam all the names,” and that Adam here means Adam the station, or the Adam of the unseen dominion, rather than Adam the individual, then that vicegerency (khilafa), too, is no longer vicegerency on earth. It is vicegerency in respect of the Names (al-khilafa al-asma'iyya).",
+   "terms": [
+    "آدم الشخص",
+    "آدم المقام",
+    "آدم الملكوت",
+    "الخلافة الأسمائية"
+   ]
+  },
+  {
+   "start": 662.0,
+   "end": 666.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, I am placing a vicegerent on earth.” [al-Baqara 2:30]",
+   "terms": [
+    "خليفة",
+    "الأرض"
+   ]
+  },
+  {
+   "start": 666.0,
+   "end": 683.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what kind of vicegerency is this? What is it? It is neither vicegerency in the juristic sense, nor vicegerency in the theological sense, nor vicegerency in the philosophical sense. What kind of vicegerency is it, then? Vicegerency in respect of the Names. That is, he is God's vicegerent in what respect? In respect of His Names.",
+   "terms": [
+    "الخلافة الفقهية",
+    "الخلافة الكلامية",
+    "الخلافة الفلسفية",
+    "الخلافة الأسمائية"
+   ]
+  },
+  {
+   "start": 683.0,
+   "end": 708.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find him saying here, “And He appointed him His vicegerent over the loci of manifestation of His Names.” Why this appointment as vicegerent? Why did Adam become God's vicegerent over all of what? Over all the loci of manifestation of the Names. Because he possesses all the perfections of what? All the perfections of the Names. This is vicegerency in respect of the Names.",
+   "terms": [
+    "الاستخلاف",
+    "مظاهر الأسماء",
+    "الكمالات الأسمائية",
+    "الخلافة الأسمائية"
+   ]
+  },
+  {
+   "start": 708.0,
+   "end": 717.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This Adam, the Adam of the unseen dominion, Adam the station, is sometimes referred to as the Muhammadan Reality (al-haqiqa al-Muhammadiyya). And we mentioned in Tamhid al-Qawa'id…",
+   "terms": [
+    "آدم الملكوت",
+    "آدم المقام",
+    "الحقيقة المحمدية",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 717.96,
+   "end": 733.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that it is called the Muhammadan Reality (al-haqiqa al-Muhammadiyya) to indicate that the most complete and perfect of its loci of manifestation (mazahir) in the realm of the material world is whom? It is the very being of the Seal of the Prophets (peace be upon him and his family).",
+   "terms": [
+    "الحقيقة المحمدية",
+    "مظاهره",
+    "عالم المادة",
+    "الخاتم"
+   ]
+  },
+  {
+   "start": 733.96,
+   "end": 747.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The evidence that this is distinct from Muhammad, the Prophet who was sent forth, is that he subsequently says, “And may God bless him who is the speaking Greatest Name, sent with the divine message to the best of communities.”",
+   "terms": [
+    "محمد النبي",
+    "الاسم الأعظم الناطق",
+    "الرسالة",
+    "خير الأمم"
+   ]
+  },
+  {
+   "start": 747.96,
+   "end": 766.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It thus becomes clear that what he referred to there as Adam is one thing, whereas this one who was sent to humankind is what? This is a locus of manifestation, and what is that? Another reality. Of course, that too is a locus of manifestation, but it is a locus of manifestation in the world of the unseen dominion (malakut), the Adam of the unseen dominion. That one has no name.",
+   "terms": [
+    "آدم",
+    "مظهر",
+    "عالم الملكوت",
+    "آدم الملكوتي"
+   ]
+  },
+  {
+   "start": 766.96,
+   "end": 781.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What I mean is that that one is not Muhammad, Hasan, Ali, or Ibrahim. No, no, absolutely not! That is a station (maqam), and all these beings in our world are manifestations of what? Manifestations of that most complete existence (wujud).",
+   "terms": [
+    "مقام",
+    "مظاهر",
+    "الوجود الأتم"
+   ]
+  },
+  {
+   "start": 781.96,
+   "end": 789.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, he says, “Glory be to Him who disclosed Himself through His Essence to His Essence and thus brought Adam into manifestation.”",
+   "terms": [
+    "تجلى بذاته لذاته",
+    "آدم"
+   ]
+  },
+  {
+   "start": 789.96,
+   "end": 807.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, since this existent being—this is a consequence, and he draws the consequence by saying, “So He appointed him His vicegerent”—since this existent being is the locus of the self-disclosure (tajalli) of the Essence to the Essence, what about the other loci of manifestation? Are they loci of the self-disclosure of the Essence to the Essence? The answer is no.",
+   "terms": [
+    "فاستخلفه",
+    "تجلي الذات للذات",
+    "المظاهر",
+    "الموجود"
+   ]
+  },
+  {
+   "start": 807.96,
+   "end": 825.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the other loci of manifestation are not loci of the self-disclosure of the Essence to the Essence. They are either manifestations of the Names, which are below the self-disclosure of the Essence to the Essence, or manifestations of the Attributes, or manifestations of what? Of other things.",
+   "terms": [
+    "تجلي الذات للذات",
+    "مظاهر الأسماء",
+    "مظاهر الصفات"
+   ]
+  },
+  {
+   "start": 825.96,
+   "end": 846.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, he is God's vicegerent over them. And vicegerency (khilafa) here means mediation of what? Mediation of the divine outpouring (fayd). He says, “So He appointed him His vicegerent, and appointed him His vicegerent over the loci of manifestation of His Names,” which are described as what? “As the world.”",
+   "terms": [
+    "خليفة الله",
+    "الخلافة",
+    "وساطة الفيض",
+    "مظاهر أسمائه"
+   ]
+  },
+  {
+   "start": 846.96,
+   "end": 867.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We explained that this appointment as vicegerent pertains to what? To vicegerency in respect of the Names, as distinct from vicegerency in the theological or jurisprudential sense. We must distinguish between these. Each has its own technical usage. God willing, when we discuss messengership (risala), spiritual authority (wilaya), and prophethood (nubuwwa), God willing, we shall discuss this.",
+   "terms": [
+    "الخلافة الأسمائية",
+    "الخلافة الكلامية",
+    "الخلافة الفقهية",
+    "الولاية"
+   ]
+  },
+  {
+   "start": 867.96,
+   "end": 882.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And He appointed him His vicegerent over the loci of manifestation of His Names, which are described as the world.” Now, from this a certain truth becomes clear to us. Pay close attention to it. What is this truth?",
+   "terms": [
+    "استخلفه",
+    "مظاهر أسمائه",
+    "العالم"
+   ]
+  },
+  {
+   "start": 882.96,
+   "end": 897.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Noble Qur'an, or the writings of the gnostics ('urafa'), do not refer to the divine domain (al-suq' al-rububi) as a world ('alam). For what would it be a sign of? A world is something that serves as a sign.",
+   "terms": [
+    "القرآن الكريم",
+    "العرفاء",
+    "الصقع الربوبي",
+    "العالم"
+   ]
+  },
+  {
+   "start": 897.96,
+   "end": 913.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The word 'alam is like qalab, a mold, that by means of which something is molded, or taba', a stamp, that by means of which something is stamped. An 'alam is that by means of which something is known. The loci of manifestation belonging to creation constitute a world. But the divine domain would be a world indicative of what?",
+   "terms": [
+    "عالم",
+    "قالب",
+    "طابع",
+    "المظاهر الخلقية"
+   ]
+  },
+  {
+   "start": 913.96,
+   "end": 930.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is nothing beyond it for it to be a world indicative of. If it is called the divine world, this is figurative language and a loose use of the term, because it is not a sign of anything.",
+   "terms": [
+    "الصقع الربوبي",
+    "العالم الربوبي",
+    "المجاز",
+    "المسامحة"
+   ]
+  },
+  {
+   "start": 930.96,
+   "end": 947.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find him saying here that these loci of manifestation are what are described as what? As the world. They are what can properly be called a world, because a world is that by means of which something else is known, that which serves as a sign of something other than itself.",
+   "terms": [
+    "المظاهر",
+    "العالم",
+    "آية"
+   ]
+  },
+  {
+   "start": 947.96,
+   "end": 967.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And He appointed him His vicegerent over the loci of manifestation of His Names, which are described as the world.” Now, what is the rank of this station? What does it contain? “And He gathered together in him, in undifferentiated form, all realities.” That is why I said, in connection with His words,",
+   "terms": [
+    "مظاهر أسمائه",
+    "المقام",
+    "أجمل فيه",
+    "جميع الحقائق"
+   ]
+  },
+  {
+   "start": 967.96,
+   "end": 973.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names.” [al-Baqara 2:31] “So the angels prostrated themselves, all of them together.” [al-Hijr 15:30]",
+   "terms": [
+    "آدم",
+    "الأسماء",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 973.96,
+   "end": 981.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where are all the realities deposited? Here. Hence, he is also an intermediary for the divine outpouring and an intermediary for instruction.",
+   "terms": [
+    "الحقائق",
+    "واسطة للفيض",
+    "واسطة للتعليم"
+   ]
+  },
+  {
+   "start": 981.96,
+   "end": 984.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O Adam, inform them of their names.” [al-Baqara 2:33]",
+   "terms": [
+    "آدم",
+    "أسمائهم"
+   ]
+  },
+  {
+   "start": 984.96,
+   "end": 1000.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He must be an intermediary. Clearly, what is meant by Adam here is not Adam, the father of humankind, because Adam, the father of humankind, was not the one who taught the angels. Rather, Adam, the father of humankind, learned what? He learned from the angels.",
+   "terms": [
+    "آدم أبو البشر",
+    "الملائكة",
+    "واسطة"
+   ]
+  },
+  {
+   "start": 1000.96,
+   "end": 1018.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When he wanted God, glorified and exalted be He, to forgive him, what did he ask for? He asked to be taught. He was not the teacher. It thus becomes clear that the one who taught the angels is one thing, one existent being, and the one who learned from the angels is what? Another existent being.",
+   "terms": [
+    "الملائكة",
+    "وجود"
+   ]
+  },
+  {
+   "start": 1018.96,
+   "end": 1035.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, what does he contain? He says, “And He gathered together in him all realities in undifferentiated form and left them unspecified.” This undifferentiated character (ijmal) here—you have studied in the appropriate places in al-Bidaya, al-Nihaya, and al-Asfar that ijmal is of two kinds.",
+   "terms": [
+    "الإجمال",
+    "البداية",
+    "النهاية",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1035.96,
+   "end": 1053.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is ijmal whose opposite is clarity (wuduh), and ijmal whose opposite is what? Differentiation (tafsil). The ijmal we have here is that which stands in opposition to differentiation. What contextual indication tells us this? The expression “all realities.”",
+   "terms": [
+    "الإجمال",
+    "الوضوح",
+    "التفصيل",
+    "جميع الحقائق"
+   ]
+  },
+  {
+   "start": 1053.96,
+   "end": 1071.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it meant obscurity (ibham), if it meant lack of clarity, there would be no sense in his saying, “And He gathered together in him all realities.” This is akin to the notion of making firm (ihkam) that we studied in exegesis (tafsir). The Noble Qur'an mentions the decisive (muhkam), sometimes setting the ambiguous (mutashabih) in opposition to it.",
+   "terms": [
+    "الإبهام",
+    "الإحكام",
+    "التفسير",
+    "المتشابه"
+   ]
+  },
+  {
+   "start": 1071.96,
+   "end": 1080.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They are decisive verses,” and others are what? “And others are ambiguous.” [Al 'Imran 3:7]",
+   "terms": [
+    "آيات محكمات",
+    "متشابهات"
+   ]
+  },
+  {
+   "start": 1080.96,
+   "end": 1091.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It divides the Qur'an into decisive and ambiguous verses. Thus, sometimes what stands in opposition to the decisive is what? The ambiguous. At other times, what stands in opposition to that which is made firm? Differentiation.",
+   "terms": [
+    "المحكمات",
+    "المتشابهات",
+    "المحكم",
+    "التفصيل"
+   ]
+  },
+  {
+   "start": 1091.96,
+   "end": 1095.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“A Book whose verses were made firm, then set forth in detail.” [Hud 11:1]",
+   "terms": [
+    "أحكمت آياته",
+    "فصلت"
+   ]
+  },
+  {
+   "start": 1095.96,
+   "end": 1106.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It thus becomes clear that ihkam in the Qur'an is of two kinds. There is an ihkam that we must understand as referring to the level of simplicity (basata), the level of all-comprehensiveness (jami'iyya).",
+   "terms": [
+    "الإحكام",
+    "البساطة",
+    "الجامعية"
+   ]
+  },
+  {
+   "start": 1106.96,
+   "end": 1119.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We have made it an Arabic Qur'an so that you may understand. And indeed it”—this Qur'an—“is in the Mother of the Book with Us, exalted and wise.” [al-Zukhruf 43:3–4]",
+   "terms": [
+    "قرآنا عربيا",
+    "أم الكتاب",
+    "علي حكيم"
+   ]
+  },
+  {
+   "start": 1119.96,
+   "end": 1139.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hakim derives from muhkam, from that ihkam which stands in opposition to what? To its being in Arabic, which is the state of differentiation. Many verses in the Qur'an point to this truth. So when he says here, “And He gathered together in him all realities in undifferentiated form and left them unspecified,” it means that this existent being, this level, this station, contains all stations.",
+   "terms": [
+    "حكيم",
+    "الإحكام",
+    "التفصيل",
+    "جميع المقامات"
+   ]
+  },
+  {
+   "start": 1139.96,
+   "end": 1160.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why did He make him so? He says, “So that he might be the form of His all-comprehensive Name.” Form (sura) means a locus of manifestation. Among the Names of God, glorified and exalted be He, is what? The all-comprehensive Name (al-ism al-jami').",
+   "terms": [
+    "صورة",
+    "مظهر",
+    "أسماء الله",
+    "الاسم الجامع"
+   ]
+  },
+  {
+   "start": 1160.96,
+   "end": 1177.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, here our shaykh and teacher, Shaykh Hasanzada, has a marginal note. This marginal note constitutes a methodology and is, in truth, one of those doors through which a thousand doors open. These scholars believe that these words have numerical values.",
+   "terms": [
+    "شيخ حسن زاده",
+    "حاشية",
+    "أعداد"
+   ]
+  },
+  {
+   "start": 1177.96,
+   "end": 1192.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these numerical values have particular interrelationships. This is what they call the science of letters and numbers ('ilm al-huruf wa-l-a'dad). He mentions here, saying, “In the Name, al-Jami'.” In the Name “al-Jami',” not in the all-comprehensive Name. Pay close attention to this.",
+   "terms": [
+    "علم الحروف والأعداد",
+    "الاسم",
+    "الجامع"
+   ]
+  },
+  {
+   "start": 1192.96,
+   "end": 1212.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is how these words, or Names, are to be read. “In the Name”—what is this Name? “Al-Jami'.” “In the usage of these eminent figures, the masters and scholars of the science of letters, there is a secret, namely that the numerical value of jim, alif, mim, 'ayn…”",
+   "terms": [
+    "الجامع",
+    "علماء الحروف",
+    "جيم ألف ميم عين"
+   ]
+  },
+  {
+   "start": 1212.96,
+   "end": 1227.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…equals the number of suras in the Qur'an.” Now look, I do not know, unless you attribute all of these things to coincidence.",
+   "terms": [
+    "سور القرآن",
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 1227.96,
+   "end": 1243.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that is far-fetched. Can someone who knows the laws of probability accept that all of these things are a matter of coincidence, or can he not? He says that this blessed Name, al-Jami', consists of four letters, jim, alif, mim, 'ayn.",
+   "terms": [
+    "حساب الاحتمال",
+    "الصدفة",
+    "الجامع",
+    "جيم ألف ميم عين"
+   ]
+  },
+  {
+   "start": 1243.96,
+   "end": 1260.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And each of these letters has what? A particular numeral and a particular numerical value, as you know, according to the sequence abjad, hutti, kalaman, and so forth. Each of these has its own numerical value. So when we add up the numerical values of jim, alif, mim, 'ayn, what do we find?",
+   "terms": [
+    "أبجد",
+    "حطي",
+    "كلمن",
+    "جيم ألف ميم عين"
+   ]
+  },
+  {
+   "start": 1260.96,
+   "end": 1280.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We find 114. And what else is 114? The number of suras in the Noble Qur'an. “The Qur'an inscribed between the two covers is the written form of the Perfect Human Being (al-insan al-kamil), just as the cosmic Qur'an is his”—what form?—“his concrete form.”",
+   "terms": [
+    "القرآن المسطور",
+    "الإنسان الكامل",
+    "القرآن الكوني",
+    "صورته العينية"
+   ]
+  },
+  {
+   "start": 1280.96,
+   "end": 1296.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, it now becomes clear to you whether the Hadith of the Two Weighty Things (Hadith al-Thaqalayn) points to duality or to unity. There is a great difference when we say that there are the Qur'an and the Prophet's progeny ('itra), and that neither is ever separated from the other.",
+   "terms": [
+    "حديث الثقلين",
+    "إثنينية",
+    "وحدة",
+    "العترة"
+   ]
+  },
+  {
+   "start": 1296.96,
+   "end": 1311.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that you have retained the subject (mawdu') and said what? The subjects are different, but what about the predicate (mahmul)? It is one. The two do not differ. But according to this conception, this is the external existence of the Qur'an,",
+   "terms": [
+    "الموضوع",
+    "المحمول",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 1311.96,
+   "end": 1328.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and this is the written existence of the Prophet and the Imams (the finest blessings and peace be upon them). So do you have one existence or two existences? In reality, you have one existence, but one is at the level of concrete existence ('ayni), and the other is at the level of what kind of existence? Verbal existence (lafzi).",
+   "terms": [
+    "الوجود الكتبي",
+    "النبي والأئمة",
+    "الوجود العيني",
+    "الوجود اللفظي"
+   ]
+  },
+  {
+   "start": 1328.96,
+   "end": 1342.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the number of His Names, exalted be He, in the Qur'an, excluding repetitions, equals the number of suras in the Qur'an.” Now, this is a matter that requires a comprehensive survey. I do not wish to go into it now, but I shall mention another piece of evidence for you.",
+   "terms": [
+    "أسمائه تعالى",
+    "سور القرآن",
+    "التتبع"
+   ]
+  },
+  {
+   "start": 1342.96,
+   "end": 1357.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The eminent scholar al-Damad (may God have mercy upon him), in this gloss of his—it is among the valuable glosses, among the valuable books, if the brothers can find it. I have the old edition. I do not know whether a modern edition has been printed. It is his gloss on the book al-Kafi.",
+   "terms": [
+    "المحقق الداماد",
+    "التعليقة",
+    "كتاب الكافي"
+   ]
+  },
+  {
+   "start": 1357.96,
+   "end": 1371.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether it has been printed in a modern edition or not, I do not know. This edition is very old. It was printed approximately twenty-five years ago. There, on page 258…",
+   "terms": []
+  },
+  {
+   "start": 1371.96,
+   "end": 1377.96,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages rustling]",
+   "terms": []
+  },
+  {
+   "start": 1377.96,
+   "end": 1394.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers recall, in Usul al-Kafi, in the section on the Names of God, we have a hadith which says that the Names of God, glorified and exalted be He, begin with a certain number and reach what number? Three hundred and sixty.",
+   "terms": [
+    "أصول الكافي",
+    "أسماء الله",
+    "حديث"
+   ]
+  },
+  {
+   "start": 1394.96,
+   "end": 1406.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Three, and then they have pillars (arkan), and each of these pillars has thirty Names. So what is the total, my dear sir? Three hundred and sixty Names.",
+   "terms": [
+    "أركان",
+    "ثلاثمئة وستين اسما"
+   ]
+  },
+  {
+   "start": 1406.96,
+   "end": 1414.96,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the eminent scholar al-Damad (may God have mercy upon him) uses an expression. He says, “And this is the numerical value of Rafi' in His words…”",
+   "terms": [
+    "المحقق الداماد",
+    "رفيع"
+   ]
+  },
+  {
+   "start": 1414.96,
+   "end": 1419.96,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Exalted in degrees, Possessor of the Throne.” [Ghafir 40:15]",
+   "terms": [
+    "رفيع الدرجات",
+    "ذو العرش"
+   ]
+  },
+  {
+   "start": 1419.96,
+   "end": 1439.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the number 360. When we come to Rafi', we likewise find that its numerical value is what? Three hundred and sixty. Now, what is the connection? Really, what is the connection? Is there a connection or is there no connection? Either you say that all of these are what…",
+   "terms": [
+    "الرفيع",
+    "ثلاثمئة وستين",
+    "المناسبة"
+   ]
+  },
+  {
+   "start": 1439.0,
+   "end": 1453.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Mere coincidences. The letters of the basmala number nineteen. Is it by coincidence that “over it are” how many? Nineteen. That too is a coincidence! Just a coincidence!",
+   "terms": [
+    "البسملة",
+    "الصدفة"
+   ]
+  },
+  {
+   "start": 1453.0,
+   "end": 1469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are these repeated coincidences possible, when both Aristotelian logic and the logic of probability say that it is possible or impossible? Impossible. How, then, did these coincidences recur?",
+   "terms": [
+    "المنطق الأرسطي",
+    "منطق الاحتمال",
+    "الصدفات المتكررة"
+   ]
+  },
+  {
+   "start": 1469.0,
+   "end": 1488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence they derive a great many benefits from the science of letters and numbers ('ilm al-huruf wa-l-a'dad). Hence the words of our master and teacher, Shaykh Hasanzada. He says, “Muhyi al-Din Ibn 'Arabi, in his book al-Durr al-Maknun wa-l-Jawhar al-Masun fi 'Ilm al-Huruf, says the following concerning the benefit of jafr.”",
+   "terms": [
+    "علم الحروف والأعداد",
+    "الشيخ حسن زاده",
+    "محيي الدين ابن عربي",
+    "الجفر"
+   ]
+  },
+  {
+   "start": 1488.0,
+   "end": 1504.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the benefit of this science? “Its benefit is to ascend to an understanding of the Muhammadan discourse.” Thus it has become clear that the science of letters and numbers is also one of the ways of attaining what?",
+   "terms": [
+    "الخطاب المحمدي",
+    "علم الحروف والأعداد"
+   ]
+  },
+  {
+   "start": 1504.0,
+   "end": 1519.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But most regrettably, this entire science is absent. And incidentally, do not imagine that it is one of the sciences of the unseen. Absolutely not. It is one of the acquired sciences that can be learned. There are a number of eminent scholars even now, perhaps among them our master and teacher, Shaykh Hasanzada,",
+   "terms": [
+    "العلوم الغيبية",
+    "العلوم الكسبية",
+    "الشيخ حسن زاده"
+   ]
+  },
+  {
+   "start": 1519.0,
+   "end": 1538.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "who are versed in this science. I personally asked him, and he said, “Yes, I learned this science from the son of the great Mirza 'Ali al-Qadi, and I studied it under him for five years.” The great Mirza 'Ali al-Qadi was a specialist in this science. In any event, let us move past this now.",
+   "terms": [
+    "ميرزا علي القاضي الكبير"
+   ]
+  },
+  {
+   "start": 1538.0,
+   "end": 1559.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And may God bless…” So, up to this point, “that he might be the form of His all-comprehensive Name.” The expression “the Mighty, the Most Generous” occurs here to maintain the rhyme. Otherwise, it has no particular significance. “The Mighty, the Most Generous” was introduced to convey what? One could point out certain subtleties,",
+   "terms": [
+    "اسمه الجامع",
+    "العزيز الأكرم",
+    "القافية"
+   ]
+  },
+  {
+   "start": 1559.0,
+   "end": 1577.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but they amount to no more than subtleties appreciated on grounds of taste and aesthetic preference. There is no fundamental point here. “And the bearer…” “That he might be the form… and the bearer of the mysteries of the All-Knowing, the Most Knowing, so that through him one might be guided to Him.”",
+   "terms": [
+    "النكات الاستحسانية الذوقية",
+    "حامل أسرار العليم الأعلم"
+   ]
+  },
+  {
+   "start": 1577.0,
+   "end": 1582.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows you has indeed known God.”",
+   "terms": [
+    "من عرفكم فقد عرف الله"
+   ]
+  },
+  {
+   "start": 1582.0,
+   "end": 1584.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, the path passes through…",
+   "terms": []
+  },
+  {
+   "start": 1584.0,
+   "end": 1588.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“God has no sign greater than I.”",
+   "terms": [
+    "آية"
+   ]
+  },
+  {
+   "start": 1588.0,
+   "end": 1594.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So that through him one might be guided to Him, and He might be known.” Very well.",
+   "terms": []
+  },
+  {
+   "start": 1594.0,
+   "end": 1599.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And may God bless him who is the Greatest Name.”",
+   "terms": [
+    "الاسم الأعظم"
+   ]
+  },
+  {
+   "start": 1599.0,
+   "end": 1619.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, after praise and glorification, it is clear that the turn of what comes next? After extolling God, glorious and exalted is He, comes the invocation of blessings (salat) upon the most noble Prophet (peace be upon him and his family) and upon the good and pure members of his household.",
+   "terms": [
+    "الحمد",
+    "التسبيح",
+    "الصلاة",
+    "أهل بيته"
+   ]
+  },
+  {
+   "start": 1619.0,
+   "end": 1639.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As regards invoking blessings, we dealt briefly with this question in the fourth lesson of our lectures on Tamhid al-Qawa'id. Those brothers who wish to review it will find a discussion there in which we examined the invocation of blessings. But I shall supplement that discussion by indicating three matters.",
+   "terms": [
+    "الصلاة",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 1639.0,
+   "end": 1658.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first matter is the meaning of invoking blessings. The second is the reason for the necessity of invoking blessings, and why, after praising, extolling and glorifying God, we ought to begin what? Invoking blessings. The third matter is the benefit of this invocation of blessings. These are three matters.",
+   "terms": [
+    "معنى الصلاة",
+    "ضرورة الصلاة",
+    "فائدة الصلاة"
+   ]
+  },
+  {
+   "start": 1658.0,
+   "end": 1670.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I addressed the third matter on cassette number four of the discussions of the Tamhid. But so that our discussion does not simply consist of referring you to other discussions, I shall touch on it briefly.",
+   "terms": [
+    "التمهيد"
+   ]
+  },
+  {
+   "start": 1670.0,
+   "end": 1689.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for this discussion, if the brothers have time to read, and if they have the inclination too, in this age of ours, which has become the age of sandwiches, my dear fellow, and the Internet and computers, when whoever you tell to read says, “I have no time.” You see what I mean? If the brothers have time to read, this is one of the good books, although it is in Persian, of course.",
+   "terms": []
+  },
+  {
+   "start": 1689.0,
+   "end": 1704.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sharh wa Fada'il-i Salawat. It is a Persian book written by—this too is one of the older books—Ahmad ibn Muhammad al-Husayni al-Ardakani.",
+   "terms": [
+    "شرح وفضائل صلوات",
+    "أحمد بن محمد الحسيني الأردكاني"
+   ]
+  },
+  {
+   "start": 1704.0,
+   "end": 1723.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a discussion there which, in all honesty, is one of the discussions that impressed me very, very much. It is a valuable discussion. You will find this discussion on page 141 of the book.",
+   "terms": []
+  },
+  {
+   "start": 1723.0,
+   "end": 1744.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“An account of…” I am translating it from Persian. “An account of a number of prophets and others besides the prophets who, by invoking blessings upon Muhammad and the members of his household, attained exalted ranks and lofty objectives.”",
+   "terms": [
+    "الأنبياء",
+    "الصلاة على محمد وأهل بيته",
+    "المراتب",
+    "المقاصد العالية"
+   ]
+  },
+  {
+   "start": 1744.0,
+   "end": 1762.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the earlier prophets who attained these stations (maqamat), one of the means and instruments they employed to attain those stations was what? Invoking blessings upon the Prophet and the Ahl al-Bayt (the Prophet's household), upon them be the most excellent blessings and peace.",
+   "terms": [
+    "الأنبياء السابقين",
+    "المقامات",
+    "الصلاة على النبي",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 1762.0,
+   "end": 1766.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the narrations (riwayat) concerning the merit of invoking blessings, perhaps this is one of those narrations.",
+   "terms": [
+    "الروايات",
+    "فضل الصلوات"
+   ]
+  },
+  {
+   "start": 1766.0,
+   "end": 1776.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The weightiest thing placed in the servant's balance on the Day of Resurrection is the invocation of blessings upon the Prophet and the members of his household, upon them be the most excellent blessings and peace.”",
+   "terms": [
+    "ميزان العبد",
+    "يوم القيامة",
+    "الصلاة على النبي وأهل بيته"
+   ]
+  },
+  {
+   "start": 1776.0,
+   "end": 1792.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, this discussion is presented there in detail. For a more concise treatment, if the brothers wish to consult it, this discussion appears in Mirza Mahdi al-Ashtiyani's gloss on logic, not on philosophy.",
+   "terms": [
+    "حاشية",
+    "ميرزا مهدي الآشتياني",
+    "المنطق",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 1792.0,
+   "end": 1811.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, concerning the first question, namely the meaning of invoking blessings, on page 47 he says, “The meaning of salat, and what is intended by invoking blessings upon him, is the effusion (ifada) of the universal, complete and perfect divine mercy,",
+   "terms": [
+    "معنى الصلاة",
+    "إفاضة الرحمة",
+    "الرحمة العامة"
+   ]
+  },
+  {
+   "start": 1811.0,
+   "end": 1831.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which issues forth from the Names of the Essence (al-asma' al-dhatiyya), which are the keys to the unseen mystery of the Essence in Its absolute oneness (ahadiyya).” Pay close attention. If the brothers remember, we read this expression just yesterday. We said that the keys to the treasuries of munificence and generosity—",
+   "terms": [
+    "الأسماء الذاتية",
+    "مفاتيح غيب الذات الأحدية",
+    "الأحدية",
+    "خزائن الجود والكرم"
+   ]
+  },
+  {
+   "start": 1831.0,
+   "end": 1847.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what is meant by the keys? They are the Names. He too alludes to this meaning, and the commentator also alludes to it, God willing, on pages 70 and 71. God willing, we shall come to it later. He says, “Among the Names are those that are the keys to the unseen,",
+   "terms": [
+    "المفاتيح",
+    "الأسماء",
+    "الشارح",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 1847.0,
+   "end": 1858.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and among the Names are those that are the keys to” what? “The visible realm (shahada).” Thus it appears that what is meant by the keys in the writings of these people is what? The divine Names.",
+   "terms": [
+    "الشهادة",
+    "المفاتيح",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 1858.0,
+   "end": 1861.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing whose treasuries are not with Us.” [al-Hijr 15:21]",
+   "terms": [
+    "خزائنه"
+   ]
+  },
+  {
+   "start": 1861.0,
+   "end": 1878.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What precisely are the keys to these treasuries? The divine Names. Very well. This, then, is what invoking blessings means. He says, “And it comprises all the mercies pertaining to the Essence and the Attributes,” until he says, “and those pertaining to the Attributes, to the All-Merciful (rahmaniyya) and to the Ever-Merciful (rahimiyya).”",
+   "terms": [
+    "الأسماء الإلهية",
+    "الرحمات الذاتية والصفاتية",
+    "الرحمانية",
+    "الرحيمية"
+   ]
+  },
+  {
+   "start": 1878.0,
+   "end": 1895.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are poured forth from the station of absolute oneness upon which station? He says, “They are poured forth upon his aspect of comprehensiveness (jam'),” given that this Greatest Name, or the locus of manifestation (mazhar) of the Greatest Name, has an aspect of comprehensiveness and an aspect of what? An aspect of differentiation (farq).",
+   "terms": [
+    "مقام الأحدية",
+    "جهة جمعه",
+    "مظهر الاسم الأعظم",
+    "جهة فرق"
+   ]
+  },
+  {
+   "start": 1895.0,
+   "end": 1912.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So in this effusion, upon which aspect is it poured forth? “Upon his aspect of comprehensiveness and his Greatest Spirit, which is the gateway to all the gateways of the intellects and spirits, and upon his aspect of differentiation and his noble, most pure body.”",
+   "terms": [
+    "الإفاضة",
+    "روحه الأعظم",
+    "العقول والأرواح",
+    "جسده الشريف الأطهر"
+   ]
+  },
+  {
+   "start": 1912.0,
+   "end": 1927.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, from his aspect of comprehensiveness, upon what are they poured forth? Upon others. Upon whom are they poured forth? And from his aspect of differentiation, upon whom are they poured forth? It is a detailed discussion. The brothers should consult it there. Otherwise, our discussion would necessarily be prolonged if we wished to examine it in detail.",
+   "terms": [
+    "جهة جمعه",
+    "جهة فرقه"
+   ]
+  },
+  {
+   "start": 1927.0,
+   "end": 1945.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That covers the first matter, concerning the meaning of invoking blessings. Now, the reason for invoking blessings. Why must we invoke blessings? This obligation (wujub) is not necessarily an obligation under the Sacred Law. This necessity is an ontological necessity (darura wujudiyya), meaning that it is fitting and indispensable.",
+   "terms": [
+    "معنى الصلاة",
+    "وجوب شرعي",
+    "الضرورة الوجودية"
+   ]
+  },
+  {
+   "start": 1945.0,
+   "end": 1964.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he mentions a number of arguments. They are valuable and precise arguments, and every one of them is, in fact, sound on the premises of philosophy and mystical gnosis ('irfan). He discusses these arguments from page 49 to approximately page 51. There he says,",
+   "terms": [
+    "المباني الفلسفية والعرفانية"
+   ]
+  },
+  {
+   "start": 1964.0,
+   "end": 1988.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for the underlying reason why invoking blessings upon him is necessary,” there are several reasons. “Either it is because of what has been established in the sciences of reality concerning the necessity of correspondence (munasaba) and affinity (sinkhiyya) between the agent and the recipient in the act of imparting and receiving.”",
+   "terms": [
+    "العلوم الحقيقية",
+    "المناسبة والسنخية",
+    "الفاعل والقابل",
+    "الإفادة والاستفادة"
+   ]
+  },
+  {
+   "start": 1988.0,
+   "end": 2007.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what affinity and what relationship is there between One who has no need of any of the worlds and one who is the very embodiment of poverty and need? Is there any affinity or is there none? Well? Does this require an intermediary (wasita) or does it not? Who is this intermediary?",
+   "terms": [
+    "السنخية",
+    "غني عن العالمين",
+    "عين الفقر والحاجة",
+    "واسطة"
+   ]
+  },
+  {
+   "start": 2007.0,
+   "end": 2023.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the existence (wujud) of the most noble Prophet. It is the existence of this reality. Let us avoid saying “the most noble Prophet,” since that would create a difficulty for us. Adam, Adam as a station. It requires an intermediary, the intermediary referred to as the Isthmus of Isthmuses (barzakh al-barazikh).",
+   "terms": [
+    "وجود النبي الأكرم",
+    "آدم المقام",
+    "الواسطة",
+    "برزخ البرازخ"
+   ]
+  },
+  {
+   "start": 2023.0,
+   "end": 2040.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this intermediary character (barzakhiyya) also has several technical usages. God willing, when we come to discuss it, we shall see that it has several usages. The station of absolute oneness is called an isthmus, the station of unicity (wahidiyya) is called an isthmus, and the First Emanation (al-sadir al-awwal) is called an isthmus. But each of these has its own particular intermediary character.",
+   "terms": [
+    "البرزخية",
+    "مقام الأحدية",
+    "مقام الواحدية",
+    "الصادر الأول"
+   ]
+  },
+  {
+   "start": 2040.0,
+   "end": 2058.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In the effusion of existential perfections, and given the absence of correspondence and affinity between the Supreme Principle, which in sanctity and immateriality transcends the infinite by an infinite degree, and those engulfed in the darkness of passion and immersed in the gloom of matter and the filth of prime matter (hayula).”",
+   "terms": [
+    "الكمالات الوجودية",
+    "المبدأ الأعلى",
+    "التقدس والتجرد",
+    "الهيولى"
+   ]
+  },
+  {
+   "start": 2058.0,
+   "end": 2076.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus there must be what? An intermediary. Either this is the underlying reason, or the underlying reason is the following. Pay close attention. “Or because of what has been established by evidence and conclusive demonstration (burhan) concerning the obligation to thank one's benefactor,",
+   "terms": [
+    "الواسطة",
+    "البرهان القاطع",
+    "وجوب شكر المنعم"
+   ]
+  },
+  {
+   "start": 2076.0,
+   "end": 2094.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and the fact that he (peace be upon him and his family) is a benefactor to all existent things and to every single entity, by virtue of his being the first of all emanations.” For he is the intermediary through whom the effusion (fayd) reaches everything below him.",
+   "terms": [
+    "الموجودات",
+    "الإنيات",
+    "أول الصوادر",
+    "الفيض"
+   ]
+  },
+  {
+   "start": 2094.0,
+   "end": 2109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Or…” This is the third argument. “Or because of what those possessed of spiritual taste (dhawq) and the masters of unveiling (kashf) and witnessing (shuhud) unanimously affirm concerning the self-sufficiency of his sacred essence.” Or, and this is the fourth argument, his receptivity is the most extensive of all predispositions.",
+   "terms": [
+    "أهل الذوق",
+    "أرباب الكشف والشهود",
+    "غناء ذاته المقدسة",
+    "الاستعدادات"
+   ]
+  },
+  {
+   "start": 2109.0,
+   "end": 2121.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what does it require? It can receive the effusion from there. Others, however, have no such predisposition and therefore cannot receive the effusion directly. He mentions four or five arguments there.",
+   "terms": [
+    "الفيض",
+    "الاستعداد"
+   ]
+  },
+  {
+   "start": 2121.0,
+   "end": 2139.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the third matter, the benefit of these invocations of blessings, there are three theories about it. The first theory is that the benefit accrues exclusively to the one upon whom blessings are invoked. The second theory is that it accrues exclusively to the one invoking blessings,",
+   "terms": [
+    "فائدة الصلوات",
+    "المصلى عليه",
+    "المصلي"
+   ]
+  },
+  {
+   "start": 2139.0,
+   "end": 2162.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because of the perfection of the one upon whom blessings are invoked. The third theory is that it accrues to both of them—what? To both together. This is what he expresses in the words, “There are several views and opinions, the last of which,” the third view, “is the one preferred by most of the masters of perfection. And God is the Lord of bounty and…”",
+   "terms": [
+    "كمال المصلى عليه",
+    "الوجه الثالث",
+    "أرباب الكمال",
+    "ولي الفضل"
+   ]
+  },
+  {
+   "start": 2162.22,
+   "end": 2183.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…and beneficence.” Very well. He says, “And may God bless him who is the Greatest Name.” There is a further question here. Are these existences themselves the Greatest Name (al-ism al-a'zam), or are they manifestations (mazahir) of the Greatest Name? We must first establish what is meant by a name.",
+   "terms": [
+    "الاسم الأعظم",
+    "الوجودات",
+    "مظاهر الاسم الأعظم",
+    "الاسم"
+   ]
+  },
+  {
+   "start": 2183.22,
+   "end": 2209.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we know that a name is the Essence (dhat) together with a particular determination (ta'ayyun), does the term “name” then apply to anything other than Him, glorified and exalted is He, or does it not? It does not. Why? Because in the terminology of mystical gnosis ('irfan), a name is the Essence together with what? With one of the determinations. And this is not the Essence. What is it, then? A manifestation of one of the names.",
+   "terms": [
+    "الذات",
+    "التعين الخاص",
+    "الاصطلاح العرفاني",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 2209.22,
+   "end": 2232.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This definition, too, will be discussed in detail, God willing, on page 64 of this book. On page 64, when he comes to define the name, he says, what is a name? He says, “The Essence together with a particular attribute (sifa), considered in respect of one of its self-disclosures (tajalliyat),” is called what? “Is called a name.”",
+   "terms": [
+    "تعريف الاسم",
+    "الذات",
+    "صفة معينة",
+    "تجلياتها"
+   ]
+  },
+  {
+   "start": 2232.22,
+   "end": 2240.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence the question arose as to whether these beings are themselves the names of God.",
+   "terms": [
+    "الموجودات",
+    "أسماء الله"
+   ]
+  },
+  {
+   "start": 2240.22,
+   "end": 2242.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“We are the Most Beautiful Names.”",
+   "terms": [
+    "الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 2242.22,
+   "end": 2259.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or are they what? Are they manifestations of the Most Beautiful Names (al-asma' al-husna)? And if they are themselves the Most Beautiful Names, in what terminology? Is it the terminology of the gnostics, or in what respect? In some other respect. The discussion of this will come later, God willing.",
+   "terms": [
+    "مظاهر الأسماء الحسنى",
+    "الاصطلاح العرفاني"
+   ]
+  },
+  {
+   "start": 2259.22,
+   "end": 2269.22,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And may God bless him who is the Greatest Name, who speaks in the language of his own station (martaba).”",
+   "terms": [
+    "الاسم الأعظم",
+    "بلسان مرتبته"
+   ]
+  },
+  {
+   "start": 2269.22,
+   "end": 2274.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I am the master of the children of Adam.”",
+   "terms": [
+    "سيد ولد آدم"
+   ]
+  },
+  {
+   "start": 2274.22,
+   "end": 2298.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a central point in the statements of the gnostics ('urafa') and in understanding the statements of the Ahl al-Bayt (the Prophet's household), the Noble Prophet and the Imams of the Ahl al-Bayt. When the Imams speak, do they always speak from the standpoint of a single station, or do they speak from the standpoint of multiple stations?",
+   "terms": [
+    "العرفاء",
+    "أهل البيت",
+    "الأئمة",
+    "مراتب متعددة"
+   ]
+  },
+  {
+   "start": 2298.22,
+   "end": 2317.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you treat all their statements alike and understand them all in the same way, you find that on one occasion he says what? “I am this, I am this, I am this, I am this.” On another occasion, what does he say? “I am the one in need, I am the poor one, I am such and such.” On yet another occasion he says, “I am the one possessed of great knowledge.” How do we reconcile these statements?",
+   "terms": [
+    "المحتاج",
+    "الفقير",
+    "العلام"
+   ]
+  },
+  {
+   "start": 2317.22,
+   "end": 2337.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It appears, then, that they do not speak from the standpoint of a single station. From what standpoint do they speak? From the standpoint of multiple stations. So here, when he refers to the one who says, “I am the master of the children of Adam,” in the language of which station is he speaking? His particular station or his all-encompassing station?",
+   "terms": [
+    "مرتبة واحدة",
+    "مراتب متعددة",
+    "مرتبته الجزئية",
+    "مرتبته الجامعة"
+   ]
+  },
+  {
+   "start": 2337.22,
+   "end": 2357.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he says, “Who speaks in the language of his own station,” which station does he mean? His all-encompassing station, in which he says, “I am the master of the children of Adam.” Do not imagine that “I am the master of the children of Adam” means that Adam is excluded. No, no, no, absolutely not! Adam is not excluded.",
+   "terms": [
+    "الناطق بلسان مرتبته",
+    "مرتبته الجامعة",
+    "سيد ولد آدم",
+    "آدم"
+   ]
+  },
+  {
+   "start": 2357.22,
+   "end": 2372.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is like His saying, “O children of Adam.” This expression, “O children of Adam,” does not mean that Adam is excluded. What does He wish to indicate? This Adamic order of existence (nash'a adamiyya). Otherwise, you have numerous narrations (riwayat) that say,",
+   "terms": [
+    "يا بني آدم",
+    "النشأة الآدمية",
+    "روايات"
+   ]
+  },
+  {
+   "start": 2372.22,
+   "end": 2384.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Adam and all those below him will be beneath my banner on the Day of Resurrection.” “Neither Adam nor anyone below him was a match for her.”",
+   "terms": [
+    "آدم ومن دونه",
+    "تحت لوائي",
+    "يوم القيامة",
+    "كفؤ"
+   ]
+  },
+  {
+   "start": 2384.22,
+   "end": 2400.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So here, when he says, “The master of the children of Adam,” it does not mean that Adam is excluded. What is meant? This Adamic order of existence. “I am the master of the children of Adam,” he who was sent with the divine message to the best of communities. The best of communities in terms of receptivity (isti'dad).",
+   "terms": [
+    "سيد ولد آدم",
+    "النشأة الآدمية",
+    "خير الأمم",
+    "استعداداً"
+   ]
+  },
+  {
+   "start": 2400.22,
+   "end": 2403.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“You are the best community ever brought forth for humankind.” [Al 'Imran 3:110]",
+   "terms": [
+    "خير أمة",
+    "أخرجت للناس"
+   ]
+  },
+  {
+   "start": 2403.22,
+   "end": 2407.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Is he not also the master of the children of Adam in his particular station?",
+   "terms": [
+    "سيد ولد آدم",
+    "مرتبته الجزئية"
+   ]
+  },
+  {
+   "start": 2407.22,
+   "end": 2408.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who?",
+   "terms": []
+  },
+  {
+   "start": 2408.22,
+   "end": 2410.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Prophet (peace be upon him and his family).",
+   "terms": [
+    "النبي"
+   ]
+  },
+  {
+   "start": 2410.22,
+   "end": 2414.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, by his particular station do you mean his body, for example?",
+   "terms": [
+    "مرتبته الجزئية",
+    "بدنه"
+   ]
+  },
+  {
+   "start": 2414.22,
+   "end": 2416.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 2416.22,
+   "end": 2420.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, what I am saying in answer to you is, which of his stations do you mean?",
+   "terms": [
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 2420.22,
+   "end": 2422.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The one contrasted with the all-encompassing station.",
+   "terms": [
+    "الجامعة"
+   ]
+  },
+  {
+   "start": 2422.22,
+   "end": 2423.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Contrasted with…",
+   "terms": []
+  },
+  {
+   "start": 2423.22,
+   "end": 2427.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "You say that this statement is uttered in the language of his all-encompassing station.",
+   "terms": [
+    "بلسان مرتبته الجامعة"
+   ]
+  },
+  {
+   "start": 2427.22,
+   "end": 2439.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am saying that even within his particular station there are differences. Take the station of his body, for example. Do you mean that his body was the strongest of all bodies? No. I mean, could the Messenger of God, by his natural powers, lift five hundred kilograms over his head?",
+   "terms": [
+    "مرتبته الجزئية",
+    "مرتبة بدنه",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2439.22,
+   "end": 2441.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "If it issued from him (peace be upon him and his family)…",
+   "terms": []
+  },
+  {
+   "start": 2441.22,
+   "end": 2447.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am speaking of his particular station. One of his particular stations is his blessed body. I am asking, is he speaking in the language of his body?",
+   "terms": [
+    "مرتبته الجزئية",
+    "بدنه المبارك"
+   ]
+  },
+  {
+   "start": 2447.22,
+   "end": 2448.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 2448.22,
+   "end": 2458.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No? That settles it, then. So it is not his particular station. It is those stations that are above the stations of others. That is precisely what I am trying to say. Does the Noble Prophet not say,",
+   "terms": [
+    "مرتبته الجزئية",
+    "المراتب",
+    "النبي الأكرم"
+   ]
+  },
+  {
+   "start": 2458.22,
+   "end": 2460.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“I am a human being like you”? [al-Kahf 18:110]",
+   "terms": [
+    "أنا بشر مثلكم"
+   ]
+  },
+  {
+   "start": 2460.22,
+   "end": 2476.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, “I am a human being like you.” Is he above all human beings in respect of his humanity? No, my dear sir. That is why some people, my dear sir, lived for two thousand years, whereas he lived, my dear sir, for sixty-three years. Physically, his body was weaker than the other person's body.",
+   "terms": [
+    "البشرية",
+    "البدن"
+   ]
+  },
+  {
+   "start": 2476.22,
+   "end": 2491.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So are all his stations above the stations of others, even this lowly station, which is the station of his humanity? They are not. There are stations above those of others, and there are stations below what? Below the stations of others.",
+   "terms": [
+    "مراتبه",
+    "المرتبة الدانية",
+    "مرتبة بشريته"
+   ]
+  },
+  {
+   "start": 2491.22,
+   "end": 2496.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Then what effect does that exalted station, the all-encompassing station, have on his lower station?",
+   "terms": [
+    "المرتبة العالية",
+    "المرتبة الجامعة",
+    "مرتبته الدانية"
+   ]
+  },
+  {
+   "start": 2496.22,
+   "end": 2497.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I say it has an effect.",
+   "terms": []
+  },
+  {
+   "start": 2497.22,
+   "end": 2499.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Partly indistinct] …the weakness of bodies?",
+   "terms": [
+    "الأبدان"
+   ]
+  },
+  {
+   "start": 2499.22,
+   "end": 2512.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no difficulty with that. But this perfection is not an existential perfection (kamal wujudi). What kind of perfection is it? A perfection specific to a station (kamal martabati), that is, a perfection tied to a particular station. In other words, one of a woman's perfections is that she be fertile.",
+   "terms": [
+    "كمال وجودي",
+    "كمال مرتبتي",
+    "كمالات المرأة",
+    "ولودة"
+   ]
+  },
+  {
+   "start": 2512.22,
+   "end": 2521.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have mentioned this many times. One of a woman's perfections is that she be fertile. Is that also one of the perfections of the Messenger of God? Well?",
+   "terms": [
+    "كمالات المرأة",
+    "ولوداً",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2521.22,
+   "end": 2523.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 2523.22,
+   "end": 2525.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, this is a perfection. Why does the Messenger of God not possess it?",
+   "terms": [
+    "كمال",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2525.22,
+   "end": 2527.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Well, his body…",
+   "terms": [
+    "بدنه"
+   ]
+  },
+  {
+   "start": 2527.22,
+   "end": 2543.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "May God reward you well! So, may God reward you well, when we say that he is superior, this is not an absolute statement. It is tied to a particular station. That is what I want to say. I am saying that there is a set of perfections. To put it another way, is his hand harder, or is iron harder?",
+   "terms": [
+    "أفضل",
+    "مرتبة",
+    "الكمالات",
+    "الحديد"
+   ]
+  },
+  {
+   "start": 2543.22,
+   "end": 2547.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Quiet, indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 2547.22,
+   "end": 2557.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ah, but that is not his humanity! Well said! That is a different discussion. Well said! If he so wills, yes, he can be harder than the heavens. But that does not follow from his humanity. It follows from something else.",
+   "terms": [
+    "بشريته",
+    "السماوات",
+    "مقتضى بشريته"
+   ]
+  },
+  {
+   "start": 2557.22,
+   "end": 2573.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What follows from his humanity is that if a sword strikes his hand, what does it do to his hand? It cuts it off. So with respect to this perfection, is he stronger, tougher and harder, or is iron stronger, harder and tougher? Well said!",
+   "terms": [
+    "مقتضى بشريته",
+    "السيف",
+    "الكمال",
+    "الحديد"
+   ]
+  },
+  {
+   "start": 2573.22,
+   "end": 2587.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when we say that he says, “I am the master of the children of Adam,” we must not construe this as applying to all particular and absolute perfections. This is a subject we discussed in detail toward the end of al-Tamhid.",
+   "terms": [
+    "سيد ولد آدم",
+    "الكمالات الجزئية",
+    "المطلقة",
+    "التمهيد"
+   ]
+  },
+  {
+   "start": 2587.22,
+   "end": 2597.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we say that he possesses all perfections, which perfections did we say we meant? Existential perfections, not perfections specific to a station or material perfections.",
+   "terms": [
+    "الكمالات الوجودية",
+    "الكمالات المرتبية",
+    "الكمالات المادية"
+   ]
+  },
+  {
+   "start": 2597.22,
+   "end": 2612.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “I am the master of the children of Adam,” he who was sent with the divine message to the best of communities, “and upon his family and his chosen Companions (sahaba), from among the Arabs and the non-Arabs,” that is, those who are not Arabs, “who lift the veils of darkness with their lights, and upon his heirs.”",
+   "terms": [
+    "سيد ولد آدم",
+    "خير الأمم",
+    "أصحابه المصطفين",
+    "العرب والعجم"
+   ]
+  },
+  {
+   "start": 2612.22,
+   "end": 2616.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We shall come to this phrase, “and upon his heirs,” later, because it calls for discussion. And praise be to God.",
+   "terms": [
+    "وارثيه",
+    "الحمد لله"
+   ]
+  },
+  {
+   "start": 2616.22,
+   "end": 2655.94,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless choral vocals]",
+   "terms": []
+  }
+ ]
+}

@@ -1,0 +1,2267 @@
+{
+ "id": "GmQkYX0QD1U",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-23T10:18:17.513599Z",
+ "duration": 2766.98,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.129172,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T10:18:17.513599Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 721.129172,
+   "end": 1439.4477775,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T10:18:17.513599Z",
+   "problem": null,
+   "segment_count": 53
+  },
+  {
+   "start": 1439.4477775,
+   "end": 2158.088424,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T10:18:17.513599Z",
+   "problem": null,
+   "segment_count": 58
+  },
+  {
+   "start": 2158.088424,
+   "end": 2766.98,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T10:18:17.513599Z",
+   "problem": null,
+   "segment_count": 36
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 65.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. It is His help we seek. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 65.0,
+   "end": 85.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing how to conceive of individual unity (al-wahda al-shakhsiyya) and explaining the conceptual foundation (al-mabda' al-tasawwuri) of this theory, namely the theory of individual unity.",
+   "terms": [
+    "الوحدة الشخصية",
+    "المبدأ التصوري"
+   ]
+  },
+  {
+   "start": 85.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that we could make this theory more readily understandable through the example that al-Ghazali gave, namely the human being. For if we consider the human being insofar as he is human,",
+   "terms": [
+    "الغزالي",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 103.0,
+   "end": 124.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he possesses a real unity (wahda haqiqiyya), not an artificial unity (wahda sina'iyya), but a real unity. Now, as for this unity by virtue of which we say of Zayd that he is one, what we mean by the human being is the instances (masadiq) of the human being, not the concept (mafhum) of the human being. Mind you!",
+   "terms": [
+    "وحدة حقيقية",
+    "وحدة صناعية",
+    "مصاديق الإنسان",
+    "مفهوم الإنسان"
+   ]
+  },
+  {
+   "start": 124.0,
+   "end": 143.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not let your mind turn to the idea that the quiddity (mahiyya) of the human being is one. No, no, no! What do we mean? The instances of humanity, the individual members of humanity. The human being in the sense of common predication (al-haml al-sha'i'), meaning Zayd, 'Amr, Bakr, Khalid, and so forth.",
+   "terms": [
+    "ماهية الإنسان",
+    "مصاديق الإنسانية",
+    "أفراد الإنسانية",
+    "الحمل الشائع"
+   ]
+  },
+  {
+   "start": 143.0,
+   "end": 164.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we single out any one of you, what do we say he is? One. And is this unity a real unity or an artificial unity? A real unity. It is unlike the unity of a car, for example, or the unity of a watch, or the unity of these eyeglasses. No, it is a real unity.",
+   "terms": [
+    "وحدة حقيقية",
+    "وحدة صناعية"
+   ]
+  },
+  {
+   "start": 164.0,
+   "end": 181.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this real unity is a kind of unity that can be compatible with multiplicity (kathra). There is genuine multiplicity within it. For the soul (nafs) is one thing and the body (badan) is another.",
+   "terms": [
+    "الوحدة الحقيقية",
+    "الكثرة",
+    "النفس",
+    "البدن"
+   ]
+  },
+  {
+   "start": 181.0,
+   "end": 198.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when we come to the body, the heart is one thing, the organs are another, the head is another, and other parts are still other things, and so on. Likewise, when we come to the soul, we find that the soul possesses faculties (quwa).",
+   "terms": [
+    "البدن",
+    "القلب",
+    "النفس",
+    "قوى"
+   ]
+  },
+  {
+   "start": 198.0,
+   "end": 220.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The rational faculty (al-'aqila) is one thing. The compositive imagination (al-mutakhayyila), the estimative faculty (al-mutawahhima), the sensory faculty (al-hassa), the image-retaining faculty (al-khayal), and the external and internal faculties are all multiple. Yet how do they all exist? Through a single existence (wujud).",
+   "terms": [
+    "العاقلة",
+    "المتخيلة",
+    "المتوهمة",
+    "الخيال"
+   ]
+  },
+  {
+   "start": 220.0,
+   "end": 238.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me here. When we say that they all exist through a single existence, we do not mean that this one is the numerical sum of these parts. No. It is something that, when it wishes to manifest itself here,",
+   "terms": [
+    "وجود واحد",
+    "الجمع العددي",
+    "الأجزاء"
+   ]
+  },
+  {
+   "start": 238.0,
+   "end": 258.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "manifests itself in the form of reason ('aql). And when it wishes to manifest itself here, it manifests itself in the form of the faculty of sight (al-basira). But is it the faculty of sight? And is the faculty of sight identical with it? The answer is no. It is something that lies behind the faculty of sight.",
+   "terms": [
+    "العقل",
+    "الباصرة",
+    "الظهور"
+   ]
+  },
+  {
+   "start": 258.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reality (haqiqa) of the human being is something that lies behind these things. But when he wishes to manifest himself to us and perform an intellectual act, through what does he perform it? Through this locus of manifestation (mazhar). Now, why am I putting it this way? God willing, we shall touch on that later.",
+   "terms": [
+    "حقيقة الإنسان",
+    "عمل فكري",
+    "المظهر"
+   ]
+  },
+  {
+   "start": 277.0,
+   "end": 293.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, although the soul is one, what does it encompass? Multiple levels (maratib). It encompasses things that are mutually opposed.",
+   "terms": [
+    "النفس",
+    "مراتب متعددة",
+    "أمور متضادة"
+   ]
+  },
+  {
+   "start": 293.0,
+   "end": 311.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if the appetitive faculty (al-shahawiyya) wishes to be free to do whatever it wants, what does it affect? The rational faculty. And if the rational faculty wishes to be as it ought to be, what must it restrain? The appetitive faculty.",
+   "terms": [
+    "الشهوية",
+    "العاقلة"
+   ]
+  },
+  {
+   "start": 311.0,
+   "end": 332.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, although he is one, is there opposition (tadadd) among these faculties or is there no opposition among them? Yes, there is opposition among them. There is mutual antagonism (ta'anud) and incompatibility (tanafi) among them.",
+   "terms": [
+    "القوى",
+    "تضاد",
+    "تعاند",
+    "تناف"
+   ]
+  },
+  {
+   "start": 332.0,
+   "end": 348.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, what do some of them seek to do? To guide others, to discipline others. Some seek to stand in the way of others. Hence, when we come to the science of ethics ('ilm al-akhlaq), although the soul in its unity... What do we say in philosophy?",
+   "terms": [
+    "علم الأخلاق",
+    "النفس",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 348.0,
+   "end": 367.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although the soul in its unity is all the faculties, nevertheless, when we come to the science of ethics, we say that the rational faculty must be the chief of the faculties, so that the appetitive faculty does not do such and such, and the irascible faculty (al-ghadabiyya) does not do such and such.",
+   "terms": [
+    "النفس في وحدتها كل القوى",
+    "العاقلة",
+    "الشهوية",
+    "الغضبية"
+   ]
+  },
+  {
+   "start": 367.0,
+   "end": 383.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, although the soul is all these faculties, when these faculties manifest themselves and wish to perform their respective acts, what exists among them? There is opposition among them. There is incompatibility among them.",
+   "terms": [
+    "النفس",
+    "القوى",
+    "تضاد",
+    "تناف"
+   ]
+  },
+  {
+   "start": 383.0,
+   "end": 401.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If this example has become clear to you, these people believe that the entire world of existence ('alam al-wujud) is what kind of existence? An existence that is truly one. And what we refer to as the world of intellect ('alam al-'aql),",
+   "terms": [
+    "عالم الوجود",
+    "وجود واحد",
+    "عالم العقل"
+   ]
+  },
+  {
+   "start": 401.0,
+   "end": 423.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the imaginal world ('alam al-mithal), the visible world ('alam al-shahada), the world of the Perfect Human Being (al-insan al-kamil), the realm of the divine lordship (al-suq' al-rububi), all these are levels of what existence? Levels of this single existence. They are not the reality of this single existence.",
+   "terms": [
+    "عالم المثال",
+    "عالم الشهادة",
+    "الإنسان الكامل",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 423.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? It means that behind these levels there is a reality, something that manifests itself at one time in this locus of manifestation, and so we give it one name. At another time it manifests itself in a second locus of manifestation, and what do we call it? We give it a second name.",
+   "terms": [
+    "المراتب",
+    "حقيقة",
+    "المظهر"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as the soul does. When I say ‘soul,’ I mean this reality of which it is said,",
+   "terms": [
+    "النفس",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 447.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“I breathed into her of My spirit.” [al-Anbiya' 21:91]",
+   "terms": [
+    "نفخت فيها من روحي"
+   ]
+  },
+  {
+   "start": 447.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Then We brought him forth as another creation.” [al-Mu'minun 23:14]",
+   "terms": [
+    "ثم أنشأناه خلقا آخر"
+   ]
+  },
+  {
+   "start": 449.0,
+   "end": 471.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When this reality wishes to perform an intellectual act, what do we call this intellectual activity? We call it the rational faculty. When it wishes to perform an appetitive act, this very soul, what kind of faculty do we call that which exercises appetite? The appetitive faculty.",
+   "terms": [
+    "عمل فكري",
+    "العاقلة",
+    "النفس",
+    "الشهوية"
+   ]
+  },
+  {
+   "start": 471.0,
+   "end": 495.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the soul does not mean the sum of the rational, appetitive, and irascible faculties. No. It is a reality behind these things that manifests itself now here, now here, and now here. This is what I mean when I say that the reality of the soul is not the mathematical sum of these faculties.",
+   "terms": [
+    "العاقلة",
+    "الشهوية",
+    "الغضبية",
+    "الجمع الرياضي"
+   ]
+  },
+  {
+   "start": 495.0,
+   "end": 517.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Zayd's soul, Zayd's reality, is not such that if we add together reason and the rest, he is the sum of these things. No, no, absolutely not. He is a reality. And what does this reality lie behind? Behind these faculties and behind these levels.",
+   "terms": [
+    "نفس زيد",
+    "حقيقة زيد",
+    "القوى",
+    "المراتب"
+   ]
+  },
+  {
+   "start": 517.0,
+   "end": 534.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I recall that in my discussion of philosophical psychology ('ilm al-nafs al-falsafi), I dwelt on this in detail, both on the cassette recording and in the book. The point is that the soul in its unity is all the faculties. It is not that the soul is the sum of the faculties.",
+   "terms": [
+    "علم النفس الفلسفي",
+    "النفس في وحدتها كل القوى",
+    "مجموع القوى"
+   ]
+  },
+  {
+   "start": 534.0,
+   "end": 553.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a great difference between saying that the soul is the sum of the faculties and saying that the soul, which is a single reality, is what? It lies behind these faculties and thus manifests itself now here, and here, and here, and here.",
+   "terms": [
+    "النفس",
+    "مجموع القوى",
+    "حقيقة واحدة"
+   ]
+  },
+  {
+   "start": 553.0,
+   "end": 573.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This entire world, call it a world, call it existence, call it whatever you wish, this individual one (al-wahid al-shakhsi), this individual one manifests itself at one time in this particular manifestation (zuhur). What do we call it? Absolute Oneness (ahadiyya). At another time it manifests itself in this manifestation. What do we call it? Inclusive Oneness (wahidiyya).",
+   "terms": [
+    "الواحد الشخصي",
+    "الظهور",
+    "أحدية",
+    "واحدية"
+   ]
+  },
+  {
+   "start": 573.0,
+   "end": 591.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And a third time it manifests itself in this manifestation. We call it intellect. We call it the imaginal realm. Does that mean that this world is the sum of these things? No, no, no! There is a reality that manifests itself now in this form, and in this form, and in this form.",
+   "terms": [
+    "العقل",
+    "المثال",
+    "حقيقة",
+    "الظهور"
+   ]
+  },
+  {
+   "start": 591.0,
+   "end": 612.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence the wording of the main text (matn). Pay close attention to me. Let us turn together to the wording of the main text. He says, ‘Know’—page twenty-two—‘Know that existence insofar as it is itself is distinct from external existence (al-wujud al-khariji) and distinct from mental existence (al-wujud al-dhihni),’",
+   "terms": [
+    "المتن",
+    "الوجود من حيث هو هو",
+    "الوجود الخارجي",
+    "الوجود الذهني"
+   ]
+  },
+  {
+   "start": 612.0,
+   "end": 635.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "‘for each of the two is one of its species (naw').’ Here ‘species’ does not mean species in the logical sense. It means that each of the two is one of its levels, that each of the two is one of its manifestations, that each of the two is one of its modes (sha'n).",
+   "terms": [
+    "النوع المنطقي",
+    "مرتبة من مراتبه",
+    "ظهور من ظهوراته",
+    "شأن من شؤونه"
+   ]
+  },
+  {
+   "start": 635.0,
+   "end": 656.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear? Have I managed to make the point more accessible to you, brothers? Well, a question. Now see how these issues unfold. I am going to go a little further. I am not anticipating the discussion. I am merely drawing out some of the consequences. The consequences will become apparent.",
+   "terms": [
+    "النتائج"
+   ]
+  },
+  {
+   "start": 656.0,
+   "end": 674.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you yourself say, ‘I thought,’ and you brought something into existence in your mind at the level of the rational faculty, the compositive imagination, the image-retaining faculty, sensory perception (hiss), or something else,",
+   "terms": [
+    "العاقلة",
+    "المتخيلة",
+    "الخيال",
+    "الحس"
+   ]
+  },
+  {
+   "start": 674.0,
+   "end": 687.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "does that mean that it did not exist within you and then you brought it into existence out of nonexistence ('adam)? Or was it hidden (batin) at one level and then you made it manifest (zahir) at another level? Which of the two?",
+   "terms": [
+    "العدم",
+    "باطنا",
+    "ظاهرا",
+    "مرتبة"
+   ]
+  },
+  {
+   "start": 687.0,
+   "end": 703.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it was nonexistent, how could you possibly bring the nonexistent form (sura) into existence where? In your mind. Can someone who lacks a thing bestow it, or can he not? He cannot. So what does it mean to say, ‘I brought it into existence in my mind’?",
+   "terms": [
+    "الصورة المعدومة",
+    "فاقد الشيء",
+    "معطيا",
+    "ذهني"
+   ]
+  },
+  {
+   "start": 703.0,
+   "end": 715.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it mean? It was hidden, and I made it manifest. So what does creation (khalq) mean for the gnostics ('urafa')?",
+   "terms": [
+    "باطنا",
+    "فأظهرته",
+    "الخلق",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 715.0,
+   "end": 717.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Manifestation.",
+   "terms": [
+    "إظهار"
+   ]
+  },
+  {
+   "start": 717.0,
+   "end": 721.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For them there is no bringing into existence after nonexistence. That is the philosophers' understanding.",
+   "terms": [
+    "إيجاد بعد العدم",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 721.13,
+   "end": 748.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no nonexistent thing for it to be brought into existence. Rather, there is something that exists within the hidden dimension of this reality. At one time it manifests itself in this particular manifestation (zuhur), and at another time, what happens? It does not manifest itself. What does it mean that it does not manifest itself? Has it ceased to exist, or has it returned to hiddenness (butun)? It has returned to hiddenness.",
+   "terms": [
+    "معدوم",
+    "الحقيقة",
+    "الظهور",
+    "البطون"
+   ]
+  },
+  {
+   "start": 748.13,
+   "end": 775.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that, for them, what do creation (khalq) and bringing into existence (ijad) amount to? Making manifest (izhar). And when we say that something has ceased to exist, what does that mean it has become? It has become hidden. Thus, bringing into existence is making manifest, and annihilation (i'dam) is what? Hiddenness.",
+   "terms": [
+    "الخلق",
+    "الإيجاد",
+    "الإظهار",
+    "الإعدام"
+   ]
+  },
+  {
+   "start": 775.13,
+   "end": 799.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the illustrations given by the Ahl al-Bayt (the Prophet's household) (peace be upon them), when the subject of creation arises, it is illustrated by the sun. He says, look at the sun. When it begins to rise, what does it do? It radiates light. Does its radiating light mean that the light was nonexistent and was then brought into existence? Or did it exist within this reality and only now begin to become manifest to perception? Which of the two?",
+   "terms": [
+    "أهل البيت",
+    "الخلق",
+    "الشمس",
+    "الإدراك"
+   ]
+  },
+  {
+   "start": 799.13,
+   "end": 814.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It began to manifest itself. And what happens at sunset? To what does this light return? Is it annihilated? No, it is not annihilated. It returns to its source.",
+   "terms": [
+    "النور",
+    "الغروب",
+    "أصله"
+   ]
+  },
+  {
+   "start": 814.13,
+   "end": 829.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one issue that becomes quite clear on the basis of the doctrine of individual unity (al-wahda al-shakhsiyya). Another issue also becomes clear to us at the level of individual unity. Many of us think about it but do not voice it.",
+   "terms": [
+    "الوحدة الشخصية",
+    "مبنى"
+   ]
+  },
+  {
+   "start": 829.13,
+   "end": 850.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How can we conceive of the entire realm of contingency ('alam al-imkan), in its entirety, in all its particulars and details, being directly witnessed by Him? What kind of knowledge is this? Knowledge through direct witnessing ('ilm shuhudi), knowledge by presence ('ilm huduri). Is it external to His existence (wujud), or is it not external to His existence? Well? It is not external to His existence.",
+   "terms": [
+    "عالم الإمكان",
+    "علم شهودي",
+    "علم حضوري",
+    "وجوده"
+   ]
+  },
+  {
+   "start": 850.13,
+   "end": 870.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is not external to Him, does He know it through acquired knowledge ('ilm husuli) or through knowledge by direct witnessing? When would it be acquired knowledge? If there were another existence confronting Him, He would know it through its form. But if there is one existence, and all these are the degrees of this existence, the modes (shu'un) of this existence—and you and I accept this too.",
+   "terms": [
+    "علم حصولي",
+    "علم شهودي",
+    "مراتب",
+    "شؤون"
+   ]
+  },
+  {
+   "start": 870.13,
+   "end": 891.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the science of the soul ('ilm al-nafs), we establish that the soul is aware of all its modes. With what kind of knowledge? With simple knowledge ('ilm basit). In other words, can anything occur within the compass of the soul without the soul knowing it? Is that possible or impossible? The answer is absolutely not. It is impossible.",
+   "terms": [
+    "علم النفس",
+    "النفس",
+    "شؤونها",
+    "علما بسيطا"
+   ]
+  },
+  {
+   "start": 891.13,
+   "end": 910.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For every one of these acts is voluntary and therefore requires knowledge. Granted, sometimes you have knowledge of your knowledge, and at other times, what happens? You have no knowledge of your knowledge. That does not mean you have no knowledge. Nothing whatsoever occurs within the sphere of the soul except with whose knowledge?",
+   "terms": [
+    "إرادي",
+    "العلم بالعلم",
+    "دائرة النفس"
+   ]
+  },
+  {
+   "start": 910.13,
+   "end": 926.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With the knowledge of the soul. And with what kind of knowledge does it know it? Knowledge through direct witnessing, not acquired knowledge. It is not knowledge of the form, but knowledge of the thing's very reality and existence.",
+   "terms": [
+    "علم شهودي",
+    "علم حصولي",
+    "الصورة",
+    "وجوده"
+   ]
+  },
+  {
+   "start": 926.13,
+   "end": 941.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This issue, too, now becomes clear. What kind of knowledge does the Real (al-Haqq), glorified and exalted is He, that infinite Essence (dhat), have of all His modes? Knowledge through direct witnessing, knowledge by presence. Good.",
+   "terms": [
+    "الحق",
+    "الذات اللامتناهية",
+    "علم شهودي",
+    "علم حضوري"
+   ]
+  },
+  {
+   "start": 941.13,
+   "end": 965.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once these preliminaries are clear, the following question arises. This reality, with all these degrees that it possesses, with its manifestation and hiddenness, what do we call it? What is the appropriate name for it?",
+   "terms": [
+    "المقدمات",
+    "الحقيقة",
+    "المراتب",
+    "الظهور والبطون"
+   ]
+  },
+  {
+   "start": 965.13,
+   "end": 980.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people say, “We have found no better name than ‘the Real.’” Now, this expression, the expression “the Real,” what stands opposite it?",
+   "terms": [
+    "الحق",
+    "اللفظ"
+   ]
+  },
+  {
+   "start": 980.13,
+   "end": 982.13,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The false.",
+   "terms": [
+    "الباطل"
+   ]
+  },
+  {
+   "start": 982.13,
+   "end": 987.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The false (al-batil).",
+   "terms": [
+    "الباطل"
+   ]
+  },
+  {
+   "start": 987.13,
+   "end": 990.13,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“What is there beyond the truth except error?” [Yunus 10:32]",
+   "terms": [
+    "الحق",
+    "الضلال"
+   ]
+  },
+  {
+   "start": 990.13,
+   "end": 994.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is both error and falsehood.",
+   "terms": [
+    "ضلال",
+    "باطل"
+   ]
+  },
+  {
+   "start": 994.13,
+   "end": 1003.13,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And they will know that God is the Truth.” [al-Nur 24:25]",
+   "terms": [
+    "الله",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1003.13,
+   "end": 1012.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, the difference is that in that realm of existence (nash'a), we acquire knowledge. What knowledge? This knowledge of knowledge. Otherwise, knowledge is already present.",
+   "terms": [
+    "النشأة",
+    "العلم بالعلم"
+   ]
+  },
+  {
+   "start": 1012.13,
+   "end": 1015.13,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The innate disposition of God according to which He fashioned humankind.” [al-Rum 30:30]",
+   "terms": [
+    "فطرة الله",
+    "فطر الناس"
+   ]
+  },
+  {
+   "start": 1015.13,
+   "end": 1031.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That knowledge is already present. No existent can possibly be divorced from it. Granted, are we aware of that knowledge or are we unaware of it? This is what becomes the object of religious obligation (taklif) and faith (iman). There we shall acquire knowledge of our knowledge, and that Truth will become manifest.",
+   "terms": [
+    "موجود",
+    "التكليف",
+    "الإيمان",
+    "علم بالعلم"
+   ]
+  },
+  {
+   "start": 1031.13,
+   "end": 1039.13,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And they will know that God is the Manifest Truth.” [al-Nur 24:25]",
+   "terms": [
+    "الله",
+    "الحق المبين"
+   ]
+  },
+  {
+   "start": 1039.13,
+   "end": 1059.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say that this is the best expression, “the Real.” Opposite it stands the false. Opposite it stands a shadow (zill), because this Real has shadows. But are these shadows existential (wujudiyya) or privative ('adamiyya)?",
+   "terms": [
+    "الحق",
+    "باطل",
+    "ظلال",
+    "وجودية"
+   ]
+  },
+  {
+   "start": 1059.13,
+   "end": 1064.13,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 1064.13,
+   "end": 1071.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are these shadows existential or privative? If they are existential, then, my dear sir, what have we been talking about for the past three days?",
+   "terms": [
+    "الظلال",
+    "وجودية",
+    "عدمية"
+   ]
+  },
+  {
+   "start": 1071.13,
+   "end": 1072.13,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 1072.13,
+   "end": 1086.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes. Is there any existence alongside the individually One (al-wahid al-shakhsi)? Good. This is so that a person learns, my dear sir, that whatever he is asked, he should not rush to answer.",
+   "terms": [
+    "الواحد الشخصي",
+    "وجود"
+   ]
+  },
+  {
+   "start": 1086.13,
+   "end": 1105.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Learn this rule. Otherwise, rest assured that these answers of yours will sometimes bind you in this world and the Hereafter. You have said something, and then you lack the boldness and courage to say, “I was wrong.” So you go on insisting on what? That it is true. You lose both this world and the Hereafter.",
+   "terms": [
+    "الدنيا",
+    "الآخرة",
+    "حق"
+   ]
+  },
+  {
+   "start": 1105.13,
+   "end": 1120.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Learn in these settings. Rest assured, I do not ask the questions I put to you haphazardly. I ask them for reasons. One of them is to ascertain how far the students have progressed, what their existential level is, how far they have progressed in these matters.",
+   "terms": [
+    "الطلبة",
+    "حدهم الوجودي",
+    "المطالب"
+   ]
+  },
+  {
+   "start": 1120.13,
+   "end": 1136.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you are not certain, if your answer is not based on the established principles, when you answer and give a wrong answer, rest assured that I will challenge you with the utmost firmness, as you can see from my method of inquiry. Bring up the passage so I can see it.",
+   "terms": [
+    "القواعد",
+    "طريقة البحث",
+    "العبارة"
+   ]
+  },
+  {
+   "start": 1136.13,
+   "end": 1150.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Shaykh said in al-Futuhat, “He is identical with everything in manifestation. He is not identical with things in their own essences.”",
+   "terms": [
+    "الشيخ",
+    "الفتوحات",
+    "الظهور",
+    "ذواتها"
+   ]
+  },
+  {
+   "start": 1150.13,
+   "end": 1169.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He is identical with everything in manifestation,” because the soul, in its unity, is all the faculties (quwa). But is the soul this particular faculty? No. This remains the faculty of sight (basira), and what is the soul? The soul. But what about the soul here as well? It is present in the faculty of sight too.",
+   "terms": [
+    "النفس",
+    "وحدتها",
+    "القوى",
+    "الباصرة"
+   ]
+  },
+  {
+   "start": 1169.13,
+   "end": 1184.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not that the soul is one thing and the faculty of sight another. No, no! It is present here too. It is not itself the faculty of sight. It is present in the faculty of sight too.",
+   "terms": [
+    "الباصرة",
+    "حضور"
+   ]
+  },
+  {
+   "start": 1184.13,
+   "end": 1199.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “He is identical with everything in manifestation. He is not identical with things in their own essences. Glory be to Him!” Would I say that God is the very essences of things? Glory be to Him!",
+   "terms": [
+    "عين كل شيء",
+    "الظهور",
+    "ذوات الأشياء",
+    "سبحانه"
+   ]
+  },
+  {
+   "start": 1199.13,
+   "end": 1203.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, they attribute it to me. Well, what can I say, my dear sir? I say nothing.",
+   "terms": []
+  },
+  {
+   "start": 1203.13,
+   "end": 1206.13,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And when they pass by idle talk, they pass by with dignity.” [al-Furqan 25:72]",
+   "terms": [
+    "اللغو",
+    "كراما"
+   ]
+  },
+  {
+   "start": 1206.13,
+   "end": 1219.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What am I to say about those who attribute to me the statement that God is identical with things? What am I to say to them? Pay attention to the wording. “He is identical with everything.” Remarkable! Immediately afterward, what does he say?",
+   "terms": [
+    "الله",
+    "عين الأشياء",
+    "العبارة"
+   ]
+  },
+  {
+   "start": 1219.13,
+   "end": 1235.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He is identical with everything in manifestation. He is not identical with things in their own essences. Glory be to Him! Rather, He is He, and things are things.”",
+   "terms": [
+    "الظهور",
+    "ذواتها",
+    "سبحانه",
+    "هو هو"
+   ]
+  },
+  {
+   "start": 1235.13,
+   "end": 1246.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this man say that what is other than Him has existence? He is identical with the thing. How, then, could what is other than Him have existence? Now, whoever said it, we must look at the passage, at what precedes and follows it, to understand what the passage means.",
+   "terms": [
+    "ما سواه",
+    "وجود",
+    "عين الشيء"
+   ]
+  },
+  {
+   "start": 1246.13,
+   "end": 1271.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now, when we come to that reality, the first question is this. That reality which lies behind these loci of manifestation (mazahir), behind these modes, and behind these transformations (tatawwurat), how do we refer to it?",
+   "terms": [
+    "الحقيقة",
+    "المظاهر",
+    "الشؤون",
+    "التطورات"
+   ]
+  },
+  {
+   "start": 1271.13,
+   "end": 1293.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are various expressions here. It may be referred to as the Unseen Ipseity (al-huwiyya al-ghaybiyya). It may be referred to as what It is in Itself. Express it as you will, but it has no name. What does it mean that it has no name?",
+   "terms": [
+    "الهوية الغيبية",
+    "ما هو هو",
+    "لا اسم لها"
+   ]
+  },
+  {
+   "start": 1293.13,
+   "end": 1295.13,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 1295.13,
+   "end": 1314.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very good. In Tamhid al-Qawa'id we said that “it has no name” does not mean that we cannot name it, that we have no words that designate it. No, there are words that designate it. It has no name in the sense used in mystical gnosis ('irfan). These are the words of the gnostics ('urafa'). When they say, “It has no name,” they do not mean, my dear sir, that it has no verbal name.",
+   "terms": [
+    "تمهيد القواعد",
+    "اسم عرفاني",
+    "العرفاء",
+    "اسم لفظي"
+   ]
+  },
+  {
+   "start": 1314.13,
+   "end": 1333.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Most regrettably, some of those who read these books, or imagine that they have studied these books, think that “it has no name” means what? That no word designates it. No, there are words that designate it. But it is not the Name (ism), meaning the Essence together with one of the determinations (ta'ayyunat). For does that degree have a determination or does it have none? It has no determination.",
+   "terms": [
+    "الاسم",
+    "الذات",
+    "التعينات",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1333.13,
+   "end": 1351.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The situation is different when we reach what? Absolute Oneness (ahadiyya), for that is the Essence with a determination. Inclusive Unity (wahidiyya) is the Essence with a determination. The Intellect ('aql) is the Essence with a determination, and so on. This applies to all the Names.",
+   "terms": [
+    "الأحدية",
+    "الواحدية",
+    "العقل",
+    "تعين"
+   ]
+  },
+  {
+   "start": 1351.13,
+   "end": 1371.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, that is a locus of manifestation of the Names, the Intellect. When we come to knowledge, power and life, all of these are the Essence with a determination. But that Essence, considered in and of itself, has no name. What does it mean that it has no name? It means that it has no determination.",
+   "terms": [
+    "مظهر الأسماء",
+    "العلم",
+    "القدرة",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1371.13,
+   "end": 1373.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As we say, I return to the saying,",
+   "terms": []
+  },
+  {
+   "start": 1373.13,
+   "end": 1375.13,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself has indeed known his Lord.”",
+   "terms": [
+    "من عرف نفسه",
+    "ربه"
+   ]
+  },
+  {
+   "start": 1375.13,
+   "end": 1392.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I return and say what? Look at this soul. The soul, with the determination of the intellect, is rational. Remove the determination of the intellect. What is it? With the determination of appetite (shahwa), it is appetitive. With the determination of anger (ghadab), what is it? Irascible. What is it in itself?",
+   "terms": [
+    "النفس",
+    "تعين العقل",
+    "الشهوة",
+    "الغضب"
+   ]
+  },
+  {
+   "start": 1392.13,
+   "end": 1409.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have no particular name for it. Now, I may use an expression to refer to it, but when you refer to it in that expression, you are no longer referring to it with a determination. Without what? Without a determination. Is this point clear?",
+   "terms": [
+    "اسم",
+    "التعين",
+    "بلا تعين"
+   ]
+  },
+  {
+   "start": 1409.13,
+   "end": 1427.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So they say that the best expression—of course, as for that which has no determination, they say that the best expression for it is “He” (Huwa). “He” is the best expression for it.",
+   "terms": [
+    "لا تعين له",
+    "هو"
+   ]
+  },
+  {
+   "start": 1427.13,
+   "end": 1430.13,
+   "speaker": "Audience",
+   "kind": "quran",
+   "text": "“There is no god but He.” [al-Baqara 2:255]",
+   "terms": [
+    "لا إله إلا هو"
+   ]
+  },
+  {
+   "start": 1430.13,
+   "end": 1439.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is the Greatest Name (al-ism al-a'zam)? It is not the Greatest Name. The Greatest Name is Allah. “He” is not the Greatest Name.",
+   "terms": [
+    "الاسم الأعظم",
+    "الله",
+    "هو"
+   ]
+  },
+  {
+   "start": 1439.45,
+   "end": 1448.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find in the Qur'an—this is how the people of mystical knowledge (ahl al-ma'rifa) interpret it. We do not necessarily accept everything they say, but I am presenting their positions.",
+   "terms": [
+    "القرآن",
+    "أهل المعرفة"
+   ]
+  },
+  {
+   "start": 1448.45,
+   "end": 1456.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Say: He (Huwa) is God.” [al-Ikhlas 112:1]",
+   "terms": [
+    "هو",
+    "الله"
+   ]
+  },
+  {
+   "start": 1456.45,
+   "end": 1473.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is Allah? One of the determinations (ta'ayyunat). But prior to determination, what level is there? The level of nondetermination (la ta'ayyun). How do we express this level of nondetermination? By the name “He.”",
+   "terms": [
+    "الله",
+    "التعين",
+    "اللاتعين",
+    "هو"
+   ]
+  },
+  {
+   "start": 1473.45,
+   "end": 1489.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this is a verbal name (ism lafzi), not a name in the sense employed in mystical gnosis ('irfan). For here it is not a pronoun. It is a name. But what kind of name is it not? It is not a name in the gnostic sense, meaning the Essence (dhat) together with a determination. What is meant by “name” here? A verbal name.",
+   "terms": [
+    "الاسم اللفظي",
+    "الاسم العرفاني",
+    "الذات",
+    "التعين"
+   ]
+  },
+  {
+   "start": 1489.45,
+   "end": 1500.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Remember these points so that when you delve into the discussions of these eminent scholars, they will serve as keys to the discipline. What I am explaining here are the keys to the discipline.",
+   "terms": [
+    "مفاتيح العلم"
+   ]
+  },
+  {
+   "start": 1500.45,
+   "end": 1502.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Sayyid, God Almighty… [inaudible]",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 1502.45,
+   "end": 1514.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Allow me, allow me. On page twenty-one of this work, Sharh Fusus al-Hikam, our teacher, Shaykh Hasan Zada, says, “Know, then…” The fourth line of the marginal note.",
+   "terms": [
+    "شرح فصوص الحكم",
+    "الشيخ حسن زاده",
+    "الحاشية"
+   ]
+  },
+  {
+   "start": 1514.45,
+   "end": 1533.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Know, then, that among the simple letters by which the hidden mystery of the Essence (ghayb al-dhat) is indicated, no letter is more entitled than the letter ha' to indicate it.” Where does this occur?",
+   "terms": [
+    "الحروف البسيطة",
+    "غيب الذات",
+    "حرف الهاء"
+   ]
+  },
+  {
+   "start": 1533.45,
+   "end": 1540.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Glory be to Him who took His servant by night.” [al-Isra' 17:1]",
+   "terms": [
+    "سبحان الذي أسرى بعبده"
+   ]
+  },
+  {
+   "start": 1540.45,
+   "end": 1560.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“His servant” ('abduhu). That is why you find that “His servant” takes precedence over “His Messenger.” “And I bear witness that Muhammad (peace be upon him and his family) is His servant and His Messenger.”",
+   "terms": [
+    "عبده",
+    "رسوله",
+    "محمد"
+   ]
+  },
+  {
+   "start": 1560.45,
+   "end": 1573.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why they said that the designation “the absolute servant” (al-'abd al-mutlaq) occurs in the Qur'an only with reference to whom? To the Seal of the Prophets (peace be upon him and his family). “And I bear witness that Muhammad is His servant and His Messenger.”",
+   "terms": [
+    "العبد المطلق",
+    "القرآن",
+    "الخاتم",
+    "محمد"
+   ]
+  },
+  {
+   "start": 1573.45,
+   "end": 1592.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Likewise, the combinations of letters most entitled to do so”—that is, to indicate that reality—are what? “Existence (wujud) and the Real (al-Haqq).” And the Real is also more appropriate than what? More appropriate than existence.",
+   "terms": [
+    "الحروف المركبة",
+    "الحقيقة",
+    "الوجود",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1592.45,
+   "end": 1597.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why some of the people of mystical knowledge say, concerning the words of the Exalted,",
+   "terms": [
+    "أهل المعرفة"
+   ]
+  },
+  {
+   "start": 1597.45,
+   "end": 1604.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We sent it down (anzalnahu) on the Night of Decree.” [al-Qadr 97:1]",
+   "terms": [
+    "إنا أنزلناه",
+    "ليلة القدر"
+   ]
+  },
+  {
+   "start": 1604.45,
+   "end": 1618.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now it will become clear what descended on the Night of Decree. What descended on the Night of Decree? Well? It does not say, “Indeed, We sent down the Qur'an on the Night of Decree.”",
+   "terms": [
+    "ليلة القدر",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 1618.45,
+   "end": 1626.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We sent down—hu—on the Night of Decree.” [al-Qadr 97:1]",
+   "terms": [
+    "إنا أنزلناه",
+    "هو",
+    "ليلة القدر"
+   ]
+  },
+  {
+   "start": 1626.45,
+   "end": 1641.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what descended upon the heart of the Seal of the Prophets on the Night of Decree—where did it descend from? From the determinations or from nondetermination? There is a descent from nondetermination on the Night of Decree.",
+   "terms": [
+    "قلب الخاتم",
+    "ليلة القدر",
+    "التعينات",
+    "اللاتعين"
+   ]
+  },
+  {
+   "start": 1641.45,
+   "end": 1649.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Should I classify these as interpretations based on personal preference (istihsaniyyat), or as matters of intuitive taste (dhawqiyyat)? I do not know. I am saying that these are the explanations given by these people.",
+   "terms": [
+    "الاستحسانيات",
+    "الذوقيات"
+   ]
+  },
+  {
+   "start": 1649.45,
+   "end": 1657.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, We sent down—hu—on the Night of Decree.” [al-Qadr 97:1]",
+   "terms": [
+    "إنا أنزلناه",
+    "هو",
+    "ليلة القدر"
+   ]
+  },
+  {
+   "start": 1657.45,
+   "end": 1659.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "What does “Indeed, We sent it down” mean?",
+   "terms": [
+    "إنا أنزلناه"
+   ]
+  },
+  {
+   "start": 1659.45,
+   "end": 1660.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pardon?",
+   "terms": []
+  },
+  {
+   "start": 1660.45,
+   "end": 1661.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "“Indeed, We” and “We sent it down”…",
+   "terms": [
+    "إنا",
+    "أنزلناه"
+   ]
+  },
+  {
+   "start": 1661.45,
+   "end": 1665.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, yes, yes. What else is He supposed to say? He wants to speak. Very good.",
+   "terms": []
+  },
+  {
+   "start": 1665.45,
+   "end": 1666.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Inaudible interjection.]",
+   "terms": []
+  },
+  {
+   "start": 1666.45,
+   "end": 1684.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent! Don't you sometimes encounter this? Sometimes people raise an objection and say that if the Messenger of God had wanted to appoint Ali as the Imam and caliph after him, he would have said such and such. My dear sir, he did say that! He said “caliph,” he said “guardian” (wali), he said “Imam,” he said this and he said that.",
+   "terms": [
+    "رسول الله",
+    "علي",
+    "خليفة",
+    "ولي"
+   ]
+  },
+  {
+   "start": 1684.45,
+   "end": 1701.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “No, no, no! He ought to have said exactly what I say in theology (kalam) a thousand years later. He should have said it at the time.” Is that logical? My dear fellow, he used every expression! Whatever the language allowed him to say, he said it. He says, “No, no, no! What should he have said? What I say in my contemporary language.”",
+   "terms": [
+    "علم الكلام",
+    "الألفاظ",
+    "اللغة"
+   ]
+  },
+  {
+   "start": 1701.45,
+   "end": 1716.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the Qur'an, you say to me, “No, now, ‘Indeed, We’ and ‘We sent down’—what does that mean?” My dear fellow, in the language of the Qur'an, the Qur'an says, “I want to send something down to you.” What have I sent down to you? On one occasion I send something down to you from the level of the sensory faculty (al-quwwa al-hissiyya).",
+   "terms": [
+    "القرآن",
+    "إنا",
+    "أنزلنا",
+    "القوة الحسية"
+   ]
+  },
+  {
+   "start": 1716.45,
+   "end": 1732.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On another occasion I send it down to you from the level of the appetitive faculty (al-quwwa al-shahawiyya), on another from the irascible faculty (al-ghadabiyya), a third time from imagination (khayal), a fourth from sense perception, a sixth from the imaginative faculty (al-mutakhayyila), a seventh, a ninth. Now suppose you want to convey to someone a point connected with what? With the station of the intellect ('aql).",
+   "terms": [
+    "القوة الشهوية",
+    "الغضبية",
+    "الخيال",
+    "المتخيلة"
+   ]
+  },
+  {
+   "start": 1732.45,
+   "end": 1747.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must indicate that by some expression. You say, “Look, this thing I have given you—from which level of my existence has it descended? From this level of my existence, not from this level, or this level, or this level.”",
+   "terms": [
+    "مقام العقل",
+    "مراتب وجودي"
+   ]
+  },
+  {
+   "start": 1747.45,
+   "end": 1752.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Is it not a case, for example, of naming something after its source?",
+   "terms": [
+    "تسمية الشيء",
+    "منشئه"
+   ]
+  },
+  {
+   "start": 1752.45,
+   "end": 1769.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, it is not a matter of naming it after its source. Look, what we want to say is that there is something we call nondetermination, and there are things that descend upon the heart of the Seal of the Prophets from this level. There are realities that descend upon the heart of the Seal of the Prophets from what level? From the level of determinations.",
+   "terms": [
+    "اللاتعين",
+    "قلب الخاتم",
+    "الحقائق",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 1769.45,
+   "end": 1785.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These may be determinations in the divine realm (al-suq' al-rububi) or in the created manifestations (al-mazahir al-khalqiyya). There is no difficulty. That is, things also descend upon him from the intellect. There is no difficulty. But there are realities that descend upon him from where? From the level of nondetermination.",
+   "terms": [
+    "الصقع الربوبي",
+    "المظاهر الخلقية",
+    "العقل",
+    "اللاتعين"
+   ]
+  },
+  {
+   "start": 1785.45,
+   "end": 1800.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we want to express this. How are we to express it? Is there another expression better than this one? In any case, what was your question? You, after the lesson. Good. So, up to this point, it has become clear to us what they mean by this individual unity (al-wahda al-shakhsiyya).",
+   "terms": [
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 1800.45,
+   "end": 1817.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these expressions concerning existence, and the fact that it is the Real—this existence is the Real. “Know that existence insofar as it is itself is distinct from external and mental existence.”",
+   "terms": [
+    "الوجود",
+    "الحق",
+    "الوجود الخارجي",
+    "الوجود الذهني"
+   ]
+  },
+  {
+   "start": 1817.45,
+   "end": 1834.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is neither universal (kulli) nor particular (juz'i), neither specific nor one,” and so on and so forth. Why? Because all these things—one, universal, particular, many, general, specific,",
+   "terms": [
+    "كلي",
+    "جزئي",
+    "عام",
+    "خاص"
+   ]
+  },
+  {
+   "start": 1834.45,
+   "end": 1851.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "external and mental—are they this reality itself or levels of this reality? They are levels of this reality. Now look at how far removed this discussion is from the discussion that being qua being (al-mawjud min haythu huwa mawjud) is divided into external and mental being.",
+   "terms": [
+    "مراتب الحقيقة",
+    "الموجود من حيث هو موجود",
+    "الخارجي",
+    "الذهني"
+   ]
+  },
+  {
+   "start": 1851.45,
+   "end": 1859.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just look at how great the distance is! What do you study in philosophical inquiry?",
+   "terms": [
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 1859.45,
+   "end": 1860.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The various levels…",
+   "terms": [
+    "المراتب"
+   ]
+  },
+  {
+   "start": 1860.45,
+   "end": 1878.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All of this is an inquiry into what? Into determinations. Excellent. That is why, if the brothers recall, when we were studying Tamhid al-Qawa'id, when Sadr al-Muta'allihin says, “The simple reality (basit al-haqiqa) is all things and is none of them,” does this pertain to the level of nondetermination or to determination?",
+   "terms": [
+    "التعينات",
+    "تمهيد القواعد",
+    "صدر المتألهين",
+    "بسيط الحقيقة"
+   ]
+  },
+  {
+   "start": 1878.45,
+   "end": 1893.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And which determination is it, moreover? The determination of inclusive unity (wahidiyya), prior to which is the determination of absolute oneness (ahadiyya). This is the level philosophy reaches, even the philosophy of Sadr al-Muta'allihin. This is as far as philosophy goes.",
+   "terms": [
+    "تعيّن الواحدية",
+    "تعيّن الأحدية",
+    "الفلسفة",
+    "صدر المتألهين"
+   ]
+  },
+  {
+   "start": 1893.45,
+   "end": 1913.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is its ceiling. As for the gnostic ('arif), no, his ceiling is much higher. Now, if this becomes your ceiling, if this is the ceiling of your understanding of divine unity (tawhid), then the moment you speak of someone approaching this ceiling, what are you accused of? Well? Of exaggeration (ghuluww).",
+   "terms": [
+    "العارف",
+    "التوحيد",
+    "الغلو"
+   ]
+  },
+  {
+   "start": 1913.45,
+   "end": 1934.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if the ceiling of your understanding of divine unity is still much higher than this, and you speak of the Perfect Human Being (al-insan al-kamil) in terms of the highest point of inclusive unity, where are you still operating? Well? Within the determinations. What has that got to do with it?",
+   "terms": [
+    "التوحيد",
+    "الإنسان الكامل",
+    "الواحدية",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 1934.45,
+   "end": 1949.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I stated this very point in my book al-Tawhid. I said that those who, when we establish these levels for the Ahl al-Bayt (the Prophet's household), say, “This is exaggeration,” have a problem with divine unity, not with the Imamate. These people, to this day, their understanding of divine unity…",
+   "terms": [
+    "كتاب التوحيد",
+    "أهل البيت",
+    "الغلو",
+    "الإمامة"
+   ]
+  },
+  {
+   "start": 1949.45,
+   "end": 1968.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I mean, what is the stature of divine unity as they understand it? The stature of divine unity is slight. It is short in stature. That is why, the moment you ascribe certain things to someone other than God, what happens? In their eyes that person has become God. So they say, “Exaggeration!” They say, “Associating partners with God (shirk)!”",
+   "terms": [
+    "التوحيد",
+    "الغلو",
+    "الشرك"
+   ]
+  },
+  {
+   "start": 1968.45,
+   "end": 1985.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what must we first set out to explain? Well? The stature of divine unity. We must raise it. Sadr al-Muta'allihin (may God the Exalted have mercy on him), in al-Asfar,",
+   "terms": [
+    "التوحيد",
+    "صدر المتألهين",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1985.45,
+   "end": 2002.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "when he says, “The relation of existent things to God, glorified and exalted is He, is the relation of that which is purely relational (rabit) to such and such,” says, “Those great figures were unable”—meaning the philosophers—",
+   "terms": [
+    "نسبة الموجودات",
+    "الله",
+    "الرابط",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 2002.45,
+   "end": 2018.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“and it was not possible for them to attain more than this measure of divine unity.” Namely, that these existences are dependent (rabiti), meaning that their relation is that of an accident ('arad) to what? To its subject (mawdu'), to substance (jawhar).",
+   "terms": [
+    "الرابطية",
+    "العرض",
+    "الموضوع",
+    "الجوهر"
+   ]
+  },
+  {
+   "start": 2018.45,
+   "end": 2033.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“That is, the existence of the contingent (mumkin) is dependent (rabiti), rather than purely relational (rabit).” This is his understanding of divine unity. Someone who affirms existent things in this fashion also understands divine unity in this fashion.",
+   "terms": [
+    "وجود الممكن",
+    "رابطياً",
+    "رابطاً",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 2033.45,
+   "end": 2046.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now I want to read you some passages on this subject. Let us see whether what we have understood from the words of the gnostics in explaining individual unity is really what they say, or whether they say something else.",
+   "terms": [
+    "العرفاء",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 2046.45,
+   "end": 2058.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For we now claim to have made individual unity intelligible at the level of the conceptual preliminary (al-mabda' al-tasawwuri), through the explanation we have outlined. Is this really their claim, or do they have a different claim?",
+   "terms": [
+    "الوحدة الشخصية",
+    "المبدأ التصوري",
+    "المدعى"
+   ]
+  },
+  {
+   "start": 2058.45,
+   "end": 2067.45,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, breathing and faint rustling.]",
+   "terms": []
+  },
+  {
+   "start": 2067.45,
+   "end": 2086.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before I read these passages, then, on this basis, what is the subject matter of the science of mystical gnosis ('ilm al-'irfan)? What, then, is the subject matter of the science of mystical gnosis?",
+   "terms": [
+    "موضوع علم العرفان"
+   ]
+  },
+  {
+   "start": 2086.45,
+   "end": 2100.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is being qua being. Who does not say this? Philosophers, theologians (mutakallimun), hadith scholars (muhaddithun), Akhbaris—they all utter this sentence. But let us understand what these people mean by “being qua being.”",
+   "terms": [
+    "الموجود من حيث هو موجود",
+    "المتكلمين",
+    "المحدثين",
+    "الأخباريين"
+   ]
+  },
+  {
+   "start": 2100.45,
+   "end": 2109.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that, according to these people, the subject matter of this science will be the following. Pay close attention to what I am saying.",
+   "terms": [
+    "موضوع هذا العلم"
+   ]
+  },
+  {
+   "start": 2109.45,
+   "end": 2115.45,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause and faint rustling.]",
+   "terms": []
+  },
+  {
+   "start": 2115.45,
+   "end": 2129.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes. Turn with me to page twenty-one of the book. When I give page numbers, I mean the book Sharh Fusus al-Hikam. Our teacher says, “The commentator said…” Number two, marginal note number two.",
+   "terms": [
+    "شرح فصوص الحكم",
+    "الشارح",
+    "الحاشية"
+   ]
+  },
+  {
+   "start": 2129.45,
+   "end": 2151.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The commentator, al-Qaysari, said in his commentary on Ibn al-Farid's Ta'iyya, ‘The subject matter of this science is the Essence in its absolute oneness (al-dhat al-ahadiyya), its beginningless qualities (nu'ut azaliyya), and its everlasting attributes (sifat sarmadiyya).’”",
+   "terms": [
+    "القيصري",
+    "التائية الفارضية",
+    "الذات الأحدية",
+    "صفاتها السرمدية"
+   ]
+  },
+  {
+   "start": 2151.45,
+   "end": 2158.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, does he mean that which has no determination? The answer is no.",
+   "terms": [
+    "التعين"
+   ]
+  },
+  {
+   "start": 2158.09,
+   "end": 2181.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have repeatedly mentioned in Tamhid al-Qawa'id that by the Essence (al-dhat) we mean the level of nondetermination (la ta'ayyun). We say this owing to the limitations of language. When we say “the level of nondetermination,” there seems to be a contradiction in the expression. For when you say “nondetermination,” that means there is no level. And when you say “the level of nondetermination,” there is a contradiction. A level and nondetermination cannot go together.",
+   "terms": [
+    "تمهيد القواعد",
+    "الذات",
+    "مرتبة اللاتعين",
+    "التعين"
+   ]
+  },
+  {
+   "start": 2181.09,
+   "end": 2200.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that we want to point to it. We have no other expression. How am I to express it? Express it by “He” (al-Hu), express it by “His servant” ('abduhu). I do not know how we are to express it. These are the words we have. We have no others. That Essence has no need of the worlds. We asked whether it has any relation to anything. It has no relation to anything.",
+   "terms": [
+    "الهو",
+    "عبده",
+    "غنية عن العالمين",
+    "ارتباط"
+   ]
+  },
+  {
+   "start": 2200.09,
+   "end": 2220.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, is meant? That Essence together with one of its determinations (ta'ayyunat). Now, this determination may be the determination of absolute oneness (ahadiyya), the determination of unity (wahidiyya), or one of the other determinations. He says, “And the questions of this science…” Its subject matter has become clear, namely, “and its beginningless qualities and its attributes,” which ultimately refer to the determinations.",
+   "terms": [
+    "التعينات",
+    "الأحدية",
+    "الواحدية",
+    "نعوتها الأزلية"
+   ]
+  },
+  {
+   "start": 2220.09,
+   "end": 2238.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The questions of this science concern how multiplicity (kathra) proceeds from it,” from that Essence in its absolute oneness, together with its determinations. “How multiplicity proceeds from it and how multiplicity returns” where? “To it.”",
+   "terms": [
+    "مسائل هذا العلم",
+    "صدور الكثرة",
+    "الذات الأحدية",
+    "رجوع الكثرة"
+   ]
+  },
+  {
+   "start": 2238.09,
+   "end": 2251.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do manifestation (zuhur) and return (ruju') mean? They mean making manifest, manifestation and hiddenness (butun), not bringing into existence (ijad) and annihilation (i'dam). The latter no longer has any meaning in mystical gnosis ('irfan). Yes?",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الإيجاد والإعدام",
+    "العرفان"
+   ]
+  },
+  {
+   "start": 2251.09,
+   "end": 2253.09,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Faintly] So here procession means manifestation?",
+   "terms": [
+    "الصدور",
+    "الظهور"
+   ]
+  },
+  {
+   "start": 2253.09,
+   "end": 2273.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is precisely what they mean. What I am saying is what they mean. They mean that “it proceeded” does not mean “He brought it into existence.” It became manifest. Very good. “It proceeded,” in the language of the Noble Qur'an and in the language of the narrations (riwayat) of the Ahl al-Bayt (the Prophet's household), means that He disclosed Himself (tajalla), that is, He became manifest. That is why you find such emphasis on self-disclosure (tajalli) in the narrations of the Ahl al-Bayt.",
+   "terms": [
+    "صدر",
+    "التجلي",
+    "القرآن الكريم",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2273.09,
+   "end": 2277.09,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He disclosed Himself to His creation in His servants.”",
+   "terms": [
+    "تجلى لخلقه",
+    "عباده"
+   ]
+  },
+  {
+   "start": 2277.09,
+   "end": 2293.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He became manifest. Manifestation. What does it not mean? That He brought something into existence after it had been nonexistent. Where did this idea come to us from? It came to us from theology (kalam) and has created a problem for us to this very day, namely that nonexistence ('adam) is not a thing that could be brought into existence.",
+   "terms": [
+    "الظهور",
+    "الكلام",
+    "العدم",
+    "معدوما"
+   ]
+  },
+  {
+   "start": 2293.09,
+   "end": 2313.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then again, what exists cannot be annihilated. This too has created problems for us. What are we to do, then, about the blowing of the Trumpet (nafkh al-sur)? Is there annihilation or is there no annihilation? And how can what exists be annihilated? In any case…",
+   "terms": [
+    "الموجود",
+    "نفخ الصور",
+    "إعدام"
+   ]
+  },
+  {
+   "start": 2313.09,
+   "end": 2339.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And elucidating the loci of manifestation (mazahir) of the divine names and the lordly qualities, elucidating how the people of God Most High return, how they traverse the spiritual path (suluk), their spiritual struggles (mujahadat) and their ascetic exercises (riyadat), and elucidating the outcome of each of the works, acts and invocations (adhkar) in the abode of this world and the hereafter, as it is firmly established in reality itself (nafs al-amr). Its principles are knowledge of its definition and its benefit,” and so forth.",
+   "terms": [
+    "مظاهر الأسماء الإلهية",
+    "أهل الله",
+    "مجاهداتهم ورياضاتهم",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 2339.09,
+   "end": 2356.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, in light of what has gone before, the subject matter of this science and its questions have now become clear to us. Let us read some passages to establish whether this conception, or this conceptual principle (mabda' tasawwuri), is correct or incorrect. Turn with me to…",
+   "terms": [
+    "موضوع هذا العلم",
+    "مسائل هذا العلم",
+    "المبدأ التصوري"
+   ]
+  },
+  {
+   "start": 2356.09,
+   "end": 2370.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Page seventeen of the book Sharh Fusus al-Hikam. “The godly gnostic (al-'arif al-rabbani), al-Fayd al-Muqaddas, said in 'Ayn al-Yaqin…”",
+   "terms": [
+    "شرح فصوص الحكم",
+    "العارف الرباني",
+    "الفيض المقدس",
+    "عين اليقين"
+   ]
+  },
+  {
+   "start": 2370.09,
+   "end": 2389.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you see the expression? He is not the Most Holy Effusion (al-fayd al-aqdas). He is the Holy Effusion (al-fayd al-muqaddas). Very well. “The godly gnostic, al-Fayd al-Muqaddas, said in 'Ayn al-Yaqin, ‘You have already learned…’” There is a little overlap in the formulations. I shall explain where they overlap, but the intended meaning is clear.",
+   "terms": [
+    "الفيض الأقدس",
+    "الفيض المقدس",
+    "العارف الرباني",
+    "عين اليقين"
+   ]
+  },
+  {
+   "start": 2389.09,
+   "end": 2410.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“You have already learned that the existents of the world have no realities…” What we refer to as the existents, or as everything other than God, do they have realities or do they not? “They have no realities rooted in themselves apart from their being related to the One who brings them into existence.”",
+   "terms": [
+    "موجودات العالم",
+    "سوى الله",
+    "حقائق متأصلة",
+    "موجدها"
+   ]
+  },
+  {
+   "start": 2410.09,
+   "end": 2431.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This phrase, “related to the One who brings them into existence,” may immediately call to mind the meaning propounded by Sadr al-Muta'allihin, namely connective existence (al-wujud al-rabit). But what he is saying goes beyond that, as will become clear. This is what I have repeatedly said, that in these formulations there is sometimes a conflation of the connective existence propounded by Sadr al-Muta'allihin with the assumption of modes (tasha''un) and forms (tatawwur) propounded by the gnostic.",
+   "terms": [
+    "صدر المتألهين",
+    "الوجود الرابط",
+    "التشأن",
+    "التطور"
+   ]
+  },
+  {
+   "start": 2431.09,
+   "end": 2454.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unless we also reduce connective existence to what? To the assumption of modes and forms. In that case, there are no longer two approaches. “Apart from their being related to the One who brings them into existence, being dependent upon Him, and the like. They have no independent identity (huwiyya) apart from the identity of the One who brings them into existence and sustains them.”",
+   "terms": [
+    "الوجود الرابط",
+    "التشأن والتطور",
+    "هوية مستقلة",
+    "قيومها"
+   ]
+  },
+  {
+   "start": 2454.09,
+   "end": 2473.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So do we have one existence (wujud) or many? One existence, one reality. “And you have learned elsewhere that His acts, glory be to Him, and His effects, glory be to Him, are themselves the most beautiful names (al-asma' al-husna) and His inexhaustible words.”",
+   "terms": [
+    "وجود واحد",
+    "حقيقة واحدة",
+    "الأسماء الحسنى",
+    "كلماته التي لا تنفد"
+   ]
+  },
+  {
+   "start": 2473.09,
+   "end": 2488.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, this formulation is a gnostic formulation, correct according to the underlying principles. But what about the preceding formulations? They have a trace of connective existence about them, of the particle-like meaning (al-ma'na al-harfi), which is an existence, albeit a weak one, as opposed to nominal existence (al-wujud al-ismi).",
+   "terms": [
+    "عبارة عرفانية",
+    "الوجود الرابط",
+    "المعنى الحرفي",
+    "الوجود الاسمي"
+   ]
+  },
+  {
+   "start": 2488.09,
+   "end": 2505.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Which are inexhaustible with respect to their manifestations in differentiated detail, in accordance with which its attributes and perfections appear in multiple forms, distinct from one another.” Now, the clearest of these formulations is this last one.",
+   "terms": [
+    "الظهورات",
+    "وجه تفصيلي",
+    "صفاتها وكمالاتها",
+    "صور متعددة"
+   ]
+  },
+  {
+   "start": 2505.09,
+   "end": 2525.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And you have learned that the name (ism) is the Essence disclosing itself through one of the attributes and one of the determinations. Thus His very acts, glory be to Him, are His Essence determined by different determinations.”",
+   "terms": [
+    "الاسم",
+    "الذات المتجلي",
+    "الصفات",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 2525.09,
+   "end": 2539.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no longer an act standing over against what? Against the agent, such that we could say, “Here is one existence standing over against that other existence. Granted, this is an accidental, relational existence ('aradi rabiti), while that is what kind of existence? Substantial (jawhari).” No, no.",
+   "terms": [
+    "الفعل",
+    "الفاعل",
+    "وجود عرضي رابطي",
+    "وجود جوهري"
+   ]
+  },
+  {
+   "start": 2539.09,
+   "end": 2558.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to the wording. He says, “Thus His very acts, glory be to Him, are His Essence determined by different determinations.” But where do these determinations come from? “In respect of His manifestation in differentiated detail. Thus absolute existence (al-wujud al-mutlaq)…”",
+   "terms": [
+    "ذاته المتعينة",
+    "تعينات مختلفة",
+    "ظهوره التفصيلي",
+    "الوجود المطلق"
+   ]
+  },
+  {
+   "start": 2558.09,
+   "end": 2576.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This absoluteness (itlaq) does not mean subject to the condition of absoluteness. This is absoluteness as a designation (al-itlaq al-'unwani), not absoluteness as a qualifying condition (al-itlaq al-qaydi). Otherwise, as will come later… “Thus absolute existence discloses itself through a finite determination and becomes manifest in differentiated detail.”",
+   "terms": [
+    "الإطلاق العنواني",
+    "الإطلاق القيدي",
+    "الوجود المطلق",
+    "تعين متناه"
+   ]
+  },
+  {
+   "start": 2576.09,
+   "end": 2593.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Effects proceed from it in accordance with this manifestation, and so it becomes one creature among all creatures.” Has it now become clear what creation (khalq) means for them? It is the manifestation of that Essence through one of the determinations.",
+   "terms": [
+    "الآثار",
+    "الخلق",
+    "ظهور تلك الذات",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 2593.09,
+   "end": 2610.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And so it becomes one creature among all creatures. His names, glory be to Him, in relation to the world consist in this self-disclosure and manifestation.” That is one passage. A second passage, which we read to the brothers, is the statement of the Shaykh in al-Futuhat, right at the beginning.",
+   "terms": [
+    "أسماؤه",
+    "التجلي",
+    "الظهور",
+    "الفتوحات"
+   ]
+  },
+  {
+   "start": 2610.09,
+   "end": 2622.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “He is identical with everything in manifestation. He is not identical with things in their own essences. Rather, He is He, and things are things.”",
+   "terms": [
+    "عين كل شيء",
+    "الظهور",
+    "ذواتها"
+   ]
+  },
+  {
+   "start": 2622.09,
+   "end": 2648.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a third passage relevant here, a statement by Sadr al-Muta'allihin in Sharh al-Hidaya al-Athiriyya. In this modern edition, the Beirut edition, it is on pages 245 and 246. Our teacher, Shaykh Hasanzada, quotes it here from his commentary on al-Hidaya al-Athiriyya, the lithographed edition, page 209.",
+   "terms": [
+    "صدر المتألهين",
+    "شرح الهداية الأثيرية",
+    "شيخ حسن زاده",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 2648.09,
+   "end": 2665.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So for the brothers who have the lithographed edition, it is page 209, and for those who have this Beirut edition, pages 245 and 246. What does he say there? Pay attention to his wording. He says, “Sadr al-Muta'allihin said in his commentary on al-Hidaya…” Page twenty-two, marginal note number four.",
+   "terms": [
+    "الطبعة الحجرية",
+    "الطبعة البيروتية",
+    "صدر المتألهين",
+    "الهداية"
+   ]
+  },
+  {
+   "start": 2665.09,
+   "end": 2687.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “The second group, namely the Sufis who profess unity (ahl al-wahda), maintain that there is nothing in existence except the truly existent One (al-mawjud al-haqiqi), and that the world is nothing but His modes (shu'un), His manifestations,” and what else? “And His determinations.” That is all.",
+   "terms": [
+    "الصوفية",
+    "أهل الوحدة",
+    "الموجود الحقيقي",
+    "شؤونه وظهوراته وتعيناته"
+   ]
+  },
+  {
+   "start": 2687.09,
+   "end": 2703.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He then goes on to criticize and refute those who say that the Necessary Existent (al-wajib) is one thing and that creation is what? Another thing. No, he says. What is the world? The world is the modes. To put it another way, take the human soul (al-nafs al-insaniyya).",
+   "terms": [
+    "الواجب",
+    "الخلق",
+    "الشؤون",
+    "النفس الإنسانية"
+   ]
+  },
+  {
+   "start": 2703.09,
+   "end": 2717.09,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is its world? Its faculties (quwa), which are the modes of that soul, the faculties of that soul and the various forms assumed by that soul. The rest of the discussion will follow.",
+   "terms": [
+    "قواها",
+    "شؤون تلك النفس",
+    "تطورات تلك النفس"
+   ]
+  },
+  {
+   "start": 2717.09,
+   "end": 2719.09,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2719.09,
+   "end": 2720.09,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God…",
+   "terms": [
+    "اللهم"
+   ]
+  },
+  {
+   "start": 2720.09,
+   "end": 2723.09,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad…",
+   "terms": [
+    "اللهم صل على محمد"
+   ]
+  },
+  {
+   "start": 2723.09,
+   "end": 2766.98,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Closing music with sustained wordless male vocals]",
+   "terms": []
+  }
+ ]
+}
