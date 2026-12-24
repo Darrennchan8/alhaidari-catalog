@@ -1,0 +1,2184 @@
+{
+ "id": "8hE7NUvk3h0",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-24T05:37:43.988716Z",
+ "duration": 2805.82,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 718.663458,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T05:37:43.988716Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 718.663458,
+   "end": 1438.1807705,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T05:37:43.988716Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 1438.1807705,
+   "end": 2160.049083,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T05:37:43.988716Z",
+   "problem": null,
+   "segment_count": 59
+  },
+  {
+   "start": 2160.049083,
+   "end": 2805.82,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T05:37:43.988716Z",
+   "problem": null,
+   "segment_count": 38
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "…the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. From Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 58.0,
+   "end": 62.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 62.0,
+   "end": 80.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page 24 of the first volume of Sharh Fusus al-Hikam, our teacher, Shaykh Hasanzada, says, “The fact that reality (haqiqa), when conditioned by being shared (bi-shart al-shirka), is an intellectual, mentally posited matter (i'tibari) does not entail that it should likewise be so when taken without any condition (la bi-shart shay').",
+   "terms": [
+    "شرح فصوص الحكم",
+    "حسن زاده",
+    "بشرط الشركة",
+    "لا بشرط الشيء"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 90.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is therefore not an intellectual, existential attribute like necessity (wujub) and contingency (imkan) in the case of the necessary and the contingent respectively.”",
+   "terms": [
+    "الوجوب",
+    "الإمكان",
+    "الواجب",
+    "الممكن"
+   ]
+  },
+  {
+   "start": 90.0,
+   "end": 118.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion concerned whether existence (wujud), that is, the concept of existence, has an instance in its own right (misdaq bi-l-dhat) in extramental reality or whether it does not. This is the question they discuss under the heading of the primacy of existence (asalat al-wujud). The primacy of existence means that this concept in the mind has an instance in its own right in extramental reality.",
+   "terms": [
+    "الوجود",
+    "مفهوم الوجود",
+    "مصداق بالذات",
+    "أصالة الوجود"
+   ]
+  },
+  {
+   "start": 118.0,
+   "end": 143.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This sentence, namely his statement, “The fact that reality, when conditioned by being shared, is an intellectual matter,” appears to be an argument advanced by those who hold that existence is mentally posited (i'tibariyyat al-wujud). They sought to demonstrate that existence is a mentally posited matter. By what argument? By the following argument.",
+   "terms": [
+    "الحقيقة",
+    "بشرط الشركة",
+    "أمر عقلي",
+    "اعتبارية الوجود"
+   ]
+  },
+  {
+   "start": 143.0,
+   "end": 168.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence, when conditioned by being shared—and what is meant by the condition of being shared is the capacity to apply to many—is indisputably and undoubtedly a mentally posited matter. So what sort of matter is existence? A mentally posited matter.",
+   "terms": [
+    "الوجود",
+    "بشرط الشركة",
+    "قابلية الانطباق على كثيرين",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 168.0,
+   "end": 188.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In two sentences, what these people believe is this. He says that everyone accepts that existence conditioned by being shared, meaning the concept of existence capable of applying to many, that existence conditioned by being shared, meaning the capacity to apply to many…",
+   "terms": [
+    "مفهوم الوجود",
+    "بشرط الشركة",
+    "قابلية الانطباق"
+   ]
+  },
+  {
+   "start": 188.0,
+   "end": 206.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What sort of matter is this? There is no doubt that it is mentally posited. So what is existence? Something mentally posited. Now, in responding to this—whose argument is this? It is the argument of those who hold that existence is mentally posited.",
+   "terms": [
+    "الوجود",
+    "أمر اعتباري",
+    "استدلال"
+   ]
+  },
+  {
+   "start": 206.0,
+   "end": 223.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In response, al-Qaysari says that the fact that existence conditioned by being shared is mentally posited does not entail that every mode of existence (anha' al-wujud) is mentally posited.",
+   "terms": [
+    "القيصري",
+    "بشرط الشركة",
+    "أنحاء الوجود",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 223.0,
+   "end": 239.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We do not claim that existence conditioned by being shared is something real (haqiqi). What we claim is that existence taken without condition (la bi-shart) is what? It is what is real.",
+   "terms": [
+    "الوجود بشرط الشركة",
+    "الوجود لا بشرط",
+    "أمر حقيقي"
+   ]
+  },
+  {
+   "start": 239.0,
+   "end": 261.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Supposing that one of the individuals (afrad), or one of the instances (masadiq), namely existence conditioned by being shared, is mentally posited does not entail that every mode of existence, even existence taken without condition, must also be what? Mentally posited.",
+   "terms": [
+    "الأفراد",
+    "المصاديق",
+    "أنحاء الوجود",
+    "اللا بشرط"
+   ]
+  },
+  {
+   "start": 261.0,
+   "end": 276.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What this means—pay close attention—is that he has committed himself to holding that existence conditioned by being shared is what? Mentally posited. Hence he said, “It does not entail that it should likewise be so when taken without any condition.”",
+   "terms": [
+    "بشرط الشركة",
+    "أمر اعتباري",
+    "لا بشرط الشيء"
+   ]
+  },
+  {
+   "start": 276.0,
+   "end": 292.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that was the first argument, namely the argument of those seeking to establish that existence is mentally posited. And what is this the answer to? This is al-Qaysari's answer to their argument.",
+   "terms": [
+    "اعتبارية الوجود",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 292.0,
+   "end": 309.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here I shall make an observation and then enter into the discussion. On a number of occasions, you will find that philosophical inquiry in the writings of the mystics ('urafa') is insufficiently developed. Indeed, there is considerable confusion in it between…",
+   "terms": [
+    "البحث الفلسفي",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 309.0,
+   "end": 328.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…inquiries into quiddity (mahiyya) and what other inquiries? Philosophical inquiries. That is, inquiries concerning the properties of quiddity and inquiries concerning the properties of what? Philosophical concepts. This passage is one such instance.",
+   "terms": [
+    "الأبحاث الماهوية",
+    "الأبحاث الفلسفية",
+    "أحكام الماهية",
+    "المفاهيم الفلسفية"
+   ]
+  },
+  {
+   "start": 328.0,
+   "end": 348.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, when studying the philosophical discussions in the Fusus, you will truly appreciate the depth of philosophical inquiry in Transcendent Philosophy (al-hikma al-muta'aliya). I am not speaking of inquiries into mystical gnosis ('irfan). In mystical inquiry, these people are the very foundation and fountainhead of the discussions concerning the individual unity of existence (al-wahda al-shakhsiyya li-l-wujud).",
+   "terms": [
+    "الفصوص",
+    "الحكمة المتعالية",
+    "البحث العرفاني",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 348.0,
+   "end": 370.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when they undertake philosophical inquiry, you find the weakness quite apparent in much of what they say. This means that the philosophy on which they relied had not attained the depth of the philosophy we now possess in Transcendent Philosophy.",
+   "terms": [
+    "البحث الفلسفي",
+    "الفلسفة",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 370.0,
+   "end": 385.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We now have two points. First, the objection or argument of those who hold that existence is mentally posited. And whose response? Al-Qaysari's response to that, the commentator's response to it.",
+   "terms": [
+    "اعتبارية الوجود",
+    "القيصري",
+    "الشارح"
+   ]
+  },
+  {
+   "start": 385.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This proposition, “The fact that reality, when conditioned by being shared, is an intellectual matter”—this is one of the fundamental discussions connected with the natural universal (al-kulli al-tabi'i), with quiddities. For there is a debate among the leading scholars…",
+   "terms": [
+    "الحقيقة",
+    "بشرط الشركة",
+    "الكلي الطبيعي",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 400.0,
+   "end": 417.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…as to whether the natural universal exists in extramental reality or does not exist in extramental reality. You have studied this discussion in the Bidaya and the Nihaya. Some have argued that the natural universal does not exist in extramental reality. On what grounds?",
+   "terms": [
+    "الكلي الطبيعي",
+    "الخارج",
+    "البداية",
+    "النهاية"
+   ]
+  },
+  {
+   "start": 417.0,
+   "end": 437.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said, “Does the natural universal, when conditioned by the logical universal (al-kulli al-mantiqi), exist in extramental reality or does it not?” That is, does the nature (tabi'a), when conditioned by universality—and which universality? Logical universality—exist in extramental reality or does it not? It does not exist in extramental reality.",
+   "terms": [
+    "الكلي الطبيعي",
+    "الكلي المنطقي",
+    "الطبيعة",
+    "الكلية المنطقية"
+   ]
+  },
+  {
+   "start": 437.0,
+   "end": 450.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From that they inferred that quiddity does not exist—what does not exist? The natural universal does not exist in extramental reality. They were answered as follows. The response to this argument concerning the natural universal was…",
+   "terms": [
+    "الماهية",
+    "الكلي الطبيعي",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 450.0,
+   "end": 471.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said, “Yes, the natural universal conditioned by the universal, meaning the logical universal, that is, the capacity for application, does not exist in extramental reality. But it does not follow that the nature considered in itself (min haythu hiya hiya) likewise does not exist where? In extramental reality. There is no necessary connection between the two.”",
+   "terms": [
+    "الطبيعي",
+    "الكلي المنطقي",
+    "قابلية الانطباق",
+    "الطبيعة من حيث هي هي"
+   ]
+  },
+  {
+   "start": 471.0,
+   "end": 488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That very same argument, which pertains to quiddities, has now been introduced here in connection with what? With existence. It was said that reality conditioned by universality, that is, conditioned by being shared, is an intellectual matter. So what is reality? An intellectual matter.",
+   "terms": [
+    "الماهيات",
+    "الوجود",
+    "بشرط الكلية",
+    "بشرط الشركة"
+   ]
+  },
+  {
+   "start": 488.0,
+   "end": 504.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was his answer? He answered by saying that the fact that reality conditioned by being shared is an intellectual matter does not necessarily entail that reality taken without any condition is likewise what? An intellectual matter.",
+   "terms": [
+    "الحقيقة",
+    "بشرط الشركة",
+    "لا بشرط شيء",
+    "أمر عقلي"
+   ]
+  },
+  {
+   "start": 504.0,
+   "end": 519.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does this discussion concern? The natural universal. It has nothing to do with the question at hand. The evidence for what I am saying is what we shall subsequently hear from him. He himself states explicitly that this reality…",
+   "terms": [
+    "الكلي الطبيعي",
+    "محل الكلام",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 519.0,
+   "end": 540.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…if considered as a concept (mafhum), is mental in all its modes. If considered as an instance (misdaq), then in all its modes it is what? Extramental, whether it is conditioned by being shared, taken without condition, or conditioned by something (bi-shart shay').",
+   "terms": [
+    "مفهوم",
+    "مصداق",
+    "بشرط الشركة",
+    "بشرط شيء"
+   ]
+  },
+  {
+   "start": 540.0,
+   "end": 558.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And whether this conditioning by something means being conditioned by a particular thing or conditioned by everything, it is what? Something real. Hence, subsequently, we say that the unconditioned as the basis of division (al-la bi-shart al-maqsami) exists in extramental reality. That which is conditioned by the absence of anything else (bi-shart la), which is the station of absolute oneness (ahadiyya), exists in extramental reality.",
+   "terms": [
+    "بشرط شيء",
+    "اللا بشرط المقسمي",
+    "البشرط لا",
+    "مقام الأحدية"
+   ]
+  },
+  {
+   "start": 558.0,
+   "end": 571.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The unconditioned as a division (al-la bi-shart al-qismi), meaning that which is accompanied by all its effects, exists where? In extramental reality. The unconditioned, or that which is conditioned by something, accompanied by a particular thing, namely a particular determination, such as Zayd's existence, exists in extramental reality.",
+   "terms": [
+    "اللا بشرط القسمي",
+    "جميع الآثار",
+    "البشرط شيء",
+    "زيد"
+   ]
+  },
+  {
+   "start": 571.0,
+   "end": 587.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why, then, do you concede here that reality conditioned by being shared does not exist in extramental reality? No, it does exist in extramental reality. So you—pay close attention—if what you mean is the concept, the concept of existence, then in all its modes it does not exist where?",
+   "terms": [
+    "الحقيقة",
+    "بشرط الشركة",
+    "مفهوم الوجود",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 587.0,
+   "end": 606.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In extramental reality. Neither when conditioned by being shared, nor when taken without condition, nor when conditioned by something. And if what you mean is the instance, then this reality exists in extramental reality in all of what?",
+   "terms": [
+    "بشرط الشركة",
+    "لا بشرط",
+    "بشرط شيء",
+    "مصداق"
+   ]
+  },
+  {
+   "start": 606.0,
+   "end": 618.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In all its modes, whether it is conditioned by being shared, taken without condition, conditioned by something, and so forth.",
+   "terms": [
+    "أنحائها",
+    "بشرط الشركة",
+    "لا بشرط",
+    "بشرط شيء"
+   ]
+  },
+  {
+   "start": 618.0,
+   "end": 632.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, this argument that he has attributed to those who hold that existence is mentally posited confuses the properties of quiddity with the properties of what? With the properties of existence. I say, we had the argument of the proponent of the mentally posited character of existence…",
+   "terms": [
+    "اعتبارية الوجود",
+    "أحكام الماهية",
+    "أحكام الوجود"
+   ]
+  },
+  {
+   "start": 632.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…and we had al-Qaysari's response. The proponent's argument involves a confusion. As for al-Qaysari's response, it is what I have just said. If he means the concept, then it is all mentally posited. If he means the instance, then he himself says that it is all real. So here he accepts one of the two to the exclusion of the other. What does he mean?",
+   "terms": [
+    "القيصري",
+    "المفهوم",
+    "المصداق",
+    "اعتباري"
+   ]
+  },
+  {
+   "start": 650.0,
+   "end": 666.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that “it does not entail that it should be”—this is the response. I spoke first at the level of the argument. It involves a confusion between the properties of quiddity and the properties of what? The properties of the concept of existence. We have finished with that.",
+   "terms": [
+    "الاستدلال",
+    "أحكام الماهية",
+    "المفهوم الوجودي"
+   ]
+  },
+  {
+   "start": 666.0,
+   "end": 682.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we come to al-Qaysari's response. Is al-Qaysari's response sound or unsound? To answer, we ask al-Qaysari, “If what you mean is the concept of existence, then it makes no difference whether the concept of existence is conditioned by being shared or taken without condition. It is all mentally posited.”",
+   "terms": [
+    "القيصري",
+    "مفهوم الوجود",
+    "بشرط الشركة",
+    "لا بشرط"
+   ]
+  },
+  {
+   "start": 682.0,
+   "end": 700.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If what you mean is the instance of existence, again there is no difference. It is all real, whether conditioned by being shared or taken without condition. Yet he drew a distinction. That is, he distinguished between existence conditioned by being shared and existence taken without condition.",
+   "terms": [
+    "مصداق الوجود",
+    "الوجود بشرط الشركة",
+    "الوجود لا بشرط",
+    "حقيقي"
+   ]
+  },
+  {
+   "start": 700.0,
+   "end": 718.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this distinction made by al-Qaysari warranted or unwarranted? It is unwarranted. So we have two discussions here. The first is that the person advancing the argument has confused two things. The second is that al-Qaysari's response, too, fails to conform to the principle, because if what he means is the concept…",
+   "terms": [
+    "القيصري",
+    "التمييز",
+    "المستدل",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 718.66,
+   "end": 738.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as existence conditioned by being shared (bi-shart al-shirka) is a mental construct (i'tibari), what about existence taken without condition (la bi-shart)? It too is a mental construct. If he means the instance (misdaq), then just as the unconditioned that serves as the basis of division (la bi-shart maqsami) is real, what about existence conditioned by being shared? It too is real. Yet what did he say? What was his wording?",
+   "terms": [
+    "بشرط الشركة",
+    "اعتباري",
+    "المصداق",
+    "اللا بشرط المقسمي"
+   ]
+  },
+  {
+   "start": 738.66,
+   "end": 759.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Even if we concede that existence (wujud) conditioned by being shared is a mental construct, we do not concede that existence taken without condition is a mental construct.” This is precisely what we take issue with. He conceded the first but did not concede the second. We say that you must either concede that in both cases it is a mental construct or concede that in both cases it is what? Real.",
+   "terms": [
+    "الوجود",
+    "بشرط الشركة",
+    "لا بشرط",
+    "حقيقي"
+   ]
+  },
+  {
+   "start": 759.66,
+   "end": 786.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But to speak of the concept (mafhum) in one case and the instance in the other is untenable. Of course, you should be aware that he is speaking about the instance. Why? Because the discussion concerns the primacy of existence (asalat al-wujud) and whether existence is a mental construct (i'tibariyyat al-wujud). So what is he discussing? The instance. And in discussing the instance, he conceded that existence conditioned by being shared is a mental construct, whereas existence taken without condition is what? It is not a mental construct. Now, this is untenable. Is that clear now?",
+   "terms": [
+    "المفهوم",
+    "المصداق",
+    "أصالة الوجود",
+    "اعتبارية الوجود"
+   ]
+  },
+  {
+   "start": 786.66,
+   "end": 809.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the fact that the reality…” This is an argument advanced by those who hold that existence is a mental construct, meaning that this concept has no instance of its own, directly and in itself. “And the fact that the reality, conditioned by being shared, is an intellectual construct…”",
+   "terms": [
+    "الحقيقة",
+    "اعتبارية الوجود",
+    "مصداق له بالذات",
+    "أمرا عقليا اعتباريا"
+   ]
+  },
+  {
+   "start": 809.66,
+   "end": 827.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he has conceded that this is what? A mental construct. Yet subsequently, as we have indicated, on page forty-seven he says, “The reality of existence…” Turn with me to the last line of page forty-seven. He says,",
+   "terms": [
+    "أمر اعتباري",
+    "حقيقة الوجود"
+   ]
+  },
+  {
+   "start": 827.66,
+   "end": 847.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“When the reality of existence is taken on condition that nothing be with it, it is what the masters call the station of absolute oneness (al-martaba al-ahadiyya).” And it is called this and that. “And when it is taken…” On page fifty-one, “And when it is taken on condition of something (bi-shart shay'), then either…”",
+   "terms": [
+    "حقيقة الوجود",
+    "المرتبة الأحدية",
+    "بشرط شيء"
+   ]
+  },
+  {
+   "start": 847.66,
+   "end": 868.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is taken on condition of all the things necessarily entailed by it, both universal and particular, in which case it is the divine station (al-martaba al-ilahiyya).” This is being conditioned by something. This is being conditioned by being shared. “And this station…” and so on. “And when it is taken neither on condition of something nor on condition of the absence of anything,” what is it? “It is the hidden identity (al-huwiyya al-ghaybiyya).”",
+   "terms": [
+    "المرتبة الإلهية",
+    "بشرط الشركة",
+    "بشرط لا شيء",
+    "الهوية الغيبية"
+   ]
+  },
+  {
+   "start": 868.66,
+   "end": 890.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he believes that when the reality itself is under consideration, all its modes are what? They exist in extramental reality. Why, then, do you distinguish here between being conditioned by being shared and being taken without condition? If it is the concept, it is a mental construct throughout. If it is the instance, what is it throughout? It is real throughout. So drawing a distinction between the two is out of place.",
+   "terms": [
+    "الحقيقة",
+    "الخارج",
+    "المفهوم",
+    "المصداق"
+   ]
+  },
+  {
+   "start": 890.66,
+   "end": 907.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the fact that the reality, conditioned by being shared, is an intellectual construct does not entail that, when taken without any condition, it is likewise.” That is, it need not be a mental construct. Indeed, it cannot be a mental construct. It is real. “Thus it is not…” The conclusion he draws, the conclusion he wishes to state, is this.",
+   "terms": [
+    "بشرط الشركة",
+    "أمرا عقليا اعتباريا",
+    "لا بشرط الشيء",
+    "حقيقي"
+   ]
+  },
+  {
+   "start": 907.66,
+   "end": 927.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus existence is not…” Which existence? This one individual existence (al-wujud al-wahid al-shakhsi), you see, not one of the stations. For what did we say? Do we have multiple existences or one existence? One existence, according to the doctrine of individual unity (al-wahda al-shakhsiyya). Always keep the subject matter of theoretical mystical gnosis ('irfan nazari) firmly in mind.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "الوحدة الشخصية",
+    "العرفان النظري",
+    "المراتب"
+   ]
+  },
+  {
+   "start": 927.66,
+   "end": 950.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In theoretical mystical gnosis, suppose they use the expression “existences,” or suppose they use the expression “existent things.” They do so to conform to and resemble the terminology of philosophy. Otherwise, in actual fact, when someone says “existences,” what does he mean? This one existence, which has stations, which has what? Which has manifestations (mazahir), which has modes (shu'un) and transformations (tatawwurat).",
+   "terms": [
+    "وجودات",
+    "موجودات",
+    "مظاهر",
+    "شؤون وتطورات"
+   ]
+  },
+  {
+   "start": 950.66,
+   "end": 966.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus existence is not…” This one individual existence. “Thus existence is not an intellectual attribute of an existential nature,” such as what? “Such as necessity (wujub) and contingency (imkan) in relation to the necessary and the contingent respectively.”",
+   "terms": [
+    "صفة عقلية وجودية",
+    "الوجوب",
+    "الإمكان",
+    "الواجب والممكن"
+   ]
+  },
+  {
+   "start": 966.66,
+   "end": 985.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a discussion we shall not enter into here. We have already examined it at length in our study of al-Asfar. Are contingency and necessity two intellectual matters or two extramental matters? The prevailing view, as you have read in al-Manzuma and elsewhere, is that they are philosophical secondary intelligibles (ma'qulat thaniya falsafiyya).",
+   "terms": [
+    "الأسفار",
+    "الإمكان والوجوب",
+    "المنظومة",
+    "معقولات ثانية فلسفية"
+   ]
+  },
+  {
+   "start": 985.66,
+   "end": 1004.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With philosophical secondary intelligibles, the subject's being qualified by them (ittisaf) occurs in extramental reality, but where does their occurrence as attributes ('urud) take place? In the mind. What does occurrence as an attribute in the mind mean? It means that this predicate (mahmul), insofar as it is a predicate, does not exist in extramental reality. So what are these things? They are nonexistent in extramental reality.",
+   "terms": [
+    "الاتصاف",
+    "العروض",
+    "المحمول",
+    "أمور عدمية"
+   ]
+  },
+  {
+   "start": 1004.66,
+   "end": 1026.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here too he is following that approach, namely that contingency and necessity are what sort of things? Things that are nonexistent in extramental reality. Yet the more exact view, as we explained at length in our study of the first volume of al-Asfar, the precise view of Sadr al-Muta'allihin, is that it is inconceivable for these things to be nonexistent in extramental reality.",
+   "terms": [
+    "الإمكان والوجوب",
+    "الأمور العدمية",
+    "الأسفار",
+    "صدر المتألهين"
+   ]
+  },
+  {
+   "start": 1026.66,
+   "end": 1047.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the contrary, they are positive realities where? In extramental reality. For Sadr al-Muta'allihin, followed by Sayyid al-Tabataba'i and a number of other discerning scholars, says, “We cannot conceive of the subject's being qualified by an attribute in one realm and the occurrence of that attribute in another realm.” The qualification and the occurrence of the attribute must take place where? Within one and the same domain.",
+   "terms": [
+    "أمور وجودية",
+    "صدر المتألهين",
+    "السيد الطباطبائي",
+    "الاتصاف والعروض"
+   ]
+  },
+  {
+   "start": 1047.66,
+   "end": 1069.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the qualification is extramental, where does the attribute occur? In extramental reality. If the qualification is in the mind, where does the attribute occur? In the mind. Accordingly, on this basis, intelligibles (ma'qulat) fall into two classes. There are intelligibles for which both the occurrence of the attribute and the qualification are extramental, and in the second class, what are the occurrence and the qualification? Mental.",
+   "terms": [
+    "الاتصاف",
+    "العروض",
+    "المعقولات",
+    "ذهني"
+   ]
+  },
+  {
+   "start": 1069.66,
+   "end": 1091.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those for which the occurrence of the attribute and the qualification are exclusively mental are the logical intelligibles (ma'qulat mantiqiyya). Those for which the occurrence and the qualification are extramental fall into two classes. If this attribute, that is, the predicate, has an individual (fard) in extramental reality, it is a primary intelligible (ma'qul awwali).",
+   "terms": [
+    "المعقولات المنطقية",
+    "العارض",
+    "فرد",
+    "معقول أولي"
+   ]
+  },
+  {
+   "start": 1091.66,
+   "end": 1109.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it has an instance in extramental reality, it is a secondary intelligible of what kind? Philosophical. Thus there is no difference between primary intelligibles and philosophical secondary intelligibles with respect to the occurrence of the attribute and the qualification. In both cases, where do the occurrence and the qualification take place? In extramental reality.",
+   "terms": [
+    "مصداق",
+    "معقول ثان فلسفي",
+    "المعقولات الأولية",
+    "العروض والاتصاف"
+   ]
+  },
+  {
+   "start": 1109.66,
+   "end": 1128.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The difference between them, however, is that primary intelligibles have an individual in extramental reality. That is, there is an identity of quiddity (ittihad mahawi). Philosophical intelligibles, however, have no extramental individual. What do they have instead? An instance. We have already distinguished between an individual and an instance in our study of al-Nihaya.",
+   "terms": [
+    "المعقولات الأولية",
+    "اتحاد ماهوي",
+    "الفرد",
+    "المصداق"
+   ]
+  },
+  {
+   "start": 1128.66,
+   "end": 1146.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Again, this is based on the usage current in the writings of the philosophers. “Such as necessity and contingency in relation to the necessary and the contingent respectively.” Very well. Full stop. At this point he has finished explaining some of the negative attributes (sifat salbiyya) of this one individual existence.",
+   "terms": [
+    "الوجوب والإمكان",
+    "الواجب والممكن",
+    "الصفات السلبية",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1146.66,
+   "end": 1169.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Namely, it is neither extramental existence nor mental existence. It is neither absolute nor conditioned, neither universal nor particular, neither general nor specific. It is neither one by virtue of a unity superadded to it nor many. It is neither an accident ('arad) nor a substance (jawhar), nor is it a mental construct.",
+   "terms": [
+    "الوجود الخارجي",
+    "الوجود الذهني",
+    "الوحدة الزائدة",
+    "عرض ولا جوهر"
+   ]
+  },
+  {
+   "start": 1169.66,
+   "end": 1194.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, what does he begin to do? To explain some of the affirmative determinations (ahkam thubutiyya) of this reality. He says, “And it…” To what does this pronoun refer? To this one individual existence. “And it is the most general of all things by virtue of its all-encompassing scope and its extension over quiddities (mahiyyat).”",
+   "terms": [
+    "الأحكام الثبوتية",
+    "الوجود الواحد الشخصي",
+    "انبساطه",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 1194.66,
+   "end": 1216.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, when he says here, “over quiddities,” it will subsequently become clear that what he means is not quiddity (mahiyya) as opposed to what? As opposed to the concept. No, no, no. What he means is that everything to which the term “thing” applies is encompassed by what? By this one individual existence.",
+   "terms": [
+    "الماهيات",
+    "الماهية",
+    "المفهوم",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1216.66,
+   "end": 1233.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does anything, then, fall outside this one individual existence and stand over against it, even in a vertically subordinate relation (tulan), or is there no such thing? There is no such thing. And herein lies the distinction between the theory of the individual unity of existence (wahdat al-wujud al-shakhsiyya) and the theories of the philosophers and the theologians.",
+   "terms": [
+    "الواحد الشخصي",
+    "طولا",
+    "وحدة الوجود الشخصية",
+    "المتكلمين"
+   ]
+  },
+  {
+   "start": 1233.66,
+   "end": 1258.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For philosophers and theologians generally have held that, over against the existence of the Necessary Being (al-wajib), there is what? Another existence. Granted, this other existence is vertically subordinate to whose existence? To the existence of the Necessary Being. What does that mean? It means that it is an effect (ma'lul) of it, even if only in the sense of purely relational existence (al-wujud al-harfi). But it is an existence.",
+   "terms": [
+    "وجود الواجب",
+    "وجود آخر",
+    "معلول",
+    "الوجود الحرفي"
+   ]
+  },
+  {
+   "start": 1258.66,
+   "end": 1277.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for these people, do they believe that an existence stands over against it, even in a vertically subordinate relation, or that none does? That would make no sense on the basis of the individual unity of existence. We have only what? Only one existence, which occurs as an attribute of all things and is none of them. He says,",
+   "terms": [
+    "الوحدة الشخصية للوجود",
+    "وجود واحد",
+    "يعرض على جميع الأشياء"
+   ]
+  },
+  {
+   "start": 1277.66,
+   "end": 1282.66,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1282.66,
+   "end": 1301.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it is the most general of all things by virtue of its all-encompassing scope and its extension over quiddities, to the point that…” This existence, that is. “To the point that it occurs as an attribute even of the concept of absolute nonexistence (al-'adam al-mutlaq) and relative nonexistence (al-'adam al-mudaf).”",
+   "terms": [
+    "انبساطه",
+    "الماهيات",
+    "العدم المطلق",
+    "العدم المضاف"
+   ]
+  },
+  {
+   "start": 1301.66,
+   "end": 1324.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Correct the wording in your texts. “To the point that it occurs as an attribute of the concept of absolute and relative nonexistence.” It does not read “of the concept of the nonexistence of the absolute.” That makes no sense at all. Absolute nonexistence too has what occurring as its attribute? This existence encompasses it.",
+   "terms": [
+    "مفهوم العدم المطلق والمضاف",
+    "عدم المطلق",
+    "العدم المطلق",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1324.66,
+   "end": 1343.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How so? He says that the proof is that you yourself say that absolute nonexistence is different from relative nonexistence. Now, if it had no mode of existence and no share in existence, could one thing be distinguished from another or could it not?",
+   "terms": [
+    "العدم المطلق",
+    "العدم المضاف",
+    "نحو من الوجود",
+    "حظ من الوجود"
+   ]
+  },
+  {
+   "start": 1343.66,
+   "end": 1360.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no distinction among nonexistences insofar as they are nonexistence. If a distinction arises, then by virtue of what does it arise? By virtue of something else, namely existence. That is why you yourself say that absolute nonexistence is different from what? Relative nonexistence.",
+   "terms": [
+    "الأعدام",
+    "التميز",
+    "العدم المطلق",
+    "العدم المضاف"
+   ]
+  },
+  {
+   "start": 1360.66,
+   "end": 1378.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then you say that absolute nonexistence is one. Is relative nonexistence one or multiple? These are determinations of absolute and relative nonexistence. You say that absolute nonexistence is one, whereas relative nonexistence is what? Multiple, corresponding to the multiplicity of the things to which it is related, to the multiplicity of the positive properties (malakat) to which it is related.",
+   "terms": [
+    "العدم المطلق",
+    "العدم المضاف",
+    "المضاف إليه",
+    "الملكات"
+   ]
+  },
+  {
+   "start": 1378.66,
+   "end": 1396.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then you say that absolute nonexistence is impossible (mumtani'). Why? Because once a single existence is realized, does absolute nonexistence still obtain or does it not? And our premise is that this existence is necessary. What, then, must absolute nonexistence be?",
+   "terms": [
+    "العدم المطلق",
+    "ممتنع",
+    "تحقق وجود واحد",
+    "واجب"
+   ]
+  },
+  {
+   "start": 1396.66,
+   "end": 1415.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If existence is realized by way of necessity, what must absolute nonexistence be? Impossible. If existence is contingent, then what about absolute nonexistence? This nonexistence, the nonexistence of the contingent being, can be removed, and absolute nonexistence would then be realized.",
+   "terms": [
+    "الوجوب",
+    "الإمكان",
+    "عدم الممكن",
+    "العدم المطلق"
+   ]
+  },
+  {
+   "start": 1415.66,
+   "end": 1438.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if existence is necessary, what does that mean for the realization of absolute nonexistence? It would be intrinsically impossible (mumtani' bi-l-dhat). Hence one of the determinations of absolute nonexistence is that it is intrinsically impossible. As for relative nonexistence, one of its determinations is what? It is not impossible. Rather, it is possible. He says…",
+   "terms": [
+    "العدم المطلق",
+    "ممتنع بالذات",
+    "العدم المضاف",
+    "ممكن"
+   ]
+  },
+  {
+   "start": 1438.18,
+   "end": 1457.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Such that the concept of absolute nonexistence (al-'adam al-mutlaq) and relative nonexistence (al-'adam al-mudaf) presents itself in the mind when the two are conceived.” “When the two are conceived.” It is not “when the two are conceived for that reason.” This “for that reason” begins the following sentence. There should be a comma here, after “when the two are conceived.”",
+   "terms": [
+    "العدم المطلق",
+    "العدم المضاف",
+    "الذهن",
+    "تصورهما"
+   ]
+  },
+  {
+   "start": 1457.18,
+   "end": 1474.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This reveals that our master and teacher, Shaykh Hasanzada (may God preserve him), must have entrusted this to someone who had it printed, my dear friend, without his having reviewed it or even seen it. Otherwise, had he seen these errors, I know how meticulous our teacher Hasanzada is. Errors like these would never escape his notice, nor would he pass over them hastily.",
+   "terms": [
+    "شيخ حسن زاده"
+   ]
+  },
+  {
+   "start": 1474.18,
+   "end": 1484.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Further evidence of this is provided by some erroneous marginal notes that I shall point out later, as well as quotations from various places that, when I consult the sources, I find to be fundamentally incorrect.",
+   "terms": [
+    "الحواشي",
+    "المصادر"
+   ]
+  },
+  {
+   "start": 1484.18,
+   "end": 1500.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Such that absolute nonexistence and relative nonexistence,” or “and the relative,” “present themselves in the mind when the two are conceived.” A comma. “For that reason, reason ('aql) judges the two to be distinct from one another.”",
+   "terms": [
+    "العدم المطلق",
+    "العدم المضاف",
+    "العقل",
+    "الامتياز"
+   ]
+  },
+  {
+   "start": 1500.18,
+   "end": 1519.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When reason conceives of absolute nonexistence and relative nonexistence, what judgment does it then make? It judges that this is different from that. Yet there is no distinction among nonexistences insofar as they are nonexistence. Where, then, did this differentiation come from? It did not come from nonexistence, even though both are nonexistence. Absolute nonexistence and relative nonexistence are both nonexistence.",
+   "terms": [
+    "العقل",
+    "العدم المطلق",
+    "العدم المضاف",
+    "الأعدام"
+   ]
+  },
+  {
+   "start": 1519.18,
+   "end": 1537.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what it means to say that that existence (wujud) encompasses what? Of course, when I say that it encompasses nonexistence, do not imagine that I mean nonexistence by common predication (al-haml al-sha'i'). What sort of nonexistence is this? It is nonexistence by primary predication (al-haml al-awwali), meaning the concept of nonexistence.",
+   "terms": [
+    "الوجود",
+    "الحمل الشائع",
+    "الحمل الأولي",
+    "مفهوم العدم"
+   ]
+  },
+  {
+   "start": 1537.18,
+   "end": 1548.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have repeatedly mentioned that the concept of nonexistence is nonexistence by primary predication. But what is it by common predication? A concept that exists in the mind. Thus, by common predication, it is existence.",
+   "terms": [
+    "مفهوم العدم",
+    "الحمل الأولي",
+    "الحمل الشائع",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 1548.18,
+   "end": 1564.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he says, “Such that it presents itself,” do not immediately understand “absolute nonexistence presents itself” to mean nonexistence by what predication? Nonexistence by common predication. That is why he also said, “The concept of absolute nonexistence and of what kind of nonexistence presents itself?” Relative nonexistence.",
+   "terms": [
+    "العدم المطلق",
+    "الحمل الشائع",
+    "مفهوم العدم",
+    "العدم المضاف"
+   ]
+  },
+  {
+   "start": 1564.18,
+   "end": 1578.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For that reason, reason judges the two,” meaning absolute and relative nonexistence, “to be distinct from one another,” that is, absolute nonexistence from relative nonexistence, “and judges one of them to be impossible and the other possible.”",
+   "terms": [
+    "العقل",
+    "الامتياز",
+    "الامتناع",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 1578.18,
+   "end": 1593.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is another of the determinations of absolute nonexistence, namely that absolute nonexistence is impossible. And what about relative nonexistence? It is possible. The terms and their corresponding predicates are presented in the same order (al-laff wa-l-nashr al-murattab). Now, why is relative nonexistence possible?",
+   "terms": [
+    "العدم المطلق",
+    "العدم المضاف",
+    "اللف والنشر المرتب",
+    "ممكن"
+   ]
+  },
+  {
+   "start": 1593.18,
+   "end": 1608.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The phrase “For everything that is possible” gives the reason why relative nonexistence is possible. “For everything whose existence is possible, its nonexistence is also possible.”",
+   "terms": [
+    "العدم المضاف",
+    "ممكن وجوده",
+    "ممكن عدمه"
+   ]
+  },
+  {
+   "start": 1608.18,
+   "end": 1620.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For a contingent being (mumkin) is that whose relation to existence and nonexistence is equal. That is, existence is not necessary for it, otherwise it could never be characterized by nonexistence. Nor is nonexistence necessary for it, otherwise it could never be characterized by what? By existence.",
+   "terms": [
+    "الممكن",
+    "الوجود",
+    "العدم",
+    "ضروري"
+   ]
+  },
+  {
+   "start": 1620.18,
+   "end": 1633.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And other determinations besides these.” Among the other determinations is that absolute nonexistence is one, whereas relative nonexistence is what? Many. This was the first affirmative determination. The second affirmative determination is as follows.",
+   "terms": [
+    "الأحكام",
+    "العدم المطلق",
+    "العدم المضاف",
+    "الحكم الإيجابي"
+   ]
+  },
+  {
+   "start": 1633.18,
+   "end": 1652.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is more manifest than anything else in respect of its realization (tahaqquq) and its actual being (inniyya).” “It is more manifest than anything else in respect of its realization and its actual being, so much so that it has been said of it that it is self-evident (badihi).”",
+   "terms": [
+    "تحققا",
+    "إنية",
+    "بديهي"
+   ]
+  },
+  {
+   "start": 1652.18,
+   "end": 1668.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no doubt that a human being believes in what? This is what is expressed in philosophy (hikma) by saying that reality is what? Something self-evident. Of course, when he speaks of existence here, my dear friend, he does not mean existence as opposed to quiddity (mahiyya). What does he mean here? Reality.",
+   "terms": [
+    "الحكمة",
+    "الواقعية",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1668.18,
+   "end": 1682.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that this reality is the most manifest of all things. It is hidden from no one. Now, what is the true nature of this reality? Is it existence or quiddity? That is a matter for investigation. Is this existence one or multiple? That is a matter for investigation.",
+   "terms": [
+    "الواقعية",
+    "حقيقتها",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1682.18,
+   "end": 1698.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he said, “And it is more hidden than all things in respect of its quiddity and its true nature.” The very fact of its realization is beyond doubt. Something exists. There is an existent reality.",
+   "terms": [
+    "ماهية",
+    "حقيقة",
+    "تحققها",
+    "حقيقة موجودة"
+   ]
+  },
+  {
+   "start": 1698.18,
+   "end": 1707.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what is this reality? “And its innermost essence (kunh) is hidden in the extreme.”",
+   "terms": [
+    "الحقيقة",
+    "كنهه",
+    "الخفاء"
+   ]
+  },
+  {
+   "start": 1707.18,
+   "end": 1718.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the first sentence does not mean that “its concept is among the best known of things.” The discussion here does not concern the concept. Do not imagine that this is an allusion to the philosopher al-Sabzawari, as some of the marginal commentators have suggested. No!",
+   "terms": [
+    "المفهوم",
+    "الحكيم السبزواري",
+    "المحشين"
+   ]
+  },
+  {
+   "start": 1718.18,
+   "end": 1726.18,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "There, the philosopher al-Sabzawari says, “Its concept is among the best known of things, and its innermost essence,” what about it? “Is hidden in the extreme.”",
+   "terms": [
+    "الحكيم السبزواري",
+    "مفهومه",
+    "كنهه",
+    "الخفاء"
+   ]
+  },
+  {
+   "start": 1726.18,
+   "end": 1741.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he does not mean the concept, but its referent (misdaq). What does the entire discussion here concern? The referent. He says that there is no doubt that this reality is realized. But what is its true nature, its innermost essence? What is its quiddity? Its innermost essence is unknown. We do not know it.",
+   "terms": [
+    "المفهوم",
+    "المصداق",
+    "ماهيتها",
+    "مجهول الكنه"
+   ]
+  },
+  {
+   "start": 1741.18,
+   "end": 1754.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is perfectly natural that we do not know it. Why? Because it is the reality of what? It is the reality of the Necessary Being (al-wajib), glorified and exalted is He. Everything other than Him consists of His manifestations (mazahir), nothing else. How could we possibly apprehend His true nature and His innermost essence?",
+   "terms": [
+    "الواجب",
+    "مظاهره",
+    "حقيقته",
+    "كنهه"
+   ]
+  },
+  {
+   "start": 1754.18,
+   "end": 1758.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O You whom none knows for what He is except He Himself!”",
+   "terms": [
+    "يا من لا يعرف ما هو إلا هو"
+   ]
+  },
+  {
+   "start": 1758.18,
+   "end": 1772.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And is this existence supposed to be one or multiple? It is one. Well then, none knows what He is except He Himself. “It is more manifest than anything else in respect of its realization and its actual being.” So he does not say that it is more manifest conceptually, such that you could relate it to the words of the philosopher al-Sabzawari.",
+   "terms": [
+    "الوجود",
+    "تحققا",
+    "إنية",
+    "الحكيم السبزواري"
+   ]
+  },
+  {
+   "start": 1772.18,
+   "end": 1787.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There the statement is, “Its concept is among the best known of things.” Here he says, “The most manifest of all things in respect of its realization and its actual being.” Thus, this concerns the extramental referent (al-misdaq al-khariji). “So much so that it has been said of it that its realization is self-evident.”",
+   "terms": [
+    "مفهومه",
+    "تحققا",
+    "إنية",
+    "المصداق الخارجي"
+   ]
+  },
+  {
+   "start": 1787.18,
+   "end": 1802.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no doubt that this existence is what? It necessarily exists. As for the statement, “And it is more hidden than all things in respect of its quiddity and its true nature,” how truly the most knowledgeable of all creatures spoke when he said in his supplication,",
+   "terms": [
+    "الوجود",
+    "ماهية",
+    "حقيقة",
+    "أعلم الخلق"
+   ]
+  },
+  {
+   "start": 1802.18,
+   "end": 1807.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“We have not known You as You deserve to be known.”",
+   "terms": [
+    "ما عرفناك حق معرفتك"
+   ]
+  },
+  {
+   "start": 1807.18,
+   "end": 1817.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But, Shaykh, we are talking about this existence. What has taken us to the Necessary Being? He would say, well, the Necessary Being is existence, and existence is the Necessary Being. We do not have two existences.",
+   "terms": [
+    "الوجود",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 1817.18,
+   "end": 1830.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not let this objection occur to you. What are we discussing? Existence and the fact that it is one. And this discussion of “We have not known You as You deserve to be known” relates to what? To divine unity (tawhid). So what connection is there between the two?",
+   "terms": [
+    "الوجود",
+    "ما عرفناك حق معرفتك",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 1830.18,
+   "end": 1844.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that those who maintain individual unity (al-wahda al-shakhsiyya), do they recognize another existence alongside His existence, or do they not? They do not. This existence, whose referent is the Necessary Being, glorified and exalted is He, has neither a second nor a partner.",
+   "terms": [
+    "الوحدة الشخصية",
+    "الوجود",
+    "مصداقه",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 1844.18,
+   "end": 1857.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as existence has no second, the Necessary Being has no what? He has no second. Very well. Here, in the marginal note to which I referred, what does he say?",
+   "terms": [
+    "الوجود",
+    "الواجب",
+    "الحاشية"
+   ]
+  },
+  {
+   "start": 1857.18,
+   "end": 1871.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does our master and teacher say in the marginal note? He says, “In Bihar al-Anwar, volume 69, page 292.” Now, what would someone reading a marginal note like this understand? Where would he think this narration (riwaya) is found? In al-Bihar.",
+   "terms": [
+    "الحاشية",
+    "بحار الأنوار",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1871.18,
+   "end": 1875.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come with me to al-Bihar, page 292.",
+   "terms": [
+    "البحار"
+   ]
+  },
+  {
+   "start": 1875.18,
+   "end": 1879.18,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pages turning]",
+   "terms": []
+  },
+  {
+   "start": 1879.18,
+   "end": 1886.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Then the aforementioned shaykh (may God elevate his rank) said,” until he comes to the words, “And sufficient in this regard is the saying of the master of humankind,",
+   "terms": [
+    "الشيخ المتقدم",
+    "سيد البشر"
+   ]
+  },
+  {
+   "start": 1886.18,
+   "end": 1888.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "‘We have not known You as You deserve to be known.’”",
+   "terms": [
+    "ما عرفناك حق معرفتك"
+   ]
+  },
+  {
+   "start": 1888.18,
+   "end": 1895.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is this a narration, or is it a statement by the aforementioned shaykh? Well?",
+   "terms": [
+    "رواية",
+    "الشيخ المتقدم"
+   ]
+  },
+  {
+   "start": 1895.18,
+   "end": 1897.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The shaykh's statement.",
+   "terms": [
+    "الشيخ"
+   ]
+  },
+  {
+   "start": 1897.18,
+   "end": 1909.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not a narration. Someone is quoting one of the shaykhs. It does not matter who he is at present. He quotes him as saying, “As it occurs in the words of whom? The master of humankind.” Does that make this a source for the narration?",
+   "terms": [
+    "رواية",
+    "الشيوخ",
+    "سيد البشر",
+    "مصدر الرواية"
+   ]
+  },
+  {
+   "start": 1909.18,
+   "end": 1923.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see, this is why I said that, in my personal judgment, our master and teacher did not review this. Otherwise, this would imply that it is a narration, whereas the brothers should know that to this day it has yet to be established that this is a narration.",
+   "terms": [
+    "الرواية",
+    "شيخنا الأستاذ"
+   ]
+  },
+  {
+   "start": 1923.18,
+   "end": 1930.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, “We have not worshipped You as You deserve to be worshipped” occurs in the words of Imam al-Sajjad in al-Sahifa al-Sajjadiyya.",
+   "terms": [
+    "ما عبدناك حق عبادتك",
+    "الإمام السجاد",
+    "الصحيفة السجادية"
+   ]
+  },
+  {
+   "start": 1930.18,
+   "end": 1942.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for “We have not known You as You deserve to be known,” whose transmitted reports does this belong to? Those of the gnostics ('urafa'). Its chain of transmission (sanad) is with them. We have not seen its chain of transmission. God willing, if we find its chain of transmission, we shall discuss it.",
+   "terms": [
+    "ما عرفناك حق معرفتك",
+    "مرويات العرفاء",
+    "سندها"
+   ]
+  },
+  {
+   "start": 1942.18,
+   "end": 1953.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, this is one of the reports transmitted by the gnostics. What sort of chain of transmission does it have? A gnostic one, among the gnostics. To this very day, it has no chain of transmission in our books. In any event,",
+   "terms": [
+    "مرويات العرفاء",
+    "سندها عرفاني",
+    "السند"
+   ]
+  },
+  {
+   "start": 1953.18,
+   "end": 1967.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he said, “We have not known You as You deserve to be known.” Now, this is a subject of discussion among the eminent scholars. The gnostics approached it from a particular angle, on the assumption that it is a narration, one with a gnostic chain of transmission too. Thus they came to discuss the phrase “Ma 'arafnaka haqqa ma'rifatik.”",
+   "terms": [
+    "ما عرفناك حق معرفتك",
+    "العرفاء",
+    "رواية",
+    "سندها عرفاني"
+   ]
+  },
+  {
+   "start": 1967.18,
+   "end": 1978.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this ma a negative particle (ma nafiya) or a relative pronoun (ma mawsula), in which case what follows would be the predicate, giving the sense, “What we have known of You is the knowledge You deserve”? They have a lengthy discussion of this here, my dear friend. But as I said, its chain of transmission is a gnostic one.",
+   "terms": [
+    "ما نافية",
+    "موصولة",
+    "خبر",
+    "سندها عرفاني"
+   ]
+  },
+  {
+   "start": 1978.18,
+   "end": 1988.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. “Nothing is realized in the intellect or in the external world except through it.” Ah, a new discussion.",
+   "terms": [
+    "العقل",
+    "الخارج",
+    "يتحقق"
+   ]
+  },
+  {
+   "start": 1988.18,
+   "end": 1991.18,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause, papers rustling]",
+   "terms": []
+  },
+  {
+   "start": 1991.18,
+   "end": 2009.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This expression, “Nothing is realized in the external world or in the intellect except through it,” I think has become clear from the preceding discussions. We said that this existence is neither extramental (khariji) nor what? Mental (dhihni).",
+   "terms": [
+    "الخارج",
+    "العقل",
+    "الوجود",
+    "ذهني"
+   ]
+  },
+  {
+   "start": 2009.18,
+   "end": 2024.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, extramentality and mentality are two of its kinds and two of its degrees (maratib). So this is correct. Nothing is realized in the external world, which is one of its degrees,",
+   "terms": [
+    "الخارجية",
+    "الذهنية",
+    "أنواعه",
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 2024.18,
+   "end": 2035.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or in the intellect, in knowledge, call it what you will, or in the mind, without itself being what? One of its degrees. The question that arises is this.",
+   "terms": [
+    "العقل",
+    "العلم",
+    "الذهن",
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 2035.18,
+   "end": 2052.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are these two degrees, namely the external world and the intellect, realized only through it by way of emanation (sudur), or are they realized only through it by way of manifestation (zuhur)? Which of the two?",
+   "terms": [
+    "الخارج",
+    "العقل",
+    "صدورا",
+    "ظهورا"
+   ]
+  },
+  {
+   "start": 2052.18,
+   "end": 2067.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as this sentence is compatible with the assertion that they are realized through it only by way of manifestation, it is also compatible with what? That they are realized through it only by way of what? By way of emanation.",
+   "terms": [
+    "ظهورا",
+    "صدورا",
+    "يتحققان"
+   ]
+  },
+  {
+   "start": 2067.18,
+   "end": 2078.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, just as this expression is compatible with the premises of individual unity, it is compatible with the premises of what? The denial of individual unity, that is, the multiplicity of existence (al-ta'addud al-wujudi).",
+   "terms": [
+    "مباني الوحدة الشخصية",
+    "التعدد الوجودي"
+   ]
+  },
+  {
+   "start": 2078.18,
+   "end": 2094.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For those who maintain that the self-subsisting, all-sustaining Principle (al-mabda' al-qayyum) is one say that nothing in the order of existence is realized except through whom? Except through Him. It needs its cause. But is this effect (ma'lul) other than the cause ('illa), or is it the very cause itself?",
+   "terms": [
+    "المبدأ القيوم",
+    "نظام الوجود",
+    "المعلول",
+    "العلة"
+   ]
+  },
+  {
+   "start": 2094.18,
+   "end": 2107.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we say “by way of manifestation,” what will the effect be? The very cause itself. But if we say “by way of emanation,” what is the effect? Something other than the cause.",
+   "terms": [
+    "ظهورا",
+    "صدورا",
+    "المعلول",
+    "العلة"
+   ]
+  },
+  {
+   "start": 2107.18,
+   "end": 2125.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, this sentence, “Nothing is realized in the intellect or in the external world except through it,” is a statement more general than either the individual unity of existence or the multiplicity of what? Of existence and existent beings (mawjud). There is no problem up to this point.",
+   "terms": [
+    "العقل",
+    "الخارج",
+    "الوحدة الشخصية للوجود",
+    "الوجود والموجود"
+   ]
+  },
+  {
+   "start": 2125.18,
+   "end": 2138.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus it,” this individually one reality, “is that which encompasses them all by its very essence.” Even up to this point, it still does not establish for us the individual unity of what? Of existence. Keep your minds focused on what I am saying.",
+   "terms": [
+    "الواحد الشخصي",
+    "المحيط بجميعها بذاته",
+    "الوحدة الشخصية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2138.18,
+   "end": 2152.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to these expressions so that you appreciate that these people really do weigh their words with the utmost precision. Every single word is deliberate. That is why you will see how he expresses himself next. “And all things subsist through it.”",
+   "terms": [
+    "قيام الأشياء به"
+   ]
+  },
+  {
+   "start": 2152.18,
+   "end": 2160.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Up to this point, what has still not been established? Individual unity. For even on the basis of relational meaning (al-ma'na al-harfi), all things are constituted through what…?",
+   "terms": [
+    "الوحدة الشخصية",
+    "المعنى الحرفي",
+    "متقومة"
+   ]
+  },
+  {
+   "start": 2160.05,
+   "end": 2176.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Through it. But does this establish individual unity (al-wahda al-shakhsiyya), or does it not? No. The fact that contingent beings (mumkinat) are relational meanings (ma'ani harfiyya) and dependent existences (wujudat rabtiyya) does not establish what? Individual unity, as is the case on the premises of Sadr al-Muta'allihin.",
+   "terms": [
+    "الوحدة الشخصية",
+    "الممكنات",
+    "معاني حرفية",
+    "وجودات ربطية"
+   ]
+  },
+  {
+   "start": 2176.05,
+   "end": 2198.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And all things subsist through it, for were there no existence (wujud), there would be nothing.” This is correct. Were the originating principle (mabda') nonexistent, what would fail to be realized? That which has an originating principle. Were there no cause ('illa), there would be no effect (ma'lul). “Neither in external reality nor in the intellect.”",
+   "terms": [
+    "الوجود",
+    "المبدأ",
+    "العلة",
+    "المعلول"
+   ]
+  },
+  {
+   "start": 2198.05,
+   "end": 2220.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. “Thus it is that which constitutes them.” There is no difficulty or doubt about this. Up to this point, these words are just as compatible with individual unity as they are with a position other than individual unity. Now what does he go on to say here? Well? “Indeed, it is identical with them.” Now that changes things. Here duality no longer has any meaning.",
+   "terms": [
+    "مقومها",
+    "الوحدة الشخصية",
+    "عينها",
+    "الاثنينية"
+   ]
+  },
+  {
+   "start": 2220.05,
+   "end": 2242.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the door to duality has been closed. What is this One? It is identical with these things! What does it mean to be identical with these things? What does it mean? Do these things possess a thingness (shay'iyya) of their own over against it, or do they possess no thingness over against it? They possess no thingness. Then what are they?",
+   "terms": [
+    "الاثنينية",
+    "الواحد",
+    "عين هذه الأشياء",
+    "شيئية"
+   ]
+  },
+  {
+   "start": 2242.05,
+   "end": 2244.05,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Manifestations.",
+   "terms": [
+    "مظاهر"
+   ]
+  },
+  {
+   "start": 2244.05,
+   "end": 2264.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is manifestations (mazahir). Now, this expression, “manifestations,” which the esteemed shaykh here also mentioned in the end, is something we examined in detail in al-Tamhid. I really do advise my brothers who are currently attending the lessons on the Fusus, now that the holidays are approaching, to try to go through a course on al-Tamhid quickly. Rest assured, it will help them enormously in understanding the Fusus.",
+   "terms": [
+    "المظاهر",
+    "التمهيد",
+    "الفصوص"
+   ]
+  },
+  {
+   "start": 2264.05,
+   "end": 2283.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer he gives is that their relation to it—what we call a level (martaba), and for which we use other expressions—is like the relation of an image in a mirror to the person whose image it is. The image in the mirror is nothing in its own right. It merely shows you something else.",
+   "terms": [
+    "مرتبة",
+    "الصورة المرآتية",
+    "صاحب الصورة"
+   ]
+  },
+  {
+   "start": 2283.05,
+   "end": 2300.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Their relation to it is like the relation of a shadow to the object casting it. The shadow is nothing in its own right. Granted, they are not like the second of the two images seen by someone with double vision. They are not like a mirage on a level plain. What, then, are they like?",
+   "terms": [
+    "الظل",
+    "الشاخص",
+    "الأحول",
+    "سراب بقيعة"
+   ]
+  },
+  {
+   "start": 2300.05,
+   "end": 2304.05,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Have you not considered your Lord, how He extends the shadow?” [al-Furqan 25:45]",
+   "terms": [
+    "مد الظل"
+   ]
+  },
+  {
+   "start": 2304.05,
+   "end": 2322.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is a shadow something positive in being (amr wujudi) or something privative (amr 'adami)? Well? Something privative. Yet it is an absence that reveals something else, that reveals the object casting the shadow. That is why we described them as matters that obtain in the order of reality itself (nafs al-amr), rather than as products of the imagination or of someone's fancy.",
+   "terms": [
+    "أمر وجودي",
+    "أمر عدمي",
+    "أمور نفس أمرية",
+    "وهم الواهم"
+   ]
+  },
+  {
+   "start": 2322.05,
+   "end": 2340.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any event, he says, “Thus it is that which constitutes them. Indeed, it is”—what is it, this individually one existence?—“indeed, it is identical with them.” If you put your finger on anything whatsoever and say…",
+   "terms": [
+    "مقومها",
+    "الوجود الواحد الشخصي",
+    "عينها"
+   ]
+  },
+  {
+   "start": 2340.05,
+   "end": 2344.05,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is the First, He is the Last, He is the Manifest, He is the Hidden.” [al-Hadid 57:3]",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 2344.05,
+   "end": 2369.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that thing have anything left of its own or not? What does every single thing have? Well? It has a manifest aspect, a hidden aspect, a beginning and a what? An end. Now, if He, the individually One, is their manifest aspect and their hidden aspect, their beginning and their end, does anything remain to the thing itself or not? Nothing remains.",
+   "terms": [
+    "الواحد الشخصي",
+    "ظاهرها",
+    "باطنها",
+    "أولها وآخرها"
+   ]
+  },
+  {
+   "start": 2369.05,
+   "end": 2391.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, what does remain to it? What remains to it is that it reveals what? It reveals that other thing. “Indeed, it is identical with them.” Now comes the explanation of why it is identical with them. “Indeed, it is identical with them, for it is”—that individually One—“for it is that which discloses itself (yatajalla) at its various levels.”",
+   "terms": [
+    "عينها",
+    "الواحد الشخصي",
+    "يتجلى",
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 2391.05,
+   "end": 2415.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For we said that the individually One is not numerically one. What, then, is it? Its unity is nonnumerical. It can therefore have levels, and each level provides a basis for abstracting such notions as external existence, existence in knowledge, the existence of soul, imaginal existence, intellectual existence, the immutable entities (a'yan thabita), differentiated unity (wahidiyya) and absolute oneness (ahadiyya). Are all these it, or are they its levels? All these are its levels.",
+   "terms": [
+    "الأعيان الثابتة",
+    "واحدية",
+    "أحدية",
+    "وجود علمي"
+   ]
+  },
+  {
+   "start": 2415.05,
+   "end": 2433.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For it is that which discloses itself at its various levels and appears in the forms of those levels.” “And it appears in their forms,” that is, in the forms of those levels, “and in the realities of those levels.”",
+   "terms": [
+    "يتجلى",
+    "مراتبه",
+    "صور تلك المراتب",
+    "حقائق تلك المراتب"
+   ]
+  },
+  {
+   "start": 2433.05,
+   "end": 2449.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now these levels have an existence in concrete reality ('ayn), and they have an existence where? In knowledge ('ilm). How strange! Didn't you say that existence is one? What do you mean, then, by saying that they have an existence? I say that this is the same looseness of expression. We do not mean that there is a multiplicity of existences.",
+   "terms": [
+    "العين",
+    "العلم",
+    "وجود واحد",
+    "تعدد وجود"
+   ]
+  },
+  {
+   "start": 2449.05,
+   "end": 2466.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we mean is that they have a manifestation (zuhur) in concrete reality, and they have a manifestation where? In knowledge. They have a mode (sha'n) in knowledge, and what other mode do they have? A mode in concrete reality. Very well. He says, “And that one existence itself appears…”",
+   "terms": [
+    "ظهور",
+    "شأن علمي",
+    "شأن عيني",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 2466.05,
+   "end": 2485.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is another principle we explained in Tamhid al-Qawa'id, in al-Asfar and in al-Nihaya. We said that when we say “He” (huwa), the pronoun does not necessarily always refer back to His Essence (dhat), which is what? Independent of all the worlds.",
+   "terms": [
+    "تمهيد القواعد",
+    "الأسفار",
+    "النهاية",
+    "ذاته"
+   ]
+  },
+  {
+   "start": 2485.05,
+   "end": 2500.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We gave examples, if the brothers remember. We said, “He is rational,” using the pronoun to refer to a human being. “He is rational.” “He is knowledgeable.” “He is standing.” Is there a difference between these three sentences or not?",
+   "terms": [
+    "ناطق",
+    "عالم",
+    "قائم",
+    "الضمير"
+   ]
+  },
+  {
+   "start": 2500.05,
+   "end": 2520.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that when we say, “He is rational,” this indicates identity at the level of essence. But when someone says, “He is knowledgeable,” does this also indicate identity at the level of essence? Well? No, it refers to an attribute (sifa). When he says, “He is standing,” does this indicate identity at the level of the attribute? Certainly not. It is at the level of the act (fi'l).",
+   "terms": [
+    "الاتحاد في الذات",
+    "الصفة",
+    "الفعل",
+    "ناطق"
+   ]
+  },
+  {
+   "start": 2520.05,
+   "end": 2537.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what determines the referent of the pronoun for us? The subject (mawdu') or the predicate (mahmul)? We have repeatedly said that it is the predicate. So here, when he says “He,” do not let your mind immediately go to the idea that he always means that Essence which is the Unseen of all that is unseen (ghayb al-ghuyub), independent of all the worlds. No, this is determined through the predicate.",
+   "terms": [
+    "مرجع الضمير",
+    "الموضوع",
+    "المحمول",
+    "غيب الغيوب"
+   ]
+  },
+  {
+   "start": 2537.05,
+   "end": 2554.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For it is that which discloses itself at its various levels, and that one existence appears in the forms of these levels and in the realities of these levels, which are sometimes in knowledge and at other times”—where?—“in concrete reality. Thus it comes to be named…”",
+   "terms": [
+    "يتجلى",
+    "الوجود الواحد",
+    "العلم",
+    "العين"
+   ]
+  },
+  {
+   "start": 2554.05,
+   "end": 2571.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, that which appears in these forms we sometimes call a quiddity (mahiyya), and at other times what do we call it? An immutable entity ('ayn thabita). This is an instance of enumeration and corresponding elaboration in a different order (al-laff wa-l-nashr ghayr al-murattab). Why?",
+   "terms": [
+    "الماهية",
+    "العين الثابتة",
+    "اللف والنشر غير المرتب"
+   ]
+  },
+  {
+   "start": 2571.05,
+   "end": 2590.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because quiddity is associated with what? With concrete reality. And the immutable entities are associated with what? With knowledge. This is what we have repeatedly explained to the brothers. We said that when a thing is considered through the world of created manifestations (al-mazahir al-khalqiyya), it is called a quiddity.",
+   "terms": [
+    "الماهية",
+    "الأعيان الثابتة",
+    "العلم",
+    "المظاهر الخلقية"
+   ]
+  },
+  {
+   "start": 2590.05,
+   "end": 2606.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When that very same thing is in the domain of divine lordship (al-suq' al-rububi) and knowledge, what is it called? An immutable entity. The details of this will be discussed later, “as we shall explain in the third chapter, God Most High willing.”",
+   "terms": [
+    "الصقع الربوبي",
+    "العلم",
+    "عينا ثابتة",
+    "الفصل الثالث"
+   ]
+  },
+  {
+   "start": 2606.05,
+   "end": 2625.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well, what conclusion do I draw? Follow me closely. For the moment I am not concerned with the objection. What conclusion do I draw from this? He says that the conclusion we draw is that existence, then, has an opposite. Is there an intermediary (wasita) between existence and nonexistence ('adam), or is there no intermediary?",
+   "terms": [
+    "النقض",
+    "الوجود",
+    "العدم",
+    "واسطة"
+   ]
+  },
+  {
+   "start": 2625.05,
+   "end": 2643.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is emphatically no. “There is therefore no intermediary between existence and the nonexistence of this existence.” What did we have, after all? One individual existence. This existence is so all-encompassing that it includes even the concept of what? Absolute nonexistence (al-'adam al-mutlaq). Yes, even absolute nonexistence.",
+   "terms": [
+    "الوجود",
+    "العدم",
+    "وجود واحد شخصي",
+    "العدم المطلق"
+   ]
+  },
+  {
+   "start": 2643.05,
+   "end": 2662.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So even absolute nonexistence—the concept of absolute nonexistence—is it existence, nonexistence, or neither existence nor nonexistence? Well? The answer is existence. It is not something established (thabit) that is neither existence nor nonexistence.",
+   "terms": [
+    "مفهوم العدم المطلق",
+    "وجود",
+    "عدم",
+    "ثابت"
+   ]
+  },
+  {
+   "start": 2662.05,
+   "end": 2680.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In knowledge, it is existence! It is not something that is neither existent nor what? Nor nonexistent, such that we would have to adopt the theory of states (nazariyyat al-ahwal). Certainly not. “There is therefore no intermediary between existence…” Which existence? Well? Neither this existence, nor this manifestation, nor this particular mode. That individually one existence.",
+   "terms": [
+    "العلم",
+    "نظرية الأحوال",
+    "المظهر",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 2680.05,
+   "end": 2693.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There is therefore no intermediary between it and nonexistence, just as there is no intermediary between the existent (mawjud) and the nonexistent (ma'dum)”—whatsoever.",
+   "terms": [
+    "الواسطة",
+    "العدم",
+    "الموجود",
+    "المعدوم"
+   ]
+  },
+  {
+   "start": 2693.05,
+   "end": 2709.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So treat this as one of their unequivocal statements (muhkamat), so that later, when we come to the immutable entities and say that they are neither existent nor nonexistent, we must interpret that in what way? In a way consistent with this principle, which they established precisely at the outset of their discussions.",
+   "terms": [
+    "محكمات كلماتهم",
+    "الأعيان الثابتة",
+    "لا موجودة لا معدومة",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 2709.05,
+   "end": 2723.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For a discussion will come later about whether the immutable entities are existent or not. They are not existent. Are they nonexistent or not? Well? They are not nonexistent. What, then, are they? They are immutable entities.",
+   "terms": [
+    "الأعيان الثابتة",
+    "موجودة",
+    "معدومة"
+   ]
+  },
+  {
+   "start": 2723.05,
+   "end": 2742.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It was here that the gnostics ('urafa') were accused of positing an intermediary between what? Between the existent and the nonexistent. So the theory of the Mu'tazila was attributed to them. Yet here he states explicitly, in perfectly clear terms, that there is no intermediary between existence and nonexistence, just as there is no intermediary between the existent and the nonexistent.",
+   "terms": [
+    "العرفاء",
+    "الواسطة",
+    "المعتزلة",
+    "الموجود والمعدوم"
+   ]
+  },
+  {
+   "start": 2742.05,
+   "end": 2759.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if that is so, a counterexample immediately presents itself. What do you say about quiddity? You yourselves have said that quiddity considered in and of itself (min haythu hiya hiya) is neither existent nor what? Nor nonexistent. On what grounds? On the grounds that it is sometimes existent and at other times what? Nonexistent.",
+   "terms": [
+    "نقض",
+    "الماهية",
+    "من حيث هي هي",
+    "معدومة"
+   ]
+  },
+  {
+   "start": 2759.05,
+   "end": 2768.05,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we do have something that is an intermediary between existence and nonexistence, between the existent and the nonexistent. Well, our time is up.",
+   "terms": [
+    "واسطة",
+    "الوجود والعدم",
+    "الموجود والمعدوم"
+   ]
+  },
+  {
+   "start": 2768.05,
+   "end": 2770.05,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2770.05,
+   "end": 2805.82,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless choral chanting]",
+   "terms": []
+  }
+ ]
+}

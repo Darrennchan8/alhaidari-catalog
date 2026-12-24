@@ -1,0 +1,2125 @@
+{
+ "id": "rKzEL7Bxy6s",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-23T20:50:56.516714Z",
+ "duration": 2846.91,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 717.9281295000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T20:50:56.516714Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 717.9281295000001,
+   "end": 1439.57017,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T20:50:56.516714Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 1439.57017,
+   "end": 2158.7213375,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T20:50:56.516714Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 2158.7213375,
+   "end": 2846.91,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-23T20:50:56.516714Z",
+   "problem": null,
+   "segment_count": 49
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 59.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 59.0,
+   "end": 64.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 91.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our previous discussion, we said that the central point in the discussions of theoretical mystical gnosis (al-'irfan al-nazari) is that it has been successful, to a considerable extent, in conceptualizing the individual unity of existence (al-wahda al-shakhsiyya lil-wujud),",
+   "terms": [
+    "العرفان النظري",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 91.0,
+   "end": 114.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and that existence (wujud) is one. But the question, the whole question, is whether it has likewise succeeded in conceptualizing multiplicity (kathra), or whether it has failed to do so.",
+   "terms": [
+    "الوجود",
+    "الوحدة",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 114.0,
+   "end": 136.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find these people trying, time and again, to demonstrate that they affirm multiplicity. For the accusation leveled against theoretical mystical gnosis is that its proponents have affirmed unity in such a way that they have denied multiplicity, and that they have been unable to establish multiplicity.",
+   "terms": [
+    "العرفان النظري",
+    "الوحدة",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 136.0,
+   "end": 157.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, the view has been attributed to them that these multiplicities are nonexistent and that they have no existence in actual fact. Of course, some of these people, if the expression is appropriate, some of the more extreme proponents of individual unity, have accepted this implication.",
+   "terms": [
+    "عدمية هذه الكثرات",
+    "واقع الأمر",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 157.0,
+   "end": 185.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They have said, 'Yes, we do not believe in the existence of any multiplicity whatsoever here.' But the moderates, again if the expression is appropriate, the moderate proponents of individual unity, have insisted, in defending the theory of the gnostics ('urafa'),",
+   "terms": [
+    "الكثرة",
+    "الوحدة الشخصية",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 185.0,
+   "end": 205.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that these gnostics do not deny multiplicity. They do indeed affirm it, but they affirm it to the extent that it does not conflict with the unity that has been established for existence.",
+   "terms": [
+    "الكثرة",
+    "الوحدة",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 205.0,
+   "end": 230.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus you find that Sadr al-Muta'allihin (may God Most High have mercy upon him), in volume two, page 326, of this edition that the brothers have at hand—I have quoted from it because the brothers may often not have that other edition at hand—",
+   "terms": [
+    "صدر المتألهين"
+   ]
+  },
+  {
+   "start": 230.0,
+   "end": 245.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sadr al-Muta'allihin, after quoting al-Ghazali's statements on this subject, for al-Ghazali is in fact also one of the great champions of individual unity, albeit in the form of the unity of witnessing (wahdat al-shuhud), as opposed to the unity of existence (wahdat al-wujud), says,",
+   "terms": [
+    "صدر المتألهين",
+    "الغزالي",
+    "وحدة الشهود",
+    "وحدة الوجود"
+   ]
+  },
+  {
+   "start": 245.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'We have cited the words of this vast and profound ocean'—this is how he describes al-Ghazali—'known among mankind as the Imam and the Proof of Islam, only so as to soften the hearts of those who tread the path of the people of faith.'",
+   "terms": [
+    "الغزالي",
+    "الإمام",
+    "حجة الإسلام",
+    "أهل الإيمان"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 284.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why have we quoted this? 'To soften their hearts and to dispel a misconception entertained by some of them.' So this misconception does exist. This accusation against the gnostics does exist, namely that they do not accept the existence of multiplicity.",
+   "terms": [
+    "التوهم",
+    "العرفاء",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 284.0,
+   "end": 301.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'And to dispel the misconception entertained by some of them that this distinctive understanding of divine unity (al-tawhid al-khassi) is contrary to reason ('aql) and the Sacred Law (shar'). As for reason, this is because multiplicity is manifest among contingent beings (mumkinat).'",
+   "terms": [
+    "التوحيد الخاصي",
+    "العقل",
+    "الشرع",
+    "الممكنات"
+   ]
+  },
+  {
+   "start": 301.0,
+   "end": 314.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the individual unity asserted by the gnostic is contrary to what? Contrary to reason, to our immediate awareness (wijdan), to this multiplicity that appears before us and about which there can be no doubt.",
+   "terms": [
+    "الوحدة الشخصية",
+    "العارف",
+    "الوجدان",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 314.0,
+   "end": 335.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'As for the Sacred Law, this is because religious obligation (taklif), the promise of reward and the threat of punishment depend upon the plurality of the levels of existing things, the differences between the realms of existence, and the attribution of acts to God's servants. Yet the meaning of divine unity is that nothing exists except God, glorified be He.'",
+   "terms": [
+    "التكليف",
+    "الوعد والوعيد",
+    "مراتب الموجودات",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 335.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For these people believe that divine unity (tawhid) does not mean the unity of the Necessary Existent (wajib al-wujud). Divine unity means the unity of what? It means the unity of existence, not the unity of the Necessary Existent.",
+   "terms": [
+    "التوحيد",
+    "واجب الوجود",
+    "وحدة الوجود"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 371.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, as we have said, this remains a question that requires a very high degree of precision. Given our affirmation of that unity which the gnostic asserts, how can we conceive of multiplicity here?",
+   "terms": [
+    "الوحدة",
+    "العارف",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 371.0,
+   "end": 385.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As I mentioned, and as we read in Tamhid al-Qawa'id—the brothers will remember—in Tamhid al-Qawa'id, in this edition by Sayyid Jalal al-Din Ashtiyani, there on page 191,",
+   "terms": [
+    "تمهيد القواعد",
+    "جلال الدين الآشتياني"
+   ]
+  },
+  {
+   "start": 385.0,
+   "end": 399.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "some of these Sufis or gnostics who were unable to conceptualize multiplicity adequately committed themselves to the nonexistence of what? To the nonexistence of this multiplicity.",
+   "terms": [
+    "الصوفية",
+    "العرفاء",
+    "الكثرة",
+    "عدمية"
+   ]
+  },
+  {
+   "start": 399.0,
+   "end": 419.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Opposed to these is a group of Sufis who have maintained that it'—meaning multiplicity—'does not occur in existence and has no being in the objective order of things (nafs al-amr). What exists in the objective order of things is a single, simple essence (dhat), necessary in itself,",
+   "terms": [
+    "الصوفية",
+    "الكثرة",
+    "نفس الأمر",
+    "ذات واحدة بسيطة"
+   ]
+  },
+  {
+   "start": 419.0,
+   "end": 439.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "self-subsisting, admitting of no plurality and containing no multiplicity. It is the reality of existence.' This one existence which has no partner. 'The multiplicity that appears in existents, or in reality, is sheer illusion (tawahhum) and pure'—what?—",
+   "terms": [
+    "قائمة بنفسها",
+    "حقيقة الوجود",
+    "الكثرة",
+    "التوهم"
+   ]
+  },
+  {
+   "start": 439.0,
+   "end": 453.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'imagination (takhayyul).' In their own words, it is like the second of the two images seen by someone with double vision. So these are illusory things, imaginary things that have no reality.",
+   "terms": [
+    "التخيل",
+    "الأحول",
+    "أمور وهمية",
+    "أمور تخيلية"
+   ]
+  },
+  {
+   "start": 453.0,
+   "end": 473.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will remember very well that we distinguished between what is illusory (wahmi) and what is conceptual (i'tibari). We said that there is another group that regards multiplicity as conceptual. But being conceptual is one thing, and being illusory and imaginary is another.",
+   "terms": [
+    "الأمر الوهمي",
+    "الأمر الاعتباري",
+    "الكثرة",
+    "التخيلية"
+   ]
+  },
+  {
+   "start": 473.0,
+   "end": 488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Unity would thus be real, and multiplicity purely conceptual.' We objected to this formulation. We said that this formulation is incorrect. These people do not believe that it is conceptual. What do they believe it to be? Illusory, having no reality.",
+   "terms": [
+    "الوحدة الحقيقية",
+    "الكثرة",
+    "اعتبارية محضة",
+    "وهمية"
+   ]
+  },
+  {
+   "start": 488.0,
+   "end": 496.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, they do not believe that it possesses a reality, albeit a conceptual reality grounded in the objective order of things. They believe, instead, that it is of the same nature as",
+   "terms": [
+    "حقيقة اعتبارية",
+    "نفس أمرية"
+   ]
+  },
+  {
+   "start": 496.0,
+   "end": 502.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“a mirage on a level plain, which the thirsty man takes to be water.” [al-Nur 24:39]",
+   "terms": [
+    "سراب بقيعة",
+    "الظمآن"
+   ]
+  },
+  {
+   "start": 502.0,
+   "end": 518.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "'Perhaps they base this on their mystical unveilings (mukashafat). Their position entails the denial of revealed laws and religious traditions, the sending down of scriptures and the dispatch of messengers. Both sense perception and reason give the lie to their assertion. This is either because the sway of unity has overwhelmed them'—",
+   "terms": [
+    "مكاشفاتهم",
+    "الشرائع والملل",
+    "الحس والعقل",
+    "حكم الوحدة"
+   ]
+  },
+  {
+   "start": 518.0,
+   "end": 529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "this is to give them the benefit of the doubt—'or because Satan has interfered in their mystical unveilings.' This is to take an unfavorable view of them. Very well.",
+   "terms": [
+    "حسن الظن",
+    "الشيطان",
+    "مكاشفاتهم",
+    "سوء الظن"
+   ]
+  },
+  {
+   "start": 529.0,
+   "end": 552.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, in fact, up to this point, as I have told you, the philosopher (hakim) faces a problem, and what does the gnostic face? A problem. The gnostic faces the problem of conceptualizing multiplicity. And the philosopher faces the difficulty of conceptualizing what? Of conceptualizing unity.",
+   "terms": [
+    "الحكيم",
+    "العارف",
+    "تصوير الكثرة",
+    "تصوير الوحدة"
+   ]
+  },
+  {
+   "start": 552.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These two difficulties have been with humanity from the moment human beings became aware of this problem down to the present day. They will persist for as long as human beings exist and for as long as they possess thought and reason.",
+   "terms": [
+    "الفكر",
+    "العقل"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 589.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find extreme positions on both sides. Some have even claimed that unity is what? Something conceptual. Just as some have claimed that multiplicity is something conceptual, others have claimed that unity is what? Something conceptual.",
+   "terms": [
+    "الوحدة",
+    "الكثرة",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 589.0,
+   "end": 607.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Multiplicity is actual and real. But unity, what is it? Something conceptual. That is one side. On the other side, they have said, 'No, unity is something real, but multiplicity is what? Something conceptual.'",
+   "terms": [
+    "الكثرة",
+    "الوحدة",
+    "أمر حقيقي",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 607.0,
+   "end": 620.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers who attended our lessons on the Tamhid in the previous course, or the course that preceded this discussion, and likewise those who attended our lessons on al-Asfar, will know that we addressed these discussions there in one way or another.",
+   "terms": [
+    "التمهيد",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 620.0,
+   "end": 633.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But it is for the sake of bringing these discussions together in one place that I am now collecting the material. I do not mean to say that these discussions were not mentioned in their proper place. They were mentioned in their proper place.",
+   "terms": []
+  },
+  {
+   "start": 633.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence it would be worthwhile to dwell, however briefly, on the question of unity and multiplicity. God Most High willing, this subject will be discussed in the appropriate place in this book.",
+   "terms": [
+    "الوحدة",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 650.0,
+   "end": 673.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With regard to this question, the fundamental tenet of theoretical mystical gnosis rests, in fact, on the principle that existence is one and has no partner. This is the very essence of mystical gnosis ('irfan).",
+   "terms": [
+    "العرفان النظري",
+    "الوجود",
+    "واحد لا شريك له",
+    "حقيقة العرفان"
+   ]
+  },
+  {
+   "start": 673.0,
+   "end": 695.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is to say, if you wish to identify the decisive point by which to determine whether a person thinks in terms of mystical gnosis or thinks within a philosophical framework, this question is the criterion.",
+   "terms": [
+    "تفكيراً عرفانياً",
+    "دائرة فلسفية",
+    "الضابط"
+   ]
+  },
+  {
+   "start": 695.0,
+   "end": 717.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall that, in the relevant discussion, when we wanted to distinguish between the Ash'arites and the Mu'tazilites, we would say that if someone held such and such a view, namely that the rulings of the Sacred Law are determined by benefits and harms (masalih wa-mafasid), then what kind of thinking is this? Mu'tazilite. But if we asserted the opposite, what kind of thinking would this be? Ash'arite thinking, for example.",
+   "terms": [
+    "الأشاعرة",
+    "المعتزلة",
+    "الأحكام الشرعية",
+    "المصالح والمفاسد"
+   ]
+  },
+  {
+   "start": 717.93,
+   "end": 749.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, if we wish to distinguish this mode of thought—now we are discussing neither direct witnessing (shuhud) nor spiritual wayfaring (suluk). What are we discussing? Intellectual methodology, rational methodology, inferential methodology. If we wish to identify a particular mode of thought as philosophical, what distinguishes it from what kind of thought? From the thought and reasoning of mystical gnosis ('irfan)?",
+   "terms": [
+    "الشهود",
+    "السلوك",
+    "المنهج الاستدلالي",
+    "الفكر العرفاني"
+   ]
+  },
+  {
+   "start": 749.93,
+   "end": 776.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this a methodology of mystical gnosis, or is it a philosophical methodology, a methodology of philosophical wisdom (hikma)? What is the criterion? The criterion can be expressed in a single sentence. Does the proponent, or this thinker, hold that existence (wujud) is one and has no partner, or does he hold that the Necessary Existent (wajib al-wujud) is one and has no partner? Which of the two?",
+   "terms": [
+    "المنهج العرفاني",
+    "المنهج الفلسفي",
+    "الوجود",
+    "واجب الوجود"
+   ]
+  },
+  {
+   "start": 776.93,
+   "end": 795.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he believes that existence is one and has no partner, within what sphere does this thinking operate? It operates within the sphere of mystical gnosis.",
+   "terms": [
+    "الوجود",
+    "دائرة عرفانية"
+   ]
+  },
+  {
+   "start": 795.93,
+   "end": 818.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But suppose he believes that existence is what? One or multiple? He holds that existence is multiple and that what exists (al-mawjud) is likewise what? Multiple. Yet among these existences and existent things, there is one of them that is what? It is the Self-Sufficient (al-ghani), the Necessary. Otherwise, existences are multiple and existent things are multiple.",
+   "terms": [
+    "الوجود",
+    "الموجود",
+    "الغني",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 818.93,
+   "end": 833.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What kind of thinking is this, then? Well? Philosophical thinking. A question. Now, where would you place Mulla Sadra? Here or there? Where would you really place him?",
+   "terms": [
+    "فكر فلسفي",
+    "ملا صدرا"
+   ]
+  },
+  {
+   "start": 833.93,
+   "end": 835.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Partially inaudible] Are the two mutually exclusive?",
+   "terms": [
+    "مانعة الجمع"
+   ]
+  },
+  {
+   "start": 835.93,
+   "end": 847.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, yes, because we are asking about this entire universal order. In one case you claim that fundamentally nothing whatsoever exists, and that whatever we imagine to exist is",
+   "terms": [
+    "النظام العام"
+   ]
+  },
+  {
+   "start": 847.93,
+   "end": 849.93,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“like a mirage on a level plain” [al-Nur 24:39].",
+   "terms": [
+    "كسراب بقيعة"
+   ]
+  },
+  {
+   "start": 849.93,
+   "end": 866.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you believe in neither reality (waqi'iyya) nor existence. Well, that is up to you. You can rest easy, the matter is settled, and we have no further business with you. In another case, you believe that there is a reality. This reality has effects, and its effects differ, oppose one another, are incompatible with one another, and so forth.",
+   "terms": [
+    "الواقعية",
+    "الوجود",
+    "آثار",
+    "متضادة"
+   ]
+  },
+  {
+   "start": 866.93,
+   "end": 882.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To use the wording of the gloss, or the wording of the passage we read here on page 191 of Tamhid al-Qawa'id, he says, “As sense perception (hiss) observes and reason ('aql) attests,",
+   "terms": [
+    "حاشية",
+    "تمهيد القواعد",
+    "الحس",
+    "العقل"
+   ]
+  },
+  {
+   "start": 882.93,
+   "end": 902.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "fire, as perceived by the senses, is distinct from water, and the earth from the sky. Fire heats and water cools. Heat is distinct from cold in its very essence and reality. A difference in the very essence and reality of the effects indicates a difference in the very essence and reality of the things producing them. Their multiplicity (kathra) is therefore”—what?—“genuine and real.”",
+   "terms": [
+    "السخونة",
+    "البرودة",
+    "المؤثرات",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 902.93,
+   "end": 912.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In one case you accept this fact. We are speaking to someone of this kind. In another case someone says, “My dear sir, all of it is like the second image seen by whom? By someone who sees double.”",
+   "terms": [
+    "الأحول"
+   ]
+  },
+  {
+   "start": 912.93,
+   "end": 914.93,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Like a mirage on a level plain, which the thirsty man takes to be water” [al-Nur 24:39].",
+   "terms": [
+    "كسراب بقيعة",
+    "الظمآن"
+   ]
+  },
+  {
+   "start": 914.93,
+   "end": 932.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do I still have any business with this person or not? In all honesty, I have nothing to discuss with him. My discussion is with someone who holds that there is multiplicity and that this multiplicity is real. But how am I to conceive of it?",
+   "terms": [
+    "الكثرة",
+    "حقيقية"
+   ]
+  },
+  {
+   "start": 932.93,
+   "end": 956.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostic ('arif) comes along and says, “What sort of multiplicity is this?” Well? A conceptual multiplicity (kathra i'tibariyya), but a conceptual distinction grounded in the objective order of things (nafs al-amr), with a basis from which it is abstracted (mansha' intiza'). Well, is existence multiple or one? He says existence is one, a single reality. A single reality.",
+   "terms": [
+    "العارف",
+    "كثرة اعتبارية",
+    "نفس أمرية",
+    "منشأ انتزاع"
+   ]
+  },
+  {
+   "start": 956.93,
+   "end": 966.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to al-Ghazali's words in al-Ihya'. When al-Ghazali comes to this issue in al-Ihya', this is how he sets it out.",
+   "terms": [
+    "الغزالي",
+    "الإحياء"
+   ]
+  },
+  {
+   "start": 966.93,
+   "end": 974.93,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, pages turning]",
+   "terms": []
+  },
+  {
+   "start": 974.93,
+   "end": 997.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at the example he gives of the one existence that is manifold. The one existence that is what? Manifold. Not multiple existences. No, no. What sort of existence? Existence that is one in reality and manifold conceptually. Look at the example he gives, my dear sir.",
+   "terms": [
+    "الوجود الواحد",
+    "المتكثر",
+    "الوجودات المتعددة",
+    "اعتباراً"
+   ]
+  },
+  {
+   "start": 997.93,
+   "end": 1013.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Yes, it is possible to mention something that will temper the force of your incredulity.” How can there be a single existence which, in its very oneness, is also what? Manifold?",
+   "terms": [
+    "سورة استبعادك",
+    "وحدته",
+    "متكثر"
+   ]
+  },
+  {
+   "start": 1013.93,
+   "end": 1032.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is that a thing may be many when viewed and considered in one way, and one when viewed and considered in another way.”",
+   "terms": [
+    "مشاهدة",
+    "اعتبار",
+    "كثيراً",
+    "واحد"
+   ]
+  },
+  {
+   "start": 1032.93,
+   "end": 1041.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, when you, sir, look at me, or when I look at you, what do I see before me? Do I see many or one?",
+   "terms": []
+  },
+  {
+   "start": 1041.93,
+   "end": 1044.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Faintly] One, I mean.",
+   "terms": []
+  },
+  {
+   "start": 1044.93,
+   "end": 1058.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This person before me now, when I actually look at him, do I see many or do I see one? You say, “One.” Very good. So you could, as we say, swear by al-'Abbas that this is one person, couldn't you?",
+   "terms": [
+    "العباس",
+    "شخص واحد"
+   ]
+  },
+  {
+   "start": 1058.93,
+   "end": 1078.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is this incompatible with his multiplicity or not? Well? It is not. Why? Because through analysis you can say that his body is one thing, and his spirit (ruh) is what? Something else. And when you turn to his physical body, you say that his organs are one thing, his faculties (quwa) another, and so on and so forth.",
+   "terms": [
+    "الكثرة",
+    "التحليل",
+    "روحه",
+    "قواه"
+   ]
+  },
+  {
+   "start": 1078.93,
+   "end": 1096.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet how do all these things exist? Through one genuine existence, not a single artificial existence. This is no car! It is no car whose parts are connected but which you can do what with? Separate them from one another. That is an artificial existence.",
+   "terms": [
+    "وجود واحد حقيقي",
+    "وجود اصطناعي",
+    "وجود صناعي"
+   ]
+  },
+  {
+   "start": 1096.93,
+   "end": 1115.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nor is its existence like that of water, where you separate the oxygen from the hydrogen and end up with two existences. That is impossible here. None of that is possible. The moment you cut something away from this existence, does this existence remain or not? It does not remain.",
+   "terms": [
+    "وجود الماء",
+    "الأوكسجين",
+    "الهيدروجين",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1115.93,
+   "end": 1139.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the example al-Ghazali uses to bring the idea closer to our understanding. Thus he says, “Just as a human being is many when one considers his spirit, his body and all his organs, so, from another standpoint and in another way of viewing him, he is one, for we say that he is”—what?—“one human being.”",
+   "terms": [
+    "الغزالي",
+    "الإنسان",
+    "روحه",
+    "جسده"
+   ]
+  },
+  {
+   "start": 1139.93,
+   "end": 1157.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, in relation to his humanity, he is one. How many a person looks at another human being without the multiplicity of his parts and organs ever occurring to him, or the distinct particulars of his spirit and body and the difference between them, while he is…” and so on.",
+   "terms": [
+    "الإنسانية",
+    "كثرة أجزائه",
+    "أعضائه",
+    "روحه وجسده"
+   ]
+  },
+  {
+   "start": 1157.93,
+   "end": 1175.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the question before us—this, my dear sir, is in volume two of al-Asfar, page 324, in the edition published by Dar Ihya' al-Turath. Very good. Or, to put it another way, it is chapter twenty-seven of the chapters on cause and effect ('illa wa-ma'lul) in volume two of al-Asfar.",
+   "terms": [
+    "الأسفار",
+    "دار إحياء التراث",
+    "العلة والمعلول"
+   ]
+  },
+  {
+   "start": 1175.93,
+   "end": 1197.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my brothers, the central issue is this. If a person believes that existence and what exists are in reality one, then what sort of methodology and what sort of thinking is this? That of mystical gnosis.",
+   "terms": [
+    "الوجود",
+    "الموجود",
+    "واحد حقيقة",
+    "عرفاني"
+   ]
+  },
+  {
+   "start": 1197.93,
+   "end": 1214.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if he believes that existence and what exists are in reality manifold, then what sort of thinking is this? Philosophical thinking.",
+   "terms": [
+    "الوجود",
+    "الموجود",
+    "متكثر حقيقة",
+    "فكر فلسفي"
+   ]
+  },
+  {
+   "start": 1214.93,
+   "end": 1231.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come along with us. Where to? To philosophy, to the philosophy of Transcendent Philosophy (al-hikma al-muta'aliya). What did we study among the negative predicates (ahkam salbiyya) of existence in philosophy, in Transcendent Philosophy?",
+   "terms": [
+    "الفلسفة",
+    "الحكمة المتعالية",
+    "الأحكام السلبية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1231.93,
+   "end": 1235.93,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Faintly] There is nothing other than it. [Further reply indistinct]",
+   "terms": [
+    "لا غير له"
+   ]
+  },
+  {
+   "start": 1235.93,
+   "end": 1252.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has no second. What has no second? Is it the Necessary Existent that has no second? Existence has no second. It has no rival. It has no opposite. It has no like. Ultimately, is it one or two?",
+   "terms": [
+    "لا ثاني له",
+    "لا ند له",
+    "لا ضد له",
+    "لا مثل له"
+   ]
+  },
+  {
+   "start": 1252.93,
+   "end": 1264.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? So is Mulla Sadra's thinking that of mystical gnosis or is it philosophical thinking?",
+   "terms": [
+    "ملا صدرا",
+    "تفكير عرفاني",
+    "تفكير فلسفي"
+   ]
+  },
+  {
+   "start": 1264.93,
+   "end": 1287.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Grasp these points thoroughly. I mean, get a firm hold of the criterion, then go into the philosophy of Transcendent Philosophy and see where, ultimately, you would really classify this. Would you classify it under the unity of existence (wahdat al-wujud)? That is, is gradational unity (al-wahda al-tashkikiyya) classified under the unity of existence, or under what? The multiplicity of existence? Which of the two?",
+   "terms": [
+    "الحكمة المتعالية",
+    "وحدة الوجود",
+    "الوحدة التشكيكية",
+    "كثرة الوجود"
+   ]
+  },
+  {
+   "start": 1287.93,
+   "end": 1302.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The important thing is that we have now placed the criterion in your hands. Someone who says that existence is one and has no partner thinks in terms of mystical gnosis.",
+   "terms": [
+    "الضابط",
+    "الوجود",
+    "فكر عرفاني"
+   ]
+  },
+  {
+   "start": 1302.93,
+   "end": 1317.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And someone who says that existence is multiple—yes, one of these existences is necessary, and the rest are what? They subsist through it. One of them is self-sufficient and sustains the others, while the rest are what? They are needy and derive their subsistence from it. There is no problem with that.",
+   "terms": [
+    "واجب",
+    "قائم به",
+    "غني مقوم",
+    "فقير متقوم به"
+   ]
+  },
+  {
+   "start": 1317.93,
+   "end": 1331.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is existence one or multiple? Well? Multiple. What kind of thinking is this? Philosophical thinking.",
+   "terms": [
+    "متعدد",
+    "فكر فلسفي"
+   ]
+  },
+  {
+   "start": 1331.93,
+   "end": 1353.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question that arises here is, once we have accepted that existence is one, how are we then to conceive of multiplicity? And in philosophical wisdom, once we have accepted that existence is multiple, how are we to conceive of what? Unity.",
+   "terms": [
+    "الوجود",
+    "الكثرة",
+    "الحكمة",
+    "الوحدة"
+   ]
+  },
+  {
+   "start": 1353.93,
+   "end": 1374.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the second question, namely, once we have accepted that existence is manifold, what is the relationship between these existent things and the Principle (mabda') from which they originate? At first sight, there are three possibilities.",
+   "terms": [
+    "الوجود",
+    "الموجودات",
+    "مبدأ",
+    "احتمالات ثلاثة"
+   ]
+  },
+  {
+   "start": 1374.93,
+   "end": 1388.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first possibility is that their relationship to it is that of one existence in itself (wujud nafsi) to another existence in itself.",
+   "terms": [
+    "الوجود النفسي",
+    "وجود نفسي آخر"
+   ]
+  },
+  {
+   "start": 1388.93,
+   "end": 1405.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is an existence in itself, and this is what kind of existence? Another existence in itself. Does the cessation of this one's existence affect that one or not? Does the cessation of that one's existence affect this one or not? It does not, because these are two existences in themselves, each distinct from the other.",
+   "terms": [
+    "وجود نفسي",
+    "انعدام",
+    "وجودان نفسيان"
+   ]
+  },
+  {
+   "start": 1405.93,
+   "end": 1417.93,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, there is a view to this effect, albeit in a qualified form. It is held by those who say that the Principle is needed for coming into being (huduth) but not for what? For continued existence (baqa').",
+   "terms": [
+    "المبدأ",
+    "الحدوث",
+    "البقاء"
+   ]
+  },
+  {
+   "start": 1417.93,
+   "end": 1439.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people believe that once contingent beings (mumkinat) have been brought into existence, their relationship to the all-sustaining Principle (al-mabda' al-qayyum) is what? The relationship of one existence in itself to another existence in itself. Thus, if we were to suppose that the Principle ceased to exist, would that harm the world in any way or would it not?",
+   "terms": [
+    "الممكنات",
+    "المبدأ القيوم",
+    "الوجود النفسي",
+    "انعدام المبدأ"
+   ]
+  },
+  {
+   "start": 1439.57,
+   "end": 1456.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As has been attributed to some of them. I have not seen to whom precisely this view is attributed, but the attribution is found in works of theology (kalam) and philosophy. Now, does anyone actually hold this view or not? One would really have to investigate the attribution. What matters is that we are discussing it as a possibility.",
+   "terms": [
+    "الكتب الكلامية",
+    "الفلسفية",
+    "الاحتمال"
+   ]
+  },
+  {
+   "start": 1456.57,
+   "end": 1468.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, then, is the relationship of one existence in itself (wujud nafsi) to another existence in itself, which it needs for coming into being (huduth), but not for what? For continued existence (baqa').",
+   "terms": [
+    "الوجود النفسي",
+    "حدوثا",
+    "بقاء"
+   ]
+  },
+  {
+   "start": 1468.57,
+   "end": 1489.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second possibility is that all these beings have existence in themselves, except that their relationship to God, glorified is He, to the Principle (al-mabda'), is the relationship of an accident ('arad) to what? To its subject (mawdu').",
+   "terms": [
+    "الوجود النفسي",
+    "المبدأ",
+    "العرض",
+    "موضوعه"
+   ]
+  },
+  {
+   "start": 1489.57,
+   "end": 1512.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have studied this in philosophical wisdom, in philosophy, in theology, in logic and in the principles of jurisprudence (usul al-fiqh). Can an accident persist without a subject or can it not? It cannot persist. Otherwise, if an accident were to persist for even a single instant without a subject, it would follow that at that instant it was what? It would no longer be an accident. It would have to be a substance (jawhar), possessing existence in itself. This is a contradiction.",
+   "terms": [
+    "الحكمة",
+    "الأصول",
+    "العرض",
+    "الجوهر"
+   ]
+  },
+  {
+   "start": 1512.57,
+   "end": 1523.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, in the appropriate discussion, they have considered whether the transfer of accidents is possible or impossible. Well? Impossible.",
+   "terms": [
+    "انتقال الأعراض"
+   ]
+  },
+  {
+   "start": 1523.57,
+   "end": 1542.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second theory, then, holds that these are a multiplicity of beings and existences. One of them, however, is a substance, or its relationship to the rest of the beings is the relationship of a substance to what? To an accident.",
+   "terms": [
+    "موجودات",
+    "وجودات متكثرة",
+    "جوهر",
+    "العرض"
+   ]
+  },
+  {
+   "start": 1542.57,
+   "end": 1563.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the relationship of all the other beings to that Principle is the relationship of an accident to what? To a substance. In other words, what kind of existence do they have in relation to the Principle? In technical terminology, it is dependent existence (wujud rabiti).",
+   "terms": [
+    "المبدأ",
+    "العرض",
+    "الجوهر",
+    "وجود رابطي"
+   ]
+  },
+  {
+   "start": 1563.57,
+   "end": 1588.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is precisely what Sadr al-Muta'allihin claims in the first volume of al-Asfar. What does he say the majority of the philosophers held? This theory. Namely, what kind of existence do contingent beings (mumkinat) have in relation to the Principle, glorified and exalted is He? Dependent existence, neither purely relational existence (wujud rabit) nor what kind of existence? Existence in itself.",
+   "terms": [
+    "صدر المتألهين",
+    "الأسفار",
+    "وجود رابطي",
+    "وجود رابط"
+   ]
+  },
+  {
+   "start": 1588.57,
+   "end": 1608.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the reference, the brothers who attended the lessons on al-Asfar know it as well. Our reference is the first volume of al-Asfar, volume one of al-Asfar, page 329. His exact words are as follows. He says,",
+   "terms": [
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1608.57,
+   "end": 1628.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What occurs in the words of some of the leading authorities on religious wisdom and the great masters of divine philosophy is that the existence of material natures in themselves is precisely identical with their existence for their respective matters, and that the existence of the effect…”",
+   "terms": [
+    "الحكمة الدينية",
+    "الفلسفة الإلهية",
+    "الطبائع المادية",
+    "الوجود المعلول"
+   ]
+  },
+  {
+   "start": 1628.57,
+   "end": 1648.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, there is an existence there, but it is what? An effect (ma'lul). “And that the existence of the effect, insofar as it is an effect, without qualification, is its existence for its cause ('illa), and that the existence of the lower is its existence in the presence of the higher.”",
+   "terms": [
+    "المعلول",
+    "علته",
+    "وجود السافل",
+    "العالي"
+   ]
+  },
+  {
+   "start": 1648.57,
+   "end": 1670.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They therefore said that all contingent beings without exception, the material ones in the world of the seen ('alam al-shahada) and the immaterial ones in the world of the unseen ('alam al-ghayb), exist not for themselves but for another, who is above them all and beyond the entirety of them, namely the Necessary Being (al-wajib), exalted is He.”",
+   "terms": [
+    "الممكنات",
+    "عالم الشهادة",
+    "عالم الغيب",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 1670.57,
+   "end": 1687.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what you have studied concerning the existence of an accident. Its existence for itself is identical with its existence for what? Identical with its existence for another. Thus, the relationship of these contingent beings to the Necessary Being, glorified and exalted is He, is the relationship of dependent existence…",
+   "terms": [
+    "وجود العرض",
+    "وجوده لغيره",
+    "الممكنات",
+    "الوجود الرابطي"
+   ]
+  },
+  {
+   "start": 1687.57,
+   "end": 1704.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To what kind of existence? To substantial existence (al-wujud al-jawhari), that is, the relationship of an accident to its subject. What does he himself believe? Well? What does he himself believe?",
+   "terms": [
+    "الوجود الجوهري",
+    "العرض",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 1704.57,
+   "end": 1724.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He believes otherwise. There are existences. Pay close attention to what I am saying. This is precisely where you subsequently find yourself at a loss as to how to classify Mulla Sadra. Do you classify him among the proponents of individual unity (al-wahda al-shakhsiyya), or where do you classify him? Within the philosophical discussion? He says that existence (wujud) is not one. There are multiple existences.",
+   "terms": [
+    "الملا صدرا",
+    "الوحدة الشخصية",
+    "البحث الفلسفي",
+    "الوجودات"
+   ]
+  },
+  {
+   "start": 1724.57,
+   "end": 1748.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence is not one. What, then, is existence? It is multiple. Yet of these multiple existences, one is a nominal meaning (ma'na ismi), while the rest are what kind of meaning? A particle-like meaning (ma'na harfi).",
+   "terms": [
+    "الوجود",
+    "الوجودات المتعددة",
+    "معنى اسمي",
+    "معنى حرفي"
+   ]
+  },
+  {
+   "start": 1748.57,
+   "end": 1762.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have studied, in its proper place, the distinction between dependent existence and purely relational existence, between a nominal meaning and what kind of meaning? A particle-like meaning.",
+   "terms": [
+    "الوجود الرابطي",
+    "الوجود الرابط",
+    "المعنى الاسمي",
+    "المعنى الحرفي"
+   ]
+  },
+  {
+   "start": 1762.57,
+   "end": 1786.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he believes that all beings have what sort of existence? Existence in the manner of a particle-like meaning. Ultimately, do they have existence or do they not? He says that they do have existence. But what kind of existence? Well? Existence in another.",
+   "terms": [
+    "الموجودات",
+    "المعنى الحرفي",
+    "وجود في غيره"
+   ]
+  },
+  {
+   "start": 1786.57,
+   "end": 1804.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as a particle-like meaning subsists in the two terms of a relation. This is in the case of categorical relation (al-idafa al-maquliyya). In what does a particle-like meaning subsist? The relation, the relation understood as a particle-like meaning, mind you, rather than as a nominal meaning. In what does the relation subsist? It subsists in its two terms. In terms of common predication (al-haml al-sha'i'), where is its existence? Its existence is in its two terms.",
+   "terms": [
+    "الإضافة المقولية",
+    "المعنى الحرفي",
+    "النسبة",
+    "الحمل الشائع"
+   ]
+  },
+  {
+   "start": 1804.57,
+   "end": 1822.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it have an existence of its own or does it not? It has no existence of its own. Yet ultimately it is distinct from the two terms. It is something, an existence, but an existence that subsists where? It subsists in another.",
+   "terms": [
+    "نفسية",
+    "الطرفين",
+    "وجود قائم في غيره"
+   ]
+  },
+  {
+   "start": 1822.57,
+   "end": 1829.57,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1829.57,
+   "end": 1836.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the final analysis, do we have two existences or do we have one existence? Well?",
+   "terms": [
+    "وجودين",
+    "وجود واحد"
+   ]
+  },
+  {
+   "start": 1836.57,
+   "end": 1840.57,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In reality, there is one existence, but from the standpoint of… [inaudible].",
+   "terms": [
+    "وجود واحد"
+   ]
+  },
+  {
+   "start": 1840.57,
+   "end": 1856.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, reflect on this. Ultimately, does Mulla Sadra mean to say that we have a multiplicity of existence (ta'addud wujudi) or that we do not? His formulations appear to indicate that he holds that there is a multiplicity of existence.",
+   "terms": [
+    "ملا صدرا",
+    "التعدد الوجودي"
+   ]
+  },
+  {
+   "start": 1856.57,
+   "end": 1878.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does his philosophical analysis establish? The unity of existence (al-wahda al-wujudiyya). For you have one existence. This one existence, this one existence, this one existence is graded (mushakkik). This one existence is graded. So do you have a multiplicity of existence or a unity of existence? A unity of existence.",
+   "terms": [
+    "التحليل الفلسفي",
+    "الوحدة الوجودية",
+    "وجود واحد",
+    "مشكك"
+   ]
+  },
+  {
+   "start": 1878.57,
+   "end": 1898.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “graded” mean? He says it means that from this degree you abstract what? A quiddity (mahiyya). From this degree you abstract a quiddity. But in reality, do you have multiplicity or do you not? He says, “No, we have no multiplicity.”",
+   "terms": [
+    "مشكك",
+    "المرتبة",
+    "ماهية",
+    "تعدد"
+   ]
+  },
+  {
+   "start": 1898.57,
+   "end": 1915.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is you who, by virtue of seeing this degree, abstract a quiddity from it. Well, how is this any different from a single human being? From one degree of him you abstract the spirit, from another degree you abstract the body, from another degree you abstract the eye, from another degree you abstract… He is one.",
+   "terms": [
+    "المرتبة",
+    "ماهية",
+    "روح",
+    "بدن"
+   ]
+  },
+  {
+   "start": 1915.57,
+   "end": 1933.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there a difference or is there none? Really reflect on this. Ultimately, he insists that “The graded unity (al-wahda al-tashkikiyya) that I maintain is one thing, and subsequently I moved on…” We read the passage in the previous discussion. “I moved from graded unity to what kind of unity? To individual unity.”",
+   "terms": [
+    "الوحدة التشكيكية",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 1933.57,
+   "end": 1952.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can we really conceive of this, particularly in light of the properties he mentions? It has no second, no opposite, no rival, no likeness, no, no, no. And of what does he say all these things? He says them of existence, brothers. He does not say them of the Necessary Existent (wajib al-wujud).",
+   "terms": [
+    "لا ثاني له",
+    "لا ضد له",
+    "لا ند له",
+    "واجب الوجود"
+   ]
+  },
+  {
+   "start": 1952.57,
+   "end": 1970.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you read concerning the negative properties of existence (ahkam al-wujud al-salbiyya)? Well? In the section on some of the negative properties of existence in al-Bidaya and al-Nihaya, if the brothers recall, what did he say there about existence? It has no second, no rival, and so on.",
+   "terms": [
+    "أحكام الوجود السلبية",
+    "البداية",
+    "النهاية",
+    "لا ثاني له"
+   ]
+  },
+  {
+   "start": 1970.57,
+   "end": 1988.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He also referred to this in Nihayat al-Hikma. He said, “Every existent… Likewise, the impossibility of there being two things like it becomes evident. In short, it is impossible for there to exist an existent… And by saying that existence…” and so forth. All these passages point to the negative properties of what? Of existence.",
+   "terms": [
+    "نهاية الحكمة",
+    "استحالة وجود مثلين",
+    "الأحكام السلبية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1988.57,
+   "end": 2004.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, in the final analysis, does graded unity lead us to a multiplicity of existence, or does graded unity lead us to the unity of existence (wahdat al-wujud)? This really calls for reflection.",
+   "terms": [
+    "الوحدة التشكيكية",
+    "تعدد الوجود",
+    "وحدة الوجود"
+   ]
+  },
+  {
+   "start": 2004.57,
+   "end": 2022.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, setting aside where graded unity leads, let us turn to the position of these thinkers. That is, as far as the Peripatetics (al-mashsha'un) are concerned, did they give an account of multiplicity or did they not? And did they give an account of unity or did they not? Yes, for them it is clear. There is multiplicity in the manner of dependent existence,",
+   "terms": [
+    "الوحدة التشكيكية",
+    "المشائين",
+    "الكثرة",
+    "الوجود الرابطي"
+   ]
+  },
+  {
+   "start": 2022.57,
+   "end": 2039.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there is unity in the manner of what kind of existence? In the manner of existence in itself. That is it. The matter is settled. On the Peripatetic premises, giving an account of unity and multiplicity is what kind of matter? A clear matter.",
+   "terms": [
+    "الوجود النفسي",
+    "المبنى المشائي",
+    "الوحدة",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 2039.57,
+   "end": 2054.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the relationship that obtains between unity and multiplicity? It is the relationship of dependent existence to what kind of existence? Existence in itself. That is, the relationship of an accident to a substance, the relationship of an accident to its subject.",
+   "terms": [
+    "الوجود الرابطي",
+    "الوجود النفسي",
+    "الجوهر",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 2054.57,
+   "end": 2073.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where, then, does the whole discussion lie? With the gnostics ('urafa'), irrespective of whether graded unity belongs in this category or where? In that category. What do these people say? The answer is as we stated in Tamhid al-Qawa'id, and we shall now reaffirm it once more.",
+   "terms": [
+    "العرفاء",
+    "الوحدة التشكيكية",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 2073.57,
+   "end": 2091.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear brothers, to put it in a single sentence, I am not presently dealing with the conceptual starting point of the issue. I am dealing with the claim of the gnostics. The answer is this. On the basis of the primacy of existence (asalat al-wujud) and the conceptual status of quiddity (i'tibariyyat al-mahiyya),",
+   "terms": [
+    "المبدأ التصوري",
+    "مدعى العرفاء",
+    "أصالة الوجود",
+    "اعتبارية الماهية"
+   ]
+  },
+  {
+   "start": 2091.57,
+   "end": 2103.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does quiddity have existence in external reality or does it have no existence in external reality? On the basis of the primacy of existence? It has no existence.",
+   "terms": [
+    "الماهية",
+    "الخارج",
+    "أصالة الوجود"
+   ]
+  },
+  {
+   "start": 2103.57,
+   "end": 2119.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where did we derive it from? We derived it from the existence that is found in external reality. That is why they said that when we say, “The human being exists,” what they mean is that the existence of the human being is what? Existent.",
+   "terms": [
+    "الوجود الموجود في الخارج",
+    "الإنسان موجود",
+    "وجود الإنسان"
+   ]
+  },
+  {
+   "start": 2119.57,
+   "end": 2135.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, the human being exists either derivatively (bi-l-taba') or in what manner? Accidentally and figuratively (bi-l-'arad wa-l-majaz). But this humanity, which is a conceptual construct (amr i'tibari),",
+   "terms": [
+    "بالتبع",
+    "بالعرض والمجاز",
+    "الإنسانية",
+    "الأمر الاعتباري"
+   ]
+  },
+  {
+   "start": 2135.57,
+   "end": 2151.57,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it a conceptual construct like the fangs of ghouls, entirely at the discretion of the person conceiving it? Or is it one of those conceptual constructs that have a basis in the very reality of things (nafs al-amr), from which they are derived? Which of the two is it?",
+   "terms": [
+    "أنياب الأغوال",
+    "المعتبر",
+    "الاعتبارات",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 2151.57,
+   "end": 2158.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, it is obvious that you cannot abstract the quiddity of the human being from just any existence in external reality.",
+   "terms": [
+    "ماهية الإنسان",
+    "وجود في الخارج"
+   ]
+  },
+  {
+   "start": 2158.72,
+   "end": 2182.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This quiddity (mahiyya) is abstracted from what? From a particular existence (wujud) in external reality. The sky, the earth, water, heat, fire—these are abstracted from particular existences where? In external reality. So they are conceptual constructs (umur i'tibariyya) of what kind? They have a basis in the very reality of things (nafs al-amr).",
+   "terms": [
+    "الماهية",
+    "وجود خاص",
+    "أمور اعتبارية",
+    "نفس أمرية"
+   ]
+  },
+  {
+   "start": 2182.72,
+   "end": 2199.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who says this? The proponent of the primacy of existence (asalat al-wujud) and the multiplicity of existences (ta'addud al-wujudat). What, then, is abstracted from them? Quiddities. But these quiddities have no existence. They are conceptual constructs, though not constructs like the second image seen by someone with double vision,",
+   "terms": [
+    "أصالة الوجود",
+    "تعدد الوجودات",
+    "الماهيات",
+    "الأحول"
+   ]
+  },
+  {
+   "start": 2199.72,
+   "end": 2202.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Like a mirage on a level plain which he supposes…” [al-Nur 24:39]",
+   "terms": [
+    "سراب بقيعة"
+   ]
+  },
+  {
+   "start": 2202.72,
+   "end": 2227.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, they are conceptual constructs of what kind? They have a basis in the very reality of things. Now, the question posed here—pay close attention—is this. On the basis of the individual unity of existence (al-wahda al-shakhsiyya li-l-wujud), where do we apply the very same account that we gave of quiddities? To particular existences.",
+   "terms": [
+    "نفس أمرية",
+    "الوحدة الشخصية للوجود",
+    "الماهيات",
+    "الوجودات الخاصة"
+   ]
+  },
+  {
+   "start": 2227.72,
+   "end": 2249.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it mean to apply it to particular existences? The answer is that, just as on the principle of the primacy of existence and the multiplicity of existences, quiddities were conceptual constructs grounded in the very reality of things, with a basis from which they are abstracted (mansha' al-intiza'),",
+   "terms": [
+    "أصالة الوجود",
+    "تعدد الوجودات",
+    "الماهيات",
+    "منشأ انتزاع"
+   ]
+  },
+  {
+   "start": 2249.72,
+   "end": 2272.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "so, on the basis of the individual unity of existence, particular existences are conceptual constructs. But they are conceptual constructs grounded in the very reality of things, with a basis from which they are abstracted. What is the basis from which they are abstracted? That one existence. That one existence.",
+   "terms": [
+    "الوحدة الشخصية للوجود",
+    "الوجودات الخاصة",
+    "منشأ انتزاع",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 2272.72,
+   "end": 2274.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The effects of the one existence?",
+   "terms": [
+    "آثار الوجود الواحد"
+   ]
+  },
+  {
+   "start": 2274.72,
+   "end": 2290.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The effects? That belongs to the second stage of the discussion. The effects come later. That one existence is like a human being. What are we discussing now? When you discuss the human being, you do not discuss the effects of the human being. What do you discuss? The human being who is a rational animal, a substance that grows, perceives through the senses and moves voluntarily.",
+   "terms": [
+    "آثار الإنسان",
+    "حيوان ناطق",
+    "جوهر",
+    "متحرك بالإرادة"
+   ]
+  },
+  {
+   "start": 2290.72,
+   "end": 2309.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we are concerned with that one existence. Of course, what sort of unity does that one existence possess? It will become clear later that this unity is not numerical unity (wahda 'adadiyya). It is a true unity of what kind? A genuinely real unity (wahda haqqa haqiqiyya). And if it is a genuinely real unity, it is infinite.",
+   "terms": [
+    "الوجود الواحد",
+    "وحدة عددية",
+    "وحدة حقة حقيقية",
+    "لامتناهية"
+   ]
+  },
+  {
+   "start": 2309.72,
+   "end": 2327.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once it is infinite, what do I abstract from one of the levels of this one existence? The arc of descent (qaws al-nuzul). And what do I abstract from another level of it? The arc of ascent (qaws al-su'ud). And what do I abstract from yet another level of it? The divine realm (al-suq' al-rububi).",
+   "terms": [
+    "مراتب الوجود",
+    "قوس النزول",
+    "قوس الصعود",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 2327.72,
+   "end": 2347.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what do I abstract from another level of it? The realm of contingency ('alam al-imkan), the world of intellects ('alam al-'uqul), the imaginal world ('alam al-mithal). But all these are conceptual constructs that have no corresponding entity, neither a substantial counterpart nor an accidental one. Indeed, they do not even have a counterpart of the nature of a relational meaning (ma'na harfi).",
+   "terms": [
+    "العالم الإمكاني",
+    "عالم العقول",
+    "عالم المثال",
+    "معنى حرفي"
+   ]
+  },
+  {
+   "start": 2347.72,
+   "end": 2364.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether this is becoming clear. Do not say to me, “Sayyid, where, then, am I abstracting Paradise from?” I am abstracting it from one of the levels of what? Of this one existence. Where am I abstracting Hellfire from? I am abstracting it from a level. Take the very same example that al-Ghazali gave.",
+   "terms": [
+    "الجنة",
+    "النار",
+    "الوجود الواحد",
+    "الغزالي"
+   ]
+  },
+  {
+   "start": 2364.72,
+   "end": 2385.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose this entire world is comparable to what? When I say this entire world, I do not mean the realm of contingency. I mean the whole of reality as opposed to nonexistence ('adam). It is like a single human being. From one level of him you abstract the faculty of sight (basira). But the faculty of sight is not something that has a substantial or accidental counterpart, nor even a relational meaning.",
+   "terms": [
+    "عالم الإمكان",
+    "العدم",
+    "الباصرة",
+    "معنى حرفي"
+   ]
+  },
+  {
+   "start": 2385.72,
+   "end": 2403.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is this one existence. If you look at this one existence from this aspect, you say, “Sight.” If you look at it from this other aspect, what do you say? You say, “A hand.” Otherwise, what is it in reality? It is one individual existence. But this unity, I repeat, is not numerical unity.",
+   "terms": [
+    "الوجود الواحد",
+    "بصر",
+    "وجود واحد شخصي",
+    "وحدة عددية"
+   ]
+  },
+  {
+   "start": 2403.72,
+   "end": 2423.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether what these people are claiming is clear. This one individual existence—what are the best names for it? You have read this in Tamhid al-Qawa'id.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 2423.72,
+   "end": 2444.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say, “We have found nothing that expresses this better than these two names, Existence and the Real (al-Haqq).” We have nothing else. That is why, in the first chapter, what do you read? “On Existence and Its Being the Real.”",
+   "terms": [
+    "الوجود",
+    "الحق",
+    "في الوجود وأنه الحق"
+   ]
+  },
+  {
+   "start": 2444.72,
+   "end": 2460.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. This existence, of which we say that it is the Real—is it external existence (wujud khariji)? The answer is emphatically no. External reality is one of its levels. Is it mental existence (wujud dhihni)? The answer is emphatically no. Mental existence is what? One of its levels.",
+   "terms": [
+    "الحق",
+    "وجود خارجي",
+    "وجود ذهني",
+    "مرتبة"
+   ]
+  },
+  {
+   "start": 2460.72,
+   "end": 2473.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it necessary existence (wujud wujubi)? The answer is emphatically no. Necessity (wujub) is one of what? Of its levels. Is it the world of intellect? The answer is emphatically no. That is one of what? Of its levels.",
+   "terms": [
+    "وجود وجوبي",
+    "الوجوب",
+    "عالم العقل",
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 2473.72,
+   "end": 2478.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "How can necessity be one of its levels when the whole of it is characterized by necessity?",
+   "terms": [
+    "الوجوب",
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 2478.72,
+   "end": 2479.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is it?",
+   "terms": []
+  },
+  {
+   "start": 2479.72,
+   "end": 2480.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It is reality itself.",
+   "terms": [
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 2480.72,
+   "end": 2497.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that not what I am saying? What are you looking at here? You are looking at the comparison, and so you get the necessary and the contingent. Look, take this example. Does your soul (nafs) subsist through your faculties, or do your faculties subsist through your soul?",
+   "terms": [
+    "القياس",
+    "واجب وممكن",
+    "النفس",
+    "القوى"
+   ]
+  },
+  {
+   "start": 2497.72,
+   "end": 2514.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. That is why you say that one is the cause ('illa) and this is what? The effect (ma'lul). Yet the soul in its unity is all the faculties. Although the soul in its unity is all the faculties, what do you nevertheless say?",
+   "terms": [
+    "علة",
+    "معلول",
+    "النفس في وحدتها كل القوى"
+   ]
+  },
+  {
+   "start": 2514.72,
+   "end": 2533.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say that were it not for the soul, the faculty of sight would never have come into being. But would the soul never have come into being were it not for the faculty of sight? No, that is not how it is. Is this clear so far? You can now understand the question of the shadow (zill) very well.",
+   "terms": [
+    "النفس",
+    "الباصرة",
+    "الظل"
+   ]
+  },
+  {
+   "start": 2533.72,
+   "end": 2553.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people emphasize that all contingent beings (mumkinat) are shadow-like things. Does that mean they have existence or do they have no existence? He says they have no existence. But when we say nonexistence, do not let it occur to you that we are asserting the nonexistence of these sacred existences. How extraordinary!",
+   "terms": [
+    "الممكنات",
+    "أمور ظلية",
+    "عدم",
+    "الوجودات المقدسة"
+   ]
+  },
+  {
+   "start": 2553.72,
+   "end": 2568.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have not understood you. Do you uphold the unity of existence (wahdat al-wujud) or the multiplicity of existence? Look at how loosely these expressions are used. He says, “How could anyone assert the nonexistence of these existences?” Is it one existence or many existences?",
+   "terms": [
+    "وحدة الوجود",
+    "كثرة الوجود",
+    "المسامحة",
+    "عدمية هذه الوجودات"
+   ]
+  },
+  {
+   "start": 2568.72,
+   "end": 2586.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He answers, “No, that is a loose way of speaking.” For when you look at them from the perspective of multiplicity, what do they become? Existences. Otherwise, in reality, there are no multiple existences. There is one existence, one individual existence. Now, where do we come in?",
+   "terms": [
+    "المسامحة",
+    "الكثرة",
+    "وجود واحد شخصي"
+   ]
+  },
+  {
+   "start": 2586.72,
+   "end": 2605.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This one individual existence—what are you and I in relation to it? I do not want to describe myself as a part of it, because once I become a part, what does it become? A whole. And the relationship is not that of part to whole. Language is inadequate. You have to express it somehow.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "الجزء والكل"
+   ]
+  },
+  {
+   "start": 2605.72,
+   "end": 2618.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This one individual existence—I too, you and I, this room, this place, all of this, what is it? It falls within this totality that is the individual one. What did you say?",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 2618.72,
+   "end": 2619.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A subtle manifestation (raqiqa).",
+   "terms": [
+    "رقيقة"
+   ]
+  },
+  {
+   "start": 2619.72,
+   "end": 2634.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no. When we say a subtle manifestation, does it separate or does it not? If it separates, we have a multiplicity of existences. Where must this subtle manifestation that you are be found? Within this individual one. This individual one. Yes, what do you and I do?",
+   "terms": [
+    "رقيقة",
+    "تعدد وجود",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 2634.72,
+   "end": 2652.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Since we cannot apprehend this individual one, we take each thing we have apprehended of it and give it a particular name. What we have apprehended of it here we call the visible world ('alam al-shahada).",
+   "terms": [
+    "الواحد الشخصي",
+    "عالم الشهادة"
+   ]
+  },
+  {
+   "start": 2652.72,
+   "end": 2671.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we have apprehended of it from here we call the unseen world ('alam al-ghayb). What we have apprehended of it from here we call what? Paradise and Hellfire. Yet He is the remembrance (dhikr), the one who remembers and the One remembered. He is the praise (hamd), the one who praises and the One praised.",
+   "terms": [
+    "عالم الغيب",
+    "جنة ونار",
+    "الذكر والذاكر والمذكور",
+    "الحمد والحامد والمحمود"
+   ]
+  },
+  {
+   "start": 2671.72,
+   "end": 2691.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether I have managed to convey this, for now solely at the level of conceptual preliminaries (al-mabda' al-tasawwuri). Nothing beyond that, nothing at all. I only want to give you a conception of the issue. What is it that these people claim? When a campaign is mounted against them, what gives rise to that campaign? And what gives rise to the accusations leveled against them?",
+   "terms": [
+    "المبدأ التصوري",
+    "مدعاهم",
+    "الحملة",
+    "التهم"
+   ]
+  },
+  {
+   "start": 2691.72,
+   "end": 2696.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people believe in one existence. This one existence is just as in the saying,",
+   "terms": [
+    "وجود واحد"
+   ]
+  },
+  {
+   "start": 2696.72,
+   "end": 2700.72,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself has indeed known his Lord.”",
+   "terms": [
+    "من عرف نفسه فقد عرف ربه"
+   ]
+  },
+  {
+   "start": 2700.72,
+   "end": 2717.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How extraordinary! What does “Whoever knows himself has indeed known…” mean? Is there some duality (ithnayniyya) here, such that we might know that whoever knows himself knows his Lord? He says, “No, no, no, no.” Just reflect this much. You know that you really do have a soul, behind which there are faculties. And these faculties are something behind what?",
+   "terms": [
+    "اثنينية",
+    "النفس",
+    "قوى"
+   ]
+  },
+  {
+   "start": 2717.72,
+   "end": 2738.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “behind” mean? Does it mean there is an existential multiplicity (ta'addud wujudi)? The answer is emphatically no. There is no existential multiplicity. There is one existence. The soul in its unity is all the faculties. Yet you still call it imaginative, sensory, seeing, manipulative, intellective, thinking, and so on and so forth.",
+   "terms": [
+    "تعدد وجودي",
+    "النفس في وحدتها كل القوى",
+    "متخيلة",
+    "عاقلة"
+   ]
+  },
+  {
+   "start": 2738.72,
+   "end": 2742.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, on this basis,",
+   "terms": []
+  },
+  {
+   "start": 2742.72,
+   "end": 2748.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They are nothing but names that you have named, you…” [al-Najm 53:23]",
+   "terms": [
+    "إن هي إلا أسماء سميتموها أنتم"
+   ]
+  },
+  {
+   "start": 2748.72,
+   "end": 2750.72,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct interjection]",
+   "terms": []
+  },
+  {
+   "start": 2750.72,
+   "end": 2757.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the teachers of philosophy and… No, no, my dear fellow, it is the practitioner of mystical gnosis ('irfan) who says this. These are the words of the gnostic ('arif) addressed to us.",
+   "terms": [
+    "الفلسفة",
+    "العرفان",
+    "العارف"
+   ]
+  },
+  {
+   "start": 2757.72,
+   "end": 2762.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They are nothing but names that you have named, you…” [al-Najm 53:23]",
+   "terms": [
+    "إن هي إلا أسماء سميتموها أنتم"
+   ]
+  },
+  {
+   "start": 2762.72,
+   "end": 2769.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And your teachers among the philosophers, theologians (mutakallimun), scholars of the principles of jurisprudence (usuliyyun) and jurists (fuqaha'). Otherwise,",
+   "terms": [
+    "الفلاسفة",
+    "المتكلمين",
+    "الأصوليين",
+    "الفقهاء"
+   ]
+  },
+  {
+   "start": 2769.72,
+   "end": 2775.72,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God has sent down no authority for them.” [al-Najm 53:23]",
+   "terms": [
+    "ما أنزل الله بها من سلطان"
+   ]
+  },
+  {
+   "start": 2775.72,
+   "end": 2792.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, on this basis, what about quiddities? On this basis, are quiddities conceptual constructs, or are quiddities constructs within a construct (i'tibar fi i'tibar)? Which of the two?",
+   "terms": [
+    "الماهيات",
+    "أمور اعتبارية",
+    "اعتبار في اعتبار"
+   ]
+  },
+  {
+   "start": 2792.72,
+   "end": 2806.72,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No. Existences are conceptual constructs, and quiddities are conceptual constructs abstracted from what? From a conceptual construct.",
+   "terms": [
+    "الوجودات",
+    "الماهيات",
+    "أمور اعتبارية",
+    "منتزعة"
+   ]
+  },
+  {
+   "start": 2806.72,
+   "end": 2807.72,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2807.72,
+   "end": 2846.91,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless male choral chanting]",
+   "terms": []
+  }
+ ]
+}

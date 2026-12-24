@@ -1,0 +1,1963 @@
+{
+ "id": "cyUoLDZdSCs",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-24T00:18:38.392107Z",
+ "duration": 2899.24,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.1261334999999,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T00:18:38.392107Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 720.1261334999999,
+   "end": 1442.3812815000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T00:18:38.392107Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 1442.3812815000001,
+   "end": 2163.770431,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T00:18:38.392107Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 2163.770431,
+   "end": 2899.24,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T00:18:38.392107Z",
+   "problem": null,
+   "segment_count": 38
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Compassionate, the All-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 67.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 67.0,
+   "end": 90.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “This would entail the conjunction of two contradictories (al-jam' bayna al-naqidayn), since each of them necessarily entails the negation of the other. The distinction between the two respects is merely a consideration of reason ('aql). As for existence (wujud), all respects are united therein.”",
+   "terms": [
+    "الجمع بين النقيضين",
+    "سلب الآخر",
+    "اعتبار العقل",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 90.0,
+   "end": 112.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For manifestation (zuhur), hiddenness (butun), and all the mutually opposed existential attributes are absorbed into the very reality of existence. Thus there is no differentiation except in the consideration of reason.” Now, those brothers who were with us today for the first volume of al-Asfar will recognize the very wording of the passages, “Thus there is no differentiation except in the consideration of reason.” Very well.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الصفات الوجودية المتقابلة",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 112.0,
+   "end": 116.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief silence]",
+   "terms": []
+  },
+  {
+   "start": 116.0,
+   "end": 141.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that, on the basis of the individual unity of existence (al-wahda al-shakhsiyya lil-wujud)—brothers, I have said this time and again, and I repeat it perhaps for the hundredth or thousandth time—when these people speak, for them the fundamental reality is one and admits of no multiplicity. For them, existence at its root is one and admits of no multiplicity.",
+   "terms": [
+    "الوحدة الشخصية للوجود",
+    "أصل الحقيقة",
+    "أصل الوجود"
+   ]
+  },
+  {
+   "start": 141.0,
+   "end": 158.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if you find them using the expressions “determinations” (ta'ayyunat), “modes” (shu'un), “transformations” (tatawwurat), “existences” (wujudat), or “multiplicities” (katharat), all of these are like the saying—",
+   "terms": [
+    "تعينات",
+    "شؤون",
+    "تطورات",
+    "كثرات"
+   ]
+  },
+  {
+   "start": 158.0,
+   "end": 167.0,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "The causes are many, but death is one. The expressions are many, but your beauty is one.",
+   "terms": [
+    "الموت",
+    "حسنك"
+   ]
+  },
+  {
+   "start": 167.0,
+   "end": 191.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It makes no difference. All of these pertain to this individually one reality. Now, how do you conceive of an individual unity that possesses a real, objective multiplicity (kathra nafs amriyya waqi'iyya)? This is what we have repeatedly attempted to do in Tamhid al-Qawa'id, and what we also attempted here at the outset, in the introduction to this commentary.",
+   "terms": [
+    "الواحد الشخصي",
+    "وحدة شخصية",
+    "كثرة نفس أمرية واقعية",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 191.0,
+   "end": 217.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we turn to that individually one reality, that individually one reality has no other. If it has no other, then it has no second. If it has no second, it makes no sense for it to have a contrary (didd), a likeness (mithl), or any other kind of opposite (mutaqabil).",
+   "terms": [
+    "الواحد الشخصي",
+    "ضد",
+    "مثل",
+    "المتقابلات"
+   ]
+  },
+  {
+   "start": 217.0,
+   "end": 235.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the assumption is that when a thing has another, a second, only then do we ask whether this second is its contrary or is not its contrary. Is it its likeness or is it not its likeness?",
+   "terms": [
+    "غير",
+    "ثان",
+    "ضد",
+    "مثل"
+   ]
+  },
+  {
+   "start": 235.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we assume from the very outset that existence is individually one, that it has no other and no second, does it then have a contrary or does it have no contrary? It makes no sense for it to have a contrary when it has neither a second nor an other.",
+   "terms": [
+    "الوجود",
+    "واحد شخصي",
+    "ثاني",
+    "ضد"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 280.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, when we say that existence has no contrary, what does this amount to? A negative proposition arising from the absence of the subject (al-saliba bi-intifa' al-mawdu'). There is no second that could be a contrary. There is no second that could be a likeness. There is no second that could be a peer (nidd). There is no second that could stand in opposition to it, whatever the kind of opposition (taqabul).",
+   "terms": [
+    "السالبة بانتفاء الموضوع",
+    "ضد",
+    "ند",
+    "التقابل"
+   ]
+  },
+  {
+   "start": 280.0,
+   "end": 300.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This differs from the treatment of the matter in philosophical or theological inquiry. In theological or philosophical inquiry, is there a second existence or is there not? Yes, there is. We have the existence of a cause ('illa), and we have the existence of what? An effect (ma'lul).",
+   "terms": [
+    "البحث الحكمي",
+    "البحث الكلامي",
+    "علة",
+    "معلول"
+   ]
+  },
+  {
+   "start": 300.0,
+   "end": 322.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the question arises whether this second existence is contrary to the first existence or is not contrary to it. Is this second existence like the first existence or is it unlike it? Does this second existence stand in opposition to the first existence or does it not? All of this arises here.",
+   "terms": [
+    "الوجود الثاني",
+    "الوجود الأول",
+    "يضاد",
+    "يماثل"
+   ]
+  },
+  {
+   "start": 322.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we deny contrariety (diddiyya) and likeness (mithliyya) there, it is a case of a negative proposition arising from the absence of what? The predicate (mahmul), rather than a negative proposition arising from the absence of the subject. Very well. We have finished that discussion.",
+   "terms": [
+    "الضدية",
+    "المثلية",
+    "المحمول",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 336.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, among the negative attributes (sifat salbiyya) of the individually one existence, according to the gnostic ('arif), does it have a likeness or does it have no likeness? It has no likeness. Does it have a contrary or does it have no contrary? It has no contrary. A question. Does this very same individually one existence possess multiplicity or does it possess no multiplicity? The answer is yes.",
+   "terms": [
+    "الصفات السلبية",
+    "الوجود الواحد الشخصي",
+    "العارف",
+    "كثرة"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 379.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what does this multiplicity pertain to? Is it external to this one reality or is it not external to it? It is not external to it. Its modes, its transformations, its manifestations (mazahir), its degrees (maratib)—all of these expressions are correct. Now the following question arises. Pay close attention.",
+   "terms": [
+    "شؤونه",
+    "تطوراته",
+    "مظاهره",
+    "مراتبه"
+   ]
+  },
+  {
+   "start": 379.0,
+   "end": 403.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that one existence—keep your minds focused on what I am saying—that individually one existence, does it have a contrary or does it have no contrary? It has no contrary. Does it have a likeness or does it have no likeness? It has no likeness. Does it have a contradictory (naqid) or does it have no contradictory?",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "ضد",
+    "مثل",
+    "نقيض"
+   ]
+  },
+  {
+   "start": 403.0,
+   "end": 404.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It has a contradictory.",
+   "terms": [
+    "نقيض"
+   ]
+  },
+  {
+   "start": 404.0,
+   "end": 420.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has a contradictory, yes. Its nonexistence ('adam). Pay close attention. Its nonexistence. That is why that existence cannot coexist with its contradictory, which is nonexistence.",
+   "terms": [
+    "نقيض",
+    "عدمه",
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 420.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The demonstration (burhan) of this will come, God willing, at the beginning of page thirty-three. He says, “It has neither a beginning nor an end.” This is to establish whether it is a subject to which nonexistence can accrue. Can nonexistence accrue to it or can it not accrue to it? He says, “Never. It is impossible.”",
+   "terms": [
+    "برهان",
+    "ابتداء",
+    "انتهاء",
+    "معروض العدم"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 460.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has thus become clear that among the negative attributes of that existence are that it has no contrary, no peer, and no likeness. But what does it have? It has a contradictory. And what is its contradictory? Its nonexistence, meaning the nonexistence of this existence. And what is its nonexistence? It is absolute nonexistence (al-'adam al-mutlaq), as distinct from relative nonexistence (al-'adam al-mudaf).",
+   "terms": [
+    "الصفات السلبية",
+    "نقيض",
+    "العدم المطلق",
+    "العدم المضاف"
+   ]
+  },
+  {
+   "start": 460.0,
+   "end": 480.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it is the nonexistence of the individually one, infinite existence. What is its contradictory? The contradictory of everything is its negation (raf'). And what does its negation mean? It means the realization of absolute nonexistence. I don't know, is this clear? Very good. Now we come to this individually one reality.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "اللامتناهي",
+    "رفع",
+    "العدم المطلق"
+   ]
+  },
+  {
+   "start": 480.0,
+   "end": 502.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that this individually one reality has modes, just as the soul (nafs) is individually one. Take Zayd, for instance, or you yourself, sitting here before me. You say, “I.” Is this “I” of yours artificial or real? This “I,” from the moment you first became conscious of your compound knowledge ('ilm murakkab), as distinct from simple knowledge ('ilm basit)—",
+   "terms": [
+    "الواحد الشخصي",
+    "النفس",
+    "العلم المركب",
+    "البسيط"
+   ]
+  },
+  {
+   "start": 502.0,
+   "end": 522.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when you became conscious of your knowledge of your own knowledge, what did you say? “I.” This is the “I” that endures. It endured with Noah for two thousand years, and to this day it has endured with the Imam al-Hujja (God's peace be upon him) for a thousand and some years. And perhaps it will continue for I don't know how many thousands of years more. This is the “I” that has endured with you and me for fifty years now.",
+   "terms": [
+    "العلم بالعلم",
+    "أنا",
+    "نوح",
+    "الإمام الحجة"
+   ]
+  },
+  {
+   "start": 522.0,
+   "end": 544.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it artificial or real? Well? It is real. There really is one “I” here. But does its unity preclude you from saying, “I heard, I saw, I ate, I drank, I slept, I got up, I struck, I was struck”? A thousand and one modes. To what do you ascribe them? To this individually one reality.",
+   "terms": [
+    "أنا",
+    "وحدتها",
+    "شأن",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 544.0,
+   "end": 562.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, a question. So it possesses multiplicity. But this multiplicity is neither separate from this unity nor something other than it. Yet it is no mere mental construct (i'tibari), no illusion, no mirage, “like a mirage on a level plain” [al-Nur 24:39]. It is nothing of the sort. It is objective (nafs amriyya). There are real grounds from which it is abstracted (manashi' intiza').",
+   "terms": [
+    "الكثرة",
+    "اعتبارية",
+    "نفس أمرية",
+    "مناشئ انتزاع"
+   ]
+  },
+  {
+   "start": 562.0,
+   "end": 578.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. When these multiplicities are compared with one another, that is, these modes, are they contrary to one another or are they not? Well? Yes, they can be contrary to one another. Are they alike or are they not alike? Well?",
+   "terms": [
+    "الكثرات",
+    "الشؤون",
+    "تتضاد",
+    "تتماثل"
+   ]
+  },
+  {
+   "start": 578.0,
+   "end": 579.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In what sense?",
+   "terms": []
+  },
+  {
+   "start": 579.0,
+   "end": 581.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, likeness in some respect.",
+   "terms": [
+    "تماثل"
+   ]
+  },
+  {
+   "start": 581.0,
+   "end": 582.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In one respect, yes.",
+   "terms": []
+  },
+  {
+   "start": 582.0,
+   "end": 601.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no. Look, what is meant is the general sense of likeness (tamathul). Otherwise, there too, contrariety would make no sense, because in reality you have no subject and its accident ('arad) there. You have no such thing. On the basis of the individual unity of existence, the modes are not accidents in what sense? In the philosophical sense, even though they are accidents in the gnostic sense.",
+   "terms": [
+    "التماثل",
+    "التضاد",
+    "عرض",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 601.0,
+   "end": 621.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, God Almighty willing, one of the chapters of this inquiry will address the question of what the gnostic means by the terms substance (jawhar) and accident. We shall establish there that the gnostic refers to that individually one reality as substance. And what does he call all these modes? Accidents.",
+   "terms": [
+    "العارف",
+    "الجوهر",
+    "العرض",
+    "الحقيقة الواحدة الشخصية"
+   ]
+  },
+  {
+   "start": 621.0,
+   "end": 638.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Given this terminology, then, what can we conceive of? Contrariety. There is no difficulty. That is, this cannot coexist with that, and that cannot coexist with this. Appetite (shahwa) cannot coexist with reason, and what about reason? It cannot coexist with appetite.",
+   "terms": [
+    "الضدية",
+    "الشهوة",
+    "العقل"
+   ]
+  },
+  {
+   "start": 638.0,
+   "end": 659.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sleep, which is one of the modes of what? Of this human being. Can it coexist with wakefulness or can it not? Well? The two cannot coexist. Sleep is one mode and wakefulness is another. Yet to whom do both sleep and wakefulness belong? To Zayd. To Zayd, this individually one human being.",
+   "terms": [
+    "النوم",
+    "اليقظة",
+    "زيد",
+    "الإنسان الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 659.0,
+   "end": 680.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this human being both stands and sits. His sitting and standing cannot coexist. When he is standing, he is not sitting. When he is sitting, he is not what? Standing. But to whom do this standing and sitting belong? To Zayd. They belong to this one existence. These are examples, mind you.",
+   "terms": [
+    "قائم",
+    "قاعد",
+    "زيد",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 680.0,
+   "end": 698.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fundamental question concerns the supposition that two contraries coexist (ijtima' al-diddayn). For we have assumed that this one existence has no contrary. But are its modes contrary to one another or are they not? They are contrary to one another. Well done.",
+   "terms": [
+    "اجتماع الضدين",
+    "الوجود الواحد",
+    "الشؤون",
+    "تتضاد"
+   ]
+  },
+  {
+   "start": 698.0,
+   "end": 720.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And where are these contraries brought together? Well? In this one existence. This one existence has two mutually contrary modes. If you consider this contrary and that contrary, neither can coexist with the other. But if you consider the one that possesses both contraries, have the two contraries come together in it or have they not?",
+   "terms": [
+    "المتضادات",
+    "الوجود الواحد",
+    "شأنان متضادان",
+    "الواجد للضدين"
+   ]
+  },
+  {
+   "start": 720.13,
+   "end": 740.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They have come together in it. Both are present in it. Both are present in it. Manifestation (zuhur) and hiddenness (butun)—here is an even clearer example. Are manifestation and hiddenness two contraries or are they not? Well? They are contraries.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "متضادان"
+   ]
+  },
+  {
+   "start": 740.13,
+   "end": 763.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the respect in which there is manifestation differs from what respect? The respect in which there is hiddenness. Yet this numerically single existence possesses both manifestation and what else? Hiddenness as well. So it possesses both opposites. It actually possesses both. It is not the case that it now possesses manifestation and that, when it possesses manifestation, it no longer possesses hiddenness. No, that is not how things stand.",
+   "terms": [
+    "حيث الظهور",
+    "حيث البطون",
+    "الواحد الشخصي",
+    "المتقابلين"
+   ]
+  },
+  {
+   "start": 763.13,
+   "end": 780.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Granted, in the respect in which there is manifestation, there is no hiddenness. In the respect in which there is hiddenness, what respect is absent? That of manifestation. But at the very same instant, this numerically single existence possesses hiddenness and what else? Manifestation as well.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 780.13,
+   "end": 783.13,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Does that not entail that what is simple has distinct respects?",
+   "terms": [
+    "تحيث البسيط"
+   ]
+  },
+  {
+   "start": 783.13,
+   "end": 805.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Allow me. There is no difficulty, no difficulty at all. It is just as you yourself say concerning existence (wujud), that multiple concepts apply to Zayd. You say that he is knowing, powerful, hearing, seeing, an effect, existent. You say all of this. The concepts are multiple, yet they all coincide in their application where? In external reality.",
+   "terms": [
+    "الوجود",
+    "مفاهيم متعددة",
+    "معلول",
+    "متساوقة الصدق"
+   ]
+  },
+  {
+   "start": 805.13,
+   "end": 823.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is through intellectual analysis that you distinguish these respects, not in the very fabric of reality. In the very fabric of reality, what are they? That is why, if you recall, we pointed to this fact at the beginning of our study of al-Nihaya. We said that concepts are multiple, but do they disclose a multiplicity of respects (haythiyyat) or do they not?",
+   "terms": [
+    "التحليل العقلي",
+    "متن الواقع",
+    "النهاية",
+    "تعدد الحيثيات"
+   ]
+  },
+  {
+   "start": 823.13,
+   "end": 840.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They do not, because these concepts coincide in their referent (misdaq). And what did we say it means for them to coincide in their referent? It means that they are one not only in their referent. What about the respect in which they apply? The respect in which they apply is also one. We discussed this previously over there. Very well. Now...",
+   "terms": [
+    "متساوقة مصداقا",
+    "المصداق",
+    "حيثية الصدق"
+   ]
+  },
+  {
+   "start": 840.13,
+   "end": 863.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if we consider this one existence—stay with me—in which the two contraries have come together, it is this one existence we are considering, not this contrary together with that contrary. This contrary cannot coexist with that contrary. What does that one existence possess? Both contraries.",
+   "terms": [
+    "الوجود الواحد",
+    "الضدان",
+    "الضدين"
+   ]
+  },
+  {
+   "start": 863.13,
+   "end": 877.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the two contraries come together in this one existence, what necessarily follows from the coexistence of two contraries (ijtima' al-diddayn)? Well? The coexistence of two contradictories (ijtima' al-naqidayn).",
+   "terms": [
+    "اجتماع الضدين",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 877.13,
+   "end": 894.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have studied this in logic, and we have studied it in philosophy as well. We said that the impossibility of two contraries coexisting—where does it come from? It goes back to the impossibility of two contradictories coexisting. Otherwise, if the coexistence of two contradictories were not impossible,",
+   "terms": [
+    "المنطق",
+    "الفلسفة",
+    "استحالة اجتماع الضدين",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 894.13,
+   "end": 914.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "would the coexistence of two contraries be impossible or would it not? It would not be impossible. Why is the coexistence of two contraries impossible? Because it leads to the coexistence of what? Two contradictories. So if the coexistence of two contraries is admissible here, what does that mean? The coexistence of two contradictories is admissible. Is the point clear now?",
+   "terms": [
+    "اجتماع الضدين",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 914.13,
+   "end": 934.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he said—pay attention to the wording—he said, “Through it the two contraries are realized.” We have understood what this means. “And through it the two similars subsist.” We have understood what this means. “Indeed, it is that which manifests itself in the form of the two contraries and of things other than these.” We distinguished between the meanings of “is realized” and “manifests itself.” We explained this yesterday.",
+   "terms": [
+    "يتحقق الضدان",
+    "يتقوم المثلان",
+    "يظهر بصورة الضدين",
+    "يتحقق"
+   ]
+  },
+  {
+   "start": 934.13,
+   "end": 954.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the former has to do with emanation (sudur), whereas this more precise expression has to do with what? With manifestation. “And it follows therefrom...” Look at the gloss, gloss number nine by our teacher, Shaykh Hasan Zada. What does he say? He says, “And it follows from the manifestation of existence in the two contraries...” What follows from it? Well?",
+   "terms": [
+    "الصدور",
+    "الظهور",
+    "الشيخ حسن زاده",
+    "ظهور الوجود بالضدين"
+   ]
+  },
+  {
+   "start": 954.13,
+   "end": 973.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The coexistence of two contradictories, the conjunction of two contradictories. Why does that follow from it? He says that fundamentally it is because “each of the two”—each of the two contraries—“entails the negation of the other.” Now what comes in here? This gloss that I mentioned in the chapter on 'Uzayr.",
+   "terms": [
+    "اجتماع النقيضين",
+    "الجمع بين النقيضين",
+    "سلب الآخر",
+    "الفص العزيري"
+   ]
+  },
+  {
+   "start": 973.13,
+   "end": 991.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “The mystery of divine determination (sirr al-qadar) is among the most sublime branches of knowledge.” It is not to be read fa-sarra al-qadaru, mind you. It is fa-sirru al-qadari. Whose exact words are these? These are the very words of the Shaykh in al-Fusus, in the chapter on 'Uzayr. This is the original text, not the commentary.",
+   "terms": [
+    "سر القدر",
+    "الشيخ",
+    "الفصوص",
+    "الفص العزيري"
+   ]
+  },
+  {
+   "start": 991.13,
+   "end": 1007.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The mystery of divine determination is among the most sublime branches of knowledge, for it yields both contradictories.” The mystery of divine determination yields both contradictories. As for this discussion, this is the lithographic edition.",
+   "terms": [
+    "سر القدر",
+    "النقيضين",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 1007.13,
+   "end": 1025.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I meant when I said that our teacher had not properly coordinated the references in this edition. He says, “Page 302.” Here is page 302. Turn to page 27, the top of page 27. “Page 302.” Do you see it?",
+   "terms": [
+    "النسخة",
+    "صفحة ثلاثمائة واثنين"
+   ]
+  },
+  {
+   "start": 1025.13,
+   "end": 1041.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the gloss. I am talking about Shaykh Hasan Zada's gloss. He says, “Page 302.” This is the lithographic edition. This page number, my dear fellow, is that of the lithographic edition, not this edition. Yet when the person who edited this book gives a reference, which edition is he supposed to refer you to? He should refer you to this one.",
+   "terms": [
+    "الحاشية",
+    "الشيخ حسن زاده",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 1041.13,
+   "end": 1055.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He should not refer me to the lithographic edition. For heaven's sake, if I wanted to go back to the lithographic edition, why would I have paid fourteen thousand tomans for your edition? Am I right or not? This page 302 is in which edition? The lithographic edition.",
+   "terms": [
+    "النسخة الحجرية",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 1055.13,
+   "end": 1074.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, my dear fellow, when he gives another reference two lines further down, he says, “Volume two, page 174.” Which volume two is this? His own book? Well, the volumes of his own book do not have separate pagination. The numbering runs continuously to over a thousand, my dear fellow. What does he mean by page 174? This edition?",
+   "terms": [
+    "الجزء الثاني",
+    "صفحة مئة وأربعة وسبعين"
+   ]
+  },
+  {
+   "start": 1074.13,
+   "end": 1075.13,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "That must be a mistake.",
+   "terms": []
+  },
+  {
+   "start": 1075.13,
+   "end": 1087.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That too is a mistake, yes. That too is a mistake, because the second volume there does not begin with page one. It begins by continuing what? The numbering of these pages. Is that clear?",
+   "terms": [
+    "الجزء الثاني"
+   ]
+  },
+  {
+   "start": 1087.13,
+   "end": 1103.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, for those brothers who would like to look into this matter a little further, God willing, where will I take it up? God willing, on page 302 of the lithographic edition. That is, in which chapter? In the chapter on 'Uzayr. But for those brothers who, God willing, feel inclined to do some reading now,",
+   "terms": [
+    "الطبعة الحجرية",
+    "الفص العزيري"
+   ]
+  },
+  {
+   "start": 1103.13,
+   "end": 1120.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the Greatest Shaykh discussed this question in al-Futuhat al-Makkiyya, volume four, page 16. This too is the lithographic edition. I refer you to the lithographic edition because there is no other edition available apart from the lithographic one.",
+   "terms": [
+    "الشيخ الأكبر",
+    "الفتوحات المكية",
+    "الجزء الرابع",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 1120.13,
+   "end": 1140.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For that edition by Ibrahim Madkur and Yahya 'Uthman comprises only fourteen volumes so far, whereas it is to amount to fifty volumes. Fourteen volumes of it have appeared. So those who have the lithographic edition, the four-volume one, should consult volume one—I mean volume four, page 16. God willing, the detailed discussion will come in its proper place.",
+   "terms": [
+    "إبراهيم مدكور",
+    "يحيى عثمان",
+    "الطبعة الحجرية",
+    "الجزء الرابع"
+   ]
+  },
+  {
+   "start": 1140.13,
+   "end": 1155.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. Full stop. That discussion is over. “And the difference between the two respects...” Come along with us to “And the difference between the two respects.” Up to this point, God willing, the preceding passage has become clear. “And the difference between the two respects...”",
+   "terms": [
+    "اختلاف الجهتين"
+   ]
+  },
+  {
+   "start": 1155.13,
+   "end": 1174.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We used to say to our teacher, Shaykh Jawadi (may God preserve him), that sometimes, if I may use our Iraqi expression, “Shaykh, you really do pick away at the wording! You insist on clarifying it, you insist on correcting it.” He said, “That is because I believe that you are the ones who must pass this book on to those who come after you.”",
+   "terms": [
+    "الشيخ جوادي",
+    "العبارة"
+   ]
+  },
+  {
+   "start": 1174.13,
+   "end": 1189.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Well, if I do not pick away at the wording, explain the original text and then show how the wording fits the explanation, when you in turn teach it to the next generation tomorrow, will you pay close attention to the text or will you not? You will not pay close attention.”",
+   "terms": [
+    "المتن",
+    "العبارة",
+    "النص"
+   ]
+  },
+  {
+   "start": 1189.13,
+   "end": 1203.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So once again I ask the brothers to excuse me if you see me dwelling on the wording. God Almighty willing, I want there to be not a single word left hazy or obscure in this book. “And the difference between the two respects...”",
+   "terms": [
+    "العبارات",
+    "اختلاف الجهتين"
+   ]
+  },
+  {
+   "start": 1203.13,
+   "end": 1223.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This phrase, “And the difference between the two respects,” is an answer to an implicit question. What is that question? Someone says, “You said that this one existence manifests itself in the form of the two contraries. Perhaps it manifests itself in the form of the two contraries in different respects,",
+   "terms": [
+    "اختلاف الجهتين",
+    "سؤال مقدر",
+    "الوجود الواحد",
+    "الضدين"
+   ]
+  },
+  {
+   "start": 1223.13,
+   "end": 1240.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "rather than manifesting itself in the form of the two contraries absolutely, without any difference of respect.” What is meant by a difference of respect concerns the conditions of identity (wahadat) that you studied in logic, the eight or nine conditions of identity that you studied. “Yes, we accept that both these things",
+   "terms": [
+    "اختلاف الجهة",
+    "الوحدات",
+    "المنطق",
+    "الوحدات الثمان"
+   ]
+  },
+  {
+   "start": 1240.13,
+   "end": 1260.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "manifest themselves through the numerically single existence, but with a difference of what? A difference of respect.” He answers, “Certainly not. The difference of respect is merely one of the distinctions drawn by reason ('aql), one of the respects distinguished by reason. And reason is one of the levels of that existence, one of the kinds of that existence.”",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "اعتبارات العقل",
+    "حيثيات العقل",
+    "مراتب الوجود"
+   ]
+  },
+  {
+   "start": 1260.13,
+   "end": 1278.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers recall, earlier he said, “And external and mental existence...” Existence as such is neither external nor mental. External existence (al-wujud al-khariji) and mental existence (al-wujud al-dhihni) are two of its kinds.",
+   "terms": [
+    "الوجود الخارجي",
+    "الوجود الذهني",
+    "الوجود من حيث هو هو",
+    "نوعان"
+   ]
+  },
+  {
+   "start": 1278.13,
+   "end": 1293.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we consider existence, that numerically single existence, it is the meeting place of all what? All contraries. With a difference of respect and a difference of aspect? Certainly not. Without any difference of aspect and without any difference of respect.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "المتضادات",
+    "اختلاف الجهة",
+    "اختلاف الحيثية"
+   ]
+  },
+  {
+   "start": 1293.13,
+   "end": 1310.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “But we find, then, that the two coexist in different respects.” He says, “Yes, but what does this difference and multiplicity of respects pertain to? It pertains not to the numerically single existence but to one of its kinds.” Which kind of existence is that? Intellectual existence (al-wujud al-'aqli). Is that clear?",
+   "terms": [
+    "اختلاف الجهة",
+    "تعدد الجهة",
+    "الوجود الواحد الشخصي",
+    "الوجود العقلي"
+   ]
+  },
+  {
+   "start": 1310.13,
+   "end": 1327.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the difference between the two respects...” It is as though there were an implicit question. “We too accept that the two contraries coexist in one existence, but in two different respects.” He said, “No. The difference between the two respects is solely a distinction drawn by reason.”",
+   "terms": [
+    "اختلاف الجهتين",
+    "سؤال مقدر",
+    "الضدان",
+    "اعتبار العقل"
+   ]
+  },
+  {
+   "start": 1327.13,
+   "end": 1344.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, it is a distinction drawn by one of the kinds of absolute existence (al-wujud al-mutlaq). “As for existence itself...” Here the definite article al- refers back to something already specified. Which existence? This numerically single existence, existence as such, that is, existence taken without condition as the basis of division (la bi-shart maqsami),",
+   "terms": [
+    "الوجود المطلق",
+    "الوجود الواحد الشخصي",
+    "الوجود من حيث هو هو",
+    "اللابشرط المقسمي"
+   ]
+  },
+  {
+   "start": 1344.13,
+   "end": 1362.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that is, true existence (al-wujud al-haqq), which is what? All-embracing, encompassing even nonexistence ('adam). “As for existence itself”—meaning this numerically single existence—“all respects are united in it.” Then he gives another example.",
+   "terms": [
+    "الوجود الحق",
+    "العدم",
+    "الوجود الواحد الشخصي",
+    "تتحد الجهات"
+   ]
+  },
+  {
+   "start": 1362.13,
+   "end": 1380.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. He says, “For manifestation and hiddenness...” This does not concern only two contraries or two similars. All opposites are in the same situation. All opposites are utterly absorbed—where? In this existence.",
+   "terms": [
+    "الظهور والبطون",
+    "المتضادين",
+    "المثلين",
+    "المتقابلات"
+   ]
+  },
+  {
+   "start": 1380.13,
+   "end": 1401.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, this numerically single existence is the meeting place of all what? Of all opposites and contraries. That is why, when we come to certain loci of manifestation (mazahir), we single one out and say that this locus of manifestation has done what? Well? It has united contraries.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "المتقابلات",
+    "الأضداد",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 1401.13,
+   "end": 1422.13,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it mean to unite contraries? It means this numerically single existence. You and I are like that too, mind you. You and I are like that. Right now I have both severity and gentleness in me. I have both harshness and mercy in me. I have both anger and compassion in me. All of these are present.",
+   "terms": [
+    "الجمع بين الأضداد",
+    "الوجود الواحد الشخصي",
+    "قسوة",
+    "رحمة"
+   ]
+  },
+  {
+   "start": 1422.13,
+   "end": 1442.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This one existence, this one existence—all of them are present in it. Hence... But what happens? Sometimes this one existence appears in this form of manifestation, and at other times it appears in that form of manifestation. And perhaps at certain times it appears in both forms of manifestation—what?",
+   "terms": [
+    "الوجود الواحد",
+    "المظهر",
+    "المظهرين"
+   ]
+  },
+  {
+   "start": 1442.38,
+   "end": 1471.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In both forms of manifestation simultaneously. But manifesting oneself in contrary forms of manifestation at one and the same time is not something everyone can do. Why? Because that requires that attending to one affair should not distract one from another. Only then can one simultaneously be a locus of manifestation for what? For contraries, at one and the same time. For manifestation (zuhur) requires attentiveness, and in the absence of awareness, manifestation is meaningless.",
+   "terms": [
+    "المظاهر المتضادة",
+    "الظهور",
+    "التفات",
+    "الغفلة"
+   ]
+  },
+  {
+   "start": 1471.38,
+   "end": 1489.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if this existent possesses such existential strength that attending to one affair does not distract it from what? From another affair. We had a friend who was a student, and quite a distinguished scholar too, in all honesty.",
+   "terms": [
+    "الموجود",
+    "القوة الوجودية"
+   ]
+  },
+  {
+   "start": 1489.38,
+   "end": 1512.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I used to ask him, “Where do you prepare your lessons?” He said, “Sayyid, I am accustomed to preparing my lessons with the family.” I said, “What do you mean?” He said, “The children are jumping about and shouting, and I sit there reading and writing.” That is exceedingly difficult. I imagine the brothers familiar with this matter know that it is no easy thing.",
+   "terms": []
+  },
+  {
+   "start": 1512.38,
+   "end": 1523.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is possible. It is possible, my dear sir, for a person to perform several tasks at one and the same time, without attending to one affair distracting him from what? From another affair. He says,",
+   "terms": []
+  },
+  {
+   "start": 1523.38,
+   "end": 1544.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for existence (wujud), all the aspects are united in it. For manifestation, hiddenness (butun), and all the mutually opposed existential attributes are wholly absorbed”—in what?—“in the very reality of existence.” All of them are present where? In this numerically single existence (al-wujud al-wahid al-shakhsi).",
+   "terms": [
+    "الوجود",
+    "الظهور والبطون",
+    "الصفات الوجودية المتقابلة",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1544.38,
+   "end": 1564.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask, “Then where do these differences come from?” He says that these differences arise through the analysis of the intellect ('aql), that is, at one of the levels of this numerically single existence. “Thus there is no distinction between this manifestation and hiddenness” except where? “There is no distinction except in the consideration of the intellect.” Full stop.",
+   "terms": [
+    "التغايرات",
+    "تحليل العقل",
+    "مراتب الوجود",
+    "اعتبار العقل"
+   ]
+  },
+  {
+   "start": 1564.38,
+   "end": 1587.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An objection. The objector says, “You are speaking…” Now, concentrate with me on the objection. “You are speaking about the negative attributes (al-sifat al-salbiyya) of existence.” For he said that existence has no like and no contrary. Are these negative or affirmative attributes? Negative attributes.",
+   "terms": [
+    "إشكال",
+    "الصفات السلبية",
+    "الوجود",
+    "إثباتيات"
+   ]
+  },
+  {
+   "start": 1587.38,
+   "end": 1612.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what sort of things are these negations? Are they existential or privative? Privative. Yet to what have you referred these negative matters? To existence itself. You said that existence possesses them, even though negation (salb) is opposed to existence. So how can one of two opposites be referred back to its opposite?",
+   "terms": [
+    "السلبيات",
+    "أمور عدمية",
+    "السلب",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1612.38,
+   "end": 1629.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me repeat the objection. Concentrate with me. He says, “You are speaking about negative attributes. Are negative attributes existential matters or privative matters?” They are privative matters. That is the first premise. The second premise.",
+   "terms": [
+    "الصفات السلبية",
+    "أمور وجودية",
+    "أمور عدمية",
+    "مقدمة"
+   ]
+  },
+  {
+   "start": 1629.38,
+   "end": 1655.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second premise is that you have referred these matters back… Excuse me. The second premise is that nonexistence ('adam) is opposed to what? It is opposed to existence. So if these privative matters were referred back to existence, it would follow that one of two opposites was referred back to what? To its opposite, which is inconceivable. I wonder whether the objection is clear now.",
+   "terms": [
+    "العدم",
+    "الوجود",
+    "المقابل",
+    "غير معقول"
+   ]
+  },
+  {
+   "start": 1655.38,
+   "end": 1682.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer. One answer is given in the marginal gloss (hashiya), and it is the answer you have also studied in philosophy. These are not simple negations. They are negations of negation (salb al-salb). So what do they ultimately amount to? They amount to existence. We have studied this in al-Bidaya, al-Nihaya, al-Asfar, and al-Manzuma. It is found in all of them. That is one approach.",
+   "terms": [
+    "الحاشية",
+    "سلب للسلب",
+    "الأسفار",
+    "المنظومة"
+   ]
+  },
+  {
+   "start": 1682.38,
+   "end": 1703.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another approach has already been discussed. It is that the concept of existence is so comprehensive that it encompasses even what? Even that which is opposed to existence, namely absolute nonexistence (al-'adam al-mutlaq). Did we mention this or did we not? We did. On what page? On page twenty-five.",
+   "terms": [
+    "مفهوم الوجود",
+    "العدم المطلق"
+   ]
+  },
+  {
+   "start": 1703.38,
+   "end": 1721.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “It is the most universal of all things by virtue of its universality and its extension over quiddities (mahiyyat), to the point that it is predicated of the concept of”—what?—“absolute nonexistence and relative nonexistence (al-'adam al-mudaf).” So this is not a case of referring one opposite back to what? To its opposite.",
+   "terms": [
+    "أعم الأشياء",
+    "الماهيات",
+    "العدم المطلق",
+    "العدم المضاف"
+   ]
+  },
+  {
+   "start": 1721.38,
+   "end": 1738.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, it is a case of referring a thing back to itself, referring existence back to existence, referring one of the modes of existence (shu'un al-wujud) back to what? To existence itself. “And the negative attributes,” those we have just mentioned, that it has no contrary, no like, and so on.",
+   "terms": [
+    "شؤون الوجود",
+    "الصفات السلبية",
+    "لا ضد له",
+    "لا مثل له"
+   ]
+  },
+  {
+   "start": 1738.38,
+   "end": 1757.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the negative attributes, although they pertain to nonexistence…” Hence he says in the marginal gloss, “That is, conceptually, and this is the negation of contingency ( imkan) and deficiency.” He says, “At the end of the fourth chapter, page twenty-seven.” Which edition is this, my dear sir? This is the lithographed edition.",
+   "terms": [
+    "الصفات السلبية",
+    "العدم",
+    "سلب الإمكان والنقص",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 1757.38,
+   "end": 1777.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet the fourth chapter, my dear sir, is not on page twenty-seven. So what should the reference have been keyed to? It should have been keyed to this critically edited version. “And the negative attributes, although they pertain to nonexistence, also revert to existence in one respect.”",
+   "terms": [
+    "الفصل الرابع",
+    "النسخة المحققة",
+    "الصفات السلبية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1777.38,
+   "end": 1803.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is that respect? Either the nonexistence of nonexistence is existence, or the concept of existence possesses such universality that it encompasses what? It encompasses its opposite, namely nonexistence. “Thus each of the mutually distinct aspects is identical with all the others.”",
+   "terms": [
+    "عدم العدم",
+    "مفهوم الوجود",
+    "العمومية",
+    "الجهات المتغايرة"
+   ]
+  },
+  {
+   "start": 1803.38,
+   "end": 1820.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that if you find mutually distinct aspects in one of the kinds of that existence, it is true that they are distinct in the intellect. But in reality, in that very existence, are they one or many? They are one.",
+   "terms": [
+    "جهات متغايرة",
+    "العقل",
+    "الواقع",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1820.38,
+   "end": 1838.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Admittedly, when you come to one of its levels, the limited scope of that level makes it incapable of encompassing what? Both contraries. He says that if this one is present, the other is absent. If the other is present, this one is what? Absent. Is that right or not?",
+   "terms": [
+    "مرتبة",
+    "الضدين",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1838.38,
+   "end": 1860.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is it absent? Because that particular level of existence is narrow and cannot accommodate the simultaneous presence of both contraries. So are two things that are distinct intellectually also distinct in extramental reality (kharijan), or are they one in extramental reality? They are one in extramental reality.",
+   "terms": [
+    "مراتب الوجود",
+    "الضدين",
+    "متغايران عقلاً",
+    "واحد خارجاً"
+   ]
+  },
+  {
+   "start": 1860.38,
+   "end": 1882.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to this principle. At this point, then, you can no longer apply the judgments of the intellect to what? To that reality. For one of the judgments of the intellect is that these aspects are distinct from one another. Is this distinction also present in the reality of existence (haqiqat al-wujud), or is it absent? It is absent.",
+   "terms": [
+    "أحكام العقل",
+    "التغاير",
+    "المغايرة",
+    "حقيقة الوجود"
+   ]
+  },
+  {
+   "start": 1882.38,
+   "end": 1904.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus each of the mutually distinct aspects…” Where does their distinctness lie? “With respect to their intellectual existence (wujud 'aqli).” This phrase, “with respect to their existence,” modifies “mutually distinct,” mind you. “Mutually distinct with respect to their intellectual existence.”",
+   "terms": [
+    "الجهات المتغايرة",
+    "التغاير",
+    "وجودها العقلي"
+   ]
+  },
+  {
+   "start": 1904.38,
+   "end": 1924.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Each of the mutually distinct aspects is identical with all the others.” Identical with all the others, identical with those other aspects. But where is it identical with all the others? In extramental reality, that is, in the very being of that numerically single existent.",
+   "terms": [
+    "الجهات المتغايرة",
+    "عين باقيها",
+    "الواقع الخارجي",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1924.38,
+   "end": 1947.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And if you find that…” Can two contraries coexist or can they not? What do you say? You say, “Two contraries cannot coexist.” Have you not read in philosophical psychology ('ilm al-nafs al-falsafi) that for the soul to pass judgment on something, both the subject (mawdu') and the predicate (mahmul) must be present together?",
+   "terms": [
+    "الضدان",
+    "علم النفس الفلسفي",
+    "الموضوع",
+    "المحمول"
+   ]
+  },
+  {
+   "start": 1947.38,
+   "end": 1967.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether you have studied this in philosophy. Can someone pass judgment without both terms being present, my dear sir? You are saying, “The two contraries…” If you have not conceived of the coexistence of two contraries, how can you say that they cannot coexist?",
+   "terms": [
+    "الفلسفة",
+    "الطرفين",
+    "اجتماع الضدين"
+   ]
+  },
+  {
+   "start": 1967.38,
+   "end": 1987.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the two contraries are not present to the soul at one of the levels of the soul, can the predicate “cannot coexist” be applied to them or not? He says that this is the best evidence that two contraries do coexist. Otherwise, had they not coexisted in reality itself, they would not have coexisted in the intellect.",
+   "terms": [
+    "النفس",
+    "مراتب النفس",
+    "الضدين",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1987.38,
+   "end": 2005.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the coexistence of two contraries were impossible, would it be possible to bring both contraries to mind or not? It would be impossible. Yet you do bring them to mind. He takes this as evidence that in reality itself the two contraries are what? They coexist.",
+   "terms": [
+    "اجتماع الضدين",
+    "الذهن",
+    "متن الواقع"
+   ]
+  },
+  {
+   "start": 2005.38,
+   "end": 2023.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, had they not coexisted in the nature of existence (tabi'at al-wujud) and in that numerically single existent, would it have been possible for them to coexist in one of its individual instances or not? For whatever is impossible for a nature is impossible for all of what? All its individual instances.",
+   "terms": [
+    "طبيعة الوجود",
+    "الواحد الشخصي",
+    "الطبيعة",
+    "أفرادها"
+   ]
+  },
+  {
+   "start": 2023.38,
+   "end": 2038.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have studied this principle in al-Nihaya. If something is impossible for a nature, can it be found in one of its individual instances or not? Of course, the converse does not hold, mind you. If something holds true of a nature, it does not follow that it holds true of all its individual instances. The reason for this will come later.",
+   "terms": [
+    "النهاية",
+    "الطبيعة",
+    "ممتنع",
+    "لا ينعكس"
+   ]
+  },
+  {
+   "start": 2038.38,
+   "end": 2058.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the coexistence of two contraries is genuinely impossible, that is, impossible in the nature of that existence, can it then be found in one of its individual instances or not? And the supposition is that intellectual existence is what? One of the kinds of that individual existence, and one of the individual instances of that individual existence.",
+   "terms": [
+    "اجتماع الضدين",
+    "طبيعة الوجود",
+    "الوجود العقلي",
+    "الوجود الشخصي"
+   ]
+  },
+  {
+   "start": 2058.38,
+   "end": 2074.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From this, then, what do we discover? Is the coexistence of two contraries in that nature possible or impossible? Had it been impossible, it would not have been found in this individual instance. Since it is found in this individual instance, it is therefore possible for what? Possible for the nature, and actually present in the nature. Hence his wording,",
+   "terms": [
+    "اجتماع الضدين",
+    "الطبيعة",
+    "ممكن",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 2074.38,
+   "end": 2096.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And because the two of them…” This explains how they coexist in the intellect. “And because the two of them,” meaning the two contraries, “coexist in the very reality of existence, they also coexist in the intellect. For were it not for their presence in existence,” where would they fail to coexist? “They would not coexist in the intellect.”",
+   "terms": [
+    "الضدان",
+    "عين الوجود",
+    "العقل",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2096.38,
+   "end": 2112.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me go through the referents of the pronouns again. “And because the two of them,” meaning the two contraries, “coexist in existence.” Which existence is meant here? The nature, that is, that numerically single existence.",
+   "terms": [
+    "إرجاع الضمائر",
+    "الضدان",
+    "الطبيعة",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 2112.38,
+   "end": 2133.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what holds true of the nature… Otherwise, if it were impossible, whatever is impossible for the nature would be impossible for all of what? All its individual instances. So if we find the coexistence of two contraries in one of the individual instances, what follows concerning the nature? The coexistence of two contraries is possible in it.",
+   "terms": [
+    "الطبيعة",
+    "أفراده",
+    "اجتماع الضدين"
+   ]
+  },
+  {
+   "start": 2133.38,
+   "end": 2147.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the converse does not hold. It is not the case that everything possible for the nature is possible for its individual instances. Yes, everything impossible for the nature is impossible for what? For the individual instances.",
+   "terms": [
+    "لا ينعكس",
+    "الطبيعة",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 2147.38,
+   "end": 2163.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If there is a quiddity (mahiyya) of which sight is impossible, a quiddity, a specific nature (tabi'a naw'iyya), can an individual instance of that nature possess sight? No. Because the natural universal (al-kulli al-tabi'i) exists through the existence of its individual instances.",
+   "terms": [
+    "ماهية",
+    "طبيعة نوعية",
+    "البصر",
+    "الكلي الطبيعي"
+   ]
+  },
+  {
+   "start": 2163.77,
+   "end": 2188.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, whatever is impossible for the nature (tabi'a) is impossible for what? For its individual instances. So if we find something in an individual instance of a nature, is it impossible for the nature or possible for the nature? It is possible for the nature. However, not everything that holds true of the nature holds true of all its individual instances.",
+   "terms": [
+    "الطبيعة",
+    "الأفراد",
+    "الامتناع",
+    "الجواز"
+   ]
+  },
+  {
+   "start": 2188.77,
+   "end": 2202.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because each individual has its own particular characteristics. It may be beset by dozens of impediments that prevent it from attaining what is possible for the nature. Take the human being. It is possible, given this nature, for a human being to attain the station of…",
+   "terms": [
+    "خصائص",
+    "الموانع",
+    "الطبيعة",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 2202.77,
+   "end": 2205.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Two bow-lengths away or nearer.” [al-Najm 53:9]",
+   "terms": [
+    "قاب قوسين",
+    "أو أدنى"
+   ]
+  },
+  {
+   "start": 2205.77,
+   "end": 2229.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that necessarily mean that every individual is capable of attaining the station of two bow-lengths away or nearer? Is there such a necessary implication (mulazama)? No, there is no such implication. Hence, with this sentence he wants to indicate that two contraries (diddan) can coexist in the nature. On what evidence? On the evidence that the two contraries can coexist in an individual instance of that nature,",
+   "terms": [
+    "الملازمة",
+    "اجتماع الضدين",
+    "الطبيعة",
+    "فرد"
+   ]
+  },
+  {
+   "start": 2229.77,
+   "end": 2257.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in one of its species, one of its modes, one of the degrees of that nature. “And because the two of them,” meaning the two contraries, “coexist in the very reality of existence (wujud),” meaning that single individual reality, “they also coexist in the intellect ('aql). For were it not for their existence,” meaning the two contraries, “in it,” that is, in the very reality of existence, “they would not coexist” where? “They would not coexist in the intellect.”",
+   "terms": [
+    "الضدان",
+    "عين الوجود",
+    "الواحد الشخصي",
+    "العقل"
+   ]
+  },
+  {
+   "start": 2257.77,
+   "end": 2282.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you say, “Does the converse hold?” he says, “No, the converse does not hold.” And their failure to coexist in external existence (al-wujud al-khariji), which is one of the species, does not mean that they fail to coexist where? Well? Did you not infer from their coexistence in the intellectual species that they can coexist in the nature? He says, “Very well indeed.”",
+   "terms": [
+    "الوجود الخارجي",
+    "النوع العقلي",
+    "الطبيعة",
+    "الاستدلال"
+   ]
+  },
+  {
+   "start": 2282.77,
+   "end": 2304.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If this inference is sound, we find that it is impossible for them to coexist in another species, namely the external one. We should therefore say that it is impossible for them to coexist in the nature. Does your preposition ba' govern the genitive while ours does not? You inferred from the possibility of their coexistence in one species the presence of that very thing where? In the nature.",
+   "terms": [
+    "الاستدلال",
+    "الخارجي",
+    "النوع",
+    "الطبيعة"
+   ]
+  },
+  {
+   "start": 2304.77,
+   "end": 2324.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, infer likewise from its impossibility in another species its absence where? In the nature. He says, “No. Whatever is impossible for the nature is impossible for the individual instances. It does not follow that whatever is impossible for the individual instances is impossible for the nature.”",
+   "terms": [
+    "الجواز",
+    "الامتناع",
+    "الطبيعة",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 2324.77,
+   "end": 2343.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now we have two rules. Pay attention, for I shall state them again. Is everything possible for the nature possible for the individual instances? The answer is no. It may be possible for the nature, yet some of the individual instances may be subject to an impediment.",
+   "terms": [
+    "قاعدتين",
+    "الطبيعة",
+    "الأفراد",
+    "مانع"
+   ]
+  },
+  {
+   "start": 2343.77,
+   "end": 2362.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And is everything impossible for the nature impossible for the individual instances? The answer is yes. Whatever is impossible for the nature is impossible for the individual instances. We have finished with that. That concerns the nature. Now come to the individual instances. Is everything possible for the individual instances possible for the nature? Yes, it is possible for the nature.",
+   "terms": [
+    "الطبيعة",
+    "الأفراد",
+    "الامتناع",
+    "الجواز"
+   ]
+  },
+  {
+   "start": 2362.77,
+   "end": 2378.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is everything impossible for the individual instances impossible for the nature? The answer is no. It may be impossible for a reason present in this particular species, while remaining possible for the nature. Is that clear now? Let me open a parenthesis here, my dear fellow.",
+   "terms": [
+    "الأفراد",
+    "الطبيعة",
+    "النوع"
+   ]
+  },
+  {
+   "start": 2378.77,
+   "end": 2397.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is theoretical mystical gnosis (al-'irfan al-nazari) philosophy or is it not philosophy? It is philosophy, and it goes far deeper than the philosophy you have studied. Is there not a popular conception among people that when you say “mystical gnosis” to someone, what does it mean? Matters of personal spiritual taste. You sit down, take your prayer beads and go off into the realm of Habarut, for example!",
+   "terms": [
+    "العرفان النظري",
+    "الفلسفة",
+    "ذوقيات",
+    "عالم الهبروت"
+   ]
+  },
+  {
+   "start": 2397.77,
+   "end": 2411.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This realm of Habarut, I have no idea which realm it is, but it is some sort of realm! Yes, yes. There is no such thing. We have Hahut, we have Jabarut, we have Malakut, we have the higher Malakut and the lower Malakut. Yes.",
+   "terms": [
+    "الهاهوت",
+    "الجبروت",
+    "الملكوت الأعلى",
+    "الملكوت الأسفل"
+   ]
+  },
+  {
+   "start": 2411.77,
+   "end": 2432.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our shaykh and teacher, Shaykh al-Ansari, may God preserve him, relates that Mirza Mahdi al-Ashtiyani, the author of the magnificent commentary on al-Manzuma, came here. Yes. He came and gave a lecture in this very mosque, the Imam Hasan Mosque. He relates that he said,",
+   "terms": [
+    "الشيخ الأنصاري",
+    "ميرزا مهدي الآشتياني",
+    "المنظومة",
+    "مسجد إمام حسن"
+   ]
+  },
+  {
+   "start": 2432.77,
+   "end": 2451.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The philosophers speak of the lower Malakut, the higher Malakut and Jabarut.” He subdivided Jabarut into its various divisions. “And I say that all of this is distinct from the realm of Hahut.” He relates that one of the learned men there… Now, the general public had gathered because a scholar had come from Tehran, for he lived in Tehran, and they were listening to a lesson in ethics.",
+   "terms": [
+    "الملكوت الأدنى",
+    "الجبروت",
+    "عالم الهاهوت",
+    "طهران"
+   ]
+  },
+  {
+   "start": 2451.77,
+   "end": 2467.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So they asked him, “Our shaykh…” One of them relates, “Afterwards I went up to him and said, ‘Do you imagine that these people sitting here understand what you are saying?’ He replied, ‘I know they do not understand. I am talking to myself!’” Now we too are talking to ourselves! The realm of Habarut, my dear fellow! Well then.",
+   "terms": [
+    "عالم الهبروت"
+   ]
+  },
+  {
+   "start": 2467.77,
+   "end": 2488.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So pay close attention. Theoretical mystical gnosis, my dear fellow, is in its very essence philosophy, brothers. That is why there are indeed issues discussed here, as will become clear later, and I shall explain them thoroughly. Philosophical issues are set out here that we have never studied even in Transcendent Philosophy (al-hikma al-muta'aliya).",
+   "terms": [
+    "العرفان النظري",
+    "الفلسفة",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 2488.77,
+   "end": 2501.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent! The ultimate philosophical perspective is to be found among the gnostics ('urafa'). These people are philosophers before they are gnostics. But they want to explain individual unity (al-wahda al-shakhsiyya) in what language? In philosophical language.",
+   "terms": [
+    "العرفاء",
+    "الفلاسفة",
+    "الوحدة الشخصية",
+    "لسان فلسفي"
+   ]
+  },
+  {
+   "start": 2501.77,
+   "end": 2520.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And their failure to coexist in external existence…” You inferred from their coexistence in the intellect their coexistence in the nature. Well, let us reverse the argument. From the failure of the two contraries to coexist in external existence… External existence here is intended in contradistinction to mental existence (al-wujud al-dhihni),",
+   "terms": [
+    "الوجود الخارجي",
+    "اجتماع الضدين",
+    "العقل",
+    "الوجود الذهني"
+   ]
+  },
+  {
+   "start": 2520.77,
+   "end": 2542.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which is one of the species of absolute existence (al-wujud al-mutlaq). He says, “And their failure to coexist in external existence,” qualifying it so that it becomes clear that he does not mean the external in contradistinction to nonexistence ('adam), “which is one of the species of absolute existence, is not incompatible with their coexistence in existence considered in and of itself.”",
+   "terms": [
+    "الوجود المطلق",
+    "الوجود الخارجي",
+    "العدم",
+    "الوجود من حيث هو هو"
+   ]
+  },
+  {
+   "start": 2542.77,
+   "end": 2557.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no necessary implication, in accordance with the four rules we indicated. Full stop. Another of its negative predicates (ahkam salbiyya) is that “it admits neither division nor partition.”",
+   "terms": [
+    "الملازمة",
+    "الأحكام السلبية",
+    "الانقسام",
+    "التجزّي"
+   ]
+  },
+  {
+   "start": 2557.77,
+   "end": 2577.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, all these things you studied concerning the gradational unity of existence (al-wahda al-tashkikiyya lil-wujud), to what do they all belong? Well? Are you following me or not? In al-Bidaya and al-Nihaya, do you remember studying that existence has no contrary, that existence has no likeness, that existence has no second, that existence has no other?",
+   "terms": [
+    "الوحدة التشكيكية للوجود",
+    "البداية",
+    "النهاية",
+    "لا ضد له"
+   ]
+  },
+  {
+   "start": 2577.77,
+   "end": 2593.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And existence, what about it? Does it admit partition or does it not? It does not admit partition. It is simple in every respect. Of what are all these predicates? Well? They are predicates of the single individual existence (al-wujud al-wahid al-shakhsi), which Sadr al-Muta'allihin, in one way or another, brought over to what? To gradational unity.",
+   "terms": [
+    "بسيط",
+    "الوجود الواحد الشخصي",
+    "صدر المتألهين",
+    "الوحدة التشكيكية"
+   ]
+  },
+  {
+   "start": 2593.77,
+   "end": 2610.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And it does not admit division.” What is it that does not admit division? This single individual existence. “And it admits absolutely no division or partition, either externally or intellectually.” Is that clear? It admits no partition whatsoever.",
+   "terms": [
+    "الانقسام",
+    "الوجود الواحد الشخصي",
+    "التجزّي",
+    "عقلاً"
+   ]
+  },
+  {
+   "start": 2610.77,
+   "end": 2628.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, you have studied four kinds of… How many kinds of composition (tarkib) do we have? Five, six, seven, depending on the differences of opinion. But here four of them are being negated. There is no external division. External division is of two kinds, either into quantitative parts or into what? External matter (madda) and form (sura).",
+   "terms": [
+    "التركيب",
+    "الانقسام الخارجي",
+    "أجزاء مقدارية",
+    "مادة وصورة"
+   ]
+  },
+  {
+   "start": 2628.77,
+   "end": 2646.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no intellectual division, meaning into intellectual matter and form, or into mental genus (jins) and differentia (fasl). It has none of these four kinds. If that is the case, we reach one conclusion. Does this existence have a genus or does it have no genus? It has no genus.",
+   "terms": [
+    "مادة وصورة عقلية",
+    "جنس",
+    "فصل",
+    "ذهني"
+   ]
+  },
+  {
+   "start": 2646.77,
+   "end": 2667.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it has no genus, does it have a differentia or does it have no differentia? If it has no differentia, does it have an essential definition (hadd) or does it have no essential definition? Well? If it has no essential definition, is there a demonstration (burhan) of it or is there no demonstration of it?",
+   "terms": [
+    "الجنس",
+    "الفصل",
+    "الحد",
+    "البرهان"
+   ]
+  },
+  {
+   "start": 2667.77,
+   "end": 2686.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are at least two places in al-Asfar that we shall point out for the brothers, because you have not yet studied this. But we have not read it. In al-Asfar, volume one, page twenty-six, he says, “And since existence has no essential definition…” Where did he get that from? “Consequently, it has no essential definition.”",
+   "terms": [
+    "الأسفار",
+    "الوجود",
+    "الحد"
+   ]
+  },
+  {
+   "start": 2686.77,
+   "end": 2705.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the wording is, “It has no genus and no differentia, consequently…” What? “Consequently, it has no essential definition.” So where does this assertion that existence has no essential definition come from? That is why Shaykh Misbah raised an objection in his gloss on al-Nihaya. He said, “I do not understand why existence has no essential definition. Why? Let us take contingent existents (wujudat imkaniyya). Do they have an essential definition or do they not?”",
+   "terms": [
+    "الشيخ مصباح",
+    "النهاية",
+    "الوجودات الإمكانية",
+    "الحد"
+   ]
+  },
+  {
+   "start": 2705.77,
+   "end": 2723.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Our distinguished teacher has thus confused necessary existence (al-wujud al-wajibi) with what kind of existence? Contingent existence.” This is one of Shaykh Misbah's objections to certain discussions in al-Nihaya. He said, “Why do they say that existence has no essential definition? The Necessary Existent (al-wajib) has no essential definition, yes, that is correct.”",
+   "terms": [
+    "الوجود الواجبي",
+    "الإمكاني",
+    "الشيخ مصباح",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 2723.77,
+   "end": 2742.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has no genus, correct. It has no differentia, correct. It has no quiddity (mahiyya), correct. It has no essential definition, and there is no demonstration of it, correct, because it is the principle of all principles. But you and I have no genus? Why should we have no genus? What, then, are we saying? We speak, after all, of genus, differentia, quiddities, accidents ('arad), and so forth. Where are we discussing these things?",
+   "terms": [
+    "الماهية",
+    "مبدأ المبادئ",
+    "الجنس والفصل",
+    "الأعراض"
+   ]
+  },
+  {
+   "start": 2742.77,
+   "end": 2763.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is because this discussion was lifted out of its proper context and taken somewhere it does not belong. This discussion that the gentlemen have presented here, “Consequently, it has no essential definition, no genus, no differentia,” concerns what? The single individual existence, because there is no multiplicity whatsoever. But if existence is multiple,",
+   "terms": [
+    "الحد",
+    "الجنس",
+    "الفصل",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 2763.77,
+   "end": 2783.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "why should we have no essential definition, no demonstration, and so on? Do you see how interconnected these discussions are? That is why someone who has not thoroughly studied a course in theoretical mystical gnosis, can he really understand Transcendent Philosophy well or can he not? He cannot possibly grasp its precise boundaries or understand the standpoint from which Mulla Sadra is speaking.",
+   "terms": [
+    "الحد",
+    "البرهان",
+    "العرفان النظري",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 2783.77,
+   "end": 2801.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the conclusion, my dear fellow, is that “it has no genus and no differentia, and consequently it has no essential definition.” This is in the logical and philosophical discussions, as I said, in al-Asfar, volume one. “And since existence has no essential definition, there is no demonstration of it,",
+   "terms": [
+    "الجنس",
+    "الفصل",
+    "الحد",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 2801.77,
+   "end": 2819.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because essential definition and demonstration share their constituent terms, as has been established in the science of…” What science? “In the science of logic ('ilm al-mantiq).” That for which there is no essential definition has no demonstration, and that for which there is no demonstration, what about it? It has no essential definition.",
+   "terms": [
+    "الحد",
+    "البرهان",
+    "علم المنطق",
+    "حدودهما"
+   ]
+  },
+  {
+   "start": 2819.77,
+   "end": 2835.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. On what basis does our acquired knowledge ('ilm husuli) rest? Well? And what does demonstration share its terms with? Thus, that which has no essential definition has no demonstration. Is there still any acquired knowledge, or is there no acquired knowledge?",
+   "terms": [
+    "العلوم الحصولية",
+    "البرهان",
+    "الحد",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 2835.77,
+   "end": 2854.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find that the gnostic ('arif), my dear fellow, closes the door to what? The door to acquired knowledge. He says, “My dear fellow, if you want to know the reality of this existence, by what path must you journey toward it? Well? Through unveiling (kashf) and annihilation (fana'). There is no other way.” Is that all clear? Praise be to God.",
+   "terms": [
+    "العارف",
+    "العلم الحصولي",
+    "الكشف",
+    "الفناء"
+   ]
+  },
+  {
+   "start": 2854.77,
+   "end": 2899.24,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless male vocals]",
+   "terms": []
+  }
+ ]
+}
