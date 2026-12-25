@@ -1,0 +1,2509 @@
+{
+ "id": "4PIU2zBSrvs",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-24T23:12:44.978463Z",
+ "duration": 2632.63,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.8118025,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T23:12:44.978463Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 721.8118025,
+   "end": 1441.217993,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T23:12:44.978463Z",
+   "problem": null,
+   "segment_count": 61
+  },
+  {
+   "start": 1441.217993,
+   "end": 2163.1781520000004,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T23:12:44.978463Z",
+   "problem": null,
+   "segment_count": 69
+  },
+  {
+   "start": 2163.1781520000004,
+   "end": 2632.63,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T23:12:44.978463Z",
+   "problem": null,
+   "segment_count": 40
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 67.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 67.0,
+   "end": 91.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus, His being identical with things ('ayn al-ashya') is by virtue of His manifestation (zuhur) in the vestments of His names and attributes in the two realms of knowledge ('ilm) and concrete actuality ('ayn). And His being other than them is by virtue of His being concealed in His Essence (dhat) and His rising, through His attributes,",
+   "terms": [
+    "عين الأشياء",
+    "ظهوره",
+    "عالمي العلم والعين",
+    "ذاته"
+   ]
+  },
+  {
+   "start": 91.0,
+   "end": 109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "above whatever entails imperfection and blemish, His transcendence of restriction and determination (ta'yin), and His sanctity above the marks of temporal origination (huduth) and coming into being (takwin).”",
+   "terms": [
+    "النقص والشين",
+    "الحصر والتعيين",
+    "الحدوث",
+    "التكوين"
+   ]
+  },
+  {
+   "start": 109.0,
+   "end": 137.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the previous discussion, we explained this truth. When these people speak of “the darkness of nonexistence ('adam),” what they mean by nonexistence is not sheer nothingness (la-shay'iyya). What they mean by nonexistence is that which is in the realm of knowledge but not in the realm of concrete actuality.",
+   "terms": [
+    "ظلمة العدم",
+    "اللاشيئية",
+    "عالم العلم",
+    "عالم العين"
+   ]
+  },
+  {
+   "start": 137.0,
+   "end": 160.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps some of the narrations (riwayat) also allude to this truth. I shall confine myself to a few of the narrations transmitted in connection with the words of God Most High in Surat al-Dahr.",
+   "terms": [
+    "الروايات",
+    "سورة الدهر"
+   ]
+  },
+  {
+   "start": 160.0,
+   "end": 176.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am quoting these narrations from al-Burhan fi Tafsir al-Qur'an, volume eight, page 174 or 175, in the commentary on the words of God Most High,",
+   "terms": [
+    "البرهان في تفسير القرآن",
+    "المجلد الثامن"
+   ]
+  },
+  {
+   "start": 176.0,
+   "end": 183.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Has there come upon man a period of time when he was not a thing mentioned?” [al-Insan 76:1]",
+   "terms": [
+    "الإنسان",
+    "الدهر",
+    "شيئا مذكورا"
+   ]
+  },
+  {
+   "start": 183.0,
+   "end": 188.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The first narration is from Humran, who said, “I asked Abu Ja'far al-Baqir about the words of God, Mighty and Majestic,",
+   "terms": [
+    "حمران",
+    "أبو جعفر الباقر"
+   ]
+  },
+  {
+   "start": 188.0,
+   "end": 194.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "‘Has there come upon man a period of time when he was not a thing mentioned?’” [al-Insan 76:1]",
+   "terms": [
+    "الإنسان",
+    "الدهر",
+    "شيئا مذكورا"
+   ]
+  },
+  {
+   "start": 194.0,
+   "end": 200.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He replied, “He was a thing, but he was not mentioned.”",
+   "terms": [
+    "شيئا",
+    "مذكورا"
+   ]
+  },
+  {
+   "start": 200.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is close to the meaning we indicated, namely that thingness (shay'iyya) is established, yet for all that, he is not mentioned.",
+   "terms": [
+    "الشيئية",
+    "ثابتة",
+    "مذكور"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 217.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The second narration is from Zurara, who said, “I asked Abu Ja'far about His words. He replied, ‘A thing, but he was not mentioned.’”",
+   "terms": [
+    "زرارة",
+    "أبو جعفر"
+   ]
+  },
+  {
+   "start": 217.0,
+   "end": 220.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is another narration. The third narration is perhaps clearer.",
+   "terms": [
+    "الرواية الثالثة"
+   ]
+  },
+  {
+   "start": 220.0,
+   "end": 229.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration is from Imam al-Baqir (peace be upon him), who said, “He was mentioned in knowledge, but he was not mentioned in creation.”",
+   "terms": [
+    "الإمام الباقر",
+    "العلم",
+    "الخلق"
+   ]
+  },
+  {
+   "start": 229.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narration is exceedingly clear. This last text explains that this human being has two modes of existence (wujud). There is existence in divine knowledge ('ilm rububi), and existence where? Existence in creation, in the concrete manifestations (mazahir 'ayniyya).",
+   "terms": [
+    "نحوان من الوجود",
+    "العلم الربوبي",
+    "الخلق",
+    "المظاهر العينية"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 264.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, “he was not a thing mentioned” means that he was a thing in knowledge, but he was not mentioned, because this mention pertains to which realm? To the realm of creation. That is one point.",
+   "terms": [
+    "شيئا مذكورا",
+    "العلم",
+    "الذكر",
+    "عالم الخلق"
+   ]
+  },
+  {
+   "start": 264.0,
+   "end": 270.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second point, on which I would like us to dwell a little today, concerns the statement,",
+   "terms": []
+  },
+  {
+   "start": 270.0,
+   "end": 278.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He is within things without intermingling with them, and outside them without being separate from them.”",
+   "terms": [
+    "داخل في الأشياء",
+    "ممازجة",
+    "خارج عنها",
+    "مزايلة"
+   ]
+  },
+  {
+   "start": 278.0,
+   "end": 290.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or, in the words of the author of the text, His being identical with things and His being what? Other than things. Let us return once again to the soul (nafs),",
+   "terms": [
+    "الماتن",
+    "عين الأشياء",
+    "غير الأشياء",
+    "النفس"
+   ]
+  },
+  {
+   "start": 290.0,
+   "end": 295.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "on the principle that “Whoever knows himself has indeed known his Lord.”",
+   "terms": [
+    "من عرف نفسه",
+    "عرف ربه"
+   ]
+  },
+  {
+   "start": 295.0,
+   "end": 307.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It seems very hot now, sir. If possible, sir, this door... I do not know whether that would cause any inconvenience to the brother, God willing. Good.",
+   "terms": []
+  },
+  {
+   "start": 307.0,
+   "end": 334.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us return once again to self-knowledge (ma'rifat al-nafs). Consider the soul yourselves. You say, “my eye,” and you say, “my hand,” and you say, “my leg,” and you say, “my ear,” and you say, “my reason ('aql),” and you say, “my sense and my senses.”",
+   "terms": [
+    "معرفة النفس",
+    "عقلي",
+    "حسي",
+    "حواسي"
+   ]
+  },
+  {
+   "start": 334.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To whom do you attribute all of these? To yourself. And what expression do you use for that to which you attribute them? What is it? “I” (ana). “I.”",
+   "terms": [
+    "أنا",
+    "تنسب"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 371.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This “I” holds true even if you have no eye, even if you have no reason, even if you have no leg, even if you have no hand. Set all these things aside. Do you still say “I,” or do you not?",
+   "terms": [
+    "الأنا",
+    "عين",
+    "عقل",
+    "يد"
+   ]
+  },
+  {
+   "start": 371.0,
+   "end": 390.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It thus becomes apparent that this “I” is firmly established and is something beyond these things. We see this from these two indications. The first indication is that you attribute all these things to it. You say, “my reason.”",
+   "terms": [
+    "الأنا",
+    "ثابتة",
+    "القرينتين",
+    "عقلي"
+   ]
+  },
+  {
+   "start": 390.0,
+   "end": 406.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Dast-e man, “my hand.” It becomes clearer in Persian. 'Aql-e man, “my reason.” Chashm-e man, “my eye.” It thus becomes apparent that there is a man, an “I,” beyond what?",
+   "terms": [
+    "دست من",
+    "عقل من",
+    "چشم من",
+    "من"
+   ]
+  },
+  {
+   "start": 406.0,
+   "end": 424.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Beyond this eye, reason, sight, hand, leg, heart, and so on and so forth. This Persian man, which we express in Arabic by what? By ana, “I.” This is the self (dhat).",
+   "terms": [
+    "العقل",
+    "البصر",
+    "أنا",
+    "الذات"
+   ]
+  },
+  {
+   "start": 424.0,
+   "end": 447.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Follow me closely. Is this self reason? The answer is no, because if it were reason, it could no longer be the eye. Yet it is reason, and it is what? It is also the eye.",
+   "terms": [
+    "الذات",
+    "العقل",
+    "العين"
+   ]
+  },
+  {
+   "start": 447.0,
+   "end": 464.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this “I” the eye? Is it the hand? Is it the leg? No, no, no. In every case you say no. Why do you say no, no, no? Because, in the first place, all these things are determinate (muta'ayyina).",
+   "terms": [
+    "الأنا",
+    "العين",
+    "اليد",
+    "متعينة"
+   ]
+  },
+  {
+   "start": 464.0,
+   "end": 482.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And is that “I” determinate or indeterminate? It is indeterminate. It has no determination (ta'ayyun). Yes, it may have a determination in another respect. But with respect to these outward and inward faculties (quwa), does it have a determination or does it have none? It has none.",
+   "terms": [
+    "متعينة",
+    "تعين",
+    "القوى الظاهرة",
+    "الباطنة"
+   ]
+  },
+  {
+   "start": 482.0,
+   "end": 500.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These faculties—let me elaborate on this a little. These faculties come into being, whereas that “I” does not come into being. On what evidence? The evidence is that when this human being was five years old, did he possess the rational faculty ('aqila) or did he not?",
+   "terms": [
+    "القوى",
+    "حادثة",
+    "أنا",
+    "عاقلة"
+   ]
+  },
+  {
+   "start": 500.0,
+   "end": 517.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was the rational faculty, the apprehension of universals (idrak al-kulliyyat), present or absent? It was absent. It existed potentially. For you have read in Bidayat al-Hikma and Nihayat al-Hikma about the potential intellect ('aql bi-l-quwwa), the habitual intellect ('aql bi-l-malaka), the intellect, the intellect...",
+   "terms": [
+    "إدراك الكليات",
+    "بداية الحكمة",
+    "نهاية الحكمة",
+    "عقل بالملكة"
+   ]
+  },
+  {
+   "start": 517.0,
+   "end": 537.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this mean that it is something that comes into being, or something present from the outset? Well? It comes into being. Correct? But what about that “I”? Was it present or absent? This is the best evidence that that “I” is something beyond what? Beyond these faculties.",
+   "terms": [
+    "حادث",
+    "الأنا",
+    "القوى"
+   ]
+  },
+  {
+   "start": 537.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, they are determinate, they come into being, and they are changeable. They change from one form to another. Now look at a picture of yourself ten years ago and look at a picture of yourself when? Ten years later. Is your appearance the same, or has it changed? Well? Your appearance has changed.",
+   "terms": [
+    "متعينة",
+    "حادثة",
+    "متغيرة",
+    "صورة"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 580.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, the first question—let me begin with this. Although he gave precedence to identity ('ayniyya), what do I want to give precedence to? Otherness (ghayriyya). The first question concerns the self that you express by “I,” and that is expressed in Persian by man, to which you attribute everything.",
+   "terms": [
+    "العينية",
+    "الغيرية",
+    "الذات",
+    "أنا"
+   ]
+  },
+  {
+   "start": 580.0,
+   "end": 601.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this self other than the faculties or identical with the faculties? Well? Which is it? Other than them. That is why he expressed it in these words, “And His being other than them is by virtue of His being concealed in His Essence.”",
+   "terms": [
+    "غير القوى",
+    "عين القوى",
+    "غيرها",
+    "باختفائه في ذاته"
+   ]
+  },
+  {
+   "start": 601.0,
+   "end": 619.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, in reality, is the true nature of that self? We do not know its true nature. “And His rising, through His attributes”—these attributes that belong to that Essence—“above whatever entails imperfection and blemish,",
+   "terms": [
+    "الذات",
+    "حقيقتها",
+    "صفاته",
+    "النقص والشين"
+   ]
+  },
+  {
+   "start": 619.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and His transcendence of restriction and determination, and His sanctity above the marks of temporal origination”—and what else?—“and coming into being.”",
+   "terms": [
+    "الحصر",
+    "التعيين",
+    "الحدوث",
+    "التكوين"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 647.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you look at these faculties, you find them to be corporeal (jis maniyya). You find that they come into being, that they change, that they are determinate, that there is imperfection in them, that they possess one thing and lack another, and so on indefinitely.",
+   "terms": [
+    "القوى",
+    "جسمانية",
+    "حادثة",
+    "متعينة"
+   ]
+  },
+  {
+   "start": 647.0,
+   "end": 665.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is that self which you express by “I” these very faculties, or is it other than them? It is other than them. I do not know whether otherness is clear now. A question, then. What about its being identical with them? Follow me closely.",
+   "terms": [
+    "الذات",
+    "أنا",
+    "الغيرية",
+    "عينها"
+   ]
+  },
+  {
+   "start": 665.0,
+   "end": 684.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we say that the human being, meaning that “I,” that self, engages in intellection (ta'aqqul), does that mean that intellection is something beyond the self, or is it the self that performs this act? Well?",
+   "terms": [
+    "الإنسان",
+    "الأنا",
+    "الذات",
+    "التعقل"
+   ]
+  },
+  {
+   "start": 684.0,
+   "end": 701.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I mean the rational faculty, the estimative faculty (wahima), the imaginative faculty (mutakhayyila), or the faculties of sight, hearing and taste. Are these things that stand apart from the soul, apart from the self, or are they acts of the soul? Which of the two?",
+   "terms": [
+    "العاقلة",
+    "الواهمة",
+    "المتخيلة",
+    "أفعال النفس"
+   ]
+  },
+  {
+   "start": 701.0,
+   "end": 721.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the soul itself. It is the one that performed this—what?—this act. That is why you find, through your own immediate awareness (wijdan), that you say, “I saw” (absartu). Who, then, is the one who sees? This “I” is the one who sees. But it sees in this particular one of its modes (shu'un). That is why we came to call...",
+   "terms": [
+    "وجدانا",
+    "أبصرت",
+    "المبصر",
+    "الشؤون"
+   ]
+  },
+  {
+   "start": 721.81,
+   "end": 743.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We called these things that the soul (nafs) does its faculties (quwa). But what does this expression, “faculties,” suggest? A duality (ithnayniyya). What would be more accurate to call them? The modes of the soul (shu'un al-nafs). What does “the modes of the soul” mean? It means the acts that this soul performs.",
+   "terms": [
+    "النفس",
+    "القوى",
+    "الاثنينية",
+    "شؤون النفس"
+   ]
+  },
+  {
+   "start": 743.81,
+   "end": 760.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the acts that the soul performs span a very broad range, extending from the apprehension of universals (kulliyyat) to the apprehension of sensible things (mahsusat). All of these are what? Things the soul does. Yes?",
+   "terms": [
+    "إدراك الكليات",
+    "إدراك المحسوسات",
+    "النفس"
+   ]
+  },
+  {
+   "start": 760.81,
+   "end": 782.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, we want to give them names so that we know which of the soul's acts we are speaking of. In this respect we called it the rational faculty, in this respect we called it what? The faculty of sight, and in this respect we called it the faculty of hearing. Why? Because we find that the soul performs this act, yet that by which you hear is not that by which you see.",
+   "terms": [
+    "عاقلة",
+    "باصرة",
+    "سامعة",
+    "النفس"
+   ]
+  },
+  {
+   "start": 782.81,
+   "end": 799.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is that self (dhat) behind these faculties, or is it these very faculties? Well? But does saying that it is these very faculties mean that the self has become an intellect ('aql)? No, no, no. It is present here too.",
+   "terms": [
+    "الذات",
+    "القوى",
+    "العقل"
+   ]
+  },
+  {
+   "start": 799.81,
+   "end": 814.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a difference between saying that the soul is the intellect and saying that the soul is present wherever the intellect is present. I wonder whether this is clear.",
+   "terms": [
+    "النفس",
+    "العقل"
+   ]
+  },
+  {
+   "start": 814.81,
+   "end": 836.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when you put your finger on this mode that we have called the intellect, that we have called the rational faculty, is the soul present here too, or is it absent? Well? It is present here too, but it is not this particular mode. It is present here too. I wonder whether this point is clear.",
+   "terms": [
+    "الشأن",
+    "العقل",
+    "القوة العاقلة",
+    "النفس"
+   ]
+  },
+  {
+   "start": 836.81,
+   "end": 839.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come with me to the words of the Exalted.",
+   "terms": []
+  },
+  {
+   "start": 839.81,
+   "end": 847.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He is with you wherever you may be.” [al-Hadid 57:4] “And He is with you wherever you may be.” [al-Hadid 57:4]",
+   "terms": [
+    "وهو معكم أينما كنتم"
+   ]
+  },
+  {
+   "start": 847.81,
+   "end": 864.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when I put my hand here, is God present here or not? But has this become God? No, no, no, absolutely not. God is God, and the book is a book.",
+   "terms": [
+    "الله"
+   ]
+  },
+  {
+   "start": 864.81,
+   "end": 888.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as I am I, and the rational faculty is what? The rational faculty. But this “I” is of such a kind of existence (wujud) that at whatever level (martaba), in whatever mode, in whatever locus of manifestation (mazhar) — call it what you will, adopt whatever terminology you wish — wherever you put your hand, it is what? It is there.",
+   "terms": [
+    "الأنا",
+    "سنخ وجود",
+    "مرتبة",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 888.81,
+   "end": 905.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come with me to this hadith. Come with me to this hadith, which is a Sunni hadith, yet its content is entirely sound. The hadith, as he transmits it in the footnote on page thirty-six, footnote thirteen, reads as follows. Then the Messenger of God said,",
+   "terms": [
+    "حديث عامي",
+    "المضمون",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 905.81,
+   "end": 920.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“By Him in whose hand is the soul of Muhammad (peace be upon him and his family), if you were to lower a man by a rope to the lowest earth, he would descend upon” — what? — “he would descend upon God.”",
+   "terms": [
+    "محمد",
+    "الأرض السفلى",
+    "لهبط على الله"
+   ]
+  },
+  {
+   "start": 920.81,
+   "end": 933.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that mean God is there? Does it mean that God is that lowest earth? No, no. God is not that lowest earth. But there too He is what? Present. Now, my dear fellow, why should we turn to Sunni hadiths?",
+   "terms": [
+    "الله",
+    "الأرض السفلى",
+    "الأحاديث العامية"
+   ]
+  },
+  {
+   "start": 933.81,
+   "end": 938.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He it is who is God in heaven.” [al-Zukhruf 43:84]",
+   "terms": [
+    "وهو الذي في السماء إله"
+   ]
+  },
+  {
+   "start": 938.81,
+   "end": 943.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if He is God in heaven, does that mean He is present only there? No.",
+   "terms": [
+    "إله"
+   ]
+  },
+  {
+   "start": 943.81,
+   "end": 946.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He it is who is God on earth.” [al-Zukhruf 43:84]",
+   "terms": [
+    "في الأرض إله"
+   ]
+  },
+  {
+   "start": 946.81,
+   "end": 956.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, you go to heaven and God is present there. You come to earth and here He is what? To put it in still clearer terms, the Noble Qur'an explicitly says,",
+   "terms": [
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 956.81,
+   "end": 960.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And when My servants ask you about Me, I am indeed near.” [al-Baqara 2:186]",
+   "terms": [
+    "فإني قريب"
+   ]
+  },
+  {
+   "start": 960.81,
+   "end": 975.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if He is near you, what brings Him near me? I am far away, and where are you? He says, “No, no, no, it makes no difference. You, you, you! One of you may be in the east of the earth and the other in the west, one of you in the highest heavens and the other in the lowest earths.”",
+   "terms": [
+    "السماوات العلى",
+    "الأرضين السفلى"
+   ]
+  },
+  {
+   "start": 975.81,
+   "end": 981.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“When My servants ask you about Me, I am indeed near.” [al-Baqara 2:186]",
+   "terms": [
+    "فإني قريب"
+   ]
+  },
+  {
+   "start": 981.81,
+   "end": 990.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What more? No, it is not just “I am indeed near.” I am indeed what? Well?",
+   "terms": [
+    "قريب"
+   ]
+  },
+  {
+   "start": 990.81,
+   "end": 1001.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And within your own selves. Will you not then see?” [al-Dhariyat 51:21] “And We are nearer to him than you are, but” — what? — “you do not see.” [al-Waqi'a 56:85]",
+   "terms": [
+    "وفي أنفسكم",
+    "ونحن أقرب إليه منكم",
+    "لا تبصرون"
+   ]
+  },
+  {
+   "start": 1001.81,
+   "end": 1015.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When He says “near,” it might occur to you that you yourself could be nearer. He says, “No, no, no. Even if you were, for instance, pressed right up against that person, I would be nearer to him than you are, pressed up against him as you are.”",
+   "terms": [
+    "قريب",
+    "أقرب"
+   ]
+  },
+  {
+   "start": 1015.81,
+   "end": 1019.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, “I am indeed near” is one level.",
+   "terms": [
+    "فإني قريب",
+    "مرتبة"
+   ]
+  },
+  {
+   "start": 1019.81,
+   "end": 1028.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And We are nearer to him than you are, but” — what? — “you do not see.” [al-Waqi'a 56:85] “Nearer to him than his jugular vein.” [Qaf 50:16]",
+   "terms": [
+    "ونحن أقرب إليه منكم",
+    "حبل الوريد"
+   ]
+  },
+  {
+   "start": 1028.81,
+   "end": 1037.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What more? Beyond being nearer to him than his jugular vein, He is nearer to you than you yourself are to what? To yourself.",
+   "terms": [
+    "حبل الوريد",
+    "نفسك"
+   ]
+  },
+  {
+   "start": 1037.81,
+   "end": 1044.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He comes between a man and his heart.” [al-Anfal 8:24]",
+   "terms": [
+    "يحول بين المرء وقلبه"
+   ]
+  },
+  {
+   "start": 1044.81,
+   "end": 1062.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in light of this, let us understand these hadiths transmitted from them (the choicest blessings and peace be upon them). I shall read some of the narrations (riwayat) transmitted from the Imam, the Commander of the Faithful (the choicest blessings and peace be upon him). These are valuable narrations on this subject.",
+   "terms": [
+    "الأحاديث",
+    "الروايات",
+    "الإمام أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1062.81,
+   "end": 1073.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “He is within things, but not as one thing is within another,”",
+   "terms": [
+    "داخل في الأشياء"
+   ]
+  },
+  {
+   "start": 1073.81,
+   "end": 1076.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which would entail intermingling (mumazaja).",
+   "terms": [
+    "الممازجة"
+   ]
+  },
+  {
+   "start": 1076.81,
+   "end": 1085.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And He is outside things, but not as one thing is outside another.”",
+   "terms": [
+    "خارج من الأشياء"
+   ]
+  },
+  {
+   "start": 1085.81,
+   "end": 1094.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if one thing is outside another, what results? Duality. Yet is there duality here or is there none? That is why he said,",
+   "terms": [
+    "الاثنينية"
+   ]
+  },
+  {
+   "start": 1094.81,
+   "end": 1099.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“To affirm His unity (tawhid) is to distinguish Him from His creation.”",
+   "terms": [
+    "توحيده",
+    "تمييزه عن خلقه"
+   ]
+  },
+  {
+   "start": 1099.81,
+   "end": 1115.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mind you, do not imagine that the Creator becomes identical with the created, and the created becomes identical with what? With the Creator. But this distinction is not a distinction of what kind? A distinction by isolation ('azl), which would make the differentiation one of what kind?",
+   "terms": [
+    "الخالق",
+    "المخلوق",
+    "تمييز عزلي",
+    "التمايز"
+   ]
+  },
+  {
+   "start": 1115.81,
+   "end": 1116.81,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Opposition.",
+   "terms": [
+    "تقابلي"
+   ]
+  },
+  {
+   "start": 1116.81,
+   "end": 1124.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Opposition (taqabul). Very good. What kind of distinction is it, then? A distinction by encompassment (ihata). How does the narration express this?",
+   "terms": [
+    "تقابلي",
+    "إحاطي",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1124.81,
+   "end": 1127.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And the distinction between them is a distinction of attribute,”",
+   "terms": [
+    "البينونة",
+    "بينونة صفة"
+   ]
+  },
+  {
+   "start": 1127.81,
+   "end": 1132.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "one of the two encompasses, and the other is what? Encompassed.",
+   "terms": [
+    "محيط",
+    "محاط"
+   ]
+  },
+  {
+   "start": 1132.81,
+   "end": 1135.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Not a distinction of” — what? — “isolation.”",
+   "terms": [
+    "بينونة عزلة"
+   ]
+  },
+  {
+   "start": 1135.81,
+   "end": 1144.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if the distinction were one of isolation, what kind of differentiation would it be? One of opposition. Yet the premise is that the differentiation between Him and His creation is one of encompassment.",
+   "terms": [
+    "البينونة",
+    "العزلة",
+    "التمايز التقابلي",
+    "التمايز الإحاطي"
+   ]
+  },
+  {
+   "start": 1144.81,
+   "end": 1150.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And God encompasses all things.” [al-Nisa' 4:126]",
+   "terms": [
+    "والله بكل شيء محيط"
+   ]
+  },
+  {
+   "start": 1150.81,
+   "end": 1162.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, perhaps this will help you understand why we repeatedly say that the statements of these people are drawn from — where are their roots to be found? In the narrations. Look at these words of the Commander of the Faithful. He said,",
+   "terms": [
+    "الروايات",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1162.81,
+   "end": 1166.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And He is distinct, though not through any intervening distance,”",
+   "terms": [
+    "البائن",
+    "تراخي مسافة"
+   ]
+  },
+  {
+   "start": 1166.81,
+   "end": 1170.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which would give rise to what kind of distinction? A distinction of isolation.",
+   "terms": [
+    "بينونة العزلة"
+   ]
+  },
+  {
+   "start": 1170.81,
+   "end": 1178.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He is distinct from things by His dominion over them and His power over them.”",
+   "terms": [
+    "بان من الأشياء",
+    "القهر",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 1178.81,
+   "end": 1194.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He encompasses them. “By His dominion over them.” You know that the soul is distinct from things. In what way is it distinct? In that it exercises dominion and power over, and encompasses, all of what? All its faculties, all its organs and all its senses.",
+   "terms": [
+    "الإحاطة",
+    "النفس",
+    "قواها",
+    "حواسها"
+   ]
+  },
+  {
+   "start": 1194.81,
+   "end": 1209.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He is distinct from things by His dominion over them and His power over them, and things are distinct from Him by their submission to Him and their return to Him.”",
+   "terms": [
+    "القهر",
+    "القدرة",
+    "الخضوع له",
+    "الرجوع إليه"
+   ]
+  },
+  {
+   "start": 1209.81,
+   "end": 1229.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now the meaning of the expression “His being identical with things” ('ayn al-ashya') becomes clear. But this does not mean that you and I become God, mind you. Absolutely not. And “His being other than things” does not mean that He is the first and I become what? A second. No, absolutely not.",
+   "terms": [
+    "عين الأشياء",
+    "غير الأشياء",
+    "الله"
+   ]
+  },
+  {
+   "start": 1229.81,
+   "end": 1250.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no otherness (ghayriyya). So “His being identical with things” does not mean that the soul is an intellect, that the soul is sensation, that the soul is sight. No, no. The soul remains what? A soul. And sight remains what? Sight.",
+   "terms": [
+    "الغيرية",
+    "عين الأشياء",
+    "النفس",
+    "البصر"
+   ]
+  },
+  {
+   "start": 1250.81,
+   "end": 1269.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if narrations of this kind are authentic — some such texts have been transmitted, though I do not know how sound their chains of transmission (sanad) are — if narrations of this kind are authentic, and these are among the narrations that have come down to us, as for their sources, at present I do not even know whether they have a source. Let the brothers investigate whether or not there is a source for them.",
+   "terms": [
+    "الروايات",
+    "النصوص",
+    "صحة سندها",
+    "مصادرها"
+   ]
+  },
+  {
+   "start": 1269.81,
+   "end": 1285.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “We have states with God in which we are He and He is we, yet He is He and we are we.”",
+   "terms": [
+    "حالات مع الله",
+    "نحن هو",
+    "هو نحن"
+   ]
+  },
+  {
+   "start": 1285.81,
+   "end": 1300.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the wording is the language of the practitioners of mystical gnosis ('urafa'), rather than the language of a narration, for we do not have expressions like these. Still, perhaps these too are narrations. Content of this sort does exist. Or take this hadith,",
+   "terms": [
+    "العرفاء",
+    "ألفاظ رواية",
+    "المضمون",
+    "الحديث"
+   ]
+  },
+  {
+   "start": 1300.81,
+   "end": 1305.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I have a time with God in which nothing can contain me…”",
+   "terms": [
+    "لي مع الله وقت",
+    "لا يسعني"
+   ]
+  },
+  {
+   "start": 1305.81,
+   "end": 1318.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this has to do with the realm of annihilation (fana'). I shall not go into it now. So, this sentence of his, “His being identical with things” — how is He identical with things?",
+   "terms": [
+    "عالم الفناء",
+    "عين الأشياء"
+   ]
+  },
+  {
+   "start": 1318.81,
+   "end": 1338.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Through His appearing in the garments of His names and attributes.” For when we put our finger on these loci of manifestation (mazahir), is He present in these loci of manifestation or not? Yes, regardless of whether they are manifestations in knowledge or manifestations of what kind? Manifestations in concrete reality, in the two realms of knowledge ('ilm) and concrete reality ('ayn).",
+   "terms": [
+    "ملابس أسمائه وصفاته",
+    "مظاهر علمية",
+    "مظاهر عينية",
+    "عالمي العلم والعين"
+   ]
+  },
+  {
+   "start": 1338.81,
+   "end": 1355.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for “His being other than things,” when we say that He is within things, do not let it occur to you that He is within them by way of intermingling. Yet this is entirely compatible with His being outside things, though not in what manner? Not by way of separation (muzayala).",
+   "terms": [
+    "غير الأشياء",
+    "داخل في الأشياء",
+    "ممازجة",
+    "مزايلة"
+   ]
+  },
+  {
+   "start": 1355.81,
+   "end": 1373.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And His being other than them is through His concealment in His essence (dhat).” That is, the essence remains what? It remains hidden. It remains unknown. “Through His concealment in His essence and His being exalted above them” — by His dominion over them and His power over them.",
+   "terms": [
+    "اختفائه في ذاته",
+    "الذات",
+    "استعلائه",
+    "القهر"
+   ]
+  },
+  {
+   "start": 1373.81,
+   "end": 1393.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And through His being exalted in His attributes above all that entails imperfection and blemish.” When you look at these loci of manifestation and at these senses, you find them determinate. You find imperfection in them, you find defect in them, you find privation in them, you find temporal origination (huduth) in them, you find corporeality (jis maniyya) in them, and so forth.",
+   "terms": [
+    "النقص والشين",
+    "متعيّنة",
+    "حدوث",
+    "جسمانية"
+   ]
+  },
+  {
+   "start": 1393.81,
+   "end": 1406.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus He is other than them. “Above all that entails imperfection and blemish, through His transcendence of limitation and determination (ta'ayyun), and His being sanctified above the marks of temporal origination and” — what? — “coming into being (takwin).”",
+   "terms": [
+    "الحصر والتعيّن",
+    "تنزهه",
+    "سمات الحدوث",
+    "التكوين"
+   ]
+  },
+  {
+   "start": 1406.81,
+   "end": 1420.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have finished with this point. Let us return to what? To the discussion that we explained in detail yesterday, namely, what is the meaning of bringing into existence (ijad) and reducing to nonexistence (i'dam) according to the school of mystical gnosis ('irfan)?",
+   "terms": [
+    "الإيجاد",
+    "الإعدام",
+    "المدرسة العرفانية"
+   ]
+  },
+  {
+   "start": 1420.81,
+   "end": 1441.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that bringing into existence is what? It is making manifest what was unseen (ghayb), making manifest what was what? Inwardly hidden (batin), making manifest what was latent (kamin). It is not bringing into existence what was nonexistent. The meaning of bringing into existence is not…",
+   "terms": [
+    "الإيجاد",
+    "غيباً",
+    "باطناً",
+    "كامناً"
+   ]
+  },
+  {
+   "start": 1441.22,
+   "end": 1465.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, bringing into existence (ijad) what was nonexistent. It is making manifest what was unseen (ghayb). And this, in turn, becomes what? A relative matter. For if you regard the unseen as being absolute unity (ahadiyya), then what will the realm of inclusive unity (wahidiyya) be? A manifestation of it.",
+   "terms": [
+    "الإيجاد",
+    "الغيب",
+    "الأحدية",
+    "الواحدية"
+   ]
+  },
+  {
+   "start": 1465.22,
+   "end": 1480.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you regard the realm of inclusive unity as the unseen, then what will the realm of external entities (a'yan kharijiyya) be? A bringing into existence, and so forth. So the matter becomes relative. What are you relating to what?",
+   "terms": [
+    "الواحدية",
+    "الأعيان الخارجية",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 1480.22,
+   "end": 1493.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If this is what bringing into existence means, what is reducing to nonexistence (i'dam)? Returning what is manifest (zahir) to the state in which it previously was.",
+   "terms": [
+    "الإيجاد",
+    "الإعدام",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1493.22,
+   "end": 1496.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, we belong to God.” [al-Baqara 2:156]",
+   "terms": []
+  },
+  {
+   "start": 1496.22,
+   "end": 1502.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is making manifest. This is bringing into existence. What is reducing to nonexistence?",
+   "terms": [
+    "الإظهار",
+    "الإيجاد",
+    "الإعدام"
+   ]
+  },
+  {
+   "start": 1502.22,
+   "end": 1506.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And indeed, to Him we shall return.” [al-Baqara 2:156]",
+   "terms": []
+  },
+  {
+   "start": 1506.22,
+   "end": 1527.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is reducing to nonexistence. Hence, when a number of accomplished scholars among the mystics, the philosophers, and even the theologians came to define death, they said that death is nothing like these definitions of it as the cessation of such and such, or passing into nonexistence. Absolutely not! Death is the return of things to God. This is what pertains to the arc of ascent (qaws al-su'ud).",
+   "terms": [
+    "العرفاء",
+    "الحكماء",
+    "المتكلمين",
+    "قوس الصعود"
+   ]
+  },
+  {
+   "start": 1527.22,
+   "end": 1544.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is bringing into existence? The arc of descent (qaws al-nuzul). It is making manifest the things that were latent. Hence I found a narration (riwaya). The brothers should also look into the sources of this narration. It is one of the valuable narrations in this field.",
+   "terms": [
+    "الإيجاد",
+    "قوس النزول",
+    "رواية",
+    "كامنة"
+   ]
+  },
+  {
+   "start": 1544.22,
+   "end": 1552.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Mirza Mahdi al-Ashtiyani transmits it from the Messenger of God (peace be upon him and his family) in the introduction to his gloss on Sharh al-Manzuma. He says,",
+   "terms": [
+    "ميرزا مهدي الآشتياني",
+    "رسول الله",
+    "شرح المنظومة"
+   ]
+  },
+  {
+   "start": 1552.22,
+   "end": 1562.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“God created creation in darkness, then sprinkled some of His light upon it.”",
+   "terms": [
+    "الخلق",
+    "ظلمة",
+    "نوره"
+   ]
+  },
+  {
+   "start": 1562.22,
+   "end": 1573.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we called the darkness of nonexistence ('adam), which is connected with what realm? The realm of the unseen. This is what we described as what sort of movement? The movement of love (al-haraka al-hubbiyya). This is what we expressed in the words,",
+   "terms": [
+    "ظلمة العدم",
+    "عالم الغيب",
+    "الحركة الحبية"
+   ]
+  },
+  {
+   "start": 1573.22,
+   "end": 1579.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I was a hidden treasure, and I loved to be known.”",
+   "terms": [
+    "كنزا مخفيا"
+   ]
+  },
+  {
+   "start": 1579.22,
+   "end": 1596.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is this point clear? Good. He says—could you close this door a little for us? The noise is still… Yes. He says, “His bringing things into existence is His concealing Himself within them.” This waw is superfluous.",
+   "terms": [
+    "إيجاده للأشياء",
+    "اختفاؤه فيها",
+    "الواو"
+   ]
+  },
+  {
+   "start": 1596.22,
+   "end": 1612.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“His bringing things into existence.” What is meant here by things is the loci of manifestation (mazahir), encompassing both manifestations in divine knowledge and what other manifestations? Concrete manifestations. That is, whether they come about through the Most Holy Effusion (al-fayd al-aqdas) or through the Holy Effusion (al-fayd al-muqaddas).",
+   "terms": [
+    "المظاهر",
+    "مظاهر علمية",
+    "الفيض الأقدس",
+    "الفيض المقدس"
+   ]
+  },
+  {
+   "start": 1612.22,
+   "end": 1629.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“His bringing things into existence is His concealing Himself within them.” That is, the locus of manifestation is what is outwardly manifest, and the Essence (dhat) that brought it into existence is what? Inwardly hidden (batin).",
+   "terms": [
+    "المظهر",
+    "الظاهر",
+    "الذات",
+    "باطن"
+   ]
+  },
+  {
+   "start": 1629.22,
+   "end": 1647.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will remember that we had a detailed discussion in Tamhid al-Qawa'id. There we said that sometimes unity (wahda) is manifest, while multiplicity (kathra) is what? Inwardly hidden, latent. At other times it is the reverse. Multiplicity is manifest, and unity is what? Latent, as in our own plane of existence.",
+   "terms": [
+    "تمهيد القواعد",
+    "الوحدة",
+    "الكثرة",
+    "نشأتنا"
+   ]
+  },
+  {
+   "start": 1647.22,
+   "end": 1664.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, for you now, multiplicity is something immediately experienced, known, and established. What are you seeking? Its unity. But if we were to ascend to what realm? To the realm of the Names, to the divine domain (al-suq' al-rububi), is multiplicity present there too, or is there unity?",
+   "terms": [
+    "الكثرة",
+    "الوحدة",
+    "عالم الأسماء",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1664.22,
+   "end": 1682.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, unity is manifest, and multiplicity is what? Inwardly hidden. What is bringing into existence? It is that the loci of manifestation appear, and that Essence does what? Conceals itself. But what is reducing to nonexistence?",
+   "terms": [
+    "الوحدة",
+    "الكثرة",
+    "الإيجاد",
+    "الإعدام"
+   ]
+  },
+  {
+   "start": 1682.22,
+   "end": 1692.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? What is reducing to nonexistence? Is it the appearance of the loci of manifestation or their withdrawal into the unseen? Their withdrawal into the unseen.",
+   "terms": [
+    "الإعدام",
+    "ظهور المظاهر",
+    "غيب المظاهر"
+   ]
+  },
+  {
+   "start": 1692.22,
+   "end": 1696.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To whom does sovereignty belong today? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد القهار"
+   ]
+  },
+  {
+   "start": 1696.22,
+   "end": 1700.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that mean sovereignty does not belong to God, the One, the All-Subduing, now? No, no! Even now sovereignty belongs to God, the One.",
+   "terms": [
+    "الملك",
+    "الواحد القهار"
+   ]
+  },
+  {
+   "start": 1700.22,
+   "end": 1706.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And they will know that God is the Manifest Truth.” [al-Nur 24:25]",
+   "terms": [
+    "الحق المبين"
+   ]
+  },
+  {
+   "start": 1706.22,
+   "end": 1723.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Does God become the Manifest Truth there? Is He not the Manifest Truth here? Here too He is the Manifest Truth. But is this Manifest Truth outwardly manifest or inwardly hidden? Is He unseen or witnessed (shahada)? Unseen. That is why we seek Him.",
+   "terms": [
+    "الحق المبين",
+    "ظاهر",
+    "باطن",
+    "شهادة"
+   ]
+  },
+  {
+   "start": 1723.22,
+   "end": 1736.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we have been charged with seeking Him. There, however, we are no longer charged with seeking what? The Manifest Truth. Why? Because there God, glorified and exalted be He, has appeared as this Manifest Truth.",
+   "terms": [
+    "الحق المبين"
+   ]
+  },
+  {
+   "start": 1736.22,
+   "end": 1754.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, people fall into two groups. Ordinary people, myself and those like me, you see, have to be taken there by force and compulsion. This is natural death (al-mawt al-tabi'i). They have to be taken there so that they can see. Otherwise, however often they are told, “Go yourselves,” would anyone go or not? No.",
+   "terms": [
+    "الجبر",
+    "القهر",
+    "الموت الطبيعي"
+   ]
+  },
+  {
+   "start": 1754.22,
+   "end": 1764.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the exceptional few among people, what do they do? Well? Such a person goes of his own accord, my dear sir. And God has indeed invited him.",
+   "terms": [
+    "الأوحدي"
+   ]
+  },
+  {
+   "start": 1764.22,
+   "end": 1768.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Have they not looked into the dominion of the heavens and the earth?” [al-A'raf 7:185]",
+   "terms": [
+    "ملكوت السماوات والأرض"
+   ]
+  },
+  {
+   "start": 1768.22,
+   "end": 1780.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He invited them through the tongues of His prophets. He says, “He who calls His loci of manifestation through His prophets to the very reality of” what? “To the very reality of His all-comprehensiveness ('ayn jam'ihi) and the station of His Ipseity (huwiyya).” And in the words of the narrations,",
+   "terms": [
+    "مظاهره",
+    "أنبيائه",
+    "عين جمعه",
+    "مرتبة هويته"
+   ]
+  },
+  {
+   "start": 1780.22,
+   "end": 1784.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Die before you die.”",
+   "terms": [
+    "موتوا قبل أن تموتوا"
+   ]
+  },
+  {
+   "start": 1784.22,
+   "end": 1790.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, voluntary death (al-mawt al-ikhtiyari), as opposed to what sort of death? Natural death. Hence,",
+   "terms": [
+    "الموت الاختياري",
+    "الموت الطبيعي"
+   ]
+  },
+  {
+   "start": 1790.22,
+   "end": 1794.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever dies, his resurrection has come to pass.”",
+   "terms": [
+    "قامت قيامته"
+   ]
+  },
+  {
+   "start": 1794.22,
+   "end": 1814.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which death? If he dies a natural death, his resurrection (qiyama) has come to pass, and he no longer has any way of returning. But if he dies what sort of death? A voluntary one. His resurrection has come to pass. He has learned what is required of him and what will happen to him. He can return of his own free will.",
+   "terms": [
+    "الموت الطبيعي",
+    "الموت الاختياري",
+    "القيامة",
+    "الرجوع"
+   ]
+  },
+  {
+   "start": 1814.22,
+   "end": 1815.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words,",
+   "terms": []
+  },
+  {
+   "start": 1815.22,
+   "end": 1817.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“My Lord, send me back!” [al-Mu'minun 23:99]",
+   "terms": [
+    "رب ارجعون"
+   ]
+  },
+  {
+   "start": 1817.22,
+   "end": 1831.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What answer comes? Does He say to everyone, “By no means!” [al-Mu'minun 23:100]? No. It is only to some that “By no means!” is said. Those are the ones who died what sort of death? A compulsory death (al-mawt al-qahri). They were taken by force.",
+   "terms": [
+    "كلا",
+    "الموت القهري"
+   ]
+  },
+  {
+   "start": 1831.22,
+   "end": 1845.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is it. He says, “Send me back!” Well, we told you, “Come, and you can go back,” but you did not come. Now that is it. It is all over. What has happened to your ration allowance? It has run out. Your coupon has expired, my dear sir!",
+   "terms": [
+    "ارجعون"
+   ]
+  },
+  {
+   "start": 1845.22,
+   "end": 1850.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what about those others? No, those people go and return, coming and going, my dear sir.",
+   "terms": []
+  },
+  {
+   "start": 1850.22,
+   "end": 1859.22,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Every Friday eve we go to the Throne of our Lord, circumambulate it there, and perform two units of prayer at the supports of the Throne.”",
+   "terms": [
+    "ليلة جمعة",
+    "عرش ربنا",
+    "قوائم العرش",
+    "ركعتين"
+   ]
+  },
+  {
+   "start": 1859.22,
+   "end": 1876.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Every Friday eve they go. Whenever they wish to be there, they are there. Hence you find that when the people of spiritual knowledge (ahl al-ma'rifa) came to discuss death, they said that death is either voluntary death or what sort of death? Natural death.",
+   "terms": [
+    "أهل المعرفة",
+    "الموت الاختياري",
+    "الموت الطبيعي"
+   ]
+  },
+  {
+   "start": 1876.22,
+   "end": 1890.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are the properties of natural death? And voluntary death, what are its properties? He says, “His bringing things into existence is His concealing Himself”—the waw is superfluous—“His concealing Himself within them,” meaning within things.",
+   "terms": [
+    "الموت الطبيعي",
+    "الموت الاختياري",
+    "إيجاده للأشياء",
+    "اختفاؤه فيها"
+   ]
+  },
+  {
+   "start": 1890.22,
+   "end": 1908.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if He becomes unseen, then what do things become? Manifest, “while He makes them manifest.” The One who conceals Himself is the unseen, and these loci of manifestation are what? They are the witnessed.",
+   "terms": [
+    "الغيب",
+    "المظاهر",
+    "الشهادة",
+    "إظهاره إياها"
+   ]
+  },
+  {
+   "start": 1908.22,
+   "end": 1926.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is the Inward, and these are what? They are the outward. On this basis, then, in the realm of multiplicity, the Name—the Name with the definite article—which Name governs, the Outward (al-Zahir) or the Inward (al-Batin)?",
+   "terms": [
+    "عالم الكثرة",
+    "الاسم الحاكم",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1926.22,
+   "end": 1942.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Which Name governs? The Name of the Outward? Yes, the Name of the Outward. Why? Because through this Name the loci of manifestation are now manifest, while the Essence is what? The One who manifests is inwardly hidden.",
+   "terms": [
+    "اسم الظاهر",
+    "المظاهر",
+    "الذات",
+    "باطن"
+   ]
+  },
+  {
+   "start": 1942.22,
+   "end": 1943.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But as for His words,",
+   "terms": []
+  },
+  {
+   "start": 1943.22,
+   "end": 1947.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To whom does sovereignty belong today? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد القهار"
+   ]
+  },
+  {
+   "start": 1947.22,
+   "end": 1967.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, between the two blasts of the Trumpet (nafkhatayn), the first blast and what other blast? The second blast. Between the two blasts, what is manifest? Or which Name governs? Well? The governing Name is the Inward. And the same holds for the Greater Gathering (al-hashr al-akbar).",
+   "terms": [
+    "النفختين",
+    "النفخة الأولى",
+    "اسم الباطن",
+    "الحشر الأكبر"
+   ]
+  },
+  {
+   "start": 1967.22,
+   "end": 1983.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, the discussion of that will come later. I do not want to go into it now. He says, this is bringing into existence. As for “His reducing things to nonexistence”—the meaning of bringing into existence has become clear—“His reducing things to nonexistence…”",
+   "terms": [
+    "الإيجاد",
+    "إعدامه للأشياء"
+   ]
+  },
+  {
+   "start": 1983.22,
+   "end": 1998.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, whether at the Greater Resurrection (al-qiyama al-kubra), the Lesser Resurrection (al-qiyama al-sughra), or what resurrection? The Intermediate Resurrection (al-qiyama al-wusta). A detailed discussion will follow. For these scholars hold that just as the Presences (hadarat) are five in number,",
+   "terms": [
+    "القيامة الكبرى",
+    "القيامة الصغرى",
+    "القيامة الوسطى",
+    "الحضرات الخمس"
+   ]
+  },
+  {
+   "start": 1998.22,
+   "end": 2012.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the Presence of the unseen, the divine domain, the Presence of the complete being, or the being of the Perfect Human (al-insan al-kamil), the Presence of the realm of Intellect ('aql), the Presence of the imaginal realm ('alam al-mithal), and the Presence of the realm of matter and the witnessed world. These are the five Presences.",
+   "terms": [
+    "حضرة الغيب",
+    "الإنسان الكامل",
+    "عالم العقل",
+    "عالم المثال"
+   ]
+  },
+  {
+   "start": 2012.22,
+   "end": 2030.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Corresponding to the five Presences, what do they also have? Five resurrections. As for the detailed discussion of this, the brothers will, God willing, bear with us. Turn with me to page 152 of the first volume.",
+   "terms": [
+    "الحضرات الخمس",
+    "قيامات خمس"
+   ]
+  },
+  {
+   "start": 2030.22,
+   "end": 2044.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me to page 152, or page 151 of the first volume, the fifth line. Have you found it? Page 151 of the first volume of the book. He says,",
+   "terms": []
+  },
+  {
+   "start": 2044.22,
+   "end": 2059.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And each of these loci of manifestation…” until he says, “Likewise, the Hour (sa'a) is of five kinds, corresponding in number to the” what? “The five Presences.”",
+   "terms": [
+    "المظاهر",
+    "الساعة",
+    "الحضرات الخمس"
+   ]
+  },
+  {
+   "start": 2059.22,
+   "end": 2074.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what are the five Presences? I have indicated them. Corresponding to them, what do they have? Five resurrections and five Hours. He begins by saying, “Among them is one that occurs at every instant.” The discussion of that will come later. I do not want to go into it now.",
+   "terms": [
+    "الحضرات الخمس",
+    "قيامات خمس",
+    "ساعات خمس",
+    "كل آن"
+   ]
+  },
+  {
+   "start": 2074.22,
+   "end": 2090.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among them is one that occurs at every instant, among them is one that is promised and awaited, and among them is an intermediate one.” God willing, if the occasion arises, I shall touch upon the discussion of that. He says,",
+   "terms": [
+    "موعود منتظر",
+    "متوسط"
+   ]
+  },
+  {
+   "start": 2090.22,
+   "end": 2104.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And His reducing them to nonexistence at the Greater Resurrection.” That is, the Greater Gathering. For now, put down the Greater Gathering, because he… Come with me to the Greater Gathering as well.",
+   "terms": [
+    "إعدامه لها",
+    "القيامة الكبرى",
+    "الحشر الأكبر"
+   ]
+  },
+  {
+   "start": 2104.22,
+   "end": 2117.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And among them is one that is…” On page 152, page 152. Keep this close at hand, because we want to return to it. “And among them is one that is promised and awaited by all, as in His words, exalted is He,”",
+   "terms": [
+    "موعود منتظر"
+   ]
+  },
+  {
+   "start": 2117.22,
+   "end": 2121.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And the Hour is coming, of that there is no doubt.” [al-Hajj 22:7]",
+   "terms": [
+    "الساعة"
+   ]
+  },
+  {
+   "start": 2121.22,
+   "end": 2126.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, the Hour is coming. I all but conceal it.” [Ta Ha 20:15]",
+   "terms": [
+    "الساعة",
+    "أكاد أخفيها"
+   ]
+  },
+  {
+   "start": 2126.22,
+   "end": 2142.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says—now what happens there?—“and other such verses. That occurs with the rising of the sun of the Essence of absolute unity.” Look at how they use this expression. Why did he use the sun here? Well?",
+   "terms": [
+    "طلوع شمس ذات الأحدية",
+    "الأحدية"
+   ]
+  },
+  {
+   "start": 2142.22,
+   "end": 2144.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 2144.22,
+   "end": 2145.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why?",
+   "terms": []
+  },
+  {
+   "start": 2145.22,
+   "end": 2147.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It reveals…",
+   "terms": []
+  },
+  {
+   "start": 2147.22,
+   "end": 2148.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 2148.22,
+   "end": 2149.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The sun reveals…",
+   "terms": [
+    "الشمس"
+   ]
+  },
+  {
+   "start": 2149.22,
+   "end": 2150.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are you saying, Sayyid?",
+   "terms": []
+  },
+  {
+   "start": 2150.22,
+   "end": 2151.22,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He used the expression in the verse…",
+   "terms": [
+    "الآية"
+   ]
+  },
+  {
+   "start": 2151.22,
+   "end": 2153.22,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "May God reward you well!",
+   "terms": []
+  },
+  {
+   "start": 2153.22,
+   "end": 2159.22,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Then We made the sun a guide to it.” [al-Furqan 25:45]",
+   "terms": [
+    "الشمس",
+    "دليلا"
+   ]
+  },
+  {
+   "start": 2159.22,
+   "end": 2163.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After all, he regards this world as the shadow of what? The shadow of that sun.",
+   "terms": [
+    "ظل",
+    "الشمس"
+   ]
+  },
+  {
+   "start": 2163.18,
+   "end": 2181.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, sometimes what appears to us is the shadow, or the shadow of the shadow, and at other times what appears to us? The sun. He says, “This occurs through the rising of the sun of the Essence of Absolute Oneness (ahadiyya) from the setting place of the creaturely manifestations.”",
+   "terms": [
+    "الظل",
+    "ظل الظل",
+    "ذات الأحدية",
+    "المظاهر الخلقية"
+   ]
+  },
+  {
+   "start": 2181.18,
+   "end": 2198.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For that is a setting, because that is darkness. That is a shadow. “From the setting place of the creaturely manifestations, and through the unveiling of the universal reality.” I shall presently explain the difference between the universal reality and the particular reality. “And through the unveiling of the universal reality and the manifestation” of what? “And the manifestation of complete unity.”",
+   "terms": [
+    "المظاهر الخلقية",
+    "الحقيقة الكلية",
+    "الحقيقة الجزئية",
+    "الوحدة التامة"
+   ]
+  },
+  {
+   "start": 2198.18,
+   "end": 2211.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Its manifestation, not its coming into existence! Otherwise, complete unity was already existent. But was it manifest or hidden? It was hidden. “And the manifestation of complete unity and the subjugation of multiplicity,” as in His saying,",
+   "terms": [
+    "الوحدة التامة",
+    "الظاهر",
+    "الباطن",
+    "انقهار الكثرة"
+   ]
+  },
+  {
+   "start": 2211.18,
+   "end": 2216.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To whom does sovereignty belong today? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد",
+    "القهار"
+   ]
+  },
+  {
+   "start": 2216.18,
+   "end": 2236.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And other such statements. Now, does someone necessarily have to take us there, or can one also go there oneself? The answer is that there are two ways of getting there, of apprehending this picture, this reality. One is through natural death (al-mawt al-tabi'i), by which, in the end, we inevitably have to go. That is settled.",
+   "terms": [
+    "الموت الطبيعي",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 2236.18,
+   "end": 2243.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“You will surely die, and they” will surely what? “Die.” [al-Zumar 39:30] “Every soul shall taste death.” [Al 'Imran 3:185]",
+   "terms": [
+    "إنك ميت",
+    "كل نفس ذائقة الموت"
+   ]
+  },
+  {
+   "start": 2243.18,
+   "end": 2250.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a divine decree that can neither be averted nor altered. But what have some people done? Well?",
+   "terms": [
+    "قضاء إلهي"
+   ]
+  },
+  {
+   "start": 2250.18,
+   "end": 2251.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "They went.",
+   "terms": []
+  },
+  {
+   "start": 2251.18,
+   "end": 2273.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They went themselves. He says, “Corresponding to it”—that was natural death, and now we come to voluntary death (al-mawt al-ikhtiyari)—“corresponding to it is what the gnostics who realize divine unity experience of annihilation in God (fana' fi Allah) and subsistence through Him (baqa' bihi), before the effect of that self-disclosure (tajalli) comes upon all creatures.”",
+   "terms": [
+    "الاختياري",
+    "العارفين الموحدين",
+    "الفناء في الله",
+    "البقاء به"
+   ]
+  },
+  {
+   "start": 2273.18,
+   "end": 2288.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That self-disclosure is the self-disclosure of complete unity and subjugation. Before that comes to pass, what does this person do? He sees it. He says—what do we call this Resurrection?—“It is called the Greater Resurrection (al-qiyama al-kubra).”",
+   "terms": [
+    "التجلي",
+    "الوحدة التامة",
+    "الانقهار",
+    "القيامة الكبرى"
+   ]
+  },
+  {
+   "start": 2288.18,
+   "end": 2307.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So how many instances does the Greater Resurrection have? One instance or two? Two instances. The first instance is for people in general. What is the second instance? It is for a select group of people. This is what we pray for, although we do nothing to attain it.",
+   "terms": [
+    "القيامة الكبرى",
+    "مصداق",
+    "عموم الناس",
+    "خصوص الناس"
+   ]
+  },
+  {
+   "start": 2307.18,
+   "end": 2325.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Have you seen how some people behave, my dear friends, when an air raid comes and the intention is to strike that particular area? There are two ways of escaping the strike. Either you start running and go where? Where do you go? To the shelter.",
+   "terms": [
+    "حملة هوائية",
+    "الملجأ"
+   ]
+  },
+  {
+   "start": 2325.18,
+   "end": 2344.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that when the strike comes, will you be affected or unaffected? You will be unaffected. What does another fellow do? He goes and stands, my dear friends, right where the strike is going to land, takes hold of his prayer beads and says, “I am going to the shelter. I am going to the shelter.” Well, when the strike comes, will it hit him or not? Of course it will hit him! “I'm going to the shelter, I'm going to the shelter” does not solve the problem.",
+   "terms": [
+    "الملجأ",
+    "السبحة"
+   ]
+  },
+  {
+   "start": 2344.18,
+   "end": 2358.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the overwhelming majority of cases, which of these do we do? Do we do the first or the second, my dear friends? Well? We hold our prayer beads, and what do we say?",
+   "terms": [
+    "السبحة"
+   ]
+  },
+  {
+   "start": 2358.18,
+   "end": 2368.18,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The declaration ‘There is no god but Allah’ is My fortress. Whoever enters My fortress is safe from My punishment.”",
+   "terms": [
+    "لا إله إلا الله",
+    "حصني",
+    "عذابي"
+   ]
+  },
+  {
+   "start": 2368.18,
+   "end": 2384.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between you and God, if someone goes and enters the divine fortress, can Satan or a whisper of temptation still reach him, or is that impossible? But do we go to the fortress, or do we hold our prayer beads and say, “I am going to the fortress. I am going to the fortress. I am going”? Which of the two? Well?",
+   "terms": [
+    "الحصن الإلهي",
+    "شيطان",
+    "وسوسة",
+    "السبحة"
+   ]
+  },
+  {
+   "start": 2384.18,
+   "end": 2404.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, my dear friend, when you are granted the opportunity to recite the Sha'baniyya, or something other than the Sha'baniyya, since this is a general supplication, sometimes it is merely on your tongue, a mere wagging of the tongue. There is a reward even in that. It is not that they give you no reward. No, God is generous, my dear friends. He grants the reward. Sometimes you say with your tongue alone,",
+   "terms": [
+    "الشعبانية",
+    "دعاء",
+    "لقلقة",
+    "الثواب"
+   ]
+  },
+  {
+   "start": 2404.18,
+   "end": 2417.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“My God, grant me complete detachment from all else in turning to You, and illuminate the eyes of our hearts with the radiance of their gaze upon You.”",
+   "terms": [
+    "كمال الانقطاع إليك",
+    "أبصار قلوبنا",
+    "ضياء نظرها إليك"
+   ]
+  },
+  {
+   "start": 2417.18,
+   "end": 2419.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So that what might happen?",
+   "terms": []
+  },
+  {
+   "start": 2419.18,
+   "end": 2431.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“So that the eyes of the hearts may pierce the veils of light and reach the very source of greatness.”",
+   "terms": [
+    "أبصار القلوب",
+    "حجب النور",
+    "معدن العظمة"
+   ]
+  },
+  {
+   "start": 2431.18,
+   "end": 2447.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, have we reached the source of greatness or have we not? Yes, at the level of words, verbal expression and scholarly argumentation. We sit down now, conduct our inquiries and teach. Indeed, we say it. But who has actually begun walking so as to lift what? The veils of light.",
+   "terms": [
+    "معدن العظمة",
+    "الاستدلال البحثي",
+    "حجب النور"
+   ]
+  },
+  {
+   "start": 2447.18,
+   "end": 2450.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And reach the very source of greatness.”",
+   "terms": [
+    "معدن العظمة"
+   ]
+  },
+  {
+   "start": 2450.18,
+   "end": 2459.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then there is this station, you see, of coming to know the Great One. For we have yet to reach the Great One. We know only the concept of the Great One. What comes next?",
+   "terms": [
+    "المرتبة",
+    "العظيم",
+    "مفهوم العظيم"
+   ]
+  },
+  {
+   "start": 2459.18,
+   "end": 2466.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And may our spirits come to hang upon the might of Your holiness.”",
+   "terms": [
+    "أرواحنا",
+    "عز قدسك"
+   ]
+  },
+  {
+   "start": 2466.18,
+   "end": 2478.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the subtle point here, too, is that the divine name of Might ('izza) occurs here. And might—how remarkable! This word “might” carries within it the sense of prevailing, the sense of being all-subduing. Hence this verse,",
+   "terms": [
+    "العزة",
+    "الغلبة",
+    "القهارية"
+   ]
+  },
+  {
+   "start": 2478.18,
+   "end": 2481.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To whom does sovereignty belong today? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد",
+    "القهار"
+   ]
+  },
+  {
+   "start": 2481.18,
+   "end": 2503.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, under which name does He manifest Himself? Under the name of the Almighty (al-'Aziz). There is a Persian couplet. I do not ordinarily memorize poetry, whether Arabic or Persian. But some verses, my dear friends, are exceedingly lofty in their content. I shall recite it for you. In any case, the brothers ought to know Persian.",
+   "terms": [
+    "العزيز",
+    "بيت فارسي",
+    "الشعر",
+    "الفارسية"
+   ]
+  },
+  {
+   "start": 2503.18,
+   "end": 2509.18,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“When the Sovereign of Might raised His banner,”",
+   "terms": [
+    "سلطان عزت",
+    "علم برکشید"
+   ]
+  },
+  {
+   "start": 2509.18,
+   "end": 2520.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When God, glorified and exalted is He, raises the banner of what? Of might. That is, He wills to manifest Himself in the guise of which name? The Almighty. What is the result?",
+   "terms": [
+    "العزة",
+    "العزيز"
+   ]
+  },
+  {
+   "start": 2520.18,
+   "end": 2525.18,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“The world drew its head into the folds of nonexistence.”",
+   "terms": [
+    "جهان",
+    "جیب عدم"
+   ]
+  },
+  {
+   "start": 2525.18,
+   "end": 2538.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does the world go at that point? It passes into nonexistence ('adam). What does it mean to pass into nonexistence? It means that it enters the realm of the unseen (ghayb), the realm of hiddenness (butun), the very recesses of the unseen. He says,",
+   "terms": [
+    "العدم",
+    "عالم الغيب",
+    "عالم البطون",
+    "مكمن الغيب"
+   ]
+  },
+  {
+   "start": 2538.18,
+   "end": 2545.18,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“When the Sovereign of Might raised His banner, the world drew its head into the folds of nonexistence.”",
+   "terms": [
+    "سلطان عزت",
+    "جهان",
+    "جیب عدم"
+   ]
+  },
+  {
+   "start": 2545.18,
+   "end": 2563.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the divine name of Might. Hence, what do you read here now? Come with me to the text. Let us return to the main text once again. He says, “His causing them to cease to exist at the Greater Resurrection consists in His manifestation in His all-subduing unity, and His subjugating…”",
+   "terms": [
+    "العزة",
+    "المتن",
+    "القيامة الكبرى",
+    "وحدته القهارة"
+   ]
+  },
+  {
+   "start": 2563.18,
+   "end": 2578.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if this unity did not possess the power of subjugation, which is might… “And His subjugating them,” these things, “by removing” what? By causing them to cease to exist, meaning that they become nothing at all? No, no, no! It is their individuating determinations (ta'ayyunat) that disappear.",
+   "terms": [
+    "القهر",
+    "العزة",
+    "إعدامها",
+    "تعيناتها"
+   ]
+  },
+  {
+   "start": 2578.18,
+   "end": 2598.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When their individuating determinations disappear, to what do they return? They return to what they were. The Simple Reality (basit al-haqiqa) is all things. He says, “By removing their individuating determinations and their distinguishing features,” their marks, “and causing them to vanish.” Mutalashiya, “vanishing,” is an active participle derived from la shay', “nothing.”",
+   "terms": [
+    "بسيط الحقيقة كل الأشياء",
+    "تعيناتها",
+    "سماتها",
+    "متلاشية"
+   ]
+  },
+  {
+   "start": 2598.18,
+   "end": 2603.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "As He, exalted is He, says, “To whom does sovereignty belong today? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد",
+    "القهار"
+   ]
+  },
+  {
+   "start": 2603.18,
+   "end": 2609.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "And He, exalted is He, says, “Everything is perishing except His Face.” [al-Qasas 28:88]",
+   "terms": [
+    "كل شيء هالك",
+    "وجهه"
+   ]
+  },
+  {
+   "start": 2609.18,
+   "end": 2623.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The meaning of perishing should now be clear. What does perishing mean? Perishing means ceasing to exist. What does ceasing to exist mean? What does it mean? It means becoming hidden. Well, this is His causing them to cease to exist at the Greater Resurrection. What happens at the Lesser Resurrection (al-qiyama al-sughra)? That will come later.",
+   "terms": [
+    "الهلاك",
+    "الانعدام",
+    "الاختفاء",
+    "القيامة الصغرى"
+   ]
+  },
+  {
+   "start": 2623.18,
+   "end": 2625.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "All praise belongs to God, Lord of the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2625.18,
+   "end": 2632.63,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Outro music]",
+   "terms": []
+  }
+ ]
+}

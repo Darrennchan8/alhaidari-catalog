@@ -1,0 +1,1969 @@
+{
+ "id": "PuxcRq6ymVI",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-25T06:25:44.094164Z",
+ "duration": 2582.15,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 723.6504875,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T06:25:44.094164Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 723.6504875,
+   "end": 1445.0552265000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T06:25:44.094164Z",
+   "problem": null,
+   "segment_count": 44
+  },
+  {
+   "start": 1445.0552265000001,
+   "end": 2161.2249435000003,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T06:25:44.094164Z",
+   "problem": null,
+   "segment_count": 49
+  },
+  {
+   "start": 2161.2249435000003,
+   "end": 2582.15,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T06:25:44.094164Z",
+   "problem": null,
+   "segment_count": 23
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 64.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“An admonition (tanbih) for those seeking insight, in the language of the proponents of rational inquiry.” Before addressing these admonitions, for there is more than one admonition, as he will subsequently use the expressions “another admonition,” “another admonition,” and so forth.",
+   "terms": [
+    "تنبيه",
+    "المستبصرين",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 111.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before explaining these admonitions, if the brothers recall, he indicated in the introduction to this book, and likewise on page 199 of this book, that the gnostics ('urafa') came to discover all these realities through unveiling (mukashafa).",
+   "terms": [
+    "العرفاء",
+    "الحقائق",
+    "المكاشفة"
+   ]
+  },
+  {
+   "start": 111.0,
+   "end": 133.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence they have no need of either reason ('aql) or transmitted sources (naql). Why? Because when someone sees things directly, through witnessing (mushahada), through immediate inner awareness (wijdan), there is no sense in his adducing an argument for what he sees.",
+   "terms": [
+    "العقل",
+    "النقل",
+    "المشاهدة",
+    "الوجدان"
+   ]
+  },
+  {
+   "start": 133.0,
+   "end": 152.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A person can now see with his own eyes that the sun has risen. He needs neither a rational argument telling him that the sun has risen nor an argument from transmitted sources in which the Infallible One (ma'sum) tells him, “Know that the sun has” — what? — “risen.”",
+   "terms": [
+    "العيان",
+    "استدلال عقلي",
+    "استدلال نقلي",
+    "المعصوم"
+   ]
+  },
+  {
+   "start": 152.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For this reason, on page 199 of this book, if you turn back with me, or come with me to page 199 of this book, he says, “Thus the knowledge of the friends of God...” Two lines from the bottom of the page. Page 200, excuse me. Page 200. Page 200, the last two lines.",
+   "terms": [
+    "علوم الأولياء"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 202.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus the knowledge of the friends of God (awliya') and those who have attained perfection (kummal) is neither acquired through reason nor derived from transmitted sources.” These people have no need of either reason or transmitted sources. “It is received directly from God, the wellspring of lights and the fountainhead of mysteries.”",
+   "terms": [
+    "الأولياء",
+    "الكمل",
+    "معدن الأنوار",
+    "منبع الأسرار"
+   ]
+  },
+  {
+   "start": 202.0,
+   "end": 223.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, of course, as a major premise (kubra), this is conceded. And as a minor premise (sughra), with respect to the prophets and the friends of God, it is also what? Conceded. Yes, if there is some debate about particular minor premises, about whether so-and-so is among the friends of God and those who have attained perfection or is not among them, that is a separate discussion.",
+   "terms": [
+    "الكبرى",
+    "الصغرى",
+    "الأنبياء",
+    "الأولياء والكمل"
+   ]
+  },
+  {
+   "start": 223.0,
+   "end": 241.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But as regards the major premise, we know that some of the knowledge they possess, or the knowledge possessed by the prophets, the Imams and the designated successors (awsiya'), is neither acquired through reason nor acquired through what? Through transmitted sources. It has its own particular avenue.",
+   "terms": [
+    "الأنبياء",
+    "الأئمة",
+    "الأوصياء",
+    "النقل"
+   ]
+  },
+  {
+   "start": 241.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Call it revelation (wahy), call it inspiration (ilham), call it unveiling, call it whatever you wish. But it is not derived from rational argument or from argument based on transmitted sources.",
+   "terms": [
+    "وحي",
+    "إلهام",
+    "مكاشفة",
+    "استدلال عقلي"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 275.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if that is the case, why, then, do we find rational arguments or arguments based on what? Transmitted sources, in their statements? They say, “Ah, these are for the blind,” if one may use that expression, those whose eyes of inner vision and insight have not been opened",
+   "terms": [
+    "استدلالات عقلية",
+    "استدلالات نقلية",
+    "العميان",
+    "بصائرهم"
+   ]
+  },
+  {
+   "start": 275.0,
+   "end": 298.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "to witness these realities and apprehend them directly. What do we need for them? Either rational argument for someone who is at home with reason and rational argument, or argument from transmitted sources for someone who is at home with what? With transmitted sources.",
+   "terms": [
+    "مشاهدة",
+    "الحقائق",
+    "العيان",
+    "الاستدلال العقلي"
+   ]
+  },
+  {
+   "start": 298.0,
+   "end": 319.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, either for the philosophers or for the hadith scholars (muhaddithun). To put it another way, there are those who accept realities only when a rational proof has been established for them, like the philosophers, or only when a proof from transmitted sources has been established for them, like the Akhbari hadith scholars. What are we to do for these people? This is what we do.",
+   "terms": [
+    "الفلاسفة",
+    "المحدثين",
+    "الأخباريين",
+    "دليل"
+   ]
+  },
+  {
+   "start": 319.0,
+   "end": 335.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Their adducing” — meaning the friends of God and the gnostics — “their adducing transmitted reports in the course of their exposition is solely to provide corroboration for what they have come to know,” meaning what they have come to know through direct vision.",
+   "terms": [
+    "الأولياء",
+    "العرفاء",
+    "المنقولات",
+    "استشهاد"
+   ]
+  },
+  {
+   "start": 335.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And their establishing these meanings by rational proofs is solely to alert those who are veiled (mahjubun) and to make them feel” — what? — “at ease with them.” Now, why do they do that?",
+   "terms": [
+    "الدلائل العقلية",
+    "تنبيه",
+    "المحجوبين",
+    "تأنيس"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 368.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Out of compassion on their part,” meaning on the part of the friends of God and those who have attained perfection, “for them,” that is, for those who are veiled, “since not everyone is capable of unveiling (kashf) and witnessing (shuhud).” This path is not available to everyone. It is not made easy for everyone.",
+   "terms": [
+    "الأولياء والكمل",
+    "المحجوبين",
+    "الكشف",
+    "الشهود"
+   ]
+  },
+  {
+   "start": 368.0,
+   "end": 383.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nor is everyone's disposition sufficient to apprehend the mysteries of existence (wujud). Thus they have a share in the imparting of tidings (inba') and the carrying of the message (risala).” Now, leave this claim to prophethood here until we get to that point, God willing, because he claims,",
+   "terms": [
+    "أسرار الوجود",
+    "الإنباء",
+    "الرسالة",
+    "النبوة"
+   ]
+  },
+  {
+   "start": 383.0,
+   "end": 394.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus they have a share in the imparting of tidings and the carrying of the message by virtue of inheritance (wiratha), not in their own right.” This is a discussion that will come in its proper place there, God willing.",
+   "terms": [
+    "الإنباء",
+    "الرسالة",
+    "الوراثة",
+    "الأصالة"
+   ]
+  },
+  {
+   "start": 394.0,
+   "end": 419.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now it becomes clear what he means when he says, “An admonition for those seeking insight, in the language of the proponents of rational inquiry.” He means those realities asserted by the gnostic ('arif) in the preceding discussion, which he said were matters of immediate inner awareness, meaning that he had witnessed them directly. Now he wishes to argue for them. He wishes to argue for them.",
+   "terms": [
+    "المستبصرين",
+    "أهل النظر",
+    "العارف",
+    "وجدانية"
+   ]
+  },
+  {
+   "start": 419.0,
+   "end": 436.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why did he describe this as an admonition? This is an indication that these forms of knowledge are necessary (daruriyya), self-evident (badihiyya) and innate (fitriyya) in the human being. There are, however, impediments that prevent one from attending to such forms of knowledge and realities.",
+   "terms": [
+    "التنبيه",
+    "ضرورية",
+    "بديهية",
+    "فطرية"
+   ]
+  },
+  {
+   "start": 436.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if a person is able to apprehend them, he will find that they are what his innate disposition (fitra) entails and what else? What immediate inner awareness entails.",
+   "terms": [
+    "الفطرة",
+    "الأمر الوجداني"
+   ]
+  },
+  {
+   "start": 449.0,
+   "end": 456.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The innate disposition of God upon which He fashioned humankind. There is no altering God's creation. That is the upright religion.” [al-Rum 30:30]",
+   "terms": [
+    "فطرة الله",
+    "خلق الله",
+    "الدين القيم"
+   ]
+  },
+  {
+   "start": 456.0,
+   "end": 475.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any event, his expression is “an admonition for those seeking insight.” So they are not themselves people of vision. They must follow in the footsteps of those who possess vision. But in what language is this admonition given? In what manner of exposition? “In the language of the proponents of rational inquiry.”",
+   "terms": [
+    "تنبيه",
+    "المستبصرين",
+    "أهل البصر",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 475.0,
+   "end": 498.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, if the brothers recall, on page 23 of this book, come with me to page 23. Yes. Excuse me. Yes, page 19, excuse me. On page 19, four or five lines from the bottom, on page 19, this is how he puts it.",
+   "terms": []
+  },
+  {
+   "start": 498.0,
+   "end": 511.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Whatever is mentioned in it that resembles an argument (dalil) or a demonstration (burhan) has been introduced solely as an admonition for those among the brethren who are receptive.”",
+   "terms": [
+    "الدليل",
+    "البرهان",
+    "تنبيها",
+    "المستعدين"
+   ]
+  },
+  {
+   "start": 511.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “But...” Well, why do you do it? He says, “For argument only increases its obscurity, and demonstration only occasions further estrangement from it.” Well, if that is the case, why do you do it? He says, “We have no other way.” It is a case of the saying,",
+   "terms": [
+    "الدليل",
+    "البرهان",
+    "خفاء",
+    "جفاء"
+   ]
+  },
+  {
+   "start": 528.0,
+   "end": 531.0,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“What recourse has one driven by necessity but to embark upon it?”",
+   "terms": [
+    "المضطر"
+   ]
+  },
+  {
+   "start": 531.0,
+   "end": 548.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ultimately, I want to convey these realities to whom? To these people. It is like wanting to acquaint a blind person with colors. Can someone who has been blind from his mother's womb distinguish red from yellow, or can he not? He cannot.",
+   "terms": [
+    "الأعمى",
+    "الألوان",
+    "الأحمر",
+    "الأصفر"
+   ]
+  },
+  {
+   "start": 548.0,
+   "end": 564.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because he does not possess a sense capable of distinguishing them. Yet you still want, by one means or another, to distinguish them for him, even by means of things other than objects of sight. These people are in the same position. They say that those matters pertain to a plane beyond the plane of reason.",
+   "terms": [
+    "حاسة",
+    "المبصرات",
+    "طور العقل"
+   ]
+  },
+  {
+   "start": 564.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if we wish to speak of them on the plane of reason, there are difficulties. But we have no other way, given that,",
+   "terms": [
+    "طور العقل"
+   ]
+  },
+  {
+   "start": 570.0,
+   "end": 574.0,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“What recourse has one driven by necessity but to embark upon it?”",
+   "terms": [
+    "المضطر"
+   ]
+  },
+  {
+   "start": 574.0,
+   "end": 600.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. Now, what are the claims? The most important claim these people make, as we have indicated time and again, the most important claim these people make is that existence is one and has no partner. Existence is one and has no partner.",
+   "terms": [
+    "المدعيات",
+    "الوجود",
+    "واحد لا شريك له"
+   ]
+  },
+  {
+   "start": 600.0,
+   "end": 616.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our discussion of philosophy, we said that the Necessary Existent (wajib al-wujud) is one and what? Has no partner. The gnostic holds that existence is one and what? Has no partner. This is the individual unity of existence (al-wahda al-shakhsiyya lil-wujud).",
+   "terms": [
+    "الفلسفة",
+    "واجب الوجود",
+    "الوجود",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 616.0,
+   "end": 633.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, when he says that existence is one and has no partner, it naturally follows that this existence will be necessary (wajib). It is inconceivable that it should be contingent (mumkin). And naturally, existence will be what? Fundamentally real (asil).",
+   "terms": [
+    "الوجود",
+    "واجب",
+    "ممكن",
+    "أصيل"
+   ]
+  },
+  {
+   "start": 633.0,
+   "end": 647.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And naturally, this one existence will possess all perfections (kamalat). No perfection will be absent from it. This is what the gnostic asserted earlier. Now, what is his demonstration?",
+   "terms": [
+    "الوجود الواحد",
+    "الكمالات",
+    "العارف",
+    "برهان"
+   ]
+  },
+  {
+   "start": 647.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, through his saying “an admonition,” “an admonition,” “an admonition,” he wants to establish that existence is necessary. What is this one existence? What is it? Necessary.",
+   "terms": [
+    "تنبيه",
+    "الوجود",
+    "واجب"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 680.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This one existence, what is it? Is it contingent or necessary? He wants to establish that it is — what? The proposition is not that the Necessary Existent is one. Existence is one, and what is this one existence? Necessary.",
+   "terms": [
+    "الوجود الواحد",
+    "ممكن",
+    "واجب",
+    "واجب الوجود"
+   ]
+  },
+  {
+   "start": 680.0,
+   "end": 698.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now, in all these admonitions, we want to establish that this existence which the gnostic has apprehended through his unveiling, namely individual unity, is what? That it is necessary. Good.",
+   "terms": [
+    "التنبيهات",
+    "العارف",
+    "كشفه",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 698.0,
+   "end": 713.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How does he formulate it, this first admonition? How does he formulate it? His formulation follows the approach we have already encountered in our discussions of al-Nihaya, works other than al-Nihaya, and the Manzuma. It bears the closest resemblance to the way of the veracious (tariqat al-siddiqin), if the brothers recall. What is it?",
+   "terms": [
+    "التنبيه الأول",
+    "النهاية",
+    "منظومة",
+    "طريقة الصديقين"
+   ]
+  },
+  {
+   "start": 713.0,
+   "end": 723.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us put our finger on this existence. Does existence exist or does it not exist? Yes, its actuality is given in immediate inner awareness. Reality and existence are actual. It is not all illusion upon illusion.",
+   "terms": [
+    "الوجود",
+    "الوجدان",
+    "الواقعية",
+    "وهم"
+   ]
+  },
+  {
+   "start": 723.65,
+   "end": 743.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This existence (wujud), if it is necessary (wajib), then what we seek to establish has been established. For what is it that we wish to establish? Its necessity (wujub). If it is not necessary, then the alternatives are that it is contingent (mumkin) or that it is what? Impossible (mumtani').",
+   "terms": [
+    "الوجود",
+    "واجب",
+    "ممكن",
+    "ممتنع"
+   ]
+  },
+  {
+   "start": 743.65,
+   "end": 759.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it cannot possibly be impossible, since we have assumed its actuality. What, then, must the remaining alternative be? Well? Well? That it is contingent. Now, if it is contingent, we construct an exceptive syllogism (qiyas istithna'i). We put it as follows.",
+   "terms": [
+    "تحققه",
+    "ممكن",
+    "قياس استثنائي"
+   ]
+  },
+  {
+   "start": 759.65,
+   "end": 787.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We say that if this existence were one, it would follow—pardon me—if this existence were contingent, it would follow that it would have to precede itself in existence. This entails the absurdity of circular dependence (dawr). The consequent (tali) is false. What, then, of the antecedent (muqaddam)? The antecedent is likewise false.",
+   "terms": [
+    "الوجود",
+    "الدور",
+    "التالي",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 787.65,
+   "end": 802.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me repeat the exceptive syllogism. Pay close attention. An exceptive syllogism. If this existence is necessary, what we seek to establish is established. If it is not necessary, well, it cannot possibly be impossible. What, then, is it? Contingent.",
+   "terms": [
+    "القياس الاستثنائي",
+    "واجب",
+    "ممتنع",
+    "ممكن"
+   ]
+  },
+  {
+   "start": 802.65,
+   "end": 828.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If this existence were one—pardon me—contingent, it would follow that it would have to precede itself in existence. The consequent is false. What, then, of the antecedent? The antecedent is likewise false.",
+   "terms": [
+    "الوجود",
+    "ممكن",
+    "التالي",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 828.65,
+   "end": 849.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as for the grounds of the entailment (mulazama), in every exceptive syllogism, as you know, we need two things. We must establish the entailment and refute what? Refute the consequent. As for explaining the entailment, we have assumed that this is existence, and we have assumed that it is what kind of existence? Contingent. Keep your minds focused.",
+   "terms": [
+    "الملازمة",
+    "قياس استثنائي",
+    "إبطال التالي",
+    "وجود ممكن"
+   ]
+  },
+  {
+   "start": 849.65,
+   "end": 866.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what have we assumed about this contingent existence? Is it one or multiple? One! Otherwise, if it were multiple, it would require another existence. There would be no problem. When does the problem arise? When it is what? One.",
+   "terms": [
+    "الوجود الممكن",
+    "واحد",
+    "متعدد"
+   ]
+  },
+  {
+   "start": 866.65,
+   "end": 885.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, here is a question. Does contingent existence require a cause ('illa), or does it not require a cause? It requires a cause. This is one of the self-evident and necessary truths, namely, that every contingent thing requires what for its existence? A cause.",
+   "terms": [
+    "الوجود الممكن",
+    "علة",
+    "البديهية",
+    "الضرورية"
+   ]
+  },
+  {
+   "start": 885.65,
+   "end": 904.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What sort of cause does it require? A cause even if it is nonexistent, or an existent cause? Well? That which is to bestow existence must itself be what? Existent. Consequently, it requires an existent cause.",
+   "terms": [
+    "علة معدومة",
+    "علة موجودة",
+    "يفيض الوجود"
+   ]
+  },
+  {
+   "start": 904.65,
+   "end": 919.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Is this existent cause alongside it, subsequent to it, or prior to it? Well? If it is a cause, it must be prior in rank to what? To its effect (ma'lul).",
+   "terms": [
+    "العلة الموجودة",
+    "متقدمة رتبة",
+    "معلولها"
+   ]
+  },
+  {
+   "start": 919.65,
+   "end": 937.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we have assumed that this existence—this is the ground of the entailment—we have assumed that this existence is one or multiple? One. It therefore follows that existence must precede itself in what respect? In existence.",
+   "terms": [
+    "وجه الملازمة",
+    "الوجود",
+    "واحد",
+    "متعدد"
+   ]
+  },
+  {
+   "start": 937.65,
+   "end": 953.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what is objectionable about that? We now come to the falsity of the consequent. What is objectionable about that? The answer is that this is precisely the absurdity of circular dependence. What is the absurdity of circular dependence? Why do we say that circular dependence is impossible?",
+   "terms": [
+    "بطلان التالي",
+    "محذور الدور",
+    "الدور"
+   ]
+  },
+  {
+   "start": 953.65,
+   "end": 973.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Circular dependence as such is not impossible. Circular dependence is impossible because it entails what absurdity? A thing's preceding itself. Well, what is absurd about a thing's preceding itself? It ultimately amounts to the conjunction of two contradictories (ijtima' al-naqidayn), to contradiction (tanaqud).",
+   "terms": [
+    "الدور",
+    "تقدم الشيء على نفسه",
+    "اجتماع النقيضين",
+    "التناقض"
+   ]
+  },
+  {
+   "start": 973.65,
+   "end": 986.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For a thing to precede itself means that it is existent and what? Nonexistent. I wonder, is the reasoning clear? Well?",
+   "terms": [
+    "موجود",
+    "غير موجود",
+    "الاستدلال"
+   ]
+  },
+  {
+   "start": 986.65,
+   "end": 994.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the demonstration (burhan) that these gentlemen have advanced to establish that existence is what? One?",
+   "terms": [
+    "البرهان",
+    "الوجود",
+    "واحد"
+   ]
+  },
+  {
+   "start": 994.65,
+   "end": 995.65,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Necessary.",
+   "terms": [
+    "واجب"
+   ]
+  },
+  {
+   "start": 995.65,
+   "end": 1013.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. Well, a question, before we proceed. God willing, when the time comes, we shall discuss or critique these arguments, or at least pause to examine them. First secure the throne, then what? Then engrave it. Then you can engrave it. Who said that existence is one?",
+   "terms": [
+    "الأدلة",
+    "ثبت العرش ثم انقش",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1013.65,
+   "end": 1028.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what does this existence require? Yes, if you want to establish that among existents there is a necessary being, we are with you. But do you mean to say that among existents there is a necessary being, or that existence itself is necessary?",
+   "terms": [
+    "الوجود",
+    "في الوجود واجبا",
+    "الوجود واجب"
+   ]
+  },
+  {
+   "start": 1028.65,
+   "end": 1037.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You want to establish that existence itself is necessary, whereas this demonstration establishes that among existents there is what? A necessary being. In any case, let me read it now. The discussion—",
+   "terms": [
+    "الوجود واجب",
+    "البرهان",
+    "واجب"
+   ]
+  },
+  {
+   "start": 1037.65,
+   "end": 1039.65,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Partly inaudible] Individual unity…",
+   "terms": [
+    "الشخصية"
+   ]
+  },
+  {
+   "start": 1039.65,
+   "end": 1054.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that not precisely what I am saying? You have now undertaken to speak in the language of those who engage in rational inquiry (ahl al-nazar). In the language of rational inquiry, you say, “And what has been established through mystical gnosis ('irfan) is that it is one.” What must you now establish for me here? Establish for me through rational inquiry that it is one. Then you say that this one is what? Necessary.",
+   "terms": [
+    "أهل النظر",
+    "عرفانا",
+    "بالنظر",
+    "واجب"
+   ]
+  },
+  {
+   "start": 1054.65,
+   "end": 1068.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You went straight into establishing what? That the one existence is what? Necessary. Well, where did you establish this unity? That is why, God willing, its discussion will come later. Let us read the passage.",
+   "terms": [
+    "الوجود الواحد",
+    "واجب",
+    "الوحدة"
+   ]
+  },
+  {
+   "start": 1068.65,
+   "end": 1084.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Existence is necessary in itself (wajib li-dhatihi).” Existence is necessary in itself. By what demonstration? By this exceptive syllogism that we have formulated. “For if this existence were contingent, this existence would have a cause.”",
+   "terms": [
+    "الوجود",
+    "واجب لذاته",
+    "القياس الاستثنائي",
+    "علة"
+   ]
+  },
+  {
+   "start": 1084.65,
+   "end": 1103.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what about this cause? What must it be? Existent. Well, would this existent cause be on the same level as it, subsequent to it, or prior to it? If it is a cause, it must be prior to it. It therefore follows that a thing precedes itself.",
+   "terms": [
+    "العلة",
+    "موجودة",
+    "في عرضها",
+    "تقدم الشيء على نفسه"
+   ]
+  },
+  {
+   "start": 1103.65,
+   "end": 1118.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the reasoning clear? An objection (ishkal). Keep your minds focused on what I am saying. The objection. Regarding this objection, the objector puts it as follows.",
+   "terms": [
+    "الاستدلال",
+    "إشكال",
+    "المستشكل"
+   ]
+  },
+  {
+   "start": 1118.65,
+   "end": 1141.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I really would like us, to the greatest extent possible, to make these philosophical questions accessible through the best, most precise, and most rigorous exposition, so that later, when we come to reassess them, it will become clear what development philosophy underwent when it came into the hands of Sadr al-Muta'allihin.",
+   "terms": [
+    "المطالب الفلسفية",
+    "المراجعة",
+    "الفلسفة",
+    "صدر المتألهين"
+   ]
+  },
+  {
+   "start": 1141.65,
+   "end": 1158.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Philosophy, not the claims themselves. The claims are already present in the words of whom? In the words of the mystics ('urafa'). When we undertake our second examination, you will discover just how weak these arguments are. And from this it becomes clear to you—now, why this weakness?",
+   "terms": [
+    "الفلسفة",
+    "المدعيات",
+    "العرفاء",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 1158.65,
+   "end": 1176.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reason for this weakness is that the difficulty does not lie in their claims, in their mystical gnosis, their unveiling (kashf), or their claims. Where does the difficulty lie? In their arguments. The philosophical school falls short. It is genuinely incapable of meeting the demands of these mystical claims.",
+   "terms": [
+    "عرفانهم",
+    "كشفهم",
+    "أدلتهم",
+    "المدرسة الفلسفية"
+   ]
+  },
+  {
+   "start": 1176.65,
+   "end": 1189.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here, the role of whom becomes clear? The role of the philosophers, the role of Transcendent Philosophy (al-hikma al-muta'aliya), and the role of Sadr al-Muta'allihin, right down to our own time. Keep your mind on what I am saying. The objector raises the following objection to this argument.",
+   "terms": [
+    "الفلاسفة",
+    "الحكمة المتعالية",
+    "صدر المتألهين",
+    "المستشكل"
+   ]
+  },
+  {
+   "start": 1189.65,
+   "end": 1204.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “If every contingent thing required a cause that exists prior to it, the demonstration would be complete. But it is obvious that not every contingent thing requires a cause.”",
+   "terms": [
+    "ممكن",
+    "علة موجودة قبله",
+    "البرهان"
+   ]
+  },
+  {
+   "start": 1204.65,
+   "end": 1222.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A contingent thing requires a cause for its existence. It is not the contingent thing insofar as it is contingent that stands in need of one. Pay attention to this point. The contingent thing requires a cause, and a cause that exists prior to it?",
+   "terms": [
+    "الممكن",
+    "وجوده",
+    "الممكن بما هو ممكن",
+    "العلة"
+   ]
+  },
+  {
+   "start": 1222.65,
+   "end": 1241.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it the contingent thing that requires a cause existing prior to it, or is it the existence of the contingent thing that requires a cause existing prior to it? Which of the two? It is obvious that the contingent thing does not require a cause. Why? Because the contingent thing stands in an equal relation to the two alternatives, existence and nonexistence ('adam).",
+   "terms": [
+    "الممكن",
+    "وجود الممكن",
+    "متساوي الطرفين",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1241.65,
+   "end": 1257.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For its existence, it requires a cause that exists prior to it. And for its nonexistence, what does it require? Well? The absence of the cause. Excellent. Put it in terms of the cause of what? The cause of nonexistence, which in reality is the absence of the cause.",
+   "terms": [
+    "علة موجودة قبله",
+    "عدم العلة",
+    "علة العدم"
+   ]
+  },
+  {
+   "start": 1257.65,
+   "end": 1277.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It therefore becomes clear from this that the contingent thing does not require a cause—specifically, a cause that exists prior to it. Remember these three qualifications. A cause, existent, and what? Prior to it. Only then would the absurdity of a thing's preceding itself in existence follow.",
+   "terms": [
+    "الممكن",
+    "علة",
+    "موجودة",
+    "تقدم الشيء على نفسه بالوجود"
+   ]
+  },
+  {
+   "start": 1277.65,
+   "end": 1298.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that it is only the existence of the contingent thing that requires a cause which exists, and what? Prior to it. Well, we say to you that existence is a conceptual construct (i'tibari). And if existence is a conceptual construct, what does it have no need of? A cause.",
+   "terms": [
+    "وجود الممكن",
+    "علة موجودة",
+    "الوجود",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 1298.65,
+   "end": 1319.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If existence were something ontologically fundamental (asil), something real and possessed of intrinsic actuality, it would require what kind of cause? A cause that exists prior to it. But we do not concede to you that existence is what? Ontologically fundamental. Rather, existence is a conceptual construct.",
+   "terms": [
+    "الوجود",
+    "أمر أصيل",
+    "حقيقي متأصل",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 1319.65,
+   "end": 1338.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, if the existence of the contingent thing—not the contingent thing itself, the existence of the contingent thing—is a conceptual construct, what does a conceptual construct have no need of? It has no need of a cause, let alone a cause that exists, and what? Prior to it. Is the objection clear?",
+   "terms": [
+    "وجود الممكن",
+    "الممكن",
+    "الأمر الاعتباري",
+    "علة"
+   ]
+  },
+  {
+   "start": 1338.65,
+   "end": 1355.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Let it not be said that the contingent thing requires a cause for its existence.” It is not simply that the contingent thing requires a cause. “The contingent thing requires a cause for its existence.”",
+   "terms": [
+    "لا يقال",
+    "الممكن",
+    "وجوده",
+    "علة"
+   ]
+  },
+  {
+   "start": 1355.65,
+   "end": 1372.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it”—that is, existence, not the contingent thing. “And it,” meaning the existence of the contingent thing, “is nonexistent according to us.” Existence itself. “And it is nonexistent according to us,” because existence is what? A conceptual construct.",
+   "terms": [
+    "الوجود",
+    "وجود الممكن",
+    "غير موجود عندنا",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 1372.65,
+   "end": 1390.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if existence, the existence of the contingent thing, is a conceptual construct, does it require a cause or does it not? It does not. It has no need of a cause at all, let alone one that exists, let alone one that is what? Prior to it.",
+   "terms": [
+    "وجود الممكن",
+    "أمر اعتباري",
+    "علة",
+    "موجودة"
+   ]
+  },
+  {
+   "start": 1390.65,
+   "end": 1404.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Keep your mind on what I am saying. On what evidence do you make this claim? Of course, I am arranging the discussion in my own way. I am expounding this text (matn) in my own way, even though the text itself is not arranged in this fashion, so that the discussion may be clearer.",
+   "terms": [
+    "دليل",
+    "المتن",
+    "البحث"
+   ]
+  },
+  {
+   "start": 1404.65,
+   "end": 1419.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, this is a claim. That existence is conceptual and not ontologically fundamental is a claim. He says, “No, it is not merely a claim. We advance a demonstration that existence is what? A conceptual construct.” What is the demonstration? He says that the demonstration is the one advanced by the Master of Illumination (Shaykh al-Ishraq), al-Suhrawardi.",
+   "terms": [
+    "الوجود اعتباري",
+    "أصيل",
+    "شيخ الإشراق",
+    "السهروردي"
+   ]
+  },
+  {
+   "start": 1419.65,
+   "end": 1433.65,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whenever the realization of the species or nature of something in extramental reality entails an infinite regress (tasalsul) of that very thing, then it is what? It is a conceptual construct.",
+   "terms": [
+    "نوعه",
+    "طبيعته",
+    "تسلسله لا إلى نهاية",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 1433.65,
+   "end": 1445.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as an aside, let me open a parenthesis for you. Should I pause here and spend half an hour explaining the principle, or should I not pause? What do you think?",
+   "terms": [
+    "القاعدة"
+   ]
+  },
+  {
+   "start": 1445.06,
+   "end": 1456.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what do you say? Should I explain it or not? Why aren't you answering?",
+   "terms": []
+  },
+  {
+   "start": 1456.06,
+   "end": 1458.06,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply]",
+   "terms": []
+  },
+  {
+   "start": 1458.06,
+   "end": 1462.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, I'm asking whether I should actually explain it or not.",
+   "terms": []
+  },
+  {
+   "start": 1462.06,
+   "end": 1479.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that I really do assume that anyone attending this course has studied Bidayat al-Hikma. Has he studied it or not? He has. Has he studied Nihayat al-Hikma or not? He has. Has he studied al-Asfar with me, at least the first volume, or not? He has.",
+   "terms": [
+    "بداية",
+    "نهاية",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1479.06,
+   "end": 1499.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is a principle on which we did far more than merely pause. We spent days and days on it, in the section on objections and their resolutions, if the brothers recall, in the first volume of al-Asfar. In the section on objections and their resolutions, one of the most important objections was whose? Whose? That of the Master of Illumination (Shaykh al-Ishraq), al-Suhrawardi.",
+   "terms": [
+    "الإشكالات والتفصيات",
+    "الأسفار",
+    "شيخ الإشراق",
+    "السهروردي"
+   ]
+  },
+  {
+   "start": 1499.06,
+   "end": 1520.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Nihaya, Sayyid al-Tabataba'i (may God have mercy on him), in his discussion of the primacy of existence (asalat al-wujud) ... Turn with me to this discussion of the primacy of existence, that is, to the chapter ... There he says, “This disposes of the objection raised against the primacy of existence.” This, my dear friends, is in the second chapter of the first stage.",
+   "terms": [
+    "النهاية",
+    "السيد الطباطبائي",
+    "أصالة الوجود",
+    "المرحلة الأولى"
+   ]
+  },
+  {
+   "start": 1520.06,
+   "end": 1534.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Were it realized in concrete reality (al-a'yan), it would be existent, for realization is existence (wujud). Thus existence would have an existence of its own. We then transfer the argument to that existence, and so on, giving rise to an infinite regress (tasalsul).”",
+   "terms": [
+    "الأعيان",
+    "الحصول",
+    "الوجود",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 1534.06,
+   "end": 1550.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have a marginal note here in which I wrote, “Whatever, by being realized extramentally, necessarily entails its own repetition ad infinitum, ad infinitum, is what? It is a conceptual construct (i'tibari).” And here in the marginal commentary, our teacher, Shaykh Hasanzada, says, “This is a reference to the principle stated by the Illuminationist master ...”",
+   "terms": [
+    "تحققه خارجاً",
+    "اعتباري",
+    "شيخ حسن زاده",
+    "الشيخ الإشراقي"
+   ]
+  },
+  {
+   "start": 1550.06,
+   "end": 1565.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“... to establish the conceptual character of existence.” Of course, it is not existence alone. It is existence, necessity (wujub), and other things as well. Likewise in al-Asfar. Which page? Volume one, page fifty-four, in the section on objections and their resolutions.",
+   "terms": [
+    "اعتبارية الوجود",
+    "الوجوب",
+    "الأسفار",
+    "إشكالات وتفصيات"
+   ]
+  },
+  {
+   "start": 1565.06,
+   "end": 1581.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The principle is this, “Whenever the extramental existence of something necessarily entails the repetition of its own species, judge it to be a conceptual construct.” So this is what we have repeatedly told the brothers. My dear, beloved brothers,",
+   "terms": [
+    "وجود في الخارج",
+    "تكرر نوعه",
+    "اعتباريته"
+   ]
+  },
+  {
+   "start": 1581.06,
+   "end": 1601.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "either you attend these discussions and rapidly work your way through those other discussions as well, or, rest assured, these discussions will be harmful to you. I would love to have a hundred people attending this course instead of twenty, my dear friends. But rest assured, it will do you no good. Indeed, far from doing you any good, it will harm you if you have not mastered these foundational positions in the earlier discussions.",
+   "terms": [
+    "المباني",
+    "الأبحاث السابقة"
+   ]
+  },
+  {
+   "start": 1601.06,
+   "end": 1615.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. What is the proof? He says that if the existence of a contingent being (mumkin) were a fundamentally real existence (asil), the proof and the elucidation would suffice to establish that existence is necessary (wajib).",
+   "terms": [
+    "وجود الممكن",
+    "وجوداً أصيلاً",
+    "الدليل والتنبيه",
+    "واجب"
+   ]
+  },
+  {
+   "start": 1615.06,
+   "end": 1630.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But there is no proof that existence is fundamentally real. Indeed, the proof establishes the contrary. What is existence? It is a conceptual construct, not something fundamentally real. Is that clear now?",
+   "terms": [
+    "الوجود",
+    "أصيل",
+    "اعتباري"
+   ]
+  },
+  {
+   "start": 1630.06,
+   "end": 1647.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, just so we do not leave the matter entirely unaddressed, and by way of a reminder, why does this follow? Let me set out the argument from infinite regress. It runs as follows. Suppose that existence, Zayd's existence ... Put your finger on Zayd's existence, his existence, not his quiddity (mahiyya).",
+   "terms": [
+    "التسلسل",
+    "وجود زيد",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1647.06,
+   "end": 1667.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If Zayd's existence were existent in extramental reality, would this existence itself be existent or not? What do you say it is? Existent, on the basis of the primacy of existence. You do not say that the quiddity is existent. You say that its existence is what? Existent.",
+   "terms": [
+    "وجود زيد",
+    "موجود في الخارج",
+    "أصالة الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1667.06,
+   "end": 1684.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, let us transfer the argument to the existentness (mawjudiyya) of this existence. Is this existentness existent or not? If you say that it is not existent, then you might as well have said from the outset that existence is what? Nonexistent.",
+   "terms": [
+    "موجودية هذا الوجود",
+    "الموجودية",
+    "غير موجود"
+   ]
+  },
+  {
+   "start": 1684.06,
+   "end": 1702.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if you say that this existentness is existent, then its existentness has acquired what? An existence of its own. So we transfer the argument to the existence of this existentness. Is it existent or nonexistent? Existent. And so the matter regresses ad infinitum.",
+   "terms": [
+    "الموجودية",
+    "وجود",
+    "يتسلسل",
+    "لا إلى نهاية"
+   ]
+  },
+  {
+   "start": 1702.06,
+   "end": 1720.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It was on this basis that the Master of Illumination, al-Suhrawardi, formulated this principle. He said, “A principle.” What is it? How do we distinguish between things that are realized in the very fabric of concrete reality and those that are not? He said, “If their realization necessarily entails their repetition, they do not exist in concrete reality.”",
+   "terms": [
+    "شيخ الإشراق",
+    "السهروردي",
+    "متن الأعيان",
+    "تكررها"
+   ]
+  },
+  {
+   "start": 1720.06,
+   "end": 1737.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if it does not entail that, then what are they? Now, since the realization of existence in concrete reality necessarily entails the repetition of its species ad infinitum, what is it? It is nonexistent.",
+   "terms": [
+    "الوجود",
+    "متن الأعيان",
+    "تكرر نوعه",
+    "غير موجود"
+   ]
+  },
+  {
+   "start": 1737.06,
+   "end": 1755.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, pay close attention, hence those who came later said, “Does the Master of Illumination, then, maintain that existence is fundamentally real or that it is not?” That it is not fundamentally real. Why? If existence is not existent in concrete reality, where, then, does it exist? Where? In minds alone.",
+   "terms": [
+    "شيخ الإشراق",
+    "أصيل",
+    "الأعيان",
+    "الأذهان"
+   ]
+  },
+  {
+   "start": 1755.06,
+   "end": 1774.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, exists in concrete reality? Existence does not exist. We have only two alternatives, existence or quiddity. What, then, is quiddity? It is what exists. Is this meaning clear? Is this meaning clear? This is the objection. This is the objection.",
+   "terms": [
+    "متن الأعيان",
+    "الوجود",
+    "الماهية",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 1774.06,
+   "end": 1795.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer. Al-Qaysari responds to this with two answers. The first answer he gives is, “We grant you that existence is a conceptual construct.” The second answer is, “We do not grant that existence is a conceptual construct. On the contrary, existence is fundamentally real.”",
+   "terms": [
+    "القيصري",
+    "الوجود",
+    "أمر اعتباري",
+    "أمر أصيل"
+   ]
+  },
+  {
+   "start": 1795.06,
+   "end": 1813.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, there are two answers. In the first, he goes along with the objection. He says, “We grant you that existence is what? A conceptual construct. Even so, we do not accept the objection.”",
+   "terms": [
+    "الإشكال",
+    "الوجود",
+    "اعتباري"
+   ]
+  },
+  {
+   "start": 1813.06,
+   "end": 1829.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the second answer, he goes a step further. “We do not accept that existence is a conceptual construct. On the contrary, existence is fundamentally real, and your objection, namely, that an infinite regress would ensue, does not apply.” Is the answer clear now?",
+   "terms": [
+    "أمر اعتباري",
+    "أمر أصيل",
+    "التسلسل إلى غير نهاية"
+   ]
+  },
+  {
+   "start": 1829.06,
+   "end": 1840.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the first answer, he says, “Ultimately, we grant you that existence is a conceptual construct.” Well, do conceptual constructs require someone who conceives them (mu'tabir), or do they not?",
+   "terms": [
+    "الوجود",
+    "الأمور الاعتبارية",
+    "معتبر"
+   ]
+  },
+  {
+   "start": 1840.06,
+   "end": 1841.06,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "They do.",
+   "terms": []
+  },
+  {
+   "start": 1841.06,
+   "end": 1856.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, you yourselves have established this. I want to supplement what Shaykh al-Qaysari says here. You said that the nonexistence of an effect (ma'lul) requires what? The nonexistence of the cause ('illa). How much more so, then, things of an existential character, even if they are conceptual constructs?",
+   "terms": [
+    "الشيخ القيصري",
+    "عدم المعلول",
+    "عدم العلة",
+    "الأمور الوجودية"
+   ]
+  },
+  {
+   "start": 1856.06,
+   "end": 1872.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even in the case of nonexistence ('adam), you said that it requires what? A cause. In the case of existence, does it require no cause? And ultimately, is a conceptual construct something of an existential character or something of a privative character? Well, it requires someone to conceive it.",
+   "terms": [
+    "العدم",
+    "العلة",
+    "الأمر الاعتباري",
+    "معتبر"
+   ]
+  },
+  {
+   "start": 1872.06,
+   "end": 1888.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Does this conceiving subject have existence or not, in order to conceive anything? Well? If he has no existence, then adding one conceptual construct to another does not generate what? Existence.",
+   "terms": [
+    "المعتبر",
+    "وجود",
+    "اعتبار"
+   ]
+  },
+  {
+   "start": 1888.06,
+   "end": 1905.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this conceiving subject must have actuality and existence in order to do what? In order to conceive. Now, you say that if something is a conceptual construct, it has no need of a cause. What is the answer?",
+   "terms": [
+    "المعتبر",
+    "تحقق",
+    "أمر اعتباري",
+    "علة"
+   ]
+  },
+  {
+   "start": 1905.06,
+   "end": 1920.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We grant that existence is a conceptual construct. Even so, it requires what? A cause. Let us read the passage. He says, “This objection cannot be raised, for we do not grant ...”",
+   "terms": [
+    "الوجود",
+    "أمر اعتباري",
+    "علة",
+    "لا نسلّم"
+   ]
+  },
+  {
+   "start": 1920.06,
+   "end": 1935.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You said that if existence is a conceptual construct, it has no need of a cause. The answer is, “We do not grant that a conceptual construct has no need of a cause.” A conceptual construct, too, requires what? A cause. On what evidence?",
+   "terms": [
+    "الوجود",
+    "الاعتباري",
+    "علة"
+   ]
+  },
+  {
+   "start": 1935.06,
+   "end": 1954.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the evidence that the nonexistence of an effect requires a cause. How much more so, then, conceptual constructs? “We do not grant that a conceptual construct has no need of a cause, for it,” that is, this conceptual construct, “is realized in the intellect ('aql) only through” what?",
+   "terms": [
+    "عدم المعلول",
+    "علة",
+    "الأمور الاعتبارية",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1954.06,
+   "end": 1971.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Only through the act of conception (i'tibar) on the part of the conceiving subject, and this conceiving subject is its cause.” He is the cause of this conceptual construct. “Furthermore ...” Well, what is the status of this conceiving subject? He says that he must have existence in order to do what?",
+   "terms": [
+    "اعتبار المعتبر",
+    "علته",
+    "الأمر الاعتباري",
+    "وجود"
+   ]
+  },
+  {
+   "start": 1971.06,
+   "end": 1990.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In order to do what? To conceive. “Furthermore, the conceiving subject is realized in extramental reality only through” what? “Through existence.” So if existence were a conceptual construct, would the conceiving subject have been realized or not?",
+   "terms": [
+    "المعتبر",
+    "الخارج",
+    "الوجود",
+    "اعتبارياً"
+   ]
+  },
+  {
+   "start": 1990.06,
+   "end": 1999.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The conceiving subject who wishes to conceive something, must he have existence or need he have no existence?",
+   "terms": [
+    "المعتبر",
+    "وجود"
+   ]
+  },
+  {
+   "start": 1999.06,
+   "end": 2000.06,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He must.",
+   "terms": []
+  },
+  {
+   "start": 2000.06,
+   "end": 2012.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He must have existence. Now, if you accept that his existence is a conceptual construct, has the conceiving subject been realized or not? The conceiving subject has not been realized.",
+   "terms": [
+    "وجوده اعتباري",
+    "المعتبر",
+    "تحقق"
+   ]
+  },
+  {
+   "start": 2012.06,
+   "end": 2027.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have established that a conceptual construct requires a cause. And who is its cause? The conceiving subject. Does this conceiving subject have existence or not? If you say that existence is a conceptual construct, then what would this conceiving subject be?",
+   "terms": [
+    "الاعتباري",
+    "علته",
+    "المعتبر",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2027.06,
+   "end": 2028.06,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Likewise.",
+   "terms": []
+  },
+  {
+   "start": 2028.06,
+   "end": 2043.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He would be a conceptual construct, and so he would have no actual existence. Existence must therefore be realized for the conceiving subject to be realized. Only then does this conceiving subject conceive what? What? That conceptual construct.",
+   "terms": [
+    "اعتبارياً",
+    "الوجود",
+    "المعتبر",
+    "الأمر الاعتباري"
+   ]
+  },
+  {
+   "start": 2043.06,
+   "end": 2062.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Furthermore, the conceiving subject is realized in extramental reality only through existence. For if existence were removed from him,” that is, from the conceiving subject, “altogether,” as you claim when you say that existence is a conceptual construct, “this conceiving subject would be nothing but” what? “Nothing but sheer nonexistence.”",
+   "terms": [
+    "المعتبر",
+    "زوال الوجود",
+    "أمر اعتباري",
+    "عدماً محضاً"
+   ]
+  },
+  {
+   "start": 2062.06,
+   "end": 2087.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, were ...” Pay close attention. Were contingent existence (al-wujud al-imkani) a conceptual construct, “were existence a conceptual construct, it would necessarily follow,” or, “everything in existence would likewise be” what? “Likewise be a conceptual construct.”",
+   "terms": [
+    "الوجود الإمكاني",
+    "اعتبارياً",
+    "جميع ما في الوجود"
+   ]
+  },
+  {
+   "start": 2087.06,
+   "end": 2103.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what is untenable about that? He says that the consequent (al-tali) is false, because ultimately we do have actuality in the very fabric of what? In the very fabric of concrete reality. Well, why could quiddity not be what is realized? He says, “For quiddities are” what? “Conceptual constructs.”",
+   "terms": [
+    "التالي باطل",
+    "متن الأعيان",
+    "الماهيات",
+    "أمور اعتبارية"
+   ]
+  },
+  {
+   "start": 2103.06,
+   "end": 2120.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And conjoining one conceptual construct with another conceptual construct ... Do you not yourself say, “The human being is existent”? What is “the human being”? Well? His quiddity. What is existence? Well? His actual realization.",
+   "terms": [
+    "أمر اعتباري",
+    "الإنسان موجود",
+    "ماهيته",
+    "تحققه"
+   ]
+  },
+  {
+   "start": 2120.06,
+   "end": 2139.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have assumed that quiddity is what? A conceptual construct when taken separately. And the assumption is that existence, too, is what? A conceptual construct. Does conjoining one conceptual construct with another produce something actually realized for us? Well? It does not bring anything into actuality. That is why he said,",
+   "terms": [
+    "الماهية",
+    "منفكة",
+    "الوجود",
+    "أمراً متحققاً"
+   ]
+  },
+  {
+   "start": 2139.06,
+   "end": 2149.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Were it a conceptual construct, everything in existence would likewise be a conceptual construct, since quiddities, when separated from existence, are conceptual constructs. And the falsity of this is manifest.”",
+   "terms": [
+    "الماهيات",
+    "منفكة عن الوجود",
+    "أمور اعتبارية",
+    "ظاهر البطلان"
+   ]
+  },
+  {
+   "start": 2149.06,
+   "end": 2156.06,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this is the very same argument that the philosopher al-Sabzawari presented in al-Manzuma, expressing it in the words,",
+   "terms": [
+    "الحكيم السبزواري",
+    "المنظومة"
+   ]
+  },
+  {
+   "start": 2156.06,
+   "end": 2161.22,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "“How could that be, when through being, out of equipoise have emerged all the ...”",
+   "terms": [
+    "الكون",
+    "استواء",
+    "قاطبة"
+   ]
+  },
+  {
+   "start": 2161.22,
+   "end": 2162.22,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "…things.”",
+   "terms": [
+    "أشياء"
+   ]
+  },
+  {
+   "start": 2162.22,
+   "end": 2177.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the proof from equipoise (burhan al-istiwa'). Quiddity (mahiyya) stands in an equal relation to existence and nonexistence, yet what do we find? That it is now actualized. If existence (wujud) were a conceptual construct (amr i'tibari), by virtue of what would quiddity be actualized?",
+   "terms": [
+    "برهان الاستواء",
+    "الماهية",
+    "الوجود",
+    "أمراً اعتبارياً"
+   ]
+  },
+  {
+   "start": 2177.22,
+   "end": 2196.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, “The fact that a thing is actualized through itself does not preclude its being something real.” This statement is a response to the argument they advanced to establish the conceptual nature of what? The conceptual nature of existence (i'tibariyyat al-wujud).",
+   "terms": [
+    "تحقق الشيء بنفسه",
+    "أمراً حقيقياً",
+    "اعتبارية الوجود"
+   ]
+  },
+  {
+   "start": 2196.22,
+   "end": 2215.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What was the argument advanced to establish the conceptual nature of existence? What was it? The principle formulated by the Master of Illumination (Shaykh al-Ishraq), al-Suhrawardi. Here, however, he does not mention the principle. What does he do straightaway? He responds to it.",
+   "terms": [
+    "اعتبارية الوجود",
+    "القاعدة",
+    "شيخ الإشراق",
+    "السهروردي"
+   ]
+  },
+  {
+   "start": 2215.22,
+   "end": 2233.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is as though the principle were already understood. In other words, what did the proponent of the conceptual nature of existence invoke in support of his position? He invoked the principle of the Master of Illumination. He takes up directly the argument purporting to establish the conceptual nature of existence, namely the argument of the Master of Illumination.",
+   "terms": [
+    "اعتبارية الوجود",
+    "قاعدة شيخ الإشراق",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2233.22,
+   "end": 2253.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does he say? He says, “The fact that a thing is actualized through itself does not preclude its being”—what?—“something real.” How does he explain this? He says, yes, if existence existed by virtue of an existence superadded to its own essence (dhat), an infinite regress (tasalsul) would necessarily follow, and existence would thus be a conceptual construct.",
+   "terms": [
+    "تحقق الشيء بنفسه",
+    "وجود زائد على ذاته",
+    "التسلسل",
+    "أمراً اعتبارياً"
+   ]
+  },
+  {
+   "start": 2253.22,
+   "end": 2271.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But we do not say that existence exists by virtue of an existence superadded to itself. Rather, existence exists by virtue of what? By virtue of its very own essence.",
+   "terms": [
+    "الوجود",
+    "موجود",
+    "وجود زائد",
+    "بنفس ذاته"
+   ]
+  },
+  {
+   "start": 2271.22,
+   "end": 2292.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is it a conceptual construct or is it not? It is not a conceptual construct. For what your proof established was that if existence had an existence, and its existence had an existence, an infinite regress would necessarily follow. The answer is that existence exists, but its existence does not have what? A further existence.",
+   "terms": [
+    "اعتباري",
+    "البرهان",
+    "الوجود",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 2292.22,
+   "end": 2311.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A body is white by virtue of whiteness. Is a body white through itself or through whiteness? Through whiteness. But is whiteness itself white or is it not white? It is white. But is it white through whiteness or through itself? Through itself.",
+   "terms": [
+    "الجسم",
+    "أبيض",
+    "البياض",
+    "بنفسه"
+   ]
+  },
+  {
+   "start": 2311.22,
+   "end": 2334.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Water is hot by virtue of what? Fire, heating, heat. Well, is heat hot or is it not hot? Unless, of course, you would say, “Water is hot by virtue of heat, but heat is cold.” Well, in that case, I leave it to you! Judge for yourself. I do not know what to say.",
+   "terms": [
+    "الماء",
+    "النار",
+    "التسخين",
+    "الحرارة"
+   ]
+  },
+  {
+   "start": 2334.22,
+   "end": 2358.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If everything is heated by heat, is heat itself not heated? That would follow by what? By rational a fortiori reasoning (al-awlawiyya al-'aqliyya). But is heat hot by virtue of another heat that has been conjoined to it, as in the case of a predicate requiring an additional attribute (al-mahmul bi-l-damima), or by virtue of its very own essence?",
+   "terms": [
+    "الحرارة",
+    "الأولوية العقلية",
+    "المحمول بالضميمة",
+    "بنفس ذاتها"
+   ]
+  },
+  {
+   "start": 2358.22,
+   "end": 2381.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the distinction. Whatever is other than existence exists by virtue of what? By virtue of existence. But does existence exist by virtue of existence, or does it exist by virtue of its very own essence? I wonder, is this point clear? Has this point become quite clear thus far?",
+   "terms": [
+    "غير الوجود",
+    "موجود بالوجود",
+    "بنفس ذاته"
+   ]
+  },
+  {
+   "start": 2381.22,
+   "end": 2405.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, existence exists by virtue of its own what? Its very own essence, without an existence superadded to its essence that would give rise to a regress. Let me open a parenthesis here. A question. Does the Master of Illumination intend to deny that existence exists even by virtue of its own essence, or is he denying that existence exists by virtue of an existence superadded to its essence?",
+   "terms": [
+    "الوجود",
+    "بنفس ذاته",
+    "شيخ الإشراق",
+    "وجود زائد على ذاته"
+   ]
+  },
+  {
+   "start": 2405.22,
+   "end": 2418.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which of the two is the Master of Illumination denying? Does he intend to deny both, or does he intend to deny one of them?",
+   "terms": [
+    "شيخ الإشراق"
+   ]
+  },
+  {
+   "start": 2418.22,
+   "end": 2440.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What these scholars understood him to mean was that, since he denied that existence exists by virtue of an existence superadded to its essence, it therefore does not exist even by virtue of what? By virtue of its own essence. Yet there is no necessary implication (mulazama) between the two. I wonder if you are following me. Keep your attention on what I am saying so that you can understand the foundational positions of the Master of Illumination.",
+   "terms": [
+    "الوجود",
+    "وجود زائد على ذاته",
+    "ملازمة",
+    "مباني شيخ الإشراق"
+   ]
+  },
+  {
+   "start": 2440.22,
+   "end": 2462.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The eminent scholars attributed to him a proof intended to negate what? They said that the Master of Illumination maintains that existence does not exist in extramental reality (al-kharij) at all. What does “at all” mean? It means neither by virtue of a superadded existence nor by virtue of its own essence. That is why they attributed to him the doctrine of the conceptual nature of existence.",
+   "terms": [
+    "الأعلام",
+    "شيخ الإشراق",
+    "الخارج",
+    "اعتبارية الوجود"
+   ]
+  },
+  {
+   "start": 2462.22,
+   "end": 2477.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet does his proof establish that existence does not exist even by virtue of its own essence, or that existence does not exist by virtue of an existence superadded to its essence? Which of the two? His denial concerns the second, not the first.",
+   "terms": [
+    "برهانه",
+    "الوجود",
+    "بذاته",
+    "وجود زائد على ذاته"
+   ]
+  },
+  {
+   "start": 2477.22,
+   "end": 2497.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence a number of critical scholars (muhaqqiqun) hold—and I believe this is the correct view—that the Master of Illumination is not among those who uphold the conceptual nature of existence. He upholds the primacy of existence (asalat al-wujud). And if we find him saying that existence is a conceptual construct, he means that existence does not exist by virtue of an existence superadded to its essence.",
+   "terms": [
+    "المحققين",
+    "شيخ الإشراق",
+    "اعتبارية الوجود",
+    "أصالة الوجود"
+   ]
+  },
+  {
+   "start": 2497.22,
+   "end": 2509.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it the case that, just as Zayd exists by virtue of existence, existence too exists by virtue of what? By virtue of existence? That is not how it is. I wonder, is this meaning clear? Good.",
+   "terms": [
+    "زيد",
+    "الوجود",
+    "موجود بالوجود"
+   ]
+  },
+  {
+   "start": 2509.22,
+   "end": 2528.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, in the first place, Shaykh al-Qaysari responded to this by saying that, fundamentally, your proof for the conceptual nature of existence does us no harm whatsoever. For all it rules out is that existence exists by virtue of an existence superadded to its essence. Rather, it exists by virtue of what? By virtue of its own existence. So pay attention to the wording.",
+   "terms": [
+    "الشيخ القيصري",
+    "اعتبارية الوجود",
+    "وجود زائد على ذاته",
+    "بوجود نفسه"
+   ]
+  },
+  {
+   "start": 2528.22,
+   "end": 2541.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “The fact that a thing is actualized through itself does not preclude its being”—what?—“something real. And because the nature of existence…” Pay close attention. How many minutes do we have left?",
+   "terms": [
+    "تحقق الشيء بنفسه",
+    "أمراً حقيقياً",
+    "طبيعة الوجود"
+   ]
+  },
+  {
+   "start": 2541.22,
+   "end": 2543.22,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Two minutes? No, leave it for now.",
+   "terms": []
+  },
+  {
+   "start": 2543.22,
+   "end": 2582.15,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

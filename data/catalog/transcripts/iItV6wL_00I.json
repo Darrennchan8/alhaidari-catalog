@@ -1,0 +1,1781 @@
+{
+ "id": "iItV6wL_00I",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-24T19:39:20.194959Z",
+ "duration": 2351.25,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.578197,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T19:39:20.194959Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 720.578197,
+   "end": 1438.178719,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T19:39:20.194959Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 1438.178719,
+   "end": 2159.4909070000003,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T19:39:20.194959Z",
+   "problem": null,
+   "segment_count": 47
+  },
+  {
+   "start": 2159.4909070000003,
+   "end": 2351.25,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-24T19:39:20.194959Z",
+   "problem": null,
+   "segment_count": 11
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 64.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 80.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It admits of absolutely no division or partition, whether extramentally or intellectually, owing to its simplicity. Thus it has neither genus nor differentia, and hence no definition.” Yesterday we explained this passage in detail.",
+   "terms": [
+    "الانقسام",
+    "التجزي",
+    "الجنس",
+    "الفصل"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 98.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the one individual reality of existence (wujud) clearly has no genus (jins) and no differentia (fasl). Consequently, it has no definition (hadd), this one individual existence.",
+   "terms": [
+    "حقيقة الوجود الواحدة الشخصية",
+    "الجنس",
+    "الفصل",
+    "الحد"
+   ]
+  },
+  {
+   "start": 98.0,
+   "end": 123.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is perfectly compatible with the fact that when we come to the modes (shu'un) of this individual unity, we may find that some of them have a genus and a differentia. But these are intellectual considerations by which we distinguish some of them from others.",
+   "terms": [
+    "شؤون",
+    "الواحد الشخصي",
+    "اعتبارات عقلية"
+   ]
+  },
+  {
+   "start": 123.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the issues we touched upon yesterday, we said that there is a necessary concomitance (talazum) between definition and demonstration (burhan). Whatever has no definition admits of no demonstration. And if the door to demonstration is closed, as you know, the door to acquired knowledge ('ilm husuli) is closed.",
+   "terms": [
+    "التلازم",
+    "الحد",
+    "البرهان",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 150.0,
+   "end": 167.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For our way of uncovering realities and proceeding from the unknown, or rather from the known to arrive at the unknown, passes exclusively through what? Through demonstration and demonstrative reasoning (istidlal burhani).",
+   "terms": [
+    "الحقائق",
+    "المعلوم",
+    "المجهول",
+    "الاستدلال البرهاني"
+   ]
+  },
+  {
+   "start": 167.0,
+   "end": 190.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If a thing has no definition, there can be no demonstration of it. And if there is no demonstration of it, there can be no acquired knowledge of it. This is precisely what the philosophers and logicians affirm. If you consult al-Jawhar al-Nadid, you will find a separate discussion entitled “What Definition and Demonstration Have in Common.” These two are necessarily concomitant.",
+   "terms": [
+    "الحكماء",
+    "المناطقة",
+    "الجوهر النضيد",
+    "مشاركة الحد والبرهان"
+   ]
+  },
+  {
+   "start": 190.0,
+   "end": 211.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And since existence has no…” Existence here! What he means by existence is not the concept (mafhum) of existence. What does he mean by existence? The one reality of existence. “And since existence has no definition, there can be no demonstration of it.”",
+   "terms": [
+    "مفهوم الوجود",
+    "حقيقة الوجود الواحدة",
+    "الحد",
+    "البرهان"
+   ]
+  },
+  {
+   "start": 211.0,
+   "end": 227.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? “Because definition and demonstration share their constituent terms, as has been made clear in al-Qistas.” In the disciplines of logic, there is a necessary concomitance between these two things.",
+   "terms": [
+    "الحد",
+    "البرهان",
+    "القسطاس",
+    "علوم المنطق"
+   ]
+  },
+  {
+   "start": 227.0,
+   "end": 243.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he comes to page 53 of the first volume, under the heading “On the Fact That the Reality of Existence Has No Cause in Any Respect Whatsoever.”",
+   "terms": [
+    "حقيقة الوجود",
+    "السبب"
+   ]
+  },
+  {
+   "start": 243.0,
+   "end": 257.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In philosophy, the discussion concerns reality. But since philosophical inquiry proceeds by means of acquired knowledge, our way of reaching this reality passes through the concept.",
+   "terms": [
+    "الفلسفة",
+    "الحقيقة",
+    "العلم الحصولي",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 257.0,
+   "end": 275.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“On the Fact That the Reality of Existence Has No Cause in Any Respect Whatsoever.” He continues until, at the end of his statement, he says the following. “Thus existence is too exalted to depend upon any cause whatsoever.”",
+   "terms": [
+    "حقيقة الوجود",
+    "السبب",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 275.0,
+   "end": 290.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if it has no cause, through what are things known? Through their causes. So can that which has no cause be known, or can it not be known? It cannot be known.",
+   "terms": [
+    "الأسباب",
+    "السبب"
+   ]
+  },
+  {
+   "start": 290.0,
+   "end": 310.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the principles we have studied time and again in Nihayat al-Hikma. What is the way to know things? The only way to know them is through their causes, through what brings them about. So can that which has no cause be known, or can it not be known? It cannot be known.",
+   "terms": [
+    "نهاية الحكمة",
+    "العلل",
+    "الأسباب",
+    "المعرفة"
+   ]
+  },
+  {
+   "start": 310.0,
+   "end": 331.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, there remains a path open to us, the path of direct witnessing (shuhud), the path of annihilation (fana'), the path of practical mystical gnosis ('irfan 'amali), and other such paths. Otherwise, as far as acquired knowledge is concerned, we are left with these concepts, and we do not know where they will lead us.",
+   "terms": [
+    "الشهود",
+    "الفناء",
+    "العرفان العملي",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 331.0,
+   "end": 342.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “For it has become apparent that it has absolutely no cause. There is no cause by means of which, from which, out of which, in which, or for the sake of which it is.”",
+   "terms": [
+    "سبب به",
+    "سبب منه",
+    "سبب عنه",
+    "سبب فيه"
+   ]
+  },
+  {
+   "start": 342.0,
+   "end": 356.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We discussed this in detail in al-Asfar, volume one, in the seventh chapter of the first volume, there toward the beginning of the… Very well. We have finished this discussion.",
+   "terms": [
+    "الأسفار",
+    "الفصل السابع"
+   ]
+  },
+  {
+   "start": 356.0,
+   "end": 383.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the fundamental issues that has been the subject of considerable debate between the adherents of Transcendent Philosophy (al-hikma al-muta'aliya), on the one hand, and those who hold that there is no incompatibility between gradational unity (al-wahda al-tashkikiyya) and individual unity (al-wahda al-shakhsiyya), on the other…",
+   "terms": [
+    "الحكمة المتعالية",
+    "الوحدة التشكيكية",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 383.0,
+   "end": 406.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You know that one of the foundations of Sadrian philosophy and Transcendent Philosophy is what? It is intensificatory motion (al-haraka al-ishtidadiyya) in existence itself, not in the accidents of existence, not in qualities, not in quantities. No, no! Not in accidental quiddities (mahiyyat 'aradiyya), but in the reality of what? In the reality of existence.",
+   "terms": [
+    "الفلسفة الصدرائية",
+    "الحركة الاشتدادية",
+    "عوارض الوجود",
+    "الماهيات العرضية"
+   ]
+  },
+  {
+   "start": 406.0,
+   "end": 423.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what you have studied under substantial motion (al-haraka al-jawhariyya), namely that existence itself intensifies or does what? It weakens. Pay very close attention to what I am saying. Very close attention.",
+   "terms": [
+    "الحركة الجوهرية",
+    "الوجود",
+    "يشتد",
+    "يضعف"
+   ]
+  },
+  {
+   "start": 423.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When this existence intensifies, by what means does it seek to reach what is higher than itself, to reach its end? Through what does it reach it? Through motion. What did we call this motion? Substantial motion.",
+   "terms": [
+    "الوجود",
+    "الحركة",
+    "الحركة الجوهرية",
+    "الغاية"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 456.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you do not posit the existence of two existences, does intensificatory motion have any meaning, or does it have no meaning? Focus your attention on the question.",
+   "terms": [
+    "وجودان",
+    "الحركة الاشتدادية"
+   ]
+  },
+  {
+   "start": 456.0,
+   "end": 471.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you have this existence and this other existence. This existence is lower, and what is this one? Higher. Through its intensificatory motion, the former moves from the lower to reach what? The higher.",
+   "terms": [
+    "الوجود",
+    "الأدنى",
+    "الأعلى",
+    "الحركة الاشتدادية"
+   ]
+  },
+  {
+   "start": 471.0,
+   "end": 486.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So at a logically prior stage you must posit a multiplicity of what? A multiplicity of existence (ta'addud al-wujud), so that through intensificatory motion it can pass from the lower to reach what? The higher.",
+   "terms": [
+    "الرتبة السابقة",
+    "تعدد الوجود",
+    "الحركة الاشتدادية"
+   ]
+  },
+  {
+   "start": 486.0,
+   "end": 500.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The same holds for motion by way of weakening (al-haraka al-tada'ufiyya). Intensificatory motion is ascent to the higher. Motion by way of weakening is descent to what? Descent to the lower. The same holds there too.",
+   "terms": [
+    "الحركة التضعفية",
+    "الحركة الاشتدادية",
+    "الصعود",
+    "النزول"
+   ]
+  },
+  {
+   "start": 500.0,
+   "end": 508.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Does Mulla Sadra believe in a multiplicity of existence or does he not?",
+   "terms": [
+    "ملا صدرا",
+    "تعدد الوجود"
+   ]
+  },
+  {
+   "start": 508.0,
+   "end": 512.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response]",
+   "terms": []
+  },
+  {
+   "start": 512.0,
+   "end": 527.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you say that he does, then what does it mean to say that there is one reality with multiple degrees? If you say that he does not, then what does intensificatory motion mean?",
+   "terms": [
+    "حقيقة واحدة",
+    "مراتب",
+    "حركة اشتدادية"
+   ]
+  },
+  {
+   "start": 527.0,
+   "end": 541.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In intensificatory motion, pay attention to the objection here, you must have a lower existence and a higher existence. And through substantial motion you seek to pass from the lower to what? To the higher.",
+   "terms": [
+    "الحركة الاشتدادية",
+    "وجود أدنى",
+    "وجود أعلى",
+    "الحركة الجوهرية"
+   ]
+  },
+  {
+   "start": 541.0,
+   "end": 556.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if we suppose that existence is truly one, does motion still have any meaning or does it have none? I am speaking of existence, of that one itself, not of its manifestations (mazahir) and modes. No, no, leave the modes aside.",
+   "terms": [
+    "الوجود",
+    "الواحد",
+    "مظاهره",
+    "شؤونه"
+   ]
+  },
+  {
+   "start": 556.0,
+   "end": 569.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What am I speaking about now? This one reality. Does motion still have any meaning for it, or does motion have no meaning? It has no meaning, because it would move in order to reach what?",
+   "terms": [
+    "الحقيقة الواحدة",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 569.0,
+   "end": 583.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, in the case of the Necessary Being (al-Wajib), glory and exaltation be His, do you say that there is motion or that there is no motion? There is no motion. Why? Is there something beyond Him that He lacks and seeks to acquire, or is there no such thing?",
+   "terms": [
+    "الواجب",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 583.0,
+   "end": 604.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, our assumption is that this one individual existence is likewise, that it is infinitely beyond the infinite. There is nothing it lacks. So what does it seek to reach through motion? Is there anything beyond it that it lacks and might therefore acquire?",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "ما لا يتناهى",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 604.0,
+   "end": 621.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he explicitly says, “It admits of neither intensification nor weakening.” This is eminently logical. Why does it admit of neither intensification nor weakening? Is this a negative proposition by virtue of the absence of the predicate, or a negative proposition by virtue of the absence of the subject?",
+   "terms": [
+    "الاشتداد",
+    "التضعف",
+    "السالبة بانتفاء المحمول",
+    "السالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 621.0,
+   "end": 638.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is a negative proposition by virtue of the absence of the subject (al-saliba bi-intifa' al-mawdu'), because there is nothing beyond it that it might seek, through its motion, to reach, actualize, and acquire. Has this point become clear?",
+   "terms": [
+    "السالبة بانتفاء الموضوع",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 638.0,
+   "end": 657.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is this incompatible with that individual unity having modes, and with these modes moving from one degree to another, or is it compatible with that? Hence these thinkers said that gradation (tashkik) is in the manifestations, not in existence.",
+   "terms": [
+    "الواحد الشخصي",
+    "الشؤون",
+    "التشكيك في المظاهر",
+    "التشكيك في الوجود"
+   ]
+  },
+  {
+   "start": 657.0,
+   "end": 671.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the well-known expression used by the people of gnosis, that the mystics ('urafa') do not believe in gradation in existence. They believe in gradation in what? In the manifestations. This is where that statement originates.",
+   "terms": [
+    "أهل المعرفة",
+    "العرفاء",
+    "التشكيك في الوجود",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 671.0,
+   "end": 686.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why do they not believe in gradation in existence? It is not that there are two existences and they reject gradation, meaning that they have adopted something akin to the Peripatetic account of generation and corruption (al-kawn wa-l-fasad). That is not how it is.",
+   "terms": [
+    "التشكيك في الوجود",
+    "وجودان",
+    "الكون والفساد",
+    "المشائي"
+   ]
+  },
+  {
+   "start": 686.0,
+   "end": 697.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is because they see no multiplicity of existence that would allow for what to be realized? Gradation.",
+   "terms": [
+    "تعدد الوجود",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 697.0,
+   "end": 720.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what have we assumed about this individual unity? Does it have modes or does it have no modes? It has modes. Well, it is possible for one of these modes, through what kind of motion? Through substantial motion, to pass from one mode to another. There is nothing objectionable about that.",
+   "terms": [
+    "الواحد الشخصي",
+    "الشؤون",
+    "الحركة الجوهرية",
+    "شأن"
+   ]
+  },
+  {
+   "start": 720.58,
+   "end": 737.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So pay attention to the wording. He says, “And it does not admit of intensification (ishtidad) or attenuation (tada''uf).” This is the beginning of the passage on page twenty-eight of the first volume, in the edition of our teacher, Shaykh Hasan Zada. Pay close attention.",
+   "terms": [
+    "الاشتداد",
+    "التضعف",
+    "الشيخ حسن زاده"
+   ]
+  },
+  {
+   "start": 737.58,
+   "end": 754.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he comes to page twenty-nine, the second line. Here is what he says. He says, “Intensity and weakness (al-shidda wa-l-da'f) apply to it in respect of its manifestation and concealment.” But do they apply to it in respect of its essence or do they not?",
+   "terms": [
+    "الشدة والضعف",
+    "ظهوره وخفائه",
+    "ذاته"
+   ]
+  },
+  {
+   "start": 754.58,
+   "end": 769.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that as far as intensity and weakness are concerned, we do not deny intensity and weakness. But what do we deny? Intensity and weakness in the essence. And where do we affirm them? In the loci of manifestation (mazahir).",
+   "terms": [
+    "الشدة والضعف",
+    "الذات",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 769.58,
+   "end": 791.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, my dear friends, a number of eminent scholars, Aqa Jalal al-Din Ashtiyani and others besides Aqa Jalal al-Din Ashtiyani, have set about reconciling the position of Sadr al-Muta'allihin with whose position? That of the gnostics ('urafa'). How can Sadr al-Muta'allihin maintain that gradation (tashkik) is in existence (wujud) itself, in the very essence of existence,",
+   "terms": [
+    "جلال الدين آشتياني",
+    "صدر المتألهين",
+    "العرفاء",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 791.58,
+   "end": 810.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "when he believes that existence is multiple or that it is a single reality? Well? If it is a single reality, where is existence supposed to go? Where is it supposed to go through motion? Is there a village beyond Abadan for existence to go to, or is there nothing further?",
+   "terms": [
+    "الوجود",
+    "حقيقة واحدة",
+    "الحركة",
+    "عبادان"
+   ]
+  },
+  {
+   "start": 810.58,
+   "end": 827.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where is this reality of existence to go? Through motion, where is this reality of existence supposed to go? Where would it go? So take a look at Aqa Ashtiyani's marginal gloss on this point.",
+   "terms": [
+    "حقيقة الوجود",
+    "الحركة",
+    "حاشية آغا آشتياني"
+   ]
+  },
+  {
+   "start": 827.58,
+   "end": 842.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you have the book? Who has Ashtiyani's gloss? You haven't brought it? Has no one brought it? Some of the brothers had it. Some of the brothers used to bring it. [Indistinct audience reply] Yes. What edition do you have? [Indistinct audience reply] That one too?",
+   "terms": [
+    "حاشية الآشتياني"
+   ]
+  },
+  {
+   "start": 842.58,
+   "end": 863.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any case, my dear friends, he says quite explicitly there that, yes, what Sadr al-Muta'allihin means is likewise not gradation in the essence of existence. He too means gradation in the modes (shu'un) of existence. He means gradation in the loci of manifestation of existence. He attributed gradation to existence itself only because of the unity that obtains between the bestower of emanation (mufid) and that which is emanated (mufad).",
+   "terms": [
+    "صدر المتألهين",
+    "شؤون الوجود",
+    "مظاهر الوجود",
+    "المفيض والمفاض"
+   ]
+  },
+  {
+   "start": 863.58,
+   "end": 865.58,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct question]",
+   "terms": []
+  },
+  {
+   "start": 865.58,
+   "end": 882.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, what I want to say is this. Is there then a difference between individual unity (al-wahda al-shakhsiyya) and gradational unity (al-wahda al-tashkikiyya), or does no difference remain? That is what I want to say. That is why, with regard to Tamhid al-Qawa'id, I stress to the brothers, perhaps for the twentieth time, that they really must listen to that course there, my dear friends.",
+   "terms": [
+    "الوحدة الشخصية",
+    "الوحدة التشكيكية",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 882.58,
+   "end": 903.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I cannot repeat here everything I said there, because it would take up our time. Even now we are leaving a great many points unrepeated, and as you can see, we cannot even get through four lines. I said there that gradational unity must either ultimately amount to the gnostics' individual unity of existence or it must ultimately amount to what? To the Peripatetics' doctrine of mutual distinctness (tabayun).",
+   "terms": [
+    "الوحدة التشكيكية",
+    "الوحدة الشخصية للوجود",
+    "العرفاء",
+    "التباين المشائي"
+   ]
+  },
+  {
+   "start": 903.58,
+   "end": 919.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have nothing else beyond mutual distinctness and individual unity. Of course, if we can establish this, it will be a major breakthrough in Islamic philosophy. For four centuries Islamic philosophy has conceived of us as having mutual distinctness,",
+   "terms": [
+    "التباين",
+    "الوحدة الشخصية",
+    "الفلسفة الإسلامية"
+   ]
+  },
+  {
+   "start": 919.58,
+   "end": 936.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and having individual unity, and having what else? Gradational unity, which is neither mutual distinctness nor what? Nor individual unity. Very well. He says, “And it does not admit of intensification.” What does not? This one, individually unique existence.",
+   "terms": [
+    "الوحدة الشخصية",
+    "الوحدة التشكيكية",
+    "الاشتداد",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 936.58,
+   "end": 952.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Naturally, it does not admit of intensification. Why? Because there is no second to it. Where does it seek to arrive through motion? Here we have a negative proposition by virtue of the absence of the subject (al-saliba bi-intifa' al-mawdu'). So its difference from Peripatetic philosophy is now clear.",
+   "terms": [
+    "الحركة",
+    "السالبة بانتفاء الموضوع",
+    "الحكمة المشائية"
+   ]
+  },
+  {
+   "start": 952.58,
+   "end": 968.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There too they do not accept substantial motion (al-haraka al-jawhariyya). But they reject substantial motion by way of a negative proposition by virtue of the absence of the predicate (al-saliba bi-intifa' al-mahmul). Here, by contrast, he rejects substantial motion by way of a negative proposition by virtue of the absence of what? The subject.",
+   "terms": [
+    "الحركة الجوهرية",
+    "السالبة بانتفاء المحمول",
+    "السالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 968.58,
+   "end": 987.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it does not admit of intensification or attenuation in its essence,” in its reality, “because the two,” that is, intensification and attenuation, “are conceivable only in that which inheres (hall),” in that which inheres in something else.",
+   "terms": [
+    "الاشتداد",
+    "التضعف",
+    "الحال",
+    "حقيقته"
+   ]
+  },
+  {
+   "start": 987.58,
+   "end": 1005.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, that which inheres in something else is of two kinds. It is either stable (qarr) or what? Or nonstable (ghayr qarr). “In that which inheres and is stable, such as blackness and whiteness inhering in two respective substrates (mahall),”",
+   "terms": [
+    "الحال",
+    "قار",
+    "غير قار",
+    "محلين"
+   ]
+  },
+  {
+   "start": 1005.58,
+   "end": 1026.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“or that which is nonstable, directed toward some end in the way of increase or decrease, such as motion.” He says this because intensification and attenuation pertain to these things. Is existence one of these things or is it not? It is not one of these things.",
+   "terms": [
+    "غير القار",
+    "الزيادة",
+    "النقصان",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 1026.58,
+   "end": 1045.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It does not admit of intensification or attenuation.” Let him finish. “Nor of increase or decrease.” This is another negative attribute (wasf salbi). Does existence admit of increase and decrease or does it not? Well?",
+   "terms": [
+    "الاشتداد والتضعف",
+    "الزيادة والنقصان",
+    "وصف سلبي",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1045.58,
+   "end": 1065.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what happens when we bring something into existence (ijad), my dear friends? Do you not say that something was nonexistent and came into existence? How, then, can it admit of no increase? Do you not say that something existed and ceased to exist? How can it admit of no decrease?",
+   "terms": [
+    "الإيجاد",
+    "معدوم",
+    "موجود",
+    "النقصان"
+   ]
+  },
+  {
+   "start": 1065.58,
+   "end": 1082.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, he says, is that indeed we do not accept that bringing into existence and annihilation (i'dam) constitute an increase and a decrease. What do bringing into existence and annihilation ultimately amount to? To manifestation (zuhur) and hiddenness (butun).",
+   "terms": [
+    "الإيجاد",
+    "الإعدام",
+    "الظهور",
+    "البطون"
+   ]
+  },
+  {
+   "start": 1082.58,
+   "end": 1099.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When it becomes manifest, as in the case you are in now—some eminent scholars have an expression for this one existence. They call it the realm of existence. It is a realm. Everything is in this realm. At one time something becomes manifest in it, and at another time what happens? It becomes hidden.",
+   "terms": [
+    "الوجود الواحد",
+    "إقليم الوجود",
+    "يظهر",
+    "يبطن"
+   ]
+  },
+  {
+   "start": 1099.58,
+   "end": 1116.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Neither does it increase when something becomes manifest, nor, when something becomes hidden, does it do what? Decrease. There is no increase or decrease. Now suppose, my dear friend, that this realm is the realm of your conceptions, your estimations, your imagination and your mind.",
+   "terms": [
+    "الزيادة والنقيصة",
+    "تصوراتك",
+    "أوهامك",
+    "خيالك"
+   ]
+  },
+  {
+   "start": 1116.58,
+   "end": 1134.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You can now create something, and you can do what? Annihilate something. Take a mental image of a human being with five heads, twelve legs and twenty-four hands, and whatever else you like. Create it in your mind. It now exists. And simply by ceasing to attend to it, you can make it do what?",
+   "terms": [
+    "تخلق",
+    "تعدم",
+    "صورة في الذهن",
+    "الالتفات"
+   ]
+  },
+  {
+   "start": 1134.58,
+   "end": 1151.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It ceases to exist. So you have the power to bring this image into existence in your mind, and to do what? To annihilate this image in your mind. You have neither increased in any respect by bringing it into existence nor diminished in any respect by annihilating it.",
+   "terms": [
+    "إيجاد هذه الصورة",
+    "الذهن",
+    "إعدام هذه الصورة"
+   ]
+  },
+  {
+   "start": 1151.58,
+   "end": 1170.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what has happened? What was hidden at one of the levels of your being has become manifest, and at another level what was manifest has become what? It has become hidden. There are also some scientific theories whose problems can now be resolved here.",
+   "terms": [
+    "مرتبة",
+    "باطن",
+    "ظاهر",
+    "النظريات العلمية"
+   ]
+  },
+  {
+   "start": 1170.58,
+   "end": 1189.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Nor increase or decrease.” Existence qua existence does not admit of increase or decrease. Then what does “He created” mean? Well? [Faint audience reply] He made manifest.",
+   "terms": [
+    "الزيادة والنقصان",
+    "الوجود بما هو وجود",
+    "خلق",
+    "أظهر"
+   ]
+  },
+  {
+   "start": 1189.58,
+   "end": 1205.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “it was annihilated” or “it ceased to exist” mean? Particularly if we accept that there is annihilation between the two blasts, the first blast of the Trumpet and the second blast of the Trumpet. For there is a detailed and fundamental discussion here,",
+   "terms": [
+    "أعدم",
+    "عدم",
+    "النفختين",
+    "نفخة الصور"
+   ]
+  },
+  {
+   "start": 1205.58,
+   "end": 1221.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "a profound one too, and in all fairness it cannot be resolved so easily. For we pass from the world of this life into the intermediate realm (barzakh). We have no difficulty with that. Is there annihilation or is there no annihilation? There is no annihilation. It is a passage from one order of existence (nash'a) to another.",
+   "terms": [
+    "عالم الدنيا",
+    "عالم البرزخ",
+    "إعدام",
+    "نشأة"
+   ]
+  },
+  {
+   "start": 1221.58,
+   "end": 1238.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do we go from the intermediate realm? [Indistinct audience reply] Is there nothing else? No. No, unfortunately, my dear friends. Where do we go from the intermediate realm? What happens at the first blast?",
+   "terms": [
+    "البرزخ",
+    "النفخة الأولى"
+   ]
+  },
+  {
+   "start": 1238.58,
+   "end": 1242.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the first blast everything is annihilated.",
+   "terms": [
+    "النفخة الأولى",
+    "يعدم"
+   ]
+  },
+  {
+   "start": 1242.58,
+   "end": 1247.58,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To whom does sovereignty belong this day? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد القهار"
+   ]
+  },
+  {
+   "start": 1247.58,
+   "end": 1263.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Absolutely everything is annihilated. Here there is a debate between the theologians (mutakallimun) and the philosophers. What does this annihilation mean? Does it mean that everything becomes nothing? Or is what is meant by annihilation a state of dormancy (subat)?",
+   "terms": [
+    "المتكلمين",
+    "الفلاسفة",
+    "الإعدام",
+    "السبات"
+   ]
+  },
+  {
+   "start": 1263.58,
+   "end": 1284.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They say that the thing exists, but it is like things that go dormant. They have a period of dormancy. Plants enter a state of dormancy in winter. They have not ceased to exist. They respire. But is this state of growth, this state of motion, this state of development toward perfection (takamul), present or absent? It is absent.",
+   "terms": [
+    "السبات",
+    "النمو",
+    "الحركة",
+    "التكامل"
+   ]
+  },
+  {
+   "start": 1284.58,
+   "end": 1304.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A number of philosophers, and they are right, conceive of the state in the interval following the first blast of the Trumpet in this way. For the Qur'an indicates that there are two blasts of the Trumpet. At the first blast, what happens? Everything comes to an end. And at the second blast,",
+   "terms": [
+    "الفلاسفة",
+    "نفخ الصور",
+    "القرآن",
+    "النفخ الأول"
+   ]
+  },
+  {
+   "start": 1304.58,
+   "end": 1309.58,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And behold, they are standing, looking on.” [al-Zumar 39:68]",
+   "terms": [
+    "قيام ينظرون"
+   ]
+  },
+  {
+   "start": 1309.58,
+   "end": 1328.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are these two blasts. So at the first blast we do not pass to the Great Gathering (al-hashr al-akbar). What do we pass to at the first blast? Either to nonexistence ('adam), as a number of theologians say, or to what? To a state of dormancy.",
+   "terms": [
+    "النفخ الأول",
+    "الحشر الأكبر",
+    "العدم",
+    "حالة السبات"
+   ]
+  },
+  {
+   "start": 1328.58,
+   "end": 1332.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the second blast, what happens? Well?",
+   "terms": [
+    "النفخ الثاني"
+   ]
+  },
+  {
+   "start": 1332.58,
+   "end": 1336.58,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They stand before the Lord of the worlds.” [al-Mutaffifin 83:6]",
+   "terms": [
+    "رب العالمين"
+   ]
+  },
+  {
+   "start": 1336.58,
+   "end": 1352.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, then, the problem is resolved. According to the gnostics, what happens at the first blast? Hiddenness. That is, the divine name that exercises dominion among the names is no longer the name the Manifest (al-Zahir). Rather, which name exercises dominion?",
+   "terms": [
+    "العرفاء",
+    "بطون",
+    "الأسماء",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1352.58,
+   "end": 1365.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Hidden (al-Batin). Then we pass to what? To the Great Gathering. In any case, he says, “Nor increase or decrease.” Full stop. We have finished that point. “Now, if you were to say…”",
+   "terms": [
+    "الباطن",
+    "الحشر الأكبر",
+    "الزيادة والنقصان"
+   ]
+  },
+  {
+   "start": 1365.58,
+   "end": 1383.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when you said that the reality of existence does not admit of intensity and weakness, did you mean this absolutely, that neither it nor its loci of manifestation admit of them? He says, “No. We do not accept intensification and attenuation in the very reality of the one, individually unique existence.”",
+   "terms": [
+    "حقيقة الوجود",
+    "الشدة والضعف",
+    "مظاهره",
+    "الاشتداد والتضعف"
+   ]
+  },
+  {
+   "start": 1383.58,
+   "end": 1400.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This is perfectly compatible with its having modes, and these modes admit of…” What? Now, the expression he uses is not “intensification and attenuation.” And what does this mean? Can motion be inferred from this passage or can it not?",
+   "terms": [
+    "شؤون",
+    "الاشتداد والتضعف",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 1400.58,
+   "end": 1417.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The expression is not “intensification and attenuation.” What is the expression? “Intensity and weakness.” Intensity and weakness are more general than intensification and what? Attenuation. What do intensification and attenuation mean? They mean motion. As for intensity and weakness, no, they do not.",
+   "terms": [
+    "الاشتداد",
+    "التضعف",
+    "الشدة والضعف",
+    "الحركة"
+   ]
+  },
+  {
+   "start": 1417.58,
+   "end": 1438.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says—pay close attention—that existence has modes, and of these modes, some of its modes are intense, and some of its modes are what? Weak. “And intensity and weakness apply to existence…”",
+   "terms": [
+    "الوجود",
+    "شؤون",
+    "شديدة",
+    "الشدة والضعف"
+   ]
+  },
+  {
+   "start": 1438.18,
+   "end": 1461.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, put the phrase “according to its manifestation and concealment in some of its degrees” between two dashes. Here is an example of intensity and weakness. “As in that which is intrinsically stable, such as a body” — this refers to intensity — “and that which is not intrinsically stable, such as motion and time.” What does this refer to? To weakness.",
+   "terms": [
+    "الشدة والضعف",
+    "قار الذات",
+    "الحركة",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 1461.18,
+   "end": 1487.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Did he not say that existence (wujud) admits of intensity and weakness? Is that not so? It admits of intensity and weakness. What is the example? The example of what is intrinsically stable is an example of what is intense. And what is unstable is exemplified by motion and time. Hence he says, “What is stable is more intense than what is unstable.” In his marginal gloss, Shaykh Hasan-Zada says, “What is stable is more intense than what? Than what is unstable.”",
+   "terms": [
+    "الوجود",
+    "القار",
+    "غير القار",
+    "الشيخ حسن زاده"
+   ]
+  },
+  {
+   "start": 1487.18,
+   "end": 1506.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We shall say that what is manifest reverts to Him. Is there something beyond Him for it to revert to Him? But how am I to express it? Give me another expression. I have no other expression. This is due to the limitations of language. There is no expression available.",
+   "terms": [
+    "الظاهر",
+    "ضيق العبارات"
+   ]
+  },
+  {
+   "start": 1506.18,
+   "end": 1533.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What I want to say is this. Did we not say that this reality has an outward aspect and what else? An inward aspect. Pay close attention. Its inward aspect is one of its modes, and its outward aspect is one of its modes. Hence, in Tamhid al-Qawa'id, we said that hiddenness (butun) is of two kinds. There is absolute hiddenness, which has nothing corresponding to it as its opposite, and there is hiddenness whose opposite is what? Manifestation (zuhur).",
+   "terms": [
+    "الظاهر",
+    "الباطن",
+    "تمهيد القواعد",
+    "البطون المطلق"
+   ]
+  },
+  {
+   "start": 1533.18,
+   "end": 1538.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "Hence, in His words, “He is the Manifest and the Hidden” [al-Hadid 57:3].",
+   "terms": [
+    "الظاهر والباطن"
+   ]
+  },
+  {
+   "start": 1538.18,
+   "end": 1558.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has manifestation and He has hiddenness. Are manifestation and hiddenness, then, His very essence (dhat), or are they two of His modes (shu'un)? Two of His modes. Otherwise, if hiddenness were not a mode... Brothers, this is like the case of unity and multiplicity.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الذات",
+    "الوحدة والكثرة"
+   ]
+  },
+  {
+   "start": 1558.18,
+   "end": 1584.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say about unity? Does multiplicity stand in opposition to it or not? Well? Yes, unity has an opposite, namely multiplicity. Now, God is One. Does He have an opposite in multiplicity, or does He have no opposite? It becomes apparent, then, that unity is of what? Two kinds. One unity — does multiplicity stand in opposition to it or not? It does not. And another unity whose opposite is what? Multiplicity.",
+   "terms": [
+    "الوحدة",
+    "الكثرة",
+    "الله"
+   ]
+  },
+  {
+   "start": 1584.18,
+   "end": 1606.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The same applies to hiddenness. In one sense, hiddenness is a reality to which no manifestation stands in opposition. This is the unconditioned as the basis of division (la bi-shart al-maqsami), the Essence, this one individual existence. And what else is there? In the other case, we have manifestation and we have what? We have hiddenness. Thus manifestation and hiddenness are two of His modes.",
+   "terms": [
+    "البطون",
+    "اللابشرط المقسمي",
+    "الذات",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1606.18,
+   "end": 1628.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now look at what follows. Turn with me to page thirty, the third line. Follow me on the third line. He says, “And the Manifest and the Hidden, because everything that becomes manifest in the visible realm (shahada) or remains hidden in the unseen realm (ghayb) reverts to Him.”",
+   "terms": [
+    "الظاهر والباطن",
+    "الشهادة",
+    "الغيب",
+    "الرجوع"
+   ]
+  },
+  {
+   "start": 1628.18,
+   "end": 1649.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it becomes apparent that manifestation and hiddenness — are they He or something other than He? Well? He says, “Because everything that becomes manifest and everything that remains hidden reverts” — to whom? “To Him.” Now, the pronoun in “to Him” — does it refer to the manifest and the hidden, or to something other than them? Something other than them. Otherwise, reverting to Him would make no sense.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الظاهر والباطن",
+    "الرجوع إليه"
+   ]
+  },
+  {
+   "start": 1649.18,
+   "end": 1667.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this does not preclude His also being hidden in what sense? In the sense of absolute hiddenness, to which no manifestation stands in opposition. Now, did you notice the expression he uses? What expression does he use? “Because of the reversion...”",
+   "terms": [
+    "البطون المطلق",
+    "الظهور",
+    "الرجوع"
+   ]
+  },
+  {
+   "start": 1667.18,
+   "end": 1682.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there anything other than Him that could revert to Him? I have no expression for it. How am I to express it? I want to say that these modes revert to Him. How am I to put it? You tell me how to put it.",
+   "terms": [
+    "الشؤون",
+    "الرجوع"
+   ]
+  },
+  {
+   "start": 1682.18,
+   "end": 1703.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At one point in our discussion of authority (wilaya), we said that God said “guardian (wali),” and you said that was insufficient. He said “successor (khalifa),” and you said that was insufficient. He said “Imam,” and you said that was insufficient. He said “designated legatee (wasi),” and you said that was insufficient. In our idiom, I implore you by your forefather, I implore you by al-Abbas, what must He say for it to be sufficient?",
+   "terms": [
+    "الولاية",
+    "ولي",
+    "خليفة",
+    "وصي"
+   ]
+  },
+  {
+   "start": 1703.18,
+   "end": 1720.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What expression have the Qur'an and the narrations (riwayat) failed to use of Ali that would allow you to say, “My dear fellow, had He used this expression, it would have been sufficient”? Tell us which expression, so we can understand. Is there any expression the Qur'an and the narrations have not used? Let us leave the Qur'an aside for now, since there is a question of uncertainty about the particular referent (shubha misdaqiyya). What do you say about the narrations?",
+   "terms": [
+    "القرآن",
+    "الرواية",
+    "علي",
+    "شبهة مصداقية"
+   ]
+  },
+  {
+   "start": 1720.18,
+   "end": 1741.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there any expression the Noble Prophet did not use of Ali? In the end, what did you say? That wali has twenty-two meanings, khalifa has thirty-five meanings, and wasi has ninety-three meanings. And that is how they lost sight of him. Sometimes, my dear sir, how else am I to express myself? This is the expression I have. I have no others.",
+   "terms": [
+    "النبي الأكرم",
+    "علي",
+    "الولي",
+    "الوصي"
+   ]
+  },
+  {
+   "start": 1741.18,
+   "end": 1764.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And intensity and weakness apply to it,” that is, to this existence, “according to its manifestation and concealment in some of its degrees.” That is to say, its modes exhibit intensity and weakness. But this does not entail that the reality itself exhibits what? Intensity and weakness.",
+   "terms": [
+    "الشدة والضعف",
+    "الوجود",
+    "الظهور والخفاء",
+    "الشؤون"
+   ]
+  },
+  {
+   "start": 1764.18,
+   "end": 1781.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is finished. Full stop. We have concluded our discussion of some of the negative attributes (sifat salbiyya). Now for some of the positive attributes (sifat ijabiyya). We have already examined practically all of these positive attributes in the Bidaya, the Nihaya, theology (kalam), and exegesis (tafsir), so we shall not dwell on them very long.",
+   "terms": [
+    "الصفات السلبية",
+    "الصفات الإيجابية",
+    "الكلام",
+    "التفسير"
+   ]
+  },
+  {
+   "start": 1781.18,
+   "end": 1800.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And it” — this one individual existence — “is pure good (khayr mahd).” Does that mean that if all this existence is pure good, we have no evil?",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "خير محض",
+    "الشر"
+   ]
+  },
+  {
+   "start": 1800.18,
+   "end": 1810.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer in a single sentence is that everything in this world consists of the modes of this what? This individual One. So all of it is good.",
+   "terms": [
+    "الشؤون",
+    "الواحد الشخصي",
+    "الخير"
+   ]
+  },
+  {
+   "start": 1810.18,
+   "end": 1814.18,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I saw nothing but beauty.”",
+   "terms": [
+    "ما رأيت إلا جميلا"
+   ]
+  },
+  {
+   "start": 1814.18,
+   "end": 1834.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It simply cannot be otherwise. How astonishing! They are killing the son of the daughter of the Messenger of God, and she says, “Beautiful.” Indeed, it is beauty itself. “I saw nothing but...” Why should we even turn to the words of Zaynab (peace be upon her)?",
+   "terms": [
+    "رسول الله",
+    "زينب",
+    "الجمال"
+   ]
+  },
+  {
+   "start": 1834.18,
+   "end": 1843.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God is the Creator of all things” [al-Zumar 39:62]. “Who made beautiful everything He created” [al-Sajda 32:7].",
+   "terms": [
+    "الله خالق كل شيء",
+    "أحسن كل شيء خلقه"
+   ]
+  },
+  {
+   "start": 1843.18,
+   "end": 1864.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What could be clearer than this? Everything that has been created and to which the term “thing” applies is what? It is good. It is good, it is beautiful. Well then, where is evil? Ah, now the matter is clear.",
+   "terms": [
+    "شيء",
+    "حسن",
+    "جميل",
+    "الشر"
+   ]
+  },
+  {
+   "start": 1864.18,
+   "end": 1877.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that, on this basis, when these modes are considered in relation to one another, they conflict with one another, compete with one another, and stand in opposition to one another. What does that give rise to?",
+   "terms": [
+    "الشؤون",
+    "التعارض",
+    "التزاحم",
+    "التضاد"
+   ]
+  },
+  {
+   "start": 1877.18,
+   "end": 1878.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Evils.",
+   "terms": [
+    "الشرور"
+   ]
+  },
+  {
+   "start": 1878.18,
+   "end": 1888.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It gives rise to evils. You abstract the notion of evil. So, is looking at a woman who is not one's mahram (ajnabiyya) good or evil?",
+   "terms": [
+    "الشرور",
+    "الانتزاع",
+    "الأجنبية"
+   ]
+  },
+  {
+   "start": 1888.18,
+   "end": 1890.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 1890.18,
+   "end": 1895.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that if you consider it in itself, what is it? It is good, my dear sir.",
+   "terms": [
+    "حسن"
+   ]
+  },
+  {
+   "start": 1895.18,
+   "end": 1899.18,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“God is beautiful and loves” — what? — “loves beauty.”",
+   "terms": [
+    "الله جميل يحب الجمال"
+   ]
+  },
+  {
+   "start": 1899.18,
+   "end": 1921.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And where can you find anything more beautiful than this beauty? Water, greenery, and a lovely face. Beautiful, and He loves beauty. Yes, it is beautiful, beyond any doubt or question. It is good, as God is my witness. But this looking at beauty strengthens your appetitive faculty (quwwa shahwiyya), so that it stands in the way of your rational and intellectual faculties and prevents you from attaining the perfection intended for you on the Day of Resurrection.",
+   "terms": [
+    "الجمال",
+    "الشهوية",
+    "العقلية",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 1921.18,
+   "end": 1939.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you go there and see whether you have attained the encounter with God (liqa' Allah) or not. You have not attained it. So what does it actually become? It is not evil in itself. For whom is it evil? It is evil for you. It is not evil — pay close attention — it is evil for you.",
+   "terms": [
+    "لقاء الله",
+    "الشر"
+   ]
+  },
+  {
+   "start": 1939.18,
+   "end": 1957.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, if a boy who has not reached puberty looks at an unrelated woman, is that also evil or is it not evil? It is not evil. Suppose an animal had the capacity to perceive. It is under no religious obligation (taklif). It has no reason ('aql), and these perfections required of me are not there for it either. They are not there for it.",
+   "terms": [
+    "الصبي غير البالغ",
+    "الأجنبية",
+    "التكليف",
+    "الكمالات"
+   ]
+  },
+  {
+   "start": 1957.18,
+   "end": 1976.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it looked at an unrelated woman and took pleasure in looking at her, would we also tell it that this was forbidden (haram), or would we not? We would not tell it that it was forbidden. Why? Because looking at this woman would not have prevented it from attaining the perfection for which it was created. So it is not evil.",
+   "terms": [
+    "الأجنبية",
+    "حرام",
+    "الكمال",
+    "الشر"
+   ]
+  },
+  {
+   "start": 1976.18,
+   "end": 1993.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I say that this is like saying that a human being has become what? Has become an angel. For the distinguishing characteristic of an angel is that it has neither appetite nor anger. Hence, is it still subject to an obligation or not? In its case, this is a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu').",
+   "terms": [
+    "الملك",
+    "الشهوة",
+    "الغضب",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 1993.18,
+   "end": 1995.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct question.]",
+   "terms": []
+  },
+  {
+   "start": 1995.18,
+   "end": 2014.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has no obligation. Legislation (tashri') does not apply to it. “This is lawful (halal), this is forbidden, this is lawful, this is forbidden” — that applies to you and me. Why? Because of these faculties. Appetite wants one thing, the irascible faculty (quwwa ghadabiyya) wants something, hearing wants something, sight wants something, taste wants something. Each one wants something.",
+   "terms": [
+    "التشريع",
+    "حلال وحرام",
+    "الشهوة",
+    "الغضبية"
+   ]
+  },
+  {
+   "start": 2014.18,
+   "end": 2037.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And for each of these modes, what is it that it desires? It is something good, a perfection and a beauty for that mode. But why do we keep saying, “You ought not, you ought not, you ought not, you ought not”? Because the very humanity of the human being is for the sake of what perfection? The encounter with God. And these things prevent one from attaining the encounter with God. Is that clear now?",
+   "terms": [
+    "الشؤون",
+    "الكمال",
+    "إنسانية الإنسان",
+    "لقاء الله"
+   ]
+  },
+  {
+   "start": 2037.18,
+   "end": 2058.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, someone might say to me that once one becomes a gnostic ('arif), “Well, all this is beauty itself. So we can look and listen as we please, my dear sir.” Yes, I have no problem with that. Look, listen, and so forth. No problem. But on the Day of Resurrection, when you get there, do not expect them to take you to what constitutes your perfection. They will take you to what constitutes the perfection of the appetitive faculty.",
+   "terms": [
+    "عارف",
+    "الجمال",
+    "يوم القيامة",
+    "الشهوية"
+   ]
+  },
+  {
+   "start": 2058.18,
+   "end": 2076.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They will take you to what constitutes the perfection of which faculty? The irascible faculty. Is it not clear where the perfection of the irascible faculty ends? Is it not clear where the perfection of the appetitive faculty ends? At that point, the problem of evils can also be resolved.",
+   "terms": [
+    "الغضبية",
+    "الشهوية",
+    "مسألة الشرور"
+   ]
+  },
+  {
+   "start": 2076.18,
+   "end": 2091.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one come and say to me, “On the premises of the gnostics ('urafa'), existence is what? One. And existence is good. Therefore, existence is what? There is no evil in it.” No, no, do not do that. No, no, do not commit this fallacy.",
+   "terms": [
+    "العرفاء",
+    "الوجود",
+    "الخير",
+    "المغالطة"
+   ]
+  },
+  {
+   "start": 2091.18,
+   "end": 2108.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For this one existence has modes. What exists among these modes? Opposition, competition, collision. Some prevent others from attaining the perfection appropriate to them. It is from this that the quality of being evil is abstracted. Is this point clear?",
+   "terms": [
+    "الوجود الواحد",
+    "الشؤون",
+    "التزاحم",
+    "الشرية"
+   ]
+  },
+  {
+   "start": 2108.18,
+   "end": 2121.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It is pure good.” Hence, if you turn to the first volume of al-Mizan, he says, if you were to consider the question, what is the difference between marital intercourse (nikah) and illicit intercourse (sifah), or fornication (zina)?",
+   "terms": [
+    "الميزان",
+    "النكاح",
+    "السفاح",
+    "الزنا"
+   ]
+  },
+  {
+   "start": 2121.18,
+   "end": 2123.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "From the standpoint of existence, there is none.",
+   "terms": [
+    "الناحية الوجودية"
+   ]
+  },
+  {
+   "start": 2123.18,
+   "end": 2127.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, he states explicitly that from the standpoint of existence there is no difference between them. What is the difference between them?",
+   "terms": [
+    "الناحية الوجودية"
+   ]
+  },
+  {
+   "start": 2127.18,
+   "end": 2128.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A moral one.",
+   "terms": []
+  },
+  {
+   "start": 2128.18,
+   "end": 2145.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the difference between them? What is the difference between marital intercourse and intercourse outside marriage? There is absolutely no difference from the standpoint of existence, from the standpoint of perfection. It is a perfection. Both are perfections. Why, then, is this one lawful and that one what? That one forbidden?",
+   "terms": [
+    "النكاح",
+    "الكمال",
+    "حلال",
+    "حرام"
+   ]
+  },
+  {
+   "start": 2145.18,
+   "end": 2159.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that this one does not impede the attainment of human perfections, whereas that one does what? It impedes them. Now, do not ask me to investigate the particular instance (misdaq). I do not know. Adherence to the revealed injunction (ta'abbud) tells me that this is how it is. Some of these I can understand, and some of them, what...?",
+   "terms": [
+    "كمالات الإنسان",
+    "المصداق",
+    "التعبد"
+   ]
+  },
+  {
+   "start": 2159.49,
+   "end": 2179.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I cannot understand them. He says, “And it is pure good (khayr mahd).” “And it is pure good, and everything that is good is from it and through it.” All these expressions, “It is pure good” and “Everything that is good is from it and through it”...",
+   "terms": [
+    "خير محض",
+    "منه وبه"
+   ]
+  },
+  {
+   "start": 2179.49,
+   "end": 2199.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not let your mind wander to the idea that it is something outside this existence (wujud). No, no. It means that everything is among its modes (shu'un). If you consider any one of its modes, what is it? Well? It is good. There is no evil. From where, then, do you abstract the notion of evils? He says, when these modes do what? When they collide, compete with one another and impede one another.",
+   "terms": [
+    "الوجود",
+    "شؤونه",
+    "الشرور",
+    "تتزاحم"
+   ]
+  },
+  {
+   "start": 2199.49,
+   "end": 2221.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And its subsistence...” This is the second attribute. That was the first attribute. These are the positive, affirmative attributes (al-sifat al-thubutiyya) of existence. “Its subsistence (qiwam), its constitution (taqawwum) and its standing (qiyam) are through its own essence and for its own essence, since, for its actualization,” this one existence, “it has no need of anything external to its essence.”",
+   "terms": [
+    "الصفات الإيجابية الثبوتية",
+    "قوامه",
+    "تقومه",
+    "قيامه"
+   ]
+  },
+  {
+   "start": 2221.49,
+   "end": 2232.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is therefore the Self-Subsisting Sustainer (al-Qayyum), established through its own essence and conferring subsistence upon what is other than itself.” Who is this other? Well?",
+   "terms": [
+    "القيوم",
+    "الثابت بذاته",
+    "المثبت لغيره",
+    "الغير"
+   ]
+  },
+  {
+   "start": 2232.49,
+   "end": 2233.49,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Its modes.",
+   "terms": [
+    "شؤونه"
+   ]
+  },
+  {
+   "start": 2233.49,
+   "end": 2247.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Its modes. Now look, commit these expressions of theirs to memory. Do not say, “They profess individual unity (wahda shakhsiyya), yet they say that it confers subsistence upon what is other than itself.” Aha! What does he mean here by “the other”? Its modes. For are its modes identical with it or other than it?",
+   "terms": [
+    "وحدة شخصية",
+    "مثبت لغيره",
+    "الغير",
+    "شؤونه"
+   ]
+  },
+  {
+   "start": 2247.49,
+   "end": 2268.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are you sight? Are you sight? No, I am not sight. Yes, I possess sight. Hence, if someone were to define me by saying, “You are sight,” I would say, “Wrong.” “You are hearing.” I would say, “Wrong.” “You are reason ('aql).” I would tell him, “Wrong.” “You are the estimative faculty (wahima).” Wrong. “You are the retentive faculty (hafiza).” Wrong. “You are the cogitative faculty (mufakkira).” All of that is wrong.",
+   "terms": [
+    "العقل",
+    "الواهمة",
+    "الحافظة",
+    "المفكرة"
+   ]
+  },
+  {
+   "start": 2268.49,
+   "end": 2286.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, I am a reality that possesses what? An estimative faculty, a retentive faculty, a cogitative faculty, a faculty of sight, a faculty of hearing, a nutritive faculty, and so on and so forth. Are all these the soul (nafs) itself or the modes of the soul? These are the modes of the soul.",
+   "terms": [
+    "حقيقة",
+    "مغذية",
+    "النفس",
+    "شؤون النفس"
+   ]
+  },
+  {
+   "start": 2286.49,
+   "end": 2303.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, that which confers subsistence, which subsists through itself and sustains what? Well? Its own modes. What is this “other”? It is the modes. He says, “It is therefore the Self-Subsisting Sustainer, established through its own essence and conferring subsistence upon” what? “Upon what is other than itself.”",
+   "terms": [
+    "القائم بنفسه",
+    "المقوم",
+    "القيوم",
+    "المثبت لغيره"
+   ]
+  },
+  {
+   "start": 2303.49,
+   "end": 2313.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it has no beginning.” Now he has returned to the negative attributes (al-sifat al-salbiyya). “And it has no beginning.” Are we done, then? Good. Praise be to God.",
+   "terms": [
+    "ابتداء",
+    "الصفات السلبية"
+   ]
+  },
+  {
+   "start": 2313.49,
+   "end": 2351.25,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless chanting]",
+   "terms": []
+  }
+ ]
+}

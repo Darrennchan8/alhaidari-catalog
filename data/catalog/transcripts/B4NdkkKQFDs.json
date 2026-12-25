@@ -1,0 +1,1909 @@
+{
+ "id": "B4NdkkKQFDs",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-25T08:13:27.925140Z",
+ "duration": 2727.69,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 712.2974035,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T08:13:27.925140Z",
+   "problem": null,
+   "segment_count": 32
+  },
+  {
+   "start": 712.2974035,
+   "end": 1421.3308955,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T08:13:27.925140Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 1421.3308955,
+   "end": 2141.7734465,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T08:13:27.925140Z",
+   "problem": null,
+   "segment_count": 47
+  },
+  {
+   "start": 2141.7734465,
+   "end": 2727.69,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T08:13:27.925140Z",
+   "problem": null,
+   "segment_count": 36
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 61.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. From Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 61.0,
+   "end": 87.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “For we say that nonexistence ('adam) is not a thing such that it could inhere in quiddity (mahiyya) or existence (wujud). Our statement that quiddity admits of nonexistence means that it is susceptible to the cessation of its existence. This meaning is impossible in the case of existence, for otherwise a transformation (inqilab) would necessarily follow, or the transformation of existence into nonexistence would necessarily follow.”",
+   "terms": [
+    "العدم",
+    "الماهية",
+    "الوجود",
+    "الانقلاب"
+   ]
+  },
+  {
+   "start": 87.0,
+   "end": 109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we wish to discuss this observation (tanbih) in a sequence that makes clear the point of departure, the objection, and the resolution of the difficulty raised in this observation, we can set it out in the following way. The first stage consists in formulating the proof.",
+   "terms": [
+    "التنبيه",
+    "الإشكال",
+    "تقرير الدليل"
+   ]
+  },
+  {
+   "start": 109.0,
+   "end": 139.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We formulated it in the previous discussion. Every contingent being (mumkin) admits of nonexistence, and no instance of existence admits of nonexistence. Therefore, the contingent is not—pardon me—therefore, absolute existence (al-wujud al-mutlaq) is not contingent. We said that the conclusion of this is that absolute existence is what? Necessary (wajib). We have already covered this.",
+   "terms": [
+    "الممكن",
+    "العدم",
+    "الوجود المطلق",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 139.0,
+   "end": 170.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second stage. We said that a counterexample was raised against the major premise (kubra), namely his statement, “No instance of absolute existence admits of nonexistence.” It was argued that contingent existence admits of nonexistence. As you know, a universal negative proposition (saliba kulliyya) can be refuted by a particular affirmative proposition (mujiba juz'iyya). That is the second stage.",
+   "terms": [
+    "الكبرى",
+    "الوجود الممكن",
+    "السالبة الكلية",
+    "الموجبة الجزئية"
+   ]
+  },
+  {
+   "start": 170.0,
+   "end": 193.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third stage concerns the response to this counterexample. Two answers were given to this counterexample, if the brothers recall. The first was an answer from the standpoint of mystical gnosis ('irfan), which we explained in detail. The second was what kind of answer? A philosophical one.",
+   "terms": [
+    "النقض",
+    "جواب عرفاني",
+    "جواب فلسفي"
+   ]
+  },
+  {
+   "start": 193.0,
+   "end": 212.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the one to which he alluded in his further statement, “The recipient (qabil) must persist together with what it receives (maqbul), whereas existence does not persist together with nonexistence.” Therefore, what follows concerning existence? It cannot coexist with nonexistence. We explained this previously. That is the second answer.",
+   "terms": [
+    "القابل",
+    "المقبول",
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 212.0,
+   "end": 241.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the third stage, an objection to what? Or rather, in the fourth stage, what objection? An objection to this philosophical answer, not an objection to the answer from mystical gnosis. That is to say, after a counterexample was raised against the proof in the second stage, two answers to the counterexample were given in the third stage, one from mystical gnosis and one philosophical.",
+   "terms": [
+    "الإشكال",
+    "الجواب الفلسفي",
+    "الجواب العرفاني",
+    "النقض"
+   ]
+  },
+  {
+   "start": 241.0,
+   "end": 263.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the fourth stage, to what was the objection raised? And this is perfectly natural, because the discussion is philosophical, not a discussion of mystical gnosis. An objection was raised to the philosophical answer to the counterexample. What was said? This is approximately where our discussion left off. What was said?",
+   "terms": [
+    "البحث الفلسفي",
+    "البحث العرفاني",
+    "الجواب الفلسفي",
+    "النقض"
+   ]
+  },
+  {
+   "start": 263.0,
+   "end": 290.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “You have stated that existence cannot coexist with nonexistence. What do you mean when you say that existence does not admit of nonexistence and cannot coexist with nonexistence? If what you have in mind is nonexistence inhering in existence just as whiteness inheres in a body...”",
+   "terms": [
+    "الوجود",
+    "العدم",
+    "البياض",
+    "الجسم"
+   ]
+  },
+  {
+   "start": 290.0,
+   "end": 312.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If that is what you mean when you say that existence cannot coexist with nonexistence or persist together with it, if that is what you mean, we concede the point. You are right. For if nonexistence were to inhere in existence while its being existence was preserved, what would necessarily coexist? Two contradictories (naqidan) would necessarily coexist.",
+   "terms": [
+    "عروض العدم",
+    "الوجود",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 312.0,
+   "end": 343.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if nonexistence were to inhere in existence while existence did what? While it remained as it was, the coexistence of two contradictories would necessarily follow. Hence he says, “If you mean that nonexistence does not inhere in existence, we concede the point.” You are right. Existence cannot coexist with nonexistence, and nonexistence cannot coexist with existence. Existence does not admit of nonexistence, and nonexistence does not inhere in existence. Granted.",
+   "terms": [
+    "العدم",
+    "الوجود",
+    "اجتماع النقيضين",
+    "العروض"
+   ]
+  },
+  {
+   "start": 343.0,
+   "end": 365.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what we mean by coexistence (ijtima') is not that nonexistence inheres in existence. What we mean is that, ultimately, given that this existence is not infinite in both the past and the future, does it have a limit to its duration or does it not? It does have a limit.",
+   "terms": [
+    "الاجتماع",
+    "عروض العدم",
+    "الوجود",
+    "أزلاً وأبداً"
+   ]
+  },
+  {
+   "start": 365.0,
+   "end": 386.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If a being is eternal in both the past and the future, then of course it has no limit at which it comes to an end. But if it is not so, does it come to an end or does it not? Yes, it comes to an end. When it comes to an end, is it its existence that obtains or its nonexistence? Thus nonexistence has come together with existence.",
+   "terms": [
+    "أزلي",
+    "أبدي",
+    "العدم",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 386.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we mean by the coexistence of nonexistence with existence is not that nonexistence inheres in existence. What we mean by coexistence is precisely this, the coming to an end of what? The coming to an end of existence. What is objectionable about that?",
+   "terms": [
+    "اجتماع العدم مع الوجود",
+    "عروض العدم",
+    "انتهاء الوجود"
+   ]
+  },
+  {
+   "start": 400.0,
+   "end": 418.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he says in the text, “Let it not be said, ‘If you mean that nonexistence does not inhere in existence, we concede the point. But why may it not...’” That is, the phrase “that it should cease” explains what is meant by the coexistence of existence with what? With nonexistence.",
+   "terms": [
+    "العدم",
+    "الوجود",
+    "اجتماع الوجود مع العدم"
+   ]
+  },
+  {
+   "start": 418.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But why may existence itself not cease and disappear?” And when it disappears, what do we say? It has ceased to exist. It is not a matter of one thing inhering in another. Existence comes to an end. Well, when existence comes to an end, what follows? The nonexistence of that existence follows.",
+   "terms": [
+    "زوال الوجود",
+    "ارتفاعه",
+    "العدم",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 463.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the objection clear? Now for the answer. Stay with me here. Al-Qaysari answers as follows. He says, “However you interpret the coexistence of existence with nonexistence, whether in the impossible sense of nonexistence inhering in existence...”",
+   "terms": [
+    "القيصري",
+    "اجتماع الوجود مع العدم",
+    "عروض العدم"
+   ]
+  },
+  {
+   "start": 463.0,
+   "end": 482.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...or in the sense you have in mind, the one you consider possible, ultimately nonexistence is not a thing such that it could inhere in what? In something else.” Is nonexistence a thing? Indeed, what does inherence ('urud) presuppose?",
+   "terms": [
+    "العدم",
+    "العروض"
+   ]
+  },
+  {
+   "start": 482.0,
+   "end": 500.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It presupposes that there is something that inheres ('arid) and a subject in which it inheres (ma'rud), that a subject exists and there is something that inheres in it. Is nonexistence a thing or is it not a thing? It is not a thing. Can it then inhere in something, or is it impossible for it to inhere?",
+   "terms": [
+    "العروض",
+    "عارض",
+    "معروض",
+    "العدم"
+   ]
+  },
+  {
+   "start": 500.0,
+   "end": 517.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, whether you adopt the impossible interpretation or the interpretation that you believe to be correct, the answer is that nonexistence is not a thing such that it could inhere in what? In something other than itself.",
+   "terms": [
+    "التفسير الممتنع",
+    "العدم"
+   ]
+  },
+  {
+   "start": 517.0,
+   "end": 543.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, an objection arises out of this explanation given by al-Qaysari. Pay attention to it. An objection arises. What is the objection? Turn with me to page forty-one. He says, “That which admits of it...” Three lines from the bottom. “That which admits of it,” meaning nonexistence, “is quiddity, not the existence of quiddity.”",
+   "terms": [
+    "القيصري",
+    "القابل",
+    "الماهية",
+    "وجود الماهية"
+   ]
+  },
+  {
+   "start": 543.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you say that nonexistence is not a thing, then it cannot inhere in anything else, whether that other thing is existence or what? Or quiddity. But you previously conceded that nonexistence does what? It inheres in quiddity.",
+   "terms": [
+    "العدم",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is here that he sets about answering this implicit question. What do we mean when we say that quiddity is subject to the inherence of nonexistence, and that nonexistence inheres in quiddity? I do not know whether that is clear.",
+   "terms": [
+    "السؤال المقدر",
+    "الماهية",
+    "العدم"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 596.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he says, “For we say,” in answer, “for we say that nonexistence is not a thing such that it could inhere in quiddity or in existence.” It cannot inhere in anything, because it is not a thing. “And our statement...” This phrase, “and our statement,” is an answer to that implicit question.",
+   "terms": [
+    "العدم",
+    "الماهية",
+    "الوجود",
+    "السؤال المقدر"
+   ]
+  },
+  {
+   "start": 596.0,
+   "end": 619.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You said three lines ago, two lines ago, that nonexistence inheres in the quiddity of a contingent being, and does not inhere in what? In the existence of the contingent being. He says, “No. By nonexistence inhering in quiddity we do not mean one thing inhering in another. What we mean by nonexistence inhering in quiddity is the absence of the inherence of existence.”",
+   "terms": [
+    "ماهية الممكن",
+    "وجود الممكن",
+    "عروض العدم",
+    "عدم عروض الوجود"
+   ]
+  },
+  {
+   "start": 619.0,
+   "end": 635.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If existence does not inhere, this is a negative state of affairs (amr 'adami). Existence has failed to inhere. It is not that something, namely nonexistence, has inhered in what? In quiddity. This is like what we mentioned in discussing the proposition that the absence of the cause is the cause of the absence of the effect.",
+   "terms": [
+    "أمر عدمي",
+    "الماهية",
+    "عدم العلة",
+    "عدم المعلول"
+   ]
+  },
+  {
+   "start": 635.0,
+   "end": 657.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall that in al-Bidaya and al-Nihaya we said that it is not the case that there exists one nonexistence, the absence of the cause ('illa), and another nonexistence, the absence of the effect (ma'lul), and that there exists a relation between the absence of the cause and the absence of what? The absence of the effect, a relation corresponding to the relation between the existence of the cause and the existence of what? The effect.",
+   "terms": [
+    "البداية",
+    "النهاية",
+    "عدم العلة",
+    "عدم المعلول"
+   ]
+  },
+  {
+   "start": 657.0,
+   "end": 680.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we come to the existence of the cause and the existence of the effect, what is there? We have something, the cause, which bestows something else. What is that? The existence of the effect. In the proposition “The absence of the cause is the cause of the absence of the effect,” does this mean that the absence of the cause bestows something, namely the absence of the effect? No, that is not how it is.",
+   "terms": [
+    "وجود العلة",
+    "وجود المعلول",
+    "عدم العلة",
+    "عدم المعلول"
+   ]
+  },
+  {
+   "start": 680.0,
+   "end": 701.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then what do they mean when they say that the absence of the cause is the cause of the absence of the effect? We mean to say that the cause of existence has not been realized. The same applies here. When we say that quiddity admits of nonexistence, the meaning of this statement is that quiddity is susceptible to the cessation of what? The cessation of its existence.",
+   "terms": [
+    "عدم العلة",
+    "عدم المعلول",
+    "الماهية",
+    "زوال الوجود"
+   ]
+  },
+  {
+   "start": 701.0,
+   "end": 712.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not susceptible to nonexistence inhering in it. There is a difference between two things, between nonexistence inhering in it, which would entail that nonexistence is a thing...",
+   "terms": [
+    "عروض العدم",
+    "الماهية",
+    "العدم"
+   ]
+  },
+  {
+   "start": 712.3,
+   "end": 736.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And our saying that existence (wujud) may cease to belong to it. The cessation of existence—what are you doing here? You are turning the cessation of existence, which is something privative, into what? Something positive. You then say that nonexistence ('adam) has supervened upon what? That nonexistence has supervened upon quiddity (mahiyya).",
+   "terms": [
+    "زوال الوجود",
+    "الأمر العدمي",
+    "أمراً ثبوتياً",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 736.3,
+   "end": 758.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“When we say that quiddity admits of nonexistence, what this statement means is that quiddity is susceptible to the cessation of its existence.” This is what distinguishes existence from quiddity. For quiddity admits of existence ceasing to belong to it. Does existence, too, admit of existence ceasing to belong to it? Well?",
+   "terms": [
+    "الماهية",
+    "العدم",
+    "زوال الوجود",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 758.3,
+   "end": 780.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what distinguishes quiddity from what? From existence. Quiddity admits of nonexistence, meaning that quiddity admits of existence being removed from it. And existence does not admit of nonexistence, meaning that existence does not admit of what ceasing to belong to it? Existence.",
+   "terms": [
+    "الماهية",
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 780.3,
+   "end": 806.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, as for your assertion that existence is susceptible to nonexistence, the answer is this. Does existence admit of nonexistence or does it not? But what about quiddity? It admits of nonexistence. What does it mean for quiddity to admit of nonexistence? It means that it admits of existence ceasing to belong to it. What does it mean for existence not to admit of nonexistence? It means that existence does not admit of existence ceasing to belong to it.",
+   "terms": [
+    "الوجود",
+    "قابل للعدم",
+    "الماهية",
+    "زوال الوجود"
+   ]
+  },
+  {
+   "start": 806.3,
+   "end": 825.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “When we say that quiddity admits of nonexistence, what this statement means is that quiddity is susceptible to the cessation of its existence. And this meaning”—that is, the cessation of existence in relation to quiddity, namely, the cessation of existence—“this meaning is impossible in the case of existence.”",
+   "terms": [
+    "الماهية",
+    "العدم",
+    "زوال الوجود"
+   ]
+  },
+  {
+   "start": 825.3,
+   "end": 842.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this meaning, which is found in quiddity, also found in existence or is it not? It is not. And this is what distinguishes quiddity from existence. Quiddity admits of nonexistence, whereas existence does not admit of what? It does not admit of nonexistence. Otherwise, it would follow that existence turns into what? Into nonexistence.",
+   "terms": [
+    "الماهية",
+    "الوجود",
+    "العدم",
+    "انقلاب الوجود"
+   ]
+  },
+  {
+   "start": 842.3,
+   "end": 861.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me. We have three suppositions. The first supposition is that, while existence exists, what supervenes upon it? Nonexistence. Is that possible or impossible? It is impossible, because that would entail the conjunction of contradictories (ijtima' al-naqidayn).",
+   "terms": [
+    "الفرض الأول",
+    "الوجود",
+    "العدم",
+    "اجتماع النقيضين"
+   ]
+  },
+  {
+   "start": 861.3,
+   "end": 880.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second supposition. Although existence exists, we say, no, existence undergoes a transformation, and what takes the place of existence? Nonexistence. Is this possible or impossible? The answer is that it is impossible. Why?",
+   "terms": [
+    "الفرض الثاني",
+    "الوجود",
+    "العدم",
+    "محال"
+   ]
+  },
+  {
+   "start": 880.3,
+   "end": 899.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because once we have supposed that this level (martaba) is the level of the thing's existence, it is impossible for it to be the level of what? Of the thing's nonexistence, whether by way of conjunction with existence or by what? By changing existence into what? Into nonexistence, because that would be a transformation into its opposite (inqilab).",
+   "terms": [
+    "مرتبة وجود الشيء",
+    "عدم الشيء",
+    "الاجتماع مع الوجود",
+    "انقلاب"
+   ]
+  },
+  {
+   "start": 899.3,
+   "end": 920.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third supposition is that the thing's existence comes to an end. Let me give the brothers an example. This point is clear to the brothers who attended the philosophy lectures on al-Asfar. We discussed it in detail. Put your finger on what? On Saturday.",
+   "terms": [
+    "الفرض الثالث",
+    "وجود الشيء",
+    "الفلسفة",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 920.3,
+   "end": 941.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can the existence of Saturday coexist with its nonexistence or can it not? It cannot, because that would be the conjunction of contradictories. That is, it cannot be true both that the existence of Saturday is existent and that the existence of Saturday is what? Nonexistent. That would be bringing together two contradictories.",
+   "terms": [
+    "وجود يوم السبت",
+    "اجتماع النقيضين",
+    "موجود",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 941.3,
+   "end": 961.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can the existence of Saturday turn into the nonexistence of Saturday on that very Saturday? Is that possible or impossible? It is impossible. Why? Because if we are on Saturday, one of the two propositions must be true.",
+   "terms": [
+    "وجود يوم السبت",
+    "عدم يوم السبت",
+    "القضيتين",
+    "صادقة"
+   ]
+  },
+  {
+   "start": 961.3,
+   "end": 980.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either “Saturday exists” is true, or “Saturday is nonexistent” is true. And if we are on Saturday, can it be true that it is nonexistent or can it not? So it exists. This means that it is impossible for existence to be nonexistent. Pay attention.",
+   "terms": [
+    "يوم السبت",
+    "موجود",
+    "معدوم",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 980.3,
+   "end": 999.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is impossible for existence to be nonexistent. That is, where would the nonexistence be? At the very level of existence, whether by way of conjunction with it or by what? By transformation into its opposite. The third supposition is that we come to Sunday. Which is true? That the existence of Saturday is existent, or that the existence of Saturday is nonexistent?",
+   "terms": [
+    "مرتبة",
+    "الجمع",
+    "الانقلاب",
+    "وجود السبت"
+   ]
+  },
+  {
+   "start": 999.3,
+   "end": 1018.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The existence of Saturday is nonexistent. Stay with me. But this “nonexistent”—is it nonexistent on Saturday or nonexistent on Sunday? It is nonexistent on Sunday. It is not nonexistent on Saturday. And is this the nonexistence of Saturday or is it not the nonexistence of Saturday?",
+   "terms": [
+    "وجود السبت",
+    "معدوم",
+    "يوم الأحد",
+    "عدم يوم السبت"
+   ]
+  },
+  {
+   "start": 1018.3,
+   "end": 1023.3,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Several voices responding indistinctly.]",
+   "terms": []
+  },
+  {
+   "start": 1023.3,
+   "end": 1040.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The nonexistence of Saturday? What day are we on? We are on Sunday. So when you say, “Saturday is nonexistent here, on this day”—today, we are on Sunday, and we say, “Saturday is nonexistent.”",
+   "terms": [
+    "عدم يوم السبت",
+    "الأحد",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 1040.3,
+   "end": 1059.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nonexistent”—what does this “nonexistent” relate to? Saturday or Sunday? If it is Saturday, then Saturday, in its own place, was existent and was not nonexistent. If you are speaking of Sunday, Sunday was never the level at which Saturday existed for it to be what? For it to be nonexistent.",
+   "terms": [
+    "معدوم",
+    "موجود",
+    "مرتبة وجود السبت",
+    "يوم الأحد"
+   ]
+  },
+  {
+   "start": 1059.3,
+   "end": 1074.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because you know that two contradictories must be at what level? At one and the same level. And on Sunday, is the nonexistence of Saturday really its nonexistence or is it not its nonexistence? It is not its nonexistence.",
+   "terms": [
+    "النقيضين",
+    "مرتبة واحدة",
+    "عدم يوم السبت"
+   ]
+  },
+  {
+   "start": 1074.3,
+   "end": 1097.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this means, my dear sir, that in the case of each thing in its own place, either “existent” is true of it or what is true of it? “Nonexistent.” If “existent” is true of it, it is then impossible for what to be true of it? “Nonexistent.” And if “nonexistent” is true of it, it is then impossible for what to be true of it? “Existent.” Full stop.",
+   "terms": [
+    "موجود",
+    "معدوم",
+    "يصدق"
+   ]
+  },
+  {
+   "start": 1097.3,
+   "end": 1119.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is a general rule. You might say to me, “My dear sir, today is Saturday. Surely Friday is now nonexistent?” I say, no. This nonexistence is not the nonexistence of Friday, because the nonexistence of Friday would be what was at the level of Friday. And what day are we on now? Saturday. Is Saturday the level of Friday's existence or is it not its level? So this is not its nonexistence either.",
+   "terms": [
+    "قاعدة عامة",
+    "عدم يوم الجمعة",
+    "رتبة يوم الجمعة",
+    "مرتبة وجود الجمعة"
+   ]
+  },
+  {
+   "start": 1119.3,
+   "end": 1123.3,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause.]",
+   "terms": []
+  },
+  {
+   "start": 1123.3,
+   "end": 1143.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, you and I, since we do not encompass time in its entirety, conceive of one thing as having come into existence and another as having ceased to exist. Otherwise, for one who encompasses time, whatever exists in its own position exists, and whatever is nonexistent is likewise what? Nonexistent. It is not that one thing comes into existence and another ceases to exist.",
+   "terms": [
+    "إحاطة بالزمان",
+    "الموجود",
+    "المعدوم"
+   ]
+  },
+  {
+   "start": 1143.3,
+   "end": 1162.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Furthermore”—this is another exposition intended to show that, fundamentally, what holds for quiddity and what holds for the contingent (mumkin) differs from what holds for what? For existence. Stay with me. What does he say? “Furthermore, the possibility of its nonexistence would then be entailed by its very essence.”",
+   "terms": [
+    "حكم الماهية",
+    "حكم الممكن",
+    "حكم الوجود",
+    "إمكان عدمه"
+   ]
+  },
+  {
+   "start": 1162.3,
+   "end": 1181.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If a thing is contingent, this is entailed by its very essence. What sense of “essence” (dhat) is meant here? It is not the sense of essence used in the discussion of universals (kulliyyat). It is the sense used in the discussion of demonstration (burhan). That is, upon analysis, when we say “contingent,” what is its intrinsic concomitant (lazim dhati), inseparable from it?",
+   "terms": [
+    "الممكن",
+    "باب الكليات",
+    "باب البرهان",
+    "لازمه الذاتي"
+   ]
+  },
+  {
+   "start": 1181.3,
+   "end": 1198.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Existent” may be predicated of it, and what else may be predicated of it? “Nonexistent.” That is, does its essence entail the possibility of existence (imkan al-wujud) or the necessity of existence (darurat al-wujud)? The possibility of existence. He says, “Furthermore, the possibility of its nonexistence”—and, of course, the possibility of its existence. Both are present.",
+   "terms": [
+    "يحمل عليه",
+    "إمكان الوجود",
+    "ضرورة الوجود",
+    "إمكان عدمه"
+   ]
+  },
+  {
+   "start": 1198.3,
+   "end": 1219.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The possibility of its nonexistence would then be entailed by its very essence”—the essence of the contingent. But what about existence? Does existence, by its very essence, likewise entail its own nonexistence, or does it, by its very essence, entail itself? Which of the two? It entails itself by its very essence, because the affirmation of a thing of itself is necessary, and its negation of itself is impossible.",
+   "terms": [
+    "إمكان عدمه",
+    "الممكن",
+    "ثبوت الشيء لنفسه",
+    "سلبه عن نفسه"
+   ]
+  },
+  {
+   "start": 1219.3,
+   "end": 1239.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And existence, by its very essence, necessarily entails itself, as has already been explained. And the essence of one and the same thing cannot entail itself and also entail”—what? The possibility of the nonexistence of what? “The possibility of its own nonexistence.”",
+   "terms": [
+    "الوجود",
+    "ذات الشيء الواحد",
+    "إمكان عدم نفسه"
+   ]
+  },
+  {
+   "start": 1239.3,
+   "end": 1262.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After all, what did the objector say? He said that existence is susceptible to what? Susceptible to nonexistence. That is, it contains the possibility of what? The possibility of nonexistence. And on our premises, does existence admit of its contradictory or does it not? It does not. So does the existent admit of nonexistence or does it not? It does not admit of nonexistence.",
+   "terms": [
+    "المستشكل",
+    "قابل للعدم",
+    "إمكان العدم",
+    "نقيضه"
+   ]
+  },
+  {
+   "start": 1262.3,
+   "end": 1282.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the counterexample (naqd), this is a response to the counterexample. He says, “You said that the existence of the contingent—that existence is susceptible to nonexistence.” The answer is that the existence of the contingent entails itself. Thus, if it admitted of nonexistence, it would admit of what? The possibility of its own nonexistence.",
+   "terms": [
+    "النقض",
+    "وجود الممكن",
+    "قابل للعدم",
+    "إمكان عدمه"
+   ]
+  },
+  {
+   "start": 1282.3,
+   "end": 1299.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it is impossible for one and the same thing to entail existence and also entail the possibility of what? The possibility of nonexistence. Has this last exposition become clear? He says, “Furthermore, the possibility of its nonexistence would then be entailed by its very essence.”",
+   "terms": [
+    "الوجود",
+    "إمكان العدم",
+    "مقتضى ذاته"
+   ]
+  },
+  {
+   "start": 1299.3,
+   "end": 1317.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you said that the existence of the contingent is susceptible to nonexistence, what did you mean? You meant that this existence can cease to exist. That is, the possibility of nonexistence belongs to it. “The possibility of its nonexistence would then be entailed by its very essence.”",
+   "terms": [
+    "وجود الممكن",
+    "قابل للعدم",
+    "إمكان العدم",
+    "مقتضى ذاته"
+   ]
+  },
+  {
+   "start": 1317.3,
+   "end": 1335.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does existence entail? The possibility of its own nonexistence, or does it entail itself? “And existence, by its very essence, entails itself.” It does not, by its very essence, entail the possibility of its own nonexistence. Necessarily so, because the affirmation of a thing of itself is necessary, and its negation of itself is impossible, as has already been explained.",
+   "terms": [
+    "الوجود",
+    "إمكان عدمه",
+    "ثبوت الشيء لنفسه",
+    "سلبه عن نفسه"
+   ]
+  },
+  {
+   "start": 1335.3,
+   "end": 1353.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the essence of one and the same thing”—the existence of the contingent, the existence of the contingent—it is inconceivable, it is impossible, that it should entail itself, that is, entail existence, and also entail the possibility of the nonexistence of what? The possibility of its own nonexistence.",
+   "terms": [
+    "ذات الشيء الواحد",
+    "وجود الممكن",
+    "الوجود",
+    "إمكان عدم نفسه"
+   ]
+  },
+  {
+   "start": 1353.3,
+   "end": 1371.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that if it becomes susceptible to nonexistence, this means that there is in it the possibility of what? The possibility of its own nonexistence. And in the case of existence, is its own nonexistence possible or impossible? It is impossible. “And the essence of one and the same thing cannot entail itself and the possibility of its own nonexistence.”",
+   "terms": [
+    "قابلاً للعدم",
+    "إمكان عدم نفسه",
+    "الوجود",
+    "ذات الشيء الواحد"
+   ]
+  },
+  {
+   "start": 1371.3,
+   "end": 1388.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Therefore, the cessation of what is impossible? The cessation of existence. Thus, the existence of the contingent does not admit of what? Nonexistence. Full stop. Let us come to the final stage, so that you can see how these discussions are interwoven.",
+   "terms": [
+    "زوال الوجود",
+    "وجود الممكن",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1388.3,
+   "end": 1408.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Qaysari says, fundamentally, who told you that, in our account, there is a nonexistence and a bringing into existence, for you to ask whether existence admits of nonexistence or not? In our account, we have no bringing into existence (ijad) and annihilation (i'dam). What we have is manifestation (zuhur) and concealment (butun).",
+   "terms": [
+    "القيصري",
+    "إيجاد",
+    "إعدام",
+    "ظهور وبطون"
+   ]
+  },
+  {
+   "start": 1408.3,
+   "end": 1421.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, is this in the language of the speculative thinkers (ahl al-nazar), my dear sir? Certainly not. And this is the very same method. You saw at the end of the preceding argument—what did he say? He said, “Thus, it does not follow that the reality of existence needs anything other than itself. And in truth, there is nothing in existence other than it.”",
+   "terms": [
+    "أهل النظر",
+    "الدليل السابق",
+    "حقيقة الوجود",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1421.33,
+   "end": 1444.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see how, in every argument, he first formulates it in the language of the speculative thinkers (ahl al-nazar). Then, my dear sir, his taste for mystical gnosis ('irfan) takes hold of him, and he formulates the point in another way. Hence he says, first, that this entire discussion rests on our accepting that there is such a thing as bringing into existence (ijad) and annihilation (i'dam). Now, in our account, is there bringing into existence and annihilation or is there not?",
+   "terms": [
+    "أهل النظر",
+    "ذوقه العرفاني",
+    "الإيجاد",
+    "الإعدام"
+   ]
+  },
+  {
+   "start": 1444.33,
+   "end": 1461.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If, in our account, there is no bringing into existence and annihilation, then there is no sense in your saying, “The existence (wujud) of the contingent being (mumkin) admits of nonexistence ('adam).” There is no annihilation for it to admit of or otherwise. This is a negative proposition by virtue of the absence of its subject. That is the first point.",
+   "terms": [
+    "وجود الممكن",
+    "العدم",
+    "الإعدام",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 1461.33,
+   "end": 1484.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, even if we concede bringing into existence and annihilation, bringing into existence and annihilation pertain to the manifestations (mazahir), not to the very reality of existence itself. We have already discussed this. He said, when you say that it is brought into existence and annihilated, do you mean the reality of existence? Nonexistence is fundamentally impossible for it.",
+   "terms": [
+    "المظاهر",
+    "حقيقة الوجود",
+    "الإيجاد",
+    "الإعدام"
+   ]
+  },
+  {
+   "start": 1484.33,
+   "end": 1502.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you mean its manifestations? Well, we concede to you that they pass away, that they cease to exist. But the cessation of the manifestations of existence does not entail the annihilation of what? Of existence itself. Consequently, this constitutes no counterexample to the major premise (kubra) that we established, namely that nothing of absolute being admits of nonexistence.",
+   "terms": [
+    "مظاهر الوجود",
+    "نفس الوجود",
+    "الكبرى",
+    "الموجود المطلق"
+   ]
+  },
+  {
+   "start": 1502.33,
+   "end": 1521.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the second point. These two attributes, bringing into existence and annihilation, or manifestation (zuhur) and concealment (butun), call them what you will, pertain to what? To the thing itself or to its manifestations? They pertain to its manifestations. Third, and this is what settles the dispute once and for all,",
+   "terms": [
+    "الإيجاد",
+    "الإعدام",
+    "الظهور",
+    "البطون"
+   ]
+  },
+  {
+   "start": 1521.33,
+   "end": 1546.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he says, my dear sir, your entire problem is that you have imagined that you have a general concept, existence, and that it has what? Individual instances (afrad). You then investigate how this individual instance came into existence and that individual instance ceased to exist. My dear sir, existence is one. It either exists or is nonexistent. It is impossible for it to be nonexistent, so necessarily it is what? Existent.",
+   "terms": [
+    "مفهوم عام",
+    "وجود",
+    "أفراد",
+    "معدوم"
+   ]
+  },
+  {
+   "start": 1546.33,
+   "end": 1566.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is one existence. What you are saying is consistent only with existence having what? Multiple individual instances. Does existence have multiple individual instances? No. He explicitly says, “For existence is a single reality in which there is no multiplicity.”",
+   "terms": [
+    "الوجود",
+    "أفراد متعددة",
+    "حقيقة واحدة",
+    "التكثر"
+   ]
+  },
+  {
+   "start": 1566.33,
+   "end": 1586.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, my dear sir, does this mean that what we see, the heavens, the earth, the Prophet, this world and the Hereafter, is like the second image seen by someone with double vision? He says, no, absolutely not. These are conceptual determinations (umur i'tibariyya), but not conceptual constructions like the fangs of ghouls, which have no basis from which they are abstracted.",
+   "terms": [
+    "الأحول",
+    "أمور اعتبارية",
+    "أنياب الأغوال",
+    "منشأ انتزاع"
+   ]
+  },
+  {
+   "start": 1586.33,
+   "end": 1609.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are real matters, objectively grounded in the order of reality itself (nafs al-amr), with a basis from which they are abstracted. These are what are called the modes of existence (shu'un al-wujud), the manifestations of existence, the self-disclosures of existence (tajalliyat al-wujud). Well, what do annihilation and bringing into existence mean? He says, we have repeatedly explained what it means to speak of bringing them into existence and annihilating them.",
+   "terms": [
+    "نفس أمرية",
+    "شؤون الوجود",
+    "مظاهر الوجود",
+    "تجليات الوجود"
+   ]
+  },
+  {
+   "start": 1609.33,
+   "end": 1626.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means that they were concealed and became manifest, or that they were manifest and then became concealed. Either they emerged from the source or they returned where? They returned to the source. He says,",
+   "terms": [
+    "باطنة",
+    "ظاهرة",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 1626.33,
+   "end": 1651.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In truth, the contingent being, too, does not cease to exist.” What had he been prepared to concede up to this point? He had said that the existence of the contingent being does not cease. Now he says that the contingent being itself does not cease to exist at all. In our account, nothing ceases to exist. What does it all amount to? The thing was concealed, latent, and then what happened? It became manifest.",
+   "terms": [
+    "الممكن",
+    "وجود الممكن",
+    "باطنا",
+    "مستجنا"
+   ]
+  },
+  {
+   "start": 1651.33,
+   "end": 1675.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take yourself, for example, right now, in your imaginative faculty (mukhayyila), in your intellective faculty ('aqila), within the compass of your own existence. Is there now in your mind an image of a human being with five heads? No, there is not. But what do you bring into existence? You bring into existence in your mind and picture in your imagination a human being with five heads, ten legs, twenty legs,",
+   "terms": [
+    "مخيلتك",
+    "عاقلتك",
+    "ذهنك",
+    "خيالك"
+   ]
+  },
+  {
+   "start": 1675.33,
+   "end": 1693.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and two wings. You can do whatever you wish. You can do whatever you wish. Now, this image that you brought into existence, did it exist or did it not exist? Well? Did it exist or did it not exist? Well?",
+   "terms": [
+    "الصورة",
+    "أوجدتها"
+   ]
+  },
+  {
+   "start": 1693.33,
+   "end": 1709.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The evidence is that it was nonexistent and afterward it will also cease to exist. So it did not exist and then came into existence. A question. Did you possess it before it came into existence, or did you not possess it? Which is it?",
+   "terms": [
+    "معدومة",
+    "الوجود",
+    "واجد"
+   ]
+  },
+  {
+   "start": 1709.33,
+   "end": 1710.33,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "You did not possess it.",
+   "terms": [
+    "واجد"
+   ]
+  },
+  {
+   "start": 1710.33,
+   "end": 1714.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You did not possess it? Well, how can someone who lacks a thing give it?",
+   "terms": [
+    "فاقد الشيء"
+   ]
+  },
+  {
+   "start": 1714.33,
+   "end": 1717.33,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In respect of its manifestation, you did not possess it.",
+   "terms": [
+    "الظهور"
+   ]
+  },
+  {
+   "start": 1717.33,
+   "end": 1739.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. It is present in the latency of your existence. But if it was nothing at all and you did not possess it, can someone who lacks a thing be the giver of that thing? Then you must possess it. You ask me, in what manner do I possess it? I say, you possess it in a manner consistent with your higher degree of being.",
+   "terms": [
+    "كامن وجودك",
+    "فاقد الشيء",
+    "معطيا",
+    "مرتبتك العليا"
+   ]
+  },
+  {
+   "start": 1739.33,
+   "end": 1760.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am not saying that you possess it with its limitations. This is precisely the principle that “the simple reality is all things” (basit al-haqiqa kull al-ashya'). “The simple reality is all things” means that this giver of existence possesses everything. But does it possess everything with its limitations, its quiddities (mahiyyat), its determinations (ta'ayyunat), with what makes this thing different from that one? The answer is emphatically no.",
+   "terms": [
+    "بسيط الحقيقة كل الأشياء",
+    "الموجد",
+    "ماهياتها",
+    "تعيناتها"
+   ]
+  },
+  {
+   "start": 1760.33,
+   "end": 1783.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After determination, after emanation (tarashshuh), after the effusion of being (ifada), after self-disclosure (tajalli), what happens? There comes to be this, and this, and this, and this. But when do these several “thises” become multiple? Before self-disclosure or after self-disclosure? After self-disclosure, after effusion, after the mode comes to be, not before it.",
+   "terms": [
+    "التعين",
+    "الترشح",
+    "الإفاضة",
+    "التجلي"
+   ]
+  },
+  {
+   "start": 1783.33,
+   "end": 1803.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet it is possible for it to have a mode, and it is possible for it not to have a mode. It is possible for it to have self-disclosure and effusion, and it is possible for it not to have them. I wonder, is this meaning clear? He says, “In truth, the contingent being, too, does not cease to exist. It becomes hidden.”",
+   "terms": [
+    "شأن",
+    "تجلي",
+    "إفاضة",
+    "الممكن"
+   ]
+  },
+  {
+   "start": 1803.33,
+   "end": 1826.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear brothers, in my humble judgment, a number of these marginal notes are incorrect. But for now, either out of courtesy or to avoid taking up time, my dear sir, I am not going to say, “Here so-and-so has said something, and this is incorrect.” Accordingly, do not get the impression that all the marginal notes given here are correct, at least according to my limited understanding, my dear brothers.",
+   "terms": [
+    "الحواشي"
+   ]
+  },
+  {
+   "start": 1826.33,
+   "end": 1845.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For our shaykh and teacher, Shaykh Hasanzada, in these marginal notes that I have read... Well, since it is easy to lay the blame on the person who wrote up the lectures or on those who edited these notes, we can say, perhaps it was they. Otherwise, many of them contain obvious mistakes and cannot be accepted.",
+   "terms": [
+    "شيخ حسن زاده",
+    "الحواشي",
+    "المقرر",
+    "محرريها"
+   ]
+  },
+  {
+   "start": 1845.33,
+   "end": 1864.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In truth, the contingent being, too, does not cease to exist. It becomes hidden and enters into the hidden reality (batin) from which it emerged.” Stay with me here. Do not let your mind go to the hidden reality in the sense of imagining some sort of box, my dear sir,",
+   "terms": [
+    "الممكن",
+    "يختفي",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1864.33,
+   "end": 1887.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or some kind of storehouse, my dear sir, where these things were present, and now they take them with their determinations and put them where? Somewhere else. That is not what is meant by the hidden reality. What is meant by His words,",
+   "terms": [
+    "تعيناتها",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1887.33,
+   "end": 1894.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing whose treasuries are not with Us” [al-Hijr 15:21],",
+   "terms": [
+    "خزائنه"
+   ]
+  },
+  {
+   "start": 1894.33,
+   "end": 1902.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is not that this thing present in the treasuries is present there in its known measure. Absolutely not.",
+   "terms": [
+    "الخزائن",
+    "قدره المعلوم"
+   ]
+  },
+  {
+   "start": 1902.33,
+   "end": 1912.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing whose treasuries are not with Us, and We send it down only in a known measure.” [al-Hijr 15:21]",
+   "terms": [
+    "خزائنه",
+    "ننزله",
+    "قدر معلوم"
+   ]
+  },
+  {
+   "start": 1912.33,
+   "end": 1932.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When does this known measure become actual for it? In its descent (tanazzul), not while it is present where? In the treasuries. Now, this descent takes place by degrees. It descends from the intellect ('aql) to the estimative faculty (wahm), from the estimative faculty to the imagination (khayal), from the imagination to the common sense (al-hiss al-mushtarak), and so on and so forth.",
+   "terms": [
+    "التنزل",
+    "الوهم",
+    "الخيال",
+    "الحس المشترك"
+   ]
+  },
+  {
+   "start": 1932.33,
+   "end": 1950.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And at every descent, which takes place by way of self-disclosure, not by way of vacating the prior station (tajafi), at every descent it takes on what? It takes on a particular determination, and it takes on a property peculiar to what? To that determination.",
+   "terms": [
+    "التجلي",
+    "التجافي",
+    "تعينا خاصا",
+    "حكما خاصا"
+   ]
+  },
+  {
+   "start": 1950.33,
+   "end": 1970.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, if it is still unclear, I can explain it further. So this single individual existence (al-wujud al-wahid al-shakhsi), in which there is no multiplicity at the level of existence, does not mean the denial of what? The denial of its modes. It does not mean the denial of its manifestations. What, then, does the Hereafter amount to? Well? One of the modes of this existence. What does this world amount to? One of its modes.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "شؤونه",
+    "مظاهره",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 1970.33,
+   "end": 1990.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does the sensible world amount to? One of its modes. Just as, in your own case, the intellect is one of the modes of the soul (nafs), the estimative faculty is one of the modes of the soul, the imagination is one of the modes of the soul, and sensation is one of its modes. These are all modes. But is this incompatible with the human being's being one, or is it not? It is not. Such is this single individual existence.",
+   "terms": [
+    "عالم الحس",
+    "العقل",
+    "شؤون النفس",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1990.33,
+   "end": 2010.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when we say “a single individual,” do not let your mind run to the conclusion that we therefore deny everything. No, we do not wish to deny anything. So do we deny the prophets or do we not deny the prophets? Do we deny the revealed laws (shara'i') or do we not deny the revealed laws? No, my dear sir. We deny neither the angel nor Satan. The angel is one of His modes, and so He is called the Guide (al-Hadi).",
+   "terms": [
+    "الأنبياء",
+    "الشرائع",
+    "الملك",
+    "الهادي"
+   ]
+  },
+  {
+   "start": 2010.33,
+   "end": 2032.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And Satan is one of His modes, and so He is called what? The One Who Leads Astray (al-Mudill). He guides and leads astray. Paradise is one of His modes, and Hell is what? One of His modes. Just as you yourself have mercy, and you also have what? You also have anger. Both are modes of yours.",
+   "terms": [
+    "الشيطان",
+    "المضل",
+    "الجنة",
+    "النار"
+   ]
+  },
+  {
+   "start": 2032.33,
+   "end": 2039.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "So, “O human being, you are indeed toiling toward…” [al-Inshiqaq 84:6]",
+   "terms": [
+    "يا أيها الإنسان",
+    "كادح"
+   ]
+  },
+  {
+   "start": 2039.33,
+   "end": 2041.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Toward whom?",
+   "terms": []
+  },
+  {
+   "start": 2041.33,
+   "end": 2042.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Toward your Lord.” [al-Inshiqaq 84:6]",
+   "terms": [
+    "ربك"
+   ]
+  },
+  {
+   "start": 2042.33,
+   "end": 2045.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are you doing, my dear sir? It is in order to meet Him.",
+   "terms": [
+    "اللقاء"
+   ]
+  },
+  {
+   "start": 2045.33,
+   "end": 2047.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And you shall meet Him.” [al-Inshiqaq 84:6]",
+   "terms": [
+    "فملاقيه"
+   ]
+  },
+  {
+   "start": 2047.33,
+   "end": 2055.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But the question is, where do you meet Him? Do you meet Him in a mode in which there is compassion and mercy, meaning,",
+   "terms": [
+    "شأن",
+    "الرأفة",
+    "الرحمة"
+   ]
+  },
+  {
+   "start": 2055.33,
+   "end": 2058.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Gardens beneath which rivers flow,” and “God's good pleasure is greater still” [al-Tawba 9:72],",
+   "terms": [
+    "الجنات",
+    "رضوان من الله"
+   ]
+  },
+  {
+   "start": 2058.33,
+   "end": 2066.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or do you meet Him in a mode in which there is what? In which there is retribution, wrath and punishment? Well?",
+   "terms": [
+    "الانتقام",
+    "الغضب",
+    "العقوبة"
+   ]
+  },
+  {
+   "start": 2066.33,
+   "end": 2069.33,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Its enclosing walls have encompassed them.” [al-Kahf 18:29]",
+   "terms": [
+    "سرادقها"
+   ]
+  },
+  {
+   "start": 2069.33,
+   "end": 2088.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For in any case, whom is everyone meeting? This single individual existence. Yet each person meets Him in one of His modes. I do not think there is a better exposition than this one for making individual unity (al-wahda al-shakhsiyya) intelligible, irrespective of whether the proof lends it support or not.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "شؤونه",
+    "الوحدة الشخصية",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2088.33,
+   "end": 2108.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At present, I personally believe that the difficulty with individual unity does not lie in the proofs at all. The difficulty lies in forming a conception of it. How can we accept that existence is one, with no second alongside it, and yet accept Paradise and Hell, angels and devils,",
+   "terms": [
+    "الوحدة الشخصية",
+    "الأدلة",
+    "الوجود",
+    "ملائكة"
+   ]
+  },
+  {
+   "start": 2108.33,
+   "end": 2127.33,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the Sacred Law (Shari'a), torment and ease, the arc of descent (qaws al-nuzul) and the arc of ascent (qaws al-su'ud), the world of the visible, the world of imagination, the world of intellect, the imaginal realm and the world of divine might (jabarut), and so forth? How do we conceive of all these? The answer is that it is entirely possible to conceive of this single individual in this way.",
+   "terms": [
+    "قوس النزول",
+    "قوس الصعود",
+    "عالم الشهادة",
+    "عالم الجبروت"
+   ]
+  },
+  {
+   "start": 2127.33,
+   "end": 2141.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In truth, the contingent being, too, does not cease to exist. It becomes hidden and enters into the hidden reality from which it emerged. The one who is veiled supposes that it ceases to exist.” Who is the one who is veiled? The speculative thinkers.",
+   "terms": [
+    "الممكن",
+    "الباطن",
+    "المحجوب",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 2141.77,
+   "end": 2163.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For this person who is veiled, does his inner sight (basira) function, or is it blind? It is blind. He is looking with his physical sight, or he is looking with his reason ('aql). His reason, too, is incapable of conceiving it. Although what did Mulla Sadra do? He took the reins of this philosophy to draw it toward what? To draw it toward mystical gnosis ('irfan). Thus he formulated for us the principle that the simple reality is all things.",
+   "terms": [
+    "المحجوب",
+    "البصيرة",
+    "ملا صدرا",
+    "بسيط الحقيقة كل الأشياء"
+   ]
+  },
+  {
+   "start": 2163.77,
+   "end": 2187.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “No, nothing whatsoever comes into existence from nothing. Every single thing came into existence from what? From something, from the treasuries (khaza'in). But in each of these treasuries, this thing has what? Its own particular mode of existence (wujud), until we reach the divine realm (al-suq' al-rububi), where it exists through His existence, glorified and exalted is He.”",
+   "terms": [
+    "الخزائن",
+    "الوجود",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 2187.77,
+   "end": 2207.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for how it exists, this is knowledge of the how (kayfufa). There is a philosophical discussion establishing that it is impossible to fathom its innermost reality, and a discussion based on the narrations concerning the prohibition of what? Of seeking knowledge of the how. This, then, pertains to the modality, and the modality cannot be ascertained. He says, “The one who is veiled supposes that it ceases to exist.”",
+   "terms": [
+    "علم الكيفوفة",
+    "الاكتناه",
+    "الكيفية",
+    "المحجوب"
+   ]
+  },
+  {
+   "start": 2207.77,
+   "end": 2231.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now he asks, what is the origin of this cessation of existence, this illusion of cessation? Where does this illusion come from? Where does this supposition come from? He says, “The illusion that the existence of the contingent being (mumkin) ceases likewise arises solely from positing individual instances (afrad) of existence.” You say that humanity has individual instances, Zayd, 'Amr, Bakr and Khalid.",
+   "terms": [
+    "توهم الانعدام",
+    "الممكن",
+    "الأفراد",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2231.77,
+   "end": 2255.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see right before you that Zayd has just been born, and 'Amr has just done what? Died. This one came into existence and that one ceased to exist. When is this conceivable? When humanity has what? Several individual instances. But suppose that humanity has only a single individual. Can you say that it came into existence and ceased to exist? That is inconceivable.",
+   "terms": [
+    "الإنسان",
+    "الأفراد",
+    "الانعدام"
+   ]
+  },
+  {
+   "start": 2255.77,
+   "end": 2272.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This bringing into existence and annihilating, or coming into existence and ceasing to exist, presupposes what? A multiplicity of individuals. He says, “The illusion that the existence of the contingent being ceases likewise arises solely from positing individual instances of existence,” meaning of the reality of existence, “like the extramental individuals that humanity has, for example. But this is not the case.”",
+   "terms": [
+    "الإيجاد والإعدام",
+    "الانوجاد والانعدام",
+    "حقيقة الوجود",
+    "الأفراد الخارجية"
+   ]
+  },
+  {
+   "start": 2272.77,
+   "end": 2294.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence has no individual instances. It has no concrete referents (masadiq). It has no multiplicity. “For existence…” Well then, what is existence? “For existence is a single reality in which there is no multiplicity.” Does this mean that everything over and above it, all this multiplicity that we see, is like the second image seen by someone with double vision? That is to say, like…",
+   "terms": [
+    "المصاديق",
+    "التعدد",
+    "التكثر",
+    "الأحول"
+   ]
+  },
+  {
+   "start": 2294.77,
+   "end": 2298.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“A mirage on a level plain, which the thirsty man takes for water.” [al-Nur 24:39]",
+   "terms": [
+    "سراب بقيعة",
+    "الظمآن"
+   ]
+  },
+  {
+   "start": 2298.77,
+   "end": 2317.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “No, absolutely not. That is not the case. And its individual instances…” The individual instances of existence. Here, mind you, do not follow the technical terminology. We are not discussing terminology. If you recall, in al-Nihaya we distinguished between the individual instance (fard) and what? The concrete referent (misdaq).",
+   "terms": [
+    "أفراد الوجود",
+    "النهاية",
+    "الفرد",
+    "المصداق"
+   ]
+  },
+  {
+   "start": 2317.77,
+   "end": 2336.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the individual instance pertains to a quidditative concept (mafhum mahawi), whereas the concrete referent pertains to what kind of concept? A philosophical concept. That distinction is not being taken into account here. Do not let your minds wander in that direction. Do not say, “How can he keep saying ‘individual instances, individual instances, individual instances’?” No, that is not what he has in mind.",
+   "terms": [
+    "المفهوم الماهوي",
+    "المفهوم الفلسفي",
+    "الفرد",
+    "المصداق"
+   ]
+  },
+  {
+   "start": 2336.77,
+   "end": 2354.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That discussion is actually a new and original one. That distinction is something quite different. It is not taken into account in the writings of these authors. That is why he speaks of individual instances of the reality of existence. What he means by individual instances is instances in the same sense in which Zayd is an individual instance of humanity. Then he says, “No, that is not the case.”",
+   "terms": [
+    "حقيقة الوجود",
+    "فردية زيد",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 2354.77,
+   "end": 2372.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For existence, in relation to its individual instances, is a common accident ('arad 'amm).” How strange! Why a common accident? Why is it not essential (dhati)? So do not get the idea that individual instances here are being contrasted with concrete referents. No. What is at issue is whether the existence that we speak of… I mean the concept of existence.",
+   "terms": [
+    "عرض عام",
+    "ذاتي",
+    "المصاديق",
+    "مفهوم الوجود"
+   ]
+  },
+  {
+   "start": 2372.77,
+   "end": 2389.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we speak, we are not speaking about a concept. We are speaking about a concrete referent. This concept denotes a concrete referent. Is that referent truly one or truly multiple? The answer is that it is truly one. Well then, how do we account for multiplicity? What is multiplicity? He says, “And its individual instances…”",
+   "terms": [
+    "المفهوم",
+    "المصداق",
+    "الكثرة",
+    "أفرادها"
+   ]
+  },
+  {
+   "start": 2389.77,
+   "end": 2411.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The individual instances of this reality are “by virtue of the relation (idafa) of this reality to quiddities (mahiyyat).” What do we abstract from this relation? One of its modes (shu'un). Well, what kind of relation? The answer is that this is an illuminative relation (idafa ishraqiyya), not a categorial relation (idafa maquliyya).",
+   "terms": [
+    "الماهيات",
+    "الشؤون",
+    "الإضافة الإشراقية",
+    "الإضافة المقولية"
+   ]
+  },
+  {
+   "start": 2411.77,
+   "end": 2426.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have repeatedly mentioned that in a categorial relation, the two things exist without there being any relation between them. Now, what is the relation between this notebook and this book? Hmm?",
+   "terms": [
+    "الإضافة المقولية",
+    "النسبة"
+   ]
+  },
+  {
+   "start": 2426.77,
+   "end": 2427.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "There is no relation.",
+   "terms": []
+  },
+  {
+   "start": 2427.77,
+   "end": 2428.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no relation. Well, what is the relation now?",
+   "terms": [
+    "النسبة"
+   ]
+  },
+  {
+   "start": 2428.77,
+   "end": 2444.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This one is above and that one is below. So in a categorial relation, what happens? The relation presupposes the existence of both relata. That is in a categorial relation. But in an illuminative relation, do we have two relata or one?",
+   "terms": [
+    "الإضافة المقولية",
+    "الطرفين",
+    "الإضافة الإشراقية"
+   ]
+  },
+  {
+   "start": 2444.77,
+   "end": 2445.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "One relatum.",
+   "terms": [
+    "طرف واحد"
+   ]
+  },
+  {
+   "start": 2445.77,
+   "end": 2464.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have something related (mudaf) and that to which it is related (mudaf ilayh). We do not have two relata, with this one being related and that one being related. No, no. There is something related, namely that which came into existence through attention being directed toward it, and that to which it is related, which is its nominal meaning (ma'na ismi), if the expression is apt.",
+   "terms": [
+    "مضاف",
+    "مضاف إليه",
+    "الالتفات",
+    "المعنى الاسمي"
+   ]
+  },
+  {
+   "start": 2464.77,
+   "end": 2483.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take, for example, this image that you bring into existence in your mind. Does it bear a relation to you or does it bear no relation? Hmm? Yes, a relation. In whom does it subsist? It subsists in me. But what does it mean to say that it subsists in me? It means that as long as I am attending to it, it exists.",
+   "terms": [
+    "الصورة",
+    "الإضافة",
+    "قائمة بي",
+    "الالتفات"
+   ]
+  },
+  {
+   "start": 2483.77,
+   "end": 2505.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The moment attention is withdrawn from it, it is nonexistent. But that is not the case with a categorial relation. Here, when he speaks of the relation of the reality of existence to quiddities, he means these modes that come into existence through this self-disclosure (tajalli) and through this emanation (ifada).",
+   "terms": [
+    "الإضافة المقولية",
+    "الماهيات",
+    "التجلي",
+    "الإفاضة"
+   ]
+  },
+  {
+   "start": 2505.77,
+   "end": 2526.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And its individual instances are by virtue of its relation,” the relation of the reality, “to quiddities. And the relation is a mental construct (amr i'tibari).” A construct in the sense of the fangs of ghouls? No. In what sense, then? In the sense intended by someone who says that quiddity is a mental construct. What does it mean to say that quiddity is a mental construct? Hmm? Is it like the fangs of ghouls?",
+   "terms": [
+    "الإضافة",
+    "أمر اعتباري",
+    "الماهية",
+    "أنياب الأغوال"
+   ]
+  },
+  {
+   "start": 2526.77,
+   "end": 2544.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, absolutely not. It means that it has no distinct correlate (ma bi-iza'), but it does have a basis for abstraction (mansha' intiza'). He says, “The relation is a mental construct. Hence the reality of existence has no existent individual instances that might be annihilated and pass away.”",
+   "terms": [
+    "ما بإزاء",
+    "منشأ انتزاع",
+    "أمر اعتباري",
+    "حقيقة الوجود"
+   ]
+  },
+  {
+   "start": 2544.77,
+   "end": 2562.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Rather, what passes away…” What, then, are bringing into existence and annihilating? “Rather, what passes away is the relation of that reality to these quiddities.” This is where the well-known saying of the mystics ('urafa') comes from, that divine unity (tawhid) consists in stripping away what? Stripping away relations.",
+   "terms": [
+    "الإيجاد والإعدام",
+    "العرفاء",
+    "التوحيد",
+    "إسقاط الإضافات"
+   ]
+  },
+  {
+   "start": 2562.77,
+   "end": 2581.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For fundamentally, if you wish to know true divine unity, true divine unity can be realized only by stripping away what? These relations. He says, and these are illuminative relations, mind you, not categorial relations, “Rather, what passes away is the relation of the reality to these individuals. And the passing away of the relation does not entail…”",
+   "terms": [
+    "التوحيد الحقيقي",
+    "الإضافات الإشراقية",
+    "الإضافة المقولية",
+    "زوال الإضافة"
+   ]
+  },
+  {
+   "start": 2581.77,
+   "end": 2602.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me here. “The passing away of the relation does not entail the annihilation of existence and the passing away of existence.” Does the passing away of the illuminative relation entail the annihilation of that to which something is related? Never, never. If you extinguish this relation to this particular mode, does that mean that you yourself have been annihilated? No, absolutely not.",
+   "terms": [
+    "زوال الإضافة",
+    "انعدام الوجود",
+    "الإضافة الإشراقية",
+    "المضاف إليه"
+   ]
+  },
+  {
+   "start": 2602.77,
+   "end": 2625.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The passing away of the relation does not entail the annihilation of existence,” meaning that to which something is related, “and its passing away, such that it would entail the transformation of the reality of existence into the reality of…” What? “Into the reality of nonexistence ('adam). And it is passing away in the sense of nonexistence that is impossible, since the passing away of existence in its own right necessarily means the nonexistence of that existence. It is nonexistence.”",
+   "terms": [
+    "المضاف إليه",
+    "حقيقة الوجود",
+    "حقيقة العدم",
+    "زوال الوجود بالأصالة"
+   ]
+  },
+  {
+   "start": 2625.77,
+   "end": 2641.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And its falsity is evident.” For does existence pass away or does it not pass away? Existence does not pass away. Either it exists or it does not exist. “And its falsity is evident.” Now pay close attention. From this point on, go and think carefully about this for me.",
+   "terms": [
+    "الوجود",
+    "الزوال",
+    "بطلانه"
+   ]
+  },
+  {
+   "start": 2641.77,
+   "end": 2660.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If existence is one and there is no multiplicity in it, is there still any room for a discussion of mutual disparity (tabayun), or is there no room for such a discussion? Is there any room for the Peripatetics' (Mashsha'iyyun) discussion of mutual disparity, or is there no room for it? Why? Because that is founded on multiplicity. It asks whether this multiplicity is graded or mutually disparate.",
+   "terms": [
+    "التباين",
+    "المشائين",
+    "الكثرة",
+    "متشككة"
+   ]
+  },
+  {
+   "start": 2660.77,
+   "end": 2665.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there any room for gradation (tashkik), or is there no room for gradation?",
+   "terms": [
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2665.77,
+   "end": 2667.77,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In existence itself, of course.",
+   "terms": [
+    "أصل الوجود"
+   ]
+  },
+  {
+   "start": 2667.77,
+   "end": 2684.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hmm? He says, in existence itself. The reality of existence is one. The reality of existence is one and graded. Is there room for that or is there no room for it? There is no room for it. Hence, in this corollary, which is the very crux of the discussion, he will negate gradation as understood in Transcendent Philosophy (al-hikma al-muta'aliya).",
+   "terms": [
+    "أصل الوجود",
+    "حقيقة الوجود",
+    "التشكيك",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 2684.77,
+   "end": 2690.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that it is founded on multiplicity, and we have no multiplicity in which there could be gradation.",
+   "terms": [
+    "الكثرة",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2690.77,
+   "end": 2691.77,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord…",
+   "terms": [
+    "الحمد لله"
+   ]
+  },
+  {
+   "start": 2691.77,
+   "end": 2727.69,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless choral singing]",
+   "terms": []
+  }
+ ]
+}

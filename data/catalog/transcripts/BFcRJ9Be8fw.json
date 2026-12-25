@@ -1,0 +1,2359 @@
+{
+ "id": "BFcRJ9Be8fw",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-25T02:49:37.940269Z",
+ "duration": 2687.48,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 720.7473355,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T02:49:37.940269Z",
+   "problem": null,
+   "segment_count": 52
+  },
+  {
+   "start": 720.7473355,
+   "end": 1439.7727100000002,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T02:49:37.940269Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 1439.7727100000002,
+   "end": 2159.3952265,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T02:49:37.940269Z",
+   "problem": null,
+   "segment_count": 51
+  },
+  {
+   "start": 2159.3952265,
+   "end": 2687.48,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T02:49:37.940269Z",
+   "problem": null,
+   "segment_count": 42
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 65.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 65.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And in the Lesser Resurrection, it is its transformation from the world of the seen ('alam al-shahada) to the world of the unseen ('alam al-ghayb), and from one form to another within a single world.”",
+   "terms": [
+    "القيامة الصغرى",
+    "عالم الشهادة",
+    "عالم الغيب",
+    "صورة"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 110.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion concerned explaining what bringing into existence (ijad) is and what annihilation (i'dam) is. We said that bringing into existence is the act of bringing something into manifestation from the hidden recesses of the unseen. What is meant by the unseen is the world of knowledge ('alam al-'ilm), that is, the divine domain (al-suq' al-rububi).",
+   "terms": [
+    "الإيجاد",
+    "الإعدام",
+    "عالم العلم",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 110.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what is annihilation? Annihilation is the return of a thing to its original abode.",
+   "terms": [
+    "الإعدام",
+    "موطنه الأصلي"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 128.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, we belong to God, and indeed, to Him we shall return.” [al-Baqara 2:156]",
+   "terms": [
+    "إنا لله",
+    "راجعون"
+   ]
+  },
+  {
+   "start": 128.0,
+   "end": 146.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This annihilation, however, has degrees and levels. The first level is the one to which he referred when he said, “And His annihilation of them in the Greater Resurrection (al-qiyama al-kubra), which consists in His manifestation in His oneness.”",
+   "terms": [
+    "الإعدام",
+    "القيامة الكبرى",
+    "ظهوره بوحدته"
+   ]
+  },
+  {
+   "start": 146.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To whom does sovereignty belong today? To God, the One, the All-Subduing.” [Ghafir 40:16]",
+   "terms": [
+    "الملك",
+    "الواحد القهار"
+   ]
+  },
+  {
+   "start": 150.0,
+   "end": 155.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And they shall know that God is the Manifest Truth.” [al-Nur 24:25]",
+   "terms": [
+    "الحق المبين"
+   ]
+  },
+  {
+   "start": 155.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But before reaching the Greater Resurrection, there is another resurrection, namely, the Lesser Resurrection (al-qiyama al-sughra). What is meant by the Lesser Resurrection to which he refers? He says, “And in the Lesser Resurrection, it is its transformation from the world of the seen to the world of the unseen.”",
+   "terms": [
+    "القيامة الكبرى",
+    "القيامة الصغرى",
+    "عالم الشهادة",
+    "عالم الغيب"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 208.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ordinarily, when the expression “the Lesser Resurrection” is used in scholarly writings, it means the passage from this world to the intermediate world ('alam al-barzakh). The Greater Resurrection means the passage to the world of resurrection and the Great Gathering (al-hashr al-akbar). This is the conventional terminology.",
+   "terms": [
+    "القيامة الصغرى",
+    "عالم البرزخ",
+    "القيامة الكبرى",
+    "الحشر الأكبر"
+   ]
+  },
+  {
+   "start": 208.0,
+   "end": 231.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is what is meant when the expression is used. He also explained the Greater Resurrection, saying that it is the Promised Day, as we indicated in the preceding passage. That is, on page 152, he says, “Among them is that which is promised and awaited by all, and which is called the Resurrection”—which one?—“the Greater Resurrection.”",
+   "terms": [
+    "القيامة الكبرى",
+    "اليوم الموعود",
+    "موعود منتظر"
+   ]
+  },
+  {
+   "start": 231.0,
+   "end": 246.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In contrast to this, what would the Lesser Resurrection be? It would be the passage to the intermediate world. On the basis of this interpretation, the following question might arise.",
+   "terms": [
+    "القيامة الصغرى",
+    "عالم البرزخ",
+    "التفسير"
+   ]
+  },
+  {
+   "start": 246.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why does he say, “The transformation of a thing from the world of the seen to the world of the unseen, or from one form to”—what?—“another form”? Why does he refer to these two possibilities, using the word “or”?",
+   "terms": [
+    "عالم الشهادة",
+    "عالم الغيب",
+    "صورة",
+    "أو"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 286.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some of those who have interpreted this passage have explained it as follows. Pay close attention. They have explained it in the following manner. One commentator says that this is because there is a disagreement among the eminent scholars concerning the ascending intermediate realm (al-barzakh al-su'udi).",
+   "terms": [
+    "المفسرين",
+    "الأعلام",
+    "البرزخ الصعودي"
+   ]
+  },
+  {
+   "start": 286.0,
+   "end": 311.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it one of the constituent parts of this world of ours, or is it one of the constituent parts of the Great Gathering? Which of the two? In other words, is the ascending intermediate world part of the world of the seen, or is it part of which world? The world of the hereafter and the world of the unseen. Which of the two?",
+   "terms": [
+    "الحشر الأكبر",
+    "البرزخ الصعودي",
+    "عالم الشهادة",
+    "عالم الآخرة"
+   ]
+  },
+  {
+   "start": 311.0,
+   "end": 316.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose, then, that we say that the ascending intermediate realm, concerning which it is said,",
+   "terms": [
+    "البرزخ الصعودي"
+   ]
+  },
+  {
+   "start": 316.0,
+   "end": 320.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever dies, his resurrection has already taken place.”",
+   "terms": [
+    "من مات فقد قامت قيامته"
+   ]
+  },
+  {
+   "start": 320.0,
+   "end": 325.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And which resurrection is that? The Lesser Resurrection, that is, in the intermediate world.",
+   "terms": [
+    "القيامة الصغرى",
+    "عالم البرزخ"
+   ]
+  },
+  {
+   "start": 325.0,
+   "end": 328.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever dies, his resurrection has already taken place.”",
+   "terms": [
+    "من مات فقد قامت قيامته"
+   ]
+  },
+  {
+   "start": 328.0,
+   "end": 342.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we say that the intermediate realm is part of this world, then it is a passage from one form to what? To another form.",
+   "terms": [
+    "البرزخ",
+    "صورة"
+   ]
+  },
+  {
+   "start": 342.0,
+   "end": 358.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we say that the intermediate realm and the Lesser Resurrection belong to which world? To the world of the unseen. Then in the Lesser Resurrection there is a passage from the seen to what? To the unseen.",
+   "terms": [
+    "البرزخ",
+    "القيامة الصغرى",
+    "عالم الغيب",
+    "الشهادة"
+   ]
+  },
+  {
+   "start": 358.0,
+   "end": 380.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, his statement, “And in the Lesser Resurrection, it is its transformation from the world of the seen to the world of the unseen, or from one form to another within a single world,” is an allusion to the disagreement that exists concerning what? Concerning the intermediate realm.",
+   "terms": [
+    "القيامة الصغرى",
+    "عالم الشهادة",
+    "عالم الغيب",
+    "البرزخ"
+   ]
+  },
+  {
+   "start": 380.0,
+   "end": 395.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is whether the ascending intermediate realm—mind you, the ascending, as opposed to the descending intermediate realm (al-barzakh al-nuzuli)—is part of this world, albeit in another form, or whether it is part of what? Of the world of the unseen.",
+   "terms": [
+    "البرزخ الصعودي",
+    "النزولي",
+    "عالم الغيب"
+   ]
+  },
+  {
+   "start": 395.0,
+   "end": 405.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Naturally, each of the two groups has its own proofs. They say that the proof that it belongs to this world is that a human being's deeds do not come to an end.",
+   "terms": [
+    "أعمال الإنسان",
+    "أدلته"
+   ]
+  },
+  {
+   "start": 405.0,
+   "end": 412.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“When the son of Adam dies, his deeds come to an end”—except for what?—“except for three,” “except for five,” “except for seven,” and the like.",
+   "terms": [
+    "ابن آدم",
+    "انقطع عمله"
+   ]
+  },
+  {
+   "start": 412.0,
+   "end": 417.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, does the realm of progression toward perfection (takamul) remain open, or is it closed?",
+   "terms": [
+    "عالم التكامل"
+   ]
+  },
+  {
+   "start": 417.0,
+   "end": 418.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It remains open.",
+   "terms": []
+  },
+  {
+   "start": 418.0,
+   "end": 431.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It remains open. This is another opportunity for the human being. This is extremely important, truly extremely important. Has God, glorified and exalted be He, given the human being the opportunity to live for [number unclear] years, or to live for three hundred million years, for example? Well?",
+   "terms": [
+    "التكامل",
+    "الله سبحانه وتعالى"
+   ]
+  },
+  {
+   "start": 431.0,
+   "end": 445.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, no, God, glorified and exalted be He, has given him the opportunity to live for hundreds of thousands of years, millions of years, at the very least through what? Through his deeds, through the principle that,",
+   "terms": [
+    "أعماله"
+   ]
+  },
+  {
+   "start": 445.0,
+   "end": 454.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever establishes a good practice (sunna hasana) shall have its reward and the reward of”—whom?—“whoever acts upon it until the Day of Resurrection.”",
+   "terms": [
+    "سنة حسنة",
+    "أجرها",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 454.0,
+   "end": 467.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Remarkable! “Whoever acts upon it until the Day of Resurrection.” So it becomes clear to which world this intermediate world is connected. It is connected to the world of this life (al-dunya), not to the world of resurrection. Indeed.",
+   "terms": [
+    "يوم القيامة",
+    "عالم البرزخ",
+    "عالم الدنيا"
+   ]
+  },
+  {
+   "start": 467.0,
+   "end": 488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, in discussions other than the present one—and, God willing, this will come up later, God willing—we have distinguished between a human being's deeds in this life and his deeds in the intermediate realm. We said that in this life he is able both to initiate deeds (huduth) and to sustain them (baqa') and keep them going.",
+   "terms": [
+    "الدنيا",
+    "البرزخ",
+    "حدوثاً",
+    "بقاءً"
+   ]
+  },
+  {
+   "start": 488.0,
+   "end": 499.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the intermediate realm, however, does he have the ability to initiate deeds or does he lack that ability? No. The door to initiating deeds is closed. Which door alone remains open to him? The door to sustaining them, the door to their continuation.",
+   "terms": [
+    "البرزخ",
+    "الحدوث",
+    "البقاء",
+    "الاستمرار"
+   ]
+  },
+  {
+   "start": 499.0,
+   "end": 519.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is an important point, brothers. A human being must strive, as far as he possibly can in this plane of existence (nash'a), to establish what? A good practice. For while he is sitting there in the intermediate realm, God, glorified and exalted be He, has, so to speak, opened an account for him, my dear friend.",
+   "terms": [
+    "النشأة",
+    "سنة حسنة",
+    "البرزخ"
+   ]
+  },
+  {
+   "start": 519.0,
+   "end": 529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He keeps going back to his bank, my dear friend, and sees that his capital is increasing. Where is it coming from? He has absolutely no idea. He does not know them, and they do not know him. They simply pray for him.",
+   "terms": [
+    "رأس ماله",
+    "يدعون له"
+   ]
+  },
+  {
+   "start": 529.0,
+   "end": 536.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we believe with regard to the friends of God (awliya'), the prophets and the Imams, when we say,",
+   "terms": [
+    "الأولياء",
+    "الأنبياء",
+    "الأئمة"
+   ]
+  },
+  {
+   "start": 536.0,
+   "end": 541.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And raise”—what?—“and raise his rank.”",
+   "terms": [
+    "وارفع درجته"
+   ]
+  },
+  {
+   "start": 541.0,
+   "end": 552.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This raising of rank is something God, glorified and exalted be He, does. Hence, “Grant him such and such,” and so forth. So the door is open. This is one piece of evidence. Another piece of evidence is that on the Day of Resurrection they will say to the human being,",
+   "terms": [
+    "رفع الدرجة",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 552.0,
+   "end": 555.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“How many years did you remain on earth?” [al-Mu'minun 23:112]",
+   "terms": [
+    "كم لبثتم في الأرض",
+    "عدد سنين"
+   ]
+  },
+  {
+   "start": 555.0,
+   "end": 562.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, they regard everything prior to the Great Gathering as having taken place where? On earth.",
+   "terms": [
+    "الحشر الأكبر",
+    "الأرض"
+   ]
+  },
+  {
+   "start": 562.0,
+   "end": 565.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“How many years did you remain on earth?” [al-Mu'minun 23:112]",
+   "terms": [
+    "كم لبثتم في الأرض",
+    "عدد سنين"
+   ]
+  },
+  {
+   "start": 565.0,
+   "end": 582.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet he did not remain in this life alone. He remained in this life, and where else did he remain? In the intermediate realm. In any case, there are many pieces of evidence. There is evidence on the other side as well, which I do not wish to go into now. This is which interpretation? The first interpretation, which a number of eminent scholars have mentioned.",
+   "terms": [
+    "الدنيا",
+    "البرزخ",
+    "التفسير الأول",
+    "الأعلام"
+   ]
+  },
+  {
+   "start": 582.0,
+   "end": 601.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Although this interpretation that has been mentioned is correct in its own context, in light of what will follow in al-Qaysari's wording in this introduction, no, he means something else. This is not what he means.",
+   "terms": [
+    "التفسير",
+    "القيصري",
+    "المقدمة"
+   ]
+  },
+  {
+   "start": 601.0,
+   "end": 615.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What he means, as he himself explains, is that the Lesser Resurrection has a number of concrete instances (masadiq). The first instance is the passage to the intermediate world.",
+   "terms": [
+    "القيامة الصغرى",
+    "مصاديق",
+    "المصداق الأول",
+    "عالم البرزخ"
+   ]
+  },
+  {
+   "start": 615.0,
+   "end": 633.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what he explained in saying, “Its transformation from the world of the seen to”—which world?—“the world of the unseen.” This is the first instance. The second instance is the renewal of similars (tajaddud al-amthal) on this plane of existence, within a single world.",
+   "terms": [
+    "عالم الشهادة",
+    "عالم الغيب",
+    "تجدد الأمثال",
+    "النشأة"
+   ]
+  },
+  {
+   "start": 633.0,
+   "end": 644.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, at each and every instant, a thing is different from what it was at the preceding instant, and it is different from what? From what it will be at the following instant.",
+   "terms": [
+    "الآن السابق",
+    "الآن اللاحق"
+   ]
+  },
+  {
+   "start": 644.0,
+   "end": 656.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you wish us to speak in philosophical language, this would be substantial motion (al-haraka al-jawhariyya), assuming, for the sake of example, that we identify substantial motion with the renewal of similars. Later it will become clear whether the two are identical or distinct. Substantial motion.",
+   "terms": [
+    "الحركة الجوهرية",
+    "تجدد الأمثال"
+   ]
+  },
+  {
+   "start": 656.0,
+   "end": 675.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Its transformation from one form to another.” It was a vegetative form, then it became an animal form, then it became what kind of form? A human form. Then it became an angelic form, then a predatory form, then it became another form, and so on and so forth.",
+   "terms": [
+    "صورة نباتية",
+    "صورة حيوانية",
+    "صورة إنسانية",
+    "صورة ملكية"
+   ]
+  },
+  {
+   "start": 675.0,
+   "end": 689.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All of this constitutes a multiplicity of forms. But where? In which world? In the world of the seen, before it passes to the world of the unseen. This is also what he explained on page 151. Turn with me to page 151 of the book.",
+   "terms": [
+    "تعدد الصور",
+    "عالم الشهادة",
+    "عالم الغيب"
+   ]
+  },
+  {
+   "start": 689.0,
+   "end": 704.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Among them”—that is, among these five Hours. Page 151. Follow along with us. He says, “Among them is that which occurs at every instant and every hour,",
+   "terms": [
+    "الساعات الخمس",
+    "كل آن وساعة"
+   ]
+  },
+  {
+   "start": 704.0,
+   "end": 720.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "for at every instant there emerge from the unseen into the seen, and pass from the seen into the unseen, such meanings (ma'ani), divine self-disclosures (tajalliyat), things coming into being and things passing away as none but God can encompass.”",
+   "terms": [
+    "المعاني",
+    "التجليات",
+    "الكائنات",
+    "الفاسدات"
+   ]
+  },
+  {
+   "start": 720.75,
+   "end": 724.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why it was given that name. God, the Exalted, says,",
+   "terms": []
+  },
+  {
+   "start": 724.75,
+   "end": 733.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Rather, they are in confusion about a new creation.” [Qaf 50:15]",
+   "terms": [
+    "خلق جديد"
+   ]
+  },
+  {
+   "start": 733.75,
+   "end": 751.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what he means here—he is speaking about the Lesser Resurrection (al-qiyama al-sughra), you see, because immediately afterward he says, “And it is called the Lesser Resurrection,” in the second line of page 152. All these things, that is, the renewal of similitudes (tajaddud al-amthal), the transition from one form to another, which is substantial motion (al-haraka al-jawhariyya), or the renewal of similitudes and so forth.",
+   "terms": [
+    "القيامة الصغرى",
+    "تجدد الأمثال",
+    "الحركة الجوهرية"
+   ]
+  },
+  {
+   "start": 751.75,
+   "end": 765.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the most important differences between substantial motion and the renewal of similitudes is that substantial motion occurs in the material realm, whereas the renewal of similitudes is more comprehensive than what? More comprehensive than the material realm. This is what he says. Then he says, “And among them is natural death,” as he said,",
+   "terms": [
+    "الحركة الجوهرية",
+    "تجدد الأمثال",
+    "نشأة المادة",
+    "الموت الطبيعي"
+   ]
+  },
+  {
+   "start": 765.75,
+   "end": 769.75,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever dies, his”—what has come to pass?—“his resurrection has come to pass.”",
+   "terms": [
+    "من مات فقد قامت قيامته"
+   ]
+  },
+  {
+   "start": 769.75,
+   "end": 785.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is entry into the intermediate world (barzakh). He says, “Corresponding to it is voluntary death,” that is, corresponding to natural death. So he mentions what? A third instance of the Lesser Resurrection. How many instances of the Lesser Resurrection do we now have? The first instance is the renewal of similitudes or substantial motion.",
+   "terms": [
+    "عالم البرزخ",
+    "الموت الإرادي",
+    "القيامة الصغرى",
+    "تجدد الأمثال"
+   ]
+  },
+  {
+   "start": 785.75,
+   "end": 800.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the second instance? Natural death and entry into the ascending intermediate world (al-barzakh al-su'udi). The third instance is likewise entry into the ascending intermediate world, but how? Voluntarily. And not in what manner? Naturally.",
+   "terms": [
+    "الموت الطبيعي",
+    "عالم البرزخ الصعودي",
+    "إرادي",
+    "طبيعي"
+   ]
+  },
+  {
+   "start": 800.75,
+   "end": 820.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps the passage we are presently considering is closer to this understanding than to what? To the first interpretation. He says—let us read the passage—he says, “In the Lesser Resurrection, a thing passes from the world of the seen ('alam al-shahada) to the world of the unseen ('alam al-ghayb).” This occurs in natural death or in what kind of death? Voluntary death,",
+   "terms": [
+    "الصغرى",
+    "عالم الشهادة",
+    "عالم الغيب",
+    "الموت الاختياري"
+   ]
+  },
+  {
+   "start": 820.75,
+   "end": 834.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "because it passes into the intermediate world. “Or from one form to another.” This occurs in what world? Within one and the same world. Full stop. “Thus, quiddities (mahiyyat) are the forms of His perfections.”",
+   "terms": [
+    "عالم البرزخ",
+    "صورة",
+    "الماهيات",
+    "صور كمالاته"
+   ]
+  },
+  {
+   "start": 834.75,
+   "end": 850.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. What is quiddity (mahiyya)? What is quiddity? Let us explain quiddity precisely, although I have explained it in detail",
+   "terms": [
+    "الماهية"
+   ]
+  },
+  {
+   "start": 850.75,
+   "end": 869.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in our discussions of the first volume of al-Asfar. Here, however, we shall explain it to the extent relevant to our discussion, because some of our students, let us suppose, do not attend our lectures on philosophy or al-Asfar. For the philosophers (hukama') and the Peripatetics (mashsha'in), quiddity is in reality",
+   "terms": [
+    "الأسفار",
+    "الفلسفة",
+    "الحكماء",
+    "المشائين"
+   ]
+  },
+  {
+   "start": 869.75,
+   "end": 886.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the reflection of the reality of a thing in the mind. Let me repeat that. Quiddity. Here is an external thing, and it is existence (wujud).",
+   "terms": [
+    "انعكاس",
+    "حقيقة الشيء",
+    "الذهن",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 886.75,
+   "end": 900.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When this comes to be reflected in the mind, what do we call that which is reflected from this existence? We call it a quiddity.",
+   "terms": [
+    "الذهن",
+    "الوجود",
+    "ماهية"
+   ]
+  },
+  {
+   "start": 900.75,
+   "end": 918.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, we now have a general rule. For the moment, do not concern yourselves with the mode of existence, the limit of existence, or my saying that the limit of existence is something privative. Put these matters aside. We shall discuss them in their proper place. For now, what is their technical usage? On this basis, then, whatever is not reflected in the mind,",
+   "terms": [
+    "نحو الوجود",
+    "حد الوجود",
+    "أمر عدمي",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 918.75,
+   "end": 934.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "does it have a quiddity or does it have no quiddity? It has no quiddity. God exists. Is a form of His existence reflected in the mind or is it not? It is not reflected. Therefore, He has no quiddity.",
+   "terms": [
+    "الماهية",
+    "الله",
+    "الوجود",
+    "صورة"
+   ]
+  },
+  {
+   "start": 934.75,
+   "end": 948.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does nonexistence ('adam) have a quiddity or does it have no quiddity? Why? No, because it is no thing from which anything could be reflected.",
+   "terms": [
+    "العدم",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 948.75,
+   "end": 963.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence they said that the Necessary Being (al-Wajib) has no quiddity because He is above quiddity, and that nonexistence has no quiddity because it is what? Well? Beneath quiddity.",
+   "terms": [
+    "الواجب",
+    "الماهية",
+    "العدم"
+   ]
+  },
+  {
+   "start": 963.75,
+   "end": 980.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The former is not reflected on account of the intensity of His existence. And what about the latter? It is not reflected on account of its utter nullity. Neither, however, is reflected, so neither has a quiddity. As for the human being, the heavens, the earth and so forth, these are existences. What do we call that which is reflected from them? Quiddity.",
+   "terms": [
+    "شدة وجوده",
+    "بطلانه",
+    "وجودات",
+    "ماهية"
+   ]
+  },
+  {
+   "start": 980.75,
+   "end": 996.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is the question. Pay attention to me. I want to get to a point that you should always retain in your minds. Keep it constantly in mind. So where is the original locus of quiddities?",
+   "terms": [
+    "الموطن الأصلي",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 996.75,
+   "end": 998.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? In external reality or in the mind?",
+   "terms": [
+    "الخارج",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 998.75,
+   "end": 999.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In the mind.",
+   "terms": [
+    "الذهن"
+   ]
+  },
+  {
+   "start": 999.75,
+   "end": 1007.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the mind, my dear fellow. Their original locus is the mind. Because when this quiddity comes into external reality, is it a quiddity or is it existence?",
+   "terms": [
+    "الموطن الأصلي",
+    "الذهن",
+    "الماهية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1007.75,
+   "end": 1008.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Existence.",
+   "terms": [
+    "وجود"
+   ]
+  },
+  {
+   "start": 1008.75,
+   "end": 1029.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is existence. So if we put our finger on any quiddity whatsoever, where is its original locus and its fundamental domain? It is the mind.",
+   "terms": [
+    "الماهيات",
+    "موطنها الأصلي",
+    "صقعها الأساسي",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 1029.75,
+   "end": 1050.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Think before you answer. A question. Does quiddity, insofar as it is quiddity, catch the scent of existence, or does it not catch the scent of existence?",
+   "terms": [
+    "الماهية بما هي ماهية",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1050.75,
+   "end": 1053.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Insofar as it is what it is, it does not catch it.",
+   "terms": [
+    "ما هي",
+    "لا تشم"
+   ]
+  },
+  {
+   "start": 1053.75,
+   "end": 1054.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it catch it or not?",
+   "terms": []
+  },
+  {
+   "start": 1054.75,
+   "end": 1056.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It does.",
+   "terms": []
+  },
+  {
+   "start": 1056.75,
+   "end": 1059.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does? Did we not say that as soon as it is in external reality, what does it become, existence or quiddity?",
+   "terms": [
+    "الخارج",
+    "وجود",
+    "ماهية"
+   ]
+  },
+  {
+   "start": 1059.75,
+   "end": 1060.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Existence.",
+   "terms": [
+    "وجود"
+   ]
+  },
+  {
+   "start": 1060.75,
+   "end": 1078.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It becomes existence, not quiddity. I said, “Quiddity insofar as it is quiddity.” Why did I tell you to think? Quiddity insofar as it is quiddity, meaning that this designation is preserved for it, does it catch the scent of existence or does it not?",
+   "terms": [
+    "الماهية بما هي ماهية",
+    "العنوان",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1078.75,
+   "end": 1099.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has never caught the scent of existence, and it will never catch what? The scent of existence. Why? Because where is its domain, its locus, its origin? In the mind. If it comes to be somewhere other than the mind, is it a quiddity or is it no longer a quiddity? Has this truth become clear or has it not?",
+   "terms": [
+    "رائحة الوجود",
+    "صقعها",
+    "موطنها",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 1099.75,
+   "end": 1116.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer. What is the difference between quiddities and the immutable entities (al-a'yan al-thabita)? We have repeatedly mentioned that when a thing is in the divine domain (al-suq' al-rububi), it is called an immutable entity.",
+   "terms": [
+    "الماهيات",
+    "الأعيان الثابتة",
+    "الصقع الربوبي",
+    "عيناً ثابتة"
+   ]
+  },
+  {
+   "start": 1116.75,
+   "end": 1132.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And those very same immutable entities, when they are outside the divine domain, what are they called? They are called quiddities. So what is the difference between the immutable entities and quiddities? If we wish to speak in the language of philosophy,",
+   "terms": [
+    "الأعيان الثابتة",
+    "الصقع الربوبي",
+    "الماهيات",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 1132.75,
+   "end": 1152.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the immutable entities are quiddities, but in divine knowledge (al-'ilm al-ilahi). And quiddities are the immutable entities, but in lower minds, yours and mine, when we have in our minds trees, the heavens, the earth and so forth.",
+   "terms": [
+    "الأعيان الثابتة",
+    "الماهيات",
+    "العلم الإلهي",
+    "الأذهان السافلة"
+   ]
+  },
+  {
+   "start": 1152.75,
+   "end": 1166.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this statement clear? Shall I repeat it? The immutable entities. There is a quiddity in your mind, after all. In my mind there is the quiddity of the tree, the quiddity of the heavens, the quiddity of the earth, and so on and so forth.",
+   "terms": [
+    "الأعيان الثابتة",
+    "ماهية الشجر",
+    "ماهية السماء",
+    "ماهية الأرض"
+   ]
+  },
+  {
+   "start": 1166.75,
+   "end": 1187.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These immutable entities, which are the knowledge of the Real (al-Haqq), glorified and exalted is He, the necessary concomitants of the Names and Attributes, as we read in Tamhid al-Qawa'id—when these immutable entities come into our minds, what are they called? Quiddities.",
+   "terms": [
+    "الأعيان الثابتة",
+    "علم الحق",
+    "لوازم الأسماء والصفات",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 1187.75,
+   "end": 1203.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These quiddities that are in our minds, when they are in the divine domain, what are they called? The immutable entities.",
+   "terms": [
+    "الماهيات",
+    "الصقع الربوبي",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1203.75,
+   "end": 1225.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, a question. The standing of quiddity in relation to existence has become clear. Do quiddities catch the scent of existence or do they not catch the scent of existence? Well? We said that they do not catch the scent of existence, because as soon as a quiddity exists, is it still a quiddity or is it no longer a quiddity? It is no longer a quiddity.",
+   "terms": [
+    "وزان الماهية",
+    "الوجود",
+    "الماهيات",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1225.75,
+   "end": 1245.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer. Write down this statement and examine it carefully. The standing of the immutable entities in the divine domain is the same as the standing of quiddities in our minds.",
+   "terms": [
+    "وزان الأعيان الثابتة",
+    "الصقع الربوبي",
+    "وزان الماهيات",
+    "أذهاننا"
+   ]
+  },
+  {
+   "start": 1245.75,
+   "end": 1265.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this question recurs in their writings, and Mulla Sadra has perhaps mentioned this expression hundreds of times. Have the immutable entities caught the scent of existence or have they not caught the scent of existence? They have never caught it and never will.",
+   "terms": [
+    "ملا صدرا",
+    "الأعيان الثابتة",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1265.75,
+   "end": 1281.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether I have managed to convey this point. Rest assured about this point. Be certain of it. I tell you categorically that, at the very least, I have never seen it. Now, whether someone else knows of it or not, I do not know. Here are the books of the gnostics ('urafa'). Go and consult them.",
+   "terms": [
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1281.75,
+   "end": 1303.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This analysis I have presented, first of the difference between the entities and quiddities, then of their respective standing, and of what it means to say, “They have never caught the scent of existence and will never catch the scent of existence”—I have never seen it explained in this way in the writings of any of the eminent scholars.",
+   "terms": [
+    "الأعيان",
+    "الماهيات",
+    "وزانهما",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1303.75,
+   "end": 1322.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it has become clear to us what quiddity means. What is quiddity? Put Mulla Sadra's expressions out of your mind. “The limit of existence,” “privative matters.” Absolutely not. Neither privative matters nor the limit of existence. Yes, the definition (hadd) of existence in the logical sense, not in the ordinary linguistic sense.",
+   "terms": [
+    "الماهية",
+    "ملا صدرا",
+    "حد الوجود",
+    "أمور عدمية"
+   ]
+  },
+  {
+   "start": 1322.75,
+   "end": 1338.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In logic, what is the definition of a thing? “A rational animal.” A rational animal is not something privative. It is something positive and existential. Yes, a limit in what sense? In the ordinary linguistic sense, it is what? Something privative.",
+   "terms": [
+    "حد الشيء",
+    "حيوان ناطق",
+    "أمر عدمي",
+    "أمر وجودي"
+   ]
+  },
+  {
+   "start": 1338.75,
+   "end": 1355.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we meant when we indicated in our philosophical discussions that quiddity is the mode of a thing's existence (nahw wujud al-shay'). To put it more precisely, it is the manifestation of existence to what? To the mind. The reflection of existence where? In the mind.",
+   "terms": [
+    "الماهية",
+    "نحو وجود الشيء",
+    "ظهور الوجود",
+    "انعكاس الوجود"
+   ]
+  },
+  {
+   "start": 1355.75,
+   "end": 1369.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So its original locus has become clear. It is analogous to what? It is analogous to the universal (kulli). Where is the original locus of logical universality (al-kulliyya al-mantiqiyya)? The mind. Does it catch the scent of external existence or does it not? Impossible!",
+   "terms": [
+    "الموطن الأصلي",
+    "الكلي",
+    "الكلية المنطقية",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 1369.75,
+   "end": 1387.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because if it passes into external reality, will it still be universal or will it be particular (juz'i)? It will be particular. What holds true of quiddities? This very same thing holds true of them. That is, where does their mode of existence have its locus? In the mind.",
+   "terms": [
+    "كلية",
+    "جزئية",
+    "الماهيات",
+    "نحو وجودها"
+   ]
+  },
+  {
+   "start": 1387.75,
+   "end": 1404.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, this is what it means to say that the immutable entities have their locus where? In the divine domain. They have never caught the scent of existence, and they will never catch the scent of what? Existence. Good.",
+   "terms": [
+    "الأعيان الثابتة",
+    "الصقع الربوبي",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1404.75,
+   "end": 1420.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus, quiddities”—what is meant here by quiddities, then, is the immutable entities, you see?—“Thus, quiddities are the forms of His perfections.” Of course, in the divine domain they are called immutable entities.",
+   "terms": [
+    "الماهيات",
+    "الأعيان الثابتة",
+    "صور كمالاته",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1420.75,
+   "end": 1439.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In external reality, that is, in the world of creation, what are they called? They are called quiddities, in the manner we have explained. “Thus, quiddities are the forms of His perfections and the loci of manifestation (mazahir) of His Names and Attributes.” These quiddities first appeared in knowledge.",
+   "terms": [
+    "عالم الخلق",
+    "الماهيات",
+    "مظاهر أسمائه وصفاته",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1439.77,
+   "end": 1462.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we designate them as what entities? The immutable entities (al-a'yan al-thabita). They first appeared in knowledge, that is, in the Most Holy Effusion (al-fayd al-aqdas). Then these quiddities (mahiyyat) appeared in external reality, that is, in which effusion? In the Holy Effusion (al-fayd al-muqaddas).",
+   "terms": [
+    "الأعيان الثابتة",
+    "الفيض الأقدس",
+    "الماهيات",
+    "الفيض المقدس"
+   ]
+  },
+  {
+   "start": 1462.77,
+   "end": 1483.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is the origin of their manifestation? What is the origin of their manifestation? The movement of love (al-haraka al-hubbiyya). This is the origin of their manifestation in the world of external reality. This is the origin of their being brought into existence, of their being made manifest in which world? In the world of external reality.",
+   "terms": [
+    "الحركة الحبية",
+    "عالم العين",
+    "إيجادها",
+    "إظهارها"
+   ]
+  },
+  {
+   "start": 1483.77,
+   "end": 1487.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In accordance with His love.”",
+   "terms": [
+    "بحسب حبه"
+   ]
+  },
+  {
+   "start": 1487.77,
+   "end": 1492.77,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I was a hidden treasure, and I loved...” “And I loved...”",
+   "terms": [
+    "كنت كنزا مخفيا",
+    "فأحببت"
+   ]
+  },
+  {
+   "start": 1492.77,
+   "end": 1510.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In accordance with His love.” That is why, in our earlier discussions, we distinguished between perfective movement (al-haraka al-takamuliyya), which is the passage from potentiality to actuality, and the movement of love, which, as we said, is for the manifestation of what? For the manifestation of His perfections and the loci of manifestation (mazahir) of His Names and Attributes.",
+   "terms": [
+    "الحركة التكاملية",
+    "القوة",
+    "الفعلية",
+    "الحركة الحبية"
+   ]
+  },
+  {
+   "start": 1510.77,
+   "end": 1526.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In accordance with His love of manifesting His signs and raising His flags and banners.” This is technical terminology. Knowing the terminology is important too.",
+   "terms": [
+    "إظهار آياته",
+    "أعلامه",
+    "راياته",
+    "الاصطلاح"
+   ]
+  },
+  {
+   "start": 1526.77,
+   "end": 1543.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When these people say “banner” (raya), they mean a locus of manifestation of universal realities. And when they say “flag” ('alam), they mean a locus of manifestation of what kind of realities? Particular realities.",
+   "terms": [
+    "راية",
+    "علم",
+    "الحقائق الكلية",
+    "الحقائق الجزئية"
+   ]
+  },
+  {
+   "start": 1543.77,
+   "end": 1559.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, on the day of Karbala, what did Abu al-Fadl (God's peace be upon him) bear? He was the bearer of the banner. This is found in every army. In every army there must be a banner, must there not? But there may be, in the hands of...",
+   "terms": [
+    "كربلاء",
+    "أبو الفضل",
+    "صاحب الراية"
+   ]
+  },
+  {
+   "start": 1559.77,
+   "end": 1572.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...this or that division, a number of flags. But these flags are distinct from what? From the principal banner, which is the banner of what? Of the entire army. This is merely to bring the idea closer to mind. Otherwise, it has no bearing on our discussion.",
+   "terms": [
+    "الأعلام",
+    "الراية الأصلية"
+   ]
+  },
+  {
+   "start": 1572.77,
+   "end": 1590.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When these people speak of “banners,” what do they mean by a banner? The loci of manifestation of universal realities. And flags are the loci of manifestation of what kind of realities? Particular realities.",
+   "terms": [
+    "رايات",
+    "مظاهر الحقائق الكلية",
+    "الأعلام",
+    "الحقائق الجزئية"
+   ]
+  },
+  {
+   "start": 1590.77,
+   "end": 1607.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In accordance with His love of manifesting His signs and raising His flags and banners.” At that point, what happened to this single, individual existence (al-wujud al-wahid al-shakhsi)? Multiplicity arose. “Thus it became multiple in respect of the forms.” Which forms?",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "التكثر",
+    "الصور"
+   ]
+  },
+  {
+   "start": 1607.77,
+   "end": 1622.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These forms are the forms of the perfections that were the origin of what? The origin of the immutable entities and the origin of external realities. But is this multiplicity incompatible with its real unity or not? It is not incompatible with the individual unity of existence (al-wahda al-shakhsiyya lil-wujud).",
+   "terms": [
+    "صور الكمالات",
+    "الأعيان الثابتة",
+    "الحقائق الخارجية",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 1622.77,
+   "end": 1641.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“While it retains its real unity and its”—what kind of perfections?—“eternal perfections.” Full stop. That concludes the discussion. If the brothers recall, in earlier discussions, on page thirty—come, turn back with me to page thirty.",
+   "terms": [
+    "وحدته الحقيقية",
+    "كمالاته السرمدية"
+   ]
+  },
+  {
+   "start": 1641.77,
+   "end": 1646.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He says, “And He has knowledge of all things.” [al-Baqara 2:29]",
+   "terms": [
+    "وهو بكل شيء عليم"
+   ]
+  },
+  {
+   "start": 1646.77,
+   "end": 1663.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Because He encompasses things through His very Essence.” God, glorified and exalted is He, does what? He encompasses everything. He has knowledge of every what? Every thing. But as for this knowledge of all things...",
+   "terms": [
+    "إحاطته بالأشياء",
+    "بذاته",
+    "محيط بكل شيء",
+    "عليم"
+   ]
+  },
+  {
+   "start": 1663.77,
+   "end": 1681.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He did not explain its manner to us. In what manner does He have knowledge of all things? In what manner? He did not explain this. Here he wishes to explain it. “And He apprehends the realities of things.” This is an explanation or a supplement to that discussion in which he spoke about knowledge.",
+   "terms": [
+    "العلم",
+    "يدرك حقائق الأشياء"
+   ]
+  },
+  {
+   "start": 1681.77,
+   "end": 1703.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And He apprehends the realities of things.” Well, how does He apprehend the realities of things? In other words, He apprehends things in detail (tafsilan). He does not apprehend things in a general, undifferentiated manner (ijmalan). In what manner does He apprehend things? In detail. How does He apprehend them?",
+   "terms": [
+    "حقائق الأشياء",
+    "تفصيلا",
+    "بنحو إجمالي",
+    "بنحو تفصيلي"
+   ]
+  },
+  {
+   "start": 1703.77,
+   "end": 1724.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the very issue over which the battle is fought, the battle of opinions among the philosophers, the gnostics, the theologians, the hadith scholars and others. He says that His knowledge of His Essence is knowledge of all things.",
+   "terms": [
+    "الفلاسفة",
+    "العرفاء",
+    "المتكلمين",
+    "المحدثين"
+   ]
+  },
+  {
+   "start": 1724.77,
+   "end": 1740.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But which things? He says, things in which there is no determination (ta'ayyun). For otherwise, are things with their determinations identical with Him or other than Him? Well? It thus becomes clear that things have two modes.",
+   "terms": [
+    "التعين",
+    "عينه",
+    "غيره",
+    "نحوين"
+   ]
+  },
+  {
+   "start": 1740.77,
+   "end": 1757.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One mode is without determination. In that case, what are they? Identical with Him. And one mode is with determination. In that case, are they identical with Him or other than Him? Other than Him. Well, explain to me the proposition, “The Simple Reality (basit al-haqiqa) is all things.” What is the Simple Reality?",
+   "terms": [
+    "بلا تعين",
+    "مع التعين",
+    "بسيط الحقيقة",
+    "كل الأشياء"
+   ]
+  },
+  {
+   "start": 1757.77,
+   "end": 1773.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “The Simple Reality is all things and is none of them.” The brothers will recall from Nihayat al-Hikma what this affirmation concerned, and what the negation concerned. We said that the affirmation concerns their existence without their limits.",
+   "terms": [
+    "بسيط الحقيقة",
+    "نهاية الحكمة",
+    "الإيجاب",
+    "السلب"
+   ]
+  },
+  {
+   "start": 1773.77,
+   "end": 1792.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does the negation concern? Their limits, their quiddities, their determinations, their privations. That is why a number of eminent scholars say that this statement is among the clear statements that establish which principle? “The Simple Reality is all things.”",
+   "terms": [
+    "حدودها",
+    "ماهياتها",
+    "تعيناتها",
+    "فقداناتها"
+   ]
+  },
+  {
+   "start": 1792.77,
+   "end": 1812.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So pay attention to the wording. He says, “And He apprehends the realities of things by that very apprehension whereby He apprehends the reality of His Essence.” That is, His apprehension of His Essence is itself an apprehension of the realities of things. It is not that an apprehension of the realities of things follows necessarily from it.",
+   "terms": [
+    "يدرك حقائق الأشياء",
+    "حقيقة ذاته",
+    "إدراكه لذاته",
+    "يلزم منه"
+   ]
+  },
+  {
+   "start": 1812.77,
+   "end": 1829.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nor is it that He apprehends the First Intellect (al-'aql al-awwal), that His knowledge of the First Intellect is detailed, and that His knowledge of what is imprinted upon the First Intellect is what? Undifferentiated knowledge. These were positions that you studied in Nihayat al-Hikma.",
+   "terms": [
+    "العقل الأول",
+    "تفصيلي",
+    "علم إجمالي",
+    "نهاية الحكمة"
+   ]
+  },
+  {
+   "start": 1829.77,
+   "end": 1848.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thales of Miletus referred to this. He said that He knows things—He knows the First Intellect in what manner? In detail. And since all things are imprinted where? In the First Intellect, then, inasmuch as He knows the First Intellect, He knows what? All things.",
+   "terms": [
+    "ثاليس الملطي",
+    "العقل الأول",
+    "مرتسمة",
+    "جميع الأشياء"
+   ]
+  },
+  {
+   "start": 1848.77,
+   "end": 1864.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one view. Another view held that, no, His knowledge of His Essence necessarily entails His knowledge of what? Of everything other than Himself. It necessarily entails it. And you know that the necessary consequent (lazim) is distinct from that which entails it (malzum).",
+   "terms": [
+    "علمه بذاته",
+    "ما عداه",
+    "اللازم",
+    "الملزوم"
+   ]
+  },
+  {
+   "start": 1864.77,
+   "end": 1881.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he says, no, His apprehension of the realities of things is through His apprehension of what? His Essence. In other words, are His knowledge of His Essence and His knowledge of things two instances of knowledge or a single knowledge? A single knowledge. The other theories could not achieve this. The principle of the Simple Reality could.",
+   "terms": [
+    "إدراكه حقائق الأشياء",
+    "علمه بذاته",
+    "علم واحد",
+    "بسيط الحقيقة"
+   ]
+  },
+  {
+   "start": 1881.77,
+   "end": 1897.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is his wording. He says, “And He apprehends the realities of things by that very apprehension whereby He apprehends the reality of His Essence, and not through anything else.” He does not apprehend the realities of things through something else, such as the First Intellect or anything other than the First Intellect.",
+   "terms": [
+    "حقائق الأشياء",
+    "حقيقة ذاته",
+    "بأمر آخر",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1897.77,
+   "end": 1919.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For those realities, too, are”—or, “are also”—“in reality identical with His Essence.” Let us reiterate that the discussion, mind you, is not about the unconditioned considered as the basis of division (la bi-shart al-maqsami). Absolutely not. Always bear in mind that the discussion proceeds from the level of Absolute Oneness (ahadiyya) and what? And the levels below it.",
+   "terms": [
+    "عين ذاته",
+    "لا بشرط المقسمي",
+    "الأحدية"
+   ]
+  },
+  {
+   "start": 1919.77,
+   "end": 1934.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Absolute Oneness, Inclusive Unity (wahidiyya), Names, Attributes, and the necessary concomitants of the Names and Attributes, all of which pertain to the divine domain (al-suq' al-rububi). Then we come to which world? The world of created manifestations.",
+   "terms": [
+    "أحدية",
+    "واحدية",
+    "الصقع الربوبي",
+    "المظاهر الخلقية"
+   ]
+  },
+  {
+   "start": 1934.77,
+   "end": 1936.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we wish to illustrate this by way of the saying,",
+   "terms": []
+  },
+  {
+   "start": 1936.77,
+   "end": 1938.77,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself knows his Lord.”",
+   "terms": [
+    "من عرف نفسه عرف ربه"
+   ]
+  },
+  {
+   "start": 1938.77,
+   "end": 1952.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you speak of the intellect ('aql), imagination (khayal), the inner faculties and so on, all of these pertain to which domain? The inner domain, the domain of the soul.",
+   "terms": [
+    "العقل",
+    "الخيال",
+    "القوى الباطنية",
+    "صقع النفس"
+   ]
+  },
+  {
+   "start": 1952.77,
+   "end": 1969.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when you speak of the movement of the hand and the fingers, of looking, of smelling and so forth, what do these pertain to? To acts. An act is one thing, and attributes are what? Another thing. What is the difference between standing and knowledge? What is the difference between them?",
+   "terms": [
+    "الأفعال",
+    "الصفات",
+    "القيام",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1969.77,
+   "end": 1988.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You are described as knowing, and you are described as what? Standing. What is the difference between the two? The answer is that the former is an attribute and the latter an act. What pertains to the divine domain is connected with what? With the Names and Attributes.",
+   "terms": [
+    "عالم",
+    "قائم",
+    "الصقع الربوبي",
+    "الأسماء والصفات"
+   ]
+  },
+  {
+   "start": 1988.77,
+   "end": 2005.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for what pertains to the created manifestations, what is it connected with? With the world of acts. Is that clear, God willing? He says, “For those realities, too, are in reality identical with His Essence, even though...”",
+   "terms": [
+    "المظاهر الخلقية",
+    "عالم الأفعال",
+    "عين ذاته",
+    "حقيقة"
+   ]
+  },
+  {
+   "start": 2005.77,
+   "end": 2024.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...those realities are other than His Essence in respect of determination.” The Simple Reality is the totality of things and is none of them. We said that “the totality of things” means that it possesses them all in a mode of simplicity (basata), just as a number—to give an example—",
+   "terms": [
+    "تعينا",
+    "بسيط الحقيقة",
+    "تمام الأشياء",
+    "البساطة"
+   ]
+  },
+  {
+   "start": 2024.77,
+   "end": 2040.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "just as the number one hundred possesses all the perfections of the numbers below it. Does it possess the perfection of ninety-nine or does it not? It does. Ninety-eight, ninety-seven, all the way down to the number two. All the perfections are present.",
+   "terms": [
+    "كمالات الأعداد",
+    "كمال التسعة وتسعين"
+   ]
+  },
+  {
+   "start": 2040.77,
+   "end": 2055.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is ninety-nine present in one hundred or is it not? Well? The answer is that in respect of its limit (hadd), it is absent. In respect of its perfection? It is present.",
+   "terms": [
+    "بحدها",
+    "بكمالها"
+   ]
+  },
+  {
+   "start": 2055.77,
+   "end": 2071.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we suppose the number one hundred to be simple, not composed of parts, if we suppose it to be simple, then what about the perfection of ninety-nine? It too is present here. But the limit of ninety-nine, by virtue of which it falls short of one hundred, is no longer present.",
+   "terms": [
+    "بسيط",
+    "مركب من أجزاء",
+    "كمال التسعة وتسعين",
+    "حد التسعة وتسعين"
+   ]
+  },
+  {
+   "start": 2071.77,
+   "end": 2088.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what is meant by what? By their determination. Is that clear? Right? “Even though they are other than it in respect of determination.” Of course. Well, He apprehends things, He apprehends the realities of things by that very apprehension whereby He apprehends the reality of His Essence.",
+   "terms": [
+    "تعينها",
+    "حقائق الأشياء",
+    "حقيقة ذاته"
+   ]
+  },
+  {
+   "start": 2088.77,
+   "end": 2100.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there any created being who apprehends Him as He apprehends His own Essence? Well? He says, “And none other than He apprehends Him.” It does not mean that no one apprehends Him at all, mind you. It means,",
+   "terms": [
+    "مخلوق",
+    "يدرك ذاته",
+    "ولا يدركه غيره"
+   ]
+  },
+  {
+   "start": 2100.77,
+   "end": 2103.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They do not encompass Him in knowledge.” [Ta Ha 20:110]",
+   "terms": [
+    "لا يحيطون به علما"
+   ]
+  },
+  {
+   "start": 2103.77,
+   "end": 2121.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. “None apprehends Him” does not mean utter ignorance. That is not what it means. It means that in one respect we know Him, we apprehend Him. But what is the qualification? We do not apprehend Him as He Himself apprehends His own Essence.",
+   "terms": [
+    "جهل مطبق",
+    "نعرفه",
+    "ندركه",
+    "ذاته"
+   ]
+  },
+  {
+   "start": 2121.77,
+   "end": 2123.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And none other than He apprehends Him, as He said,”",
+   "terms": [
+    "ولا يدركه غيره"
+   ]
+  },
+  {
+   "start": 2123.77,
+   "end": 2127.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Vision does not apprehend Him, but He apprehends all vision.” [al-An'am 6:103]",
+   "terms": [
+    "لا تدركه الأبصار",
+    "وهو يدرك الأبصار"
+   ]
+  },
+  {
+   "start": 2127.77,
+   "end": 2130.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this is a contextual indication (qarina). “And they do not encompass Him”—in what?",
+   "terms": [
+    "قرينة",
+    "ولا يحيطون به"
+   ]
+  },
+  {
+   "start": 2130.77,
+   "end": 2133.77,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And they do not encompass Him in knowledge.” [Ta Ha 20:110]",
+   "terms": [
+    "ولا يحيطون به علما"
+   ]
+  },
+  {
+   "start": 2133.77,
+   "end": 2145.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if we do not encompass Him in knowledge, that is, if we do not know Him as He ought to be known, can we fulfil what is due to Him or can we not? Well?",
+   "terms": [
+    "نحط به علما",
+    "نقوم بحقه"
+   ]
+  },
+  {
+   "start": 2145.77,
+   "end": 2156.77,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can we thank Him as He deserves to be thanked? Can we praise Him as He deserves to be praised? Can we worship Him as He deserves to be worshipped? No.",
+   "terms": [
+    "الشكر",
+    "الحمد",
+    "العبودية"
+   ]
+  },
+  {
+   "start": 2156.77,
+   "end": 2159.4,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“We have not known You as You deserve to be known.”",
+   "terms": [
+    "ما عرفناك حق معرفتك"
+   ]
+  },
+  {
+   "start": 2159.4,
+   "end": 2173.4,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "It follows from this that “We have not worshipped You as You deserve to be worshipped. We have not thanked You as You deserve to be thanked. We have not praised You as You deserve to be praised. You are as You have extolled Yourself.”",
+   "terms": [
+    "عبادتك",
+    "شكرك",
+    "حمدك",
+    "أثنيت على نفسك"
+   ]
+  },
+  {
+   "start": 2173.4,
+   "end": 2184.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We cannot extol You. We cannot thank You. We cannot praise You. If we wish to praise You, how must we praise You? In the very manner in which You have praised Yourself.",
+   "terms": [
+    "نثني عليك",
+    "نحمدك"
+   ]
+  },
+  {
+   "start": 2184.4,
+   "end": 2187.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He says, “They have not esteemed God as He deserves to be esteemed.” [al-An'am 6:91]",
+   "terms": [
+    "وما قدروا الله حق قدره"
+   ]
+  },
+  {
+   "start": 2187.4,
+   "end": 2196.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "At this point, the Noble Qur'an indeed goes on to say in Surat Al 'Imran, “God warns you of Himself, and God is compassionate toward His servants.” [Al 'Imran 3:30]",
+   "terms": [
+    "آل عمران",
+    "ويحذركم الله نفسه",
+    "رؤوف بالعباد"
+   ]
+  },
+  {
+   "start": 2196.4,
+   "end": 2223.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is saying, if that is how matters stand, if you do not know Me as I deserve to be known, if you cannot encompass My innermost reality (kunh), if you cannot do this and cannot do that, then what ought you to do? You ought not to seek what you are incapable of attaining. You ought not to seek what lies beyond the compass of your power, your knowledge, and so on and so forth. Do not seek these things.",
+   "terms": [
+    "حق معرفتي",
+    "الإحاطة بكنهي",
+    "قدرتكم",
+    "علمكم"
+   ]
+  },
+  {
+   "start": 2223.4,
+   "end": 2235.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It was out of My compassion for you that I said, “God warns you of Himself” [Al 'Imran 3:30], because I know that what you are seeking is something that can be attained or cannot be attained? Well? It cannot be attained.",
+   "terms": [
+    "رأفتي بكم",
+    "ويحذركم الله نفسه"
+   ]
+  },
+  {
+   "start": 2235.4,
+   "end": 2242.4,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "May God's peace be upon you! “The torrent rushes down from me, and no bird can soar up to me.”",
+   "terms": [
+    "ينحدر عني السيل",
+    "ولا يرقى إلي الطير"
+   ]
+  },
+  {
+   "start": 2242.4,
+   "end": 2261.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, take care! Perhaps you have it in mind that one day you might become like the Commander of the Faithful (Amir al-Mu'minin), that you might know the Commander of the Faithful and fathom his depths. No, never, never! You may, certainly, climb a little, one step, two steps, three, up the lower slope of the mountain, along the side of the valley, so that when the torrent comes, you may derive some benefit from it.",
+   "terms": [
+    "أمير المؤمنين",
+    "سفح الجبل",
+    "سفح الوادي",
+    "السيل"
+   ]
+  },
+  {
+   "start": 2261.4,
+   "end": 2284.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The torrent rushes down from me.” What an extraordinary expression! He does not say that rain, water, or a river flows down from him. When I come, when I speak, what is it that I utter? What do my words produce? A torrent! A torrent! And what does a torrent do? Unless someone comes along who is truly an accomplished swimmer, a swimmer in the full sense of the word, will the torrent drown him or will it not?",
+   "terms": [
+    "ينحدر عني السيل",
+    "السيل",
+    "سباح"
+   ]
+  },
+  {
+   "start": 2284.4,
+   "end": 2302.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find that when Hammam made his request, how many times did the Imam (peace be upon him) decline his request and refrain from explaining it to him? Because he knew. Hammam kept asking him, “Describe them to me! Describe them to me! Describe them to me!” He told him this much, and he said, “That is not enough.” He told him this much more, and he said, “That is not enough.” He said, “Very well, then, take it! Now see who 'Ali ibn Abi Talib is!”",
+   "terms": [
+    "همام",
+    "الإمام",
+    "صف لي",
+    "علي بن أبي طالب"
+   ]
+  },
+  {
+   "start": 2302.4,
+   "end": 2309.4,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He let out a gasp, and with it his soul departed.” That was it. Why? Because that man knew 'Ali.",
+   "terms": [
+    "فشهق شهقة",
+    "نفسه",
+    "علي"
+   ]
+  },
+  {
+   "start": 2309.4,
+   "end": 2327.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You and I, my dear sir, could read the Sermon of Hammam a thousand times, and the torrent would never sweep us away. Never, my dear sir! Yes, yes. It would never sweep us away. Why? Because what we possess is the concept (mafhum). What about that man? He apprehended what 'Ali was saying through his own immediate inner awareness (wijdan).",
+   "terms": [
+    "خطبة همام",
+    "المفهوم",
+    "بوجدانه",
+    "علي"
+   ]
+  },
+  {
+   "start": 2327.4,
+   "end": 2345.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What you and I have are technical expressions that we learn by heart. Have you seen some of the children we have nowadays in Iran, in Iraq, in the Islamic countries? A child has memorized the entire Qur'an. He recites the verses concerning punishment, and what does he do? It is as though it were a ball he was playing with. Is that right or not?",
+   "terms": [
+    "مصطلحات",
+    "القرآن",
+    "آيات العذاب"
+   ]
+  },
+  {
+   "start": 2345.4,
+   "end": 2363.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, we are like that ourselves, mind you. Do not imagine otherwise. I mean, really, when we read the verses concerning punishment ... Now, look at some believers, God willing, whom these verses genuinely move to tears. If they move a person to tears, what does that mean? That some effect, some emanation from this Qur'an, from this divine light, has reached him.",
+   "terms": [
+    "آيات العذاب",
+    "المؤمنين",
+    "القرآن",
+    "النور الإلهي"
+   ]
+  },
+  {
+   "start": 2363.4,
+   "end": 2370.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He says, “They have not esteemed God as He deserves to be esteemed” [al-An'am 6:91], and “God warns you of Himself, and God is compassionate toward His servants.” [Al 'Imran 3:30]",
+   "terms": [
+    "وما قدروا الله حق قدره",
+    "ويحذركم الله نفسه",
+    "رؤوف بالعباد"
+   ]
+  },
+  {
+   "start": 2370.4,
+   "end": 2383.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why did he say, “He alerted His servants out of His tenderness and mercy toward them”? Because there is another verse. Do not confuse this verse with verse twenty-eight of which surah? Al 'Imran. For in another verse He says,",
+   "terms": [
+    "نبه عباده",
+    "تعطفا منه ورحمة",
+    "آل عمران"
+   ]
+  },
+  {
+   "start": 2383.4,
+   "end": 2388.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God warns you of Himself, and to God is the ultimate return.” [Al 'Imran 3:28]",
+   "terms": [
+    "ويحذركم الله نفسه",
+    "وإلى الله المصير"
+   ]
+  },
+  {
+   "start": 2388.4,
+   "end": 2394.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is a different verse, mind you. That is verse twenty-eight of Al 'Imran. This is verse thirty of Al 'Imran. There are two verses in the Qur'an.",
+   "terms": [
+    "آل عمران",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2394.4,
+   "end": 2404.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God warns you of Himself,” and God ... what? “And to God is the ultimate return.” [Al 'Imran 3:28] “God warns you of Himself, and God is” what? “Compassionate toward His servants.” [Al 'Imran 3:30]",
+   "terms": [
+    "ويحذركم الله نفسه",
+    "وإلى الله المصير",
+    "رؤوف بالعباد"
+   ]
+  },
+  {
+   "start": 2404.4,
+   "end": 2414.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “He alerted His servants out of His tenderness and mercy toward them, lest they squander their lifetimes on what cannot possibly be attained.”",
+   "terms": [
+    "نبه عباده",
+    "تعطفا منه ورحمة",
+    "ما لا يمكن حصوله"
+   ]
+  },
+  {
+   "start": 2414.4,
+   "end": 2429.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And once you know that existence (wujud) is the Real (al-Haqq) ...” We are back where we began. How did we begin the discussion, brothers? Turn with me to page twenty-two. What did he say? “On existence and the fact that it is” what? “The Real.”",
+   "terms": [
+    "الوجود",
+    "الحق",
+    "في الوجود وأنه هو الحق"
+   ]
+  },
+  {
+   "start": 2429.4,
+   "end": 2441.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, after this discussion, which has taken us twenty-two lessons so far, he says, “And once you know that existence is the Real ...”",
+   "terms": [
+    "الوجود",
+    "الحق"
+   ]
+  },
+  {
+   "start": 2441.4,
+   "end": 2455.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, he will come to this later in this book, God Almighty willing. Turn with us to volume one, page four hundred and ninety-one. Four hundred and ninety-one. Here are his words. There he will explain what is meant by the Real. In the middle of the page he says,",
+   "terms": [
+    "الحق"
+   ]
+  },
+  {
+   "start": 2455.4,
+   "end": 2470.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Al-Haqq is also an active participle (ism fa'il) in the form of a verbal noun (masdar), like al-'adl, ‘justice.’ Its meaning is that which is established in itself and which establishes” what? “That which is other than itself.” The discussion of this on page four hundred and ninety-one will come later.",
+   "terms": [
+    "الحق",
+    "اسم فاعل",
+    "صيغة المصدر",
+    "العدل"
+   ]
+  },
+  {
+   "start": 2470.4,
+   "end": 2489.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And once you know that existence is the Real, you will know the secret of His saying ...” That existence is the Real, this is an exclusive assertion (hasr). It means that there is no existent but Him. There is no one dwelling in the abode other than Him. Can any place, then, be devoid of Him, or is that impossible? Well?",
+   "terms": [
+    "الوجود",
+    "الحق",
+    "حصر",
+    "ليس في الدار غيره ديار"
+   ]
+  },
+  {
+   "start": 2489.4,
+   "end": 2492.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He says, “And He is with you wherever you may be.” [al-Hadid 57:4]",
+   "terms": [
+    "وهو معكم أينما كنتم"
+   ]
+  },
+  {
+   "start": 2492.4,
+   "end": 2508.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is because what is most immediately apparent to a human being is place. Otherwise, He is not confined to places. He is in places, in times, in everything, in what occupies a place and in what occupies no place. Now, why did he say this? Because he wants to establish this divine accompaniment (ma'iyya).",
+   "terms": [
+    "المكان",
+    "الأمكنة",
+    "الأزمنة",
+    "المعية"
+   ]
+  },
+  {
+   "start": 2508.4,
+   "end": 2524.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The subtle point is that He attributed independence (istiqlaliyya) to Himself. He did not attribute it to us. He did not say, “And we are with Him wherever He may be.” No, absolutely not! For if He had said, “And we are with Him,” what would that imply about us? That we are something in our own right. No, He did not put it that way. What did He say?",
+   "terms": [
+    "الاستقلالية",
+    "ونحن معه"
+   ]
+  },
+  {
+   "start": 2524.4,
+   "end": 2532.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “And He is with you” [al-Hadid 57:4], meaning that He is the foundation. And what are you? You are the ones who are encompassed.",
+   "terms": [
+    "وهو معكم",
+    "الأصل",
+    "يحاط بكم"
+   ]
+  },
+  {
+   "start": 2532.4,
+   "end": 2549.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He is with you wherever you may be.” [al-Hadid 57:4] Then He said, “We are nearer to him than you are, but you do not see.” [al-Waqi'a 56:85] And He said, “And within yourselves. Will you not then see?” [al-Dhariyat 51:21] And He said, “It is He who is God in heaven and God on earth.” [al-Zukhruf 43:84] And He said, “God is the Light of the heavens and the earth.” [al-Nur 24:35]",
+   "terms": [
+    "وهو معكم أينما كنتم",
+    "ونحن أقرب إليه منكم",
+    "وفي أنفسكم أفلا تبصرون",
+    "الله نور السماوات والأرض"
+   ]
+  },
+  {
+   "start": 2549.4,
+   "end": 2564.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for this verse, “God is the Light of the heavens and the earth” [al-Nur 24:35], its detailed discussion will come, God Almighty willing, in volume two, page nine hundred and ninety-seven. On page nine hundred and ninety-seven, these are his words.",
+   "terms": [
+    "الله نور السماوات والأرض"
+   ]
+  },
+  {
+   "start": 2564.4,
+   "end": 2574.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the chapter on Solomon, “The Ringstone of a Wisdom of the All-Merciful in a Solomonic Word” (Fass Hikma Rahmaniyya fi Kalima Sulaymaniyya), he interprets light as mercy. What kind of mercy? Universal mercy (al-rahma al-'amma).",
+   "terms": [
+    "الفص السليماني",
+    "حكمة رحمانية",
+    "كلمة سليمانية",
+    "الرحمة العامة"
+   ]
+  },
+  {
+   "start": 2574.4,
+   "end": 2576.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“My mercy encompasses all things.” [al-A'raf 7:156]",
+   "terms": [
+    "ورحمتي وسعت كل شيء"
+   ]
+  },
+  {
+   "start": 2576.4,
+   "end": 2588.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There he says quite explicitly, “Universal mercy is the universal existence (al-wujud al-'amm) of all things, and it is the light mentioned in His exalted saying, ‘God is the Light of the heavens and the earth’ [al-Nur 24:35],",
+   "terms": [
+    "الرحمة العامة",
+    "الوجود العام",
+    "النور",
+    "الله نور السماوات والأرض"
+   ]
+  },
+  {
+   "start": 2588.4,
+   "end": 2604.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "through which everything emerges from the darkness of its nonexistence ('adam).” Meaning, from the darkness of what? The darkness of its nonexistence, meaning from the darkness of the unseen (ghayb). He does not mean nonexistence in the sense of sheer nothingness (la-shay'iyya).",
+   "terms": [
+    "ظلمة عدمه",
+    "الغيب",
+    "العدم",
+    "اللاشيئية"
+   ]
+  },
+  {
+   "start": 2604.4,
+   "end": 2610.4,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He says, “God is the Light of the heavens and the earth” [al-Nur 24:35], and “God encompasses all things.”",
+   "terms": [
+    "الله نور السماوات والأرض",
+    "والله بكل شيء محيط"
+   ]
+  },
+  {
+   "start": 2610.4,
+   "end": 2614.4,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And I became his hearing and his sight.”",
+   "terms": [
+    "كنت سمعه وبصره"
+   ]
+  },
+  {
+   "start": 2614.4,
+   "end": 2625.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, he drew attention to it with the words, “You will know the secret of ...” And you will know the secret of this, and you will know the secret of that, and you will know the secret of “I became his hearing and his sight,” which relates to proximity through what? Proximity through supererogatory acts of worship (qurb al-nawafil).",
+   "terms": [
+    "علمت سر",
+    "كنت سمعه وبصره",
+    "قرب النوافل"
+   ]
+  },
+  {
+   "start": 2625.4,
+   "end": 2636.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have distinguished in detail between proximity through supererogatory acts and proximity through obligatory acts (qurb al-fara'id) in Tamhid al-Qawa'id. This is also to be found in our book Min al-Khalq ila al-Haqq.",
+   "terms": [
+    "قرب النوافل",
+    "الفرائض",
+    "تمهيد القواعد",
+    "من الخلق إلى الحق"
+   ]
+  },
+  {
+   "start": 2636.4,
+   "end": 2641.4,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And you will also know the secret of his saying, ‘If you were to lower a rope, it would descend upon God,’”",
+   "terms": [
+    "لو دليتم بحبل",
+    "لهبط على الله"
+   ]
+  },
+  {
+   "start": 2641.4,
+   "end": 2651.4,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And other such mysteries that draw attention to divine unity (tawhid) through the language of allusion (ishara).” The remainder of the discussion will follow. Praise be to God.",
+   "terms": [
+    "الأسرار",
+    "التوحيد",
+    "لسان الإشارة",
+    "الحمد لله"
+   ]
+  },
+  {
+   "start": 2651.4,
+   "end": 2687.48,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless choral chanting]",
+   "terms": []
+  }
+ ]
+}

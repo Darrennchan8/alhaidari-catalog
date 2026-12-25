@@ -1,0 +1,1688 @@
+{
+ "id": "DPEQynucMyg",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-25T17:25:59.939784Z",
+ "duration": 2535.67,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 716.037415,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T17:25:59.939784Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 716.037415,
+   "end": 1432.1832654999998,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T17:25:59.939784Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 1432.1832654999998,
+   "end": 2152.524308,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T17:25:59.939784Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 2152.524308,
+   "end": 2535.67,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-25T17:25:59.939784Z",
+   "problem": null,
+   "segment_count": 22
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 62.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 62.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Since the nature of existence (wujud), considered in itself, obtains in the particular existence of the Necessary Being (al-wajib), and the latter is in extramental reality (al-kharij), it follows that this nature must exist therein,",
+   "terms": [
+    "طبيعة الوجود",
+    "من حيث هي هي",
+    "الوجود الخاص الواجبي",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 97.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "though not through an existence additional to it. In that case, were it contingent (mumkin), it would necessarily require a cause ('illa).”",
+   "terms": [
+    "وجود زائد",
+    "ممكنة",
+    "علة"
+   ]
+  },
+  {
+   "start": 97.0,
+   "end": 118.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that an objection had been raised against this first exposition, or first elucidation (tanbih), advanced to establish that existence is necessary. We referred to this objection yesterday. It was as follows.",
+   "terms": [
+    "البيان الأول",
+    "التنبيه الأول",
+    "الوجود",
+    "واجب"
+   ]
+  },
+  {
+   "start": 118.0,
+   "end": 144.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If existence were ontologically fundamental (asil), it would require a cause existing prior to it. But we do not maintain that existence is ontologically fundamental. We hold that existence is a conceptual construct (i'tibari). And if it is a conceptual construct, it requires no cause existing prior to it.",
+   "terms": [
+    "أصيل",
+    "الوجود",
+    "اعتباري",
+    "علة"
+   ]
+  },
+  {
+   "start": 144.0,
+   "end": 167.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He replied to this by saying, first, “We grant you that existence is a conceptual construct. But we do not accept that a conceptual construct requires no cause prior to it.” This is what we explained yesterday.",
+   "terms": [
+    "الوجود",
+    "أمر اعتباري",
+    "علة"
+   ]
+  },
+  {
+   "start": 167.0,
+   "end": 188.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, who told you that existence is a conceptual construct? You advanced an argument by way of a counterargument (mu'arada) to establish that existence is a conceptual construct. We shall expose the flaw in this argument and refute it.",
+   "terms": [
+    "الوجود",
+    "أمر اعتباري",
+    "المعارضة",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 188.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Accordingly, this argument does not establish that existence is a conceptual construct. Indeed, we have an argument establishing, first, that existence is ontologically fundamental and, second, that it exists by virtue of its very essence (dhat).",
+   "terms": [
+    "الوجود",
+    "اعتباري",
+    "أصيل",
+    "بنفس ذاته"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 229.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the proponent of its conceptual character argued that if existence existed, an infinite regress (tasalsul) would follow. How did al-Qaysari respond? He said that existence exists, but by virtue of its very essence, not through an existence additional to its essence that would give rise to an infinite regress.",
+   "terms": [
+    "الاعتبارية",
+    "التسلسل",
+    "القيصري",
+    "وجود زائد على ذاته"
+   ]
+  },
+  {
+   "start": 229.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “We shall demonstrate to you that in extramental reality there is an existence that exists by virtue of its very essence, not through an existence additional to its essence.” What is it? He says, “As in the case of the Necessary Being.” For there is no difficulty or doubt whatsoever about this.",
+   "terms": [
+    "الخارج",
+    "الوجود",
+    "بنفس ذاته",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 266.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the nature of existence exist in the Necessary Being or does it not? Yes, it does. This nature, namely the concept of existence (mafhum al-wujud), has instances (masadiq) in extramental reality. We are now speaking on the basis of the principles of the Peripatetics (al-Mashsha'in).",
+   "terms": [
+    "طبيعة الوجود",
+    "مفهوم الوجود",
+    "مصاديق",
+    "المشائين"
+   ]
+  },
+  {
+   "start": 266.0,
+   "end": 286.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have read that the general, self-evident concept of existence has instances in extramental reality. What is one of its instances? The Necessary Being, glorified and exalted is He. And this Necessary Being, in whom existence is instantiated, does He exist by virtue of His very essence or through an existence additional to His essence?",
+   "terms": [
+    "مفهوم الوجود العام البديهي",
+    "مصاديق",
+    "الواجب",
+    "وجود زائد على ذاته"
+   ]
+  },
+  {
+   "start": 286.0,
+   "end": 311.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He exists by virtue of His very essence. Of course, you should know something about the Peripatetics, since we have adopted the practice of touching on philosophical questions whenever we encounter them, even if only briefly. The Peripatetics, too, maintain that the concept of existence applies to its instances in a graded manner (tashkik).",
+   "terms": [
+    "المشائين",
+    "المباحث الفلسفية",
+    "مفهوم الوجود",
+    "تشكيكاً"
+   ]
+  },
+  {
+   "start": 311.0,
+   "end": 336.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is the difference between Peripatetic gradation and the gradation of what? The gradation of Transcendent Philosophy (al-hikma al-muta'aliya). The answer is that the Peripatetics maintain that this concept, in its application to its instances, is not predicated uniformly (tawatu'). How, then, is it predicated? In a graded manner.",
+   "terms": [
+    "التشكيك المشائي",
+    "الحكمة المتعالية",
+    "التواطؤ",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 336.0,
+   "end": 359.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is Peripatetic gradation, which pertains to what domain? To the domain of the applicability of a concept to its instance. As for Sadrian gradation, that of Transcendent Philosophy, or gradation in the specific sense (al-tashkik al-khassi)—the former is gradation in the general sense (al-tashkik al-'ammi)—what does gradation in the specific sense pertain to? To the domain of extramental instances. Well, let us read this passage.",
+   "terms": [
+    "التشكيك الصدرائي",
+    "التشكيك الخاصي",
+    "التشكيك العامي",
+    "المصاديق الخارجية"
+   ]
+  },
+  {
+   "start": 359.0,
+   "end": 383.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. He says, “And since the nature of existence…” “And since the nature of existence, considered in itself, obtains in the particular existence of the Necessary Being.” No one denies this.",
+   "terms": [
+    "طبيعة الوجود",
+    "من حيث هي هي",
+    "الوجود الخاص الواجبي"
+   ]
+  },
+  {
+   "start": 383.0,
+   "end": 402.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All philosophers agree on this. The nature of existence obtains in what? In all individual instances (afrad). And what is among these individual instances and particularizations (hisas)? The existence of the Necessary Being, glorified and exalted is He. “It obtains in the particular existence of the Necessary Being.”",
+   "terms": [
+    "الحكماء",
+    "الأفراد",
+    "الحصص",
+    "وجود الواجب"
+   ]
+  },
+  {
+   "start": 402.0,
+   "end": 420.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it is…” What about the particular existence of the Necessary Being? It exists in extramental reality. “And it is in extramental reality.” This particular existence of the Necessary Being is in extramental reality, not in the mind. Now, if that is so, and the nature exists through the very existence of what? Through this very existence,",
+   "terms": [
+    "الوجود الخاص الواجبي",
+    "الخارج",
+    "الذهن",
+    "الطبيعة"
+   ]
+  },
+  {
+   "start": 420.0,
+   "end": 438.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“it follows that this nature”—the nature of existence considered in itself—“it follows that this nature must exist…” Where? It must exist in this particular existence of the Necessary Being. Now let us ask the following question.",
+   "terms": [
+    "الطبيعة",
+    "طبيعة الوجود",
+    "من حيث هي هي",
+    "الوجود الخاص الواجبي"
+   ]
+  },
+  {
+   "start": 438.0,
+   "end": 457.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does this existence, this instance, exist through an existence additional to its essence, or does it exist by virtue of its very essence? He says, “But not through an existence additional to it,” that is, additional to this nature or to this particularization. He says, “Not through an existence additional to it.”",
+   "terms": [
+    "المصداق",
+    "وجود زائد",
+    "بنفس ذاته",
+    "الحصة"
+   ]
+  },
+  {
+   "start": 457.0,
+   "end": 475.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if that is the case, that is, if we have established that there is an individual instance in extramental reality that exists, not through an existence additional to its essence, but by virtue of what? By virtue of itself, of its essence, then let us ask. If it is necessary, what we sought to prove is established.",
+   "terms": [
+    "فرد في الخارج",
+    "وجود زائد على ذاته",
+    "بذاته",
+    "واجباً"
+   ]
+  },
+  {
+   "start": 475.0,
+   "end": 495.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is contingent, it would require a cause existing prior to it, and the absurdity of a thing being prior to itself would follow. “In that case,” that is, once we have established the minor premise (al-sughra), namely that there is an individual instance in extramental reality that exists by virtue of its very essence, then, if it is necessary, what we sought to prove is established. If it is contingent,",
+   "terms": [
+    "ممكناً",
+    "علة",
+    "تقدم الشيء على نفسه",
+    "الصغرى"
+   ]
+  },
+  {
+   "start": 495.0,
+   "end": 514.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the absurdity of a thing being prior to itself follows. The consequent (al-tali) is false, and so too is the antecedent (al-muqaddam). “In that case, were it contingent…” This nature that exists through the existence of this individual instance. “In that case, were it…” He means the nature of existence considered in itself, which exists through the existence of this particular necessary instance.",
+   "terms": [
+    "التالي",
+    "المقدم",
+    "طبيعة الوجود",
+    "الفرد الخاص الواجبي"
+   ]
+  },
+  {
+   "start": 514.0,
+   "end": 534.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In that case, were it contingent, it would require…” What would it require? “A cause, necessarily.” That cause must exist, and it must be what? Prior to this existent. This concludes our discussion of this elucidation, or this argument.",
+   "terms": [
+    "ممكنة",
+    "علة",
+    "الموجود",
+    "التنبيه"
+   ]
+  },
+  {
+   "start": 534.0,
+   "end": 551.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The next elucidation, or the next argument. This argument is clear, given the underlying principles. It has a minor premise and a major premise (al-kubra), and it is a syllogism (qiyas) of the second figure (al-shakl al-thani).",
+   "terms": [
+    "الصغرى",
+    "الكبرى",
+    "قياس",
+    "الشكل الثاني"
+   ]
+  },
+  {
+   "start": 551.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the minor premise, we have already seen on page twenty-three of this book that existence is neither a substance (jawhar) nor an accident ('arad). We explained through several arguments why it is not an accident, and through several arguments why it is not a substance. The detailed discussion has already taken place. So there is nothing further to discuss concerning the minor premise.",
+   "terms": [
+    "الصغرى",
+    "الوجود",
+    "جوهر",
+    "عرض"
+   ]
+  },
+  {
+   "start": 570.0,
+   "end": 588.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, the minor premise of this syllogism of the second figure is that existence is not a substance, nor is it what? An accident. And the major premise of the syllogism is, “Everything that is contingent…” Pay close attention.",
+   "terms": [
+    "المقدمة الصغروية",
+    "الشكل الثاني",
+    "كبرى القياس",
+    "ممكن"
+   ]
+  },
+  {
+   "start": 588.0,
+   "end": 601.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Everything that is contingent is either a substance or…” What? “Or an accident.” Consequently, existence is what? It is not contingent. That settles it.",
+   "terms": [
+    "ممكن",
+    "جوهر",
+    "عرض",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 601.0,
+   "end": 618.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, as I said, I think this exposition is clear. But let me reiterate that, as for the critical examination of these expositions, these elucidations and these arguments, if we are granted success, God willing, we shall return at the end of the discussion to take a fresh look at them.",
+   "terms": [
+    "البيانات",
+    "التنبيهات",
+    "الأدلة"
+   ]
+  },
+  {
+   "start": 618.0,
+   "end": 636.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us ask al-Qaysari. You said, “Every contingent thing falls under substance and accident.” What kind of contingent thing do you mean here?",
+   "terms": [
+    "القيصري",
+    "ممكن",
+    "جوهر",
+    "عرض"
+   ]
+  },
+  {
+   "start": 636.0,
+   "end": 652.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For us, contingency (imkan) is either quidditative contingency (imkan mahawi) or what kind of contingency? Contingency by virtue of ontological poverty (imkan faqri). Is that right or not? Look at how philosophy has developed. Now, if by “every contingent thing” in the major premise you mean",
+   "terms": [
+    "الإمكان",
+    "إمكان ماهوي",
+    "إمكان فقري",
+    "الكبرى"
+   ]
+  },
+  {
+   "start": 652.0,
+   "end": 672.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that which is contingent in respect of its quiddity (mahiyya), then the intended conclusion does not follow. For what does it establish for us? That existence is not contingent in any sense whatsoever, or that it is not contingent in respect of quiddity? The middle term (al-hadd al-awsat)! The conclusion extends only as far as what? As far as the middle term.",
+   "terms": [
+    "الممكن الماهوي",
+    "الوجود",
+    "الحد الأوسط",
+    "النتيجة"
+   ]
+  },
+  {
+   "start": 672.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If what is meant by “everything that is contingent” is contingency of what kind? Quidditative contingency. Then does it establish for us that existence is not contingent, or that it is not contingent in respect of quiddity? Well? Only to that extent. It is not contingent in respect of quiddity.",
+   "terms": [
+    "الإمكان الماهوي",
+    "الوجود",
+    "ممكن ماهوي"
+   ]
+  },
+  {
+   "start": 690.0,
+   "end": 706.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But does it rule out the possibility that some existence is contingent by virtue of ontological poverty, or does it not? It does not. And if you say that by “everything that is contingent is either a substance or an accident” you mean that which is contingent by virtue of ontological poverty, then the major premise is unsound.",
+   "terms": [
+    "ممكناً فقرياً",
+    "جوهر",
+    "عرض",
+    "الكبرى"
+   ]
+  },
+  {
+   "start": 706.0,
+   "end": 716.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is everything that is contingent by virtue of ontological poverty either a substance or an accident? No, not necessarily.",
+   "terms": [
+    "ممكن فقري",
+    "جوهر",
+    "عرض"
+   ]
+  },
+  {
+   "start": 716.04,
+   "end": 733.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, God willing, when we return to this, it will become clear whether this proof is sound or unsound. God willing, we shall discuss it later. He says, “Existence (wujud) is neither a substance (jawhar) nor an accident ('arad), for the reasons given previously,” on page twenty-three of the book.",
+   "terms": [
+    "الوجود",
+    "الجوهر",
+    "العرض"
+   ]
+  },
+  {
+   "start": 733.04,
+   "end": 758.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And everything that is contingent is either a substance or an accident.” It follows that existence is not contingent. If it is not contingent, it must necessarily be necessary, because, as you know, a thing is either necessary (wajib), contingent (mumkin), or impossible (mumtani'). Since it exists, impossibility is ruled out, leaving us with necessity and contingency. If it is not contingent, it must be necessary.",
+   "terms": [
+    "الواجب",
+    "الممكن",
+    "الممتنع",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 758.04,
+   "end": 772.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for this response, this formulation of the argument, we said that if the major premise is understood in terms of contingency in respect of quiddity (al-imkan al-mahawi), the argument does not yield the conclusion. If it is understood in terms of contingency by virtue of ontological poverty (al-imkan al-faqri), the major premise is unsound. “Furthermore…” Here is another argument.",
+   "terms": [
+    "الكبرى",
+    "الإمكان الماهوي",
+    "الإمكان الفقري"
+   ]
+  },
+  {
+   "start": 772.04,
+   "end": 793.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Existence…” Where have we encountered this before? In the objection to the principles of the Master of Illumination (Shaykh al-Ishraq) and to his theory. “Existence has no reality (haqiqa) over and above itself.” What distinguishes existence from quiddity (mahiyya)?",
+   "terms": [
+    "شيخ الإشراق",
+    "الوجود",
+    "الحقيقة",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 793.04,
+   "end": 813.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What distinguishes existence from man? What distinguishes existence from a cow? What distinguishes existence? The answer is that in the case of all other quiddities and natures (taba'i'), existence is something over and above their essence (dhat). Is that correct or incorrect? Is that how matters stand?",
+   "terms": [
+    "الماهيات",
+    "الطبائع",
+    "الوجود",
+    "الذات"
+   ]
+  },
+  {
+   "start": 813.04,
+   "end": 837.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you single out the human being for consideration, neither existence nor nonexistence ('adam) is intrinsic to that quiddity. Existence is something additional to it, and what about nonexistence? It too is something additional to it. The evidence is that existence is sometimes predicated of it and nonexistence at other times. This is the best evidence that neither existence nor nonexistence constitutes its essence or is intrinsic to it.",
+   "terms": [
+    "الوجود",
+    "العدم",
+    "ذاتي",
+    "يحمل عليها"
+   ]
+  },
+  {
+   "start": 837.04,
+   "end": 857.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come with us to consider the nature of existence. Is existence here too something over and above its essence, or is it its very essence? Well? In other words, is the relation of existence to existence like the relation of existence to man? No. The relation of existence to existence is like the relation of man to man.",
+   "terms": [
+    "طبيعة الوجود",
+    "الذات",
+    "نسبة الوجود",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 857.04,
+   "end": 878.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is humanity something over and above man? No, it is the very reality of man. Is existence something over and above existence, or is it the very reality of existence? It is the very reality of existence. So pay attention to this point here. It is an important point whose investigation will be useful to us later.",
+   "terms": [
+    "الإنسانية",
+    "حقيقة الإنسان",
+    "حقيقة الوجود"
+   ]
+  },
+  {
+   "start": 878.04,
+   "end": 906.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, existence has no reality, no essence, over and above what? Over and above itself. Just as humanity is humanity and is nothing but humanity, existence is nothing but what? Nothing but existence. Matters are otherwise in the case of what? In the case of all the other natures, for existence is something over and above what? Their essence.",
+   "terms": [
+    "الوجود",
+    "الذات",
+    "الإنسانية",
+    "الطبائع"
+   ]
+  },
+  {
+   "start": 906.04,
+   "end": 926.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if existence were not identical with that nature itself, and were something over and above its essence and itself, it would be like all other existents in being actualized through existence. How so? For all other existents to exist, existence must be conjoined to them.",
+   "terms": [
+    "عين نفسها",
+    "الموجودات",
+    "تحققه بالوجود",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 926.04,
+   "end": 946.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus you say, “Man is existent.” Existence must be realized for him before “existent” can be predicated of him. So, for existence to exist, “existent” would have to be predicated of it, and an infinite regress (tasalsul) would ensue. And what have we already refuted? We have already refuted infinite regress.",
+   "terms": [
+    "الإنسان موجود",
+    "موجود",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 946.04,
+   "end": 965.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, existence… What is the conclusion? Does existence exist through an existence over and above its essence, or does it exist through its very essence? Which of the two? This is the minor premise (sughra) of the syllogism (qiyas).",
+   "terms": [
+    "الوجود",
+    "بنفس ذاته",
+    "صغرى القياس"
+   ]
+  },
+  {
+   "start": 965.04,
+   "end": 983.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The major premise (kubra) of the syllogism is that whatever exists through its very essence is necessary. So what is existence? Necessary. Is this reasoning clear? Let us read the passage. He says,",
+   "terms": [
+    "كبرى القياس",
+    "واجب",
+    "الاستدلال"
+   ]
+  },
+  {
+   "start": 983.04,
+   "end": 1003.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Furthermore, existence has no reality over and above itself. Were it to have a reality over and above itself, it would be like all other existents in being actualized through existence.”",
+   "terms": [
+    "الوجود",
+    "حقيقة",
+    "الموجودات",
+    "تحققه بالوجود"
+   ]
+  },
+  {
+   "start": 1003.04,
+   "end": 1021.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What would that mean? Existence would be one thing and being existent (mawjudiyya) another. It would be a case of what kind of predicate? A predicate by adjunction (al-mahmul bi-l-damima). An infinite regress would ensue. “The consequent is false, so the antecedent is likewise false.” Now, if existence exists through its very essence, without an existence over and above its essence,",
+   "terms": [
+    "الموجودية",
+    "المحمول بالضميمة",
+    "التالي",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 1021.04,
+   "end": 1044.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“and everything of this kind is necessary” in what respect? “In itself.” Existence exists through its essence. That is the minor premise of the syllogism, a syllogism of the first figure (al-shakl al-awwal). Everything of this kind is necessary. So what is existence? Existence is necessary, “because it is impossible for the essence of a thing to be separated from itself.”",
+   "terms": [
+    "واجب بذاته",
+    "صغرى القياس",
+    "الشكل الأول",
+    "انفكاك ذات الشيء"
+   ]
+  },
+  {
+   "start": 1044.04,
+   "end": 1062.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, this will become clear in our final review. If the brothers recall, in volume one of al-Asfar, and likewise in Nihayat al-Hikma, we said that existence exists through its very essence. Is this intended to negate the qualifying aspect (al-haythiyya al-taqyidiyya) or the causal aspect (al-haythiyya al-ta'liliyya)?",
+   "terms": [
+    "الأسفار",
+    "نهاية الحكمة",
+    "الحيثية التقييدية",
+    "الحيثية التعليلية"
+   ]
+  },
+  {
+   "start": 1062.04,
+   "end": 1067.04,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The qualifying aspect.",
+   "terms": [
+    "الحيثية التقييدية"
+   ]
+  },
+  {
+   "start": 1067.04,
+   "end": 1081.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And does it negate the causal aspect or not? No, absolutely not. He singles out any one of the existents. This is existent. This is existent. This is existent, this existence. Does this existence exist through an additional existence,",
+   "terms": [
+    "الحيثية التعليلية",
+    "الموجودات",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1081.04,
+   "end": 1097.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "just as a wall is white through whiteness, or does it exist through its very essence? No, it exists through its very essence. What does it mean to exist through its very essence? It means that its existence does not itself have an existence, which would lead to an infinite regress. It has no such thing.",
+   "terms": [
+    "البياض",
+    "بنفس ذاته",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 1097.04,
+   "end": 1115.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But does it have a cause ('illa) or does it have no cause? If it is contingent, what does it have? A cause. If it is necessary, what does it have? A cause? So when you say, “Everything of this kind is necessary,”",
+   "terms": [
+    "علة",
+    "ممكنا",
+    "واجبا"
+   ]
+  },
+  {
+   "start": 1115.04,
+   "end": 1126.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what kind of necessity is this? Eternal necessity (al-wujub al-azali)? No, there is no such thing. We have no such major premise. Essential necessity (al-wujub al-dhati)? Well, what does this fail to establish for us? The conclusion, namely eternal necessity.",
+   "terms": [
+    "الوجوب الأزلي",
+    "الوجوب الذاتي",
+    "الكبرى",
+    "النتيجة"
+   ]
+  },
+  {
+   "start": 1126.04,
+   "end": 1149.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For a detailed discussion of this, the brothers can, God willing, refer back to that discussion. At least, since I am not referring you to al-Asfar now, because I do not know whether the brothers have consulted al-Asfar or not, they should at least consult Nihayat al-Hikma, page ten, midway through the second chapter of the first stage.",
+   "terms": [
+    "الأسفار",
+    "نهاية الحكمة",
+    "الفصل الثاني",
+    "المرحلة الأولى"
+   ]
+  },
+  {
+   "start": 1149.04,
+   "end": 1170.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “This also disposes of the objection raised against it that existence's existing through its essence entails that contingent existences are necessary in themselves. For existence's existing through its essence entails the impossibility of negating it of its own essence, since a thing cannot be negated of itself. And by the necessary we mean precisely that whose nonexistence is impossible” by virtue of what? “By virtue of itself.”",
+   "terms": [
+    "الوجودات الإمكانية",
+    "واجبة بالذات",
+    "سلبه عن ذاته",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 1170.04,
+   "end": 1186.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The objection is disposed of on the grounds that the criterion for a thing's being necessary in itself is not that its existence be its very essence, but that its existence be required by its essence.” We distinguished between its very essence and what is required by what? By its essence.",
+   "terms": [
+    "الملاك",
+    "واجبا بالذات",
+    "نفس ذاته",
+    "مقتضى ذاته"
+   ]
+  },
+  {
+   "start": 1186.04,
+   "end": 1202.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the wording of Sadr al-Muta'allihin, for those brothers who wish to consult it, it is in al-Asfar, volume one, page forty. He says, “What it means for the Necessary Being to exist through itself is that its existence is required by its essence, without any need for an agent (fa'il) or a recipient (qabil). And what it means for existence to be actualized through itself is that, when it obtains…”",
+   "terms": [
+    "صدر المتألهين",
+    "الأسفار",
+    "فاعل",
+    "قابل"
+   ]
+  },
+  {
+   "start": 1202.04,
+   "end": 1215.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “obtains” mean? Now, if it is necessary, it obtains through its essence. If it is contingent, how does it obtain? It obtains through another. “…its actualization does not require another existence, such that an infinite regress would ensue.”",
+   "terms": [
+    "واجبا",
+    "ممكنا",
+    "تحققه",
+    "التسلسل"
+   ]
+  },
+  {
+   "start": 1215.04,
+   "end": 1238.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To put it plainly, this establishes that there is no need for which aspect? The qualifying aspect. It neither establishes nor negates the need for which aspect? The causal aspect. And which necessity are you trying to establish? You are trying to establish the necessity that consists in having no need for which aspect? The causal aspect.",
+   "terms": [
+    "الحيثية التقييدية",
+    "الحيثية التعليلية",
+    "الوجوب",
+    "الاستغناء"
+   ]
+  },
+  {
+   "start": 1238.04,
+   "end": 1256.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, God willing, we shall come to the discussion of this. This is one objection. Set it aside until the end. If there is time, we shall explain it further. As for the objection that was raised against them, he says, “If you say…” What was the conclusion you reached? What does the objector say? He puts it as follows. Pay close attention.",
+   "terms": [
+    "الإشكال",
+    "المستشكل",
+    "النتيجة"
+   ]
+  },
+  {
+   "start": 1256.04,
+   "end": 1278.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are useful, subtle philosophical inquiries. They are not confined to the present discussion. They serve us everywhere. You said, “Therefore, existence is necessary.” Existence… What have you established for us? That existence is necessary. Come with us now and let us find out what necessity means.",
+   "terms": [
+    "أبحاث فلسفية",
+    "الوجود واجب",
+    "الوجوب"
+   ]
+  },
+  {
+   "start": 1278.04,
+   "end": 1296.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that we have read, and you yourselves have read in the appropriate place, that necessity (wujub), contingency (imkan), and impossibility (imtina') are attributes of the relation (nisba) obtaining between two things.",
+   "terms": [
+    "الوجوب",
+    "الإمكان",
+    "الامتناع",
+    "النسبة"
+   ]
+  },
+  {
+   "start": 1296.04,
+   "end": 1314.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you relate existence to Zayd, and the relation is one of necessity (darura), what do you say? Necessary. If the relation is one of contingency, what do you say? Contingent. If the relation is one of impossibility, what do you say? Impossible.",
+   "terms": [
+    "زيد",
+    "الضرورة",
+    "الإمكان",
+    "الامتناع"
+   ]
+  },
+  {
+   "start": 1314.04,
+   "end": 1335.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So necessity, contingency, and impossibility are attributes of what? Attributes of the relation obtaining between two things. Now, in “Existence is existent,” are there two things or are there not two things?",
+   "terms": [
+    "الوجوب",
+    "الإمكان",
+    "الامتناع",
+    "الوجود موجود"
+   ]
+  },
+  {
+   "start": 1335.04,
+   "end": 1354.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? One thing. You say that it exists through its very essence. So is there a relation or is there no relation? Then is there anything that constitutes an attribute of the relation, or is there not? There is not. So what does “Existence is necessary” mean? Is the objection clear?",
+   "terms": [
+    "بنفس ذاته",
+    "النسبة",
+    "وصف النسبة",
+    "الوجود واجب"
+   ]
+  },
+  {
+   "start": 1354.04,
+   "end": 1376.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you say, ‘Necessity is a relation that accrues to a thing’”—Zayd, for example—when we consider external existence (al-wujud al-khariji). When external existence is attributed to any one of the things,",
+   "terms": [
+    "الوجوب",
+    "نسبة",
+    "زيد",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 1376.04,
+   "end": 1392.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "this relation is either one of necessity and obligatoriness of being, or one of contingency, or what? One of impossibility. Now, when we say, “Existence is existent,” is there something to which existence has been attributed? You yourselves did not accept this.",
+   "terms": [
+    "الضرورة والوجوب",
+    "الإمكان",
+    "الامتناع",
+    "الوجود موجود"
+   ]
+  },
+  {
+   "start": 1392.04,
+   "end": 1407.04,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if you accepted it, the earlier objection would come back to you, namely that existence is existent, and it would therefore follow that existence has an existence, and so on in a regress without end. Is this clear?",
+   "terms": [
+    "الوجود موجود",
+    "للوجود وجود",
+    "يتسلسل"
+   ]
+  },
+  {
+   "start": 1407.04,
+   "end": 1432.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “If you say, ‘Necessity is a relation that accrues to a thing in respect of external existence. So that which has no existence in the external world over and above itself…’” That is, there is no duality (ithnayniyya) such that what could obtain between the two? A relation, from which one could then abstract what attribute? The attribute of necessity, contingency, or impossibility.",
+   "terms": [
+    "الوجود الخارجي",
+    "اثنينية",
+    "نسبة",
+    "الوجوب أو الإمكان أو الامتناع"
+   ]
+  },
+  {
+   "start": 1432.18,
+   "end": 1449.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So that which has no existence (wujud) in the external world over and above itself” cannot, then, be characterized by what? It cannot be characterized by necessity (wujub). Is this objection clear?",
+   "terms": [
+    "الوجود",
+    "الخارج",
+    "الوجوب"
+   ]
+  },
+  {
+   "start": 1449.18,
+   "end": 1468.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To put it another way, you know that necessity and contingency (imkan), at least necessity and impossibility (imtina‘), are they predicates by adjunction (mahmulat bi-l-damima) or extrinsic predicates (al-kharij al-mahmul)? We have repeatedly mentioned that these are extrinsic predicates. That is, they have no corresponding entity of their own. What they have is a basis for abstraction (mansha’ al-intiza‘).",
+   "terms": [
+    "الإمكان",
+    "الامتناع",
+    "المحمولات بالضميمة",
+    "الخارج المحمول"
+   ]
+  },
+  {
+   "start": 1468.18,
+   "end": 1493.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But extrinsic predicates are of two kinds. Pay attention, brothers. Extrinsic predicates are of two kinds, nonrelational extrinsic predicates (kharij mahmul nafsi) and relational extrinsic predicates (kharij mahmul nisbi). Memorize these well. These are fundamental rules. Extrinsic predicates are of two kinds. A nonrelational extrinsic predicate...",
+   "terms": [
+    "الخارج المحمول النفسي",
+    "الخارج المحمول النسبي"
+   ]
+  },
+  {
+   "start": 1493.18,
+   "end": 1515.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take thingness (shay’iyya), for example. You say, “This is a thing, this is a thing, and this is a thing.” Does it need to be compared with something else and a relation (nisba) established with that other thing, or does it have no such need? Well? It has no such need. Even if there were nothing in this world except this one thing, you could say that it is what? A thing.",
+   "terms": [
+    "الشيئية",
+    "النسبة",
+    "الشيء"
+   ]
+  },
+  {
+   "start": 1515.18,
+   "end": 1535.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And is thingness a predicate by adjunction or an extrinsic predicate? It is an extrinsic predicate abstracted from the very essence of the thing. Now, what is contingency? It too is an extrinsic predicate. But is it a nonrelational extrinsic predicate? The answer is no. What kind of extrinsic predicate is it? A relational one.",
+   "terms": [
+    "الشيئية",
+    "ذات الشيء",
+    "الإمكان",
+    "الخارج المحمول النسبي"
+   ]
+  },
+  {
+   "start": 1535.18,
+   "end": 1555.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when one thing is related to another, this extrinsic predicate is abstracted. Is this meaning clear? That is the objection.",
+   "terms": [
+    "الخارج المحمول",
+    "الانتزاع",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 1555.18,
+   "end": 1580.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the answer, he says that you said, and keep your minds focused on what I am saying, you said that in order for necessity to be abstracted, we need a relation.",
+   "terms": [
+    "الوجوب",
+    "النسبة",
+    "الانتزاع"
+   ]
+  },
+  {
+   "start": 1580.18,
+   "end": 1601.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We ask the following question. We say, what sort of relation do you need? A real relation (nisba haqiqiyya) between two things, or a conceptual relation (nisba i‘tibariyya)? If what is meant by the major premise (kubra), namely that there must be a relation for necessity to be abstracted...",
+   "terms": [
+    "نسبة حقيقية",
+    "نسبة اعتبارية",
+    "الكبرى",
+    "الوجوب"
+   ]
+  },
+  {
+   "start": 1601.18,
+   "end": 1622.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If what is meant by the major premise is that there is no real relation between a thing and itself in the case at hand, you say there is no real relation. Why? Because is there one thing or are there two things? Well? There is one thing. And within a single thing, is there a real relation or is there none?",
+   "terms": [
+    "الكبرى",
+    "نسبة حقيقية",
+    "الشيء ونفسه"
+   ]
+  },
+  {
+   "start": 1622.18,
+   "end": 1642.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no real relation. We concede this to you. Correct, there is no real relation. But who told you that for necessity to be abstracted there must be a real relation? If you say...",
+   "terms": [
+    "نسبة حقيقية",
+    "الوجوب",
+    "الانتزاع"
+   ]
+  },
+  {
+   "start": 1642.18,
+   "end": 1664.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to the wording. He said, “Hence there is no relation.” He said, “Necessity is a relation that accrues to a thing in respect of existence. So that which has no existence in the external world over and above itself” cannot be what? That is, there is no relation, and so it cannot be characterized by necessity. We ask you, when you say in the major premise, “Hence there is no relation,” do you mean there is no real relation? You are right. There is no real relation.",
+   "terms": [
+    "الوجوب",
+    "النسبة",
+    "الوجود",
+    "الكبرى"
+   ]
+  },
+  {
+   "start": 1664.18,
+   "end": 1683.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But who told you that in order to abstract necessity we need what? A real relation. And if you say, “No, what we mean is broad enough to include both real and conceptual relations,” then in response to your statement that there is no relation, the answer is that there is indeed a relation, but what sort of relation is it? A conceptual one.",
+   "terms": [
+    "انتزاع الوجوب",
+    "النسبة الحقيقية",
+    "النسبة الاعتبارية"
+   ]
+  },
+  {
+   "start": 1683.18,
+   "end": 1707.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it clear where al-Qaysari is coming at this from? He says, you maintain that there is no relation between a thing and itself. Correct? Which relation is absent? Is it the real one that is absent? The answer is yes, there is no real relation.",
+   "terms": [
+    "القيصري",
+    "النسبة",
+    "الشيء ونفسه",
+    "نسبة حقيقية"
+   ]
+  },
+  {
+   "start": 1707.18,
+   "end": 1731.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in order for us to abstract any modality (madda), be it necessity, contingency, or impossibility, must there always be a real relation? Well? No. On what grounds? Stay with me. On what grounds? Do you or do you not say, “A human being is a human being”? Well? “A human being is a human being.” Necessarily, contingently, or impossibly?",
+   "terms": [
+    "المادة",
+    "الوجوب",
+    "الإمكان",
+    "الامتناع"
+   ]
+  },
+  {
+   "start": 1731.18,
+   "end": 1750.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Obviously, necessarily and of necessity, because the affirmation of a thing of itself is necessary, and what is the negation of it of itself? Impossible. Correct or not? Now, between “human being” and “human being,” is there a real relation or a conceptual relation?",
+   "terms": [
+    "الضرورة",
+    "ثبوت الشيء لنفسه",
+    "سلبه عن نفسه",
+    "نسبة اعتبارية"
+   ]
+  },
+  {
+   "start": 1750.18,
+   "end": 1751.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A conceptual relation.",
+   "terms": [
+    "نسبة اعتبارية"
+   ]
+  },
+  {
+   "start": 1751.18,
+   "end": 1771.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A conceptual relation, because there is no real duality (ithnayniyya). You are the one who considers this occurrence of “human being” to be the predicate (mahmul), and what do you make this other occurrence of “human being”? The subject (mawdu‘). So if you say that there is no real relation between existence and itself, the answer is yes.",
+   "terms": [
+    "الإثنينية الحقيقية",
+    "المحمول",
+    "الموضوع",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1771.18,
+   "end": 1794.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no real relation. But who told you that whenever we want to abstract necessity, there must be what sort of relation? A real relation. And if you say, “No, there is absolutely no relation, neither real nor conceptual,” the answer is that the major premise is denied. Who said there is no conceptual relation? There is a conceptual relation.",
+   "terms": [
+    "الضرورة",
+    "الوجوب",
+    "الكبرى",
+    "نسبة اعتبارية"
+   ]
+  },
+  {
+   "start": 1794.18,
+   "end": 1817.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether this is clear or not. So on this basis... Of course, he too gives another example, and this is his own example. He says that your knowledge (‘ilm) is of two kinds. Either you know yourself, or what do you know? Something other than yourself.",
+   "terms": [
+    "العلم",
+    "ذاتك",
+    "غيرك"
+   ]
+  },
+  {
+   "start": 1817.18,
+   "end": 1837.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In your knowledge of something other than yourself, is there a real relation or a conceptual one? A real one. Why? Because are you and the other one thing or two things? Two things. But in your knowledge of yourself, is there a relation or is there no relation?",
+   "terms": [
+    "العلم بالغير",
+    "نسبة حقيقية",
+    "علمك بنفسك"
+   ]
+  },
+  {
+   "start": 1837.18,
+   "end": 1857.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Yes, as evidenced by the fact that you say, “I know myself.” And you know that the knower (‘alim) requires what? An object of knowledge (ma‘lum). And the knower is distinct from the object of knowledge. But the knower is distinct from the object of knowledge when the object of knowledge is other than the knower. What if the object of knowledge is the very same as what? The knower himself?",
+   "terms": [
+    "العالم",
+    "المعلوم",
+    "عالم بذاتي"
+   ]
+  },
+  {
+   "start": 1857.18,
+   "end": 1878.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is there a relation or is there no relation? Yes, there is a relation, but it is a conceptual relation, not a real one. The answer, then, in a single sentence, is this. As for your statement, “There is no relation between existence and itself,” if what you mean is a real relation...",
+   "terms": [
+    "النسبة الاعتبارية",
+    "النسبة الحقيقية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1878.18,
+   "end": 1900.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then the major premise is sound, but it does not yield the intended conclusion, namely that necessity cannot therefore be abstracted. And if you mean that there is absolutely no relation, then what about the major premise? The major premise is denied. Are the answer and the objection clear? Let us read the passage.",
+   "terms": [
+    "الكبرى",
+    "الوجوب",
+    "النسبة",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 1900.18,
+   "end": 1926.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you say...” “I reply, necessity accrues to a thing that is other than existence in consideration of the existence of that thing. As for...” When does this apply? When existence is other than what? Other than that thing. We concede this.",
+   "terms": [
+    "الوجوب",
+    "عارض",
+    "الوجود",
+    "وجود ذلك الشيء"
+   ]
+  },
+  {
+   "start": 1926.18,
+   "end": 1946.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Necessity accrues to a thing,” that thing “which is other than existence, in consideration of the existence of that thing.” This is when the subject and predicate are what? When one is other than the other.",
+   "terms": [
+    "الوجوب",
+    "الوجود",
+    "الموضوع",
+    "المحمول"
+   ]
+  },
+  {
+   "start": 1946.18,
+   "end": 1969.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But if that thing” to which existence accrued and from which necessity was abstracted, if that thing which is the subject of existence and which became the basis for abstracting necessity “is existence itself,” as is the case under discussion...",
+   "terms": [
+    "المعروض للوجود",
+    "انتزاع الوجوب",
+    "عين الوجود",
+    "منشأ"
+   ]
+  },
+  {
+   "start": 1969.18,
+   "end": 1987.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence is not existent through an additional existence. Existence and the existent (mawjud) are not two things, but one thing. “Then its necessity” is what? “In consideration of its very essence alone.”",
+   "terms": [
+    "الوجود",
+    "الموجود",
+    "وجود زائد",
+    "ذاته"
+   ]
+  },
+  {
+   "start": 1987.18,
+   "end": 2010.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For necessity...” Who told you that it requires a real distinction (taghayur haqiqi)? It requires a distinction, even if the distinction is what? Conceptual. “For necessity requires distinction in an unrestricted sense,” encompassing both real distinction and what kind of distinction? Conceptual distinction, “not necessarily in reality.”",
+   "terms": [
+    "الوجوب",
+    "التغاير الحقيقي",
+    "التغاير الاعتباري",
+    "التغاير مطلقا"
+   ]
+  },
+  {
+   "start": 2010.18,
+   "end": 2033.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, if abstracting necessity required a real distinction, your objection would have been what? It would have been valid. But who told you that abstracting necessity requires a real distinction? We do not concede that. Rather, abstracting necessity requires some distinction, even if it is what?",
+   "terms": [
+    "انتزاع الوجوب",
+    "التغاير الحقيقي",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 2033.18,
+   "end": 2052.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A conceptual distinction. And is there a conceptual distinction in the case at hand? Yes. If there is a distinction in “A human being is a human being,” how much more so in “Existence is” what? “Existent.” “For necessity requires distinction in an unrestricted sense, not necessarily in reality.” His example, he says, is the following.",
+   "terms": [
+    "التغاير الاعتباري",
+    "الإنسان إنسان",
+    "الوجود موجود",
+    "الوجوب"
+   ]
+  },
+  {
+   "start": 2052.18,
+   "end": 2071.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At one time you know yourself, and at another you know what? You know something other than yourself. “Just as knowledge entails a distinction between the knower” and what? “And the object of knowledge.” Why? Because the knower and the object of knowledge are a pair of correlatives (mutadayifayn).",
+   "terms": [
+    "العلم",
+    "العالم",
+    "المعلوم",
+    "المتضايفين"
+   ]
+  },
+  {
+   "start": 2071.18,
+   "end": 2094.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And correlatives are a kind of opposites (mutaqabilayn), and between two opposites there must be what? Otherness (ghayriyya). We have already studied this. We studied this in our discussions of al-Nihaya. Under what heading do being a knower and being an object of knowledge fall? Under the heading of correlation (tadayuf).",
+   "terms": [
+    "المتقابلين",
+    "الغيرية",
+    "النهاية",
+    "التضايف"
+   ]
+  },
+  {
+   "start": 2094.18,
+   "end": 2111.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And under what heading do two correlatives fall? Opposition (taqabul). And what does opposition between them entail? They are opposites. There is otherness between them. Now, when a thing knows something other than itself, real otherness is present. But what about when a thing knows itself?",
+   "terms": [
+    "المتضايفان",
+    "التقابل",
+    "الغيرية الحقيقية",
+    "علم الشيء بنفسه"
+   ]
+  },
+  {
+   "start": 2111.18,
+   "end": 2133.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there otherness or is there no otherness? Yes, there is otherness. And what kind of otherness is this? Conceptual otherness. So who told you that whenever we want to abstract any one of the modalities, a form (hay’a), any one of the modes (kayfiyyat), there must be what sort of relation? A real relation?",
+   "terms": [
+    "غيرية اعتبارية",
+    "المواد",
+    "هيئة",
+    "الكيفيات"
+   ]
+  },
+  {
+   "start": 2133.18,
+   "end": 2152.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A conceptual relation suffices. “Just as knowledge entails a distinction between the knower and the object of knowledge, at times conceptually, and this is when a thing conceives of” what?",
+   "terms": [
+    "النسبة الاعتبارية",
+    "التغاير",
+    "العالم والمعلوم",
+    "تصور الشيء"
+   ]
+  },
+  {
+   "start": 2152.52,
+   "end": 2166.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What? Itself. “And at other times in reality.” When is that? “When it conceives of”—when a thing conceives of what?—“something other than itself.” That is one answer.",
+   "terms": [
+    "نفسه",
+    "بالحقيقة",
+    "تصوره",
+    "غيره"
+   ]
+  },
+  {
+   "start": 2166.52,
+   "end": 2188.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, pay attention. This is what I said in the introduction to these discussions about how philosophical inquiry develops as it matures. Hence you find that when Sadr al-Muta'allihin came to the question of necessity (wujub) and possibility (imkan), he explained it in such a way that none of these objections would arise.",
+   "terms": [
+    "البحث الفلسفي",
+    "صدر المتألهين",
+    "الوجوب",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 2188.52,
+   "end": 2206.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sadr al-Muta'allihin said, “Who told you that necessity is abstracted from the relation (nisba) obtaining between one thing and another? Who said that?” No! Necessity is abstracted from the thing itself.",
+   "terms": [
+    "صدر المتألهين",
+    "الوجوب",
+    "ينتزع",
+    "النسبة"
+   ]
+  },
+  {
+   "start": 2206.52,
+   "end": 2230.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for necessity, if existence (wujud) is a mode of existence for which nonexistence ('adam) is impossible, what do we abstract from it? Necessity. It thus indicates the firmness of existence (ta'akkud al-wujud). But if nonexistence is not impossible for it, what sort of existence is it? It is weak, and from it we abstract possibility.",
+   "terms": [
+    "الوجود",
+    "العدم",
+    "تأكد الوجود",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 2230.52,
+   "end": 2239.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So to what did he reduce necessity and possibility? To the firmness of existence, to the intensity of existence and what else? The weakness of existence.",
+   "terms": [
+    "الوجوب",
+    "الإمكان",
+    "شدة الوجود",
+    "ضعف الوجود"
+   ]
+  },
+  {
+   "start": 2239.52,
+   "end": 2258.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if this comes down to the intensity of existence, does it become something intrinsic (nafsi) or relational (nisbi)? It becomes something intrinsic, not relational, such that we would need a relation and hence require what sort of distinction? A conceptual distinction (taghayur i'tibari) or a real distinction (taghayur haqiqi). I wonder, is this point clear?",
+   "terms": [
+    "نفسياً",
+    "نسبياً",
+    "التغاير الاعتباري",
+    "التغاير الحقيقي"
+   ]
+  },
+  {
+   "start": 2258.52,
+   "end": 2272.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do we have in response to this objection? We have two answers. The first answer is the one al-Qaysari gave. The second answer is the one that uproots the objection altogether.",
+   "terms": [
+    "الإشكال",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 2272.52,
+   "end": 2288.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You said that necessity can be abstracted only if there is a relation. What is the answer? No! Necessity can be abstracted even if there is no what? Even if there is no relation whatsoever.",
+   "terms": [
+    "الوجوب",
+    "ينتزع",
+    "نسبة"
+   ]
+  },
+  {
+   "start": 2288.52,
+   "end": 2303.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Furthermore”—another exposition. How much time do we have, sir? Good. Another exposition. This exposition, if the brothers recall, is the one we referred to yesterday. It is one of the expositions of the following line.",
+   "terms": [
+    "بيان آخر"
+   ]
+  },
+  {
+   "start": 2303.52,
+   "end": 2309.52,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "How could it be, when through being all things have passed out of the state of equipoise?",
+   "terms": [
+    "الكون",
+    "الاستواء",
+    "قاطبة الأشياء"
+   ]
+  },
+  {
+   "start": 2309.52,
+   "end": 2332.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the things that is clear to you all is that for anything other than existence to exist, what must be joined to it? Existence must be joined to it. Take any thing other than existence. For you to say that it exists, what must be joined to it? Existence.",
+   "terms": [
+    "الوجود",
+    "ينضم إليه",
+    "موجود"
+   ]
+  },
+  {
+   "start": 2332.52,
+   "end": 2351.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, for anything other than existence to become actual, is it independent of existence or in need of existence? It is in need of existence. Well, for existence itself to exist, is it self-sufficient or in need? Does it need something other than itself?",
+   "terms": [
+    "يتحقق",
+    "مستغن",
+    "مفتقر",
+    "نفس الوجود"
+   ]
+  },
+  {
+   "start": 2351.52,
+   "end": 2369.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is other than it is nonexistence. Well, it has no need of another. There is not a soul in the house apart from existence for it to need anything other than itself. So if it is established that it is independent of everything other than itself, what is it? It is necessary.",
+   "terms": [
+    "العدم",
+    "الوجود",
+    "غني عما سواه",
+    "واجب"
+   ]
+  },
+  {
+   "start": 2369.52,
+   "end": 2387.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Furthermore, everything other than existence needs existence”—in what respect? Not in every respect. In its essence it has no need of existence. In its actualization (tahaqquq) and its existence in external reality, what does it need? It needs existence.",
+   "terms": [
+    "الوجود",
+    "الحيثيات",
+    "ذاته",
+    "تحققه"
+   ]
+  },
+  {
+   "start": 2387.52,
+   "end": 2401.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In respect of its existence and actualization.” As for “existence insofar as it is existence,” does it need another or does it have no need of another? It has no need of another.",
+   "terms": [
+    "وجوده",
+    "تحققه",
+    "الوجود من حيث هو وجود",
+    "الغير"
+   ]
+  },
+  {
+   "start": 2401.52,
+   "end": 2416.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All of this is preliminary to stating the minor premise (sughra) of the syllogism (qiyas), a syllogism of the first figure (al-shakl al-awwal). What, then, is the minor premise of the syllogism? He says, “Thus, in its existence and actualization, it is independent of anything other than itself.”",
+   "terms": [
+    "صغرى القياس",
+    "الشكل الأول",
+    "غني",
+    "تحققه"
+   ]
+  },
+  {
+   "start": 2416.52,
+   "end": 2432.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So let us now arrange the syllogism. Existence, in its existence and actualization, is independent of anything other than itself. This is the minor premise of the syllogism. And everything that is so is what? It is necessary. Therefore, existence is necessary.",
+   "terms": [
+    "القياس",
+    "الوجود",
+    "صغرى القياس",
+    "واجب"
+   ]
+  },
+  {
+   "start": 2432.52,
+   "end": 2448.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the minor premise of the syllogism is “Thus it is independent.” This phrase, “Thus it is independent,” is a conclusion. It is not the conclusion of the syllogism. Those preceding two lines of exposition—this is the conclusion of that exposition. “Thus it is independent.” Existence, in its existence, is independent of anything other than itself. That is the minor premise of the syllogism.",
+   "terms": [
+    "صغرى القياس",
+    "غني",
+    "نتيجة",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2448.52,
+   "end": 2463.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The major premise (kubra) of the syllogism is “Everything that in its existence is independent of anything other than itself” is what? “It is necessary.” So what is existence? Existence is necessary in itself (wajib bi-dhatihi).",
+   "terms": [
+    "كبرى القياس",
+    "غني في وجوده",
+    "الوجود",
+    "واجب بذاته"
+   ]
+  },
+  {
+   "start": 2463.52,
+   "end": 2477.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see here, too, how the proofs differ. One of them employs possibility, another self-sufficiency (ghina), and so on. Do you see? Where does this multiplicity come from? It comes from the multiplicity of the middle term (al-hadd al-awsat).",
+   "terms": [
+    "الأدلة",
+    "إمكان",
+    "غنى",
+    "الحد الأوسط"
+   ]
+  },
+  {
+   "start": 2477.52,
+   "end": 2490.52,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall that we have said repeatedly that proofs are multiple only by virtue of the multiplicity of what? The multiplicity of the middle term. Here it is self-sufficiency. Previously it was possibility, and before that it was independence (istiqlal), and so forth. All right, leave it until tomorrow. Praise be to God.",
+   "terms": [
+    "الدليل",
+    "الحد الأوسط",
+    "الغنى",
+    "الاستقلال"
+   ]
+  },
+  {
+   "start": 2490.52,
+   "end": 2535.67,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocalization]",
+   "terms": []
+  }
+ ]
+}
