@@ -1,0 +1,1766 @@
+{
+ "id": "C4AebkyTQTw",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-26T02:10:07.779488Z",
+ "duration": 2670.39,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 719.434898,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T02:10:07.779488Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 719.434898,
+   "end": 1440.3476985,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T02:10:07.779488Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 1440.3476985,
+   "end": 2162.635692,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T02:10:07.779488Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 2162.635692,
+   "end": 2670.39,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T02:10:07.779488Z",
+   "problem": null,
+   "segment_count": 23
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 92.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “This is precisely what the people of God (ahl Allah) say. For they hold that existence (wujud), in consideration of its descent through the degrees of created beings, its manifestation within the domains of contingency (imkan), and the multiplicity of intermediaries, becomes increasingly concealed, so that its manifestation and its perfections grow weaker.”",
+   "terms": [
+    "أهل الله",
+    "الوجود",
+    "مراتب الأكوان",
+    "الإمكان"
+   ]
+  },
+  {
+   "start": 92.0,
+   "end": 116.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And in consideration of the paucity of those intermediaries, its luminosity intensifies and its manifestation grows stronger, so that its perfections and attributes become manifest. Thus, the term ‘existence’ applies more properly to the strong than it does to the weak.”",
+   "terms": [
+    "الوسائط",
+    "نوريته",
+    "ظهوره",
+    "كمالاته"
+   ]
+  },
+  {
+   "start": 116.0,
+   "end": 138.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday we said that we must distinguish between these three schools, namely, the Peripatetic school (al-mashsha'iyya), the school of Transcendent Philosophy (al-hikma al-muta'aliya), and the school of mystical gnosis ('irfan).",
+   "terms": [
+    "المدرسة المشائية",
+    "الحكمة المتعالية",
+    "المدرسة العرفانية"
+   ]
+  },
+  {
+   "start": 138.0,
+   "end": 159.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostics ('urafa') believe that existence is one. As far as the concept is concerned, they are all agreed on this, because the concept of existence is univocal (mushtarak ma'nawi). So is the concept of existence one or multiple?",
+   "terms": [
+    "العرفاء",
+    "الوجود",
+    "مفهوم الوجود",
+    "مشترك معنوي"
+   ]
+  },
+  {
+   "start": 159.0,
+   "end": 184.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Obviously, given the univocity (ishtirak ma'nawi) of existence, of the concept of existence, what is the concept of existence? It is one. There is no disagreement about this. The question is whether this concept has multiple instances (masadiq), or whether it has what? A single instance.",
+   "terms": [
+    "الاشتراك المعنوي",
+    "مفهوم الوجود",
+    "مصاديق",
+    "مصداق واحد"
+   ]
+  },
+  {
+   "start": 184.0,
+   "end": 203.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostic believes that this concept—pay close attention so that we can precisely identify the point at issue. We keep repeating this matter because we want to distinguish exactly which proposition the gnostic is seeking to establish.",
+   "terms": [
+    "العارف",
+    "المفهوم",
+    "تحرير محل النزاع"
+   ]
+  },
+  {
+   "start": 203.0,
+   "end": 224.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostic believes that this single concept of existence present in the mind has only one instance.",
+   "terms": [
+    "مفهوم الوجود",
+    "الذهن",
+    "مصداق واحد"
+   ]
+  },
+  {
+   "start": 224.0,
+   "end": 251.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this unity is not numerical unity (al-wahda al-'adadiyya). What kind of unity is it, then? A unity that has modes (shu'un), that has manifestations (mazahir). Thus existence is one in its reality and multiple in what respect? In respect of its modes and manifestations.",
+   "terms": [
+    "الوحدة العددية",
+    "شؤون",
+    "مظاهر",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 251.0,
+   "end": 271.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On that basis, can we still conceive of gradation (tashkik), or can we no longer conceive of it? The answer is that neither Peripatetic gradation nor the gradation of Transcendent Philosophy is conceivable. I shall now explain why it is no longer possible. Whose theory is this? The gnostic's theory.",
+   "terms": [
+    "التشكيك",
+    "التشكيك المشائي",
+    "الحكمة المتعالية",
+    "العارف"
+   ]
+  },
+  {
+   "start": 271.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostic's theory maintains that the univocal concept of existence present in the mind, this concept, has only what? A single instance. What is this single instance?",
+   "terms": [
+    "مفهوم الوجود",
+    "المشترك المعنوي",
+    "مصداق واحد"
+   ]
+  },
+  {
+   "start": 294.0,
+   "end": 315.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the reality of existence (haqiqat al-wujud). This is what he said in the preceding discussions and the preceding observations. Nonexistence ('adam) is impossible for the reality of existence. That is the minor premise of the syllogism. And whatever cannot be nonexistent is what? Necessary. That is the major premise of the syllogism.",
+   "terms": [
+    "حقيقة الوجود",
+    "العدم",
+    "صغرى القياس",
+    "كبرى القياس"
+   ]
+  },
+  {
+   "start": 315.0,
+   "end": 335.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, what is the reality of existence? Well? Necessary. Good. And what about the Necessary (al-wajib)? Is it one or multiple? One. Consequently, what is existence? One. I wonder, is that clear? This was the most important demonstration these people had.",
+   "terms": [
+    "حقيقة الوجود",
+    "الواجب",
+    "الوجود",
+    "برهان"
+   ]
+  },
+  {
+   "start": 335.0,
+   "end": 355.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, does this entail that you and I, heaven and earth, the prophets, the hereafter and this world, the righteous, the angels, the worlds, and so on, that all these are unreal? That they are a mirage? No, absolutely not.",
+   "terms": [
+    "الأنبياء",
+    "الآخرة",
+    "الملائكة",
+    "باطلاً"
+   ]
+  },
+  {
+   "start": 355.0,
+   "end": 378.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If someone understands it in this sense, does that mean he has grasped what these people intend, or has he failed to grasp it? These people say that heaven, earth, the prophets, this world, and the hereafter, each of these is what? One of the modes of this single existence.",
+   "terms": [
+    "شأن",
+    "شؤون",
+    "الوجود الواحد"
+   ]
+  },
+  {
+   "start": 378.0,
+   "end": 401.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of its modes. It is not unreal. Let me read you the passage. This passage occurs in Misbah al-Uns. The copy I have is the lithographic edition. I do not know where it appears in the modern edition. You will have to look it up yourselves.",
+   "terms": [
+    "شأن",
+    "مصباح الأنس",
+    "الطبعة الحجرية"
+   ]
+  },
+  {
+   "start": 401.0,
+   "end": 418.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is on page 247, under the heading “An Account of the Principles That Entail the Absolute Oneness (ahadiyya) of the Essence of the Real (al-Haqq), Glorified and Exalted Is He.” These are his words.",
+   "terms": [
+    "الأصول",
+    "أحدية ذات الحق",
+    "الحق"
+   ]
+  },
+  {
+   "start": 418.0,
+   "end": 430.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the famous objection, the objection on everyone's lips when they want to do what? To discredit mystical gnosis and the individual unity of existence (al-wahda al-shakhsiyya lil-wujud). This is their principal objection.",
+   "terms": [
+    "العرفان",
+    "الوحدة الشخصية للوجود",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 430.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “If you were to say that if the existence of everything other than the Real, exalted is He, is not existence in the literal sense (haqiqa), as these principles entail, then it would be figurative (majaz).”",
+   "terms": [
+    "ما سوى الحق",
+    "الحقيقة",
+    "المجاز",
+    "الأصول"
+   ]
+  },
+  {
+   "start": 449.0,
+   "end": 471.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If existence and reality cannot truly be predicated of anything other than the Real, then what would it be? It would be figurative. “It would be figurative, and in every case of figurative usage, the literal meaning can validly be denied.” Is that correct or incorrect?",
+   "terms": [
+    "ما سوى الحق",
+    "مجاز",
+    "نفي الحقيقة"
+   ]
+  },
+  {
+   "start": 471.0,
+   "end": 488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, “Everything of which reality can validly be denied is unreal.” Consequently, what would everything other than God be? Unreal. Everything in the universe is an illusion or a figment of the imagination.",
+   "terms": [
+    "نفي الحقيقة",
+    "باطلاً",
+    "وهم",
+    "خيال"
+   ]
+  },
+  {
+   "start": 488.0,
+   "end": 493.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Like a mirage on a level plain, which the thirsty man takes for”—what?—“water.” [al-Nur 24:39]",
+   "terms": [
+    "سراب",
+    "بقيعة",
+    "الظمآن"
+   ]
+  },
+  {
+   "start": 493.0,
+   "end": 496.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the accusation leveled against the gnostics.",
+   "terms": [
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 496.0,
+   "end": 503.0,
+   "speaker": "al-Haydari",
+   "kind": "poetry",
+   "text": "As in the words of Labid, “Behold, everything apart from God is vain.”",
+   "terms": [
+    "لبيد",
+    "باطل"
+   ]
+  },
+  {
+   "start": 503.0,
+   "end": 521.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The Messenger (peace be upon him and his family) affirmed the truth of his words and approved of them. How, then, could they say that there is nothing unreal in existence? Moreover, they have also explicitly stated that there is nothing figurative in existence, as the Shaykh mentioned in al-Nafahat.”",
+   "terms": [
+    "الرسول",
+    "الوجود",
+    "مجاز",
+    "النفحات"
+   ]
+  },
+  {
+   "start": 521.0,
+   "end": 540.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does this belong? This is the objection. There are errors in the wording here. For those brothers who wish to consult it, the corrected wording can be found in Sharh Muqaddimat al-Qaysari, on page—this is the Persian one—page 202. Following the correction, it reads, “I say.”",
+   "terms": [
+    "شرح مقدمة القيصري",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 540.0,
+   "end": 559.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whose words are these? Sadr al-Din al-Qunawi's. He is the principal expositor of whose theory? The theory of the founder of the doctrine of individual unity in theoretical mystical gnosis (al-'irfan al-nazari), namely Muhyi al-Din, the Greatest Shaykh. “I say, this is where intellects founder and principles collide.”",
+   "terms": [
+    "صدر الدين القونوي",
+    "الوحدة الشخصية",
+    "العرفان النظري",
+    "محيي الدين"
+   ]
+  },
+  {
+   "start": 559.0,
+   "end": 582.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the whole difficulty? Once we have said that existence is one, that existence is necessary and the Necessary is one, and therefore existence is one, where does everything other than God go? And who is the instance of this existence? Well? Its instance is the Real, glorified and exalted is He. So where does everything other than Him go?",
+   "terms": [
+    "الوجود",
+    "الواجب",
+    "ما سوى الله",
+    "الحق"
+   ]
+  },
+  {
+   "start": 582.0,
+   "end": 602.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. He says, “This is where intellects founder and principles collide. Ascertaining its true nature is possible only through the sheer grace of the Real and the abundance of His bounty.”",
+   "terms": [
+    "مطرح العقول",
+    "متصادم الأصول",
+    "لطف الحق"
+   ]
+  },
+  {
+   "start": 602.0,
+   "end": 623.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What lies within the compass of my understanding...” So it becomes apparent that he had an interpretation of his own, because he says, “This is my understanding. This is how I understand it.” It does not necessarily follow that this is how things actually are. “What lies within the compass of my understanding...” Look, he is explaining these people's fundamental position. Do not let your mind wander this way and that.",
+   "terms": [
+    "وسع فهمي",
+    "مبنى"
+   ]
+  },
+  {
+   "start": 623.0,
+   "end": 640.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The assertion that the existences of contingent beings (mumkinat) are unreal...” What does this assertion that contingent beings are unreal mean? This is what it means. Memorize this sentence. Do not forget it. This is what it means.",
+   "terms": [
+    "بطلان وجودات الممكنات",
+    "الممكنات",
+    "أمور باطلة"
+   ]
+  },
+  {
+   "start": 640.0,
+   "end": 653.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Their realities, were it not for the divine turning toward them (al-tawajjuh al-ilahi), would be sheer nonexistence.” Between you and God, is there anyone who doubts this meaning?",
+   "terms": [
+    "حقائقها",
+    "التوجه الإلهي",
+    "عدماً"
+   ]
+  },
+  {
+   "start": 653.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we have said repeatedly, that these existences, or these contingent beings, are the very relation itself. What kind of relation? The illuminative relation (al-idafa al-ishraqiyya). Thus, when He turns His attention toward them, they are actualized. And when He does not turn His attention toward them, what are they? Well? They are nonexistent.",
+   "terms": [
+    "الوجودات",
+    "الممكنات",
+    "الإضافة الإشراقية",
+    "معدومة"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 694.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, we have also explained previously what it means for them to be existent or nonexistent. It means manifestation and what? Manifestation (zuhur) and concealment (butun). Hence, the brothers will recall that in Nihayat al-Hikma and in al-Asfar, I repeatedly used this expression.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "نهاية الحكمة",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 694.0,
+   "end": 709.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I said that the plane of the world of concrete entities ('alam al-a'yan) in relation to the Real, exalted is He, is like the plane of the world of minds ('alam al-adhhan) in relation to whom? In relation to us. This is what a mode (sha'n) means.",
+   "terms": [
+    "عالم الأعيان",
+    "الحق",
+    "عالم الأذهان",
+    "الشأن"
+   ]
+  },
+  {
+   "start": 709.0,
+   "end": 719.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Being a mode does not mean being unreal. Being a mode does not mean being a mirage. Being a mode does not mean lacking actuality.",
+   "terms": [
+    "الشأن",
+    "البطلان",
+    "السرابية",
+    "عدم التحقق"
+   ]
+  },
+  {
+   "start": 719.43,
+   "end": 740.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, does a mode (sha'n) mean? It means that were it not for the divine turning of attention (tawajjuh ilahi), what would it be? It would be nonexistent. He says, “Moreover, their realities, were it not for the divine turning of attention toward them, would entail nonexistence, as was established earlier.”",
+   "terms": [
+    "الشأن",
+    "التوجه الإلهي",
+    "العدم"
+   ]
+  },
+  {
+   "start": 740.43,
+   "end": 756.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What accrues to them from the divine self-disclosure in absolute oneness (tajalli ilahi ahadi) is His turning of attention.” Through this very turning of attention, what comes to be? An effusion (fayd) comes to be through it. A mode comes to be through it.",
+   "terms": [
+    "التجلي الإلهي الأحدي",
+    "توجهه",
+    "فيض",
+    "شأن"
+   ]
+  },
+  {
+   "start": 756.43,
+   "end": 778.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The assertion that there is nothing false or metaphorical in existence (wujud) rests on the premise that every determination (ta'ayyun)”—this is now the terminology of mystical gnosis ('irfan)—“every determination that comes about is one of the states of the Essence of the Real (al-Haqq) and one of the effects of His name”—which name?—“the Manifest (al-Zahir).”",
+   "terms": [
+    "الوجود",
+    "التعين",
+    "ذات الحق",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 778.43,
+   "end": 796.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has this become clear? Well? Now look at the conclusions they are going to draw. Pay very close attention to what I am saying. Is the concept of existence one or multiple? One. We have settled that.",
+   "terms": [
+    "مفهوم الوجود"
+   ]
+  },
+  {
+   "start": 796.43,
+   "end": 816.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the concept of existence apply to its instance (misdaq) by way of gradation (tashkik) or by way of uniform predication (tawatu')? Well? By gradation? Where are the multiple instances that would make gradation possible?",
+   "terms": [
+    "مفهوم الوجود",
+    "مصداق",
+    "التشكيك",
+    "التواطؤ"
+   ]
+  },
+  {
+   "start": 816.43,
+   "end": 818.43,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The manifestations.",
+   "terms": [
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 818.43,
+   "end": 837.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, we have not reached that point yet. We are speaking about the concept of existence. We have not yet come to the manifestations (mazahir). Keep your attention on what I am saying. I want you to see the conclusions he intends to draw in working out these implications. So the concept of existence is one. That is agreed upon.",
+   "terms": [
+    "مفهوم الوجود",
+    "المظاهر",
+    "التفريع"
+   ]
+  },
+  {
+   "start": 837.43,
+   "end": 856.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The concept of existence applies to its instance—I did not say its instances, because does it have multiple instances or does it not? It does not have multiple instances. How does it apply? By uniform predication. That is the first point. Second, whose gradation has he ruled out here?",
+   "terms": [
+    "مصداق",
+    "مصاديق",
+    "التواطؤ",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 856.43,
+   "end": 881.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Tell me, which gradation has he ruled out? Peripatetic gradation (tashkik mashsha'i) is finished here. Why? Because Peripatetic gradation is conceivable only where there are multiple instances, and the concept varies according to the variation in its application. Here you have no multiple instances. What do you have? A single instance.",
+   "terms": [
+    "التشكيك المشائي",
+    "مصاديق متعددة",
+    "الصدق",
+    "مصداق واحد"
+   ]
+  },
+  {
+   "start": 881.43,
+   "end": 903.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now follow me. Does this single instance have modes in respect of its manifestation (zuhur), or does it have no modes? Well? It has modes in respect of its manifestation. And are these modes uniform or graded? These modes are graded. So is existence considered in itself one or multiple?",
+   "terms": [
+    "المصداق الواحد",
+    "الشؤون",
+    "الظهور",
+    "الوجود من حيث هو هو"
+   ]
+  },
+  {
+   "start": 903.43,
+   "end": 918.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? One. Is it uniform or graded? Uniform. And this is quite compatible with its being what, in respect of its manifestation? Graded. I wonder whether the theory of the gnostics is clear. Now come with me. Follow me, step by step.",
+   "terms": [
+    "متواطئ",
+    "مشكك",
+    "النظرية العرفانية"
+   ]
+  },
+  {
+   "start": 918.43,
+   "end": 939.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does the Peripatetic (mashsha'i) say? He says, first, “As for your assertion that the concept of existence is one, we agree with you. As for your assertion that its instance is one, do we agree or disagree? We disagree. The instances of existence are multiple. Its instances are multiple.”",
+   "terms": [
+    "المشائي",
+    "مفهوم الوجود",
+    "مصداق الوجود"
+   ]
+  },
+  {
+   "start": 939.43,
+   "end": 959.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if its instances are multiple, some are necessary (wajib), and others are what? Others are contingent (mumkin). Good. Is there gradation among them? He says, “No, absolutely not, because they are disparate in the entirety of their essences.” And if they are disparate, is there gradation among them in extramental reality or is there none?",
+   "terms": [
+    "واجب",
+    "ممكن",
+    "متباينة بتمام الذوات",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 959.43,
+   "end": 978.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is, however, what in the application of the concept to these instances? There is gradation. I wonder whether that is clear. Now come to Transcendent Philosophy (al-hikma al-muta'aliya). You ask its proponent, “Is the concept of existence one or multiple?” He says, “One.”",
+   "terms": [
+    "صدق المفهوم",
+    "المصاديق",
+    "التشكيك",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 978.43,
+   "end": 999.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You ask, “Is its instance one or multiple?” What does he say? He says, “One, but a graded one.” Does gradation, then, pertain to the manifestations or to existence, to the instance of existence? To the instance of existence.",
+   "terms": [
+    "مصداق الوجود",
+    "واحد مشكك",
+    "التشكيك",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 999.43,
+   "end": 1018.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For now, set aside whether this is conceivable or not. That is a separate discussion. All I want to do now is bring the point closer to your understanding. So the gnostic ('arif) says the instance is one. Is it graded or is it not graded? It is not graded.",
+   "terms": [
+    "العارف",
+    "المصداق",
+    "مشكك"
+   ]
+  },
+  {
+   "start": 1018.43,
+   "end": 1038.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does the Peripatetic say about the instances? They are multiple and disparate. Transcendent Philosophy says there is a single instance, the one graded reality of existence. This reality itself is graded.",
+   "terms": [
+    "المشائي",
+    "الحكمة المتعالية",
+    "حقيقة الوجود الواحدة المشككة"
+   ]
+  },
+  {
+   "start": 1038.43,
+   "end": 1058.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What this means is that you must distinguish, in the technical terminology, between degrees (maratib) and manifestations. For Transcendent Philosophy holds that this reality has what? It has degrees. Whereas these people hold that this reality has what? It has manifestations.",
+   "terms": [
+    "المراتب",
+    "المظاهر",
+    "الحكمة المتعالية",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 1058.43,
+   "end": 1072.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So do not go on saying “degrees and manifestations.” That would mean either that you lack expertise or that you have adopted a different theoretical position. These are the positions of the thinkers in question. Is this clear so far?",
+   "terms": [
+    "مراتب",
+    "مظاهر",
+    "مباني القوم"
+   ]
+  },
+  {
+   "start": 1072.43,
+   "end": 1091.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, as for the Peripatetics—everyone holds, on the premise that the concept of existence has a shared meaning (ishtirak ma'nawi), that the concept of existence is what? Well? One. It has a shared meaning. There is no difficulty on that score. Where, then, does the discussion lie? First, in whether its instance is one or multiple.",
+   "terms": [
+    "المشاؤون",
+    "مفهوم الوجود",
+    "مشترك معنوي",
+    "مصداق"
+   ]
+  },
+  {
+   "start": 1091.43,
+   "end": 1110.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gnostic says it is one. Transcendent Philosophy says it is one. What does the Peripatetic say? Multiple. Has that become clear? In this respect, then, whom does Transcendent Philosophy approach? Mystical gnosis.",
+   "terms": [
+    "العارف",
+    "الحكمة المتعالية",
+    "المشائي",
+    "العرفان"
+   ]
+  },
+  {
+   "start": 1110.43,
+   "end": 1131.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when we come to this one reality, does the gnostic say that it is graded or that it is not graded? It is not graded. And the gnostic—I mean, Transcendent Philosophy—says that this reality is what? Graded.",
+   "terms": [
+    "الحقيقة الواحدة",
+    "العارف",
+    "الحكمة المتعالية",
+    "مشككة"
+   ]
+  },
+  {
+   "start": 1131.43,
+   "end": 1153.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if it is graded, it has degrees. And if each degree is distinct from the other, then unity is identical with what? With multiplicity. And multiplicity is identical with what? With unity. That by which they are distinguished is identical with that which they share. That which they share is identical with what? With that by which they are distinguished.",
+   "terms": [
+    "الوحدة",
+    "الكثرة",
+    "ما به الامتياز",
+    "ما به الاشتراك"
+   ]
+  },
+  {
+   "start": 1153.43,
+   "end": 1175.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the position clear so far? Very well, a question. In fact, in the sense that al-Qunawi mentioned, which we have just explained and read, he traced the modes back to relational existences (wujudat rabtiyya), to illuminative relations (idafat ishraqiyya).",
+   "terms": [
+    "القونوي",
+    "الشؤون",
+    "الوجودات الربطية",
+    "الإضافات الإشراقية"
+   ]
+  },
+  {
+   "start": 1175.43,
+   "end": 1190.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did Mulla Sadra say that was different from this? Well? He spoke of an illuminative relation, and he spoke of the meaning of the connective. Hence the brothers will remember that in Tamhid al-Qawa'id we said that Mulla Sadra's position...",
+   "terms": [
+    "ملا صدرا",
+    "إضافة إشراقية",
+    "معنى الرابط",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 1190.43,
+   "end": 1210.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...must either really come down to what? To individual unity (wahda shakhsiyya), albeit with some differences in expression, or else it must come down to what? To Peripatetic disparity (tabayun mashsha'i). As for some third thing midway between the two, we have no such thing.",
+   "terms": [
+    "الوحدة الشخصية",
+    "التباين المشائي",
+    "مبنى ملا صدرا"
+   ]
+  },
+  {
+   "start": 1210.43,
+   "end": 1226.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God knows, this was the conclusion I had reached through my own investigation. Subsequently I discovered that, indeed, it appears that a number of eminent scholars had also reached these conclusions. Let me read you some passages.",
+   "terms": [
+    "التحقيق",
+    "الأعلام"
+   ]
+  },
+  {
+   "start": 1226.43,
+   "end": 1244.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sadr al-Din—I mean Sayyid Jalal al-Din Ashtiyani (may God have mercy on him)—in this very book of his, Sharh Muqaddimat al-Qaysari, on page 192.",
+   "terms": [
+    "جلال الدين آشتياني",
+    "شرح مقدمة القيصري"
+   ]
+  },
+  {
+   "start": 1244.43,
+   "end": 1263.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He mentions, of course, that gradation is of six kinds. General gradation (tashkik 'ammi), which is that of the Peripatetics. Special gradation (tashkik khassi), which is that of Transcendent Philosophy. The gradation of the special among the special (tashkik khass al-khass).",
+   "terms": [
+    "التشكيك العامي",
+    "التشكيك الخاصي",
+    "الحكمة المتعالية",
+    "تشكيك خاص الخاص"
+   ]
+  },
+  {
+   "start": 1263.43,
+   "end": 1281.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The gradation of the most special of the special (tashkik akhass al-khawass), and the gradation of the purity of the quintessence of the special among the special (tashkik safa' khulasat khass al-khass). Now, whether he can actually conceptualize six forms or cannot is a discussion for which this is not the occasion.",
+   "terms": [
+    "تشكيك أخص الخواص",
+    "تشكيك صفاء خلاصة خاص الخاص"
+   ]
+  },
+  {
+   "start": 1281.43,
+   "end": 1299.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I myself think that even he is not all that convinced that there are six kinds, because in the end he says, “The last four kinds of gradation are close to one another in their implications.” Well, that is clear.",
+   "terms": [
+    "التشكيك",
+    "ستة أنواع"
+   ]
+  },
+  {
+   "start": 1299.43,
+   "end": 1313.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it is possible to reduce each of them to the other.” Very good. So they come down to one another, with certain distinctive features. “Indeed”—this is the passage relevant to our argument—“indeed...”",
+   "terms": [
+    "إرجاع",
+    "الخصوصيات",
+    "محل الشاهد"
+   ]
+  },
+  {
+   "start": 1313.43,
+   "end": 1329.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...on the basis of what we have mentioned in the annotations on Sharh al-Masha'ir”—which he has written—“the position of the Fahlawiyyun...” What gradation is that? Special gradation, in which that by which things are distinguished comes down to that which they share.",
+   "terms": [
+    "تعليقات بر شرح مشاعر",
+    "الفهلويون",
+    "التشكيك الخاصي",
+    "ما به الامتياز"
+   ]
+  },
+  {
+   "start": 1329.43,
+   "end": 1342.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, the reality of existence is one and graded, possessing degrees. This was the position of the Fahlawiyyun, or at least the sage al-Sabzawari attributed it to whom? To the Fahlawiyyun, or the Fahlawiyya.",
+   "terms": [
+    "حقيقة الوجود",
+    "الفهلويين",
+    "الحكيم السبزواري",
+    "الفهلوية"
+   ]
+  },
+  {
+   "start": 1342.43,
+   "end": 1360.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The position of the Fahlawiyyun, too, comes down to the position of the accomplished investigators among the gnostics.” So what does this Sadrian gradation ultimately come down to? Well? To the position of the gnostics.",
+   "terms": [
+    "الفهلويين",
+    "محققان از عرفا",
+    "التشكيك الصدرائي",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1360.43,
+   "end": 1376.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do the gnostics say? Gradation in the degrees? Gradation in the reality itself? The answer is emphatically no. They say the reality is one. Yes, this one reality has manifestations and modes.",
+   "terms": [
+    "العرفاء",
+    "التشكيك",
+    "الحقيقة",
+    "مظاهر وشؤون"
+   ]
+  },
+  {
+   "start": 1376.43,
+   "end": 1378.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take the example of a human being, Zayd. This is why we said...",
+   "terms": [
+    "زيد"
+   ]
+  },
+  {
+   "start": 1378.43,
+   "end": 1382.43,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself knows his Lord.”",
+   "terms": [
+    "من عرف نفسه عرف ربه"
+   ]
+  },
+  {
+   "start": 1382.43,
+   "end": 1399.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He truly knows existence. Zayd is one. I am one, and you are one. Yet my unity is compatible with my having intellect ('aql), estimation (wahm), sense perception (hiss), a faculty of sight, a faculty of hearing, action, cognitive manifestations and practical manifestations. I have all of these.",
+   "terms": [
+    "عقل",
+    "وهم",
+    "حس",
+    "مظاهر علمية"
+   ]
+  },
+  {
+   "start": 1399.43,
+   "end": 1414.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are all these things incompatible with my unity or are they not? They are not. Because what is my unity? It is not numerical unity (wahda 'adadiyya), even though it is numerical unity in one respect. But the unity of the soul (nafs) is not what kind of unity? It is not numerical unity.",
+   "terms": [
+    "الوحدة العددية",
+    "وحدة النفس"
+   ]
+  },
+  {
+   "start": 1414.43,
+   "end": 1430.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It comes down to the position of the accomplished investigators among the gnostics, on condition that...” Pay attention. On what condition? “On condition that we regard existential realities as relations to the very reality of the Real and as sheer dependence upon the Real.”",
+   "terms": [
+    "محققان از عرفا",
+    "حقایق وجودی",
+    "روابط به عین حق",
+    "ربط به حق"
+   ]
+  },
+  {
+   "start": 1430.43,
+   "end": 1440.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, there is no difficulty here. This is precisely the condition that Mulla Sadra established, namely that contingent meanings, or contingent existences, are all what? Relational meanings.",
+   "terms": [
+    "ملا صدرا",
+    "المعاني الإمكانية",
+    "الوجودات الإمكانية",
+    "معان ربطية"
+   ]
+  },
+  {
+   "start": 1440.35,
+   "end": 1459.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In that case, the predication of existence (wujud) of contingent existence, too, possesses...” and so on. Now, at that point, I imagine that what remains of the dispute becomes a verbal dispute. That is, do we call this mode (sha'n) existence or do we not call it existence? If you like, call it existence. We have no problem with that.",
+   "terms": [
+    "الوجود",
+    "الوجود الإمكاني",
+    "الشأن",
+    "النزاع اللفظي"
+   ]
+  },
+  {
+   "start": 1459.35,
+   "end": 1482.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But it is not an existence such that the distinction is one of separation (baynunat 'uzla). For if it were a distinction of separation, would there be one instance of it or multiple instances? Multiple instances. He says this here on page 192. There is another passage. He has a detailed discussion under “Discussion and Investigation.” I would like those brothers who read Persian to consult it there.",
+   "terms": [
+    "البينونة",
+    "بينونة عزلة",
+    "المصداق",
+    "بحث وتحقيق"
+   ]
+  },
+  {
+   "start": 1482.35,
+   "end": 1501.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here are his words. “On the basis of rational principles and rules and those of the Sacred Law (Shari'a), it is impossible for a creature emanating from the Real (al-Haqq) to be intrinsically disparate from the Real.” This is simply impossible. In other words, is disparity by way of separation possible or impossible?",
+   "terms": [
+    "الحق",
+    "التباين بالذات",
+    "التباين العزلي"
+   ]
+  },
+  {
+   "start": 1501.35,
+   "end": 1513.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is utterly impossible. Why? Because it would amount to the limitation of what? The limitation of the Real. And if He were limited, what would He become? He would become contingent.",
+   "terms": [
+    "محدودية الحق",
+    "الممكن"
+   ]
+  },
+  {
+   "start": 1513.35,
+   "end": 1521.35,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever limits Him has numbered Him, and whoever numbers Him has nullified” what? “His beginningless eternity.”",
+   "terms": [
+    "ومن حده فقد عده",
+    "أزله"
+   ]
+  },
+  {
+   "start": 1521.35,
+   "end": 1540.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because if He were limited, He would be preceded by nonexistence ('adam). If He were preceded by nonexistence, He would be contingent. Thus disparity by way of separation is inconceivable. He goes on until he concludes, “On the basis of what has been mentioned, there is gradation (tashkik) among existential realities.”",
+   "terms": [
+    "العدم",
+    "التباين العزلي",
+    "حقائق وجودية",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 1540.35,
+   "end": 1564.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. “Existential realities.” With whose theoretical position is this expression consistent? Mulla Sadra's. Well done. From now on, when you read a book, I want you to be able to tell whether the man has a grasp of the theoretical position or not. If he starts mixing up degrees, manifestations, modes, existential realities and so forth, know that he is a grocer talking philosophy!",
+   "terms": [
+    "ملا صدرا",
+    "مراتب",
+    "مظاهر",
+    "حقائق وجودية"
+   ]
+  },
+  {
+   "start": 1564.35,
+   "end": 1587.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay very close attention to me. These are theoretical positions, and each has its own rules and distinctive approach. He says, “There is gradation among existential realities. And perhaps there is no difference between gradation in manifestations (mazahir) and gradation in degrees (maratib)...”",
+   "terms": [
+    "المباني",
+    "التشكيك",
+    "المظاهر",
+    "المراتب"
+   ]
+  },
+  {
+   "start": 1587.35,
+   "end": 1609.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whose terminology is “manifestations”? The gnostics'. And whose is “degrees”? That of Transcendent Philosophy (al-hikma al-muta'aliya). “And perhaps there is no difference between gradation in manifestations and gradation in degrees in the manner in which we have explained it.” There is no longer any difference.",
+   "terms": [
+    "العرفاء",
+    "الحكمة المتعالية",
+    "التشكيك في المظاهر",
+    "التشكيك في المراتب"
+   ]
+  },
+  {
+   "start": 1609.35,
+   "end": 1629.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Given the way we have expounded the gnostics' position. How did he expound it? In whose words? Sadr al-Din al-Qunawi's. He did not devise this exposition himself. He said that this is how they put it, that it is one state among the states. Through the self-disclosure (tajalli) of the Real, through the Real's turning toward something, what comes into being? The correlate comes into being, meaning the illuminative relation (al-idafa al-ishraqiyya).",
+   "terms": [
+    "صدر الدين القونوي",
+    "تجلي الحق",
+    "توجه الحق",
+    "الإضافة الإشراقية"
+   ]
+  },
+  {
+   "start": 1629.35,
+   "end": 1651.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Affirming gradation does not in any way entail affirming individual instances among existential realities.” Is there a necessary connection? If we wish to affirm gradation, must we say that existential realities are what? Multiple? No. There can be a single reality that nevertheless has these modes.",
+   "terms": [
+    "التشكيك",
+    "أفراد",
+    "الحقائق الوجودية",
+    "الشؤون"
+   ]
+  },
+  {
+   "start": 1651.35,
+   "end": 1669.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the difference between Transcendent Philosophy, the gnostics and the Peripatetics (mashsha'un) clear thus far? And is it now clear what he means by drawing a further conclusion here? Good. Up to this point, then, it has become clear to us...",
+   "terms": [
+    "الحكمة المتعالية",
+    "العرفاء",
+    "المشائين",
+    "التفريع"
+   ]
+  },
+  {
+   "start": 1669.35,
+   "end": 1690.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, for those brothers who want to go back to Tamhid al-Qawa'id, we treated this discussion of the rejection of Peripatetic gradation in detail on page 232 of Tamhid al-Qawa'id. This is the edition on which we gave our commentary, with an introduction, critical editing and annotations by Professor Sayyid Jalal al-Din Ashtiyani.",
+   "terms": [
+    "تمهيد القواعد",
+    "التشكيك المشائي",
+    "جلال الدين آشتياني"
+   ]
+  },
+  {
+   "start": 1690.35,
+   "end": 1706.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There, under the heading “The Invalidity of the Doctrine of Gradation,” beginning with lesson 62, my dear brothers, and going through lesson 64, some three or four lessons, we examined this matter thoroughly.",
+   "terms": [
+    "بطلان القول بالتشكيك"
+   ]
+  },
+  {
+   "start": 1706.35,
+   "end": 1725.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let us read a little of the text, so that if we run out of time today, we will at least have read some of it. Good. Go back one line. “And if they mean...” He means the Peripatetics.",
+   "terms": [
+    "المشائين"
+   ]
+  },
+  {
+   "start": 1725.35,
+   "end": 1739.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said of the phrase “And what is said...” Whose words are these? The words of the Peripatetics. What do they say? That the concept of existence is a common accident ('arad 'amm), and that it is predicated of its individual instances in what manner? By gradation.",
+   "terms": [
+    "المشائين",
+    "مفهوم الوجود",
+    "عرض عام",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 1739.35,
+   "end": 1761.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does al-Qaysari say? He says, first, that it is not a common accident, because are the subjects in which it inheres multiple or are they not multiple? They are not multiple. Well, if it is not a common accident, there is likewise no sense in what? In gradation. Rather, what is it? Univocal (mutawati'). But this is quite compatible with its appearances and manifestations being what? Graded.",
+   "terms": [
+    "القيصري",
+    "المعروضات",
+    "متواطئ",
+    "مشككة"
+   ]
+  },
+  {
+   "start": 1761.35,
+   "end": 1785.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So read the passage. He says, “And if what they mean by the assertion that these things...” That is, being a cause and being an effect, priority and posteriority, having a greater claim and lacking it. “If what they mean is that these attach to existence in relation to quiddities (mahiyyat)”—that is, if existence is related to a quiddity, gradation arises—“then that is correct.”",
+   "terms": [
+    "العلية والمعلولية",
+    "التقدم والتأخر",
+    "الأولوية",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 1785.35,
+   "end": 1805.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But it does not follow that existence as such is predicated of these things by gradation, since consideration of the subjects in which it inheres differs from consideration of” what? “From consideration of existence. And this is precisely what the people of God (ahl Allah) say.”",
+   "terms": [
+    "الوجود من حيث هو",
+    "التشكيك",
+    "المعروضات",
+    "أهل الله"
+   ]
+  },
+  {
+   "start": 1805.35,
+   "end": 1825.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what the people of God mean to say. They mean to say that existence as such, existence considered as this concept in itself, has a single instance (misdaq). Is this single instance graded or is it not graded? But this does not preclude the appearances of this one existence being what? That is, its manifestations, its modes,",
+   "terms": [
+    "أهل الله",
+    "الوجود من حيث هو هو",
+    "مصداق واحد",
+    "شؤونه"
+   ]
+  },
+  {
+   "start": 1825.35,
+   "end": 1845.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "those self-disclosures, those acts of turning toward something, whereby He turned toward it and it came to be through that turning. When these are related to one another, do they possess multiplicity or not? Yes. Are they related to one another? Yes. Some are prior, some posterior. Some are intense, others what? Weak. Some have a greater claim, others do not.",
+   "terms": [
+    "التجليات",
+    "التوجهات",
+    "الكثرة",
+    "الأولوية"
+   ]
+  },
+  {
+   "start": 1845.35,
+   "end": 1867.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And this is precisely what the people of God say, for they have held that existence...” But which existence? Which? It is not existence as such. It is existence “considered in respect of its descent (tanazzul).” Once we speak of descent, we mean the manifestations of existence.",
+   "terms": [
+    "أهل الله",
+    "الوجود",
+    "التنزل",
+    "مظاهر الوجود"
+   ]
+  },
+  {
+   "start": 1867.35,
+   "end": 1888.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For when existence descends, it is a mode of what? Of that which descends. This descent takes place not by vacating one's original station (tajafi), but by way of self-disclosure, as we have mentioned repeatedly. “That existence, considered in respect of its descent through the degrees of created beings (akwan)...”",
+   "terms": [
+    "التنزل",
+    "التجافي",
+    "التجلي",
+    "مراتب الأكوان"
+   ]
+  },
+  {
+   "start": 1888.35,
+   "end": 1908.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Bear this in mind. We have mentioned repeatedly that in the gnostic's terminology, being (kawn) means everything other than God. It is not being in the Peripatetic philosopher's terminology, meaning generation and corruption (al-kawn wa-l-fasad), which pertain to what lies beneath the lunar sphere, as they put it, meaning the world of nature. “Considered in respect of its descent,” that is, existence in terms of its manifestations, in terms of the Name the Manifest (al-Zahir), in Sadr al-Din al-Qunawi's words.",
+   "terms": [
+    "الكون والفساد",
+    "فلك القمر",
+    "اسم الظاهر",
+    "صدر الدين القونوي"
+   ]
+  },
+  {
+   "start": 1908.35,
+   "end": 1927.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Considered in respect of its descent through the degrees of created beings, and considered in respect of its manifestation”—that of this existence—“in the domains of contingency (haza'ir al-imkan).” One presence (hadra), another presence, yet another presence. We shall discuss these presences later. “The domains of contingency, and in respect of the multiplicity of intermediaries...”",
+   "terms": [
+    "مراتب الأكوان",
+    "حظائر الإمكان",
+    "الحضرات",
+    "كثرة الوسائط"
+   ]
+  },
+  {
+   "start": 1927.35,
+   "end": 1948.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence, then, not as such, but existence considered in what respect? In respect of descent and manifestation (zuhur). This is what becomes more intense or weaker, what is prior or posterior, and so forth. “Its hiddenness intensifies, and consequently its manifestation and its perfections grow weaker.”",
+   "terms": [
+    "التنزل",
+    "الظهور",
+    "الخفاء",
+    "الكمالات"
+   ]
+  },
+  {
+   "start": 1948.35,
+   "end": 1968.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the other hand, “in respect of their paucity,” meaning the paucity of intermediaries. There he spoke of the multiplicity of intermediaries. What do we have here? The paucity of intermediaries. “In respect of their paucity, its luminosity intensifies and its manifestation grows stronger.” So we are speaking throughout of the realm of what falls under which Name?",
+   "terms": [
+    "قلة الوسائط",
+    "كثرة الوسائط",
+    "نوريته",
+    "ظهوره"
+   ]
+  },
+  {
+   "start": 1968.35,
+   "end": 1987.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Manifest. That is, in which realm? The realm of manifestation. “Thus its perfections and attributes become manifest, and consequently the application of the term to it...” The application of the term “existence,” not in respect of existence as such, but the application of “existence” in what respect? In respect of descent, manifestations and manifestation.",
+   "terms": [
+    "الظاهر",
+    "عالم الظهور",
+    "كمالاته وصفاته",
+    "إطلاق الوجود"
+   ]
+  },
+  {
+   "start": 1987.35,
+   "end": 2006.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus the application of ‘existence’ to the strong has a greater claim than the application of ‘existence’”—not as such, but in what respect? In respect of descent and manifestation—“than its application to the weak. To establish this precisely, you must know...”",
+   "terms": [
+    "إطلاق الوجود",
+    "القوي",
+    "الضعيف",
+    "التنزل والظهور"
+   ]
+  },
+  {
+   "start": 2006.35,
+   "end": 2026.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This reality, the reality of existence as such, is the very thing with which we began what? Our discussion in the first chapter. He said, “On existence and the fact that it is the Real. Know that existence as such...” At the top of page 22.",
+   "terms": [
+    "حقيقة الوجود",
+    "الوجود من حيث هو هو",
+    "الحق"
+   ]
+  },
+  {
+   "start": 2026.35,
+   "end": 2044.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Know that existence as such...” Well, this existence as such, this reality of existence, this necessarily existent instance of which concept? Of the concept of existence. What does this instance have? Manifestations.",
+   "terms": [
+    "حقيقة الوجود",
+    "المصداق الواجبي",
+    "مفهوم الوجود",
+    "مظاهر"
+   ]
+  },
+  {
+   "start": 2044.35,
+   "end": 2064.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These manifestations are of two kinds. They are either manifestations in knowledge (mazahir 'ilmiyya) or what kind of manifestations? Manifestations in concrete reality (mazahir 'ayniyya). Is that clear now? He says, “To establish this precisely, you must know that existence has manifestations in the intellect ('aql),”",
+   "terms": [
+    "مظاهر علمية",
+    "مظاهر عينية",
+    "العقل",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2064.35,
+   "end": 2084.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“just as existence has...” Which existence is this? It is existence as such. “Just as existence has manifestations in external reality.” Now, “Among these manifestations...” “Among them” means among these manifestations. It does not mean among these manifestations in the intellect. No, no. “Among these manifestations are the general matters (al-umur al-'amma).”",
+   "terms": [
+    "الخارج",
+    "المظاهر",
+    "العقل",
+    "الأمور العامة"
+   ]
+  },
+  {
+   "start": 2084.35,
+   "end": 2101.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The concept of existence. Pay close attention to me. Bear in mind that there is a very subtle point here in this passage. The general concept of existence in the mind (dhihn), is it existence as such, or is it one of its manifestations?",
+   "terms": [
+    "مفهوم الوجود العام",
+    "الذهن",
+    "الوجود من حيث هو هو",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 2101.35,
+   "end": 2124.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? One of its manifestations. “Among them are the general matters.” And the general concept of existence, which we said was the broadest of concepts, the most evident of concepts, is that existence itself, or is it one of its intellectual manifestations? Which of the two?",
+   "terms": [
+    "الأمور العامة",
+    "مفهوم الوجود العام",
+    "أظهر المفاهيم",
+    "مظاهره العقلية"
+   ]
+  },
+  {
+   "start": 2124.35,
+   "end": 2144.35,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If what you mean is that this is predicated of it by gradation, we say we have no problem with that. Well, let it be predicated by gradation. We have no problem. This, after all, is not existence as such. What is this? Well? This is one of its intellectual manifestations.",
+   "terms": [
+    "التشكيك",
+    "الوجود من حيث هو هو",
+    "مظاهره العقلية"
+   ]
+  },
+  {
+   "start": 2144.35,
+   "end": 2162.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How so? Did we not say previously that existence as such is more general than both external reality and the mind? So is this concept of existence in the mind existence as such, or is it one of its mental manifestations?",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "الخارج",
+    "الذهن",
+    "مظاهره الذهنية"
+   ]
+  },
+  {
+   "start": 2162.64,
+   "end": 2182.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is not identical with that. So it has become clear that when we say “existence (wujud) as such,” even this concept of existence as such—is it identical with that reality or other than it? No, it is other than it, because this is one of its manifestations (mazahir).",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "مفهوم الوجود",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 2182.64,
+   "end": 2207.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what has become clear to us? Let us open up the discussion a little further. We have the general concept of existence, which is one of the general notions (al-umur al-'amma), and we have the concept of existence as such. What does the latter encompass? It is more general than the former, because insofar as the former belongs to the general notions, what qualification does it bear? The qualification of generality.",
+   "terms": [
+    "مفهوم الوجود العام",
+    "الأمور العامة",
+    "الوجود من حيث هو هو",
+    "قيد العموم"
+   ]
+  },
+  {
+   "start": 2207.64,
+   "end": 2235.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, there is a valuable gloss here that al-Ashtiyani quotes in Sharh Fusus al-Hikam, on page thirty-nine, gloss number one hundred and sixty on the first chapter. Here is how he puts it. He says, “The concept of existence that is in the mind (dhihn) is itself also a manifestation (zuhur) of it.”",
+   "terms": [
+    "الآشتياني",
+    "شرح فصوص الحكم",
+    "مفهوم الوجود",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 2235.64,
+   "end": 2257.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you want to say that this admits of gradation (tashkik), that it is general, say whatever you wish. But this is not existence as such. “Among the general concepts, none is more indicative of the reality of existence than it.” What is the reality of existence? That which is unconditioned as the basis of division (la bi-shart al-maqsami), or existence as such, in which there is neither qualification, nor name, nor description, and so forth.",
+   "terms": [
+    "مشكك",
+    "المفاهيم العامة",
+    "حقيقة الوجود",
+    "اللابشرط المقسمي"
+   ]
+  },
+  {
+   "start": 2257.64,
+   "end": 2277.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“None is more indicative of the reality of existence than it, although it too does not represent existence in its entirety and its reality.” Can this concept of existence in the mind represent this reality of existence, or can it not? Why can it not? Why? Because what is this reality of existence as such?",
+   "terms": [
+    "حقيقة الوجود",
+    "مفهوم الوجود في الذهن",
+    "حاكيا"
+   ]
+  },
+  {
+   "start": 2277.64,
+   "end": 2297.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is unlimited in intensity, in duration, and in what else? In number. Is that correct or not? Now, does the concept of existence encompass the other concepts or does it not? Well? What did you study in al-Nihaya and in al-Asfar?",
+   "terms": [
+    "شدة",
+    "مدة",
+    "عدة",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 2297.64,
+   "end": 2316.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the concept of existence encompass knowledge ('ilm)? No. Knowledge is one thing and the concept of existence is something else. So has it become clear whether it is unlimited or limited? Limited. Consequently, it cannot represent what? That reality as such, meaning the unconditioned as the basis of division. Yes, it is an indication of it.",
+   "terms": [
+    "مفهوم الوجود",
+    "العلم",
+    "اللابشرط المقسمي",
+    "إشارة"
+   ]
+  },
+  {
+   "start": 2316.64,
+   "end": 2337.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me read the passage once again. He says, “Among the general concepts, none is more indicative of the reality of existence than it, although it too does not represent existence in its entirety and its reality. Nevertheless, it is applied to it by way of indication.” One points to it in this way. “For existence as such is unlimited in number, duration and intensity.”",
+   "terms": [
+    "المفاهيم العامة",
+    "حقيقة الوجود",
+    "إشارة",
+    "الوجود من حيث هو"
+   ]
+  },
+  {
+   "start": 2337.64,
+   "end": 2356.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The ground of its being infinite in perfections (kamalat) and encompassing them all is its being unlimited in intensity. The concept of existence, however, is not unlimited in intensity. Otherwise, it would encompass all concepts, and it does not.” A very valuable gloss by Ghulam 'Ali.",
+   "terms": [
+    "الكمالات",
+    "عدم محدوديته في الشدة",
+    "مفهوم الوجود",
+    "غلام علي"
+   ]
+  },
+  {
+   "start": 2356.64,
+   "end": 2377.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this meaning clear? Let us return to the passage once again. He says, “Among them,” that is, among these manifestations, “are the general notions and the universals (kulliyyat), which have no existence except in the intellect ('aql).” “And its being…” Of course, these are among its manifestations. Otherwise, it also has what kind of manifestations? Extra-mental ones ('ayniyya) as well. But these are among its manifestations.",
+   "terms": [
+    "المظاهر",
+    "الأمور العامة",
+    "الكليات",
+    "العقل"
+   ]
+  },
+  {
+   "start": 2377.64,
+   "end": 2409.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And its being predicated”—that is, existence—“and its being predicated by gradation of the individuals related to quiddities (mahiyyat) is not insofar as it is what it is, but only in consideration of” what? “This intellectual manifestation,” which is the concept of existence in the mind. Does this admit of gradation? Well, let it admit of gradation. But this is not the reality of existence as such. What is this? This is one of its intellectual manifestations.",
+   "terms": [
+    "الأفراد المضافة إلى الماهيات",
+    "التشكيك",
+    "الظهور العقلي",
+    "مفهوم الوجود"
+   ]
+  },
+  {
+   "start": 2409.64,
+   "end": 2431.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It is only in consideration of that intellectual manifestation. That is why it has been said to be a mental construct (i'tibari).” Mind you, it is the concept of existence that has been said to be a mental construct. Otherwise, is the reality of existence as such a mental construct? Absolutely not! “That is why it has been said to be a mental construct.” That is it. There is a full stop here. “Consequently, it is not…” This is the conclusion of the discussion, the inference drawn from it. This is the result of that inference.",
+   "terms": [
+    "الظهور العقلي",
+    "اعتباري",
+    "حقيقة الوجود",
+    "التفريع"
+   ]
+  },
+  {
+   "start": 2431.64,
+   "end": 2452.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, existence as such is not predicated of the individuals related to quiddities by gradation. It is not predicated of them by gradation. Well then, what is it that is predicated of its individuals by gradation?",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "الأفراد",
+    "الماهيات",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2452.64,
+   "end": 2468.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it existence as such? The answer is no. It is the general concept of existence, which is one of the manifestations of that reality. I do not know whether this is clear. Have I managed to convey the meaning of this passage or not?",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "مفهوم الوجود العام",
+    "مظاهر تلك الحقيقة"
+   ]
+  },
+  {
+   "start": 2468.64,
+   "end": 2489.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Consequently, existence is not…” Of course, here, when he says, “Consequently, existence is not,” he means the actual referent (misdaq) of existence, not the concept of existence. “Consequently, existence”—meaning the reality of existence as such—“is not predicated of the individuals, of the quiddities, by gradation.” Rather, existence is predicated of the individuals related to quiddities by gradation,",
+   "terms": [
+    "مصداق الوجود",
+    "مفهوم الوجود",
+    "حقيقة الوجود",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2489.64,
+   "end": 2511.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but insofar as it is what? A universal. That is, it belongs to the general notions. And this is one of the manifestations of that reality. “Rather, insofar as it is a universal, an intellectual predicate (mahmul 'aqli).” That is, a concept, the concept of existence. And this is not the reality of existence as such.",
+   "terms": [
+    "كلي",
+    "الأمور العامة",
+    "محمول عقلي",
+    "مفهوم الوجود"
+   ]
+  },
+  {
+   "start": 2511.64,
+   "end": 2526.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a manifestation, nor does it represent that reality. Pay close attention. Now you might come to me and say, “Sayyid, naturally the concept is different from its referent.” I say, no, that is not all I want to say. What I want to say is that the general concept of existence does not represent that reality.",
+   "terms": [
+    "مظهر",
+    "المفهوم",
+    "المصداق",
+    "مفهوم الوجود العام"
+   ]
+  },
+  {
+   "start": 2526.64,
+   "end": 2541.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the reality of existence as such, does the general, universal concept of existence represent it or does it not? No, it does not represent it, because it is one of its manifestations. Look, brothers.",
+   "terms": [
+    "حقيقة الوجود",
+    "مفهوم الوجود العام الكلي",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 2541.64,
+   "end": 2562.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the concept of the human being represent the entirety of Zayd, 'Amr, Bakr and Khalid, or does it not? Indeed, it represents their humanity. What is there in Zayd besides humanity? These accidents ('awarid) are extrinsic accidents. We have nothing to do with them. The reality of Zayd is humanity. Does the concept of humanity represent it or not? Does it represent these individuals?",
+   "terms": [
+    "مفهوم الإنسان",
+    "الإنسانية",
+    "العوارض الخارجية",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 2562.64,
+   "end": 2586.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does. Does the general concept of existence represent the reality of existence as such, or does it not? Why does it not represent it? Because it is one of its manifestations. How can one of the modes (shu'un) of a thing represent the entirety of what? The entirety of the distinctive characteristics of that to which the mode belongs?",
+   "terms": [
+    "مفهوم الوجود العام",
+    "حقيقة الوجود",
+    "الشؤون",
+    "ذي الشأن"
+   ]
+  },
+  {
+   "start": 2586.64,
+   "end": 2609.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The passage we have just read seeks to point to this reality. Is this subtle point clear or not? So when it is said that the general concept of existence is predicated of its individuals by gradation, well, this is one of its manifestations, not the thing itself.",
+   "terms": [
+    "مفهوم الوجود العام",
+    "أفراده",
+    "التشكيك",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 2609.64,
+   "end": 2625.64,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. So the general concept of existence in relation to… The general concept of existence, which is one of the manifestations of what? Of that reality as such. How much time do we have? Two minutes? No, let us leave this. And praise be to God.",
+   "terms": [
+    "مفهوم الوجود العام",
+    "تلك الحقيقة",
+    "الحمد لله"
+   ]
+  },
+  {
+   "start": 2625.64,
+   "end": 2670.39,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocalization]",
+   "terms": []
+  }
+ ]
+}

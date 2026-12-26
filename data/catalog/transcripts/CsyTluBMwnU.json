@@ -1,0 +1,1998 @@
+{
+ "id": "CsyTluBMwnU",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-26T00:11:59.671918Z",
+ "duration": 2795.68,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.1685715000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T00:11:59.671918Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 721.1685715000001,
+   "end": 1440.2509185,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T00:11:59.671918Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 1440.2509185,
+   "end": 2162.6576415,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T00:11:59.671918Z",
+   "problem": null,
+   "segment_count": 54
+  },
+  {
+   "start": 2162.6576415,
+   "end": 2795.68,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T00:11:59.671918Z",
+   "problem": null,
+   "segment_count": 36
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Compassionate. It is His assistance that we seek. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 67.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 67.0,
+   "end": 95.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This point is pivotal to these arguments advanced to establish that existence (wujud) is necessary (wajib). It is that the philosopher (hakim) proceeds from one starting point, while the gnostic ('arif) proceeds from another.",
+   "terms": [
+    "الوجود",
+    "واجب",
+    "الحكيم",
+    "العارف"
+   ]
+  },
+  {
+   "start": 95.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The philosopher proceeds from the multiplicity (kathra) that he observes in this world, since, for him, multiplicity is a matter of immediate awareness (wijdan), admitting of no doubt or dispute. Just as the very fact of reality is self-evident to him, so too is the multiplicity of this reality beyond doubt.",
+   "terms": [
+    "الكثرة",
+    "وجداني",
+    "أصل الواقعية",
+    "بديهي"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he raises the following question. Who does? The philosopher. Hence the philosopher raises the following question. Are these multiple things all contingent (mumkin), or are they all necessary? Of course, impossibility (imtina') is ruled out, since the assumption is that they are actual and existent.",
+   "terms": [
+    "الحكيم",
+    "ممكنة",
+    "واجبة",
+    "الامتناع"
+   ]
+  },
+  {
+   "start": 150.0,
+   "end": 172.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He arrives at the conclusion that they cannot all be contingent, nor can they all be what? Necessary. Thus he arrives at the following formulation. An existent (mawjud) is either necessary or contingent.",
+   "terms": [
+    "الموجود",
+    "واجب",
+    "ممكن"
+   ]
+  },
+  {
+   "start": 172.0,
+   "end": 198.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He then investigates further. And what is the Necessary? It is one. Is this point clear? That is his starting point. As for the gnostic, where does he begin? He begins with his direct witnessing (shuhud). On the basis of what he witnesses, does he see existence as one or as multiple? He sees that existence is one.",
+   "terms": [
+    "الواجب",
+    "العارف",
+    "شهوده",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 198.0,
+   "end": 223.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He then turns to this one existence and asks whether it is contingent or necessary. If it were contingent, it would follow that a thing precedes itself. It would follow that it needs something other than itself. It would follow that existence is something superadded to… and so forth. These are the arguments we have discussed.",
+   "terms": [
+    "الوجود الواحد",
+    "ممكن",
+    "تقدم الشيء على نفسه",
+    "زيادة الوجود"
+   ]
+  },
+  {
+   "start": 223.0,
+   "end": 246.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence you find that, having proceeded from the premise that this existence is one, what does he set out to establish? That it is necessary. This is why he said, “Existence is necessary, and the Necessary is one. Therefore, what is existence? One.”",
+   "terms": [
+    "الوجود",
+    "واجب",
+    "الواجب",
+    "واحد"
+   ]
+  },
+  {
+   "start": 246.0,
+   "end": 263.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, here oneness (wahda) comes after necessity (wujub) because he is engaged in argumentation (istidlal). Otherwise, he is engaged in direct witnessing. In the realm of witnessing and direct vision, did he see necessity or oneness? He saw oneness, that existence is one.",
+   "terms": [
+    "الوحدة",
+    "الوجوب",
+    "الاستدلال",
+    "المشاهدة والمعاينة"
+   ]
+  },
+  {
+   "start": 263.0,
+   "end": 290.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From here he singles out this one existence and asks whether this one existence is contingent. If it is necessary, the desired conclusion is established. If it is contingent, it follows that a thing precedes itself, because it needs a cause ('illa) to bring it into existence, and the cause must exist prior to it. Thus it follows that a thing precedes itself in existence.",
+   "terms": [
+    "الوجود الواحد",
+    "ممكن",
+    "علة",
+    "تقدم الشيء على نفسه"
+   ]
+  },
+  {
+   "start": 290.0,
+   "end": 313.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear? The same applies in the present case. What did the argument to which we referred yesterday say? It said that, with regard to this existence, if we singled out anything other than existence, we would find that it needs what in order to be realized? Existence.",
+   "terms": [
+    "الدليل",
+    "الوجود",
+    "تحققه"
+   ]
+  },
+  {
+   "start": 313.0,
+   "end": 335.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence itself is the exception. In order to be realized, does it need something other than itself, or does it have no need of anything else? It has no need of anything else. On what grounds does it have no need of anything else? Because there is nothing other than it that could be what? That which brings it into existence. Is there anything other than it or is there not?",
+   "terms": [
+    "الوجود",
+    "غيره",
+    "الموجد"
+   ]
+  },
+  {
+   "start": 335.0,
+   "end": 357.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, on what basis does he say that there is nothing other than existence? Because he proceeds from the premise that existence, insofar as it is itself, is what? One. So he says there is nothing other than it. Existence is therefore independent of anything else for its existence. This is the minor premise (sughra) of the syllogism (qiyas).",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "غني",
+    "صغرى القياس"
+   ]
+  },
+  {
+   "start": 357.0,
+   "end": 378.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the major premise (kubra) of the syllogism is that everything independent of anything else for its existence is necessary. Therefore, what is existence? Necessary. If you were to ask the gnostic, “When you say ‘existence, existence,’ what do you mean?” he would reply, “I mean existence insofar as it is itself.”",
+   "terms": [
+    "كبرى القياس",
+    "واجب",
+    "العارف",
+    "الوجود من حيث هو هو"
+   ]
+  },
+  {
+   "start": 378.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what he expressed at the beginning of this section, if the brothers recall. At the beginning of this section, when we embarked upon these discussions, what did he say? “Know that existence insofar as it is itself is distinct from external existence and mental existence, each of which is one of its species,” and so forth.",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "الوجود الخارجي",
+    "الذهني",
+    "أنواعه"
+   ]
+  },
+  {
+   "start": 400.0,
+   "end": 425.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. What is this? This is the argument. Thus, what we have established so far is that the gnostic proceeds from the following point. Existence is independent of anything else for its existence, and everything independent of anything else for its existence is necessary. Therefore, existence is necessary in what sense? Necessary in itself (wajib bi-dhatihi). This is the exposition…",
+   "terms": [
+    "الاستدلال",
+    "العارف",
+    "الوجود",
+    "واجب بذاته"
+   ]
+  },
+  {
+   "start": 425.0,
+   "end": 427.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Brief silence]",
+   "terms": []
+  },
+  {
+   "start": 427.0,
+   "end": 447.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. Is the gnostic supposed to be speaking in the language of the practitioners of mystical gnosis ('irfan), or is he speaking in the language of the practitioners of rational inquiry (ahl al-nazar)? “Admonitions for those seeking insight, in the language of the practitioners of rational inquiry.” Therefore, must he observe our terminology, or should he speak in his own terminology?",
+   "terms": [
+    "العارف",
+    "أهل العرفان",
+    "أهل النظر",
+    "تنبيهات للمستبصرين"
+   ]
+  },
+  {
+   "start": 447.0,
+   "end": 464.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clearly, he must speak in our terminology, not his own. That is, in the terminology of the philosopher, not that of the gnostic. Just as he promised us at the beginning of the admonitions, when he said, “Admonitions for those seeking insight, in the language of the practitioners of rational inquiry.”",
+   "terms": [
+    "اصطلاح الحكيم",
+    "اصطلاح العارف",
+    "التنبيهات",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 464.0,
+   "end": 489.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As soon as the philosopher heard the gnostic say, “Existence insofar as it is itself,” where did his mind turn? It turned to the natural universal (al-kulli al-tabi'i), because when we say, “Quiddity (mahiyya) insofar as it is itself,” and so forth… He said in reply, “Your expression ‘existence insofar as it is itself’ is a natural universal.”",
+   "terms": [
+    "الحكيم",
+    "الوجود من حيث هو هو",
+    "الكلي الطبيعي",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 489.0,
+   "end": 506.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what is the natural universal? You have studied it in logic ('ilm al-mantiq). You have read Bidaya, Nihaya and Asfar. The natural universal means this very quiddity itself. ‘Human being’ is a natural universal. It is the nature (tabi'a). Now, it is called a universal for reasons we have mentioned in their proper place.",
+   "terms": [
+    "الكلي الطبيعي",
+    "علم المنطق",
+    "الماهية",
+    "الطبيعة"
+   ]
+  },
+  {
+   "start": 506.0,
+   "end": 522.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The nature, ‘human being.’ This ‘human being,’ which is the nature, is what they call the natural universal. Its being universal is the logical universal (al-kulli al-mantiqi). And what are the two taken together? The intellectual universal (al-kulli al-'aqli).",
+   "terms": [
+    "الطبيعة",
+    "الكلي الطبيعي",
+    "الكلي المنطقي",
+    "الكلي العقلي"
+   ]
+  },
+  {
+   "start": 522.0,
+   "end": 545.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the difference between the natural, logical and intellectual universals? If one considers the subject (mawdu'), which is the nature, that is the natural universal. If one considers the predicate (mahmul) as a predicate, namely the universal, meaning that which can conceivably be predicated of many, then which universal is it? The logical universal. If one considers the subject and predicate together, which universal is it? The intellectual universal.",
+   "terms": [
+    "الموضوع",
+    "المحمول",
+    "الكلي المنطقي",
+    "الكلي العقلي"
+   ]
+  },
+  {
+   "start": 545.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As soon as he heard “existence insofar as it is itself,” he said, “What is this? This is the natural universal.” So he constructed a syllogism in the first figure (al-shakl al-awwal), the objector, that is. We are now entering today's new discussion. He constructed a syllogism. What did he say?",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "الكلي الطبيعي",
+    "الشكل الأول",
+    "المستشكل"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 585.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “Existence insofar as it is itself,” which you, sir, said was what? Independent of anything else. “Existence insofar as it is itself is a natural universal.” That is the minor premise of the syllogism. The major premise of the syllogism is, “Every natural universal, in order to be realized externally, needs what? Its individual instances (afrad).”",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "كلي طبيعي",
+    "صغرى القياس",
+    "كبرى القياس"
+   ]
+  },
+  {
+   "start": 585.0,
+   "end": 602.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For ‘human being’ to be realized externally, do we have something called ‘human being’? No. We encounter ‘human being’ through Zayd, 'Amr, Bakr, Muhammad, 'Ali, Hasan and Husayn. This is how we encounter it.",
+   "terms": [
+    "الإنسان",
+    "زيد",
+    "عمرو",
+    "بكر"
+   ]
+  },
+  {
+   "start": 602.0,
+   "end": 616.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And ‘human being’ truly exists. I mean, suppose there are now ten human beings in this room, twenty, say ten individuals. Does that mean we have one human being or ten human beings? Ten human beings.",
+   "terms": [
+    "الإنسان",
+    "أفراد"
+   ]
+  },
+  {
+   "start": 616.0,
+   "end": 631.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when we say, “‘Human being’ exists in the external world,” this is not an attribution based on the state of something related to the subject of the description. It is an attribution based on the state of the very subject described. ‘Human being’ exists in the external world. But through whose existence does it exist? Through the existence of its individual instance.",
+   "terms": [
+    "الموصوف",
+    "الإنسان",
+    "الخارج",
+    "فرده"
+   ]
+  },
+  {
+   "start": 631.0,
+   "end": 653.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Every natural universal depends upon its individual instances for its realization and existence.” This is the major premise of the syllogism. Therefore, is existence insofar as it is itself independent or dependent?",
+   "terms": [
+    "كلي طبيعي",
+    "أفراده",
+    "كبرى القياس",
+    "الوجود من حيث هو هو"
+   ]
+  },
+  {
+   "start": 653.0,
+   "end": 668.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How, then, can you say that existence insofar as it is itself is independent of anything else? So what about the major premise of your syllogism? Is it sound or unsound? It is unsound. Has the objection become clear?",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "غني عن غيره",
+    "كبرى القياس",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 668.0,
+   "end": 685.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, “If you say…” “If you say that such and such is the case, I reply…” Let us read the objection. “If you say…” This “If you say” introduces an objection to the major premise of the syllogism set out by al-Qaysari.",
+   "terms": [
+    "فإن قلت",
+    "الإشكال",
+    "كبرى القياس",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 685.0,
+   "end": 699.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Qaysari said, “Existence insofar as it is itself is independent, and everything independent…” Pardon me, the objection is to the minor premise of the syllogism, not its major premise. It is an objection to the minor premise of the syllogism.",
+   "terms": [
+    "القيصري",
+    "الوجود",
+    "صغرى القياس",
+    "كبرى القياس"
+   ]
+  },
+  {
+   "start": 699.0,
+   "end": 721.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you say, ‘Existence insofar as it is itself…’” Where did the objector get this phrase “insofar as it is itself” from? He says, “From the beginning of the section up to this point, what have you been discussing? Existence insofar as it is itself. And what is existence insofar as it is itself? A natural universal that exists in the mind…”",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "المستشكل",
+    "كلي طبيعي",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 721.17,
+   "end": 751.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…in the mode of universality (kulliyya), admitting of predication of many, whereas it exists in external reality in what mode? In the mode of particularity (juz'iyya). Is man a universal or a particular? Is man a universal or a particular? The answer is that, insofar as he is himself, he is neither a universal nor what? Nor a particular.",
+   "terms": [
+    "الكلية",
+    "الجزئية",
+    "الإنسان",
+    "من حيث هو هو"
+   ]
+  },
+  {
+   "start": 751.17,
+   "end": 771.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because man is man, neither universal nor particular, neither existent nor nonexistent, neither universal nor particular, neither an individual, nor one, nor many. When he exists in the mind, what is he? A universal applicable to many. When he exists in external reality? A particular.",
+   "terms": [
+    "الكلي",
+    "الجزئي",
+    "الذهن",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 771.17,
+   "end": 793.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear? He says that existence (wujud) is likewise. Insofar as it is itself, is it one or many? He says it is neither one nor many. If it exists in the mind, it is many. If it exists in external reality, what is it? If it exists in the mind, it is one. If it exists in the mind, what is it? It is many.",
+   "terms": [
+    "الوجود",
+    "واحد",
+    "كثير",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 793.17,
+   "end": 816.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me just draw the brothers' attention to something now, so that, God willing, they can follow the discussion through to the end. I shall call attention to it again. When the gnostics ('urafa') say, “Existence insofar as it is itself,” do they mean this concept, the concept of existence, or do they mean the existence that encompasses both external and mental existence? Which of the two? Well?",
+   "terms": [
+    "العرفاء",
+    "الوجود من حيث هو هو",
+    "مفهوم الوجود",
+    "الخارجي والذهني"
+   ]
+  },
+  {
+   "start": 816.17,
+   "end": 840.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does he say at the beginning of the section? What did we read? He said, “Existence insofar as it is itself is neither external nor mental. Rather, externality and mentality are two species of it.” In other words, does it encompass external existence or does it not? Yet the moment the philosopher (hakim) heard “insofar as it is itself,” what did his mind turn to? To the nature (tabi'a).",
+   "terms": [
+    "الخارجية",
+    "الذهنية",
+    "الحكيم",
+    "الطبيعة"
+   ]
+  },
+  {
+   "start": 840.17,
+   "end": 858.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now you will see whether the gnostic ('arif) can speak the language of the practitioners of rational inquiry (ahl al-nazar) or not. Well? The gnostic promised us that he would speak whose language? The language of the practitioners of rational inquiry.",
+   "terms": [
+    "العارف",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 858.17,
+   "end": 882.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The moment a practitioner of rational inquiry hears “man insofar as he is himself,” what does that mean? It means human nature. When he heard him say, “Existence insofar as it is itself,” what did that mean? The nature of existence. But does the gnostic mean the nature of existence, or does he mean this one, all-pervasive, universal existence that encompasses external existence, mental existence and everything else? Which of the two?",
+   "terms": [
+    "طبيعة الإنسان",
+    "طبيعة الوجود",
+    "الوجود الواحد السعي الكلي",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 882.17,
+   "end": 906.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, if you recall, and I am merely anticipating the discussions here, God willing, we shall discuss it later, he said, “We speak in the language of the practitioners of rational inquiry, yet this only makes it more obscure.” Why? Because, my dear sir, when the philosopher says “insofar as it is itself,” he has a technical usage in mind. And it turns out that when the gnostic says “insofar as it is itself,” what does he have? His own particular technical usage.",
+   "terms": [
+    "أهل النظر",
+    "الحكيم",
+    "العارف",
+    "اصطلاح"
+   ]
+  },
+  {
+   "start": 906.17,
+   "end": 925.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So can he speak the language of the practitioners of rational inquiry or can he not? He cannot, because among the practitioners of rational inquiry the expression “insofar as it is itself” has its own particular technical meaning. That is why you find him immediately raising an objection. He says, “Existence insofar as it is itself is a natural universal (kulli tabi'i).”",
+   "terms": [
+    "أهل النظر",
+    "من حيث هو هو",
+    "كلي طبيعي"
+   ]
+  },
+  {
+   "start": 925.17,
+   "end": 946.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And every natural universal, in order to be realized externally…” So it has become clear where this natural universal was. In the mind. “…in order to be realized externally, depends on its individuals (afrad).” So is existence insofar as it is itself dependent or independent? Well?",
+   "terms": [
+    "الكلي الطبيعي",
+    "التحقق",
+    "الأفراد",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 946.17,
+   "end": 968.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet you said that existence is independent in what respect? In its existence it is independent of anything else. Is it independent or is it not? It is not independent. On the contrary, it is dependent. “If you say, ‘Existence insofar as it is itself is a natural universal, and every natural universal exists only within an individual…’” What individual? “One of its own individuals.”",
+   "terms": [
+    "غني",
+    "محتاج",
+    "كلي طبيعي",
+    "فرد"
+   ]
+  },
+  {
+   "start": 968.17,
+   "end": 995.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Hence existence cannot be…” Of course, what is the conclusion? What does existence need in order to exist? One of its own individuals. Consequently, “Existence insofar as it is itself cannot be necessary (wajib).” Why? “Because existence, in order to be realized externally, needs something that is an individual instance of that existence.”",
+   "terms": [
+    "الوجود",
+    "واجب",
+    "تحققه خارجا",
+    "فرد"
+   ]
+  },
+  {
+   "start": 995.17,
+   "end": 1024.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the objection clear? Now for the answer. Pay close attention to me. As for the answer, al-Qaysari gives two answers. In the first answer he says, “We concede that the natural universal, in order to be realized externally, needs…” What does it need? Its individual instance.",
+   "terms": [
+    "الإشكال",
+    "القيصري",
+    "الكلي الطبيعي",
+    "فرده"
+   ]
+  },
+  {
+   "start": 1024.17,
+   "end": 1040.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the first answer he concedes this major premise (kubra). In the second answer he says, “We do not concede that the natural universal needs its individual instance in order to exist externally. On the contrary, it is the individual that needs the natural universal.”",
+   "terms": [
+    "الكبرى",
+    "الكلي الطبيعي",
+    "الفرد"
+   ]
+  },
+  {
+   "start": 1040.17,
+   "end": 1060.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. In the first answer he is speaking in accordance with the established principles. Why? Because, as we said, he conceded that the universal… For on the philosophers' own premises, is it in fact the universal that needs the individual, or the individual that needs the universal? Well? It is the universal that needs the individual in order to exist externally. Take man, for example, in order for him to be realized… Animal is an even clearer example.",
+   "terms": [
+    "مباني الحكماء",
+    "الكلي",
+    "الفرد",
+    "الحيوان"
+   ]
+  },
+  {
+   "start": 1060.17,
+   "end": 1081.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the concept of animal, this genus (jins), to exist externally, what must exist? Well? A differentia (fasl) must exist along with it. Otherwise, if it had no differentiae, would animal exist or would it not? So what does the genus need? It needs these species-forming differentiae. The same applies in the present case.",
+   "terms": [
+    "مفهوم الحيوان",
+    "الجنس",
+    "الفصل",
+    "المنوعات"
+   ]
+  },
+  {
+   "start": 1081.17,
+   "end": 1098.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in the first answer we have assumed, or rather he assumes, that the major premise is sound, namely, that every natural universal needs an individual instance of itself in order to exist externally. He says…",
+   "terms": [
+    "الكبرى",
+    "كلي طبيعي",
+    "فرد"
+   ]
+  },
+  {
+   "start": 1098.17,
+   "end": 1123.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In your statement that every natural universal needs an individual in order to exist, that it needs its individuals, what do you mean by “natural universal”? If by “natural universal” you mean contingent quiddities (mahiyyat imkaniyya), then the major premise is sound.",
+   "terms": [
+    "الكلي الطبيعي",
+    "الماهيات الإمكانية",
+    "الكبرى"
+   ]
+  },
+  {
+   "start": 1123.17,
+   "end": 1141.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, for man, human nature, the concept of man, to exist externally, it must exist through whom? Through Zayd, through 'Amr, Bakr, Khalid. So the major premise is conceded. But it does not yield the intended conclusion that existence needs its individual instance. Why?",
+   "terms": [
+    "طبيعة الإنسان",
+    "مفهوم الإنسان",
+    "الكبرى",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1141.17,
+   "end": 1155.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because quiddity (mahiyya) is one thing, and existence is what? Something else. For quiddity stands in an equal relation to existence and nonexistence ('adam). Does existence stand in an equal relation to existence and nonexistence? No.",
+   "terms": [
+    "الماهية",
+    "الوجود",
+    "العدم",
+    "متساوية النسبة"
+   ]
+  },
+  {
+   "start": 1155.17,
+   "end": 1179.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if, in the major premise, you say, “Every natural universal is dependent,” and by “natural universal” you mean contingent quiddities, then the major premise is sound. But does it yield the intended conclusion that existence is dependent, or does it not? It does not. Why? Because what it yields is the following conclusion. Pay close attention.",
+   "terms": [
+    "الكبرى",
+    "الكلي الطبيعي",
+    "الماهيات الإمكانية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1179.17,
+   "end": 1205.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we interpret the natural universal as referring to contingent quiddities, we say, “Existence insofar as it is itself is a natural universal.” We have accepted this minor premise (sughra). Now the major premise. “And every natural universal…” How have we interpreted “natural universal” here? Well? Contingent quiddities.",
+   "terms": [
+    "الكلي الطبيعي",
+    "الماهيات الإمكانية",
+    "الصغرى",
+    "الكبرى"
+   ]
+  },
+  {
+   "start": 1205.17,
+   "end": 1224.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is it existence that is dependent, or is it contingent quiddities that are dependent? Unless you say that existence is like what? Well? Like contingent quiddities. Yet we are assuming that contingent quiddity is one thing and existence is what? Something else. On what evidence? On the evidence of what we established earlier.",
+   "terms": [
+    "الوجود",
+    "الماهيات الإمكانية",
+    "الماهية الإمكانية"
+   ]
+  },
+  {
+   "start": 1224.17,
+   "end": 1241.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence exists by its very essence, whereas quiddity exists by what? By an existence additional to its essence. So there is a difference between quiddity and existence. Has that become clear? In other words, was the middle term (al-hadd al-awsat) repeated or was it not? It was not repeated. Why?",
+   "terms": [
+    "الوجود",
+    "الماهية",
+    "ذات",
+    "الحد الأوسط"
+   ]
+  },
+  {
+   "start": 1241.17,
+   "end": 1266.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because in the middle term we want “every natural universal” to include even what? Existence. You said “a natural universal,” and what you meant by the natural universal there was existence. But when you came to the major premise and said, “And every natural universal,” what did you mean? Contingent quiddities. So was the middle term repeated or was it not? Hence the conclusion did not follow. Has the objection become clear?",
+   "terms": [
+    "الحد الأوسط",
+    "الكلي الطبيعي",
+    "الكبرى",
+    "الماهيات الإمكانية"
+   ]
+  },
+  {
+   "start": 1266.17,
+   "end": 1288.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But if you intend the more general sense…” If you intend what? The more general sense. What does that mean? It means that, in order for the middle term to be repeated, you say, “Existence insofar as it is itself is a natural universal.”",
+   "terms": [
+    "الأعم",
+    "الحد الأوسط",
+    "الوجود",
+    "كلي طبيعي"
+   ]
+  },
+  {
+   "start": 1288.17,
+   "end": 1306.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And every natural universal, whether it be a contingent quiddity or what? Or existence, is dependent.” He says, “We deny the major premise.” The major premise is unsound.",
+   "terms": [
+    "كلي طبيعي",
+    "ماهية إمكانية",
+    "وجود",
+    "الكبرى"
+   ]
+  },
+  {
+   "start": 1306.17,
+   "end": 1321.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So in the first objection he said that the major premise was sound, but the middle term was not repeated, so the conclusion did not follow. In the second objection, does he say that the major premise is sound or that it is denied? Why is it denied?",
+   "terms": [
+    "الإشكال الأول",
+    "الكبرى",
+    "الحد الأوسط",
+    "الإشكال الثاني"
+   ]
+  },
+  {
+   "start": 1321.17,
+   "end": 1337.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says it is because this entails that you have made existence like quiddity and quiddity like existence. Yet what are we assuming? Does existence have a likeness or does it have no likeness?",
+   "terms": [
+    "الوجود",
+    "الماهية",
+    "مثل"
+   ]
+  },
+  {
+   "start": 1337.17,
+   "end": 1339.17,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 1339.17,
+   "end": 1357.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We discussed this earlier. Now, in all honesty before God, when we discussed “There is nothing like Him,” were we speaking at the level of the concept (mafhum) or at the level of its instances (masadiq)? Well? And at what level are we speaking here? Are we speaking of concepts or of instances? Do you see what this terminology is doing to us, my dear sir?",
+   "terms": [
+    "المفهوم",
+    "المصاديق",
+    "المفاهيم",
+    "الاصطلاح"
+   ]
+  },
+  {
+   "start": 1357.17,
+   "end": 1376.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On what basis is the philosopher speaking? What terminology is he using? The terminology of the practitioners of rational inquiry. When he says, “Existence insofar as it is itself,” and that there is nothing like it, that it has no likeness, no contrary, no peer, and nothing other than it, which existence does he mean? Well?",
+   "terms": [
+    "الحكيم",
+    "أهل النظر",
+    "الوجود من حيث هو هو",
+    "لا ند له"
+   ]
+  },
+  {
+   "start": 1376.17,
+   "end": 1391.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence, in his view, means that universal existence. But which universal? The logical universal (al-kulli al-mantiqi) or the all-pervasive universal (al-kulli al-sa'i)? Look at what this universality has done here. In philosophy we have no all-pervasive universal. In philosophy, just so you know.",
+   "terms": [
+    "الوجود الكلي",
+    "الكلي المنطقي",
+    "الكلي السعي",
+    "الكلية"
+   ]
+  },
+  {
+   "start": 1391.17,
+   "end": 1408.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, in Transcendent Philosophy (al-hikma al-muta'aliya) there may be an all-pervasive universal. But in Peripatetic philosophy (al-hikma al-mashsha'iyya), when they say “universal,” do they say it is either a conceptual universal or a universal at the level of instantiation? Is there even such an expression in Peripatetic philosophy? Absolutely none.",
+   "terms": [
+    "الحكمة المتعالية",
+    "الحكمة المشائية",
+    "كلي مفهومي",
+    "كلي مصداقي"
+   ]
+  },
+  {
+   "start": 1408.17,
+   "end": 1427.17,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “I reply, if by the major premise…” In your statement, “And every universal exists only within one of its individuals,” “if by the major premise you mean contingent natures,” that is, contingent quiddities, “then it is conceded.” The major premise is sound.",
+   "terms": [
+    "الكبرى",
+    "الطبائع الممكنة",
+    "الماهيات الممكنة",
+    "أفراده"
+   ]
+  },
+  {
+   "start": 1427.17,
+   "end": 1440.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But it does not yield the intended conclusion.” Why does it not yield the intended conclusion? Well? What did we say? Why? Because the middle term was not repeated. “Because contingent beings…”",
+   "terms": [
+    "الحد الأوسط",
+    "الممكنات"
+   ]
+  },
+  {
+   "start": 1440.25,
+   "end": 1457.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“By their very nature, they can come into existence and cease to exist, whereas the nature of existence (wujud) does not admit of that.” Why? Because, as we established earlier, existence contradicts what? It contradicts nonexistence ('adam).",
+   "terms": [
+    "طبيعة الوجود",
+    "الوجود",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1457.25,
+   "end": 1477.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But if by the major premise you mean something more general than contingent natures,” that is, in such a way as to include what? Existence. Then what becomes of the major premise? “The major premise is rejected.” Why is the major premise rejected?",
+   "terms": [
+    "الكبرى",
+    "الطبائع الممكنة",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1477.25,
+   "end": 1486.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that this would entail that there is something like existence, namely quiddity (mahiyya). “Let one reflect upon His words,”",
+   "terms": [
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1486.25,
+   "end": 1490.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing whatsoever like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 1490.25,
+   "end": 1506.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That concludes our discussion of which reply? The first. What is the first reply? It is that we have conceded that the natural universal (al-kulli al-tabi'i) stands in need of its individuals. The second reply.",
+   "terms": [
+    "الجواب الأول",
+    "الكلي الطبيعي",
+    "أفراده",
+    "الجواب الثاني"
+   ]
+  },
+  {
+   "start": 1506.25,
+   "end": 1523.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the second reply, he says, we do not concede in the first place that the natural universal stands in need of its individual. On the contrary, the individual stands in need of what? Of the natural universal. How does he explain this?",
+   "terms": [
+    "الكلي الطبيعي",
+    "الفرد"
+   ]
+  },
+  {
+   "start": 1523.25,
+   "end": 1544.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that this is because the individual supervenes upon what? It supervenes upon the natural universal. Now, does that which supervenes ('arid) depend upon its subject (ma'rud), or does the subject depend upon that which supervenes upon it?",
+   "terms": [
+    "الفرد",
+    "الكلي الطبيعي",
+    "العارض",
+    "المعروض"
+   ]
+  },
+  {
+   "start": 1544.25,
+   "end": 1564.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does that which supervenes, namely the individual, depend upon the subject, or does the subject, namely the natural universal, depend upon that which supervenes upon it? Suppose we have something that supervenes and a subject. We have a wall and whiteness. Does the wall depend upon whiteness, or does whiteness depend upon the wall?",
+   "terms": [
+    "العارض",
+    "المعروض",
+    "الكلي الطبيعي",
+    "البياض"
+   ]
+  },
+  {
+   "start": 1564.25,
+   "end": 1586.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, he says that here, too, it is the individuals that supervene upon what? Upon the natural universal. They therefore supervene upon the natural universal, and that which supervenes depends upon what? Upon its subject. Consequently, if the subject depended upon that which supervenes upon it, circularity (dawr) would ensue.",
+   "terms": [
+    "الأفراد",
+    "الكلي الطبيعي",
+    "العارض",
+    "الدور"
+   ]
+  },
+  {
+   "start": 1586.25,
+   "end": 1608.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, a question. When we say that what supervenes depends upon its subject, which subject are we talking about? Is this the subject in the mind or the subject in external reality? If the brothers recall, at the beginning of al-Nihaya, we said, “Man exists.”",
+   "terms": [
+    "المعروض الذهني",
+    "المعروض الخارجي",
+    "النهاية",
+    "الإنسان موجود"
+   ]
+  },
+  {
+   "start": 1608.25,
+   "end": 1629.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that this is based on mental analysis, according to which quiddity is more familiar to the mind than existence. But what is there in external reality? Does existence supervene upon quiddity, or does quiddity supervene upon existence?",
+   "terms": [
+    "التحليل الذهني",
+    "الماهية",
+    "الوجود",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 1629.25,
+   "end": 1646.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that existence is the subject and that quiddity is what supervenes upon it. Correct or not? Here he is making the very same argument. He says that the natural universal is the subject and the individual is what? That which supervenes upon it.",
+   "terms": [
+    "الوجود",
+    "الماهية",
+    "الكلي الطبيعي",
+    "الفرد"
+   ]
+  },
+  {
+   "start": 1646.25,
+   "end": 1664.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is clear that the individual supervenes upon the natural universal, and everything that supervenes upon something is posterior to it. Hence, the individual is posterior to it. If it were prior, that would entail a thing being prior to what? To itself.",
+   "terms": [
+    "الفرد",
+    "الكلي الطبيعي",
+    "العارض",
+    "تقدم الشيء على نفسه"
+   ]
+  },
+  {
+   "start": 1664.25,
+   "end": 1667.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It is the individual that needs the natural universal, and not…",
+   "terms": [
+    "الكلي الطبيعي"
+   ]
+  },
+  {
+   "start": 1667.25,
+   "end": 1681.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So now, does the natural universal need its individual, or does the individual need the natural universal? If the natural universal needed the individual, what would follow? Circularity would follow.",
+   "terms": [
+    "الكلي الطبيعي",
+    "الفرد",
+    "الدور"
+   ]
+  },
+  {
+   "start": 1681.25,
+   "end": 1695.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, a question. In this statement that the individual is what supervenes and the natural universal is the subject, which natural universal is this? A conceptual natural universal or a natural universal in external reality?",
+   "terms": [
+    "الفرد",
+    "المعروض",
+    "كلي طبيعي مفهومي",
+    "كلي طبيعي خارجي"
+   ]
+  },
+  {
+   "start": 1695.25,
+   "end": 1696.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "External.",
+   "terms": [
+    "خارجي"
+   ]
+  },
+  {
+   "start": 1696.25,
+   "end": 1701.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "External, indeed. So is he now speaking in the language of the proponents of rational speculation (ahl al-nazar), or is he not speaking in their language?",
+   "terms": [
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 1701.25,
+   "end": 1703.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "We are dealing with the concept.",
+   "terms": [
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 1703.25,
+   "end": 1723.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And from the very outset you told him you were speaking in the language of the proponents of rational speculation. When he heard you say “existence insofar as it is itself”... That is why a number of the glossators said that if he intended to speak in the language of the proponents of rational speculation, then what of the objection? It holds.",
+   "terms": [
+    "أهل النظر",
+    "الوجود من حيث هو هو",
+    "المحشين",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 1723.25,
+   "end": 1743.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he was speaking in the language of mystical gnosis ('irfan), then what of the objection? It does not hold. For from the very outset we ought to ask you, al-Qaysari, when you say “existence insofar as it is itself,” tell me, what do you mean by existence insofar as it is itself?",
+   "terms": [
+    "العرفان",
+    "القيصري",
+    "الوجود من حيث هو هو"
+   ]
+  },
+  {
+   "start": 1743.25,
+   "end": 1762.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you mean the concept (mafhum) of existence or the instantiation (misdaq) of what? The instantiation of existence. If what you mean is the concept of existence, and the universal is the conceptual universal, then the objection holds, because in order to be realized externally, the natural universal needs what? Its individual.",
+   "terms": [
+    "مفهوم الوجود",
+    "مصداق الوجود",
+    "الكلي المفهومي",
+    "الكلي الطبيعي"
+   ]
+  },
+  {
+   "start": 1762.25,
+   "end": 1779.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if you mean the instantiation of existence, then the objection does not arise at all. Why? Because the instantiation of existence is the all-encompassing universal (al-kulli al-sa'i), not the conceptual universal. Does the all-encompassing universal need something else, or does everything else need it?",
+   "terms": [
+    "مصداق الوجود",
+    "الكلي السعي",
+    "الكلي المفهومي"
+   ]
+  },
+  {
+   "start": 1779.25,
+   "end": 1790.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does absolute existence (al-wujud al-mutlaq), which is necessary existence (al-wujud al-wajibi), need anything else, or does everything else need it? Well, everything else needs it. So one ought to have…",
+   "terms": [
+    "الوجود المطلق",
+    "الوجود الواجبي"
+   ]
+  },
+  {
+   "start": 1790.25,
+   "end": 1810.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, the objector is entitled to object. We cannot reproach him. Why? Because the objector says to us, “From the very beginning, I told you that I wanted to speak in the language of whom? The proponents of rational speculation. Sir, halfway through you started changing the wavelength. One moment you speak in the language of the proponents of rational speculation, and the next you speak in the language of whom? The people of direct experience (dhawq) and mystical gnosis.”",
+   "terms": [
+    "المستشكل",
+    "أهل النظر",
+    "أهل الذوق والعرفان"
+   ]
+  },
+  {
+   "start": 1810.25,
+   "end": 1830.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you now understand why, on page nineteen, he says, “For evidence only makes it more obscure, and demonstration (burhan) only engenders greater estrangement from it”? Why, brothers? Why does this happen?",
+   "terms": [
+    "الدليل",
+    "البرهان",
+    "خفاء",
+    "جفاء"
+   ]
+  },
+  {
+   "start": 1830.25,
+   "end": 1849.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because this gnostic ('arif) is speaking in terms of meanings and realities that he has attained. One option is for him to devise expressions for them himself.",
+   "terms": [
+    "العارف",
+    "معاني",
+    "ألفاظ"
+   ]
+  },
+  {
+   "start": 1849.25,
+   "end": 1869.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if he turns to philosophical terminology, every philosophical term has its own specific meaning for whom? For the philosopher! So you cannot borrow his tools. When you say “insofar as it is itself,” where does his mind go? It goes to the natural universal.",
+   "terms": [
+    "اصطلاحات الفلسفة",
+    "الفيلسوف",
+    "من حيث هو هو",
+    "الكلي الطبيعي"
+   ]
+  },
+  {
+   "start": 1869.25,
+   "end": 1880.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Unless you say, “No, I say ‘natural universal,’ but what do I mean? The all-encompassing universal.” This means that from the very outset you have to do what?",
+   "terms": [
+    "كلي طبيعي",
+    "الكلي السعي"
+   ]
+  },
+  {
+   "start": 1880.25,
+   "end": 1882.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct response.]",
+   "terms": []
+  },
+  {
+   "start": 1882.25,
+   "end": 1890.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, no, no. You must establish your own expressions, your own tools. You establish your tools from the outset. That is, you devise the tools and then enter into the discussion.",
+   "terms": [
+    "ألفاظ",
+    "أدوات"
+   ]
+  },
+  {
+   "start": 1890.25,
+   "end": 1893.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "At the level of Transcendent Philosophy (al-hikma al-muta'aliya), was the problem resolved?",
+   "terms": [
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 1893.25,
+   "end": 1908.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. Now that is precisely the question. Was Transcendent Philosophy able to do so or not? That is another discussion. We really must ascertain whether philosophy, whether Transcendent Philosophy, was able to do so or not.",
+   "terms": [
+    "الحكمة المتعالية",
+    "الفلسفة"
+   ]
+  },
+  {
+   "start": 1908.25,
+   "end": 1926.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, was it able to preserve multiplicity (kathra) for us, to speak in philosophical terms and establish these foundational principles? Or did it imagine that it was speaking philosophically, only to discover, when it finally took notice, that it had been speaking in the language of mystical gnosis without even realizing it? Which of the two?",
+   "terms": [
+    "الكثرة",
+    "الفلسفة",
+    "المباني",
+    "العرفان"
+   ]
+  },
+  {
+   "start": 1926.25,
+   "end": 1946.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, we are just finishing the first volume. God willing, when we get to the second volume and the latter part of the second volume, what will become clear? That it was only at the beginning that he said, “I am speaking philosophy.” In reality, however, what was he speaking? He was speaking mystical gnosis. That, God willing, is another discussion. Is that clear now?",
+   "terms": [
+    "الجزء الأول",
+    "الجزء الثاني",
+    "فلسفة",
+    "عرفان"
+   ]
+  },
+  {
+   "start": 1946.25,
+   "end": 1969.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let me open a parenthesis here and say a couple of things. Well, when the Noble Qur'an speaks... Does the Qur'an speak to us or not? It has spoken about everything, about matters of belief, this world, the Hereafter, the intermediate realm (barzakh), the gathering (hashr), the unseen (ghayb), the angels. It has spoken about all the realms.",
+   "terms": [
+    "القرآن الكريم",
+    "البرزخ",
+    "الحشر",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 1969.25,
+   "end": 1976.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose we want to understand the Footstool (kursi), to understand the Throne ('arsh), to understand the Pen (qalam), to understand,",
+   "terms": [
+    "الكرسي",
+    "العرش",
+    "القلم"
+   ]
+  },
+  {
+   "start": 1976.25,
+   "end": 1978.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And your Lord comes.” [al-Fajr 89:22]",
+   "terms": [
+    "وجاء ربك"
+   ]
+  },
+  {
+   "start": 1978.25,
+   "end": 1981.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "To understand, “And the Face of your Lord remains.” [al-Rahman 55:27]",
+   "terms": [
+    "ويبقى وجه ربك"
+   ]
+  },
+  {
+   "start": 1981.25,
+   "end": 1985.25,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "To understand, “And the angels, rank upon rank.” [al-Fajr 89:22]",
+   "terms": [
+    "والملك صفا صفا"
+   ]
+  },
+  {
+   "start": 1985.25,
+   "end": 2000.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To understand the Lord's wrath, the Lord's good pleasure, the Lord's mercy, and dozens of other things. Two hands, hands, a face, everything. We want to understand all of this. Within the framework of which language must we understand it?",
+   "terms": [
+    "غضب الرب",
+    "رضا الرب",
+    "رحمة الرب",
+    "وجه"
+   ]
+  },
+  {
+   "start": 2000.25,
+   "end": 2017.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do we go and ask the Peripatetics (al-Mashsha'un), “What do you say? What does ‘face’ mean?” Well? Do we ask the gnostics, “What do you say?” Do we ask Ibn Manzur al-Ifriqi, “What do you say?”",
+   "terms": [
+    "المشائين",
+    "الوجه",
+    "العرفاء",
+    "ابن منظور الأفريقي"
+   ]
+  },
+  {
+   "start": 2017.25,
+   "end": 2024.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where must we go to inquire what the Qur'an intends when it speaks? What does it mean?",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2024.25,
+   "end": 2027.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Ahl al-Bayt (the Prophet's household).",
+   "terms": [
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2027.25,
+   "end": 2033.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now the respected shaykh says, “The Ahl al-Bayt.” We go to the Ahl al-Bayt, and they speak to us. How do we understand their words, sir?",
+   "terms": [
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2033.25,
+   "end": 2036.25,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "That depends on your own ingenuity, then.",
+   "terms": []
+  },
+  {
+   "start": 2036.25,
+   "end": 2055.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How do we understand? The Ahl al-Bayt speak of a Throne, a Footstool, heavens, earth, treasuries, sciences, the unseen, the spiritual dominion (malakut), the manifest dominion (mulk). They speak of everything. Well, I want to understand now. In the words of the Ahl al-Bayt I find the term “treasuries.” Where do I look for the meaning of “treasuries”?",
+   "terms": [
+    "أهل البيت",
+    "خزائن",
+    "ملكوت",
+    "ملك"
+   ]
+  },
+  {
+   "start": 2055.25,
+   "end": 2073.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer. Pay attention to what I am saying. The answer is that you turn to proper Arabic usage and, in light of the contextual indications (qara'in), you understand the concept it conveys, its meaning. Its concept means its meaning.",
+   "terms": [
+    "اللغة العربية الصحيحة",
+    "القرائن",
+    "مفهومها",
+    "معناها"
+   ]
+  },
+  {
+   "start": 2073.25,
+   "end": 2089.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Meaning (ma'na) and concept are one and the same thing, but viewed from two perspectives, in two respects. This meaning in the mind, when considered in relation to the verbal expression, is called a meaning. When considered in relation to external reality, what is it called? A concept.",
+   "terms": [
+    "المعنى",
+    "المفهوم",
+    "اللفظ",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 2089.25,
+   "end": 2106.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do you derive your understanding of the meaning from? From there. But where do I derive my understanding of the instantiations from? Do I come knocking at your door again, O common usage ('urf)? Or is there another way of understanding the instantiations?",
+   "terms": [
+    "المعنى",
+    "المصاديق",
+    "العرف"
+   ]
+  },
+  {
+   "start": 2106.25,
+   "end": 2123.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that the whole battle is not over concepts, rest assured. In Arabic the meaning of the Footstool, the Throne, the Pen, and so on is clear. But the question is this. Is the only instantiation of the Pen this thing with which I write? Or does it have other instantiations?",
+   "terms": [
+    "المفاهيم",
+    "الكرسي",
+    "العرش",
+    "مصداق القلم"
+   ]
+  },
+  {
+   "start": 2123.25,
+   "end": 2141.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The verses and the narrations (riwayat) tell us, “Do not confine the instantiation to the material plane of existence (al-nash'a al-maddiyya).” For the Pen has an instantiation in your world, an instantiation in the imaginal world ('alam al-mithal), an instantiation in the world of intellect ('alam al-'aql), and so on and so forth.",
+   "terms": [
+    "الروايات",
+    "النشأة المادية",
+    "عالم المثال",
+    "عالم العقل"
+   ]
+  },
+  {
+   "start": 2141.25,
+   "end": 2151.25,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why knowing the terminology, knowing the concept, and identifying the instantiation are absolutely essential to understanding the teachings of religion. Let us return to the book once again.",
+   "terms": [
+    "معرفة الاصطلاح",
+    "معرفة المفهوم",
+    "تشخيص المصداق",
+    "معارف الدين"
+   ]
+  },
+  {
+   "start": 2151.25,
+   "end": 2162.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, and this is the second reply. In the first reply he conceded that every natural universal needs its individuals. Here he says, “On the contrary, we do not concede…” Now this is the second reply.",
+   "terms": [
+    "الجواب الثاني",
+    "الجواب الأول",
+    "الكلي الطبيعي",
+    "أفراده"
+   ]
+  },
+  {
+   "start": 2162.66,
+   "end": 2188.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes a step further. “Indeed, we do not concede that the realization of the natural universal (al-kulli al-tabi'i) depends upon the existence of that which supervenes upon the natural universal.” What, then, is the case? It makes no difference whether it is contingent (mumkin) or necessary (wajib), whether it belongs to the contingent natures or to natures other than the contingent ones, whether it is a quiddity (mahiyya) or what? Or existence (wujud). It makes no difference.",
+   "terms": [
+    "الكلي الطبيعي",
+    "ممكن",
+    "واجب",
+    "ماهية"
+   ]
+  },
+  {
+   "start": 2188.66,
+   "end": 2212.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The natural universal has no need of its individual instance, whether it is contingent, meaning contingent quiddities... But, my dear sir, what do contingent quiddities mean? He says, “Well, by contingent quiddities I mean the perfections of the Real (al-Haqq), both in concrete reality and in knowledge.” It is thus clear that when he speaks of quiddities, he means what? His own technical usage of quiddity, not that of the practitioners of rational inquiry (ahl al-nazar).",
+   "terms": [
+    "الماهيات الإمكانية",
+    "كمالات الحق",
+    "عيناً وعلماً",
+    "أهل النظر"
+   ]
+  },
+  {
+   "start": 2212.66,
+   "end": 2232.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, he previously defined quiddities on one of the preceding pages. I cannot remember which page now. He said, “Quiddities are the forms of the perfections of the Real, in knowledge and in concrete reality.” Are quiddities the forms of the perfections of the Real? No, absolutely not. Whose terminology is this? It is the terminology of the gnostic ('arif).",
+   "terms": [
+    "الماهيات",
+    "صور كمالات الحق",
+    "العارف"
+   ]
+  },
+  {
+   "start": 2232.66,
+   "end": 2251.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why here, too, when he says, “whether contingent,” he means a contingent quiddity, “or necessary,” that is, whether it is existence. “Whether contingent or necessary. For...” Now, why do you refuse to accept that the natural universal needs something other than itself, namely its individual instance? “For if that were so...”",
+   "terms": [
+    "ماهية ممكنة",
+    "الكلي الطبيعي",
+    "فرده"
+   ]
+  },
+  {
+   "start": 2251.66,
+   "end": 2273.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is an exceptive syllogism (qiyas istithna'i). If the natural universal needed one of its individual instances for its realization, circularity (dawr) would necessarily follow. But the consequent is false, so what about the antecedent? It is likewise false. That is, the natural universal has no such need. “For if that were so, circularity would necessarily follow.”",
+   "terms": [
+    "قياس استثنائي",
+    "الدور",
+    "التالي",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 2273.66,
+   "end": 2295.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Whether that which supervenes ('arid) is species-determining (munawwi'),” like the differentiae (fusul), “or individuating (mushakhkhis).” Like what? Like those supervening attributes that constitute individual peculiarities. This is one class and that is another class, the classifying attributes. “Whether that which supervenes is species-determining or individuating.”",
+   "terms": [
+    "العارض",
+    "منوعاً",
+    "الفصول",
+    "مشخصاً"
+   ]
+  },
+  {
+   "start": 2295.66,
+   "end": 2319.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Because that which supervenes,” namely the individual instance, “because that which supervenes can be realized only through” what? “Through its substrate (ma'rud).” So if its substrate, namely the natural universal, were dependent upon that which supervenes upon it for its realization, what would necessarily follow? Circularity would necessarily follow.",
+   "terms": [
+    "العارض",
+    "الفرد",
+    "معروضه",
+    "الدور"
+   ]
+  },
+  {
+   "start": 2319.66,
+   "end": 2343.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now someone might ask, which supervening attribute is it that needs the natural substrate, that needs a substrate? And which substrate is it that constitutes what? That constitutes the supervening attribute? Which substrate is this? Is it this natural universal in the mind, or is it extramental existence, extramental realization?",
+   "terms": [
+    "العارض",
+    "المعروض",
+    "الكلي الطبيعي",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 2343.66,
+   "end": 2366.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So from this point, in his second reply, al-Qaysari has moved on to what? Has he moved on to the practitioners of rational inquiry or to others? In his second reply he has moved on to the people of gnosis (ahl al-ma'rifa), whose position is that what is realized in the very fabric of concrete reality is existence, and that the individual instances...",
+   "terms": [
+    "القيصري",
+    "أهل النظر",
+    "أهل المعرفة",
+    "متن الأعيان"
+   ]
+  },
+  {
+   "start": 2366.66,
+   "end": 2385.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. Keep your minds focused on what I am saying. When these people speak of individual instances, what they mean by individual instances is determinations (ta'ayyunat), in accordance with their own fundamental principles. For these people believe that existence is not something produced (maj'ul). Is existence produced or is it not produced?",
+   "terms": [
+    "الأفراد",
+    "التعينات",
+    "الوجود",
+    "مجعول"
+   ]
+  },
+  {
+   "start": 2385.66,
+   "end": 2391.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you say?",
+   "terms": []
+  },
+  {
+   "start": 2391.66,
+   "end": 2392.66,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "According to the gnostics?",
+   "terms": [
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 2392.66,
+   "end": 2396.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "According to the gnostics. I am talking about the gnostics. Is existence produced or is it not produced?",
+   "terms": [
+    "العرفاء",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2396.66,
+   "end": 2397.66,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It is not produced.",
+   "terms": [
+    "مجعول"
+   ]
+  },
+  {
+   "start": 2397.66,
+   "end": 2399.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is it not produced?",
+   "terms": []
+  },
+  {
+   "start": 2399.66,
+   "end": 2401.66,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply]",
+   "terms": []
+  },
+  {
+   "start": 2401.66,
+   "end": 2421.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No! We have a single existence, and it is necessary. What could it mean for it to be produced? That no longer makes any sense. It is a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu'), brothers. This is why I say that these discussions slip away from the mind. For them, is existence produced or not? The answer is a negation by virtue of the absence of the subject. There is one existence, and what is it? It is necessary. It makes no sense for existence to be produced.",
+   "terms": [
+    "وجود واحد",
+    "واجب",
+    "مجعول",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 2421.66,
+   "end": 2441.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what about quiddity? Is it produced or not? What about quiddity? “He did not make the apricot an apricot.” Rather, what did He do? He brought the apricot into existence. So neither quiddity nor existence is produced. What, then, is produced?",
+   "terms": [
+    "الماهية",
+    "المشمشة",
+    "الوجود",
+    "المجعول"
+   ]
+  },
+  {
+   "start": 2441.66,
+   "end": 2459.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that when these people say “produced,” they mean its determination, its degree (martaba), its mode (sha'n). Turn with me to page thirty-nine. Page thirty-nine, footnote number three, by our shaykh and teacher, Shaykh Hasan-Zada.",
+   "terms": [
+    "تعينه",
+    "مرتبته",
+    "شأنه",
+    "الشيخ حسن زاده"
+   ]
+  },
+  {
+   "start": 2459.66,
+   "end": 2478.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The most thorough investigation establishes that quiddity...” Have you found it? “That just as quiddity is not produced,” meaning that the producer (ja'il) did not make quiddity what? A quiddity, because what is essential (dhati) does not admit of being produced,",
+   "terms": [
+    "التحقيق الأتم",
+    "الماهية",
+    "الجاعل",
+    "الذاتي"
+   ]
+  },
+  {
+   "start": 2478.66,
+   "end": 2495.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“so too existence is not produced,” meaning that the producer did not make existence existence. The answer is no. A more precise formulation would be that the producer did not produce existence, because there is no existence other than this existence for Him to do what? For Him to produce it.",
+   "terms": [
+    "الوجود",
+    "مجعولاً",
+    "الجاعل"
+   ]
+  },
+  {
+   "start": 2495.66,
+   "end": 2518.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Rather, existence is existence from pre-eternity to everlastingness, and it exists from pre-eternity to everlastingness.” Whom is he talking about here? Does this mean that you and I exist from pre-eternity to everlastingness? No, no! This single, individual existence (al-wujud al-wahid al-shakhsi) exists as the First and the Last, the Outward and the Inward, from pre-eternity to what? To everlastingness.",
+   "terms": [
+    "الوجود الواحد الشخصي",
+    "أزلاً وأبداً",
+    "ظاهراً وباطناً"
+   ]
+  },
+  {
+   "start": 2518.66,
+   "end": 2536.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, does it mean that He produces something? He says, “And quiddity is quiddity from pre-eternity to everlastingness, neither existent nor nonexistent. The efficacy of the agent (fa'il) pertains exclusively to its particularity and its determination, and to nothing else.”",
+   "terms": [
+    "الماهية",
+    "تأثير الفاعل",
+    "خصوصيته",
+    "تعينه"
+   ]
+  },
+  {
+   "start": 2536.66,
+   "end": 2558.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is produced? It is the determination, not the thing itself. Nor what? Not the thing itself, whether in respect of existence, since this is a negation by virtue of the absence of the subject, or in respect of quiddity, because quiddity is essential. And is what is essential produced or not? It is not produced.",
+   "terms": [
+    "المجعول",
+    "التعين",
+    "الماهية",
+    "الذاتي"
+   ]
+  },
+  {
+   "start": 2558.66,
+   "end": 2582.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. So, in the final analysis, according to your way of thinking, O gnostic, does this natural universal have a need or does it not? We have not understood. Tell us. He says, “Ah, you must distinguish between its very realization and its manifestation (zuhur).”",
+   "terms": [
+    "الكلي الطبيعي",
+    "العارف",
+    "أصل تحققه",
+    "ظهوره"
+   ]
+  },
+  {
+   "start": 2582.66,
+   "end": 2600.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As regards its manifestation, it manifests itself only through what? Through determinations. But upon what do the determinations depend for their very existence? So does circularity necessarily follow or not? Circularity does not follow. Therefore the natural universal... And what does he mean by the natural universal?",
+   "terms": [
+    "الظهور",
+    "التعينات",
+    "الدور",
+    "الكلي الطبيعي"
+   ]
+  },
+  {
+   "start": 2600.66,
+   "end": 2618.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He means the all-encompassing universal (al-kulli al-sa'i), existence insofar as it is itself. That, in its determinations, manifests itself only through what? Through these determinations. But does it have any need in respect of its very existence or does it not? In respect of its very existence it has no need.",
+   "terms": [
+    "الكلي السعي",
+    "الوجود من حيث هو هو",
+    "التعينات",
+    "أصل وجوده"
+   ]
+  },
+  {
+   "start": 2618.66,
+   "end": 2644.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these determinations, for their very being determinations, depend upon what? Upon that natural universal. To put it another way, this is the point that, as the brothers will recall, we explained in Tamhid al-Qawa'id. He said, “What the loci of manifestation (mazahir) say by their very state is, ‘My existence comes from You, and Your manifestation is’” what? “‘Through me.’”",
+   "terms": [
+    "التعينات",
+    "الكلي الطبيعي",
+    "تمهيد القواعد",
+    "لسان حال المظاهر"
+   ]
+  },
+  {
+   "start": 2644.66,
+   "end": 2662.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Were it not for You,” what? “I would not be. And were it not for me,” would it be “You would not be,” or “You would not manifest Yourself”? Ah, remember that! This is where the problem arises.",
+   "terms": [
+    "لولاك لم أك",
+    "لولاي",
+    "لم تظهر"
+   ]
+  },
+  {
+   "start": 2662.66,
+   "end": 2680.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Were it not for You, I would not be,” because I am a determination. I have nothing other than determination. “Were it not for You, I would not be, and were it not for me, You would not manifest Yourself.”",
+   "terms": [
+    "التعين",
+    "لولاك لم أك",
+    "لولاي لم تظهر"
+   ]
+  },
+  {
+   "start": 2680.66,
+   "end": 2686.66,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O God, I ask You by the right that Muhammad and the family of Muhammad have over You.”",
+   "terms": [
+    "اللهم إني أسألك",
+    "حق محمد وآل محمد"
+   ]
+  },
+  {
+   "start": 2686.66,
+   "end": 2704.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now does it become clear where this right belongs? Of course, this is the case with everyone. It is not confined to... But this is because these are the most manifest of what? The most manifest instances (masadiq). So pay attention to the wording, if we have time. Just one minute, no more.",
+   "terms": [
+    "الحق",
+    "أظهر المصاديق"
+   ]
+  },
+  {
+   "start": 2704.66,
+   "end": 2725.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “The truth is that every natural universal, in manifesting itself as an individual in the world of the visible ('alam al-shahada), needs individuating determinations.” What does the natural universal need for its manifestation? It needs these determinations.",
+   "terms": [
+    "الكلي الطبيعي",
+    "مشخصاً",
+    "عالم الشهادة",
+    "تعينات مشخصة"
+   ]
+  },
+  {
+   "start": 2725.66,
+   "end": 2743.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“But not for its realization in itself.” Does the natural universal need determinations for its very existence or does it not need determinations? Pay attention to the wording. “Every natural universal needs them for its manifestation, not for its realization in itself.” This is the wording in the last line.",
+   "terms": [
+    "الكلي الطبيعي",
+    "أصل وجوده",
+    "التعينات",
+    "تحققه في نفسه"
+   ]
+  },
+  {
+   "start": 2743.66,
+   "end": 2757.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For its manifestation it needs determination. Does it need it for its very realization? No. But as for the determination, what about its very being a determination? It is dependent. Hence there is no circularity. God willing, we shall return to this passage in greater detail.",
+   "terms": [
+    "ظهوره",
+    "التعين",
+    "أصل تحققه",
+    "الدور"
+   ]
+  },
+  {
+   "start": 2757.66,
+   "end": 2795.68,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}
