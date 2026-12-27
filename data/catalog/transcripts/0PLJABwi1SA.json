@@ -1,0 +1,2518 @@
+{
+ "id": "0PLJABwi1SA",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-26T22:01:54.009411Z",
+ "duration": 2682.14,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.4499095,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T22:01:54.009411Z",
+   "problem": null,
+   "segment_count": 57
+  },
+  {
+   "start": 721.4499095,
+   "end": 1438.9510095,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T22:01:54.009411Z",
+   "problem": null,
+   "segment_count": 59
+  },
+  {
+   "start": 1438.9510095,
+   "end": 2160.657574,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T22:01:54.009411Z",
+   "problem": null,
+   "segment_count": 63
+  },
+  {
+   "start": 2160.657574,
+   "end": 2682.14,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-26T22:01:54.009411Z",
+   "problem": null,
+   "segment_count": 37
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 59.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. And blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 59.0,
+   "end": 63.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 86.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “When it is considered subject to the condition of the universals of things alone, it is the degree of the Name ‘the All-Merciful’ (al-Rahman), the Lord of the First Intellect (al-'aql al-awwal), which is called the Tablet of Divine Decree (lawh al-qada'), the Mother of the Book (umm al-kitab), and the Supreme Pen (al-qalam al-a'la).",
+   "terms": [
+    "كليات الأشياء",
+    "الرحمن",
+    "العقل الأول",
+    "لوح القضاء"
+   ]
+  },
+  {
+   "start": 86.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“When it is considered subject to the condition that the universals (kulliyyat) within it be differentiated, immutable particulars (juz'iyyat), without their being veiled from their universals, it is the degree of the Name ‘the Compassionate’ (al-Rahim), the Lord of the Universal Soul (al-nafs al-kulliyya), which is called the Tablet of Determination (lawh al-qadar). It is the Preserved Tablet (al-lawh al-mahfuz) and the Manifest Book (al-kitab al-mubin).",
+   "terms": [
+    "الكليات",
+    "الرحيم",
+    "النفس الكلية",
+    "لوح القدر"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 149.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“When it is considered subject to the condition that the differentiated forms be changing particulars, it is the degree of the Name ‘the Effacer’ (al-Mahi), ‘the Establisher’ (al-Muthbit), ‘the Bringer of Death’ (al-Mumit), and ‘the Giver of Life’ (al-Muhyi), the Lord of the soul imprinted in the Universal Body (al-jism al-kulli), which is called the Tablet of Effacement and Establishment (lawh al-mahw wa-l-ithbat).”",
+   "terms": [
+    "الصور المفصلة",
+    "الماحي والمثبت",
+    "المميت والمحيي",
+    "لوح المحو والإثبات"
+   ]
+  },
+  {
+   "start": 149.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I pray to God that, God willing, we manage to read this much today. Very well. There are a number of principles here that we referred to yesterday. I shall go over them briefly here.",
+   "terms": [
+    "القواعد"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 189.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first principle is that every degree, mode (sha'n), and aspect of consideration (i'tibar) of this single, individual reality (al-haqiqa al-wahida al-shakhsiyya) is the lord of one of the loci of manifestation (mazahir), whether in divine knowledge or in creation. That is one principle.",
+   "terms": [
+    "المراتب",
+    "الشؤون",
+    "الاعتبارات",
+    "الحقيقة الواحدة الشخصية"
+   ]
+  },
+  {
+   "start": 189.0,
+   "end": 207.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have loci of manifestation, after all. If the brothers recall, we said that loci of manifestation are of two kinds. There are manifestations in divine knowledge, such as the immutable entities (al-a'yan al-thabita), and manifestations of what kind? Concrete, created manifestations, such as the First Intellect, the world of the visible ('alam al-shahada), the imaginal world ('alam al-mithal), and so forth.",
+   "terms": [
+    "مظاهر علمية",
+    "الأعيان الثابتة",
+    "عالم الشهادة",
+    "عالم المثال"
+   ]
+  },
+  {
+   "start": 207.0,
+   "end": 237.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, every mode of this one reality, or, to put it another way, every Name of this reality, is what? What is it? It is the lord of one of the loci of manifestation of this reality.",
+   "terms": [
+    "شأن",
+    "الحقيقة الواحدة",
+    "أسماء",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 237.0,
+   "end": 259.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the Name ‘the All-Merciful’ is the lord of what? Of the immutable entities. Excuse me! The Name ‘the Hidden’ (al-Batin) is the lord of what? The immutable entities. The Name ‘the All-Merciful’ is the lord of what? The lord of the First Intellect.",
+   "terms": [
+    "الرحمن",
+    "الباطن",
+    "الأعيان الثابتة",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 259.0,
+   "end": 279.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Name ‘the Compassionate’ is the lord of what? The Tablet of Determination, or the Preserved Tablet, or the Manifest Tablet, and so on. Is the meaning clear? On this basis, we now come to the consequence of this principle. We touched on it yesterday. I mention it so that the discussion will hang together.",
+   "terms": [
+    "الرحيم",
+    "لوح القدر",
+    "اللوح المحفوظ",
+    "اللوح المبين"
+   ]
+  },
+  {
+   "start": 279.0,
+   "end": 304.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The consequence of this principle is that every locus of manifestation is subject to a lord (marbub). Are all the loci of manifestation subject to a single lord, or does each locus of manifestation have a lord peculiar to it? Yes? Each locus of manifestation has its own particular lord.",
+   "terms": [
+    "مظهر",
+    "مربوب",
+    "رب"
+   ]
+  },
+  {
+   "start": 304.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, this locus of manifestation might be the servant of the Provider (al-Razzaq), while that locus of manifestation is the servant of whom? The All-Merciful. This one would be—this fellow who never pays out—this one would be the servant of the Withholder (al-Qabid), while that one would be the servant of whom? The Bestower (al-Basit). There is no problem with that.",
+   "terms": [
+    "عبد الرزاق",
+    "الرحمن",
+    "القابض",
+    "الباسط"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 339.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Withholding and bestowing (qabd wa-bast), for God is the Withholder and what? The Bestower. Whose servant is 'Izra'il?",
+   "terms": [
+    "قبض وبسط",
+    "قابض",
+    "باسط",
+    "عزرائيل"
+   ]
+  },
+  {
+   "start": 339.0,
+   "end": 342.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Withholder.",
+   "terms": [
+    "القابض"
+   ]
+  },
+  {
+   "start": 342.0,
+   "end": 345.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or the Bringer of Death. No, why? The Bringer of Death.",
+   "terms": [
+    "المميت"
+   ]
+  },
+  {
+   "start": 345.0,
+   "end": 349.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God takes the souls at the time of their death.” [al-Zumar 39:42]",
+   "terms": [
+    "الله",
+    "الأنفس"
+   ]
+  },
+  {
+   "start": 349.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Say, ‘The Angel of Death who has been entrusted with you will take you.’” [al-Sajda 32:11]",
+   "terms": [
+    "ملك الموت"
+   ]
+  },
+  {
+   "start": 353.0,
+   "end": 370.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles it. The Bringer of Death. This angel is a locus of manifestation of what? A locus of manifestation of this Name. And this reveals that the Giver of Life, too, has His own locus of manifestation, just as the Bringer of Death does.",
+   "terms": [
+    "المميت",
+    "الملك",
+    "مظهر",
+    "المحيي"
+   ]
+  },
+  {
+   "start": 370.0,
+   "end": 391.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is that being which is the locus of manifestation of the Giver of Life, which emanates life upon all beings? So pay close attention. Every one of these beings is a locus of manifestation of what? A locus of manifestation of something.",
+   "terms": [
+    "الموجود",
+    "مظهر المحيي",
+    "يفيض الحياة",
+    "الموجودات"
+   ]
+  },
+  {
+   "start": 391.0,
+   "end": 407.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. Now we come to the Seal of the Prophets and Messengers, the Perfect Human Being (al-insan al-kamil). Who is his Lord? Look at the Noble Qur'an. Examine this blessed verse very carefully.",
+   "terms": [
+    "خاتم الأنبياء والمرسلين",
+    "الإنسان الكامل",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 407.0,
+   "end": 416.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And indeed, to your Lord is the ultimate end.” [al-Najm 53:42]",
+   "terms": [
+    "ربك",
+    "المنتهى"
+   ]
+  },
+  {
+   "start": 416.0,
+   "end": 435.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, beyond this ‘your Lord,’ is there yet another lord or is there none? There is none. It does not say, ‘And indeed, to the Lord of the worlds is the ultimate end.’ No! What does it say? ‘Your Lord.’ So he, too, has what? Of course.",
+   "terms": [
+    "ربك",
+    "رب العالمين",
+    "المنتهى"
+   ]
+  },
+  {
+   "start": 435.0,
+   "end": 438.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I enumerate these lords, do not let the following come to mind.",
+   "terms": [
+    "الأرباب"
+   ]
+  },
+  {
+   "start": 438.0,
+   "end": 442.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Are many different lords better, or God, the One, the All-Subduing?” [Yusuf 12:39]",
+   "terms": [
+    "أرباب",
+    "الله الواحد القهار"
+   ]
+  },
+  {
+   "start": 442.0,
+   "end": 449.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No! What I mean is these modes, the modes of the Names and Attributes (al-asma' wa-l-sifat). Do not let your mind wander off in all directions.",
+   "terms": [
+    "الشؤون",
+    "الأسماء والصفات"
+   ]
+  },
+  {
+   "start": 449.0,
+   "end": 455.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And indeed, to your Lord”—what?—“is the ultimate end.” [al-Najm 53:42] Yes.",
+   "terms": [
+    "ربك",
+    "المنتهى"
+   ]
+  },
+  {
+   "start": 455.0,
+   "end": 460.0,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Brief pause and rustling sounds]",
+   "terms": []
+  },
+  {
+   "start": 460.0,
+   "end": 472.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And during part of the night, keep vigil in prayer with it, as a supererogatory act.” [al-Isra' 17:79]",
+   "terms": [
+    "فتهجد به",
+    "نافلة"
+   ]
+  },
+  {
+   "start": 472.0,
+   "end": 485.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, it is not simply ‘a supererogatory act’ (nafila). If only it were simply ‘a supererogatory act’! ‘For you.’ Yes, there is a great difference between ‘a supererogatory act’ and what? ‘For you.’ A great difference.",
+   "terms": [
+    "نافلة",
+    "لك"
+   ]
+  },
+  {
+   "start": 485.0,
+   "end": 490.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And during part of the night, keep vigil in prayer with it, as a supererogatory act.” [al-Isra' 17:79]",
+   "terms": [
+    "فتهجد به",
+    "نافلة"
+   ]
+  },
+  {
+   "start": 490.0,
+   "end": 509.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No! This supererogatory prayer—what sort of supererogatory prayer is it? I perform supererogatory prayers, and you perform supererogatory prayers. Others perform supererogatory prayers, too. But which of these supererogatory prayers brings about the Praiseworthy Station (al-maqam al-mahmud)? Is there any supererogatory prayer that grants us the Praiseworthy Station there? No!",
+   "terms": [
+    "النافلة",
+    "النوافل",
+    "المقام المحمود"
+   ]
+  },
+  {
+   "start": 509.0,
+   "end": 525.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this particular supererogatory prayer of his grant him? Pay close attention. Then you will understand that these Qur'anic expressions are not employed simply as a display of verbal, literary, or grammatical artistry. No, no, no!",
+   "terms": [
+    "النافلة",
+    "التعابير القرآنية",
+    "تفنن لفظي"
+   ]
+  },
+  {
+   "start": 525.0,
+   "end": 534.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He said to him, ‘Submit!’” He said to him, “Submit!” [al-Baqara 2:131]",
+   "terms": [
+    "أسلم"
+   ]
+  },
+  {
+   "start": 534.0,
+   "end": 537.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, to whom is this address directed?",
+   "terms": [
+    "الخطاب"
+   ]
+  },
+  {
+   "start": 537.0,
+   "end": 538.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "To Abraham.",
+   "terms": [
+    "إبراهيم"
+   ]
+  },
+  {
+   "start": 538.0,
+   "end": 541.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when this address was directed to him, was he a prophet or was he not?",
+   "terms": [
+    "نبي"
+   ]
+  },
+  {
+   "start": 541.0,
+   "end": 542.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He was a prophet.",
+   "terms": [
+    "نبي"
+   ]
+  },
+  {
+   "start": 542.0,
+   "end": 546.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He was a prophet. What do you mean, ‘Submit,’ my master? I am a prophet!",
+   "terms": [
+    "نبي",
+    "أسلم"
+   ]
+  },
+  {
+   "start": 546.0,
+   "end": 548.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He said, ‘I have submitted.’” [al-Baqara 2:131]",
+   "terms": [
+    "أسلمت"
+   ]
+  },
+  {
+   "start": 548.0,
+   "end": 554.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This was after he had been commanded to submit (islam), yes?",
+   "terms": [
+    "الإسلام"
+   ]
+  },
+  {
+   "start": 554.0,
+   "end": 557.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He said, ‘I have submitted to the Lord of the worlds.’” [al-Baqara 2:131]",
+   "terms": [
+    "أسلمت",
+    "رب العالمين"
+   ]
+  },
+  {
+   "start": 557.0,
+   "end": 563.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on. There are many examples in the Qur'anic verses. So take a look at yourself. You can do so.",
+   "terms": [
+    "الآيات القرآنية"
+   ]
+  },
+  {
+   "start": 563.0,
+   "end": 565.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, man has insight into himself.” [al-Qiyama 75:14]",
+   "terms": [
+    "الإنسان",
+    "بصيرة"
+   ]
+  },
+  {
+   "start": 565.0,
+   "end": 583.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look and see whose servant you are. Your situation is quite clear. There is no need to go searching all over the place. Look at where you stand. Suppose that wherever you go, you perform a couple of units of prayer (rak'atayn), and you find yourself experiencing a certain inner state, one of those states of the soul.",
+   "terms": [
+    "عبد",
+    "ركعتين",
+    "الحالات النفسانية"
+   ]
+  },
+  {
+   "start": 583.0,
+   "end": 603.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The moment you experience this state of connection, you say, ‘My God, we have gone twenty years now without a house. Please, just one house, God bless you!’ Now, what are you looking for? Whom are you looking for, I mean? Are you looking to be a servant of God? Are you seeking God? Are you seeking the All-Knowing (al-'Alim), the All-Merciful, or are you seeking provision (rizq)? It is quite clear what you are seeking.",
+   "terms": [
+    "حالة الارتباط",
+    "العليم",
+    "الرحمن",
+    "الرزق"
+   ]
+  },
+  {
+   "start": 603.0,
+   "end": 619.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But suppose that, within yourself, when you experience this spiritual state and realize that it is a time for supplication (du'a), a state of brokenness (inkisar)—a person recognizes it, senses what it is, and many narrations emphasize that you should seize this opportunity, this state of brokenness—you find yourself saying to Him,",
+   "terms": [
+    "الحالة المعنوية",
+    "الدعاء",
+    "الانكسار",
+    "روايات"
+   ]
+  },
+  {
+   "start": 619.0,
+   "end": 625.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "My God, grant us success in our studies. Grant us success in acquiring the teachings of the Ahl al-Bayt (the Prophet's household). Grant us success in becoming servants of the school of the Ahl al-Bayt.",
+   "terms": [
+    "معارف أهل البيت",
+    "مدرسة أهل البيت"
+   ]
+  },
+  {
+   "start": 625.0,
+   "end": 636.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is clear which way you are headed. Your mind is not on provision, money, a house, or a car. Those things are nowhere on your mind. Pay close attention to what I am saying.",
+   "terms": [
+    "الرزق"
+   ]
+  },
+  {
+   "start": 636.0,
+   "end": 645.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If he is a pulpit preacher, my dear fellow, he might say, ‘A couple of preaching engagements, three good ones, my God!’ And he is entitled to that. Why shouldn't he? There is no problem with that. But this is the capacity of your vessel.",
+   "terms": [
+    "منبري",
+    "إناؤك"
+   ]
+  },
+  {
+   "start": 645.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He sent down water from the sky, and valleys flowed according to their capacity.” [al-Ra'd 13:17]",
+   "terms": [
+    "أودية",
+    "بقدرها"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 660.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the measure of your capacity. That is your measure. Do not expect to be given any more than that, because what is it that you are seeking? I have mentioned this matter to the brothers on many occasions.",
+   "terms": [
+    "قدرك"
+   ]
+  },
+  {
+   "start": 660.0,
+   "end": 677.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You see many people on the nights of the month of Ramadan, the Nights of Decree (layali al-qadr). A man wants to perform two units of prayer. What is the first thing he looks up about them? How great the reward (thawab) is! If the reward includes all those gardens and wide-eyed houris (hur al-'in) and so on and so forth! But if those things are absent, he has absolutely no interest in those prayers. He pays them no attention.",
+   "terms": [
+    "شهر رمضان",
+    "ليالي القدر",
+    "الثواب",
+    "حور العين"
+   ]
+  },
+  {
+   "start": 677.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So let us return to the discussion. Very well, that was the first principle. The second principle concerns the divine tablets (al-alwah) and books (al-kutub al-ilahiyya).",
+   "terms": [
+    "القاعدة الثانية",
+    "الألواح",
+    "الكتب الإلهية"
+   ]
+  },
+  {
+   "start": 690.0,
+   "end": 707.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A tablet means a book. But a book differs from one instance (misdaq) to another. No! When I speak of a tablet, do I mean this book? No, no. This is an instance of a book, but this is not what ‘book’ itself means. It is one of the instances of a book.",
+   "terms": [
+    "اللوح",
+    "الكتاب",
+    "مصداق",
+    "مصاديق الكتاب"
+   ]
+  },
+  {
+   "start": 707.0,
+   "end": 721.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The divine books, which are referred to as tablets, fall into two categories. A book that contains universal matters…",
+   "terms": [
+    "الكتب الإلهية",
+    "اللوح",
+    "الأمور الكلية"
+   ]
+  },
+  {
+   "start": 721.45,
+   "end": 741.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…and a book that contains particular matters. Yesterday we explained what is meant by universality (kulliyya) and particularity (juz'iyya). What is meant? The undifferentiated and the differentiated (al-mujmal wa-l-mufassal), the simple and the differentiated (al-basit wa-l-mufassal).",
+   "terms": [
+    "الكلية",
+    "الجزئية",
+    "المجمل والمفصل",
+    "البسيط"
+   ]
+  },
+  {
+   "start": 741.45,
+   "end": 766.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus we have a book that we call a universal book, meaning that it contains universal forms (suwar), meanings and matters, in accordance with the plane of existence (nash'a) appropriate to it. And a book that contains what? Particulars. Now come with me to the second category, namely, the books that contain particular matters.",
+   "terms": [
+    "كتاب كلي",
+    "الصور",
+    "المعاني",
+    "النشأة"
+   ]
+  },
+  {
+   "start": 766.45,
+   "end": 784.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These books that contain particular forms and particular knowledge contain either particulars that are fixed or particulars that are what? Variable. Let me give you an example. We gave this example yesterday as well. We said that…",
+   "terms": [
+    "العلم الجزئي",
+    "الجزئي الثابت",
+    "المتغير"
+   ]
+  },
+  {
+   "start": 784.45,
+   "end": 787.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Every soul shall taste death.” [Al 'Imran 3:185]",
+   "terms": [
+    "كل نفس ذائقة الموت"
+   ]
+  },
+  {
+   "start": 787.45,
+   "end": 809.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this a divine decree (qada') that changes or one that does not change? This is one of those decrees that… So where does it belong? On which tablet? On the Tablet of Decree (lawh al-qada'). It is among the decrees that can neither be averted nor altered. No one can possibly be exempted from it, whether a prophet, a non-prophet, a designated successor (wasi), the first, the last, matter, prime matter (hayula). All of them, what?",
+   "terms": [
+    "القضاء",
+    "لوح القضاء",
+    "وصي",
+    "هيولى"
+   ]
+  },
+  {
+   "start": 809.45,
+   "end": 814.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“You will surely die, and they too will surely die.” [al-Zumar 39:30]",
+   "terms": [
+    "إنك ميت وإنهم ميتون"
+   ]
+  },
+  {
+   "start": 814.45,
+   "end": 831.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles it. That is one point. This is inevitable. It is among the decrees that can neither be averted nor altered. But what are the details of this decree that can neither be averted nor altered? Does it have details or does it not? Yes. Zayd's lifespan is fifty years, 'Amr's lifespan is seventy years.",
+   "terms": [
+    "حتم",
+    "القضاء",
+    "زيد",
+    "عمرو"
+   ]
+  },
+  {
+   "start": 831.45,
+   "end": 854.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One man, my dear sir, is performing the night prayer (salat al-layl) at the Ka'ba or in Medina the Illuminated, when he suffers a stroke and is taken to the hospital. The other, my dear sir, is engaged in a forbidden act when he suffers a stroke and is taken where? To the hospital. Both of them, both. Are all these details, all these matters, recorded in a book or are they not? With their conditions and the impediments to their realization.",
+   "terms": [
+    "صلاة الليل",
+    "الكعبة",
+    "المدينة المنورة",
+    "شرائطها وموانعها"
+   ]
+  },
+  {
+   "start": 854.45,
+   "end": 861.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“When their appointed term comes, they can neither bring it forward by an hour nor put it back.” [al-A'raf 7:34]",
+   "terms": [
+    "أجلهم",
+    "يستقدمون",
+    "يستأخرون"
+   ]
+  },
+  {
+   "start": 861.45,
+   "end": 881.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles it. Does this change or does it not? This does not change. Is it universal or particular? Particular. And we have a book of particulars that is susceptible to increase and decrease.",
+   "terms": [
+    "كلي",
+    "جزئي",
+    "الزيادة والنقصان"
+   ]
+  },
+  {
+   "start": 881.45,
+   "end": 904.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This man has fifty years. Yes, if he gives alms, what shall we make those years for him? Fifty-five. We shall make them seventy for him. This man is destined for a bad death. Yes, if he maintains his ties of kinship (silat al-rahim), what sort of death will his be? A good death, a good end, and so on. All these things are recorded. Is that clear now?",
+   "terms": [
+    "تصدق",
+    "وصل رحمه",
+    "ميتة سوء",
+    "عاقبة"
+   ]
+  },
+  {
+   "start": 904.45,
+   "end": 924.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. What are their names? The first, which contains the universal forms, is the Tablet of Decree. The second, which contains the fixed particular forms, is the Tablet of…",
+   "terms": [
+    "الصور الكلية",
+    "لوح القضاء",
+    "الصور الجزئية الثابتة"
+   ]
+  },
+  {
+   "start": 924.45,
+   "end": 925.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The Preserved Tablet?",
+   "terms": [
+    "المحفوظ"
+   ]
+  },
+  {
+   "start": 925.45,
+   "end": 941.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Determination (qadar). Yes, this differs from the terminology you have in mind. The third, which contains particulars susceptible to change, increase and decrease, is which tablet? The Tablet of Effacement and Confirmation (lawh al-mahw wa-l-ithbat). Is that clear now?",
+   "terms": [
+    "القدر",
+    "الجزئيات",
+    "لوح المحو والإثبات"
+   ]
+  },
+  {
+   "start": 941.45,
+   "end": 956.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. With this explanation that these scholars give, with this terminology, come with me now to al-Asfar. God willing, if one day we are granted the opportunity, God Almighty willing, we shall teach this sixth volume of al-Asfar. He says, “And concerning the degrees of His knowledge”—these are the degrees pertaining to His acts…",
+   "terms": [
+    "الأسفار",
+    "مراتب علمه",
+    "المراتب الفعلية"
+   ]
+  },
+  {
+   "start": 956.45,
+   "end": 973.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Concerning providence ('inaya) and decree, which is called the Mother of the Book (Umm al-Kitab), and determination, which is called the Book of Effacement and Confirmation.” Now, is this adequate or inadequate? Is this adequate? A distinction has to be made here.",
+   "terms": [
+    "العناية",
+    "القضاء",
+    "أم الكتاب",
+    "كتاب المحو والإثبات"
+   ]
+  },
+  {
+   "start": 973.45,
+   "end": 993.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Book of Determination is of two kinds. Either it contains fixed particulars, in which case it is the Tablet of Determination (lawh al-qadar), or it contains what sort of particulars? Variable ones. Then what is it? It is the Tablet of Effacement and Confirmation.",
+   "terms": [
+    "كتاب القدر",
+    "جزئيات ثابتة",
+    "لوح القدر",
+    "لوح المحو والإثبات"
+   ]
+  },
+  {
+   "start": 993.45,
+   "end": 1005.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, commit these points to memory well here, so that when we come to Mulla Sadra, we can see how much of what he says accords with the theoretical position and how much runs counter to it. That is why he goes on to say…",
+   "terms": [
+    "ملا صدرا",
+    "المبنى"
+   ]
+  },
+  {
+   "start": 1005.45,
+   "end": 1032.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for decree, in their view it consists in the existence (wujud) of the intelligible forms (al-suwar al-'aqliyya) of all beings, emanating from Him, exalted is He, by way of origination (ibda'), all at once, without time. For in their view these forms are part of the world and among the acts of God whose essences are distinct from His Essence. In our view, however, they are cognitive forms (suwar 'ilmiyya) necessarily concomitant with His Essence, without being made, influenced or acted upon.”",
+   "terms": [
+    "الصور العقلية",
+    "الإبداع",
+    "صور علمية",
+    "الجعل"
+   ]
+  },
+  {
+   "start": 1032.45,
+   "end": 1054.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well, which is the position of the mystics ('urafa'), the first or the second? “It consists in the existence of the intelligible forms of all beings, which are part of the world.” This is the theory of the mystics, because they speak of the First Intellect (al-'aql al-awwal). What is the Tablet of Decree? The First Intellect.",
+   "terms": [
+    "العرفاء",
+    "الصور العقلية",
+    "العقل الأول",
+    "لوح القضاء"
+   ]
+  },
+  {
+   "start": 1054.45,
+   "end": 1068.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In their view these are part of the world, whereas in our view they are cognitive forms necessarily concomitant with His Essence,” meaning that they pertain to the divine domain (al-suq' al-rububi). This is a conflation, my dear sir. They say this too, but that is one thing and this is something else.",
+   "terms": [
+    "صور علمية",
+    "ذاته",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1068.45,
+   "end": 1085.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They too speak of cognitive forms. What are they? Those to which they referred as the Absolutely Hidden (al-batin al-mutlaq), the All-Knowing (al-'Alim). Yes, those belong to the divine domain. But does the First Intellect belong to the divine domain? Well?",
+   "terms": [
+    "الباطن المطلق",
+    "العليم",
+    "الصقع الربوبي",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1085.45,
+   "end": 1101.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, God Almighty willing, once you have studied the Tamhid and, God willing, gone through at least one course on the introduction to the Fusus, when we embark on the sixth volume of al-Asfar, we really shall be able to do what, my dear sir, as we say in Iraqi dialect? Take these things apart, take them apart one by one.",
+   "terms": [
+    "تمهيد",
+    "مقدمة الفصوص",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1101.45,
+   "end": 1123.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where has Mulla Sadra spoken in accordance with the theoretical position, and where has he done what? Contradicted it. For he is relating their statements here, yet these are not their theoretical positions. In any event, we now have the Tablet of Decree, the Tablet of what? The Tablet of Determination, and the Tablet of Effacement and Confirmation. Is everything clear up to this point? That is one principle.",
+   "terms": [
+    "ملا صدرا",
+    "لوح القضاء",
+    "لوح القدر",
+    "لوح المحو والإثبات"
+   ]
+  },
+  {
+   "start": 1123.45,
+   "end": 1148.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another principle is that every higher degree is a treasury (khazina) for what lies below it. Every higher degree is what? A treasury for what lies below it.",
+   "terms": [
+    "مرتبة أعلى",
+    "خزينة"
+   ]
+  },
+  {
+   "start": 1148.45,
+   "end": 1159.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, are the divine treasuries (al-khaza'in al-ilahiyya) one or many? Well? Many. God, exalted is He, says…",
+   "terms": [
+    "الخزائن الإلهية"
+   ]
+  },
+  {
+   "start": 1159.45,
+   "end": 1162.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not a thing…” [al-Hijr 15:21]",
+   "terms": [
+    "وإن من شيء"
+   ]
+  },
+  {
+   "start": 1162.45,
+   "end": 1180.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Anything at all that you can put your finger on. There is no concept more indefinite than “thing.” How many indefinite concepts do we have? The most indefinite of all indefinites (ankar al-nakirat)—mind you, I am not talking about the braying of donkeys! Here we are talking about concepts. [Laughs]",
+   "terms": [
+    "الشيء",
+    "المفهوم",
+    "أنكر النكرات",
+    "صوت الحمير"
+   ]
+  },
+  {
+   "start": 1180.45,
+   "end": 1191.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the most indefinite of all indefinites? Well? The concept of “thing.” You have no indefinite term more indefinite than this one. And what does the verse say?",
+   "terms": [
+    "أنكر النكرات",
+    "مفهوم الشيء",
+    "نكرة"
+   ]
+  },
+  {
+   "start": 1191.45,
+   "end": 1201.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not a thing but that with Us is its treasury”—or “its treasuries”? [al-Hijr 15:21]",
+   "terms": [
+    "خزينته",
+    "خزائنه"
+   ]
+  },
+  {
+   "start": 1201.45,
+   "end": 1202.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Its treasuries.",
+   "terms": [
+    "خزائنه"
+   ]
+  },
+  {
+   "start": 1202.45,
+   "end": 1220.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed. In the plural. And what is the very least number the plural can denote? Two. That is the minimum, the minimum for the plural, my dear sir. Although the verses and the narrations (riwayat) show us that the treasuries are far more numerous than two. Pay close attention.",
+   "terms": [
+    "الجمع",
+    "الآيات",
+    "الروايات",
+    "الخزائن"
+   ]
+  },
+  {
+   "start": 1220.45,
+   "end": 1228.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once things emerge from these treasuries, they are afflicted by the limitation of determination.",
+   "terms": [
+    "الخزائن",
+    "آفة القدر"
+   ]
+  },
+  {
+   "start": 1228.45,
+   "end": 1232.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And We send it down only in a measure…” [al-Hijr 15:21]",
+   "terms": [
+    "وما ننزله إلا بقدر"
+   ]
+  },
+  {
+   "start": 1232.45,
+   "end": 1250.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now? That is, when the lower is compared… Now you can see whether we can derive what these scholars are saying from the verses or whether we cannot. These are verses. I am drawing on the apparent meaning (zuhur) of the Qur'an for you. If you have any doubts about that apparent meaning, tell me, “Sayyid, no, this runs counter to the apparent meaning.”",
+   "terms": [
+    "الأدنى",
+    "الآيات",
+    "ظهور قرآني"
+   ]
+  },
+  {
+   "start": 1250.45,
+   "end": 1269.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whenever a lower degree is compared to the higher one, does that higher degree stand in relation to it as something limited or unlimited? For once it descends, it acquires a measure. Before descending, does it have a measure or is it without measure?",
+   "terms": [
+    "مرتبة دانية",
+    "العالية",
+    "القدر",
+    "النزول"
+   ]
+  },
+  {
+   "start": 1269.45,
+   "end": 1270.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Without measure.",
+   "terms": [
+    "بلا قدر"
+   ]
+  },
+  {
+   "start": 1270.45,
+   "end": 1273.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Without measure. Because the verse says…",
+   "terms": [
+    "بلا قدر"
+   ]
+  },
+  {
+   "start": 1273.45,
+   "end": 1277.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not a thing but that with Us…” “And We do not send it down…” [al-Hijr 15:21]",
+   "terms": [
+    "وإن من شيء",
+    "وما ننزله"
+   ]
+  },
+  {
+   "start": 1277.45,
+   "end": 1298.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when it emerges into the lower degree, what afflicts it? The limitation of determination. That is, before it descended, did that which was at the higher degree have a measure or did it have no measure? Pay very close attention to me. I do not mean that it had no measure. Stay with me. It is not that it had no measure. It did not have this particular measure.",
+   "terms": [
+    "المرتبة الدانية",
+    "آفة القدر",
+    "المرتبة العالية",
+    "القدر"
+   ]
+  },
+  {
+   "start": 1298.45,
+   "end": 1301.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, in relation to what is above it, it might well have what?",
+   "terms": []
+  },
+  {
+   "start": 1301.45,
+   "end": 1302.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It has a measure.",
+   "terms": [
+    "قدر"
+   ]
+  },
+  {
+   "start": 1302.45,
+   "end": 1306.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has a measure. Well said.",
+   "terms": [
+    "قدر"
+   ]
+  },
+  {
+   "start": 1306.45,
+   "end": 1308.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The specific characteristics of this…",
+   "terms": [
+    "خصوصيات"
+   ]
+  },
+  {
+   "start": 1308.45,
+   "end": 1329.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These specific characteristics. Well said. These individuations (ta'ayyunat) are absent. Thus the world of sensible manifestation ('alam al-shahada) is a determination relative to the imaginal world ('alam al-mithal). The imaginal world is a determination relative to which world? To the world of intellect ('alam al-'aql). And the world of intellect, likewise, relative to what? To the world of the immutable entities (al-a'yan al-thabita), or the Absolutely Hidden, and so on.",
+   "terms": [
+    "عالم الشهادة",
+    "عالم المثال",
+    "عالم العقل",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1329.45,
+   "end": 1339.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not a thing but that with Us are its treasuries, and We do not send it down…” [al-Hijr 15:21]",
+   "terms": [
+    "خزائنه",
+    "وما ننزله"
+   ]
+  },
+  {
+   "start": 1339.45,
+   "end": 1348.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. Does that which is in the treasuries change or does it not change? What do you say?",
+   "terms": [
+    "الخزائن"
+   ]
+  },
+  {
+   "start": 1348.45,
+   "end": 1350.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It does not change.",
+   "terms": []
+  },
+  {
+   "start": 1350.45,
+   "end": 1351.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not change? On what evidence?",
+   "terms": [
+    "دليل"
+   ]
+  },
+  {
+   "start": 1351.45,
+   "end": 1352.45,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 1352.45,
+   "end": 1364.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, what do you mean, “its treasuries”? This is a treasury. Put money in a safe, my dear sir, and the amount goes up and down. One day there is a million, another day there is nothing at all. No, certainly not. There is a contextual indication (qarina) in the verse.",
+   "terms": [
+    "خزائنه",
+    "خزينة",
+    "قرينة"
+   ]
+  },
+  {
+   "start": 1364.45,
+   "end": 1372.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not a thing but that with Us are its treasuries.” [al-Hijr 15:21]",
+   "terms": [
+    "عندنا",
+    "خزائنه"
+   ]
+  },
+  {
+   "start": 1372.45,
+   "end": 1379.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“What is with you runs out, but what is with God endures.” [al-Nahl 16:96]",
+   "terms": [
+    "ما عندكم ينفد",
+    "ما عند الله باق"
+   ]
+  },
+  {
+   "start": 1379.45,
+   "end": 1389.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does that which is “with Us” change or does it not change? It endures. It endures, does it not? That is the contextual indication. The contextual indication is the expression “with Us.”",
+   "terms": [
+    "عندنا",
+    "باق",
+    "قرينة"
+   ]
+  },
+  {
+   "start": 1389.45,
+   "end": 1395.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And We send it down only in a”—what?—“known measure.” [al-Hijr 15:21]",
+   "terms": [
+    "بقدر معلوم"
+   ]
+  },
+  {
+   "start": 1395.45,
+   "end": 1412.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on. Very well. Now it seems that I shall not be able to read very much and apply what we have discussed to the passages. I shall simply mention some sources along with some supporting passages.",
+   "terms": [
+    "المصادر",
+    "الشواهد"
+   ]
+  },
+  {
+   "start": 1412.45,
+   "end": 1428.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me to this blessed verse. In the first volume of Kitab al-Tawhid, on page 276, I have a discussion, a content analysis of the blessed verse. Which verse?",
+   "terms": [
+    "كتاب التوحيد",
+    "تحليل مضموني",
+    "الآية المباركة"
+   ]
+  },
+  {
+   "start": 1428.45,
+   "end": 1431.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not a thing but that with Us are its treasuries.” [al-Hijr 15:21]",
+   "terms": [
+    "وإن من شيء",
+    "خزائنه"
+   ]
+  },
+  {
+   "start": 1431.45,
+   "end": 1438.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The wording of the verse. First, “There is not a thing…” [al-Hijr 15:21] Second, “There is not a thing but that with Us are its treasuries.” [al-Hijr 15:21] These, one by one.",
+   "terms": [
+    "نص الآية",
+    "وإن من شيء",
+    "عندنا خزائنه"
+   ]
+  },
+  {
+   "start": 1438.95,
+   "end": 1444.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Third, are those treasuries in our visible world or above this world?",
+   "terms": [
+    "الخزائن",
+    "عالمنا المشهود"
+   ]
+  },
+  {
+   "start": 1444.95,
+   "end": 1449.95,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "Fourth, “And We send it down only in a known measure.” [al-Hijr 15:21]",
+   "terms": [
+    "بقدر معلوم"
+   ]
+  },
+  {
+   "start": 1449.95,
+   "end": 1468.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fifth, is this descent a descent by way of vacating the original position (tajafi), or a descent by way of self-disclosure (tajalli)? In other words, when it descends from the Tablet of Divine Decree (lawh al-qada') to the Tablet of Determination (lawh al-qadar), and from the Tablet of Determination to the Tablet of Effacement and Confirmation (lawh al-mahw wa-l-ithbat), does that mean the Tablet of Divine Decree no longer exists, or does it still exist?",
+   "terms": [
+    "التجافي",
+    "التجلي",
+    "لوح القضاء",
+    "لوح المحو والإثبات"
+   ]
+  },
+  {
+   "start": 1468.95,
+   "end": 1483.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So its descent is not by way of vacating its original position. Rather, by way of what? By way of self-disclosure. There is a detailed discussion of this here. The brothers can consult it in the first volume of al-Tawhid, page 275 onward. Good.",
+   "terms": [
+    "التجافي",
+    "التجلي",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 1483.95,
+   "end": 1503.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The other point concerns the Book of Divine Decree (Kitab al-Qada'). First, as regards the First Intellect (al-'aql al-awwal), we spoke of the First Intellect. Yesterday, did we say that this First Intellect has one name or several names? We said that it has several names.",
+   "terms": [
+    "كتاب القضاء",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1503.95,
+   "end": 1518.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is referred to as the Intellect, sometimes qualified as the First, on the evidence of certain narrations (riwayat) that speak of “the first thing God created.” So which Intellect is it? The First, because it is the first thing God created. What is meant by its being first is that it is the first thing God created.",
+   "terms": [
+    "العقل",
+    "الأول",
+    "الروايات",
+    "أول ما خلق الله"
+   ]
+  },
+  {
+   "start": 1518.95,
+   "end": 1536.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what else might it be called? The Pen (al-qalam). It may also be called the Light (al-nur), and it may be called Water (al-ma'). As for the Light, is there not this well-known, detailed narration that Sayyid al-Tabataba'i transmits in al-Mizan?",
+   "terms": [
+    "القلم",
+    "النور",
+    "الماء",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 1536.95,
+   "end": 1547.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Volume one, page 121, in the commentary on verse 33 of Surat al-Baqara. He says, on the authority of Jabir ibn 'Abd Allah al-Ansari, who said,",
+   "terms": [
+    "السيد الطباطبائي",
+    "سورة البقرة",
+    "جابر بن عبد الله الأنصاري"
+   ]
+  },
+  {
+   "start": 1547.95,
+   "end": 1562.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I said to the Messenger of God, ‘What was the first thing God created?’ He replied, ‘The light of your Prophet, O Jabir. God created it.’”",
+   "terms": [
+    "رسول الله",
+    "نور نبيك",
+    "جابر"
+   ]
+  },
+  {
+   "start": 1562.95,
+   "end": 1576.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, pay close attention. Are we speaking of manifestations in creation (al-mazahir al-khalqiyya) or manifestations in divine knowledge (al-mazahir al-'ilmiyya)? Are we speaking of those in concrete existence ('ayniyya) or those in knowledge? “He created it.” Pay close attention.",
+   "terms": [
+    "المظاهر الخلقية",
+    "المظاهر العلمية",
+    "العينية",
+    "خلقه"
+   ]
+  },
+  {
+   "start": 1576.95,
+   "end": 1584.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “The light of your Prophet, O Jabir. God created it.”",
+   "terms": [
+    "نور نبيك",
+    "جابر"
+   ]
+  },
+  {
+   "start": 1584.95,
+   "end": 1592.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then did this light create every good thing?",
+   "terms": [
+    "النور",
+    "كل خير"
+   ]
+  },
+  {
+   "start": 1592.95,
+   "end": 1597.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then He created from it every good thing.”",
+   "terms": [
+    "خلق منه كل خير"
+   ]
+  },
+  {
+   "start": 1597.95,
+   "end": 1616.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So who is the Creator? God. But with an intermediary (wasita) or without one? And this is an intermediary. Unfortunately, what do some people understand by the intermediary of emanation (wasitat al-fayd)? God created this one, and the second created whom? The third. That is how these statements come about.",
+   "terms": [
+    "الخالق",
+    "الواسطة",
+    "واسطة الفيض"
+   ]
+  },
+  {
+   "start": 1616.95,
+   "end": 1638.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reason is that they have failed to understand what these people are saying. These people do not say that God created the first and then said to the second, to this created being, what did He say to it? “Create for Me that which…” That is not how it is. He created the first, He created the second, He created the third, and He created the fourth. Who created them all? God is the Creator.",
+   "terms": [
+    "المخلوق",
+    "الخالق"
+   ]
+  },
+  {
+   "start": 1638.95,
+   "end": 1641.95,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God is the Creator of all things.” [al-Zumar 39:62]",
+   "terms": [
+    "الله خالق كل شيء"
+   ]
+  },
+  {
+   "start": 1641.95,
+   "end": 1652.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But creation takes two forms. There is creation without an intermediary, which is the light of your Prophet, and creation with what? With an intermediary. Hence the narration says,",
+   "terms": [
+    "الخلق",
+    "نور نبيكم",
+    "الواسطة"
+   ]
+  },
+  {
+   "start": 1652.95,
+   "end": 1664.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then He stationed it before Him in the station of proximity (maqam al-qurb) for as long as God willed. Then He divided it into portions and created the Throne ('arsh) from one portion.”",
+   "terms": [
+    "مقام القرب",
+    "العرش"
+   ]
+  },
+  {
+   "start": 1664.95,
+   "end": 1670.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is the Throne above its station or below its station?",
+   "terms": [
+    "العرش",
+    "مقامه"
+   ]
+  },
+  {
+   "start": 1670.95,
+   "end": 1686.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And the Footstool (kursi) from one portion, and the bearers of the Throne and the inhabitants of the Footstool from one portion. He stationed the fourth portion in the station of love (maqam al-hubb) for as long as He willed. Then He divided it into portions and created the Pen from one portion.”",
+   "terms": [
+    "الكرسي",
+    "حملة العرش",
+    "مقام الحب",
+    "القلم"
+   ]
+  },
+  {
+   "start": 1686.95,
+   "end": 1703.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it becomes clear that this Pen mentioned in the narration is below the station of what? The Footstool. Keep that in mind. This is distinct from the Supreme Pen (al-qalam al-a'la), which is what? The First Intellect. That is why this Pen was qualified. What did it become? The Supreme Pen, because we have many pens, not just one. He says,",
+   "terms": [
+    "القلم",
+    "الكرسي",
+    "القلم الأعلى",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1703.95,
+   "end": 1715.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And the Tablet (lawh) from one portion, and Paradise from one portion. He stationed the fourth portion, then divided it into parts,” until he said, “And He created the angels from one part.”",
+   "terms": [
+    "اللوح",
+    "الجنة",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 1715.95,
+   "end": 1733.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Oh! Now it becomes clear how many intermediaries there are by the time we reach the rank of the angels. How many intermediaries are there between them and the First Intellect? Many. It turns out there are many intermediaries, not just one or two. So it is also perfectly natural that when these angels, on the arc of ascent (qaws al-su'ud), reach a certain station, they say,",
+   "terms": [
+    "الملائكة",
+    "العقل الأول",
+    "وسائط",
+    "قوس الصعود"
+   ]
+  },
+  {
+   "start": 1733.95,
+   "end": 1737.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Were I to draw so much as a fingertip closer,” what would happen? “I would burn up.”",
+   "terms": [
+    "لو دنوت أنملة",
+    "لاحترقت"
+   ]
+  },
+  {
+   "start": 1737.95,
+   "end": 1756.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is it. That is his station. Are these narrations new, or are they in al-Bihar and in the works of al-Saduq? By God, they are all there. Where did we transmit them from? From there, from al-Saduq's al-Tawhid. Where else did we get them from? But when he commented on them, was he able to comment on these meanings or was he unable to do so? He was unable to. Pay close attention.",
+   "terms": [
+    "البحار",
+    "الصدوق",
+    "توحيد الصدوق",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1756.95,
+   "end": 1763.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “And He stationed… Then He created the angels from one part, the sun from one part, and the moon from one part,” until he said,",
+   "terms": [
+    "الملائكة",
+    "الشمس",
+    "القمر"
+   ]
+  },
+  {
+   "start": 1763.95,
+   "end": 1767.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Stay with me here.",
+   "terms": []
+  },
+  {
+   "start": 1767.95,
+   "end": 1770.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then He created the Intellect from one part.”",
+   "terms": [
+    "العقل"
+   ]
+  },
+  {
+   "start": 1770.95,
+   "end": 1788.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God be praised! How far removed is that light of your Prophet from the Intellect! But which Intellect is this? This is the Universal Intellect (al-'aql al-kulli), not the First Intellect. Because we, brothers… By God, I do not know whether to pass over these matters or… I want the picture to become clear to you.",
+   "terms": [
+    "نور نبيكم",
+    "العقل الكلي",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1788.95,
+   "end": 1804.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In their view there is an intellect… Here is a body. This is a body, this is a body, and this is a body. Do we call this a universal body or a particular one? These are particular bodies. They believe there is a body called what? The Universal Body (al-jism al-kulli).",
+   "terms": [
+    "جسم",
+    "أجسام جزئية",
+    "الجسم الكلي"
+   ]
+  },
+  {
+   "start": 1804.95,
+   "end": 1818.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, my body has a soul (nafs). Is it a universal soul or a particular one? A particular one. But does that body also have a soul or does it have no soul? It has a soul called what? The Universal Soul (al-nafs al-kulliyya).",
+   "terms": [
+    "نفس",
+    "جزئية",
+    "النفس الكلية"
+   ]
+  },
+  {
+   "start": 1818.95,
+   "end": 1837.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with me. Come to the first line. He says, “The Lord of the soul imprinted” where? “In the Universal Body.” Do not ask me, “Sayyid, is this correct or incorrect?” My dear fellow, whose premises am I explaining to you? The premises of these thinkers. These are the premises they hold.",
+   "terms": [
+    "النفس المنطبعة",
+    "الجسم الكلي",
+    "مباني القوم"
+   ]
+  },
+  {
+   "start": 1837.95,
+   "end": 1854.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, for them, there are universal souls and what other kind of souls? Particular ones. To put it another way, my brother, do you not have a soul? Does an animal not have a soul? Does a plant not have a soul? Well, he believes that the earth too has a soul. What can I do about it? He says, “I have evidence for it too.” He is not just making an arbitrary assertion.",
+   "terms": [
+    "نفوس كلية",
+    "نفوس جزئية",
+    "الأرض",
+    "نفس"
+   ]
+  },
+  {
+   "start": 1854.95,
+   "end": 1870.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear fellow, on what evidence do you say you have a soul? You say, “There are various effects. At one time you are like this, at another you go down, at another you go up. Sometimes you eat, sometimes you drink, sometimes you sleep, sometimes you move.” He says, “Well, there is the earth right in front of you, sir. Sometimes it sleeps, sometimes it wakes up. Sometimes it gives life to plants, sometimes it does not.”",
+   "terms": [
+    "نفس",
+    "آثار",
+    "الأرض",
+    "النبات"
+   ]
+  },
+  {
+   "start": 1870.95,
+   "end": 1887.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Sometimes it brings forth cold water, sometimes it brings forth hot water.” Well, what more do you want of a soul than these effects? The moon too has a soul. The sun too has a soul. You have assumed that these are what? Inanimate things. And there is no evidence that they are inanimate. Very good.",
+   "terms": [
+    "النفس",
+    "القمر",
+    "الشمس",
+    "جوامد"
+   ]
+  },
+  {
+   "start": 1887.95,
+   "end": 1904.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if this premise holds here, we are going off in another direction, mind you, but one thing really does lead to another and is connected with it. Well, if that is so, stay with me. Do these planets and celestial spheres (aflak) have souls or do they have no souls? They have souls.",
+   "terms": [
+    "المبنى",
+    "الكواكب",
+    "الأفلاك",
+    "نفوس"
+   ]
+  },
+  {
+   "start": 1904.95,
+   "end": 1919.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do these souls have an influence on the natural world ('alam al-tabi'a) or do they have no influence on the natural world? Do they have an influence? Well, at the very least, their effects on the ebb and flow of the tides in the seas are obvious. No one has any doubt about that.",
+   "terms": [
+    "النفوس",
+    "عالم الطبيعة",
+    "الجزر والمد"
+   ]
+  },
+  {
+   "start": 1919.95,
+   "end": 1934.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then on what grounds, sir, do you say that when I want to leave the house, or I want to get married, or conduct a transaction, or sell or buy something, these have no influence? Do you realize that this opens up a very detailed discussion?",
+   "terms": [
+    "معاملة",
+    "تأثير"
+   ]
+  },
+  {
+   "start": 1934.95,
+   "end": 1945.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are also hundreds of narrations that we usually do what with? We throw them against the wall. Do you understand what I am saying?",
+   "terms": [
+    "الروايات",
+    "عرض الحائط"
+   ]
+  },
+  {
+   "start": 1945.95,
+   "end": 1953.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“It is reprehensible (makruh) to marry at such and such a time, for it brings about such and such a consequence. And it is reprehensible to consummate the marriage with a woman on such and such a night, for it brings about such and such a consequence.”",
+   "terms": [
+    "يكره الزواج",
+    "الدخول على المرأة"
+   ]
+  },
+  {
+   "start": 1953.95,
+   "end": 1969.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You say, “Good heavens, what is all this nonsense? Where have they got all this from?” Tell them these things, sir. Put them in someone's hands, even these new people of ours, sir, who call themselves intellectuals, even these turbaned clerics who come to us from abroad, sir. Do you see what I mean? Tell him these things and he says, “What is this nonsense?”",
+   "terms": [
+    "مثقفين",
+    "المعممين"
+   ]
+  },
+  {
+   "start": 1969.95,
+   "end": 1984.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Where is this to be found in medicine? Where have the natural sciences established it?” Well, what can I say to you? I have to bring you to the seminary (hawza), sit you down and explain to you, my dear fellow, by God, I swear by God, that just as you have a soul, these beings too have souls. And they have an influence on the world just as you have an influence.",
+   "terms": [
+    "الطب",
+    "الطبيعيات",
+    "الحوزة",
+    "نفس"
+   ]
+  },
+  {
+   "start": 1984.95,
+   "end": 2000.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sir, consider the influence I have, even though I have a particular soul. Look at the world I am setting ablaze, sir, with the atomic bombs I have made. Am I having an influence on the world or am I not? Look at what we are doing, sir. Look at this atmosphere. Look at what we are doing to it.",
+   "terms": [
+    "نفس جزئية",
+    "القنابل الذرية",
+    "الغلاف الجوي"
+   ]
+  },
+  {
+   "start": 2000.95,
+   "end": 2015.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This astonishing, divinely engineered order, are we affecting it or are we not? But other souls, which are many degrees greater than we are, cannot have an influence? They cannot do anything at all? They can only watch us, sir?",
+   "terms": [
+    "النظام",
+    "نفوس",
+    "مراتب"
+   ]
+  },
+  {
+   "start": 2015.95,
+   "end": 2029.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when you see some of these statements, do not dismiss them by saying, “By God, these are the natural sciences of antiquity, which have now been superseded,” and so on. No, do not speak like that. Certainly, come and investigate the matter philosophically, by demonstration (burhan). Either establish it or what? That is one point. Pay close attention. Before it, too, we have the same thing.",
+   "terms": [
+    "الطبيعيات القديمة",
+    "بحث فلسفي",
+    "برهان"
+   ]
+  },
+  {
+   "start": 2029.95,
+   "end": 2047.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, come with me, “It is the rank of the Name, the Merciful (al-Rahim), the Lord of…” What? What does “the Lord of the Universal Soul” mean? It means that just as you have particular souls, you have what kind of soul?",
+   "terms": [
+    "الاسم الرحيم",
+    "رب النفس الكلية",
+    "نفوس جزئية"
+   ]
+  },
+  {
+   "start": 2047.95,
+   "end": 2060.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as you have particular intellects, are my intellect and yours not particular intellects? What else do you have? A Universal Intellect. Well, you accept that much. Why, when you get to souls, do you refuse to accept it?",
+   "terms": [
+    "عقول جزئية",
+    "عقل كلي",
+    "النفوس"
+   ]
+  },
+  {
+   "start": 2060.95,
+   "end": 2079.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And all of them are immaterial entities (mujarradat), mind you. Do not imagine that the intellect is immaterial and the soul material. What is my own soul? An intellect or a soul? A soul. Is it immaterial or not? So the moment you hear that they are souls, do not let your mind jump to the conclusion that they are what? Material, corporeal things. Absolutely not. These souls are all immaterial.",
+   "terms": [
+    "مجردات",
+    "العقل",
+    "النفس",
+    "مادية جسمانية"
+   ]
+  },
+  {
+   "start": 2079.95,
+   "end": 2088.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At that point you understand this fundamental truth. Do the angels occupy a single rank or do they not occupy a single rank?",
+   "terms": [
+    "الملائكة",
+    "مرتبة"
+   ]
+  },
+  {
+   "start": 2088.95,
+   "end": 2089.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "They do not.",
+   "terms": []
+  },
+  {
+   "start": 2089.95,
+   "end": 2093.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some angels are intellects. What are some other angels?",
+   "terms": [
+    "الملائكة",
+    "عقول"
+   ]
+  },
+  {
+   "start": 2093.95,
+   "end": 2094.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Souls.",
+   "terms": [
+    "نفوس"
+   ]
+  },
+  {
+   "start": 2094.95,
+   "end": 2104.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well said. Some angels are universal souls. That is their rank. Some angels are what kind of souls?",
+   "terms": [
+    "الملائكة",
+    "نفوس كلية",
+    "مرتبتها"
+   ]
+  },
+  {
+   "start": 2104.95,
+   "end": 2105.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Particular ones.",
+   "terms": [
+    "جزئية"
+   ]
+  },
+  {
+   "start": 2105.95,
+   "end": 2108.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Particular ones. And what are they all?",
+   "terms": [
+    "جزئية"
+   ]
+  },
+  {
+   "start": 2108.95,
+   "end": 2109.95,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Immaterial.",
+   "terms": [
+    "مجردة"
+   ]
+  },
+  {
+   "start": 2109.95,
+   "end": 2119.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are all immaterial. Yes, there is no dispute about that. Now, there may be angels… No, no, with a material dimension. That is another discussion.",
+   "terms": [
+    "مجردة",
+    "ملائكة",
+    "بعد مادي"
+   ]
+  },
+  {
+   "start": 2119.95,
+   "end": 2128.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, is it clear? Am I managing to convey the point to the brothers? Is the picture clear? Has it become clear? Good. Until he says, “And He stationed…” Stay with me.",
+   "terms": []
+  },
+  {
+   "start": 2128.95,
+   "end": 2135.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He says, “Then He created the Intellect from one part, and knowledge and forbearance from one part.”",
+   "terms": [
+    "العقل",
+    "العلم",
+    "الحلم"
+   ]
+  },
+  {
+   "start": 2135.95,
+   "end": 2153.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention, for God's sake, so that you understand when I say that the Imamate (imama) we speak of is not the one found in the writings of the theologians (mutakallimun). Some people find this statement difficult to accept. It is not only the followers of the caliphs who fail to understand the Imamate we speak of. Even our own theologians do not know what the Imamate we speak of is.",
+   "terms": [
+    "الإمامة",
+    "المتكلمين",
+    "أتباع الخلفاء",
+    "متكلمينا"
+   ]
+  },
+  {
+   "start": 2153.95,
+   "end": 2155.95,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to the narration. He says,",
+   "terms": [
+    "الرواية"
+   ]
+  },
+  {
+   "start": 2155.95,
+   "end": 2158.95,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And infallibility ('isma) and divine enabling (tawfiq) from one part.”",
+   "terms": [
+    "العصمة",
+    "التوفيق"
+   ]
+  },
+  {
+   "start": 2158.95,
+   "end": 2160.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where, then, is the rank of infallibility?",
+   "terms": [
+    "مرتبة العصمة"
+   ]
+  },
+  {
+   "start": 2160.66,
+   "end": 2182.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How many intermediaries are there between it and the First Intellect (al-'aql al-awwal), the light of your Prophet? And we believe that 'Ali ibn Abi Talib, if he is not within the very light of your Prophet, is at the very least at the rank immediately following it. So when you establish infallibility ('isma) for him, is that his highest degree or his intermediate degree?",
+   "terms": [
+    "العقل الأول",
+    "نور نبيكم",
+    "علي بن أبي طالب",
+    "العصمة"
+   ]
+  },
+  {
+   "start": 2182.66,
+   "end": 2184.66,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "His intermediate degree.",
+   "terms": []
+  },
+  {
+   "start": 2184.66,
+   "end": 2188.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hmm? His intermediate degree.",
+   "terms": []
+  },
+  {
+   "start": 2188.66,
+   "end": 2190.66,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The ranks are higher than that.",
+   "terms": [
+    "المراتب"
+   ]
+  },
+  {
+   "start": 2190.66,
+   "end": 2207.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Much higher than this, much higher than this! Yet some of our theologians (mutakallimun), among the early, intermediate, later and contemporary scholars, still have difficulty deciding whether infallibility is even possible. What an enormous difference there is between the two perspectives!",
+   "terms": [
+    "المتكلمين",
+    "المتقدمين",
+    "المتأخرين",
+    "العصمة"
+   ]
+  },
+  {
+   "start": 2207.66,
+   "end": 2222.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if there is infallibility, is it absolute infallibility or what? Qualified infallibility? He still cannot resolve the problem down here. Can I take him any higher? He says, after mentioning infallibility, and pay attention to where he is going with this, he says,",
+   "terms": [
+    "عصمة مطلقة",
+    "مقيدة"
+   ]
+  },
+  {
+   "start": 2222.66,
+   "end": 2234.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And He established the fourth portion in a station, then He looked upon it,” this fourth portion, “with the gaze of awe, and that light exuded droplets.”",
+   "terms": [
+    "القسم الرابع",
+    "مقام",
+    "الهيبة",
+    "النور"
+   ]
+  },
+  {
+   "start": 2234.66,
+   "end": 2238.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which light? The first thing He created. The first thing He created was the light of your Prophet.",
+   "terms": [
+    "نور نبيكم"
+   ]
+  },
+  {
+   "start": 2238.66,
+   "end": 2256.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“That light exuded droplets, and a hundred and twenty-four thousand drops fell from it. From each drop God created the spirit of a prophet and messenger.”",
+   "terms": [
+    "النور",
+    "روح نبي ورسول"
+   ]
+  },
+  {
+   "start": 2256.66,
+   "end": 2278.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at the distance between where we are, the level at which we are speaking, and the level at which this narration (riwaya) is speaking! Here is an integrated theological perspective on prophethood (nubuwwa), messengership (risala) and the Imamate (imama). This is a single narration. A complete perspective!",
+   "terms": [
+    "الرواية",
+    "النبوة",
+    "الرسالة",
+    "الإمامة"
+   ]
+  },
+  {
+   "start": 2278.66,
+   "end": 2293.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, all the prophets and messengers become manifestations (shu'un) of whom? Hmm? Manifestations of his light (may the most excellent blessings and peace be upon him). Manifestations of his light (may the most excellent blessings and peace be upon him).",
+   "terms": [
+    "الأنبياء والمرسلين",
+    "شأن نوره"
+   ]
+  },
+  {
+   "start": 2293.66,
+   "end": 2300.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "For it says, “That light exuded droplets, and a hundred and twenty-four thousand drops fell from it.”",
+   "terms": [
+    "النور"
+   ]
+  },
+  {
+   "start": 2300.66,
+   "end": 2309.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of those narrations that speak of a hundred and twenty-four thousand. “So God created.” Do not let your mind wander to the idea that the creator was whom? That light!",
+   "terms": [
+    "الروايات",
+    "الخالق",
+    "النور"
+   ]
+  },
+  {
+   "start": 2309.66,
+   "end": 2321.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“So from each drop God created the spirit of a prophet and messenger.”",
+   "terms": [
+    "روح نبي ورسول"
+   ]
+  },
+  {
+   "start": 2321.66,
+   "end": 2340.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The spirits of the prophets. Among these hundred and twenty-four thousand prophets, is one of those spirits the spirit of the Prophet himself, or is it not among them? Yes! Yes, because that light is the universal that is as yet undetermined (al-kulli ghayr al-muta'ayyin),",
+   "terms": [
+    "أرواح الأنبياء",
+    "روح النبي",
+    "النور",
+    "الكلي غير المتعين"
+   ]
+  },
+  {
+   "start": 2340.66,
+   "end": 2353.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whereas his spirit is that which is individually determined (al-muta'ayyin) in relation to whom? The other prophets. So does it include him or does it not? Yes, it includes him. That is why he said,",
+   "terms": [
+    "المتعين",
+    "باقي الأنبياء"
+   ]
+  },
+  {
+   "start": 2353.66,
+   "end": 2367.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I have a time with God in which neither a prophet nor a messenger can encompass me. Neither a prophet sent forth nor a messenger brought near.” Absolutely none.",
+   "terms": [
+    "لي مع الله وقت",
+    "نبي مرسل",
+    "رسول مقرب"
+   ]
+  },
+  {
+   "start": 2367.66,
+   "end": 2381.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said that this negative particle la negates the entire class (nafy al-jins). That means, can even my own self encompass me there, or can it not? Very well, let me open another parenthesis here.",
+   "terms": [
+    "نفي الجنس",
+    "نفسي"
+   ]
+  },
+  {
+   "start": 2381.66,
+   "end": 2385.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Fatima is my spirit that is between my two sides.”",
+   "terms": [
+    "فاطمة",
+    "روحي التي بين جنبي"
+   ]
+  },
+  {
+   "start": 2385.66,
+   "end": 2409.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which spirit? This one or that one? Reflect on that. He says, “So from each drop God created…” If it is this one, well, it has its own station. But if “my spirit that is between my two sides” means which spirit? That universal spirit (al-ruh al-kulliyya). Where, then, would Fatima's station be?",
+   "terms": [
+    "روحي التي بين جنبي",
+    "الروح الكلية",
+    "مقام فاطمة"
+   ]
+  },
+  {
+   "start": 2409.66,
+   "end": 2428.66,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“So from each drop God created the spirit of a prophet and messenger.” Pay close attention. “Then the spirits of the prophets breathed, and from their breaths God created the spirits of the friends of God (awliya'), the martyrs and the righteous.”",
+   "terms": [
+    "أرواح الأنبياء",
+    "الأولياء",
+    "الشهداء",
+    "الصالحين"
+   ]
+  },
+  {
+   "start": 2428.66,
+   "end": 2446.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when you encounter a righteous person, you must know in whose footsteps he walks. This is the expression used by the mystics ('urafa'), the expression used by Muhyi al-Din. What does it mean, “in whose footsteps”? Hmm? Who? No, no. It means which of the prophets has become the intermediary of his existence (wasitat wujudih).",
+   "terms": [
+    "على قدم من",
+    "العرفاء",
+    "محيي الدين",
+    "واسطة وجوده"
+   ]
+  },
+  {
+   "start": 2446.66,
+   "end": 2469.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If… We have hardly read anything today! If Job is the intermediary of his existence, what becomes of this poor fellow? He becomes the gathering place of every affliction and calamity!",
+   "terms": [
+    "أيوب",
+    "واسطة وجوده",
+    "البلايا والمصائب"
+   ]
+  },
+  {
+   "start": 2469.66,
+   "end": 2490.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is Noah, well, that is another case. If it is Abraham, if it is Jonah, it is one of these. For the spirits of whom breathed? Of the prophets. And from their breaths God created what? The spirits of the friends of God, the righteous, the believers, the God-fearing.",
+   "terms": [
+    "نوح",
+    "إبراهيم",
+    "يونس",
+    "أرواح الأولياء"
+   ]
+  },
+  {
+   "start": 2490.66,
+   "end": 2506.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the ones He created. He created them through the intermediary of these spirits. Hence you find the martyrs, the righteous, the God-fearing and the friends of God. In reality, are their moral temperaments, their dispositions, their deeds, their practices and their conduct all the same, or are they diverse?",
+   "terms": [
+    "الشهداء",
+    "الصالحين",
+    "الأتقياء",
+    "الأولياء"
+   ]
+  },
+  {
+   "start": 2506.66,
+   "end": 2522.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what it means to say that this person is after the heart of so-and-so, that person is after the heart of so-and-so, and another is after the heart of so-and-so. Is that statement clear? He says, “I say…” Sayyid al-Tabataba'i comments on this narration. Pay close attention. I am afraid you may imagine, “Come on, this is a narration whose chain of transmission (sanad) is unknown from beginning to end.”",
+   "terms": [
+    "على قلب فلان",
+    "السيد الطباطبائي",
+    "الرواية",
+    "سندها"
+   ]
+  },
+  {
+   "start": 2522.66,
+   "end": 2536.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Its content is utterly strange. It is incompatible with the sensibility of the Ahl al-Bayt (the Prophet's household).” That sort of talk, this new poetry, this modern poetry they recite! He says, “The reports conveying these meanings are numerous and mutually corroborating (mutadafira).”",
+   "terms": [
+    "أهل البيت",
+    "الأخبار",
+    "متضافرة"
+   ]
+  },
+  {
+   "start": 2536.66,
+   "end": 2549.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you survey them with a reflective and discerning eye, you will find in them evidence for what we have previously set forth.” He had presented a discussion earlier. “A further portion of the discussion will follow.”",
+   "terms": [
+    "التأمل",
+    "الإمعان",
+    "شواهد"
+   ]
+  },
+  {
+   "start": 2549.66,
+   "end": 2566.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Beware of dismissing such noble hadiths, transmitted from the very repositories of knowledge and wellsprings of wisdom, as fabrications and delusions of the Sufis (mutasawwifa).” Take care!",
+   "terms": [
+    "الأحاديث الشريفة",
+    "معادن العلم",
+    "منابع الحكمة",
+    "المتصوفة"
+   ]
+  },
+  {
+   "start": 2566.66,
+   "end": 2579.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the very least, if you do not believe it, then do not believe it. But do not make accusations. “For creation has secrets.” Secrets means that there are inner realities (bawatin), unseen things (ghuyub).",
+   "terms": [
+    "الخلقة",
+    "أسرار",
+    "بواطن",
+    "غيوب"
+   ]
+  },
+  {
+   "start": 2579.66,
+   "end": 2594.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now here he says, “These scholars, drawn from the various peoples of humankind, spare no effort…” All they want is to understand the secrets of nature. They have been at it for ten thousand years, and finally they say, “We have learned nothing!” And you want to know the secrets of the unseen (ghayb) and the spiritual dominion (malakut)? How could it be so simple?",
+   "terms": [
+    "العلماء",
+    "أسرار الطبيعة",
+    "الغيب",
+    "الملكوت"
+   ]
+  },
+  {
+   "start": 2594.66,
+   "end": 2610.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Ever since humankind began to spread, whenever one thing became known to them, many unknowns became apparent to them.” The more a human being grows in knowledge, the more he grows in what? Ignorance.",
+   "terms": [
+    "معلوم",
+    "مجاهيل",
+    "العلم",
+    "الجهل"
+   ]
+  },
+  {
+   "start": 2610.66,
+   "end": 2617.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you want to know whether someone is a scholar, look at him when he grows in knowledge. Does he transgress?",
+   "terms": [
+    "عالم",
+    "علما"
+   ]
+  },
+  {
+   "start": 2617.66,
+   "end": 2621.66,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He transgresses when he sees himself as self-sufficient.” [al-'Alaq 96:6–7]",
+   "terms": [
+    "يطغى",
+    "استغنى"
+   ]
+  },
+  {
+   "start": 2621.66,
+   "end": 2631.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This too is a sense of self-sufficiency (istighna'). Self-sufficiency is not confined to wealth. We have taken it to refer to wealth. Yet the transgression engendered by a sense of self-sufficiency through knowledge is beyond comparison with the transgression engendered by wealth.",
+   "terms": [
+    "الاستغناء",
+    "الاستغناء بالعلم",
+    "الطغيان",
+    "المال"
+   ]
+  },
+  {
+   "start": 2631.66,
+   "end": 2644.66,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And this is the world of nature ('alam al-tabi'a), the most confined and the lowliest of worlds. What, then, do you suppose lies beyond it, in the worlds of light and vastness?” The remainder of the discussion will follow. Praise be to God.",
+   "terms": [
+    "عالم الطبيعة",
+    "العوالم",
+    "عوالم النور",
+    "السعة"
+   ]
+  },
+  {
+   "start": 2644.66,
+   "end": 2682.14,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

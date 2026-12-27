@@ -1,0 +1,1872 @@
+{
+ "id": "AgsyKzVwWxI",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-27T06:37:59.412885Z",
+ "duration": 2713.48,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 719.5609865,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T06:37:59.412885Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 719.5609865,
+   "end": 1439.256009,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T06:37:59.412885Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 1439.256009,
+   "end": 2159.30034,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T06:37:59.412885Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2159.30034,
+   "end": 2713.48,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T06:37:59.412885Z",
+   "problem": null,
+   "segment_count": 32
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 64.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 87.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus life, knowledge, power and the other attributes (sifat) are applied to that Essence (dhat) and to the reality (haqiqa) necessarily concomitant with it, insofar as that reality is distinct from it, by way of equivocation (al-ishtirak al-lafzi).”",
+   "terms": [
+    "الذات",
+    "الحقيقة اللازمة لها",
+    "الصفات",
+    "الاشتراك اللفظي"
+   ]
+  },
+  {
+   "start": 87.0,
+   "end": 91.0,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Brief pause]",
+   "terms": []
+  },
+  {
+   "start": 91.0,
+   "end": 118.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion concerned the circumstances in which it is proper to apply these names (asma') and attributes, in which it is proper to apply the attribute of knowledge, the attribute of life, the attribute of power, the attribute of hearing, the attribute of will, and so forth.",
+   "terms": [
+    "الأسماء والصفات",
+    "العلم",
+    "القدرة",
+    "الإرادة"
+   ]
+  },
+  {
+   "start": 118.0,
+   "end": 136.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When it is proper to apply these attributes, they become names, because, as we have mentioned, there is no difference between a name (ism) and an attribute (sifa) except in this particular respect.",
+   "terms": [
+    "الاسم",
+    "الصفة",
+    "اللحاظ"
+   ]
+  },
+  {
+   "start": 136.0,
+   "end": 155.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the difference between “the Living” and “life”? What is the difference between “power” and “the Powerful”? Now, we do not wish to enter into the discussion of what? Of the derivative (mushtaqq), the simple (basit), and so forth. No, no. For now, we are addressing our own subject.",
+   "terms": [
+    "الحي",
+    "الحياة",
+    "المشتق",
+    "البسيط"
+   ]
+  },
+  {
+   "start": 155.0,
+   "end": 174.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The point is that if the attribute is taken simply as an attribute, we say “living” — or rather, “life,” excuse me. We say “power,” for example. But if it is taken together with the Essence, with the Essence in view, what does it become? It becomes “the Powerful.” It becomes a name.",
+   "terms": [
+    "الصفة",
+    "الذات",
+    "القدرة",
+    "القادر"
+   ]
+  },
+  {
+   "start": 174.0,
+   "end": 190.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, when he now says, “Thus life, knowledge, power and the other attributes,” these attributes have a certain application. They are applied when we say, “He possesses power,” or “the Powerful,” insofar as the latter is a name.",
+   "terms": [
+    "الحياة",
+    "العلم",
+    "القدرة",
+    "قادر"
+   ]
+  },
+  {
+   "start": 190.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These attributes and these names, in the context in which they can be applied to the Essence in its absolute oneness (al-dhat al-ahadiyya), with all the determination (ta'ayyun) that these attributes possess — where does that occur? At the station of inclusive unity (wahidiyya).",
+   "terms": [
+    "الذات الأحدية",
+    "التعين",
+    "مقام الواحدية",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 229.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, consider the Essence taken unconditionally as the common basis of division (la bi-shart maqsami), or the Essence taken on condition of the exclusion of all else (bi-shart la), namely, the station of absolute oneness (ahadiyya). We have repeatedly mentioned that these names and attributes, insofar as they are determinations…",
+   "terms": [
+    "اللابشرط المقسمي",
+    "البشرط لا",
+    "مقام الأحدية",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 229.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there any scope for applying them to the Essence taken unconditionally as the common basis of division, that is, the Essence considered in and of itself? Or is there no scope for doing so? There is none. At the level of absolute oneness? There is none. So where does the discussion begin? At the station of inclusive unity.",
+   "terms": [
+    "الذات اللابشرط المقسمي",
+    "مرتبة الأحدية",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 267.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it is at this level that the application of these names and attributes begins. They are not, however, applied insofar as they constitute essential perfection (kamal dhati) and existential perfection (kamal wujudi). Rather, insofar as they constitute what kind of perfection? Perfection pertaining to a name, the perfection of the divine names (al-kamal al-asma'i).",
+   "terms": [
+    "الأسماء والصفات",
+    "كمال ذاتي",
+    "كمال وجودي",
+    "الكمال الأسمائي"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 288.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We raised the following question. When they are applied to this Essence considered in this respect, that is, at the station of inclusive unity, with all its determinations, and when they are applied to something other than it, is this by way of equivocation or by way of what kind of commonality? Univocity (al-ishtirak al-ma'nawi).",
+   "terms": [
+    "مقام الواحدية",
+    "التعينات",
+    "الاشتراك اللفظي",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 288.0,
+   "end": 313.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he states the principle explicitly. Pay close attention. He says that, from one perspective, the application of knowledge, power, life and so forth — from one standpoint, from one perspective, in one respect — the application of knowledge and the other attributes is by way of equivocation.",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "الحياة",
+    "الاشتراك اللفظي"
+   ]
+  },
+  {
+   "start": 313.0,
+   "end": 332.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And from another perspective, it is by way of what? Univocity. So follow along with me. Pay attention here to his words, “Insofar as it,” meaning this reality necessarily concomitant with the Essence.",
+   "terms": [
+    "الاشتراك المعنوي",
+    "الحقيقة اللازمة لها"
+   ]
+  },
+  {
+   "start": 332.0,
+   "end": 355.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Insofar as it is distinct from it,” that is, from the Essence at its level of absolute oneness. In this respect, insofar as it is distinct, how are they applied? What does this phrase “by way of commonality” modify? It modifies “are applied.” They are applied by way of what? Equivocation.",
+   "terms": [
+    "الذات",
+    "المرتبة الأحدية",
+    "مغايرة",
+    "الاشتراك اللفظي"
+   ]
+  },
+  {
+   "start": 355.0,
+   "end": 372.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come with us to the third line. “And insofar as…” On the following page, the third line. “And insofar as all these realities…”",
+   "terms": [
+    "الحقائق"
+   ]
+  },
+  {
+   "start": 372.0,
+   "end": 392.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Their application to them and to that Essence is by way of…” What? Univocity. Is that clear? Now, a question. Keep your minds carefully focused on this. A question.",
+   "terms": [
+    "الذات",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 392.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As a preliminary point, you must understand that the discussion found among the philosophers (hukama') concerns only the concept of existence (wujud). As for the gnostics ('urafa'), what is the scope of their discussion? It is broader. It encompasses existence, knowledge, power, hearing and sight. They treat this question in detail.",
+   "terms": [
+    "الحكماء",
+    "مفهوم الوجود",
+    "العرفاء",
+    "السمع والبصر"
+   ]
+  },
+  {
+   "start": 411.0,
+   "end": 430.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question concerns the application of these expressions to Him, exalted is He, and to what is other than Him, whatever that other may be. It may be relational existence (wujud rabit), an existence wholly distinct from Him (wujud mubayin), a locus of manifestation (mazhar), or a form (sura). That depends on the different theoretical positions. It does not concern us here.",
+   "terms": [
+    "وجودا رابطا",
+    "وجودا مباينا",
+    "مظهرا",
+    "صورة"
+   ]
+  },
+  {
+   "start": 430.0,
+   "end": 448.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ultimately, I can point to what is other than God. Just as God is knowing — and it has become clear at what level this attribute, in its determinate character, belongs — just as He is knowing, I can point to the First Intellect (al-'aql al-awwal) and say what? “It is knowing.”",
+   "terms": [
+    "ما سوى الله",
+    "عالم",
+    "العقل الأول",
+    "التعين"
+   ]
+  },
+  {
+   "start": 448.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And I can point to myself and say what? “I am knowing.” Is the application of this concept to the Necessary Being (al-Wajib), glorified and exalted is He, or to inclusive unity, and to what is other than God, by way of equivocation or by way of what? Univocity.",
+   "terms": [
+    "الواجب",
+    "الواحدية",
+    "الاشتراك اللفظي",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 469.0,
+   "end": 485.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer? He answers in a single sentence. He says that if that other is considered under the description of being distinct from Him, exalted is He, then the application is by way of equivocation.",
+   "terms": [
+    "مغاير له تعالى",
+    "الاشتراك اللفظي"
+   ]
+  },
+  {
+   "start": 485.0,
+   "end": 505.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if it is considered under the description of being not distinct from Him, but one of His self-disclosures (tajalliyat), indeed an existence, indeed one of His loci of manifestation, meaning that it ultimately refers back to Him, then the application is by way of univocity.",
+   "terms": [
+    "تجلي",
+    "تجلياته",
+    "مظاهره",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 505.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To put it another way — pay close attention — to put it another way, when we ask whether the attributes are applied by way of equivocation or by way of univocity, is there multiplicity (kathra) or is there no multiplicity? Well?",
+   "terms": [
+    "إطلاق الصفات",
+    "الاشتراك اللفظي",
+    "الاشتراك المعنوي",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 524.0,
+   "end": 538.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must presuppose multiplicity. Otherwise, if there were no multiplicity, we would have no multiple instances (masadiq) about which to ask whether the expression is equivocal or what? Univocal. It would be a negative proposition by virtue of the absence of its subject. So there is multiplicity.",
+   "terms": [
+    "فرض الكثرة",
+    "مصاديق متعددة",
+    "الاشتراك المعنوي",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 538.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We therefore say that if multiplicity can be traced back to a single reality, then how do application and predication (haml) take place? By way of univocity. But if multiplicity cannot be traced back to a unity (wahda), then what kind of commonality is there? Well? A merely verbal one.",
+   "terms": [
+    "حقيقة واحدة",
+    "الحمل",
+    "الاشتراك المعنوي",
+    "الوحدة"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether this meaning is clear. Now follow along with us so that we can draw on your knowledge of philosophy. You have studied this in al-Nihaya. When we examine existing things (mawjudat), we find two kinds of multiplicity in them.",
+   "terms": [
+    "الفلسفة",
+    "النهاية",
+    "الموجودات",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 592.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Zayd exists. The earth exists. The sky exists. The horse exists. Substance (jawhar) exists. Accident ('arad) exists. Correct or not? In all these cases we are saying, “existent, existent.”",
+   "terms": [
+    "زيد",
+    "موجود",
+    "الجوهر",
+    "العرض"
+   ]
+  },
+  {
+   "start": 592.0,
+   "end": 612.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this one kind of multiplicity, or are there two kinds of multiplicity here? What did you study in Nihayat al-Hikma? Two kinds of multiplicity. One is a multiplicity that can be traced back to a unity, namely, their respective existences. Existent, existent, existent, existent. What is this existence? A single reality.",
+   "terms": [
+    "نهاية الحكمة",
+    "الكثرة",
+    "وجوداتها",
+    "حقيقة واحدة"
+   ]
+  },
+  {
+   "start": 612.0,
+   "end": 628.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The concept of existence is univocal. And what else do we have? Well? The subjects of these propositions, which are quiddities (mahiyyat). Substance, accident. Substances may be a soul (nafs), an intellect ('aql), a body (jism), a corporeal form (sura jismiyya), and so on. Quiddities.",
+   "terms": [
+    "مفهوم الوجود",
+    "ماهيات",
+    "الجواهر",
+    "صورة جسمية"
+   ]
+  },
+  {
+   "start": 628.0,
+   "end": 640.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can quiddities be traced back to a unity or can they not? Well? Are quiddities the source of multiplicity or the source of unity? The source of multiplicity.",
+   "terms": [
+    "الماهيات",
+    "مثار الكثرة",
+    "مثار الوحدة"
+   ]
+  },
+  {
+   "start": 640.0,
+   "end": 658.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, when we consider quiddities, do we have a multiplicity that can be traced back to a unity or one that cannot? It cannot. When we consider existences, we have a multiplicity that can be traced back to what? Well? It can be traced back to a unity.",
+   "terms": [
+    "الماهيات",
+    "الوجودات",
+    "الكثرة",
+    "الوحدة"
+   ]
+  },
+  {
+   "start": 658.0,
+   "end": 675.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once this point is clear, let us return to the subject of our discussion. He says that if you consider these many things to which these attributes are applied insofar as they are distinct — what does “insofar as they are distinct” mean?",
+   "terms": [
+    "الأوصاف",
+    "مغايرة",
+    "الأشياء الكثيرة"
+   ]
+  },
+  {
+   "start": 675.0,
+   "end": 693.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means considering them from the standpoint of how far removed this is from that. This is one thing, that is another thing, and this yet another. Considering them as substance and accident, that is, considering their quiddities. Would predicating knowledge of them and of what is other than them then be equivocal or univocal?",
+   "terms": [
+    "جوهر",
+    "عرض",
+    "ماهياتها",
+    "حمل العلم"
+   ]
+  },
+  {
+   "start": 693.0,
+   "end": 707.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? It would be equivocal. Why? Because quiddities, insofar as they are quiddities, do they have anything in common or do they have nothing in common? They have nothing in common in this respect.",
+   "terms": [
+    "الاشتراك اللفظي",
+    "الماهيات",
+    "جهة اشتراك"
+   ]
+  },
+  {
+   "start": 707.0,
+   "end": 719.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is what he expresses in the words, “Insofar as these realities,” or “this reality, is distinct from it.” Meaning, from what standpoint? From the standpoint that it is other than…",
+   "terms": [
+    "الحقائق",
+    "الحقيقة",
+    "مغايرة لها"
+   ]
+  },
+  {
+   "start": 719.56,
+   "end": 752.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That Essence, considered in terms of something other than existence (wujud), that is, in terms of its quidditative dimension. Now, why is it that, considered in terms of their quidditative dimension, they do not resolve into a unity? Because in some of them knowledge is a substance (jawhar), while in others knowledge is what? An accident ('arad). And what sort of accident is it? A psychic quality (kayf nafsani). And of these substances, some are what kind of substance? Immaterial, while others are material substances, and so on and so forth.",
+   "terms": [
+    "الذات",
+    "الوجود",
+    "جوهر",
+    "كيفاً نفسانياً"
+   ]
+  },
+  {
+   "start": 752.56,
+   "end": 772.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you consider—pay close attention—if you consider their dimension of multiplicity, which does not resolve into that Essence, then the predication of these attributes of them and of the Essence involves what kind of commonality? Equivocity (ishtirak lafzi).",
+   "terms": [
+    "البعد الكثروي",
+    "الذات",
+    "حمل هذه الصفات",
+    "الاشتراك اللفظي"
+   ]
+  },
+  {
+   "start": 772.56,
+   "end": 793.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if you consider this multiplicity in terms of their existences, does it resolve into a unity or does it not? It resolves into a unity. From this standpoint, do we still have substance and accident, or do we no longer have substance and accident? No, what we have is this existence, this existence, this existence and this existence.",
+   "terms": [
+    "الكثرة",
+    "وجوداتها",
+    "وحدة",
+    "جوهر وعرض"
+   ]
+  },
+  {
+   "start": 793.56,
+   "end": 808.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Call them, in the language of the gnostic ('arif), this locus of manifestation (mazhar) and that one. But what are they all? They are all loci of manifestation of this reality. There is thus a multiplicity, but what does it resolve into? It resolves into a unity.",
+   "terms": [
+    "العارف",
+    "المظهر",
+    "الحقيقة",
+    "كثرة"
+   ]
+  },
+  {
+   "start": 808.56,
+   "end": 826.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, when knowledge is predicated of the Essence and of these realities in terms of their existences, that is, in terms of their not being distinct from the Essence, what kind of commonality does the predication involve? It involves univocity (ishtirak ma'nawi).",
+   "terms": [
+    "حمل العلم",
+    "الذات",
+    "عدم مغايرتها",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 826.56,
+   "end": 842.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now? That concludes the first issue. Is the predication of these attributes of the Essence and of what is other than the Essence equivocal or univocal? The answer is that from this standpoint it is equivocal, and from that standpoint it is univocal.",
+   "terms": [
+    "الصفات",
+    "ما سوى الذات",
+    "الاشتراك اللفظي",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 842.56,
+   "end": 861.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second question. We have conceded that, from the second standpoint, it is predicated univocally of all these realities. Well, is it predicated of them by way of gradation (tashkik), or is it predicated of them uniformly (tawatu')? Well?",
+   "terms": [
+    "الحقائق",
+    "الاشتراك المعنوي",
+    "التشكيك",
+    "التواطؤ"
+   ]
+  },
+  {
+   "start": 861.56,
+   "end": 880.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the second issue. Here too he draws a distinction. He says that in some cases it is by way of gradation, and in others by way of what? Uniform predication. Is that clear now? Let us read a little of the text today so that perhaps, God willing, we can finish this chapter today.",
+   "terms": [
+    "التشكيك",
+    "التواطؤ",
+    "الفصل"
+   ]
+  },
+  {
+   "start": 880.56,
+   "end": 899.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus life, knowledge, power and the other attributes.” When? When these attributes are predicated together with their particular determinations (ta'ayyunat).",
+   "terms": [
+    "الحياة",
+    "العلم",
+    "القدرة",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 899.56,
+   "end": 916.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When are these attributes, together with their particular determinations, predicated of the Essence? At which of its levels? The answer is that they are not predicated of the Essence insofar as it is what it is, because there is no determination there.",
+   "terms": [
+    "التعينات",
+    "الذات",
+    "مراتبها",
+    "من حيث هي هي"
+   ]
+  },
+  {
+   "start": 916.56,
+   "end": 933.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are not predicated of the Essence at the level of absolute oneness (ahadiyya), because its determination is that it has no determination. They are predicated of the Essence at what level? At the level of inclusive unity (wahidiyya).",
+   "terms": [
+    "مرتبة الأحدية",
+    "تعينها",
+    "الذات",
+    "مرتبة الواحدية"
+   ]
+  },
+  {
+   "start": 933.56,
+   "end": 959.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let me draw a theological conclusion. When we say that the knowledge we possess and the knowledge that God possesses are predicated of us univocally, at which level do we and God, glorified and exalted is He, share a common meaning? Well?",
+   "terms": [
+    "نتيجة كلامية",
+    "العلم",
+    "الله سبحانه وتعالى",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 959.56,
+   "end": 977.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At which level? Inclusive unity, of course. It is quite clear. Because above inclusive unity, is there knowledge as a determination or is there not? There is none. This is, fundamentally, a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu').",
+   "terms": [
+    "الواحدية",
+    "العلم",
+    "تعين",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 977.56,
+   "end": 993.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It makes no sense for me to say that I share something with Him in what way? By way of univocity. It makes no sense, because there is no knowledge there in the sense of a determination. Yes, there is a perfection, the perfection of knowledge, an essential perfection. Essential perfection is distinct from the perfection of the divine names.",
+   "terms": [
+    "الاشتراك المعنوي",
+    "كمال العلم",
+    "الكمال الذاتي",
+    "الكمال الأسمائي"
+   ]
+  },
+  {
+   "start": 993.56,
+   "end": 1009.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the difference between philosophical inquiry, theological inquiry and what other inquiry? Inquiry in mystical gnosis ('irfan). In philosophical and theological inquiry, when someone says that the concept of knowledge and the concept of power are meanings shared univocally by us and God, what does he mean there by God?",
+   "terms": [
+    "البحث الفلسفي",
+    "البحث الكلامي",
+    "البحث العرفاني",
+    "مشتركات معنوية"
+   ]
+  },
+  {
+   "start": 1009.56,
+   "end": 1029.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The station of the Essence. And here, what do they mean by God? The station of inclusive unity. There is a great difference between these two things. Very well. He says, “Thus life, knowledge, power and the other attributes,” such as speech, will and the like,",
+   "terms": [
+    "مقام الذات",
+    "مقام الواحدية",
+    "الكلام",
+    "الإرادة"
+   ]
+  },
+  {
+   "start": 1029.56,
+   "end": 1048.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“are applied to that Essence.” We have explained that by the Essence he does not mean absolute oneness, as the marginal gloss says. What is meant by the Essence? The station of inclusive unity. “They are applied to that Essence” and to what? “And to what is other than it.”",
+   "terms": [
+    "الذات",
+    "الأحدية",
+    "الحاشية",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1048.56,
+   "end": 1065.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, let what is other than it be whatever it may. “And to what is other than it.” That is what is meant by the phrase “and to the reality necessarily concomitant with it.” What does that mean? To what is other than it. Now, what is other than it consists either of the immutable entities (al-a'yan al-thabita), that is, the loci of manifestation in divine knowledge, or of what? The loci of manifestation in external reality.",
+   "terms": [
+    "ما سواها",
+    "الحقيقة اللازمة",
+    "الأعيان الثابتة",
+    "المظاهر العينية"
+   ]
+  },
+  {
+   "start": 1065.56,
+   "end": 1087.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And to the necessarily concomitant reality, when they are applied insofar as…” This reality—the word “insofar” here explains the reality necessarily concomitant with it. Necessarily concomitant with what? With that Essence at the station of inclusive unity. “Insofar as it,” this necessarily concomitant reality, “insofar as it is distinct from it.”",
+   "terms": [
+    "الحقيقة اللازمة",
+    "مقام الواحدية",
+    "من حيث",
+    "مغايرة لها"
+   ]
+  },
+  {
+   "start": 1087.56,
+   "end": 1103.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So how are they applied? We said that this phrase, “equivocally,” is grammatically connected to what? To “are applied.” “They are applied equivocally.” Here we have the marginal gloss, one of the valuable glosses, number seven.",
+   "terms": [
+    "الإطلاق",
+    "بالاشتراك اللفظي",
+    "تطلق",
+    "الحاشية"
+   ]
+  },
+  {
+   "start": 1103.56,
+   "end": 1128.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “For knowledge in the case of the substantial is knowledge, and in the case of the accident is knowledge, and in the case of the essential is knowledge, and in the case of the accidental…” No, the earlier one was “in the case of the accident.” “And in the case of the accident is knowledge, and in the case of the accidental is knowledge, and so it is with all analogous cases.”",
+   "terms": [
+    "الجوهري",
+    "العرض",
+    "الذاتي",
+    "العرضي"
+   ]
+  },
+  {
+   "start": 1128.56,
+   "end": 1147.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at the examples he gives. What are they? Do they have to do with existence or with quiddities (mahiyyat)? With quiddities. Substance, accident, essential, accidental and so on. Well, does this multiplicity resolve into a unity or does it not? It does not resolve into a unity.",
+   "terms": [
+    "الوجود",
+    "الماهيات",
+    "جوهر وعرض",
+    "ذاتي وعرضي"
+   ]
+  },
+  {
+   "start": 1147.56,
+   "end": 1161.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So here, is knowledge predicated of these things equivocally or univocally? Well? It is predicated equivocally.",
+   "terms": [
+    "حمل العلم",
+    "الاشتراك اللفظي",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 1161.56,
+   "end": 1179.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Equivocally, because…” Look, pay close attention. There he used the expression “and to the reality.” What expression does he use here? Well? “Because these realities.” What has that reality now become? It has become realities.",
+   "terms": [
+    "بالاشتراك اللفظي",
+    "الحقيقة",
+    "هذه الحقائق"
+   ]
+  },
+  {
+   "start": 1179.56,
+   "end": 1199.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because it is considered under the aspect of being distinct, under the aspect of being multiple, under the aspect of being other than God, other than God. “Because these realities…” Read the marginal gloss. What? Is our inquiry concerned with the attributes?",
+   "terms": [
+    "مغايرة",
+    "كثيرة",
+    "سوى الله",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1199.56,
+   "end": 1216.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Or is our inquiry concerned with what is other than Him? Our inquiry concerns the application of the word “knowledge.” Are we asking this question? In the case of God, glorified and exalted is He, is the term “knowledge” applied to His Essence and the term “knowledge” also applied to His attribute? Is that what we are investigating?",
+   "terms": [
+    "الغير",
+    "إطلاق لفظ العلم",
+    "الذات",
+    "صفته"
+   ]
+  },
+  {
+   "start": 1216.56,
+   "end": 1232.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What sense would such an inquiry make in the first place, applying knowledge to His Essence and to His attribute? He does not mean attributes. What does he mean? These realities. Which realities? Those that are other than Him, other than Him. Now, they are either other than Him as loci of manifestation in divine knowledge,",
+   "terms": [
+    "ذاته",
+    "صفته",
+    "الحقائق",
+    "المظاهر العلمية"
+   ]
+  },
+  {
+   "start": 1232.56,
+   "end": 1249.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or other than Him as what sort of loci of manifestation? Well? And what is the evidence for what I am saying? It is that he himself will subsequently explain that among these realities is the intellect ('aql). Is the intellect one of the attributes? Well?",
+   "terms": [
+    "المظاهر",
+    "الحقائق",
+    "العقل",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1249.56,
+   "end": 1268.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And subsequently he says, “And substances in another respect, as in the case of immaterial beings (mujarradat).” So the inquiry does not concern the attributes. What does it concern? The necessarily concomitant realities. And we said, why are they necessarily concomitant? Because every effect is necessarily concomitant with what? With its cause. Every locus of manifestation is necessarily concomitant with what? With that which manifests itself in it, and so on.",
+   "terms": [
+    "جواهر",
+    "المجردات",
+    "الحقائق اللازمة",
+    "معلول"
+   ]
+  },
+  {
+   "start": 1268.56,
+   "end": 1288.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Because these realities are accidents in one respect.” Now, why are they accidents in one respect? He says, consider the objects of knowledge that we possess, you and I. Well? What do we have?",
+   "terms": [
+    "الحقائق",
+    "أعراض",
+    "المعلومات"
+   ]
+  },
+  {
+   "start": 1288.56,
+   "end": 1310.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is knowledge in our case? Well? An accident. Do you yourself not place knowledge under the category (maqula) of what? Quality. And which kind of quality? Well? Under the category of psychic quality. So in our case is knowledge a substance or is it an accident? Well?",
+   "terms": [
+    "العلم",
+    "عرض",
+    "مقولة الكيف",
+    "الكيف النفساني"
+   ]
+  },
+  {
+   "start": 1310.56,
+   "end": 1329.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our case it is an accident. He says, “Because these realities are accidents in one respect, because they…” These accidents. Pay close attention. “Because they…” These accidents. Now, where has the author of the marginal gloss taken this expression here?",
+   "terms": [
+    "عرض",
+    "الحقائق",
+    "الأعراض",
+    "الحاشية"
+   ]
+  },
+  {
+   "start": 1329.56,
+   "end": 1349.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Because he interpreted the realities as the divine attributes, where did he take this discussion? To the divisions of the divine attributes. Accordingly, he divided the names into those that are purely real (haqiqiyya mahda), those that are purely relational (idafiyya mahda), and those that are real and what?",
+   "terms": [
+    "الصفات الإلهية",
+    "الأسماء",
+    "حقيقية محضة",
+    "إضافية محضة"
+   ]
+  },
+  {
+   "start": 1349.56,
+   "end": 1366.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Possessed of a relation. And he entered into that detailed discussion, even though the commentator himself will address that detailed discussion where? In his treatment of His names and attributes, and in truly extensive detail, in detail. This is not the place for that discussion.",
+   "terms": [
+    "ذات إضافة",
+    "الشارح",
+    "أسمائه وصفاته"
+   ]
+  },
+  {
+   "start": 1366.56,
+   "end": 1383.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is he talking about here? “Accidents in one respect.” What does that mean? He wants to give examples of what? Well? Of accidents. He wants to give examples, my brothers, of accidents. Follow along with me a little.",
+   "terms": [
+    "أعراض من وجه",
+    "الأعراض"
+   ]
+  },
+  {
+   "start": 1383.56,
+   "end": 1394.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You know I am not in the mood… Follow along a little. This means that you are not following the discussion with me. Either you are looking at the camera or, I don't know, writing something or whatever. Follow the discussion with me.",
+   "terms": []
+  },
+  {
+   "start": 1394.56,
+   "end": 1418.56,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Because these realities are accidents in one respect, because they…” These realities, these accidents, which are accidents in one respect, “are either a pure relation (idafa mahda),” such as being a knower ('alimiyya), being powerful (qadiriyya), which are what? Abstracted from the thing. These are accidents.",
+   "terms": [
+    "إضافة محضة",
+    "العالمية",
+    "القادرية",
+    "منتزعة من الشيء"
+   ]
+  },
+  {
+   "start": 1418.56,
+   "end": 1439.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Or a real attribute possessing a relation (sifa haqiqiyya dhat idafa).” This… “Or…” I do not know what place it has here.",
+   "terms": [
+    "صفة حقيقية",
+    "ذات إضافة"
+   ]
+  },
+  {
+   "start": 1439.26,
+   "end": 1461.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Or” has no place here. We are not discussing the divisions of the attributes of the Real (al-Haqq) for us to say here, “Or a real attribute, or one possessing a relation,” meaning a real attribute possessing a relation. Although one could also justify that wording, there is no problem. But we are discussing the attributes insofar as they are what? Insofar as they are accidents (a'rad).",
+   "terms": [
+    "صفات الحق",
+    "صفة حقيقية",
+    "ذات إضافة",
+    "الأعراض"
+   ]
+  },
+  {
+   "start": 1461.26,
+   "end": 1486.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. We are not discussing the divisions of God's attributes. He is citing these as examples of what? Of accidents. For he said, “Because they,” meaning these realities, “are either relational, or a real attribute, or a real attribute possessing a relation,” or “a real one possessing a relation.” It makes no difference.",
+   "terms": [
+    "صفات الله",
+    "الحقائق",
+    "إضافية",
+    "صفة حقيقية ذات إضافة"
+   ]
+  },
+  {
+   "start": 1486.26,
+   "end": 1505.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But which aspect of them are we considering now? Their accidental aspect, that is, insofar as they are accidents, not insofar as they are what? Insofar as they are substances (jawahir). So I shall not dwell at length now on examples of purely relational attributes, purely real attributes, and real attributes possessing what? Possessing a relation.",
+   "terms": [
+    "البعد العرضي",
+    "جوهر",
+    "الصفات الإضافية المحضة",
+    "الصفات الحقيقية المحضة"
+   ]
+  },
+  {
+   "start": 1505.26,
+   "end": 1519.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then again, do these real attributes possessing a relation change when the object of knowledge or the object of power changes, or do they remain unchanged? These too admit of subdivisions. Where will we discuss this in detail? In the discussion of the Names and Attributes. We shall discuss it there.",
+   "terms": [
+    "المعلوم",
+    "المقدور",
+    "الأسماء والصفات"
+   ]
+  },
+  {
+   "start": 1519.26,
+   "end": 1542.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, in the first category of these realities, what are these attributes? Accidents. Knowledge ('ilm) is an accident in our case. What about power (qudra)? If one wills, one acts, and if one does not will, one does not act. Well? That too is an accident. It may be present, and it may be what? It may be absent. One is powerless.",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "عرض",
+    "عاجز"
+   ]
+  },
+  {
+   "start": 1542.26,
+   "end": 1562.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first category of realities in which these attributes exist, but in what manner? As accidents. He says, “And substances,” because “these realities are accidents in one respect and substances in another respect.”",
+   "terms": [
+    "الحقائق",
+    "الأعراض",
+    "جواهر"
+   ]
+  },
+  {
+   "start": 1562.26,
+   "end": 1581.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, these realities of which what may be truly predicated? “Knowing, powerful, hearing, seeing, living.” What might be the case with these realities? These attributes may be identical with their very essences, as in the case of the immaterial intellects ('uqul mujarrada).",
+   "terms": [
+    "عالم",
+    "قادر",
+    "عين ذاتها",
+    "العقول المجردة"
+   ]
+  },
+  {
+   "start": 1581.26,
+   "end": 1602.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For in their case, does knowledge take the form of a psychic quality (kayf nafsani), something accidental to them, or is it identical with their very essences? And the intellect is a substance, one of the five substances. For when we divide substance, how do we divide it? What is one of its divisions? Intellect ('aql).",
+   "terms": [
+    "الكيف النفساني",
+    "الجواهر الخمسة",
+    "الجوهر",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1602.26,
+   "end": 1620.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is one of the divisions of substance. And what is knowledge? The very essence of the intellect, intrinsic to it, the very essence of the intellect. So what is knowledge there? A substance. He says, “And substances in another respect, as in the case of immaterial beings, since their knowledge,” that is, the knowledge these substances have, “of themselves is identical with their very essences in one respect.”",
+   "terms": [
+    "ذات العقل",
+    "ذاتي",
+    "المجردات",
+    "عين ذواتها"
+   ]
+  },
+  {
+   "start": 1620.26,
+   "end": 1639.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Naturally, it is identical with their very essences in one respect, because it is not intrinsic to them in the way it is to the Necessary Existent (Wajib al-Wujud), glorified be He, that is, independent of anything else. Rather, it comes from another. This applies not only to knowledge, but also to life and power. “And the same applies to life and power.”",
+   "terms": [
+    "واجب الوجود",
+    "العلم",
+    "الحياة",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 1639.26,
+   "end": 1660.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. Thus knowledge, life, and power are predicated of certain realities, and they are substance and accident. Those very attributes, well, what else are they predicated of? The Necessary Existent. Is He substance and accident, or is He neither substance nor accident?",
+   "terms": [
+    "العلم",
+    "الحياة",
+    "القدرة",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 1660.26,
+   "end": 1686.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we are assuming that these things are identical with His very essence. Is He substance and accident, or is He neither substance nor accident? So this multiplicity (kathra), namely, applying the term to what is neither substance nor accident, to what is substance, and to what is accident, does this multiplicity resolve into a unity (wahda) or does it not? It does not. So are these attributes predicated by way of homonymy (ishtirak lafzi) or by way of shared meaning (ishtirak ma'nawi)? Well? By way of homonymy.",
+   "terms": [
+    "الكثرة",
+    "الوحدة",
+    "الاشتراك اللفظي",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 1686.26,
+   "end": 1706.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And that Essence.” Here again, in the marginal gloss he says, which Essence? Are we discussing absolute oneness (ahadiyya) or the second level? Well? We are discussing inclusive unity (wahidiyya). Brothers, it is right there before you. Our entire discussion concerns “and at the” what? “Second level.” Our discussion here is not at the level of absolute oneness.",
+   "terms": [
+    "الذات",
+    "الحاشية",
+    "الأحدية",
+    "الواحدية"
+   ]
+  },
+  {
+   "start": 1706.26,
+   "end": 1718.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if he had wanted to speak in general terms, he would have said, “And the judgment of reason there is that there is nothing but the Essence in its absolute oneness, and at the level…” That is, that was the first level, and this is the second level.",
+   "terms": [
+    "حكم العقل",
+    "الذات الأحدية",
+    "المرتبة الأولى",
+    "المرتبة الثانية"
+   ]
+  },
+  {
+   "start": 1718.26,
+   "end": 1739.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The reality of this meaning becomes apparent to one to whom it has become apparent that the divine identity (huwiyya ilahiyya) permeates all the substances with which these attributes are identical.” He says that this is clear.",
+   "terms": [
+    "سريان الهوية الإلهية",
+    "الجواهر",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1739.26,
+   "end": 1761.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For we believe that all these levels of immaterial intellects and immaterial souls (nufus mujarrada) are manifestations (mazahir) of what? Manifestations of that Reality. So if knowledge there is identical with its very essence, what will knowledge be here as well? It will be identical with its very essence. And since it is a substance, what will knowledge be? It will be a substance.",
+   "terms": [
+    "العقول المجردة",
+    "النفوس المجردة",
+    "مظاهر",
+    "جوهر"
+   ]
+  },
+  {
+   "start": 1761.26,
+   "end": 1781.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The reality of this meaning becomes apparent.” Which meaning? Pay attention. In “this meaning,” what does this pronoun refer back to? It refers to knowledge having become what? Having become a substance. “The reality of this meaning becomes apparent.” Of course, this is not confined to knowledge. It applies even in the case of accidents. Knowledge has become an accident, knowledge has become a substance. Why?",
+   "terms": [
+    "حقيقة هذا المعنى",
+    "العلم",
+    "جوهر",
+    "الأعراض"
+   ]
+  },
+  {
+   "start": 1781.26,
+   "end": 1804.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because we put our finger on one instance and find an accident here, and we put our finger on another and find a substance here. The assumption is that knowledge here is identical with its very essence. So it will be a substance and it will be an accident. “The reality of this meaning becomes apparent to one to whom it has become apparent that the divine identity permeates all the substances.”",
+   "terms": [
+    "العلم",
+    "عين ذاتها",
+    "سريان الهوية الإلهية",
+    "الجواهر"
+   ]
+  },
+  {
+   "start": 1804.26,
+   "end": 1823.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“All.” By substances he means immaterial beings, all of them. He too says that what is meant is the holy intellects and the sanctified souls, and what he says is entirely sound. Now, what sort of permeation (sarayan)? He says, that is, existence (wujud), the permeation of the original through what? Through the shadow. Or the permeation of what is reflected through what? Through the reflection.",
+   "terms": [
+    "العقول القادسة",
+    "النفوس المقدسة",
+    "الوجود",
+    "سريان الأصل في الظل"
+   ]
+  },
+  {
+   "start": 1823.26,
+   "end": 1842.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have already explained this in detail in connection with manifestations. “With which these attributes are identical.” Identical with those what? With those substances. All of this is when those attributes are predicated of the Essence and of what is other than it precisely insofar as it is other than it. That is, from the standpoint of otherness (mughayara), what sort of sharing is there? Homonymy.",
+   "terms": [
+    "المظاهر",
+    "الجواهر",
+    "حيثية المغايرة",
+    "الاشتراك اللفظي"
+   ]
+  },
+  {
+   "start": 1842.26,
+   "end": 1864.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But “insofar as all these realities…” Which realities? That is, these manifestations, what is other than Him, of which we predicate “knowing,” “knowledge,” “knowing,” “knowing.” “Insofar as all these realities are particular existences (wujudat khassa)…”",
+   "terms": [
+    "الحقائق",
+    "مظاهر",
+    "عالم",
+    "وجودات خاصة"
+   ]
+  },
+  {
+   "start": 1864.26,
+   "end": 1869.26,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause, with sounds of movement]",
+   "terms": []
+  },
+  {
+   "start": 1869.26,
+   "end": 1879.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read the marginal gloss. Are we discussing the realities at the level of inclusive unity or the manifestations of the level of inclusive unity?",
+   "terms": [
+    "الحاشية",
+    "الحقائق",
+    "مرتبة الواحدية",
+    "مظاهر مرتبة الواحدية"
+   ]
+  },
+  {
+   "start": 1879.26,
+   "end": 1898.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What are we discussing? Realities. We said, “other,” “other.” Brother, ask the question. Let us establish what the original question is. The original question is this. When we say “knowing,” we predicate it of Him and of what is other than Him. Who is this other? The manifestations, of course.",
+   "terms": [
+    "الحقائق",
+    "الغير",
+    "عالم",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 1898.26,
+   "end": 1919.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It no longer makes sense here to interpret them as what? As inclusive unity. Because he took the Essence to mean absolute oneness, when he came to the other he had to make it what? Inclusive unity. But given that we took the Essence there to mean what? Inclusive unity, then when we come to the other, what will it be? Its manifestations, these manifestations such as the intellect, the human being, and so forth. In any case…",
+   "terms": [
+    "الذات",
+    "الأحدية",
+    "الواحدية",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 1919.26,
+   "end": 1939.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Insofar as all these realities are particular existences, and the Essence in its absolute oneness is absolute existence (wujud mutlaq)…” Good. Now he wants to establish the connection, or to determine the relationship, between this existence, which is the station of inclusive unity…",
+   "terms": [
+    "وجودات خاصة",
+    "الذات الأحدية",
+    "وجود مطلق",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1939.26,
+   "end": 1964.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, do not say to me, “Sayyid, didn't he use the expression ‘absolute oneness’?” There is no problem, because this station too is one. What I mean is that beyond absolute oneness and beyond inclusive unity, what do we have? The unconditioned Essence (al-dhat la bi-shart), which is present in absolute oneness and present in what? In inclusive unity, present in every instance and present in every mode (sha'n).",
+   "terms": [
+    "الأحدية",
+    "الواحدية",
+    "الذات اللابشرط",
+    "شأن"
+   ]
+  },
+  {
+   "start": 1964.26,
+   "end": 1979.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For we said that it is like the soul (nafs), which is present in the intellect and present in the imagination (khayal), and present in what? For we do not say that these modes are separate, that their distinction is what kind of distinction? A distinction by mutual exclusion (tabayun 'azli).",
+   "terms": [
+    "النفس",
+    "الخيال",
+    "الشؤون",
+    "تباين عزلي"
+   ]
+  },
+  {
+   "start": 1979.26,
+   "end": 1996.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the Essence in its absolute oneness is absolute existence, and the conditioned (muqayyad) is the absolute (mutlaq) with the addition of determination (ta'ayyun)” to what? To the absolute. We have mentioned this repeatedly. What is the difference between the absolute and the conditioned?",
+   "terms": [
+    "الذات الأحدية",
+    "المقيد",
+    "المطلق",
+    "التعين"
+   ]
+  },
+  {
+   "start": 1996.26,
+   "end": 2011.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, in our discussion of the absolute and the conditioned, we said that this absoluteness is all-encompassing absoluteness (itlaq ihati). The absolute is present with the conditioned, but the converse does not hold. It is not the case that the conditioned is present with the absolute.",
+   "terms": [
+    "الإطلاق الإحاطي",
+    "المطلق",
+    "المقيد"
+   ]
+  },
+  {
+   "start": 2011.26,
+   "end": 2031.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. Do these realities resolve into a unity or do they not? Take particular existences, for example, the existence of Zayd, the existence of 'Amr. Do they resolve into one existence or do they not? Yes, one reality. So in what manner are these attributes predicated of the Essence and of these realities? Well? By way of shared meaning.",
+   "terms": [
+    "وجودات خاصة",
+    "حقيقة واحدة",
+    "حمل الصفات",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 2031.26,
+   "end": 2049.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Insofar as all these realities are particular existences, and the Essence in its absolute oneness is absolute existence, and the conditioned is the absolute with the addition of determination to that absolute, and it too,” this conditioned existence, “and it,” meaning the conditioned, “also arises from the self-disclosures (tajalliyat) of that absolute…”",
+   "terms": [
+    "وجودات خاصة",
+    "الذات الأحدية",
+    "التعين",
+    "تجليات"
+   ]
+  },
+  {
+   "start": 2049.26,
+   "end": 2068.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And insofar as…” Where is the predicate of “and insofar as”? “And insofar as these realities are such and such, the application of them will be…” The application of what? The application of the attributes, life, knowledge, power. “Their application to them,” meaning to the realities, “and to the Essence…”",
+   "terms": [
+    "الحقائق",
+    "الحياة",
+    "العلم",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 2068.26,
+   "end": 2088.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“To that Essence” means what? To the station of inclusive unity, not absolute oneness, according to the technical terminology. Do the brothers recall that on some occasions we said that absolute oneness has two technical usages? In one usage it stands in contrast to inclusive unity, and the other usage is what? More general. Even inclusive unity is also called absolute oneness. But that is no longer the technical usage of mystical gnosis ('irfan).",
+   "terms": [
+    "مقام الواحدية",
+    "الأحدية",
+    "اصطلاح",
+    "عرفاني"
+   ]
+  },
+  {
+   "start": 2088.26,
+   "end": 2106.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And to that Essence.” How is it applied? “Their application will be…” This phrase, “by way of shared meaning,” is grammatically connected to what? To “their application.” “And to that Essence by way of shared meaning.”",
+   "terms": [
+    "الذات",
+    "إطلاقها",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 2106.26,
+   "end": 2129.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. Put a comma here, a comma. A question. This is the answer to the second question, namely, the application of knowledge to the Essence, to inclusive unity, to the intellects, and to the souls, considered from the standpoint of multiplicity that resolves into unity. We said that what is shared? The meaning.",
+   "terms": [
+    "الواحدية",
+    "العقول",
+    "النفوس",
+    "الكثرة التي ترجع إلى الوحدة"
+   ]
+  },
+  {
+   "start": 2129.26,
+   "end": 2147.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it by way of uniform predication (tawatu') or by way of gradation (tashkik)? Well? The answer. He says, if you consider a single level, then in what manner is it predicated? Well? By way of uniform predication.",
+   "terms": [
+    "التواطؤ",
+    "التشكيك",
+    "مرتبة واحدة"
+   ]
+  },
+  {
+   "start": 2147.26,
+   "end": 2159.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because does each level have one individual or several individuals? Several individuals. But if you consider a higher level and a lower level, and a still lower one, and a still lower one, then how will these attributes be predicated of them?",
+   "terms": [
+    "أفراد",
+    "مرتبة أعلى",
+    "مرتبة أدنى"
+   ]
+  },
+  {
+   "start": 2159.3,
+   "end": 2178.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of gradation (tashkik). In other words, when you predicate knowledge of the intellects and predicate knowledge of the souls, is this predication by way of gradation or by way of uniform predication (tawatu')? Well? By way of gradation, because there is a higher and a lower. Very good. A higher level and a lower level.",
+   "terms": [
+    "التشكيك",
+    "التواطؤ",
+    "العقول",
+    "النفوس"
+   ]
+  },
+  {
+   "start": 2178.3,
+   "end": 2196.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But now let us turn to what? Well? To the individuals belonging to a single level. The individuals belonging to a single level. Here we have uniform predication. What would be a good example?",
+   "terms": [
+    "أفراد مرتبة واحدة",
+    "التواطؤ"
+   ]
+  },
+  {
+   "start": 2196.3,
+   "end": 2217.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In one case you have knowledge of certainty ('ilm al-yaqin), in another the truth of certainty (haqq al-yaqin), and in another the eye of certainty ('ayn al-yaqin). What is the relationship between these? I mean, is certainty predicated of them by way of gradation or uniformly? By way of gradation. For where does the eye of certainty stand, where does the truth of certainty stand, and where does knowledge of certainty stand? Each is different from the other.",
+   "terms": [
+    "علم اليقين",
+    "حق اليقين",
+    "عين اليقين",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2217.3,
+   "end": 2233.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On another occasion we ask whether this knowledge of certainty is present in you, present in me, present in you as well, and so on. All of it is knowledge of certainty. Is this uniform predication or gradation? Well? This is uniform predication. I wonder whether this point is clear. So pay attention to his wording.",
+   "terms": [
+    "علم اليقين",
+    "التواطؤ",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2233.3,
+   "end": 2258.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “With a common meaning (ishtirak ma'nawi), by way of gradation, and of the individuals of a single species among them, such as certainties (yaqiniyyat)”—meaning knowledge of certainty, for example—“in the case of knowledge.” Well? “Such as certainties in the case of knowledge, for example.”",
+   "terms": [
+    "الاشتراك المعنوي",
+    "التشكيك",
+    "اليقينيات",
+    "علم اليقين"
+   ]
+  },
+  {
+   "start": 2258.3,
+   "end": 2268.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it is not only knowledge. Power, hearing and sight are all like this. So by what manner is it predicated? “It is by way of uniform predication.”",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "السمع",
+    "التواطؤ"
+   ]
+  },
+  {
+   "start": 2268.3,
+   "end": 2269.3,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct question.]",
+   "terms": []
+  },
+  {
+   "start": 2269.3,
+   "end": 2270.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which one?",
+   "terms": []
+  },
+  {
+   "start": 2270.3,
+   "end": 2271.3,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "In uniform predication.",
+   "terms": [
+    "التواطؤ"
+   ]
+  },
+  {
+   "start": 2271.3,
+   "end": 2287.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowledge of certainty does not vary in intensity and weakness. Knowledge of certainty is one hundred percent. Either it is present or it is absent. What you are saying makes no sense then. If one becomes ninety-nine and another one hundred, is the one with ninety-nine at one hundred? Do I call that certainty? No, that is not certainty. That is not knowledge of certainty.",
+   "terms": [
+    "علم اليقين",
+    "الشدة والضعف",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2287.3,
+   "end": 2308.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is knowledge? Well? Is its degree such that it admits the possibility of the contradictory or does it exclude the contradictory? It excludes the contradictory. Does this differ from one person to another? Well? You have knowledge of certainty that the conjunction of contradictories (ijtima' al-naqidayn) is what? Impossible. Does this knowledge of certainty that the conjunction of contradictories is impossible differ between you and me? Never. It is one and the same.",
+   "terms": [
+    "العلم",
+    "النقيض",
+    "اجتماع النقيضين",
+    "علم اليقين"
+   ]
+  },
+  {
+   "start": 2308.3,
+   "end": 2326.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Two plus two equals four. Is my certainty stronger than yours, or is yours stronger than mine? Never. Neither is any less. Faith (iman), indeed, has levels. Why? Because it may be knowledge of certainty, it may be the truth of certainty, and it may be what? The eye of certainty. I wonder whether it is clear now.",
+   "terms": [
+    "الإيمان",
+    "علم اليقين",
+    "حق اليقين",
+    "عين اليقين"
+   ]
+  },
+  {
+   "start": 2326.3,
+   "end": 2346.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when he gave an example—of course, I have seen only our shaykh and teacher, Hasan-Zada (may God preserve him), give the reading “such as certainties” here. Otherwise, my dear sir, all the copies read “such as determinations (ta'ayyunat).” The other copies, apart from this one. All the available copies read “such as determinations.” But determinations make no sense here.",
+   "terms": [
+    "حسن زاده",
+    "اليقينيات",
+    "التعينات",
+    "النسخ"
+   ]
+  },
+  {
+   "start": 2346.3,
+   "end": 2363.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Such as determinations in knowledge” makes no sense except by a strained interpretation. What is intended? Knowledge of certainty, for example. “Such as certainties in the case of knowledge, for example, by way of uniform predication. Thus these realities (haqa'iq)…” Pay close attention. Pay close attention.",
+   "terms": [
+    "التعينات",
+    "علم اليقين",
+    "التواطؤ",
+    "الحقائق"
+   ]
+  },
+  {
+   "start": 2363.3,
+   "end": 2384.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did he call these realities back there? Well? He called them the inseparable attributes (al-sifat al-lazima), did he not? Now see how he explains them to us here. “Thus these realities are in one respect neither substance (jawhar) nor accident ('arad), and they are necessary and eternal. In another respect they are contingent, originated substances.”",
+   "terms": [
+    "الصفات اللازمة",
+    "جوهر",
+    "عرض",
+    "جواهر ممكنة حادثة"
+   ]
+  },
+  {
+   "start": 2384.3,
+   "end": 2399.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, our shaykh, if some of these realities turn out to be contingent, originated substances, are they still inseparable attributes, my dear sir? One cannot interpret the realities as what? He is now explaining what the realities are. What are the realities? Well?",
+   "terms": [
+    "الحقائق",
+    "جواهر ممكنة حادثة",
+    "الصفات اللازمة"
+   ]
+  },
+  {
+   "start": 2399.3,
+   "end": 2419.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In one respect, they are at the station of inclusive unity (wahidiyya), where they are neither substance nor accident. Originated or eternal? Eternal. In another, they are contingent substances that are what? Originated. And in a third respect, what are they? “Accidents dependent on substances.”",
+   "terms": [
+    "مقام الواحدية",
+    "قديم",
+    "حادثة",
+    "أعراض تابعة للجواهر"
+   ]
+  },
+  {
+   "start": 2419.3,
+   "end": 2444.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you consider the aspect of their differentiation in quiddity (mahiyya), which does not resolve into unity, then these attributes are predicated by way of verbal equivocity (ishtirak lafzi). But if they are predicated with regard to their existential aspect, in which multiplicity resolves into unity, then what kind of commonality is there? A commonality of meaning.",
+   "terms": [
+    "التغاير الماهوي",
+    "الاشتراك اللفظي",
+    "البعد الوجودي",
+    "الاشتراك المعنوي"
+   ]
+  },
+  {
+   "start": 2444.3,
+   "end": 2461.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And with this commonality of meaning, if you consider a single species and a single level that has a number of individuals, predication is uniform. But if you consider the multiple levels, that is, those arranged in a vertical hierarchy, then what do we have? Gradation.",
+   "terms": [
+    "الاشتراك المعنوي",
+    "التواطؤ",
+    "الطوليات",
+    "التشكيك"
+   ]
+  },
+  {
+   "start": 2461.3,
+   "end": 2479.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now a question, so that you can appreciate how the gnostic ('arif) thinks, so that you can appreciate whether the gnostic is a philosopher or not. He is speaking the language of philosophy now. In al-Bidaya, al-Nihaya, al-Manzuma, al-Asfar and other works, when you are asked about knowledge…",
+   "terms": [
+    "العارف",
+    "البداية والنهاية",
+    "المنظومة",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 2479.3,
+   "end": 2498.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does knowledge as predicated of us and knowledge as predicated of the Necessary Being (al-Wajib) share a common meaning, or is the term merely equivocal? What do you answer? You have studied this. You answer, “A common meaning. No, it is a common meaning.” Well, in light of this detailed distinction, is that answer correct or incorrect? A distinction must be made.",
+   "terms": [
+    "العلم",
+    "الواجب",
+    "اشتراك معنوي",
+    "اشتراك لفظي"
+   ]
+  },
+  {
+   "start": 2498.3,
+   "end": 2519.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are you considering the aspect of multiplicity that does not resolve into unity, or the aspect of multiplicity that resolves into unity? And if you are considering the aspect that resolves into unity, are you looking at one level and one species, or are you looking at what? At multiple levels arranged vertically and differing in what? Differing in their degrees of existence (wujud). Which of these do you mean?",
+   "terms": [
+    "الكثرة",
+    "الوحدة",
+    "مرتبة واحدة",
+    "درجاتها الوجودية"
+   ]
+  },
+  {
+   "start": 2519.3,
+   "end": 2533.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the first standpoint there is verbal equivocity, no commonality of meaning. From the second standpoint there is a commonality of meaning. Then, within that commonality of meaning, from one standpoint predication is uniform, while from another it is what? Graded.",
+   "terms": [
+    "اشتراك لفظي",
+    "اشتراك معنوي",
+    "تواطؤ",
+    "مشكك"
+   ]
+  },
+  {
+   "start": 2533.3,
+   "end": 2556.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And at other times, accidents dependent on substances. Whoever glimpses the reality of what has been mentioned and to whom the various standpoints become apparent”—which we have explained in detail—“is then freed from doubts.” He no longer gropes about, confuses things, or applies the judgment pertaining to some of them to others. “He is freed from doubts and misgivings, and God is the Guide.”",
+   "terms": [
+    "أعراض تابعة للجواهر",
+    "وجوه الاعتبارات",
+    "الشكوك والشبهات",
+    "والله الهادي"
+   ]
+  },
+  {
+   "start": 2556.3,
+   "end": 2572.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This concludes, praise be to God Most High, our discussion of the first of these fundamental chapters in this introduction. It concerns establishing the individual unity of existence (wahdat al-wujud al-shakhsiyya) and what follows from it.",
+   "terms": [
+    "الفصل الأول",
+    "المقدمة",
+    "وحدة الوجود الشخصية"
+   ]
+  },
+  {
+   "start": 2572.3,
+   "end": 2589.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God Most High willing, beginning with the next lesson, we shall move on to what? Well? To the second chapter. What is the second chapter about? To which station does it relate? I mean, to which level? The levels of inclusive unity. Very good. Our discussion of the unconditioned as the basis of division (al-la bi-shart al-maqsami)…",
+   "terms": [
+    "الفصل الثاني",
+    "مراتب الواحدية",
+    "اللا بشرط المقسمي"
+   ]
+  },
+  {
+   "start": 2589.3,
+   "end": 2609.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion of absolute oneness (ahadiyya) is over. Where do we want to go now? Well? Where do we want to go? We enter the discussion of inclusive unity, which is the discussion of the station of the Names. In the third chapter, where shall we go? Well? Into the immutable entities (al-a'yan al-thabita). What does that mean? It means the manifestations (mazahir) of the Names.",
+   "terms": [
+    "الأحدية",
+    "الواحدية",
+    "الأعيان الثابتة",
+    "مظاهر الأسماء"
+   ]
+  },
+  {
+   "start": 2609.3,
+   "end": 2628.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. Do you see how the discussion proceeds in a logical sequence or not? Well? Once we finished with this reality, where did we arrive? At the station of inclusive unity. My brothers, what were these people, in truth, before they were gnostics? Philosophers. That is to say, they speak in accordance with established criteria.",
+   "terms": [
+    "مقام الواحدية",
+    "عرفاء",
+    "فلاسفة",
+    "الموازين"
+   ]
+  },
+  {
+   "start": 2628.3,
+   "end": 2642.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But because we do not know their complete system, we imagine that they are just uttering a collection of scattered pieces of information here and there. That is not how the matter stands. On the immutable entities. Do you see how it works?",
+   "terms": [
+    "المنظومة الكاملة",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 2642.3,
+   "end": 2658.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After that comes “On Substance and Accident According to the Method of the People of…” This is a parenthetical discussion. Then in the fifth chapter comes “An Exposition of the Universal Worlds.” In other words, we have moved from the divine realm (al-suq' al-rububi) to what? Well? To the concrete manifestations (al-mazahir al-'ayniyya).",
+   "terms": [
+    "الجوهر والعرض",
+    "العوالم الكلية",
+    "الصقع الربوبي",
+    "المظاهر العينية"
+   ]
+  },
+  {
+   "start": 2658.3,
+   "end": 2674.3,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here we shall enter into the discussion of the intellect ('aql), the discussion of the imaginal realm (mithal), the world of sense perception ('alam al-shahada), and so forth. Then after this he goes into detail. He says, “On the Imaginal World.” Then what? “On the Form of the Perfect Human Being (al-insan al-kamil),” and so on. And praise be to God, Lord of the worlds.",
+   "terms": [
+    "العقل",
+    "عالم الشهادة",
+    "العالم المثالي",
+    "الإنسان الكامل"
+   ]
+  },
+  {
+   "start": 2674.3,
+   "end": 2713.48,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting.]",
+   "terms": []
+  }
+ ]
+}
