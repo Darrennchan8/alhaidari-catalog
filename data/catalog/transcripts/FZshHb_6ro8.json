@@ -1,0 +1,1965 @@
+{
+ "id": "FZshHb_6ro8",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-27T20:56:53.152527Z",
+ "duration": 2761.22,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 714.387154,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T20:56:53.152527Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 714.387154,
+   "end": 1433.1903855,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T20:56:53.152527Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 1433.1903855,
+   "end": 2152.8657255,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T20:56:53.152527Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 2152.8657255,
+   "end": 2761.22,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-27T20:56:53.152527Z",
+   "problem": null,
+   "segment_count": 32
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 57.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 57.0,
+   "end": 60.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“His hearing consists in His self-disclosure (tajalli) through His knowledge of the reality of essential speech (al-kalam al-dhati) at the station of the gathering of gathering (jam‘ al-jam‘), and of the entities (a‘yan) at the two stations of gathering and differentiation, outwardly and inwardly, otherwise than by way of direct witnessing (shuhud).”",
+   "terms": [
+    "التجلي",
+    "الكلام الذاتي",
+    "جمع الجمع",
+    "الشهود"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 109.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before I embark upon explaining what is meant by these three blessed names, particularly with respect to hearing and sight, which the narrations (riwayat) have established beyond any doubt to be attributes of the Essence (sifat dhatiyya), consider the expressions they use.",
+   "terms": [
+    "السمع",
+    "البصر",
+    "الروايات",
+    "الصفات الذاتية"
+   ]
+  },
+  {
+   "start": 109.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He was hearing, or All-Hearing, when there was nothing to be heard, and All-Seeing when there was nothing to be seen,” just as they say, “He was knowing when there was nothing to be known.”",
+   "terms": [
+    "سامع",
+    "سميع",
+    "بصير",
+    "عالم"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 152.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, if we were left to what the principles of the philosophers (hukama’) entail, hearing and sight would both be reducible to knowledge (‘ilm) and would constitute two branches of knowledge. Thus, hearing has been defined as knowledge of audible things, and sight as knowledge of what? Of visible things.",
+   "terms": [
+    "الحكماء",
+    "العلم",
+    "المسموعات",
+    "المبصرات"
+   ]
+  },
+  {
+   "start": 152.0,
+   "end": 169.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this accords with the prevailing position among the philosophers. As for the position of the Master of Illumination (Shaykh al-Ishraq), to what did he reduce knowledge? To sight. He did not reduce sight to knowledge.",
+   "terms": [
+    "الحكماء",
+    "شيخ الإشراق",
+    "العلم",
+    "البصر"
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 189.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In any event, when Sayyid al-Tabataba'i comes to hearing and sight in Nihayat al-Hikma, he says, “If you object that this also applies to hearing and sight, for they are two aspects of knowledge, even though they have been singled out...”",
+   "terms": [
+    "السيد الطباطبائي",
+    "نهاية الحكمة",
+    "السمع",
+    "البصر"
+   ]
+  },
+  {
+   "start": 189.0,
+   "end": 213.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They have been singled out from power, singled out from power, and counted as two attributes...” Excuse me, “They have been singled out from knowledge and counted as two attributes among” what attributes? “The attributes of the Essence. I reply that this is because they occur in the Book and the Sunna.”",
+   "terms": [
+    "القدرة",
+    "العلم",
+    "الصفات الذاتية",
+    "الكتاب والسنة"
+   ]
+  },
+  {
+   "start": 213.0,
+   "end": 230.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sayyid al-Tabataba'i says that if we were left to the implications of the primary principles of philosophy (hikma), we would have to regard hearing and sight as derivatives of what? Of knowledge. But given that the narrations have singled them out...",
+   "terms": [
+    "السيد الطباطبائي",
+    "الحكمة",
+    "العلم",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 230.0,
+   "end": 254.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this statement is open to considerable objection. For if a rational principle makes hearing and sight branches of knowledge, can a principle derived from transmitted sources overturn that rational principle or can it not? Well? It cannot. We must therefore find an interpretation of these narrations that accords with those rational principles. God willing, we shall discuss this in due course.",
+   "terms": [
+    "القاعدة العقلية",
+    "القاعدة النقلية",
+    "الروايات",
+    "العلم"
+   ]
+  },
+  {
+   "start": 254.0,
+   "end": 272.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But before I embark upon the discussion of hearing and sight, as well as speech, I would like to draw attention to certain matters relating to the discussion of attributes. First, all the brothers must understand that it is the attributes that admit of division, not the names.",
+   "terms": [
+    "السمع",
+    "البصر",
+    "الكلام",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 272.0,
+   "end": 293.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a fundamental point. Pay close attention to it, my brothers. For we find in the books of the gnostics (‘urafa’), in the books of the philosophers, and in the books of the theologians (mutakallimun) that they say what? They say that the names are either this, or that, or something else.",
+   "terms": [
+    "العرفاء",
+    "الفلاسفة",
+    "المتكلمين",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 293.0,
+   "end": 311.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To what do they apply these divisions? They apply them to the names. This is also what we find in al-Qaysari's wording later on. Pay close attention. He will say there, on page 68, and note the wording, “The names, too, are divided.” This means that the attributes are divided, and the names, too.",
+   "terms": [
+    "القيصري",
+    "الأسماء",
+    "الصفات",
+    "التقسيمات"
+   ]
+  },
+  {
+   "start": 311.0,
+   "end": 331.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this expression “too” mean? It means that the division of the names stands on the same footing as the division of what? Of the attributes. In other words, first there is a division of the attributes, and second a division of what? Of the names. Is this conception correct or incorrect? Pay close attention.",
+   "terms": [
+    "انقسام الأسماء",
+    "الصفات",
+    "تقسيم الأسماء"
+   ]
+  },
+  {
+   "start": 331.0,
+   "end": 351.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that it is absolutely impossible, in any way whatsoever, for us to have divisions of the attributes. Excuse me, divisions of the names. It is impossible. Why? Come along with me and let us define the name (ism) in its technical sense. What is it?",
+   "terms": [
+    "الصفات",
+    "الأسماء",
+    "الاسم اصطلاحا"
+   ]
+  },
+  {
+   "start": 351.0,
+   "end": 369.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? In technical usage, the name is the Essence (dhat) determined by a particular determination (ta‘ayyun). So if the names are multiple, what necessarily follows?",
+   "terms": [
+    "الاسم",
+    "الذات",
+    "تعين خاص",
+    "تعدد الأسماء"
+   ]
+  },
+  {
+   "start": 369.0,
+   "end": 370.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Multiplicity of the Essence.",
+   "terms": [
+    "تعدد الذات"
+   ]
+  },
+  {
+   "start": 370.0,
+   "end": 371.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What?",
+   "terms": []
+  },
+  {
+   "start": 371.0,
+   "end": 372.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Multiplicity of the Essence.",
+   "terms": [
+    "تعدد الذات"
+   ]
+  },
+  {
+   "start": 372.0,
+   "end": 394.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Multiplicity of the Essence? Is multiplicity of the Essence conceivable? Or have we repeatedly said that reality is what? One. That the Essence is one and admits of no multiplicity. Unless you come back and say, “We only say that the names are divided by virtue of the division of what?”",
+   "terms": [
+    "تعدد الذات",
+    "الحقيقة",
+    "الذات",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 394.0,
+   "end": 411.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of the attributes! Now, is this a description in terms of the condition of the thing described itself, or of something related to the thing described? It concerns something related to the thing described. And that is precisely our claim, namely that division in reality pertains only to what? To the determinations, which we designate by what term? Attributes.",
+   "terms": [
+    "الصفات",
+    "الموصوف",
+    "متعلق الموصوف",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 411.0,
+   "end": 430.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, the names, which are the Essence together with a determination, together with a self-disclosure, do these have divisions or do they have none? They have none. So this customary way of speaking, which occurs in their writings and in the words of the brothers who study and teach...",
+   "terms": [
+    "الأسماء",
+    "الذات",
+    "تعين",
+    "تجل"
+   ]
+  },
+  {
+   "start": 430.0,
+   "end": 451.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That the names are divided and the attributes are divided, in light of this explanation, is unsound. The correct position is that the attributes are divided. As for the names, what of them? They are not divided, except on one account. What account? The one we mentioned, that the term “name” may be applied to an attribute.",
+   "terms": [
+    "الأسماء",
+    "الصفات",
+    "الصفة",
+    "الاسم"
+   ]
+  },
+  {
+   "start": 451.0,
+   "end": 471.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall that in a previous discussion, on page 65, he said, “The term ‘name’ may also be used for the attribute.” So when we say that the names are divided, what is really being divided? Well? The attributes are divided.",
+   "terms": [
+    "الاسم",
+    "الصفة",
+    "الأسماء",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 471.0,
+   "end": 495.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So up to this point, pay close attention, up to this point he has been dividing the attributes. First, into what kinds of attributes did he divide them? Follow along with me. Into affirmative and negative attributes (ijabiyya and salbiyya). Correct or not? On page 61 he said, “The attributes are either affirmative or negative.”",
+   "terms": [
+    "الصفات",
+    "إيجابية",
+    "سلبية"
+   ]
+  },
+  {
+   "start": 495.0,
+   "end": 510.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, after that, he said in the fourth line of page 63, “Multiple, mutually opposed attributes.” These are what we referred to as attributes of beauty (jamaliyya) and attributes of majesty (jalaliyya). This is the second division.",
+   "terms": [
+    "صفات متعددة متقابلة",
+    "جمالية",
+    "جلالية"
+   ]
+  },
+  {
+   "start": 510.0,
+   "end": 529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he came to page 66 and said, “The attributes are divided into those that possess comprehensiveness (hita) and those that do not.” This is the third division. Then he went on to say, “The names, too, are divided.”",
+   "terms": [
+    "الصفات",
+    "الحيطة",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 529.0,
+   "end": 551.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, is this sequence logical or illogical? Well? This is no longer correct, because it gives the impression that we have attributes that are divided, and we have names that are what? Divided. Yet the actual state of affairs has become clear. The names have become multiple only because of the multiplicity of what? The multiplicity of the attributes.",
+   "terms": [
+    "الصفات",
+    "الأسماء",
+    "تكثر الأسماء",
+    "تكثر الصفات"
+   ]
+  },
+  {
+   "start": 551.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it makes no sense to place the division of the names on the same footing as what division? The division of the attributes. That makes no sense. From here we must go on to understand what is meant by a name of the Essence (ism dhat), a name of an act (ism fi‘l), and a name of an attribute (ism sifa).",
+   "terms": [
+    "تقسيم الأسماء",
+    "اسم ذات",
+    "اسم فعل",
+    "اسم صفة"
+   ]
+  },
+  {
+   "start": 570.0,
+   "end": 590.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Notice that later, on page 69, he will say, “And they are divided,” meaning the names. He said, “The names are divided,” and “They,” meaning the names, “are also divided, according to another form of division, into names of the Essence, names of the attributes, and names of” what? “Names of the acts.”",
+   "terms": [
+    "الأسماء",
+    "أسماء الذات",
+    "أسماء الصفات",
+    "أسماء الأفعال"
+   ]
+  },
+  {
+   "start": 590.0,
+   "end": 605.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We must now understand this, because we have traced all the divisions back to what? Well? To the attributes. So what does a name of an attribute mean? Does it mean an attribute of an attribute? What does that mean? I wonder, are these issues clear?",
+   "terms": [
+    "التقسيمات",
+    "الصفات",
+    "اسم صفة",
+    "صفة صفة"
+   ]
+  },
+  {
+   "start": 605.0,
+   "end": 626.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My brothers, my dear brothers, rest assured that you will not find this written down anywhere. Perhaps it is in the hearts of men, I do not know. These discussions that I am presenting to you, at least some of them, are not to be found in a book that you can consult tomorrow and say, “I shall read such-and-such a book, such-and-such a commentary, and it will become clear, or listen to such-and-such a cassette and it will become clear.”",
+   "terms": [
+    "شرح"
+   ]
+  },
+  {
+   "start": 626.0,
+   "end": 643.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if they are to be found, they are scattered about, and at this stage you cannot assimilate them as you should. In any event, let me return to the subject at hand. That is one discussion. The second discussion on which we ought to dwell...",
+   "terms": []
+  },
+  {
+   "start": 643.0,
+   "end": 662.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So from now on, whenever we make a division, throughout the discussion, what must be the subject of our division (maqsam)? The attribute. And if we make the name the subject of division, in what respect? Well? In respect of the attribute, not in respect of the name in the sense used in mystical gnosis (‘irfan), namely the Essence considered in relation to, or together with, a particular determination. That is not the case. This is the first point.",
+   "terms": [
+    "المقسم",
+    "الصفة",
+    "الاسم العرفاني",
+    "تعين خاص"
+   ]
+  },
+  {
+   "start": 662.0,
+   "end": 680.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, the question posed here is that, on the one hand, you say that the divine names are finite or infinite? Finite. And we have traced the names back to what? To the attributes.",
+   "terms": [
+    "الأسماء الإلهية",
+    "متناهية",
+    "غير متناهية",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 680.0,
+   "end": 697.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the other hand, you say that the attributes are five, four, seven. How are the two to be reconciled? Here, now, he said, “And those that possess comprehensiveness... As for the first...” What are they? Pay attention to the wording.",
+   "terms": [
+    "الصفات",
+    "الحيطة"
+   ]
+  },
+  {
+   "start": 697.0,
+   "end": 714.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page 66 he said, “The attributes are divided into those that possess complete and universal comprehensiveness...” Well? “As for the first,” meaning those that possess complete and universal comprehensiveness, how many are they? Seven. How, then, do you reconcile your statement...",
+   "terms": [
+    "الصفات",
+    "الحيطة التامة الكلية",
+    "سبعة"
+   ]
+  },
+  {
+   "start": 714.39,
+   "end": 729.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "that the names, considered in relation to the attributes, are infinite, that “To God belong the most beautiful names” [al-A'raf 7:180], and that His names have no end, while on the other hand you say that the names and attributes are what? Finite. Seven.",
+   "terms": [
+    "الأسماء",
+    "الصفات",
+    "الأسماء الحسنى",
+    "لا متناهية"
+   ]
+  },
+  {
+   "start": 729.39,
+   "end": 755.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I think the answer is clear. That which is infinite is one thing, and that which is finite, or has a determinate number, is another. Even the expression “finite” is imprecise here. Let us speak of that which has a determinate number and that which has no determinate number. That which has a determinate number is one thing, and that which has no determinate number is what? Something else.",
+   "terms": [
+    "يتناهى",
+    "عدد مخصوص"
+   ]
+  },
+  {
+   "start": 755.39,
+   "end": 782.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What has a determinate number is the mother names (ummahat al-asma'), the universal names. What is meant by universality here is existential universality (al-kulliyya al-wujudiyya), existential amplitude. And these are infinite. But insofar as we give them names, insofar as we wish to express them, how do we express them? Through these seven, or these five, or these three, or this one, depending on the differences of opinion.",
+   "terms": [
+    "أمهات الأسماء",
+    "الأسماء الكلية",
+    "الكلية الوجودية",
+    "السعة الوجودية"
+   ]
+  },
+  {
+   "start": 782.39,
+   "end": 790.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for those that we say are infinite in number, whose number is unknown,",
+   "terms": [
+    "غير متناهية عدداً"
+   ]
+  },
+  {
+   "start": 790.39,
+   "end": 793.39,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“None knows the hosts of your Lord except Him.” [al-Muddaththir 74:31]",
+   "terms": [
+    "جنود ربك"
+   ]
+  },
+  {
+   "start": 793.39,
+   "end": 813.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do we mean? Those that possess complete comprehensiveness (al-hita al-tamma), or those that do not? Well? Those that do not. For he divided them into those that possess complete and universal comprehensiveness and those that do not.",
+   "terms": [
+    "الحيطة التامة",
+    "الحيطة التامة الكلية"
+   ]
+  },
+  {
+   "start": 813.39,
+   "end": 831.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have three categories. If the brothers recall, how many categories did we say the attributes fall into? Three. That which encompasses and is not encompassed, that which is encompassed and does not encompass, and that which encompasses what is below it and is encompassed by what is above it. Those are three categories.",
+   "terms": [
+    "المحيط",
+    "المحاط",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 831.39,
+   "end": 848.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You will recall that we have repeatedly said that when there are more than two categories, do they result from a single genuine disjunctive proposition (munfasila haqiqiyya) or from more than one? More than one. Here, then, we have two genuine disjunctive propositions to yield what? To yield three branches. How do we formulate this? As follows.",
+   "terms": [
+    "منفصلة حقيقية",
+    "منفصلتان حقيقيتان",
+    "ثلاثة أضلاع"
+   ]
+  },
+  {
+   "start": 848.39,
+   "end": 872.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An attribute either possesses absolute comprehensiveness (al-ihata al-mutlaqa) or it does not. That is the first genuine disjunctive proposition. Now the second alternative, namely that which does not possess absolute comprehensiveness, either possesses some degree of comprehensiveness or it does not. All clear?",
+   "terms": [
+    "الصفة",
+    "الإحاطة المطلقة",
+    "المنفصلة الحقيقية",
+    "بعض الإحاطة"
+   ]
+  },
+  {
+   "start": 872.39,
+   "end": 890.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We thus have three categories. That which possesses absolute comprehensiveness, that which possesses some degree of comprehensiveness, or that which does not. That which possesses no what? No comprehensiveness. In other words, it is encompassed and does not itself encompass. Is that clear now?",
+   "terms": [
+    "الإحاطة المطلقة",
+    "بعض الإحاطة",
+    "المحاط",
+    "محيط"
+   ]
+  },
+  {
+   "start": 890.39,
+   "end": 909.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a very interesting point to discuss here. He says here, “As for the first.” Incidentally, all the way to the end of this second chapter, there is no “as for the second.” Now he has said, “The attributes are divided into those that possess universal comprehensiveness and those that do not.” Correct or not?",
+   "terms": [
+    "الفصل الثاني",
+    "الصفات",
+    "الحيطة الكلية"
+   ]
+  },
+  {
+   "start": 909.39,
+   "end": 928.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for the first.” What does that mean? Those that possess universal comprehensiveness. Well, where is the second? The answer is that he can enumerate only what has a determinate number. As for the second category, does it have a determinate number or does it have no determinate number?",
+   "terms": [
+    "الحيطة الكلية",
+    "عدد معين",
+    "القسم الثاني"
+   ]
+  },
+  {
+   "start": 928.39,
+   "end": 948.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He cannot enumerate them so as to say, “As for the second, they are these, these and these.” That is why he did not mention the second. What is all we have in the book? “As for the first.” Look around. Perhaps you can find the second. I could not find it. “As for the first,” here it is. But we have no “as for the second” in the book.",
+   "terms": []
+  },
+  {
+   "start": 948.39,
+   "end": 953.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like the narration (riwaya) of Imam al-Sadiq (peace be upon him) addressed to Sudayr, or Sadīr. He said,",
+   "terms": [
+    "الإمام الصادق",
+    "سدير",
+    "رواية"
+   ]
+  },
+  {
+   "start": 953.39,
+   "end": 958.39,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The first of them is that you master the science of divine unity (tawhid).”",
+   "terms": [
+    "علم التوحيد"
+   ]
+  },
+  {
+   "start": 958.39,
+   "end": 963.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In Tuhaf al-'Uqul he says, “Our Shi'a have certain qualities and attributes.”",
+   "terms": [
+    "شيعتنا",
+    "تحف العقول"
+   ]
+  },
+  {
+   "start": 963.39,
+   "end": 969.39,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The first of them” is what? “That you master the science of divine unity.”",
+   "terms": [
+    "علم التوحيد"
+   ]
+  },
+  {
+   "start": 969.39,
+   "end": 988.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a first that has no second. The narration goes on to give no second, third or fourth, because this first encompasses what? Everything. If a person can master the science of divine unity, the science of prophethood (nubuwwa) is clear to him, the science of the Imamate is clear to him, and the science of the Return (ma'ad) is clear to him. But on condition that he knows what? Divine unity. That is one point of discussion.",
+   "terms": [
+    "علم التوحيد",
+    "النبوة",
+    "الإمامة",
+    "المعاد"
+   ]
+  },
+  {
+   "start": 988.39,
+   "end": 1007.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, “As for the first, they are the mothers.” That too is a point we have discussed. The third point, before we enter into hearing and sight, for we have not yet gone into hearing and sight, is that sometimes these attributes are compared with the remaining attributes.",
+   "terms": [
+    "الأمهات",
+    "السمع",
+    "البصر",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1007.39,
+   "end": 1033.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These then become the mothers, and what do the others become? They are not mothers. They are traceable to these. Ultimately, they come back to these. That is one way of considering them. At other times, what do we do? We turn to these seven themselves. Are they all on the same level, or are some of these mothers themselves traceable to others?",
+   "terms": [
+    "أمهات",
+    "السبعة",
+    "في عرض واحد"
+   ]
+  },
+  {
+   "start": 1033.39,
+   "end": 1043.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Let me give you an example. Stay with me for a moment. Let me give you an example. When we come to the verse in Surat Al 'Imran, what does the Noble Qur'an say? It says,",
+   "terms": [
+    "القرآن الكريم",
+    "سورة آل عمران"
+   ]
+  },
+  {
+   "start": 1043.39,
+   "end": 1057.39,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“It is He who sent down the Book to you. In it are decisive verses” — what? — “they are the mother of the Book, and others are ambiguous.” [Al 'Imran 3:7]",
+   "terms": [
+    "آيات محكمات",
+    "أم الكتاب",
+    "متشابهات"
+   ]
+  },
+  {
+   "start": 1057.39,
+   "end": 1074.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Into what, then, is the Qur'an divided? Into the decisive and the ambiguous verses (muhkam and mutashabih). And the decisive verses are the mother of the ambiguous verses, the foundation of the ambiguous verses. A question.",
+   "terms": [
+    "المحكمات",
+    "المتشابهات",
+    "أم المتشابهات",
+    "أصل المتشابهات"
+   ]
+  },
+  {
+   "start": 1074.39,
+   "end": 1092.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we know that the ambiguous verses are referred back to what? The decisive verses. Well, are all the decisive verses on the same level, or are some decisive verses referred back to others? Here they have said that among the decisive verses too we have the most decisive of all the decisive verses (muhkam al-muhkamat).",
+   "terms": [
+    "المتشابهات",
+    "المحكمات",
+    "محكم المحكمات"
+   ]
+  },
+  {
+   "start": 1092.39,
+   "end": 1111.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the decisive teaching of divine unity in the Qur'an, the principle of divine unity. It is the foundation of all what? All the other decisive verses. The same applies in the present case. When we speak of the seven mothers, it should not immediately occur to anyone that these seven are what in relation to one another? On the same level. No.",
+   "terms": [
+    "محكم التوحيد",
+    "أصل التوحيد",
+    "المحكمات",
+    "الأمهات السبعة"
+   ]
+  },
+  {
+   "start": 1111.39,
+   "end": 1128.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some of them may be traceable to others. Where do we find this idea? Follow along with me. He says, “And these attributes,” on page 68, at the top of page 68. “And these attributes,” meaning the seven to which we have referred. “And these attributes...”",
+   "terms": [
+    "الصفات",
+    "السبعة"
+   ]
+  },
+  {
+   "start": 1128.39,
+   "end": 1149.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Although they are foundations for others,” meaning what? For those that are beyond number, “nevertheless, some of them are themselves conditioned by others in their realization.” Do not let it occur to you that they are all on the same level. No, absolutely not.",
+   "terms": [
+    "أصول",
+    "مشروط",
+    "تحققه",
+    "في عرض واحد"
+   ]
+  },
+  {
+   "start": 1149.39,
+   "end": 1154.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers recall, what did he say in the narration in Usul al-Kafi? He said,",
+   "terms": [
+    "أصول الكافي",
+    "رواية"
+   ]
+  },
+  {
+   "start": 1154.39,
+   "end": 1167.39,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He constituted it of four” — four what? — “four things,” or “names,” “and He made three manifest because creation had need of them.” And what were they? “Allah, Tabaraka [Blessed is He], Ta'ala [Exalted is He].”",
+   "terms": [
+    "أسماء",
+    "الله",
+    "تبارك",
+    "تعالى"
+   ]
+  },
+  {
+   "start": 1167.39,
+   "end": 1182.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, these became the foundations. Are they on the same level as one another? No, that is not how it is. Of what is Allah the foundation? The foundation of Tabaraka and the foundation of... Hence he says here that, yes, these are foundations for others.",
+   "terms": [
+    "الأصول",
+    "الله",
+    "تبارك"
+   ]
+  },
+  {
+   "start": 1182.39,
+   "end": 1196.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when we turn to them themselves, we find that some are conditioned by what? By others. And you know that what is conditioned is nonexistent in the absence of what? In the absence of its condition. “And the foundation of their foundations is the Living (al-Hayy).” It is the Living.",
+   "terms": [
+    "المشروط",
+    "شرطه",
+    "أصل أصولها",
+    "الحي"
+   ]
+  },
+  {
+   "start": 1196.39,
+   "end": 1210.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, as you know, this name, the Living, has a particular significance and occupies a special, a very special place among the divine names and in the invocations (adhkar) practiced by the gnostics ('urafa'). And perhaps, God knows best, at the beginning of the Throne Verse, when the words occur,",
+   "terms": [
+    "الحي",
+    "الأسماء الإلهية",
+    "الأذكار",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1210.39,
+   "end": 1214.39,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He, the Living, the Self-Subsisting Sustainer.” [al-Baqara 2:255]",
+   "terms": [
+    "الحي",
+    "القيوم"
+   ]
+  },
+  {
+   "start": 1214.39,
+   "end": 1234.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These words did not occur arbitrarily. For when He said “the Living,” what did He bring together? All the names and everything that follows from those names. He says, “Nevertheless, some of them are themselves conditioned by others in their realization, for knowledge ('ilm) is conditioned by life (hayat).”",
+   "terms": [
+    "الحي",
+    "الأسماء",
+    "العلم",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1234.39,
+   "end": 1256.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if He is living, He is knowing. But if He were not living? Well? There would be no knowledge. It is not a matter of being living without being knowing, or knowing without being living. Absolutely not. It is not formulated this way, “If He is knowing, He is living.” If He is living, He is what? He is knowing. That is the meaning of conditionality (mashrutiyya).",
+   "terms": [
+    "حي",
+    "عالم",
+    "العلم",
+    "المشروطية"
+   ]
+  },
+  {
+   "start": 1256.39,
+   "end": 1277.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “For knowledge is conditioned by life, and power (qudra) is conditioned” by what? “By both of them.” In other words, if a being is living and knowing, what is it? Powerful. But if there is neither life nor knowledge, there is no what? No power.",
+   "terms": [
+    "العلم",
+    "الحياة",
+    "القدرة",
+    "الموجود"
+   ]
+  },
+  {
+   "start": 1277.39,
+   "end": 1298.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if it has no knowledge, upon what will it exercise its power? It must have knowledge of something it regards as its perfection (kamal), something it wishes, through its power, to do what with? To realize in external reality. But if it has no knowledge, power has no meaning. If there is no life, power has no meaning.",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "كماله",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1298.39,
+   "end": 1317.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is what it means for power to be conditioned by life and knowledge. “And likewise will (irada).” I am anticipating this discussion so that the names will become clearer later. “And likewise will.” Now, I do not wish to enter into the discussion of whether will is an attribute of the essence (sifat al-dhat) or an attribute of what? An attribute of action (sifat al-fi'l). And if it is an attribute of the essence, what is meant by it?",
+   "terms": [
+    "القدرة",
+    "الإرادة",
+    "صفات الذات",
+    "صفات الفعل"
+   ]
+  },
+  {
+   "start": 1317.39,
+   "end": 1334.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, will is an attribute of the essence, and what is meant by it is delight. What sort of delight? Intrinsic delight (al-ibtihaj al-dhati), which we explained in detail in our discussions of divine justice (al-'adl al-ilahi). And we also have an attribute of action, just as with knowledge. We have an attribute of the essence and an attribute of what? An attribute of action.",
+   "terms": [
+    "الإرادة",
+    "الابتهاج الذاتي",
+    "العدل الإلهي",
+    "صفة فعل"
+   ]
+  },
+  {
+   "start": 1334.39,
+   "end": 1353.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, establishing that the narrations affirm will as an attribute of action does not mean that they deny its being an attribute of what? An attribute of the essence. “And likewise will,” meaning that it is conditioned by life and knowledge, not that it is conditioned by power.",
+   "terms": [
+    "الروايات",
+    "الإرادة",
+    "صفة فعل",
+    "صفة ذات"
+   ]
+  },
+  {
+   "start": 1353.39,
+   "end": 1369.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. Will is not conditioned by power. Why? Why? The answer is that will is incorporated into the very concept of power. It is not that power is conditioned by will. Stay with me.",
+   "terms": [
+    "الإرادة",
+    "القدرة",
+    "مشروطة"
+   ]
+  },
+  {
+   "start": 1369.39,
+   "end": 1386.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you define power, what do you say? You say that the agent is such that if he wills, he acts, and if he does not will, what happens? He does not act. Where, then, do you incorporate willing? In the definition of power. So it makes no sense for it to be a condition of what? A condition of power.",
+   "terms": [
+    "القدرة",
+    "إن شاء فعل",
+    "الإشاءة",
+    "تعريف القدرة"
+   ]
+  },
+  {
+   "start": 1386.39,
+   "end": 1404.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or for you to take power as a condition of what? Of will. Will is incorporated into power itself. That is why he says here, “And likewise will.” That is, will too is conditioned by knowledge and life. It is not conditioned by knowledge, life and power, because will is a constituent of power.",
+   "terms": [
+    "الإرادة",
+    "القدرة",
+    "العلم",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1404.39,
+   "end": 1417.39,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for the remaining three,” what does that mean? Hearing (sam'), sight (basar) and speech (kalam). “The remaining three are conditioned by the four just mentioned.” What does that mean?",
+   "terms": [
+    "السمع",
+    "البصر",
+    "الكلام",
+    "الأربعة المذكورة"
+   ]
+  },
+  {
+   "start": 1417.39,
+   "end": 1433.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means that if a being is living, knowing, willing and powerful, then what is it? It is speaking, hearing and seeing. I say speaking, hearing and seeing, rather than hearing, seeing and speaking, for a reason I shall explain.",
+   "terms": [
+    "مريداً",
+    "قادراً",
+    "متكلم",
+    "سميع بصير"
+   ]
+  },
+  {
+   "start": 1433.19,
+   "end": 1454.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So who, then, is capable of speech? One who is living, knowing, powerful and willing. Where there is no life, there is no speech. Where there is no knowledge, there is no speech. Where there is no power and will, there is no speech.",
+   "terms": [
+    "الحي",
+    "العليم",
+    "القادر",
+    "المريد"
+   ]
+  },
+  {
+   "start": 1454.19,
+   "end": 1473.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once speech (kalam) exists, hearing (sam‘) and sight (basar) are realized. This is the subject of our inquiry, the principal subject of our discussion today, for which, God willing, we have twenty minutes. Very well. So let me speak in clear terms, so that we can get to the heart of the matter.",
+   "terms": [
+    "الكلام",
+    "السمع",
+    "البصر"
+   ]
+  },
+  {
+   "start": 1473.19,
+   "end": 1492.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You now say, “I heard.” What do you hear? Well? Sound as such has no value. You want to apprehend something. What must you hear? A sound or speech?",
+   "terms": [
+    "الصوت",
+    "الكلام"
+   ]
+  },
+  {
+   "start": 1492.19,
+   "end": 1509.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You must hear meaningful speech that conveys a complete sense, such that one may properly fall silent at its conclusion. So what does hearing presuppose? It presupposes the existence of speech and of a speaker.",
+   "terms": [
+    "كلاماً مفيداً",
+    "السمع",
+    "متكلم"
+   ]
+  },
+  {
+   "start": 1509.19,
+   "end": 1533.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if that speech, if the actual instance (misdaq) of that speech, consists of more than merely conventional things (umur i‘tibariyya), words or movements, and is instead an externally existent reality, then what else is it susceptible to? Sight. Yes, sight.",
+   "terms": [
+    "مصداق",
+    "أمور اعتبارية",
+    "واقعاً وجودياً خارجياً",
+    "البصر"
+   ]
+  },
+  {
+   "start": 1533.19,
+   "end": 1553.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose something exists. Insofar as it is speech, what is realized? Hearing. Insofar as this speech is a reality belonging to the order of creation (amr takwini), as opposed to something conventional, what is realized? Sight.",
+   "terms": [
+    "الكلام",
+    "السمع",
+    "أمر تكويني",
+    "أمر اعتباري"
+   ]
+  },
+  {
+   "start": 1553.19,
+   "end": 1573.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that His being, exalted is He, all-hearing and all-seeing presupposes His being what? A speaker who possesses speech. Is this point clear now? Now come with us to the question of speech. What is speech?",
+   "terms": [
+    "سميع",
+    "بصير",
+    "متكلم",
+    "الكلام"
+   ]
+  },
+  {
+   "start": 1573.19,
+   "end": 1581.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is absolutely no doubt that the term “speech” may be used to mean speech at the level of action (al-kalam al-fi‘li).",
+   "terms": [
+    "الكلام الفعلي"
+   ]
+  },
+  {
+   "start": 1581.19,
+   "end": 1587.19,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“His saying is none other than His doing.”",
+   "terms": [
+    "قوله",
+    "فعله"
+   ]
+  },
+  {
+   "start": 1587.19,
+   "end": 1602.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And in the Noble Qur'an there are verses indicating that existence (wujud) has been designated as what? A word. Well, is this usage figurative, allusive, or what? The answer is no, no, absolutely not.",
+   "terms": [
+    "القرآن الكريم",
+    "الوجود",
+    "كلمة",
+    "مجازي"
+   ]
+  },
+  {
+   "start": 1602.19,
+   "end": 1624.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "According to the position we established in our discussions of exegesis (tafsir), in our discussions of theology (kalam), which I examined in detail in the discussion of esoteric interpretation (ta'wil) and also addressed in the principles of exegesis, words are not coined to denote material instances such that, when applied to a nonmaterial instance, their use would be what? Figurative, allusive or metaphorical. Absolutely not.",
+   "terms": [
+    "التفسير",
+    "التأويل",
+    "أصول التفسير",
+    "المصداق المادي"
+   ]
+  },
+  {
+   "start": 1624.19,
+   "end": 1642.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Words are coined to denote the very spirit of meanings. Words are coined to denote the ends achieved through them. Well, follow me here. This speech of ours, which consists of a collection of sounds that we utter, what does it express? What is its reality?",
+   "terms": [
+    "الألفاظ",
+    "روح المعاني",
+    "الغايات",
+    "الأصوات"
+   ]
+  },
+  {
+   "start": 1642.19,
+   "end": 1661.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It brings out what is concealed. Where was it concealed? It was in the unseen (ghayb), whether something hidden in my mind, in my intellect or in my very existence. What do I want to make of this unseen? Something manifest. What do I make of the inward (batin)? Something outwardly manifest (zahir).",
+   "terms": [
+    "المكنون",
+    "الغيب",
+    "الباطن",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1661.19,
+   "end": 1680.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does the pen do? The pen performs this very function. It brings what is concealed out into what? Into the manifest. It brings the inward out into the manifest. So if we encounter a mute person, my dear friends, who manages by gestures to convey to us what he wants, what he means and what he intends, is that speech or is it not?",
+   "terms": [
+    "القلم",
+    "المكنون",
+    "الباطن",
+    "الإشارات"
+   ]
+  },
+  {
+   "start": 1680.19,
+   "end": 1703.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you take the word to have been coined to denote a specific material instance, then this is no longer speech. But what if you take it otherwise? It has instances, some material and some immaterial, both vertically and horizontally, as I put it. What does that mean? They may pertain to a single plane of existence (nash'a) or to multiple planes. All of these are called speech.",
+   "terms": [
+    "مصداق مادي",
+    "مصاديق",
+    "طولاً وعرضاً",
+    "نشآت"
+   ]
+  },
+  {
+   "start": 1703.19,
+   "end": 1722.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, to avoid prolonging the discussion, I shall give you the sources to consult, because there is a detailed discussion of this subject. On this basis, what was the first speech uttered by the Real (al-Haqq)?",
+   "terms": [
+    "الحق",
+    "الكلام"
+   ]
+  },
+  {
+   "start": 1722.19,
+   "end": 1738.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first emanation (al-sadir al-awwal), yes. But is this speech at the level of the Essence (al-kalam al-dhati) or speech at the level of action? Well done. So we must ascend to what? To speech at the level of the Essence. What is the first instance of speech at the level of the Essence?",
+   "terms": [
+    "الصادر الأول",
+    "الكلام الذاتي",
+    "الكلام الفعلي"
+   ]
+  },
+  {
+   "start": 1738.19,
+   "end": 1755.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Our brother here says absolute oneness (ahadiyya). Who agrees with him? What other instance is there? I am certain that a number of the brothers here have also studied mystical gnosis (‘irfan), or at least studied Tamhid al-Qawa‘id with me.",
+   "terms": [
+    "الأحدية",
+    "العرفان",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 1755.19,
+   "end": 1774.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is so that you can see that these discussions, incidentally, were not raised there. This does not belong to Tamhid al-Qawa‘id. I simply want to make clear that one should not imagine that, after a hundred, two hundred or five hundred lessons, one will have mastered the subjects of mystical gnosis. It is a vast, profound, exceedingly precise and systematic science.",
+   "terms": [
+    "تمهيد القواعد",
+    "البحث العرفاني",
+    "المطالب العرفانية"
+   ]
+  },
+  {
+   "start": 1774.19,
+   "end": 1793.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer they give is that the first speech uttered by the Real is the station of absolute oneness (maqam al-ahadiyya). What does that mean? It means that that Essence, unconditioned as the common ground of all divisions (la bi-shart al-maqsami), which is the unseen of all unseen things (ghayb al-ghuyub), which has no name,",
+   "terms": [
+    "الحق",
+    "مقام الأحدية",
+    "اللا بشرط المقسمي",
+    "غيب الغيوب"
+   ]
+  },
+  {
+   "start": 1793.19,
+   "end": 1810.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "no distinguishing mark, no epithet, no description, and so on and so forth, what is Its first manifestation (zuhur)? What manifestation is it? It is the station of absolute oneness. This station, when compared with the station of inclusive unity (wahidiyya), is it manifest or hidden?",
+   "terms": [
+    "الظهور",
+    "الأحدية",
+    "الواحدية",
+    "باطن"
+   ]
+  },
+  {
+   "start": 1810.19,
+   "end": 1828.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is hidden. But when compared with what? With the Essence, with that which is unconditioned as the common ground of all divisions, what does it become? It becomes manifest. It becomes the speech of the Real, glorified and exalted is He. Is this point clear? That is why you see it here.",
+   "terms": [
+    "الذات",
+    "اللا بشرط المقسمي",
+    "ظاهر",
+    "كلام الحق"
+   ]
+  },
+  {
+   "start": 1828.19,
+   "end": 1845.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Come to the passage. I do not want to go through the wording literally, so that you can understand the points at issue. He says, “His hearing consists in His self-disclosure (tajalli) through His knowledge.” What does this knowledge pertain to?",
+   "terms": [
+    "سمعه",
+    "تجليه",
+    "علمه"
+   ]
+  },
+  {
+   "start": 1845.19,
+   "end": 1863.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Which pertains to the reality of speech at the level of the Essence in the station of the gathering of gathering (jam‘ al-jam‘).” Which station is the gathering of gathering? This is speech at the level of the Essence of the Real, glorified and exalted is He. Well, is this the only speech He possesses, or does He possess speech at another level within the station of the Essence?",
+   "terms": [
+    "حقيقة الكلام الذاتي",
+    "جمع الجمع",
+    "الحق",
+    "مقام الذات"
+   ]
+  },
+  {
+   "start": 1863.19,
+   "end": 1883.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, He has another speech. What is it? It is the station of inclusive unity. That too is His speech, that too is His speech. For although the station of inclusive unity is manifest in relation to absolute oneness, when related to external entities (al-a‘yan al-kharijiyya), is it manifest or hidden?",
+   "terms": [
+    "مقام الواحدية",
+    "الأحدية",
+    "الأعيان الخارجية",
+    "باطن"
+   ]
+  },
+  {
+   "start": 1883.19,
+   "end": 1903.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So if you relate the station of inclusive unity to absolute oneness, the Real has become manifest. He has become manifest from the station of absolute oneness through which station? Through the station of inclusive unity. And in what sense did we explain speech? It is that which makes the concealed manifest.",
+   "terms": [
+    "الواحدية",
+    "الأحدية",
+    "الحق",
+    "المكنون"
+   ]
+  },
+  {
+   "start": 1903.19,
+   "end": 1923.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So inclusive unity made which station manifest? The station of absolute oneness. This too is speech at the level of the Essence. But speech at the level of the Essence where? Pay close attention. He said, “In the station of the gathering of gathering.” This is the first level of speech, and this is the first speech to proceed from Him, glorified and exalted is He, from this speaker.",
+   "terms": [
+    "الواحدية",
+    "الأحدية",
+    "كلام ذاتي",
+    "جمع الجمع"
+   ]
+  },
+  {
+   "start": 1923.19,
+   "end": 1943.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the speech of entities (al-a‘yani).” But which entities? Not the external entities. He said, “At the two stations of gathering (jam‘) and differentiation (tafsil).” Which station is this? This is the station of inclusive unity. Do not let your mind go to entities in the sense of external entities. No.",
+   "terms": [
+    "الأعياني",
+    "الأعيان الخارجية",
+    "الجمع والتفصيل",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1943.19,
+   "end": 1957.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant here by “the speech of entities”? The station of inclusive unity, not the external entity. These are the entities in divine knowledge (al-a‘yan al-‘ilmiyya), if the expression is appropriate. “The speech of entities at the two stations of gathering and differentiation.”",
+   "terms": [
+    "الأعياني",
+    "الواحدية",
+    "الأعيان العلمية",
+    "الجمع والتفصيل"
+   ]
+  },
+  {
+   "start": 1957.19,
+   "end": 1973.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here we come to what we have said repeatedly. A number of our teachers say that “the gathering of gathering” means the gathering together of both concept (mafhum) and instance. As for “gathering and differentiation,” they say it means unity at the level of the instance and differentiation at the level of the concept. My answer is that I do not agree with this interpretation.",
+   "terms": [
+    "جمع الجمع",
+    "المفهوم",
+    "المصداق",
+    "الجمع والتفصيل"
+   ]
+  },
+  {
+   "start": 1973.19,
+   "end": 1993.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant by the gathering of gathering is not the concept and the instance. There, the determinations (ta‘ayyunat) are set aside. But what is meant by gathering and differentiation? What sort of gathering? One that encompasses all determinations, as opposed to setting aside all the determinations. Is the discussion clear thus far?",
+   "terms": [
+    "جمع الجمع",
+    "إسقاط التعينات",
+    "الجمع والتفصيل",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 1993.19,
+   "end": 2010.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it has become clear to us that speech is either at the level of action or at what level? The Essence. And speech at the level of the Essence is either the station of absolute oneness or which station? The station of inclusive unity.",
+   "terms": [
+    "فعلي",
+    "ذاتي",
+    "مقام الأحدية",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 2010.19,
+   "end": 2026.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers wish to consult this discussion, those who read Persian will find it, my dear friends, on page 250 of Sharh Muqaddimat al-Fusus. Here is his wording there. He says,",
+   "terms": [
+    "شرح مقدمة الفصوص"
+   ]
+  },
+  {
+   "start": 2026.19,
+   "end": 2043.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Since the first level of the manifestation of speech, which is the origin of all divine words…” The first of the levels of speech, which is the origin of all what? All words. Not levels, all words.",
+   "terms": [
+    "ظهور كلام",
+    "كلمات إلهي",
+    "مراتب الكلام",
+    "الكلمات"
+   ]
+  },
+  {
+   "start": 2043.19,
+   "end": 2063.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For inclusive unity is a level of speech. The first emanation is a level of speech. The First Intellect (al-‘aql al-awwal) is a level of speech. The intellects are speech. The imaginal realm (al-mithal) is speech. The visible world (‘alam al-shahada) is speech. What are all these words? The words of God. But they are the words of God, each according to its own measure. He says,",
+   "terms": [
+    "الصادر الأول",
+    "العقل الأول",
+    "المثال",
+    "عالم الشهادة"
+   ]
+  },
+  {
+   "start": 2063.19,
+   "end": 2076.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Which is the origin of all divine words and the opening (matla‘), or the vantage point (muttala‘), of the book of the world of existence.” Here he makes a very subtle application of this idea.",
+   "terms": [
+    "الكلمات الإلهية",
+    "مطلع",
+    "مطلع كتاب عالم الوجود"
+   ]
+  },
+  {
+   "start": 2076.19,
+   "end": 2086.19,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He says, have we not read that “the Qur'an has an outward aspect (zahr), an inward aspect (batn), a limit (hadd) and a vantage point (muttala‘)”?",
+   "terms": [
+    "ظهر",
+    "بطن",
+    "حد",
+    "مطلع"
+   ]
+  },
+  {
+   "start": 2086.19,
+   "end": 2103.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Divine speech, this world, the world of contingency (‘alam al-imkan), the world of entities, both those in knowledge and those in concrete existence, is also whose speech? This is God's Qur'an in concrete existence (al-Qur'an al-‘ayni). If that is the verbal Qur'an (al-Qur'an al-lafzi), then what Qur'an is this? The Qur'an in concrete existence. Well, what does this Qur'an in concrete existence also possess?",
+   "terms": [
+    "عالم الإمكان",
+    "عالم الأعيان",
+    "القرآن العيني",
+    "القرآن اللفظي"
+   ]
+  },
+  {
+   "start": 2103.19,
+   "end": 2123.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An outward aspect, an inward aspect, a limit and what? A vantage point. Which station is the vantage point of the Qur'an in concrete existence? The station of absolute oneness, because it stands at the head of all these existential words (al-kalimat al-wujudiyya). Is this point clear?",
+   "terms": [
+    "مطلع القرآن العيني",
+    "مقام الأحدية",
+    "الكلمات الوجودية"
+   ]
+  },
+  {
+   "start": 2123.19,
+   "end": 2140.19,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “…is the station of absolute oneness.” What is this vantage point of the world of existence? The station of absolute oneness. “The pages of the world of existence, which is also referred to as the Qur'an, possess an outward aspect, an inward aspect, a limit and a vantage point.”",
+   "terms": [
+    "مقام أحديت",
+    "عالم الوجود",
+    "صفحات عالم وجود",
+    "قرآن"
+   ]
+  },
+  {
+   "start": 2140.19,
+   "end": 2152.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The world of contingent existence. The world of existence is broader than the contingent. It encompasses the domain of the Essence and what other domain? The domain of Lordship (al-suq‘ al-rububi) and the external entities.",
+   "terms": [
+    "عالم الوجود الإمكاني",
+    "الصقع الذاتي",
+    "الصقع الربوبي",
+    "الأعيان الخارجية"
+   ]
+  },
+  {
+   "start": 2152.87,
+   "end": 2172.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The vantage point (muttala‘) of the book of the world of existence (wujud) is essential speech (kalam dhati) and expressive self-disclosure (tajalli i‘rabi), which is referred to as the station of absolute oneness (ahadiyya), the station of “or nearer,” the highest horizon, and so forth. Is this meaning clear? The brothers should consult this discussion in detail. I do not have time to read it to you.",
+   "terms": [
+    "مطلع",
+    "الكلام الذاتي",
+    "التجلي الإعرابي",
+    "مقام الأحدية"
+   ]
+  },
+  {
+   "start": 2172.87,
+   "end": 2192.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is another discussion, also an important one, which the brothers should, God willing, consult in detail. The brothers should begin by referring, my dear friends, to al-Mizan, volume two, page 314, on verse 254 of Surat al-Baqara. “A Discussion of Speech.” Sayyid al-Tabataba'i has a discussion there.",
+   "terms": [
+    "الميزان",
+    "البقرة",
+    "كلام في الكلام",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 2192.87,
+   "end": 2218.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He then has a detailed discussion of this subject, until he comes to page 325, where he says, “A Philosophical Discussion. The philosophers (hukama’) have stated that what people call utterance (qawl) and speech (kalam) consists in a human speaker conveying the meaning in his mind by means of a combination of sounds.” This is the conventional understanding of speech.",
+   "terms": [
+    "بحث فلسفي",
+    "الحكماء",
+    "القول",
+    "الكلام"
+   ]
+  },
+  {
+   "start": 2218.87,
+   "end": 2240.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus verbal speech, conventionally instituted to signify what lies within one's mind, is an instance (misdaq) of speech. A gesture sufficient to convey a meaning is speech, just as your gesturing with your hand to someone to sit down or stand up, or the like, is also” what? “Speech.”",
+   "terms": [
+    "الكلام اللفظي",
+    "الموضوع",
+    "مصداق",
+    "الإشارة"
+   ]
+  },
+  {
+   "start": 2240.87,
+   "end": 2266.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What have we had so far? Two instances of speech. The third instance is as follows. “Likewise, since external existents are effects of their causes, and since the existence of an effect, by virtue of its affinity (musanakha) with the existence of its cause, intrinsically signifies the particular characteristics of the essence of its cause…” Were it not for the effect's signification…",
+   "terms": [
+    "الوجودات الخارجية",
+    "المعلول",
+    "المسانخة",
+    "العلة"
+   ]
+  },
+  {
+   "start": 2266.87,
+   "end": 2282.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Every effect, by virtue of the particular characteristics of its existence, is speech belonging to its cause, through which the cause speaks of itself and of its perfections.” So what are you?",
+   "terms": [
+    "المعلول",
+    "خصوصيات وجوده",
+    "كلام لعلته",
+    "كمالاتها"
+   ]
+  },
+  {
+   "start": 2282.87,
+   "end": 2302.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You are speech belonging to God. He has spoken through you. What does that mean? It means that through you He has directed whoever sees you to what? To His perfections. Now, what does the pronoun attached to “perfections” refer back to? It refers first to the imaginal world (‘alam al-mithal), then from the imaginal world to the world of intellect (‘alam al-‘aql), from the world of intellect to the entities (a‘yan), and from the world of the entities to the world of the Names and Attributes.",
+   "terms": [
+    "عالم المثال",
+    "عالم العقل",
+    "الأعيان",
+    "الأسماء والصفات"
+   ]
+  },
+  {
+   "start": 2302.87,
+   "end": 2321.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From the world of the Names and Attributes to the world of inclusive unity (wahidiyya), and from the world of inclusive unity to what? The world of absolute oneness. Now, you should be aware that Sayyid al-Tabataba'i here affirms essential speech, whereas in Nihayat al-Hikma he takes issue with the theory of what kind of speech? Essential speech. I do not know which of the two came earlier and which later.",
+   "terms": [
+    "الواحدية",
+    "الأحدية",
+    "السيد الطباطبائي",
+    "نهاية الحكمة"
+   ]
+  },
+  {
+   "start": 2321.87,
+   "end": 2336.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What matters is that here, on page 326, he says, “Indeed, close examination of the meaning of signification (dalala) requires us to maintain that the Essence itself signifies itself.”",
+   "terms": [
+    "الدلالة",
+    "الذات",
+    "دالا على نفسه"
+   ]
+  },
+  {
+   "start": 2336.87,
+   "end": 2340.87,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "That is, “O You who have pointed to Your Essence through Your Essence.”",
+   "terms": [
+    "يا من دل على ذاته بذاته"
+   ]
+  },
+  {
+   "start": 2340.87,
+   "end": 2359.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “O You who have pointed through Your Essence to Your Essence” mean? Does it mean that you put your finger on a particular level and say that this signifies itself? No! You put your finger on inclusive unity. What does it signify? For it is speech, because it is the bringing forth of what lies within, the bringing forth of what lies in the unseen (ghayb).",
+   "terms": [
+    "الذات",
+    "الواحدية",
+    "ما في الضمير",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 2359.87,
+   "end": 2377.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There must therefore be manifestation (zuhur) and hiddenness (butun). With regard to this manifestation, if you put your finger on the manifest aspect, which is inclusive unity, what does the hidden aspect become? Absolute oneness. If you put your finger on absolute oneness and it becomes manifest and becomes speech, what does the hidden aspect become?",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الواحدية",
+    "الأحدية"
+   ]
+  },
+  {
+   "start": 2377.87,
+   "end": 2395.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this is not the hiddenness that stands in opposition to manifestation. Is there anything that stands in opposition to this hiddenness, or is there nothing? There is nothing. The brothers will remember that we discussed this in detail previously in Tamhid al-Qawa‘id. He says, “Signifying… an existential affair, and it is not…” Until he says…",
+   "terms": [
+    "البطون",
+    "الظهور",
+    "تمهيد القواعد",
+    "شأن وجودي"
+   ]
+  },
+  {
+   "start": 2395.87,
+   "end": 2417.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It follows from this exposition that there is a kind of speech that is an attribute of the Essence (sifat al-dhat).” Now, if it is established that speech is an essential attribute, what do hearing (sam‘) and sight (basar) become? Well? For we said that hearing and sight are derivative of what? Of speech.",
+   "terms": [
+    "صفة الذات",
+    "صفة ذاتية",
+    "السمع",
+    "البصر"
+   ]
+  },
+  {
+   "start": 2417.87,
+   "end": 2438.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we can establish—these are important doctrinal discussions, my brothers—if we can establish that just as we have speech at the level of act (kalam fi‘li), we also have what? Essential speech. Just as we established that we have knowledge at the level of act (‘ilm fi‘li) and what other knowledge? Essential knowledge (‘ilm dhati).",
+   "terms": [
+    "كلام فعلي",
+    "كلام ذاتي",
+    "علم فعلي",
+    "علم ذاتي"
+   ]
+  },
+  {
+   "start": 2438.87,
+   "end": 2457.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have now established that we have essential speech and what other kind of speech? Speech at the level of act. And we said that hearing and sight have what as their object? Speech. Thus, just as we have essential speech, what else do we have? Hearing and sight that are what? Essential. Very well, a question.",
+   "terms": [
+    "الكلام الذاتي",
+    "الكلام الفعلي",
+    "السمع",
+    "البصر"
+   ]
+  },
+  {
+   "start": 2457.87,
+   "end": 2460.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How much time do we have? Have a look at your watches.",
+   "terms": []
+  },
+  {
+   "start": 2460.87,
+   "end": 2461.87,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Five minutes.",
+   "terms": []
+  },
+  {
+   "start": 2461.87,
+   "end": 2481.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Five minutes. Fine. Good. A question. Pay close attention to me. A question. What is the difference between hearing and sight? What have we established so far? Speech. Good. What have we now established? Speech.",
+   "terms": [
+    "السمع",
+    "البصر",
+    "الكلام"
+   ]
+  },
+  {
+   "start": 2481.87,
+   "end": 2505.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. Now, in one respect He is the speaker. In another respect He hears His own speech. It is not someone else who speaks so that He might hear him. He Himself is the speaker. If He is a speaker, does He have speech or does He have no speech? In one respect He Himself hears His own speech. So what does He become, my dear friends?",
+   "terms": [
+    "المتكلم",
+    "يسمع كلامه",
+    "الكلام"
+   ]
+  },
+  {
+   "start": 2505.87,
+   "end": 2523.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as He Himself knows His own Essence, just as He knows the perfections of His Essence, what does He hear? His own speech. This is not the inner speech (kalam nafsi) of the Ash‘arites, mind you. This is something altogether different. It would never even occur to the Ash‘arites.",
+   "terms": [
+    "كمالات ذاته",
+    "كلام نفسه",
+    "الكلام النفسي",
+    "الأشاعرة"
+   ]
+  },
+  {
+   "start": 2523.87,
+   "end": 2544.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do we call Him? Well? All-Hearing (Sami‘). In another respect, what does He behold? These words. So what is He called? All-Seeing (Basir). You are entitled to ask a question. I think we have no time, so I shall just pose the question and go through the wording of the text if there is time.",
+   "terms": [
+    "سميع",
+    "يشاهد",
+    "الكلمات",
+    "بصير"
+   ]
+  },
+  {
+   "start": 2544.87,
+   "end": 2567.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does All-Hearing mean? What does All-Seeing mean? You say there that His hearing is identical with His sight and that His sight is identical with His hearing. How, then, do you come here and define for us… Keep your attention on me. Turn to the book. What is His hearing? “It consists in His self-disclosure through His knowledge.”",
+   "terms": [
+    "سميع",
+    "بصير",
+    "سمعه عين بصره",
+    "تجليه بعلمه"
+   ]
+  },
+  {
+   "start": 2567.87,
+   "end": 2587.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the object of this knowledge? His self-disclosure means His manifestation. This knowledge has become manifest. Now, when this knowledge becomes manifest, knowledge relates to something. It requires an object. What is its object? It relates to speech. What is this speech? What is the speech? Is it essential or at the level of act? Essential.",
+   "terms": [
+    "التجلي",
+    "الظهور",
+    "متعلق",
+    "الكلام الذاتي"
+   ]
+  },
+  {
+   "start": 2587.87,
+   "end": 2604.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says this because he is trying to give you a conception of what kind of hearing? He wants to give you a conception of essential hearing. So what must the speech be? Essential speech. Otherwise, if the speech were at the level of act, what would the hearing be? It would be at the level of act.",
+   "terms": [
+    "السمع الذاتي",
+    "الكلام الذاتي",
+    "الكلام الفعلي"
+   ]
+  },
+  {
+   "start": 2604.87,
+   "end": 2622.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he wants to give you a conception of hearing without anything heard. He wants to give you a conception of sight without what? Without anything seen. And this is possible only in essential speech, prior to the external entities (a‘yan kharijiyya). “It consists in His self-disclosure, exalted is He, through His knowledge,” this knowledge “which relates to the reality of essential speech.”",
+   "terms": [
+    "مسموع",
+    "مبصر",
+    "الأعيان الخارجية",
+    "حقيقة الكلام الذاتي"
+   ]
+  },
+  {
+   "start": 2622.87,
+   "end": 2643.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This essential speech has two levels. “At the station of the gathering of gathering (jam‘ al-jam‘),” which is the station of absolute oneness, “and entitative speech (kalam a‘yani).” There he said “essential,” and here how did he express it? “Entitative.” At which station? “At the two stations of gathering and differentiation (jam‘ and tafsil).” What is this? Well? Inclusive unity.",
+   "terms": [
+    "جمع الجمع",
+    "مقام الأحدية",
+    "الأعياني",
+    "الجمع والتفصيل"
+   ]
+  },
+  {
+   "start": 2643.87,
+   "end": 2659.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Outwardly and inwardly, in knowledge and in concrete existence.” Or express the two however you wish. That is immaterial. What matters, however, is “without the mode of direct witnessing (shuhud),” for it to be hearing, because hearing is different from what? Different from sight.",
+   "terms": [
+    "ظاهرا وباطنا",
+    "علما وعينا",
+    "الشهود",
+    "السمع"
+   ]
+  },
+  {
+   "start": 2659.87,
+   "end": 2681.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To what else does this very same definition apply? To sight, but by what mode? By the mode of direct witnessing. This is where the following question arises. Did you not say that hearing there is identical with sight, and sight is identical with what? With hearing. How, then, is it conceivable that one of them should be without direct witnessing and the other should be what? Accompanied by direct witnessing?",
+   "terms": [
+    "البصر",
+    "بطريق الشهود",
+    "السمع",
+    "عين السمع"
+   ]
+  },
+  {
+   "start": 2681.87,
+   "end": 2703.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether the question is clear. He has now explained hearing by saying, “Without the mode of direct witnessing.” And how did he explain sight? “By the mode of direct witnessing.” You know that division precludes what? Overlap. That is, where we have “without witnessing,” there can no longer be witnessing. Here, where we have “with witnessing,” what can there no longer be? “Without witnessing.”",
+   "terms": [
+    "الشهود",
+    "القسمة قاطعة للشركة",
+    "السمع",
+    "البصر"
+   ]
+  },
+  {
+   "start": 2703.87,
+   "end": 2716.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet you all say that His hearing is identical with His sight and His sight is identical with His hearing. That means that His non-witnessing is identical with His witnessing, and His witnessing is identical with what? With His non-witnessing. The answer will come, God willing. And praise be to God.",
+   "terms": [
+    "سمعه عين بصره",
+    "بصره عين سمعه",
+    "لا شهوده",
+    "شهوده"
+   ]
+  },
+  {
+   "start": 2716.87,
+   "end": 2761.22,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Outro music with wordless vocalization]",
+   "terms": []
+  }
+ ]
+}
