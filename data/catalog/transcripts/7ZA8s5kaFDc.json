@@ -1,0 +1,1884 @@
+{
+ "id": "7ZA8s5kaFDc",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-29T08:35:21.896101Z",
+ "duration": 2614.94,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 709.525952,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T08:35:21.896101Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 709.525952,
+   "end": 1430.4317915000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T08:35:21.896101Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 1430.4317915000001,
+   "end": 2153.8716329999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T08:35:21.896101Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 2153.8716329999997,
+   "end": 2614.94,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T08:35:21.896101Z",
+   "problem": null,
+   "segment_count": 28
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. His aid we seek. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 69.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 69.0,
+   "end": 87.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The persistence of entities (a'yan) in external reality, or their failure to persist therein, in this world and the Hereafter, is attributable to the persistence or otherwise of the reigns of the divine names (al-duwal al-asma'iyya). So understand this.”",
+   "terms": [
+    "الأعيان",
+    "الخارج",
+    "الدول الأسمائية",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 87.0,
+   "end": 106.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In fact, this is one of the most important principles that he established (may God sanctify his soul). And what is this principle? It is that if you wish to discover whether any given thing persists or not,",
+   "terms": [
+    "القاعدة",
+    "الدوام"
+   ]
+  },
+  {
+   "start": 106.0,
+   "end": 123.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "look to the name. Which name? The name that governs it (al-ism al-hakim). If that name is among the names that persist from pre-eternity to everlasting eternity,",
+   "terms": [
+    "الاسم الحاكم",
+    "الأسماء الدائمة",
+    "أزلاً وأبداً"
+   ]
+  },
+  {
+   "start": 123.0,
+   "end": 139.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "then naturally that entity will be what? It will be likewise. That effect will be what? Likewise. But if that name is not among the enduring names,",
+   "terms": [
+    "العين",
+    "الأثر",
+    "الأسماء الدائمة"
+   ]
+  },
+  {
+   "start": 139.0,
+   "end": 160.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whose reign is perpetual, but instead has a limited reign, either with both a beginning and an end, or with a beginning but no end, then does the entity itself also persist, or is its duration limited? Well? Its duration is limited.",
+   "terms": [
+    "دولة دائمة",
+    "منقطعة الأول والآخر",
+    "غير منقطعة الآخر",
+    "العين"
+   ]
+  },
+  {
+   "start": 160.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this principle actually has a number of implications. One of its most important implications—please follow me closely—one of its most important implications concerns the sciences that we study.",
+   "terms": [
+    "القاعدة",
+    "تفريعات",
+    "العلوم"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 200.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For into what categories are the sciences divided? There are sciences whose sphere of existence (wujud) and whose existential utility are confined to what? To this world. They have no other sphere.",
+   "terms": [
+    "العلوم",
+    "دائرة وجودها",
+    "فائدتها الوجودية",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 200.0,
+   "end": 218.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is illness in this world. So what do we need? The science of medicine. But if we go to another world, such as the separate imaginal realm ('alam al-mithal al-munfasil) or the realm of intellects ('alam al-'uqul), are there physicians there or not?",
+   "terms": [
+    "علم الطب",
+    "عالم المثال المنفصل",
+    "عالم العقول"
+   ]
+  },
+  {
+   "start": 218.0,
+   "end": 237.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, do we need physicians or not? We do not. Why? Because is there illness or not? There is no illness. In this world, if you wish to grow something, what science do you need? The science of agriculture.",
+   "terms": [
+    "المرض",
+    "علم الزراعة"
+   ]
+  },
+  {
+   "start": 237.0,
+   "end": 251.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in a world in which things come into being through “Be, and it is” [Ya Sin 36:82], do you still need agricultural science, an agricultural engineer and the requisite conditions, or do you not? Well? You do not.",
+   "terms": [
+    "كن فيكون",
+    "علم الزراعة",
+    "مهندس زراعي",
+    "شرائط"
+   ]
+  },
+  {
+   "start": 251.0,
+   "end": 269.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when we consider our world, there are many sciences, so many of them. Astronomy, geology, medicine, engineering, architecture, the sciences of building cities, the sciences of building houses, I don't know, hundreds, indeed thousands, of worldly sciences.",
+   "terms": [
+    "علوم الفلك",
+    "علوم الجيولوجيا",
+    "علوم الهندسة",
+    "العلوم الدنيوية"
+   ]
+  },
+  {
+   "start": 269.0,
+   "end": 285.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do these still have a place in realms of existence (nasha'at) other than this worldly one, or do they have no place? Well? Why do they have no place? Because this is a negative proposition by virtue of the absence of its subject (saliba bi-intifa' al-mawdu'). They have no subject matter there.",
+   "terms": [
+    "نشآت غير دنيوية",
+    "سالبة بانتفاء الموضوع",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 285.0,
+   "end": 305.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, bear this in mind lest someone come along and say to me, “Then, Sayyid, we have no need of engineering in this world.” No, no, no! We need engineering in this world. We need medicine. We need astronomy. We need industry. We need technology. We need computers too, and we need telecommunications as well. Why?",
+   "terms": [
+    "علم الهندسة",
+    "علم الطب",
+    "علم الفلك",
+    "الصناعات"
+   ]
+  },
+  {
+   "start": 305.0,
+   "end": 324.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because all these things create the conditions that enable a human being to work more effectively for what? For that other world. So their results are there. But will you still need these sciences themselves in the other realm of existence, or will you not? You will not.",
+   "terms": [
+    "الإنسان",
+    "ذلك العالم",
+    "النشأة الأخرى"
+   ]
+  },
+  {
+   "start": 324.0,
+   "end": 343.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At this point, I want to open a brief parenthesis and pursue something. We ask those who say that resurrection (ma'ad) is elemental ('unsuri)—elemental, meaning that this very body, with all its worldly characteristics, is what on the Day of Resurrection?",
+   "terms": [
+    "المعاد العنصري",
+    "الجسم",
+    "الخصوصيات الدنيوية",
+    "يوم القيامة"
+   ]
+  },
+  {
+   "start": 343.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? It is raised and gathered. Does this body fall ill there or not? Well? Brother, what happened? When we brought this body into this world, it fell ill. When we took it where? To the Hereafter, it no longer falls ill.",
+   "terms": [
+    "يحشر",
+    "الجسم",
+    "الدنيا",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Follow me very, very carefully, one point at a time. Does it go gray here or not? Does it become decrepit or not? Does it get tired or not? Does it sleep or not? And there are dozens of other effects. What happens? What is it that happens",
+   "terms": [
+    "الهرم",
+    "الآثار"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 390.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "when this elemental body (al-badan al-'unsuri) passes into the Hereafter, such that all these things disappear from it? There is a question here. Follow me closely. This is one of the most important issues in the study of resurrection. Here is the question.",
+   "terms": [
+    "البدن العنصري",
+    "الآخرة",
+    "المعاد"
+   ]
+  },
+  {
+   "start": 390.0,
+   "end": 408.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the body in the Hereafter is the very same elemental body as in this world, then its necessary concomitants (lawazim) must be what? They must be present with it. And if we find that the necessary concomitants are absent, is that which entails them (malzum) present or absent?",
+   "terms": [
+    "البدن الدنيوي العنصري",
+    "اللوازم",
+    "الملزوم",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 408.0,
+   "end": 424.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is impossible for the necessary concomitants to be absent while that which entails them is what? Present. The practitioners of theology (kalam), the theologian who says that we pass from one worldly existence to what?",
+   "terms": [
+    "اللوازم",
+    "الملزوم",
+    "أهل الكلام",
+    "المتكلم"
+   ]
+  },
+  {
+   "start": 424.0,
+   "end": 442.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To a second worldly existence, must answer this question. Then what about over there? Do we need physics, chemistry, medicine, engineering, agriculture, architecture and so on only here, or do we need them there too, my dear sir?",
+   "terms": [
+    "علم الفيزياء",
+    "الكيمياء",
+    "الطب",
+    "الهندسة"
+   ]
+  },
+  {
+   "start": 442.0,
+   "end": 462.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Do we need them or not? If the body is the same body, surely it has the same characteristics. So we need the very same sciences that govern the body here. What do we need there? Yet in the Hereafter there is absolutely no trace of a physician, an engineer, an architect and so forth.",
+   "terms": [
+    "البدن",
+    "الخصائص",
+    "العلوم",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 462.0,
+   "end": 482.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How is it that in the Hereafter, when you enter Paradise, my dear sir, you have a place large enough to accommodate all the inhabitants of Paradise? And this is not just for you. Even believers of middling rank have such a what? Such a place. What is this? Just how much space does God have?",
+   "terms": [
+    "الآخرة",
+    "الجنة",
+    "أهل الجنة",
+    "أواسط المؤمنين"
+   ]
+  },
+  {
+   "start": 482.0,
+   "end": 501.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It accommodates everyone. Every believer has what? Every believer has a place large enough to accommodate whom? All the inhabitants of Paradise! It is not as though every believer has some plot of five hundred square meters or two hundred square meters. No, it is nothing like that.",
+   "terms": [
+    "المؤمن",
+    "أهل الجنة"
+   ]
+  },
+  {
+   "start": 501.0,
+   "end": 519.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So I return to the implication I drew, namely that the sciences fall into two categories. There are worldly sciences. What does “worldly” mean? It does not mean that they are connected with this world and that their value lies in this world. No, no.",
+   "terms": [
+    "العلوم",
+    "علوم دنيوية",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 519.0,
+   "end": 534.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A person can pursue these sciences connected with this world with the intention of drawing near to God (qurba), and thereby attain what? Attain God. But do these sciences still have a place outside this world, or do they not? Well? They do not.",
+   "terms": [
+    "القربة",
+    "الله",
+    "العلوم",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 534.0,
+   "end": 553.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we wanted to bring the matter home to the brothers through a clear example, consider now the science of weights. Someone weighs fifty kilograms, seventy kilograms, ninety kilograms and so on. Then there is bodily slimness, dietary restrictions, dieting and so forth.",
+   "terms": [
+    "علم الأوزان",
+    "نحافة البدن",
+    "الحمية",
+    "الرجيم الغذائي"
+   ]
+  },
+  {
+   "start": 553.0,
+   "end": 574.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do these things exist? They exist here. Go to other planets where there is no longer any weight. Do these things exist there or not? Do these rules apply? Do the rules governing weight apply or not? They do not. Why? Because the laws governing weights differ from one place to another, even while we are within this world.",
+   "terms": [
+    "الكواكب",
+    "أحكام الوزن",
+    "قواعد الأوزان"
+   ]
+  },
+  {
+   "start": 574.0,
+   "end": 592.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, there is a debate among the mystics ('urafa'). I leave the matter to you. We are afraid to issue a ruling on it here. Are jurisprudence (fiqh) and the principles of jurisprudence (usul al-fiqh), my dear sir, sciences belonging to this realm of existence, in the same category as physics, chemistry and medicine?",
+   "terms": [
+    "العرفاء",
+    "الفقه",
+    "الأصول",
+    "النشأة"
+   ]
+  },
+  {
+   "start": 592.0,
+   "end": 609.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or are they like the sciences of divine unity (tawhid), the Imamate (imama) and resurrection? Which of the two? For is the science of divine unity a science tied to this realm of existence? Well? I mean, do the angels possess knowledge of divine unity or not? Well? Good. Is there divine unity in the imaginal realm or not? Yes.",
+   "terms": [
+    "علم التوحيد",
+    "علم الإمامة",
+    "علم المعاد",
+    "عالم المثال"
+   ]
+  },
+  {
+   "start": 609.0,
+   "end": 628.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there divine unity in the intermediate realm ('alam al-barzakh) or not? But in the intermediate realm there is no astronomical engineer, my dear sir. Why? Because in the intermediate realm, do they need an agricultural engineer or not? Well? Do they need an architect to build them a house or not?",
+   "terms": [
+    "عالم البرزخ",
+    "التوحيد",
+    "مهندس زراعي",
+    "مهندس معماري"
+   ]
+  },
+  {
+   "start": 628.0,
+   "end": 645.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So someone who was an architect here, can he still find a job there or can he not? No, he cannot find a job there, because there is no need for an architect. But someone who affirms divine unity (muwahhid) and is learned in divine unity here, will he find work there or not? Where does his principal work actually begin?",
+   "terms": [
+    "مهندس معماري",
+    "الموحد",
+    "العالم بالتوحيد"
+   ]
+  },
+  {
+   "start": 645.0,
+   "end": 663.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It begins there. For acquired knowledge (al-'ilm al-husuli) here, the knowledge we have here, is the seed of unveiling (mukashafa) and direct witnessing (mushahada) there. His principal work actually begins where? There.",
+   "terms": [
+    "العلم الحصولي",
+    "المعرفة",
+    "المكاشفة",
+    "المشاهدة"
+   ]
+  },
+  {
+   "start": 663.0,
+   "end": 679.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you find that when al-Ghazali classifies the sciences in Ihya' al-'Ulum, among which sciences does he place jurisprudence? Among the sciences of this world. By placing it among the sciences of this world, he does not mean to disparage them in that respect.",
+   "terms": [
+    "الغزالي",
+    "إحياء العلوم",
+    "علم الفقه",
+    "علوم الدنيا"
+   ]
+  },
+  {
+   "start": 679.0,
+   "end": 695.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No. He means to say that the sphere in which they are needed is connected with what? With this realm of existence. Al-Fayd al-Kashani says to him, “By God, that is the learning of your fathers and forefathers. Our learning is nothing like that. Our science of jurisprudence is nothing like that.”",
+   "terms": [
+    "النشأة",
+    "الفيض الكاشاني",
+    "علم الفقه"
+   ]
+  },
+  {
+   "start": 695.0,
+   "end": 709.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I don't know what al-Fayd means here either. I don't know. He says, “Yes, that is the jurisprudence of the Sunnis (al-'amma). And your jurisprudence belongs to which sciences? To the sciences of this world. But our jurisprudence, which is the jurisprudence of the Ahl al-Bayt (the Prophet's household), belongs to what? To the Hereafter.”",
+   "terms": [
+    "الفيض",
+    "فقه العامة",
+    "فقه أهل البيت",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 709.53,
+   "end": 725.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If by belonging to the Hereafter he means that its results become apparent in the Hereafter, well, all jurisprudence (fiqh) is like that. The effects of its laws become apparent in the Hereafter. Even the effects of physics become apparent in the Hereafter! If what he means is that, just as in this world...",
+   "terms": [
+    "الآخرة",
+    "الفقه",
+    "فيزياء"
+   ]
+  },
+  {
+   "start": 725.53,
+   "end": 739.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We need a jurist (faqih) and a manual of practical rulings (risala 'amaliyya), God willing, in the Hereafter too we shall need a jurist and a manual, though hopefully without marginal glosses! Do we need a jurist and a manual of practical rulings in the Hereafter too? No, what is the question here?",
+   "terms": [
+    "فقيه",
+    "رسالة عملية",
+    "حواشي"
+   ]
+  },
+  {
+   "start": 739.53,
+   "end": 758.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the intermediate realm (barzakh) and at the Great Gathering (al-hashr al-akbar), do we need a jurist to issue legal opinions in the Hereafter just as he does in this world, or do we have no need of him? Well? We have no need of that. But what about divine unity (tawhid)? There we do have a need. Knowledge of divine unity remains present and continues.",
+   "terms": [
+    "البرزخ",
+    "الحشر الأكبر",
+    "الفقيه",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 758.53,
+   "end": 776.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one application of what? Of the permanence of the names and their lack of permanence. In virtue of the permanence of what? The permanence or impermanence of the entities (a'yan) depends on the permanence or impermanence of the reigns of the names (duwal al-asma').",
+   "terms": [
+    "دوام الأسماء",
+    "الأعيان",
+    "دول الأسماء"
+   ]
+  },
+  {
+   "start": 776.53,
+   "end": 798.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the permanence of the entities in external reality...” Pay attention. So we are not discussing the immutable entities (al-a'yan al-thabita). Which entities are we discussing? The external entities (al-a'yan al-kharijiyya). “And the permanence of the entities in external reality, or their impermanence in external reality, in this world and the Hereafter...”",
+   "terms": [
+    "الأعيان الثابتة",
+    "الأعيان الخارجية",
+    "الخارج",
+    "دنيا وآخرة"
+   ]
+  },
+  {
+   "start": 798.53,
+   "end": 815.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, it is clear that in this world some of the names come to an end, while others do what? For example, the Sacred Law (Shari'a) falls under one of the names. But does it continue or come to an end in this world? It comes to an end.",
+   "terms": [
+    "الأسماء",
+    "الشريعة",
+    "منقطعة"
+   ]
+  },
+  {
+   "start": 815.53,
+   "end": 818.53,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Except that there is no prophet after me.”",
+   "terms": [
+    "لا نبي بعدي"
+   ]
+  },
+  {
+   "start": 818.53,
+   "end": 823.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what about spiritual guardianship (wilaya)? Does that too come to an end, or does it continue?",
+   "terms": [
+    "الولاية"
+   ]
+  },
+  {
+   "start": 823.53,
+   "end": 826.53,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The earth is never without a proof of God (hujja).”",
+   "terms": [
+    "لا تخلو الأرض من حجة"
+   ]
+  },
+  {
+   "start": 826.53,
+   "end": 845.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it appears that even in this world we have some names that continue, while other names do what? They come to an end. What about the Hereafter? It is the same there. We have some names whose entities never cease, whose entities are everlasting, while other names have entities that are what? That are not everlasting.",
+   "terms": [
+    "الأسماء",
+    "أعيانها",
+    "خالدة",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 845.53,
+   "end": 864.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those who enter Paradise, are their entities thereafter permanent or impermanent? Permanent. But as for those who enter the Fire and subsequently, for one reason or another, through intercession (shafa'a) or some other means, come out of what? Out of the Fire...",
+   "terms": [
+    "الجنة",
+    "الأعيان",
+    "النار",
+    "شفاعة"
+   ]
+  },
+  {
+   "start": 864.53,
+   "end": 880.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those whom God has freed from the Fire, who have that written on their foreheads and who plead, “O Messenger of God, at least remove this from us!” These people come out of the Fire and enter what? Paradise. But wherever they go, where is this written? Right here!",
+   "terms": [
+    "عتقاء الله من النار",
+    "جبينهم",
+    "رسول الله",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 880.53,
+   "end": 898.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I do not know how it is written, but it is written on their foreheads that they are those whom God has freed from what? From the Fire. After a time, they appeal to the Most Noble Messenger through an intermediary, not directly. They approach the Most Noble Messenger through the angels. It appears that the Messenger of God has angels there who submit reports to him.",
+   "terms": [
+    "عتقاء الله",
+    "الرسول الأعظم",
+    "الملائكة",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 898.53,
+   "end": 918.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Read the narrations (riwayat) and you will find this matter very clear indeed. From time to time, my dear friends, the Messenger of God (peace be upon him and his family) sends out a team and says, “Find out for me how the people of the Fire are faring.” They come back and submit their report to him, saying, “Such and such a group say this, such and such a group say that, and such and such a group say this.” The Messenger of God (peace be upon him and his family) says, “Do this for such and such a group, and do that for such and such a group,” and so on.",
+   "terms": [
+    "الروايات",
+    "رسول الله",
+    "أهل النار"
+   ]
+  },
+  {
+   "start": 918.53,
+   "end": 936.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does the reign of spiritual guardianship continue there or does it not? This is neither prophethood (nubuwwa) nor legislation (tashri'). What function is this? This is the function of spiritual guardianship. It continues. Read about it in the narrations. They are very subtle, very precise, and very painful, very painful indeed.",
+   "terms": [
+    "دولة الولاية",
+    "النبوة",
+    "التشريع",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 936.53,
+   "end": 959.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How these inhabitants of the Fire appeal to the Messenger of God (peace be upon him and his family) for redress! In any event, what about these people? They were governed by one of the names. But is this name permanent in the Hereafter or does it cease? When a person was in the Fire, he was under one of the names. Was it permanent or did it cease? It ceased, because subsequently he comes out of the Fire and enters Paradise.",
+   "terms": [
+    "أصحاب النار",
+    "رسول الله",
+    "الأسماء",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 959.53,
+   "end": 976.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The permanence of the entities in external reality, or their impermanence therein,” that is, in external reality, “in this world and the Hereafter, is attributable to the permanence or impermanence of the reigns of the names. So understand this, for if you reflect deeply on this observation (tanbih) and realize within yourself what this observation is intended to convey, there will become apparent...”",
+   "terms": [
+    "دوام الأعيان",
+    "الدول الأسمائية",
+    "التنبيه",
+    "تحققت"
+   ]
+  },
+  {
+   "start": 976.53,
+   "end": 995.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. It is not simply a matter of “reflecting deeply.” That is the theoretical dimension. What matters is that second dimension. What is it? “And you realize it within yourself” (tahaqqaqta), not “and you learn it.” The first one, “you reflect deeply,” is the dimension of acquired knowledge ('ilm husuli). But where does the really important point lie?",
+   "terms": [
+    "أمعنت النظر",
+    "البعد النظري",
+    "تحققت",
+    "البعد الحصولي"
+   ]
+  },
+  {
+   "start": 995.53,
+   "end": 1012.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not mean that you become a critical scholar (muhaqqiq)! “You realize it within yourself” means that you yourself have realized what? These names within yourself. “And you realize within yourself” what is conveyed in this observation, “and you realize within yourself what is intended by it, many mysteries will become apparent to you.”",
+   "terms": [
+    "محقق",
+    "تحققت",
+    "الأسماء",
+    "أسرار"
+   ]
+  },
+  {
+   "start": 1012.53,
+   "end": 1028.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now why is it that so many mysteries do not become apparent to us? Because what do we have? What do we have? “You reflect deeply.” He is saying, “You reflect deeply and you realize it within yourself.” Well, we have not realized it within ourselves.",
+   "terms": [
+    "أسرار",
+    "أمعنت النظر",
+    "تحققت"
+   ]
+  },
+  {
+   "start": 1028.53,
+   "end": 1049.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let us realize these names within ourselves and become a locus of manifestation (mazhar). And let us do what? Attain annihilation (fana') in these names. At that point, what will become manifest through us? The effects of those names. So if the name is one of the permanent names, will you then be permanent or will you cease? No, you will be permanent.",
+   "terms": [
+    "الأسماء",
+    "مظهرا",
+    "الفناء",
+    "الأسماء الدائمة"
+   ]
+  },
+  {
+   "start": 1049.53,
+   "end": 1071.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And really, you should not find this matter surprising. A person writes something in this world, and this is one of the clearest examples of it. He writes a book, writes a treatise, writes something, and before he has even gone home, my dear friends, what is forgotten? That work. It is forgotten.",
+   "terms": [
+    "كتابا",
+    "رسالة",
+    "الأثر"
+   ]
+  },
+  {
+   "start": 1071.53,
+   "end": 1093.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that true or not? It is not that the work is forgotten after he dies. No, no, no! While he is still in this world, what happens? The work is forgotten. Someone else wrote a book three thousand years ago, and to this very day, what are you doing with it? Where does the difference lie? What is going on here? Why?",
+   "terms": [
+    "الأثر",
+    "كتابا"
+   ]
+  },
+  {
+   "start": 1093.53,
+   "end": 1117.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Much of what we now find in the writings of the eminent scholars, take Mulla Sadra (may God have mercy on him), for example. Much of what he said, had others said it before him or had they not? Many of these things had already been said. But do you even know the names of those books, let alone study them together? Do you know them or not? They are gone, finished, vanished. That is the end of them.",
+   "terms": [
+    "الأعلام",
+    "ملا صدرا",
+    "الكتب"
+   ]
+  },
+  {
+   "start": 1117.53,
+   "end": 1139.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet this man wrote a book, and now, four hundred years later, my dear friends, here we are, four hundred years on from the year 1050 of the Hijra. We are now in 1427, so approximately four centuries less a quarter of a century, that is, three hundred and seventy-five years. What of this book, my dear friends? It is alive, present in our midst. We study it together and draw nearer to God through it.",
+   "terms": [
+    "الهجرة",
+    "الكتاب",
+    "نتقرب به إلى الله"
+   ]
+  },
+  {
+   "start": 1139.53,
+   "end": 1157.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is really something of great value, that a person should be able to do what? To write something, to give something, to secure for himself a good deed (hasana) that stays with him for years, hundreds of years, indeed thousands of what? Thousands of years. Is Plato still alive today or is he not?",
+   "terms": [
+    "حسنة",
+    "أفلاطون"
+   ]
+  },
+  {
+   "start": 1157.53,
+   "end": 1172.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Is Aristotle alive or is he not? Say what you like. Say that he did not believe in the Resurrection (ma'ad), that he was no monotheist (muwahhid). I don't know, call him whatever you like. But is he still present or is he not?",
+   "terms": [
+    "أرسطو",
+    "المعاد",
+    "موحد"
+   ]
+  },
+  {
+   "start": 1172.53,
+   "end": 1188.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Another observation. Know that the things...” Well, now he wants to draw attention to an issue. This second observation conforms to some extent to the rule we mentioned previously. What is that rule? It is that in the observations...",
+   "terms": [
+    "تنبيه آخر",
+    "الضابطة",
+    "التنبيهات"
+   ]
+  },
+  {
+   "start": 1188.53,
+   "end": 1206.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Qaysari taught us, or explained to us, that in the observations we want to speak in the language of the proponents of rational inquiry (ahl al-nazar) and provide what? The philosophical principles underlying the claims of mystical gnosis ('irfan). That was not the case in the first observation. In the second observation, however, we come close to this rule.",
+   "terms": [
+    "القيصري",
+    "أهل النظر",
+    "القواعد الفلسفية",
+    "المدعيات العرفانية"
+   ]
+  },
+  {
+   "start": 1206.53,
+   "end": 1223.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He really wants to discuss certain matters connected with mystical gnosis. In whose language does he discuss them? In the language of the proponents of rational inquiry. He says that everything pertaining to things and existents in external reality...",
+   "terms": [
+    "العرفان",
+    "أهل النظر",
+    "الموجودات",
+    "خارجا"
+   ]
+  },
+  {
+   "start": 1223.53,
+   "end": 1242.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, the external entities, absolutely all external entities, meaning whatever lies beyond the divine domain (al-suq' al-rububi), all of these come under which name? Well? Under the name the Manifest (al-Zahir).",
+   "terms": [
+    "الأعيان الخارجية",
+    "الصقع الربوبي",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1242.53,
+   "end": 1259.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. The observation seeks to draw attention to this point, namely, that everything other than God (ma siwa Allah) and outside the divine domain falls under which name? Under the reign of which name? The Manifest.",
+   "terms": [
+    "ما سوى الله",
+    "الصقع الربوبي",
+    "دولة الاسم",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1259.53,
+   "end": 1264.53,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is the First and the Last, the Manifest and the Hidden.” [al-Hadid 57:3]",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1264.53,
+   "end": 1288.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So everything other than the divine domain falls under the reign of what? Under the reign of the Manifest. In other words, everything among the external entities that lies outside the divine domain is a locus of manifestation of what? A locus of manifestation of the name the Manifest.",
+   "terms": [
+    "الصقع الربوبي",
+    "دولة الظاهر",
+    "الأعيان الخارجية",
+    "مظهر الاسم الظاهر"
+   ]
+  },
+  {
+   "start": 1288.53,
+   "end": 1315.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Know that all the things that exist in external reality fall under...” It is not “the name of the Manifest.” We have mentioned repeatedly that when these people mean by “name” (ism) the Essence (dhat) together with one of its determinations (ta'ayyunat), that is, the name in the terminology of mystical gnosis, what do they say? “The name the Manifest” (al-ism al-Zahir), not “the name of the Manifest” (ism al-Zahir).",
+   "terms": [
+    "الاسم الظاهر",
+    "اسم الظاهر",
+    "الذات",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 1315.53,
+   "end": 1333.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Under the name the Manifest.” But in what respect? These things, of course, this expression “in respect of” is an addition, because he has already said “in external reality.” This phrase, “in respect of their external existence (wujud),” serves what purpose? Emphasis. After all, his expression is “that exist” where? “In external reality.”",
+   "terms": [
+    "الاسم الظاهر",
+    "وجودها الخارجي",
+    "الخارج",
+    "تأكيد"
+   ]
+  },
+  {
+   "start": 1333.53,
+   "end": 1358.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So “in respect of their external existence” is an emphatic qualification intended to guard against a misunderstanding. These things that exist in external reality also have existence where? In knowledge. Considered in respect of their existence in knowledge, do they fall under the name the Manifest or under the name the Hidden (al-Batin)? Yes, under the name the Hidden. In other words, he means the immutable entities.",
+   "terms": [
+    "وجودها الخارجي",
+    "وجودها في العلم",
+    "الباطن",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1358.53,
+   "end": 1378.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because these things in external reality are manifestations of what? Manifestations of the entities. And do the entities pertain to what is other than God, or do they pertain to the divine domain? We said that they are the necessary concomitants (lawazim) of the names and attributes (sifat). And what about the names and attributes? They are at the station of inclusive unity (wahidiyya).",
+   "terms": [
+    "مظاهر الأعيان",
+    "الصقع الربوبي",
+    "لوازم الأسماء والصفات",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1378.53,
+   "end": 1392.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In respect of their” what? “External existence. As for their existence in knowledge, they fall under another name, namely the Hidden.” Very well.",
+   "terms": [
+    "وجودها الخارجي",
+    "وجودها العلمي",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1392.53,
+   "end": 1406.53,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is the relation of the Real (al-Haqq) to this name? What is meant here by the Real? The Real means what we discussed in the first chapter, namely the Essence considered without condition as the common ground of all divisions (la bi-shart maqsami).",
+   "terms": [
+    "الحق",
+    "الفصل الأول",
+    "الذات",
+    "لا بشرط المقسمي"
+   ]
+  },
+  {
+   "start": 1406.53,
+   "end": 1430.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the Real, in respect of His manifestation,” is what? “Is identical with the Manifest.” This is what we have pointed out time and again. We said that when these faculties are considered in relation to the soul (nafs), namely reason ('aql), imagination (khayal), and sense perception (hiss), is the soul identical with these faculties or is it other than them?",
+   "terms": [
+    "عين الظاهر",
+    "النفس",
+    "العقل",
+    "الخيال"
+   ]
+  },
+  {
+   "start": 1430.43,
+   "end": 1449.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is identical with them! No, it is identical with them! In its unity, it is all the faculties. It is the soul (nafs), but the soul considered at what level? At this level, not the soul considered absolutely. We said that it is the soul itself that is present here.",
+   "terms": [
+    "النفس",
+    "القوى",
+    "وحدتها",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1449.43,
+   "end": 1465.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not that the faculty is something distinct from the possessor of the faculty, from the soul. No, that is not how matters stand. The soul itself is present, but at this level, at this level.",
+   "terms": [
+    "القوة",
+    "ذي القوة",
+    "النفس",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1465.43,
+   "end": 1486.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the Real (al-Haqq), glorified and exalted is He, considered in Himself, then, identical with the Manifest (al-Zahir)? No. In respect of this level, He is identical with what? With this Manifest. Hence he said, “The Real, in respect of His manifestation (zuhur), is identical with” what? “With the Manifest.”",
+   "terms": [
+    "الحق",
+    "الظاهر",
+    "ظهوره",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1486.43,
+   "end": 1506.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the Real, in respect of His hiddenness (butun), is identical with what? With the Hidden (al-Batin). And the Real, in respect of His firstness (awwaliyya), is identical with the First (al-Awwal). And the Real, in respect of His lastness (akhiriyya), is identical with what? With the Last (al-Akhir).",
+   "terms": [
+    "الباطن",
+    "الأول",
+    "الآخر",
+    "بطونه"
+   ]
+  },
+  {
+   "start": 1506.43,
+   "end": 1526.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall that we have raised this repeatedly. What determines the point of identity (ittihad) between the subject (mawdu') and the predicate (mahmul)? Is it the subject or the predicate? We have said repeatedly that what determines the locus of identity is not the subject. What determines the locus of identity? The predicate.",
+   "terms": [
+    "الاتحاد",
+    "الموضوع",
+    "المحمول",
+    "محور الاتحاد"
+   ]
+  },
+  {
+   "start": 1526.43,
+   "end": 1544.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you say, “The human being is rational,” “The human being is standing,” and “The human being is knowledgeable,” what is the subject in all these cases? The human being. But rationality (natiqiyya) is identical with the human being in what respect? In respect of the essence (dhat).",
+   "terms": [
+    "الإنسان",
+    "ناطق",
+    "الناطقية",
+    "الذات"
+   ]
+  },
+  {
+   "start": 1544.43,
+   "end": 1562.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And knowledge is identical with the human being in what respect? In respect of the essence or the attributes (sifat)? The attributes. And standing is identical with the human being in what respect? In respect of acts (af'al). Hence we have a name of the essence, a name of an attribute, and a name of what? A name of an act. I wonder whether this point is clear.",
+   "terms": [
+    "العلم",
+    "الصفات",
+    "الأفعال",
+    "اسم ذات"
+   ]
+  },
+  {
+   "start": 1562.43,
+   "end": 1580.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The same applies here. So do not immediately jump to the conclusion and say, “Does that mean there is an identity?” The answer is yes, but what determines the locus of identity? The predicate. And what is the predicate here? The Manifest. And where does the Manifest stand in the hierarchy of existence (wujud)?",
+   "terms": [
+    "الاتحاد",
+    "المحمول",
+    "الظاهر",
+    "درجته الوجودية"
+   ]
+  },
+  {
+   "start": 1580.43,
+   "end": 1598.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Manifest is one of the principal names (ummahat al-asma') at the station of what? Of inclusive unity (wahidiyya). The First, the Last, the Manifest, and the Hidden fall under God and the All-Merciful (al-Rahman). Now, God and the All-Merciful fall under what? What comes before it?",
+   "terms": [
+    "أمهات الأسماء",
+    "الواحدية",
+    "الله",
+    "الرحمن"
+   ]
+  },
+  {
+   "start": 1598.43,
+   "end": 1614.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before inclusive unity there is absolute oneness (ahadiyya). And absolute oneness is what sort of determination (ta'ayyun)? One of the determinations of the Essence considered without condition as the common ground of all divisions (la bi-shart maqsami). So when we speak of identity, do not jump to the conclusion, “There you are! These people profess identity! Just look at what they are saying!”",
+   "terms": [
+    "الواحدية",
+    "الأحدية",
+    "تعين",
+    "الذات لا بشرط المقسمي"
+   ]
+  },
+  {
+   "start": 1614.43,
+   "end": 1632.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What determines this identity? The Manifest determines it. And how many levels separate the Manifest from the Essence? We must descend at least three or four levels for this identity to be realized. He says, “And the Real, in respect of His manifestation, is identical with the Manifest.”",
+   "terms": [
+    "الاتحاد",
+    "الظاهر",
+    "الذات",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1632.43,
+   "end": 1652.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have said repeatedly that, unfortunately, this book is technically deficient in several respects. But since it was the book the brothers had at hand, I mean the one available in the bookshops, I told you to get it. Otherwise, this “just as” has absolutely no business being at the beginning of a new line, because it completes the statement that the Real, in respect of His manifestation, is identical with the Manifest,",
+   "terms": [
+    "كما",
+    "الحق",
+    "ظهوره",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1652.43,
+   "end": 1672.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“just as, in respect of His hiddenness,” He is what? “Identical with the Hidden.” So there should be a comma here. And where should this “just as” go? It should continue the preceding statement rather than begin a new line. Otherwise, if you break it off, put a full stop there, and say, “Just as He, in respect of His hiddenness, is identical with the Hidden, so just as the entities…” Well, what does the sentence mean?",
+   "terms": [
+    "بطونه",
+    "الباطن",
+    "الأعيان",
+    "كما"
+   ]
+  },
+  {
+   "start": 1672.43,
+   "end": 1696.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It makes no sense. Indeed, this sentence really makes no sense. What does this “just as” at the beginning of the line mean? When does its meaning become clear? When you read it as follows. “And the Real, in respect of His manifestation, is identical with the Manifest, just as the Real, in respect of His hiddenness,” is what? “Identical with the Hidden.”",
+   "terms": [
+    "الحق",
+    "الظاهر",
+    "بطونه",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1696.43,
+   "end": 1714.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now he wants to give an example of what? Of the Hidden. What is an example of the Hidden? He says, “The immutable entities (al-a'yan al-thabita).” Are the immutable entities hidden or manifest? We said that things in the external world fall under which name? The Manifest.",
+   "terms": [
+    "الباطن",
+    "الأعيان الثابتة",
+    "الخارج",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1714.43,
+   "end": 1731.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Those very external things, however, considered with respect to their existence in knowledge (wujud 'ilmi), fall under which name? The Hidden. He says, “Thus, just as…” Now this “thus, just as” introduces a new point. “Thus, just as the immutable entities…”",
+   "terms": [
+    "الأشياء الخارجية",
+    "وجودها العلمي",
+    "الباطن",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1731.43,
+   "end": 1754.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Move that “just as” up for me and put a full stop. Now what do we have? A new point. A full stop, a new point. “Thus, just as the entities fixed in knowledge are, in respect of the Hidden, His names, exalted is He…”",
+   "terms": [
+    "الأعيان الثابتة",
+    "العلم",
+    "الباطن",
+    "أسماؤه"
+   ]
+  },
+  {
+   "start": 1754.43,
+   "end": 1771.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now look. Pay close attention to me. What did we have? A name (ism). And we said that the loci of manifestation (mazahir) of the names in the divine realm (al-suq' al-rububi) are what? The immutable entities.",
+   "terms": [
+    "اسم",
+    "مظاهر الأسماء",
+    "الصقع الربوبي",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1771.43,
+   "end": 1795.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now he says that if you consider the entities from the standpoint that things in the external world are their loci of manifestation, what do the entities become? They then become names. Pay close attention. If you consider the entities in relation to the names, the entities are loci of manifestation, and what are the names? They are that which is manifest. Is that not so?",
+   "terms": [
+    "الأعيان",
+    "الخارج",
+    "مظاهر",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 1795.43,
+   "end": 1812.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, we have a name, and we have a locus of manifestation for one of the names. What did we call this locus of manifestation in the divine realm? The immutable entities. Then we came to the external world and said that the external entities (al-a'yan al-kharijiyya) are loci of manifestation of what? Loci of manifestation of the entities.",
+   "terms": [
+    "مظهر",
+    "الصقع الربوبي",
+    "الأعيان الثابتة",
+    "الأعيان الخارجية"
+   ]
+  },
+  {
+   "start": 1812.43,
+   "end": 1832.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that if these become loci of manifestation, what do the entities become? They become names. So it becomes clear what these people are doing. Pay attention to the rule. They sometimes refer to something as a locus of manifestation when in fact it is what? One of the names.",
+   "terms": [
+    "مظاهر",
+    "الأعيان",
+    "أسماء",
+    "القاعدة"
+   ]
+  },
+  {
+   "start": 1832.43,
+   "end": 1854.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So pay attention to the wording. He says, “Thus, just as the entities fixed in knowledge are, in respect of the Hidden, His names, exalted is He…” Why are they His names, when we said that the entities were what? Names or loci of manifestation of the names?",
+   "terms": [
+    "الأعيان الثابتة",
+    "العلم",
+    "الباطن",
+    "مظاهر الأسماء"
+   ]
+  },
+  {
+   "start": 1854.43,
+   "end": 1874.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that this, too, is by virtue of what? Of the fact that the locus of manifestation has itself come to have what? A locus of manifestation. So we refer to the locus of manifestation as what? As one of the names. Now, a very important conclusion will follow from this later on. Stay with me.",
+   "terms": [
+    "المظهر",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 1874.43,
+   "end": 1894.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, just as the entities fixed in knowledge, in respect of the Hidden…” Not in respect of the Manifest, because we said that the external entities are connected with the name the Manifest. As for the entities, or the hidden realities, the realities connected with the divine realm, what are they connected with? With the name the Hidden.",
+   "terms": [
+    "الأعيان الثابتة",
+    "الأعيان الخارجية",
+    "الصقع الربوبي",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1894.43,
+   "end": 1916.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…are His names, exalted is He, and the external existents are the loci of manifestation of these names,” which are the entities, or the loci of manifestation of the entities. Although, according to the rules of grammar, what does “their loci of manifestation” refer back to? To the names or to the entities?",
+   "terms": [
+    "أسماؤه",
+    "الموجودات الخارجية",
+    "مظاهر",
+    "الأعيان"
+   ]
+  },
+  {
+   "start": 1916.43,
+   "end": 1939.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To the names, because that is the nearest antecedent of the pronoun. And the external existents are loci of manifestation of what? Loci of manifestation of the names. But which names? Not the names of which the entities are loci of manifestation, but the names that are what? That are the entities, which in turn are loci of manifestation in relation to the names at the station of inclusive unity. I wonder whether this passage is clear.",
+   "terms": [
+    "الأسماء",
+    "الموجودات الخارجية",
+    "الأعيان",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1939.43,
+   "end": 1964.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the external existents are their loci of manifestation.” Now we come to the corresponding clause of this “thus, just as.” “Thus, just as the entities are such and such, so too the natures (taba'i') of the entities existing in the external world are, in respect of the Manifest, His names, exalted is He.”",
+   "terms": [
+    "الموجودات الخارجية",
+    "مظاهرها",
+    "طبائع الأعيان",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1964.43,
+   "end": 1985.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now stay with me. See what sort of rule this man is going to establish for us. It is this. He says that when you turn your attention to the external world, what do you have? You have genera (ajnas), and what else? Species (anwa'). You speak of the human species, the bovine species, the ovine species. You speak of such and such a genus, this genus, that genus.",
+   "terms": [
+    "الخارج",
+    "أجناس",
+    "أنواع",
+    "نوع الإنسان"
+   ]
+  },
+  {
+   "start": 1985.43,
+   "end": 1999.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. These genera and species, to use the language of philosophy, are they loci of manifestation or names? The rule would require them to be loci of manifestation. Yet he says that these are names.",
+   "terms": [
+    "الأجناس",
+    "الأنواع",
+    "مظاهر",
+    "أسماء"
+   ]
+  },
+  {
+   "start": 1999.43,
+   "end": 2012.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because he speaks of their loci of manifestation. For instance, the human species is one of the divine names. Who are its loci of manifestation? Zayd, 'Amr, Bakr, Khalid, and as many others as God wills.",
+   "terms": [
+    "نوع الإنسان",
+    "الأسماء الإلهية",
+    "مظاهرها",
+    "زيد"
+   ]
+  },
+  {
+   "start": 2012.43,
+   "end": 2020.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But are these names names of acts, names of attributes, or names of the Essence?",
+   "terms": [
+    "أسماء فعل",
+    "أسماء صفة",
+    "أسماء ذات"
+   ]
+  },
+  {
+   "start": 2020.43,
+   "end": 2021.43,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Of acts.",
+   "terms": [
+    "فعل"
+   ]
+  },
+  {
+   "start": 2021.43,
+   "end": 2039.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent! As I told you, when he says, then, “The Real is identical with them,” do not go off and say, “There you are! Come and see what these people are saying!” Where does this identity obtain? At the station of the act, not at the station of what? Not at the station of the Essence, nor at the station of the attribute that is identical with the Essence.",
+   "terms": [
+    "الحق",
+    "الاتحاد",
+    "مقام الفعل",
+    "مقام الذات"
+   ]
+  },
+  {
+   "start": 2039.43,
+   "end": 2054.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you have repeatedly read in your studies, in the discussions in al-Nihaya, that the name of an act is identical with what? With the act. Is the Provider (al-Raziq) identical with the Essence, with the act, or with the one provided for?",
+   "terms": [
+    "النهاية",
+    "اسم الفعل",
+    "الرازق",
+    "المرزوق"
+   ]
+  },
+  {
+   "start": 2054.43,
+   "end": 2071.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, if the act is temporally originated (hadith), what does this name become? Temporally originated. End of story. Here he wants to point to this very issue. So let no one say to me, “Sayyid, you previously said that the divine names and the divine modes (shu'un) were one thing, and the loci of manifestation were what? Something else.”",
+   "terms": [
+    "حادث",
+    "الأسماء الإلهية",
+    "الشؤون الإلهية",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 2071.43,
+   "end": 2092.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here he wants, in one way or another, to trace all the loci of manifestation back to what? To the names. But are they names of the Essence, names of an attribute, or names of what? So in one respect, I, you, this person and that person are each a locus of manifestation. In another respect, what are we? A name.",
+   "terms": [
+    "المظاهر",
+    "الأسماء",
+    "أسماء ذات",
+    "أسماء صفة"
+   ]
+  },
+  {
+   "start": 2092.43,
+   "end": 2109.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once you become a name, does annihilation (fana') have any meaning or does it have no meaning? It does have meaning. It does have meaning. This is the discussion we referred to earlier. We said that if we regard it as a locus of manifestation, the locus of manifestation is a reflection. It is something privative ('adami). It makes no sense for it to be annihilated or to ascend.",
+   "terms": [
+    "الفناء",
+    "المظهر",
+    "عكس",
+    "أمر عدمي"
+   ]
+  },
+  {
+   "start": 2109.43,
+   "end": 2127.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if we trace the loci of manifestation back to what? To the modes, to the names pertaining to acts, to the names of acts, then do ascent and ascension ('uruj) have meaning or do they have no meaning? Yes, they have meaning, and annihilation has meaning. We have already discussed this. Let me show you how this applies to the passage. The wording is very precise.",
+   "terms": [
+    "الشؤون",
+    "الأسماء الفعلية",
+    "العروج",
+    "الفناء"
+   ]
+  },
+  {
+   "start": 2127.43,
+   "end": 2144.43,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus, just as the entities are His names in respect of the Hidden, so too the natures of the entities existing in the external world…”",
+   "terms": [
+    "الأعيان",
+    "أسماؤه",
+    "الباطن",
+    "طبائع الأعيان"
+   ]
+  },
+  {
+   "start": 2144.43,
+   "end": 2153.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Did the immutable entities exist in the external world or in the divine realm? In the divine realm. “So too the natures of the entities existing in the external world…”",
+   "terms": [
+    "الأعيان الثابتة",
+    "الخارج",
+    "الصقع الربوبي",
+    "طبائع الأعيان"
+   ]
+  },
+  {
+   "start": 2153.87,
+   "end": 2173.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But not in respect of the Hidden (al-batin). In respect of what? In respect of the Manifest (al-zahir), they are His names, exalted is He. My dear fellow, do you not accept—pay close attention—do you not accept that, according to the theory of the lords of species (arbab al-anwa'), every species has a lord of its own?",
+   "terms": [
+    "الباطن",
+    "الظاهر",
+    "أرباب الأنواع",
+    "رب النوع"
+   ]
+  },
+  {
+   "start": 2173.87,
+   "end": 2193.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, in the terminology of the gnostics ('urafa'), this lord of the species is one of the divine modes (shu'un). But is it one of the divine modes at the station of the Essence, at the station of the attribute, or at the station of the act? That settles the matter. This is another formulation of the theory of the lords of species, another formulation of what Forms? The Platonic Forms.",
+   "terms": [
+    "العرفاء",
+    "الشؤون الإلهية",
+    "مقام الذات",
+    "المثل الأفلاطونية"
+   ]
+  },
+  {
+   "start": 2193.87,
+   "end": 2205.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is another formulation of what the narrations (riwayat) have stated, namely that everything in this world has what appointed over it? One of the angels. These are our narrations.",
+   "terms": [
+    "الروايات",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 2205.87,
+   "end": 2218.87,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Not a single drop falls without”—what?—“someone being appointed over it. Not a single leaf falls without an angel being appointed over it.”",
+   "terms": [
+    "قطرة",
+    "ورقة",
+    "ملك"
+   ]
+  },
+  {
+   "start": 2218.87,
+   "end": 2223.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why you will find, in a discussion that, God willing, we shall examine if we are granted the opportunity, in the discussion of—",
+   "terms": []
+  },
+  {
+   "start": 2223.87,
+   "end": 2225.87,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Those who govern affairs.” [al-Nazi'at 79:5]",
+   "terms": [
+    "المدبرات أمرا"
+   ]
+  },
+  {
+   "start": 2225.87,
+   "end": 2240.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have terrestrial angels, imaginal angels and intellective angels. They are all angels. These are the ones who govern, these divine modes. Are the divine modes of a single degree or of multiple degrees? Well? So, when he uses this expression and says—",
+   "terms": [
+    "ملائكة أرضية",
+    "ملائكة مثالية",
+    "ملائكة عقلية",
+    "الشؤون الإلهية"
+   ]
+  },
+  {
+   "start": 2240.87,
+   "end": 2259.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Likewise, the natures of the entities existing in the external world are His names, exalted is He, in respect of the Manifest.” As for “the individual beings”—what are they?—“they are their loci of manifestation (mazahir).” Loci of manifestation of what? Of these names. And what are these names? What are they? The entities existing in the external world.",
+   "terms": [
+    "طبائع الأعيان",
+    "الخارج",
+    "الأشخاص",
+    "مظاهرها"
+   ]
+  },
+  {
+   "start": 2259.87,
+   "end": 2279.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, immediately after explaining the philosophical principle—the gnostic principle—he proceeds to give it what kind of application? A philosophical application. He says, “Thus every external reality (haqiqa kharijiyya), whether it be a genus (jins) or”—what?—“a species (naw').”",
+   "terms": [
+    "القاعدة العرفانية",
+    "حقيقة خارجية",
+    "جنس",
+    "نوع"
+   ]
+  },
+  {
+   "start": 2279.87,
+   "end": 2297.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no longer any mention of an individual or a particular being. No. For is the individual, the particular being, a name or a locus of manifestation (mazhar)? The individual is a locus of manifestation. Yes, what is man? A mode. Humanity is one of what modes? The divine modes.",
+   "terms": [
+    "الفرد",
+    "الشخص",
+    "مظهر",
+    "الإنسانية"
+   ]
+  },
+  {
+   "start": 2297.87,
+   "end": 2316.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Cattle are one of the divine modes. Sheep are a mode. In other words, a sign of God (ayat Allah). A mode of what? One of His modes. “Thus every external reality, whether it be a genus or a species…”",
+   "terms": [
+    "البقر",
+    "الغنم",
+    "آية من آيات الله",
+    "شؤونه"
+   ]
+  },
+  {
+   "start": 2316.87,
+   "end": 2335.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So let us not get too excited about “Ayatollah! Ayatollah!” They are all signs of God, praise be to God Most High! They are all signs of God. Yes, indeed. Let us not be too upset that they call me Hujjat al-Islam, the Proof of Islam. They are all signs of God. Put your hand, my dear fellow, on your feet. They too are a sign of God! Yes, indeed. According to what? According to the logic of the Qur'an.",
+   "terms": [
+    "آية الله",
+    "آيات الله",
+    "حجة الإسلام",
+    "منطق القرآن"
+   ]
+  },
+  {
+   "start": 2335.87,
+   "end": 2353.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes. “Thus every external reality…” Granted, the signs of God differ. Some are great, some are greater, and some are what? Of course, this business of being great, greater or less than the greatest is not confined to the positive dimension. We have the greatest sign of God (Ayat Allah al-'Uzma) in the positive dimension, and where else do we have the greatest sign of God?",
+   "terms": [
+    "آيات الله",
+    "آية الله العظمى",
+    "البعد الإيجابي"
+   ]
+  },
+  {
+   "start": 2353.87,
+   "end": 2370.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the negative dimension. That is to say, Satan is what kind of sign of God? The greatest, the greatest, the greatest! But in what respect? In leading others astray. Well said, in leading others astray. Is that so or not? As for Pharaoh, my dear fellow, put some seventy-seven “greatests” beside his name!",
+   "terms": [
+    "البعد السلبي",
+    "الشيطان",
+    "الإضلال",
+    "فرعون"
+   ]
+  },
+  {
+   "start": 2370.87,
+   "end": 2390.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But in what respect? In tyranny, domineering over others, arrogance, claiming lordship, and so forth. So, likewise, do not get too upset if they do not call you Grand Ayatollah, because this designation “the greatest” does not necessarily refer to what? The positive dimension. Perhaps it refers to what dimension? The negative one. Very well.",
+   "terms": [
+    "الاستبداد",
+    "التجبر",
+    "التكبر",
+    "ادعاء الربوبية"
+   ]
+  },
+  {
+   "start": 2390.87,
+   "end": 2405.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus every external reality, whether it be a genus or a species”—what is it? What is every external reality?—“is one of the mother names (ummahat al-asma').”",
+   "terms": [
+    "حقيقة خارجية",
+    "جنس",
+    "نوع",
+    "أمهات الأسماء"
+   ]
+  },
+  {
+   "start": 2405.87,
+   "end": 2423.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what is man? Well? Man. Man. We are not speaking of the concept of man. We are speaking of man in what sense? In the sense of common predication (al-haml al-sha'i'). Man is a name and a mode. One of what modes? The divine modes.",
+   "terms": [
+    "الإنسان",
+    "مفهوم الإنسان",
+    "الحمل الشائع",
+    "الشؤون الإلهية"
+   ]
+  },
+  {
+   "start": 2423.87,
+   "end": 2440.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now he describes them as belonging to the mother names. Why? Because each one of them—is it universal or particular? Universal. But what sort of universality? Logical universality (al-kulliyya al-mantiqiyya) or universality of scope (al-kulliyya al-si'iyya)? Universality of scope, because what falls under it?",
+   "terms": [
+    "الأمهات",
+    "كلية",
+    "الكلية المنطقية",
+    "الكلية السعية"
+   ]
+  },
+  {
+   "start": 2440.87,
+   "end": 2457.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, it possesses all the perfections and modes of what? Of the individuals. He says, “Thus every name”—“Thus every external reality, whether it be a genus or a species, is one of the mother names, because it is…”",
+   "terms": [
+    "كمالات",
+    "شؤون الأفراد",
+    "حقيقة خارجية",
+    "أمهات الأسماء"
+   ]
+  },
+  {
+   "start": 2457.87,
+   "end": 2474.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This reality. Why has it become one of the mother names? This gives the reason for describing them as mothers. “Because it is universal, encompassing…” This universality is not logical universality. It is universality of scope. “Because it encompasses individual instances”—of what kind?—“particular instances.”",
+   "terms": [
+    "الأمهات",
+    "كلية",
+    "السعية",
+    "أفراد جزئية"
+   ]
+  },
+  {
+   "start": 2474.87,
+   "end": 2492.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, every individual being…” Now he takes the argument a step further. What does he want to say here? He says, up to this point, what were we saying? Is Zayd a name or a locus of manifestation of a name? “Indeed, every individual being”—what?—“is one of the names.” But which names?",
+   "terms": [
+    "شخص",
+    "زيد",
+    "مظهر",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 2492.87,
+   "end": 2499.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Ah, yes. These are no longer the universal names. Why?",
+   "terms": [
+    "الأسماء الكلية"
+   ]
+  },
+  {
+   "start": 2499.87,
+   "end": 2517.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well said. There is a principle here. You, the one whose image it is, are you united with the image or are you not? In other words, where does everything found in the image originate? It originates in the one whose image it is. It originates in that which manifests itself (al-zahir). So if this is a locus of manifestation and that is what manifests itself, what follows? There is a unity (ittihad).",
+   "terms": [
+    "صاحب الصورة",
+    "الصورة",
+    "الظاهر",
+    "اتحاد"
+   ]
+  },
+  {
+   "start": 2517.87,
+   "end": 2532.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, every…” So you and I, each one of us, everything, in reality, ultimately amounts to what? One of the divine modes. Well said. But one of the divine modes—",
+   "terms": [
+    "الشؤون الإلهية"
+   ]
+  },
+  {
+   "start": 2532.87,
+   "end": 2549.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not forget the principle, mind you. At which level? Ah, do not immediately let your mind run away with you, God forbid, and say, “One of the divine modes! Praise be to God, I have become identical with the Essence itself!” What has that got to do with it? For we have a name of the Essence, a name of an attribute, and a name of what? A name of acts.",
+   "terms": [
+    "عين الذات",
+    "اسم ذات",
+    "اسم صفة",
+    "اسم أفعال"
+   ]
+  },
+  {
+   "start": 2549.87,
+   "end": 2561.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these acts, too, some of them are at the highest degrees, the first emanated being (al-sadir al-awwal). And where are some of them? At the lowest degrees. What are those? Our world. So do not let your mind go there.",
+   "terms": [
+    "الأفعال",
+    "الصادر الأول",
+    "أدنى الدرجات",
+    "عالمنا"
+   ]
+  },
+  {
+   "start": 2561.87,
+   "end": 2575.87,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Indeed, every individual being is also one of the particular names (al-asma' al-juz'iyya), because the individual being is that very reality together with its accidents ('awarid).” This will come up later. And praise be to God.",
+   "terms": [
+    "الشخص",
+    "الأسماء الجزئية",
+    "الحقيقة",
+    "عوارض"
+   ]
+  },
+  {
+   "start": 2575.87,
+   "end": 2614.94,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

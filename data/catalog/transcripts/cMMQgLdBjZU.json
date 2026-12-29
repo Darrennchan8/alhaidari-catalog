@@ -1,0 +1,1613 @@
+{
+ "id": "cMMQgLdBjZU",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-29T10:57:34.108506Z",
+ "duration": 2136.05,
+ "chunks": 3,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 716.725544,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T10:57:34.108506Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 716.725544,
+   "end": 1441.5838775000002,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T10:57:34.108506Z",
+   "problem": null,
+   "segment_count": 47
+  },
+  {
+   "start": 1441.5838775000002,
+   "end": 2136.05,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-29T10:57:34.108506Z",
+   "problem": null,
+   "segment_count": 37
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 58.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 58.0,
+   "end": 59.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless…",
+   "terms": []
+  },
+  {
+   "start": 59.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 85.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The philosopher (hakim) is unaware of this meaning, since, in his view, the intellect ('aql) and everything else are distinct from the Real (al-Haqq), exalted is He, both in quiddity (mahiyya) and in existence (wujud), and are among His effects (ma'lulat).”",
+   "terms": [
+    "الحكيم",
+    "العقل",
+    "الحق تعالى",
+    "ماهية ووجودا"
+   ]
+  },
+  {
+   "start": 85.0,
+   "end": 105.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing this fundamental question among the questions concerning knowledge of God, glorified and exalted is He. Does God, glorified and exalted is He, know things in detail before bringing them into existence (ijad), or does He not know them?",
+   "terms": [
+    "معرفة الله",
+    "تفصيلا",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 105.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that some philosophers held, or that some philosophers have been credited with holding, on the basis of the apparent meaning of their statements, that God, glorified and exalted is He, at the level of His Essence (dhat), does not know things in detail before bringing them into existence.",
+   "terms": [
+    "الحكماء",
+    "ظاهر كلماتهم",
+    "مقام ذاته",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 145.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He knows them in detail before bringing them into existence only through the First Intellect (al-'aql al-awwal). The author then sought to demonstrate that this position could be vindicated. But on whose premises? On the premises of the mystics ('urafa').",
+   "terms": [
+    "العقل الأول",
+    "مباني العرفاء",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 145.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Fundamentally, in the view of the people of gnosis (ahl al-ma'rifa), this problem arises from two considerations. Anyone who subscribes to both must necessarily accept the difficulty that follows from them.",
+   "terms": [
+    "أهل المعرفة",
+    "الإشكالية"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 182.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first consideration is this. Suppose we assume, or a scholar maintains, that His knowledge of things before bringing them into existence differs in its very reality from His knowledge of Himself.",
+   "terms": [
+    "علمه بالأشياء",
+    "قبل الإيجاد",
+    "علمه بذاته"
+   ]
+  },
+  {
+   "start": 182.0,
+   "end": 198.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is precisely the position these philosophers adopted. They believed that His knowledge of Himself is knowledge by presence ('ilm huduri). And what kind of knowledge is His knowledge of things before bringing them into existence? What is it? Acquired knowledge ('ilm husuli).",
+   "terms": [
+    "علمه بذاته",
+    "حضوري",
+    "حصولي",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 198.0,
+   "end": 210.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This, too, is one of the premises of the Peripatetics (mashsha'in), as we have explained. Can knowledge of another be knowledge by presence, or can it not? It cannot. It can only be acquired knowledge. Pay close attention.",
+   "terms": [
+    "المشائين",
+    "العلم بالغير",
+    "حضوريا",
+    "حصوليا"
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 228.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, it becomes impossible for knowledge of oneself to be identical with knowledge of what? With knowledge of another. Why? Because it is impossible for acquired knowledge to be identical with knowledge by presence.",
+   "terms": [
+    "العلم بالذات",
+    "العلم بالغير",
+    "العلم الحصولي",
+    "العلم الحضوري"
+   ]
+  },
+  {
+   "start": 228.0,
+   "end": 238.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the assumption is that His knowledge of Himself is knowledge by presence, whereas His knowledge of another is what? What is it? Acquired knowledge.",
+   "terms": [
+    "علمه بذاته",
+    "علمه بغيره",
+    "حضوري",
+    "حصولي"
+   ]
+  },
+  {
+   "start": 238.0,
+   "end": 256.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, someone who believes that His knowledge of Himself and His knowledge of another are both knowledge by presence, that His knowledge of another is just like His knowledge of Himself, can he say that His knowledge of Himself is identical with His knowledge of another, or can he not? Yes, he can.",
+   "terms": [
+    "علمه بذاته",
+    "علمه بغيره",
+    "حضوري"
+   ]
+  },
+  {
+   "start": 256.0,
+   "end": 274.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what Transcendent Philosophy (al-hikma al-muta'aliya) maintains. And who else maintains it? The mystics. They explicitly state that His knowledge of Himself is precisely His knowledge of what? His knowledge of another. Why? Because that which is simple in its reality is all things (basit al-haqiqa kull al-ashya').",
+   "terms": [
+    "الحكمة المتعالية",
+    "العرفاء",
+    "بسيط الحقيقة",
+    "كل الأشياء"
+   ]
+  },
+  {
+   "start": 274.0,
+   "end": 291.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The author explicitly states this in at least two places. The first is on page seventy-six, in the first line. He says, “The Real knows things by the very same means by which He knows Himself.”",
+   "terms": [
+    "الحق",
+    "يعلم الأشياء",
+    "يعلم به ذاته"
+   ]
+  },
+  {
+   "start": 291.0,
+   "end": 305.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Since He knows Himself through knowledge by presence, His knowledge of things must also be what kind of knowledge? Knowledge by presence. If it were acquired knowledge, would this identity ('ayniyya) still be possible or impossible? Impossible.",
+   "terms": [
+    "علم حضوري",
+    "علمه بالأشياء",
+    "علما حصوليا",
+    "العينية"
+   ]
+  },
+  {
+   "start": 305.0,
+   "end": 325.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He also explicitly stated this on page thirty-five of the preceding discussion. Approximately three lines from the bottom of page thirty-five, he says, “He apprehends the realities of things by that through which He apprehends the reality of His own Essence, and by nothing else.”",
+   "terms": [
+    "حقائق الأشياء",
+    "حقيقة ذاته",
+    "يدرك"
+   ]
+  },
+  {
+   "start": 325.0,
+   "end": 335.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this, too, is based on what? On this principle, the principle that His knowledge of another is knowledge by presence.",
+   "terms": [
+    "القاعدة",
+    "علمه بغيره",
+    "علم حضوري"
+   ]
+  },
+  {
+   "start": 335.0,
+   "end": 359.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this is the first point that made it impossible for the majority of philosophers to maintain that His knowledge of another is identical with His knowledge of Himself. As regards His knowledge of another, they cannot maintain that it is identical with His knowledge of Himself.",
+   "terms": [
+    "المشهور من الحكماء",
+    "علمه بالغير",
+    "علمه بذاته"
+   ]
+  },
+  {
+   "start": 359.0,
+   "end": 373.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for those who said that it is knowledge by presence, they can maintain this. That is the first consideration, the first difficulty, or the first consideration that led the majority of philosophers to adopt that position and decline to adopt what the mystics maintain.",
+   "terms": [
+    "حضوري",
+    "مشهور الحكماء",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 373.0,
+   "end": 392.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second consideration is that they believed, pay close attention, they believed that there is otherness (ghayriyya), that there is a distinction grounded in otherness (tamayuz ghayri). Between what?",
+   "terms": [
+    "غيرية",
+    "تمايز غيري"
+   ]
+  },
+  {
+   "start": 392.0,
+   "end": 406.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Between God, exalted is He, and the First Intellect, and between Him and His creatures. If the brothers recall, in Tamhid al-Qawa'id, into what kinds, into what two categories, did we divide distinction (tamayuz)?",
+   "terms": [
+    "العقل الأول",
+    "مخلوقاته",
+    "تمهيد القواعد",
+    "التمايز"
+   ]
+  },
+  {
+   "start": 406.0,
+   "end": 408.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Distinction by opposition…",
+   "terms": [
+    "تمايز تقابلي"
+   ]
+  },
+  {
+   "start": 408.0,
+   "end": 420.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very good. Into distinction by opposition (tamayuz taqabuli) and what other kind of distinction? Distinction by encompassment (tamayuz ihati). These philosophers believed in otherness in the form of what kind of distinction?",
+   "terms": [
+    "تمايز تقابلي",
+    "تمايز إحاطي",
+    "الغيرية"
+   ]
+  },
+  {
+   "start": 420.0,
+   "end": 433.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Distinction by opposition. They said, “This is a cause ('illa), and that is an effect (ma'lul). This is other than that.” Rest assured that what the Peripatetics mean by distinctness (tabayun) is simply otherness.",
+   "terms": [
+    "العلة",
+    "معلول",
+    "المشائين",
+    "التباين"
+   ]
+  },
+  {
+   "start": 433.0,
+   "end": 448.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They do not mean what is attributed to them, namely, complete distinctness (al-tabayun al-tamm). My dear fellow, there is really no evidence for this claim in the statements of the Peripatetics. What do they mean by distinctness? Being other than one another (mughayara).",
+   "terms": [
+    "التباين التام",
+    "المشائين",
+    "المغايرة"
+   ]
+  },
+  {
+   "start": 448.0,
+   "end": 459.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, opposition, or what? Distinction by opposition. That is what they mean. In other words, the cause is one thing, and the effect is what? Something else.",
+   "terms": [
+    "التقابل",
+    "التمايز التقابلي",
+    "العلة",
+    "المعلول"
+   ]
+  },
+  {
+   "start": 459.0,
+   "end": 473.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In that case, can we say that His knowledge of things, glorified and exalted is He, comes through the First Intellect, or is that no longer possible? It is impossible. For what would that mean? Does His Essence know things before bringing them into existence, or does it not?",
+   "terms": [
+    "العقل الأول",
+    "ذاته",
+    "قبل الإيجاد"
+   ]
+  },
+  {
+   "start": 473.0,
+   "end": 493.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The situation is different if we say that the distinction between the Creator, the Real, and the First Intellect is what kind of distinction? One of encompassment. Even if we then say that His knowledge of things comes through the First Intellect, is there any difficulty in that, or is there none? There is no difficulty.",
+   "terms": [
+    "الخالق",
+    "الحق",
+    "العقل الأول",
+    "إحاطي"
+   ]
+  },
+  {
+   "start": 493.0,
+   "end": 510.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, these two considerations are the source of the entire problem. His knowledge of things is acquired knowledge rather than knowledge by presence, and the distinction between that First Intellect and Him, exalted is He, is a distinction by opposition rather than a distinction by encompassment. Is that clear?",
+   "terms": [
+    "حصولي",
+    "حضوري",
+    "تمايز تقابلي",
+    "تمايز إحاطي"
+   ]
+  },
+  {
+   "start": 510.0,
+   "end": 527.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as for someone who believes, pay close attention, someone who believes that His knowledge, exalted is He, is knowledge by presence, whether of Himself or of another, and that nothing stands in opposition to Him and is distinguished from Him by a distinction of opposition,",
+   "terms": [
+    "علم حضوري",
+    "بذاته",
+    "بغيره",
+    "تمايز تقابلي"
+   ]
+  },
+  {
+   "start": 527.0,
+   "end": 542.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is there still any difficulty in making the First Intellect the source of His knowledge, or is there no difficulty? This is what the author has established. So pay close attention to the wording. What does he say? He says, “The philosopher is unaware of this meaning.” What meaning?",
+   "terms": [
+    "العقل الأول",
+    "منشأ علمه",
+    "الحكيم"
+   ]
+  },
+  {
+   "start": 542.0,
+   "end": 557.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This meaning that the mystic ('arif) expounds, namely, that the distinction between the First Intellect and the Real is not a distinction by opposition but a distinction by encompassment.",
+   "terms": [
+    "العارف",
+    "العقل الأول",
+    "التمايز التقابلي",
+    "التمايز الإحاطي"
+   ]
+  },
+  {
+   "start": 557.0,
+   "end": 577.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he says, “Since, in the philosopher's view, the intellect and what is other than the intellect…” This is a general principle. It is not confined to the First Intellect. It applies to everything other than God. “The intellect and what is other than the intellect are distinct from the Real, exalted is He.”",
+   "terms": [
+    "الحكيم",
+    "العقل الأول",
+    "ما سوى الله",
+    "الحق تعالى"
+   ]
+  },
+  {
+   "start": 577.0,
+   "end": 593.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “distinct” (mughayir) mean? It means separate (mubayin). This is what is attributed to the Peripatetics. The term “distinctness” is used to mean otherness. And when the term “otherness” is used, what is meant? What we mean by distinctness is that this is other than that.",
+   "terms": [
+    "مغاير",
+    "مباين",
+    "التباين",
+    "الغيرية"
+   ]
+  },
+  {
+   "start": 593.0,
+   "end": 607.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is an existence, and that is an existent. Does the theory of the individual unity of existence (al-wahda al-shakhsiyya) accept this premise or not? It says that existence is one in reality, one in its individuality, one in its attributes, and one in what? In its acts.",
+   "terms": [
+    "وجود",
+    "موجود",
+    "الوحدة الشخصية",
+    "أفعالا"
+   ]
+  },
+  {
+   "start": 607.0,
+   "end": 624.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Necessary Being (al-Wajib), exalted is He, the Real, exalted is He, His modes (shu'un) and His acts. That is all. There is nothing else. “Since, in the view of the philosophers,” or “in the philosopher's view, the intellect and what is other than the intellect are distinct from the Real, exalted is He, in quiddity,” and distinct from the Real, exalted is He, in what? In existence.",
+   "terms": [
+    "الواجب تعالى",
+    "الحق تعالى",
+    "شؤونه وأفعاله",
+    "ماهية"
+   ]
+  },
+  {
+   "start": 624.0,
+   "end": 639.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, according to the mystics, the First Intellect is distinct in quiddity, because it is a determination (ta'ayyun). And a determination is what? Other than the Absolute (al-mutlaq). But is it distinct from Him in existence or not? It is not distinct, because the distinction is one of encompassment.",
+   "terms": [
+    "العقل الأول",
+    "تعين",
+    "المطلق",
+    "تمايز إحاطي"
+   ]
+  },
+  {
+   "start": 639.0,
+   "end": 654.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And it is one of His effects.” This is the philosophers' theory, that the cause is one thing and the effect is what? Something else. That the First Intellect is what? One of His effects, glorified and exalted is He.",
+   "terms": [
+    "معلول من معلولاته",
+    "الحكماء",
+    "العلة",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 654.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In that case, if we said that the Real needs the First Intellect in order to know things before bringing them into existence, it would follow that, with respect to the noblest of His attributes, the Real would need what? Something other than Himself. Pay close attention.",
+   "terms": [
+    "الحق",
+    "العقل الأول",
+    "قبل الإيجاد",
+    "أشرف صفاته"
+   ]
+  },
+  {
+   "start": 669.0,
+   "end": 687.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What kind of other? Something distinguished from Him by a distinction of opposition. Exalted is He above that! For in their view, this would mean that the One, glorified and exalted is He, the Real, glorified and exalted is He, possesses what kind of unity? Numerical unity (wahda 'adadiyya).",
+   "terms": [
+    "تمايز تقابلي",
+    "الواحد",
+    "الحق",
+    "وحدة عددية"
+   ]
+  },
+  {
+   "start": 687.0,
+   "end": 702.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these thinkers do not accept that His unity is numerical unity. Now, if someone wishes to call the modes graded levels (maratib tashkikiyya), let him call them whatever he likes. What matters, the fundamental issue, the very essence of the issue, lies here.",
+   "terms": [
+    "وحدة عددية",
+    "الشؤون",
+    "مراتب تشكيكية"
+   ]
+  },
+  {
+   "start": 702.0,
+   "end": 716.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is existence one or multiple? Which is it? If it is multiple, we have entered the domain of what? The Peripatetic theory, or the prevailing view among the Peripatetics, the philosophers, the theologians (mutakallimun), and the hadith scholars (muhaddithun).",
+   "terms": [
+    "الوجود",
+    "المشائين",
+    "المتكلمين",
+    "المحدثين"
+   ]
+  },
+  {
+   "start": 716.73,
+   "end": 733.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “I am one thing, and He is another. Granted, I am His effect (ma'lul), I am in need of Him, and I subsist through Him.” But if we say that existence (wujud) is one, then the existent (mawjud) is also one. The existent is also one.",
+   "terms": [
+    "معلول",
+    "الوجود",
+    "الموجود",
+    "قائم به"
+   ]
+  },
+  {
+   "start": 733.73,
+   "end": 749.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Granted, this one existent, or this one existence, does not possess numerical unity (wahda 'adadiyya). Its unity is a true, real unity (wahda haqqa haqiqiyya) that has modes (shu'un). These modes, too, have a beginning but no end. Do they have an end or do they not?",
+   "terms": [
+    "وحدة عددية",
+    "وحدة حقة حقيقية",
+    "شؤون"
+   ]
+  },
+  {
+   "start": 749.73,
+   "end": 763.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you have turned all the seas, the heavens and the earth into pens, trees and so forth. Would these words come to an end or would they not? Would these modes come to an end or would they not? Would these names come to an end or would they not? They would never come to an end.",
+   "terms": [
+    "الكلمات",
+    "الشؤون",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 763.73,
+   "end": 781.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It would therefore follow that, with respect to the most noble of His attributes, He would be in need of another. Exalted is He above that! And the truth, the truth is that everyone who is fair-minded knows from his own self...” What a remarkable sentence!",
+   "terms": [
+    "أشرف صفاته",
+    "الحق",
+    "يعلم من نفسه"
+   ]
+  },
+  {
+   "start": 781.73,
+   "end": 785.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where does the best path come from? From knowledge of the self (ma'rifat al-nafs).",
+   "terms": [
+    "معرفة النفس"
+   ]
+  },
+  {
+   "start": 785.73,
+   "end": 789.73,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself knows”—knows what?—“knows his Lord.”",
+   "terms": [
+    "من عرف نفسه عرف ربه"
+   ]
+  },
+  {
+   "start": 789.73,
+   "end": 808.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Everyone who is fair-minded knows from his own self.” Now, this expression, “knows from his own self,” admits of two interpretations. “He knows from his own self” means that it is something self-evident (badihi). Or, in “he knows from his own self,” the preposition min is explicative. That is, if he knows himself, what does he know? He knows his Lord.",
+   "terms": [
+    "يعلم من نفسه",
+    "أمر بديهي",
+    "من بيانية"
+   ]
+  },
+  {
+   "start": 808.73,
+   "end": 825.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, how so? He says, “Between yourselves and God, can you bring something into existence or undertake something without knowing it?” You must therefore know it before bringing it into existence.",
+   "terms": [
+    "الإيجاد",
+    "عالماً به"
+   ]
+  },
+  {
+   "start": 825.73,
+   "end": 844.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He knows that the One who originated things and brought them from nonexistence ('adam) into existence—this is the terminology of the philosophers—or from hiddenness (butun) into manifestation (zuhur)—whose terminology is this? That of the gnostics ('urafa').",
+   "terms": [
+    "العدم",
+    "البطون",
+    "الظهور",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 844.73,
+   "end": 861.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Whether that nonexistence was temporal, according to those who hold that the world originated in time (hadith zamani), or nontemporal, according to those who do not believe that the world originated in time...",
+   "terms": [
+    "العدم",
+    "زمانياً",
+    "العالم حادث زماني"
+   ]
+  },
+  {
+   "start": 861.73,
+   "end": 885.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The One who originated things knows those things in their realities (haqa'iq) and in the forms (suwar) necessarily entailed by those realities, whether those forms are mental or external. He knows everything about them. It is impossible...",
+   "terms": [
+    "حقائقها",
+    "صورها",
+    "ذهنية",
+    "خارجية"
+   ]
+  },
+  {
+   "start": 885.73,
+   "end": 891.73,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Does He who created not know? And He is the All-Subtle, the All-Aware.” [al-Mulk 67:14]",
+   "terms": [
+    "ألا يعلم من خلق",
+    "اللطيف",
+    "الخبير"
+   ]
+  },
+  {
+   "start": 891.73,
+   "end": 908.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is impossible for Him to be a creator without knowledge. The Creator must possess knowledge before He brings things into existence. Otherwise, it would be impossible for Him to bestow existence upon them.",
+   "terms": [
+    "الخالق",
+    "إيجاده إياها",
+    "إعطاء الوجود"
+   ]
+  },
+  {
+   "start": 908.73,
+   "end": 922.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Accordingly, what must knowledge of things be? It must be distinct from the things themselves. Knowledge of a thing cannot be the very thing itself, as the proponent of the theory of the First Intellect (al-'aql al-awwal) maintains.",
+   "terms": [
+    "العلم بالأشياء",
+    "نظرية العقل الأول"
+   ]
+  },
+  {
+   "start": 922.73,
+   "end": 936.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The proponent of the theory of the First Intellect says that knowledge of it comes through what? Through the thing itself, because He knows things, and the First Intellect is one of those things. That is, He knows the thing through the thing itself. This is knowledge at the level of action ('ilm fi'li). And what are we discussing?",
+   "terms": [
+    "العقل الأول",
+    "العلم الفعلي",
+    "يعلم الشيء بنفسه"
+   ]
+  },
+  {
+   "start": 936.73,
+   "end": 953.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are discussing essential knowledge ('ilm dhati) prior to bringing things into existence, not knowledge at the level of action, which accompanies their being brought into existence. It is agreed that knowledge at the level of action belongs to the plane of action. We are discussing knowledge of things prior to bringing them into existence, which belongs to the plane of the Essence (dhat).",
+   "terms": [
+    "العلم الذاتي",
+    "العلم الفعلي",
+    "مرتبة الفعل",
+    "مرتبة الذات"
+   ]
+  },
+  {
+   "start": 953.73,
+   "end": 972.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Otherwise, it would be impossible to bestow existence upon them. Thus knowledge of them is distinct from them.” Knowledge of things is distinct from the things themselves. “And the assertion...” This is the fundamental problem. This is the fundamental problem. “And the assertion...” We read this passage previously.",
+   "terms": [
+    "إعطاء الوجود",
+    "العلم بالأشياء",
+    "المشكلة الأصلية"
+   ]
+  },
+  {
+   "start": 972.73,
+   "end": 1003.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the assertion that it is impossible for His Essence, exalted is He, and His knowledge, which is identical with His Essence, for His Essence to be a locus (mahall) for a multiplicity of things, is valid only if those things are other than Him, exalted is He.”",
+   "terms": [
+    "ذاته تعالى",
+    "عين ذاته",
+    "محلاً",
+    "الأمور المتكثرة"
+   ]
+  },
+  {
+   "start": 1003.73,
+   "end": 1024.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a very subtle issue, my dear fellow. He is saying, “First establish for me that there is something other, so that the Necessary Existent (al-wajib) might be a locus for what?” Where precisely does your whole difficulty lie? It is that if He knows something other than Himself, He becomes a locus for what? For a multiplicity of things.",
+   "terms": [
+    "الغير",
+    "الواجب",
+    "محلاً",
+    "الأمور المتكثرة"
+   ]
+  },
+  {
+   "start": 1024.73,
+   "end": 1041.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where is this other, such that, upon knowing it, He would become a locus for something other than Himself? Is there anyone in the dwelling besides Him, or is there not? You see, you are overlooking the very root of the problem. This is the second problem to which we alluded.",
+   "terms": [
+    "الغير",
+    "في الدار غيره ديار",
+    "المشكلة الثانية"
+   ]
+  },
+  {
+   "start": 1041.73,
+   "end": 1056.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The problem arose only because they imagined that there was a cause ('illa) here, on this side, in this pan of the balance, and that over here there was something other, namely the effect. So how does this cause know this effect? Here, then, there is an other.",
+   "terms": [
+    "العلة",
+    "المعلول",
+    "الغير"
+   ]
+  },
+  {
+   "start": 1056.73,
+   "end": 1074.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If He knows the other, and His knowledge is inherential (hululi) and receptive (infi'ali), because it is acquired knowledge ('ilm husuli), then, if that is the case, it follows that He must be a locus for multiplicity (kathra). But in reality, do we have an other or do we not? We have no other.",
+   "terms": [
+    "حلولياً",
+    "انفعالياً",
+    "علم حصولي",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 1074.73,
+   "end": 1091.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is the Real (al-Haqq), His modes, His acts, His attributes, His names and the like. “And the assertion that it is impossible for His Essence, exalted is He, and His knowledge, exalted is He, which is identical with His Essence...”",
+   "terms": [
+    "الحق",
+    "شؤونه",
+    "صفاته",
+    "عين ذاته"
+   ]
+  },
+  {
+   "start": 1091.73,
+   "end": 1110.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...for the Essence to be a locus for a multiplicity of things—this assertion is valid only if the multiplicity of things is other than Him, exalted is He, as is held by those who are veiled from the Real.”",
+   "terms": [
+    "الذات",
+    "الأمور المتكثرة",
+    "المحجوبين عن الحق"
+   ]
+  },
+  {
+   "start": 1110.73,
+   "end": 1128.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If this multiplicity of things is what? Other than the Real. That is why the objection arises. “But if that multiplicity of things is identical with Him in respect of existence and reality, and other than Him in respect of determination (ta'ayyun) and quiddity (mahiyya)...”",
+   "terms": [
+    "الحق",
+    "الوجود والحقيقة",
+    "التعين",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1128.73,
+   "end": 1150.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...and limitation (taqayyud), then that does not follow.” That is, no untenable consequence follows, namely that He would be a locus for a multiplicity of things. For His knowledge is not acquired knowledge but knowledge by presence ('ilm huduri), and there is no other for Him to be a locus for a multiplicity of things.",
+   "terms": [
+    "التقيد",
+    "علم حصولي",
+    "حضوري",
+    "الأمور المتكثرة"
+   ]
+  },
+  {
+   "start": 1150.73,
+   "end": 1165.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And in reality...” This is the explanation to which we alluded. This is the essence of the discussion. “And in reality, there is neither something inhering (hall) nor a locus of inherence, but a single thing.”",
+   "terms": [
+    "حالاً",
+    "محلاً",
+    "شيء واحد"
+   ]
+  },
+  {
+   "start": 1165.73,
+   "end": 1181.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Granted, on the basis of the Peripatetic doctrine of radical distinction (tabayun), or Peripatetic otherness (ghayriyya), or the multiplicity of existence and quiddity, or at the very least the multiplicity of existence, we then have something inhering and a locus of inherence. We have a knower and an object of knowledge.",
+   "terms": [
+    "التباين المشائي",
+    "الغيرية المشائية",
+    "تعدد الوجود والماهية",
+    "عالم ومعلوم"
+   ]
+  },
+  {
+   "start": 1181.73,
+   "end": 1196.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But on the basis of the theory of individual unity (al-wahda al-shakhsiyya), do we have something inhering and a locus of inherence? “And in reality, there is neither something inhering nor a locus of inherence, but a single thing.”",
+   "terms": [
+    "نظرية الوحدة الشخصية",
+    "حالاً",
+    "محلاً",
+    "شيء واحد"
+   ]
+  },
+  {
+   "start": 1196.73,
+   "end": 1211.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, this single thing manifests itself at one time in the form of being the locus of inherence, and at another time in the form of what? Of being that which inheres. There is nothing objectionable about this, because it is one of His modes.",
+   "terms": [
+    "المحلية",
+    "الحالية",
+    "شؤونه"
+   ]
+  },
+  {
+   "start": 1211.73,
+   "end": 1224.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is not how He knows the other. There is no other for Him to know. All are among His modes. Granted, when you single out certain levels, what do you say?",
+   "terms": [
+    "الغير",
+    "شؤونه",
+    "المراتب"
+   ]
+  },
+  {
+   "start": 1224.73,
+   "end": 1226.73,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O Accepter of repentance!”",
+   "terms": [
+    "يا قابل التوب"
+   ]
+  },
+  {
+   "start": 1226.73,
+   "end": 1246.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Are you attributing receptivity (qabiliyya) to Him or agency (fa'iliyya)? When a person gives alms to a poor man, into whose hand do the alms fall? Whose? He is the One who accepts the alms or accepts repentance. This is what acceptance means.",
+   "terms": [
+    "قابلية",
+    "فاعلية",
+    "الصدقة",
+    "التوبة"
+   ]
+  },
+  {
+   "start": 1246.73,
+   "end": 1261.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Considered in this respect, He becomes a locus. Considered in respect of giving, what does He become? He becomes that which inheres. Hence he quotes here a valuable passage from the Adamic chapter (al-fass al-Adami), which we shall come to, God willing.",
+   "terms": [
+    "محل",
+    "الإعطاء",
+    "حالاً",
+    "الفص الآدمي"
+   ]
+  },
+  {
+   "start": 1261.73,
+   "end": 1275.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the Adamic chapter, page ninety. I suspect that this page ninety refers to the lithographic edition, not the other edition, whatever it is called. The commentator says in the Adamic chapter, “Since the agent (fa'il) and the recipient (qabil) are in reality a single thing...”",
+   "terms": [
+    "الفص الآدمي",
+    "الطبعة الحجرية",
+    "الفاعل",
+    "القابل"
+   ]
+  },
+  {
+   "start": 1275.73,
+   "end": 1287.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“...manifesting itself at one time in the form of agency and at another in the form of receptivity, the two are designated by”—what?—“the two hands.”",
+   "terms": [
+    "الفاعلية",
+    "القابلية",
+    "اليدين"
+   ]
+  },
+  {
+   "start": 1287.73,
+   "end": 1296.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“He who stretches forth both hands in giving.” There is nothing objectionable about this. This is the hand of giving, and the hand of what? The hand of receiving, as these thinkers understand it.",
+   "terms": [
+    "باسط اليدين بالعطية",
+    "يد العطاء",
+    "يد القبول"
+   ]
+  },
+  {
+   "start": 1296.73,
+   "end": 1317.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This discussion of reality as it is in itself (nafs al-amr) is virtually an independent discussion. Of course, it is not without a connection to what we have been discussing, but in itself it constitutes an independent note (tanbih). He should therefore have devoted a separate note to it, following on from the preceding discussion.",
+   "terms": [
+    "نفس الأمر",
+    "تنبيه مستقل",
+    "البحث السابق"
+   ]
+  },
+  {
+   "start": 1317.73,
+   "end": 1334.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He should not have made it one of the supplementary points of this note. What is the connection? After he established—pay close attention—after he established that the Real, glorified and exalted is He, knows everything through His very Essence...",
+   "terms": [
+    "تتمات هذا التنبيه",
+    "الحق",
+    "بذاته"
+   ]
+  },
+  {
+   "start": 1334.73,
+   "end": 1350.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either this, or he vindicated the view that He knows things prior to bringing them into existence through the First Intellect, according to the gnostic conception, not the philosophical conception. Now the following question arises. What is reality as it is in itself?",
+   "terms": [
+    "العقل الأول",
+    "التصور العرفاني",
+    "التصور الفلسفي",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1350.73,
+   "end": 1365.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers remember, in Nihayat al-Hikma we said that concerning reality as it is in itself—in both Bidaya and Nihaya—there are three positions. The first position is that the knowledge of the Real is reality as it is in itself.",
+   "terms": [
+    "نهاية الحكمة",
+    "بداية",
+    "نفس الأمر",
+    "علم الحق"
+   ]
+  },
+  {
+   "start": 1365.73,
+   "end": 1376.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second position is that the First Intellect is reality as it is in itself. The third position is that the thing in itself, the view adopted by the philosopher al-Sabzawari, is what constitutes reality as it is in itself.",
+   "terms": [
+    "العقل الأول",
+    "الأمر في نفسه",
+    "الحكيم السبزواري",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1376.73,
+   "end": 1393.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So there is a connection. It is not without a connection, as some eminent scholars say. No, there is a connection. But this connection is insufficient to warrant placing it at the tail end of the discussion. It must be made an independent note in which reality as it is in itself is examined.",
+   "terms": [
+    "وجه المناسبة",
+    "ذيل البحث",
+    "تنبيهاً مستقلاً",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1393.73,
+   "end": 1405.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers should know that we could finish this discussion of reality as it is in itself today in ten minutes, my dear fellow. Alternatively, we could spend at least two or three lessons on it.",
+   "terms": [
+    "بحث نفس الأمر"
+   ]
+  },
+  {
+   "start": 1405.73,
+   "end": 1418.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we want to spend two or three lessons on it, the brothers will have to continue with us tomorrow and at least next Tuesday and Wednesday as well. Or else we could stop the discussion here, insofar as reality as it is in itself is concerned.",
+   "terms": [
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1418.73,
+   "end": 1430.73,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have noted down the points that we must examine concerning reality as it is in itself. I shall merely give you their headings. This discussion of reality as it is in itself is one of the fundamental discussions. And rest assured, when I discuss it here...",
+   "terms": [
+    "نفس الأمر",
+    "المباحث الأساسية"
+   ]
+  },
+  {
+   "start": 1430.73,
+   "end": 1441.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not tell me, “Sayyid, this is a repetition. We discussed such and such in Tamhid al-Qawa'id.” No, I shall discuss it for you in the gnostic manner, meaning the approach in which al-Qaysari believes. For example...",
+   "terms": [
+    "تمهيد القواعد",
+    "طريقة عرفانية",
+    "القيصري"
+   ]
+  },
+  {
+   "start": 1441.58,
+   "end": 1466.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of example, perhaps I should give you the headings, an outline of the discussions, so that the brothers have them in mind. There are two fundamental questions in the discussion of reality as it is in itself (nafs al-amr). Pay close attention. The first question is whether propositions in the mind admit of a division into true and false propositions, or whether they admit of no such division.",
+   "terms": [
+    "نفس الأمر",
+    "القضايا",
+    "صادقة",
+    "كاذبة"
+   ]
+  },
+  {
+   "start": 1466.58,
+   "end": 1483.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Someone might say, “No, they admit of no such division. Every proposition that comes to mind is true with respect to whom? To myself, even if it is not true with respect to others.” Those who subscribe to the theory of relativism and all that sort of thing say things like this.",
+   "terms": [
+    "القضية",
+    "الذهن",
+    "نظرية النسبية"
+   ]
+  },
+  {
+   "start": 1483.58,
+   "end": 1504.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. This is one of the most important discussions in epistemology (nazariyyat al-ma'rifa). Do mental propositions, propositions belonging to acquired knowledge (husuli), by which I mean those connected with cognitive forms, admit of a division into true and false propositions, or do they not?",
+   "terms": [
+    "نظرية المعرفة",
+    "القضايا الذهنية",
+    "القضايا الحصولية",
+    "الصور العلمية"
+   ]
+  },
+  {
+   "start": 1504.58,
+   "end": 1532.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This gives rise to the following question. If they do admit of such a division, what is the criterion for a proposition's being true or untrue? Here the answer is that the criterion for the truth of a proposition is its correspondence (mutabaqa) to reality as it is in itself. And if it does not correspond to reality as it is in itself, what is it? It is false.",
+   "terms": [
+    "ملاك الصدق",
+    "المطابقة",
+    "نفس الأمر",
+    "كاذبة"
+   ]
+  },
+  {
+   "start": 1532.58,
+   "end": 1550.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Follow me closely. That is the first question. It is a question of what obtains in reality (thubut), irrespective of whether or not you can ascertain it. We have a second question, one of establishing what is the case (ithbat). This is where confusion usually arises, and it has arisen in a number of statements by accomplished scholars.",
+   "terms": [
+    "مسألة ثبوتية",
+    "مسألة إثباتية",
+    "المحققين"
+   ]
+  },
+  {
+   "start": 1550.58,
+   "end": 1573.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What means do I have of ascertaining whether this corresponds to reality as it is in itself or does not correspond to it? This concerns the level of establishing what is the case, as distinct from the level of what obtains in reality. Once we know that, in reality, the criterion for the truth and falsity of a proposition is correspondence and lack of correspondence, the question arises, how do we ascertain this?",
+   "terms": [
+    "التشخيص",
+    "مقام الإثبات",
+    "مقام الثبوت",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 1573.58,
+   "end": 1592.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that our way of ascertaining this rests on the fact that if theoretical propositions ultimately lead back to self-evident propositions (badihiyyat), then what? They correspond to reality as it is in itself. If they do not ultimately lead back to them, they do not correspond to reality as it is in itself.",
+   "terms": [
+    "القضايا النظرية",
+    "البديهيات",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1592.58,
+   "end": 1608.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether I should elaborate a little for you. Let me unpack this statement for you now. Since we are not going to read the text, let us leave the reading aside, but let me unpack this statement for you. These two levels are confused with one another. Now let me read you something.",
+   "terms": [
+    "المقامان",
+    "الخلط"
+   ]
+  },
+  {
+   "start": 1608.58,
+   "end": 1630.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In Shaykh Misbah's annotations on Nihayat al-Hikma, when he comes to the theory that the First Intellect (al-'aql al-awwal) is reality as it is in itself, on page thirty-seven, that is, note number twenty, he raises a number of objections to the theory that the First Intellect is reality as it is in itself.",
+   "terms": [
+    "الشيخ مصباح",
+    "نهاية الحكمة",
+    "العقل الأول",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1630.58,
+   "end": 1648.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among his objections is the following. He says, “Moreover, there would then be no way of establishing or denying such correspondence.” If we take the First Intellect to be reality as it is in itself and take the truth of a proposition to consist in its correspondence to reality as it is in itself, which is the First Intellect, how, my dear fellow, am I to go to the First Intellect and find out whether my proposition corresponds to it or not?",
+   "terms": [
+    "التطابق",
+    "العقل الأول",
+    "صدق القضية",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1648.58,
+   "end": 1670.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the objection clear? Well, is this objection sound or not? Well? What are we discussing here? Are we discussing what constitutes the criterion for the truth of propositions, or how to ascertain correspondence and lack of correspondence?",
+   "terms": [
+    "الإشكال",
+    "ملاك صدق القضايا",
+    "التشخيص",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 1670.58,
+   "end": 1690.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If we are discussing how to ascertain it, what about his objection? It holds. But we are discussing the criterion for the truth of propositions at the level of what obtains in reality. Granted, once it has been established that propositions can be true or false and that the criterion of truth is correspondence, we move on to the second level.",
+   "terms": [
+    "التشخيص",
+    "ملاك صدق القضايا",
+    "ثبوتاً",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 1690.58,
+   "end": 1713.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We ask, how do we ascertain this? What means do we have? But he is raising an objection to the first level on grounds that pertain to what? To the second level, the level of ascertainment.",
+   "terms": [
+    "المقام الأول",
+    "المقام الثاني",
+    "مقام التشخيص"
+   ]
+  },
+  {
+   "start": 1713.58,
+   "end": 1730.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The person who maintains that the First Intellect is the criterion for the truth of propositions and that it is reality as it is in itself is speaking at which level? At the first level of the inquiry. That is, what constitutes the criterion for truth, or its absence, at the level of what obtains in reality?",
+   "terms": [
+    "العقل الأول",
+    "ملاك الصدق",
+    "نفس الأمر",
+    "ثبوتاً"
+   ]
+  },
+  {
+   "start": 1730.58,
+   "end": 1749.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the question of what means we have of ascertaining correspondence and lack of correspondence, does that pertain to the level of what obtains in reality or to the level of establishing and ascertaining it? To the level of establishing and ascertaining it. So what becomes of this objection? It does not apply at all.",
+   "terms": [
+    "المطابقة",
+    "مقام الثبوت",
+    "مقام الإثبات",
+    "التشخيص"
+   ]
+  },
+  {
+   "start": 1749.58,
+   "end": 1770.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if this is the way to proceed, pay close attention to me, if this is the way to proceed, then suppose we take external reality (al-waqi' al-khariji) to be reality as it is in itself. Does that mean we have access to external reality at will? Can we go to external reality whenever we please, or can we not? Well?",
+   "terms": [
+    "الواقع الخارجي",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1770.58,
+   "end": 1787.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take singular propositions (qadaya shakhsiyya), propositions concerning external particulars (qadaya kharijiyya). Now, “Zayd is sitting,” “Zayd is standing.” To what do these correspond? Well? What means do I have of accessing external reality, my dear fellow? Well?",
+   "terms": [
+    "القضايا الشخصية",
+    "القضايا الخارجية",
+    "زيد قائم",
+    "الواقع الخارجي"
+   ]
+  },
+  {
+   "start": 1787.58,
+   "end": 1801.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What access do I have to the external world other than these concepts? Well, how am I to know whether these concepts correspond or do not correspond? Do I have a way of doing so or not? Here too I have no way. Where would I get such a way?",
+   "terms": [
+    "الخارج",
+    "المفاهيم",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 1801.58,
+   "end": 1818.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the problem is hardly confined to the claim that if we posit the First Intellect, there is no means of ascertainment. Why, if we posit external reality, does that mean there is a means of ascertainment? You tell me, “The senses.” Well, the senses can be right and they can be wrong. Bear that in mind. You have no means at all, none whatsoever.",
+   "terms": [
+    "العقل الأول",
+    "الواقع الخارجي",
+    "التشخيص",
+    "الحواس"
+   ]
+  },
+  {
+   "start": 1818.58,
+   "end": 1836.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, we must distinguish between these two levels. These are two inquiries, not one inquiry, two levels, not one level. On the first level there are several views, namely, God's essential knowledge (al-'ilm al-dhati), the First Intellect, and the thing in itself.",
+   "terms": [
+    "المقام الأول",
+    "العلم الذاتي",
+    "العقل الأول",
+    "الشيء في نفسه"
+   ]
+  },
+  {
+   "start": 1836.58,
+   "end": 1855.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second level concerns whether something is self-evident or ultimately leads back to self-evidence (badaha). I wonder whether it is clear where our discussion has got to so far. Now, concerning these self-evident matters and the correspondence of theoretical propositions to self-evident propositions, when you and I trace theoretical propositions back to self-evident ones, are we infallible or not?",
+   "terms": [
+    "المقام الثاني",
+    "البداهة",
+    "النظريات",
+    "البديهيات"
+   ]
+  },
+  {
+   "start": 1855.58,
+   "end": 1871.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Am I infallible or am I not? Granted, self-evident propositions are immune to error. And theoretical propositions, provided all their requisite conditions are met, are likewise what? Immune to error.",
+   "terms": [
+    "معصوم",
+    "البديهيات",
+    "النظريات",
+    "شرائطها"
+   ]
+  },
+  {
+   "start": 1871.58,
+   "end": 1890.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what does all this concern? What obtains in reality. Now I am talking about the concrete case. This thing that I believe to be self-evident, and this theoretical proposition that I believe ultimately leads back to what? To something self-evident. Can these judgments be right and wrong, or can they not?",
+   "terms": [
+    "الثبوت",
+    "القضية الخارجية",
+    "البديهي",
+    "النظري"
+   ]
+  },
+  {
+   "start": 1890.58,
+   "end": 1908.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who among us, then, can still say, “What I have arrived at is reality itself”? Well?",
+   "terms": [
+    "الواقع"
+   ]
+  },
+  {
+   "start": 1908.58,
+   "end": 1910.58,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The infallible one.",
+   "terms": [
+    "المعصوم"
+   ]
+  },
+  {
+   "start": 1910.58,
+   "end": 1925.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Only the infallible one. As for anyone who is not infallible, he must always make the following statement, “I believe that this is reality,” not “This is unquestionably reality.”",
+   "terms": [
+    "المعصوم",
+    "غير المعصوم",
+    "الواقع"
+   ]
+  },
+  {
+   "start": 1925.58,
+   "end": 1944.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second topic that we must examine carefully is the question of the meaning of correspondence. What does it mean for this proposition to correspond? What does it mean to say that this proposition corresponds? Let us now suppose that a true proposition is one that corresponds to reality as it is in itself.",
+   "terms": [
+    "معنى المطابقة",
+    "القضية",
+    "الصادقة",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1944.58,
+   "end": 1966.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And a false proposition is one that does not correspond to it. What does it mean for a true proposition to correspond? Does it mean that, just as I have a subject (mawdu'), a predicate (mahmul) and a relation (nisba) between them, what the proposition corresponds to must also consist of a subject and a predicate with a relation between them, for the proposition to be true? Is that what is meant?",
+   "terms": [
+    "الموضوع",
+    "المحمول",
+    "النسبة",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 1966.58,
+   "end": 1981.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For instance, when you say, “Zayd is standing,” what is present in the mind? Zayd, standing, and a relation. We say that it corresponds to the external world. What does it mean to say that it corresponds to the external world?",
+   "terms": [
+    "زيد قائم",
+    "الذهن",
+    "النسبة",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 1981.58,
+   "end": 1996.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it to correspond, must there be a Zayd, a standing, and some sort of connective particle linking the two? Is that what is meant? What, then, does correspondence mean? This is one of the most important points at which difficulties arise. Pay close attention to me.",
+   "terms": [
+    "القيام",
+    "حرف ربط",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 1996.58,
+   "end": 2012.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if we suppose that correspondence means that opposite the subject there is a subject, opposite the predicate there is also a predicate, and between them there is a relation, would that not itself constitute a proposition? What would it require? Something to which it corresponds. An infinite regress (tasalsul) would follow. This is the objection raised by Sayyid al-Tabataba'i.",
+   "terms": [
+    "الموضوع",
+    "المحمول",
+    "التسلسل",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 2012.58,
+   "end": 2030.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said that if we take the First Intellect to be that to which the proposition corresponds, let us shift the discussion to what? To what is present in the First Intellect. What does that correspond to? But who said that correspondence means that opposite the subject there must be a subject, opposite the predicate a predicate, and opposite the relation a relation?",
+   "terms": [
+    "العقل الأول",
+    "المطابق",
+    "الموضوع",
+    "المحمول"
+   ]
+  },
+  {
+   "start": 2030.58,
+   "end": 2048.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That would not be the thing to which the proposition corresponds. That would itself be the thing that corresponds! And if it is the thing that corresponds, it needs something to which it corresponds. If you interpret that to which it corresponds as yet another, third proposition, that too will need something to which it corresponds. So what does correspondence mean?",
+   "terms": [
+    "المطابق",
+    "قضية ثالثة",
+    "المطابقة"
+   ]
+  },
+  {
+   "start": 2048.58,
+   "end": 2066.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For you yourself, my dear fellow, pay close attention to me, if you say that the essential knowledge of God (glorified and exalted is He) is reality as it is in itself, and that these propositions correspond to reality as it is in itself, does that mean that just as there is a proposition here, there too there is a subject, a predicate and a relation? If that were so, multiplicity would follow.",
+   "terms": [
+    "العلم الذاتي",
+    "نفس الأمر",
+    "النسبة",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 2066.58,
+   "end": 2084.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The same problem arises with the First Intellect. Indeed, the same problem arises even with external reality. What, then, does correspondence mean? I have not seen in the writings of the eminent scholars an analytical discussion of the meaning of correspondence.",
+   "terms": [
+    "العقل الأول",
+    "الواقع الخارجي",
+    "المطابقة",
+    "الأعلام"
+   ]
+  },
+  {
+   "start": 2084.58,
+   "end": 2096.58,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is simply taken for granted that a true proposition is one that corresponds. Well, what must the thing to which it corresponds be like? This is one of the inquiries concerning reality as it is in itself. Let us leave it for now, God willing.",
+   "terms": [
+    "المسلّمات",
+    "القضية الصادقة",
+    "المطابقة",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 2096.58,
+   "end": 2136.05,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}
