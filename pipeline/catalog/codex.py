@@ -38,6 +38,7 @@ LIMITS_FILE = config.RAW / "codex_limits.json"
 WORK_DIR = config.RAW / "codex"
 # When the plan reports its limit was hit but gives no reset time, try again after this long.
 LIMIT_FALLBACK_WAIT = 3600.0
+DELETE_TIMEOUT = 60.0
 
 INSTRUCTIONS = """\
 
@@ -167,6 +168,11 @@ def remove_rollouts(thread_id: str, home: Path | None = None) -> None:
         f.unlink(missing_ok=True)
 
 
+def _text(output: str | bytes | None) -> str:
+    """Captured output as text: TimeoutExpired carries bytes even for text-mode runs."""
+    return output.decode(errors="replace") if isinstance(output, bytes) else output or ""
+
+
 def parse_answer[M: BaseModel](text: str, schema: type[M]) -> M:
     text = text.strip()
     fence = re.match(r"^```(?:json)?\s*(.*?)\s*```$", text, re.S)
@@ -238,6 +244,23 @@ class Codex:
         at = time.strftime("%Y-%m-%d %H:%M", time.localtime(data.get("at") or 0))
         return f"{', '.join(parts)}; read {at}"
 
+    def delete_session(self, thread_id: str) -> None:
+        """Delete a finished session for good. Codex also keeps the conversation in its history
+        database (1-2 MB per chunk), which only `codex delete` clears."""
+        try:
+            proc = self._run(
+                [config.CODEX_BIN, "delete", "--force", thread_id],
+                stdin=subprocess.DEVNULL,
+                capture_output=True,
+                text=True,
+                timeout=DELETE_TIMEOUT,
+            )
+            if proc.returncode != 0:
+                log.warning("codex delete %s failed: %s", thread_id, (proc.stderr or "").strip())
+        except (OSError, subprocess.TimeoutExpired) as e:
+            log.warning("codex delete %s failed: %s", thread_id, e)
+        remove_rollouts(thread_id)  # the biggest part, even if the delete failed
+
     # ---- requests ----------------------------------------------------------------------------
 
     def generate[M: BaseModel](
@@ -293,12 +316,14 @@ class Codex:
                     f"{config.CODEX_BIN} not found; install the Codex CLI"
                 ) from e
             except subprocess.TimeoutExpired as e:
+                if thread := parse_events(_text(e.stdout))[0]:
+                    self.delete_session(thread)
                 raise ValueError(f"codex exec timed out after {config.CODEX_TIMEOUT:.0f}s") from e
             thread, errors, usage = parse_events(proc.stdout or "")
             if thread:
                 if rl := read_rate_limits(thread):
                     self.record_reading(rl)
-                remove_rollouts(thread)
+                self.delete_session(thread)
             message = " | ".join(errors) or (proc.stderr or "").strip()[-500:]
             if proc.returncode != 0 or errors:
                 lowered = message.lower()

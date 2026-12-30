@@ -34,8 +34,14 @@ class FakeCodexCLI:
         self.home = home
         self.answers: list = []  # per call: (answer text or None, rate limits, error or None)
         self.calls: list[dict] = []
+        self.deleted: list[str] = []
+        self.delete_fails = False
 
-    def __call__(self, cmd, input, cwd, **kw):
+    def __call__(self, cmd, input=None, cwd=None, **kw):
+        if cmd[1] == "delete":
+            assert cmd[:3] == [config.CODEX_BIN, "delete", "--force"]
+            self.deleted.append(cmd[3])
+            return subprocess.CompletedProcess(cmd, int(self.delete_fails), "", "no such session")
         self.calls.append(
             {"cmd": cmd, "prompt": input, "files": sorted(p.name for p in cwd.iterdir())}
         )
@@ -46,6 +52,8 @@ class FakeCodexCLI:
         event = {"type": "event_msg", "payload": {"type": "token_count", "rate_limits": limits}}
         (day / f"rollout-2026-12-18T00-00-00-{thread}.jsonl").write_text(json.dumps(event) + "\n")
         events = [{"type": "thread.started", "thread_id": thread}]
+        if error == "timeout":
+            raise subprocess.TimeoutExpired(cmd, 1, output=json.dumps(events[0]).encode())
         if error:
             events.append({"type": "turn.failed", "error": {"message": error}})
         else:
@@ -97,7 +105,23 @@ def test_codex_call_returns_result_and_records_usage(cli):
     assert call["prompt"].startswith("You translate.") and "clip.mp4" in call["prompt"]
     assert gem.codex.limits()["rate_limits"]["primary"]["used_percent"] == 10
     assert gem.available([ASTRA]) == [ASTRA]
+    assert cli.deleted == ["thread-1"]
     assert not list(config.CODEX_HOME.glob("sessions/*/*/*/rollout-*.jsonl"))  # cleaned up
+
+
+def test_failed_delete_still_returns_the_answer_and_removes_the_rollout(cli):
+    cli.answers.append(('{"text": "hello"}', _limits(10, 5), None))
+    cli.delete_fails = True
+    assert _gem(cli).generate([ASTRA], CONTENTS, Out).text == "hello"
+    assert not list(config.CODEX_HOME.glob("sessions/*/*/*/rollout-*.jsonl"))
+
+
+def test_timed_out_session_is_deleted_too(cli):
+    cli.answers += [(None, _limits(1, 1), "timeout"), (None, _limits(1, 1), "timeout")]
+    with pytest.raises(RuntimeError, match="Codex call failed 2 times"):
+        _gem(cli).generate([ASTRA], CONTENTS, Out)
+    assert cli.deleted == ["thread-1", "thread-2"]
+    assert not list(config.CODEX_HOME.glob("sessions/*/*/*/rollout-*.jsonl"))
 
 
 # In _limits(), the 5-hour window started 4 h ago (cap now 80% of the ceiling) and the weekly
