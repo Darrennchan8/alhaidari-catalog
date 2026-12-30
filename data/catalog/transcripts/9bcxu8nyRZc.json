@@ -1,0 +1,1923 @@
+{
+ "id": "9bcxu8nyRZc",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-30T06:12:48.267279Z",
+ "duration": 2452.86,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 740.8565645,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T06:12:48.267279Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 740.8565645,
+   "end": 1461.4486395,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T06:12:48.267279Z",
+   "problem": null,
+   "segment_count": 46
+  },
+  {
+   "start": 1461.4486395,
+   "end": 2181.180442,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T06:12:48.267279Z",
+   "problem": null,
+   "segment_count": 38
+  },
+  {
+   "start": 2181.180442,
+   "end": 2452.86,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T06:12:48.267279Z",
+   "problem": null,
+   "segment_count": 27
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 59.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 59.0,
+   "end": 63.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 83.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus, the world of entities ('alam al-a'yan) is the locus of manifestation (mazhar) of the names the First (al-Awwal) and the absolutely Hidden (al-Batin al-mutlaq). The world of spirits ('alam al-arwah) is the locus of manifestation of the names the relatively Hidden and the relatively Manifest (al-Zahir).",
+   "terms": [
+    "عالم الأعيان",
+    "مظهر",
+    "الباطن المطلق",
+    "عالم الأرواح"
+   ]
+  },
+  {
+   "start": 83.0,
+   "end": 101.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The world of sensible experience ('alam al-shahada) is the locus of manifestation of the names the absolutely Manifest and the Last (al-Akhir). The world of the Hereafter ('alam al-akhira) is the locus of manifestation of the name the absolutely Last.”",
+   "terms": [
+    "عالم الشهادة",
+    "الظاهر المطلق",
+    "عالم الآخرة",
+    "الآخر المطلق"
+   ]
+  },
+  {
+   "start": 101.0,
+   "end": 125.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I trust that the brothers recall this principle. We mentioned that these four well-known names, namely the First, the Last, the Manifest and the Hidden, are sometimes considered in absolute terms (itlaq).",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 125.0,
+   "end": 154.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In that case, we have the locus of manifestation of the name the absolutely Hidden, the absolutely Manifest, the First and the Last. At other times, they are considered in terms of relation (idafa). When related to what is below them, they are hidden, and when related to what is above them, what are they? They are manifest.",
+   "terms": [
+    "مظهر الاسم",
+    "الباطن المطلق",
+    "الظاهر المطلق",
+    "الإضافة"
+   ]
+  },
+  {
+   "start": 154.0,
+   "end": 171.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We explained this principle in detail in the previous discussion. We explained that when considering the Manifest and the Hidden, the First and the Last, what is it that we take into account, particularly in the case of the Manifest and the Hidden? Something other than the thing itself.",
+   "terms": [
+    "الظاهر",
+    "الباطن",
+    "الأول والآخر",
+    "الغير"
+   ]
+  },
+  {
+   "start": 171.0,
+   "end": 191.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, considered in itself, it makes no sense for a thing to be both manifest and hidden in relation to itself. In relation to itself, it can only be manifest, because it knows its own essence. That is one point.",
+   "terms": [
+    "ظاهرا",
+    "باطنا",
+    "عالم بذاته"
+   ]
+  },
+  {
+   "start": 191.0,
+   "end": 211.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second point, or the second issue to which attention should be drawn, is something the brothers will recall from page sixty-eight. Turn with me to these pages, because the issues discussed in this introduction really are interconnected, very closely interconnected.",
+   "terms": [
+    "المقدمة"
+   ]
+  },
+  {
+   "start": 211.0,
+   "end": 230.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On page sixty-eight of this volume, according to Shaykh Hasanzada's division of the work, there on page sixty-eight, he says, “The names are also divided, according to one manner of classification, into four names, which are the mother names (al-ummahat).",
+   "terms": [
+    "شيخ حسن زاده",
+    "الأسماء",
+    "القسمة",
+    "الأمهات"
+   ]
+  },
+  {
+   "start": 230.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are the First, the Last, the Manifest and the Hidden. The all-comprehensive name (al-ism al-jami') embraces them all.” What is it? It is God, and the All-Merciful (al-Rahman).",
+   "terms": [
+    "الأول والآخر",
+    "الظاهر والباطن",
+    "الاسم الجامع",
+    "الرحمن"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 252.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Say, ‘Call upon God or call upon the All-Merciful. Whichever you call upon, His are the most beautiful names.’” [al-Isra' 17:110]",
+   "terms": [
+    "الله",
+    "الرحمن",
+    "الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 252.0,
+   "end": 266.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We examined this subject in detail. Here is the passage relevant to our argument. He explained the criterion governing the First, the Last, the Manifest and the Hidden there, in what corresponds to lessons fifty-one and fifty-two in our series.",
+   "terms": [
+    "الضابطة",
+    "الأول والآخر",
+    "الظاهر والباطن"
+   ]
+  },
+  {
+   "start": 266.0,
+   "end": 291.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Every name whose locus of manifestation is beginningless (azali) and everlasting (abadi)”—meaning that it has neither a beginning at which it is cut off nor an end at which it is cut off—“derives its beginninglessness from the name the First, and its everlastingness from the name”—which name?—“the Last.” This is clear.",
+   "terms": [
+    "أزليا",
+    "أبديا",
+    "الاسم الأول",
+    "الآخر"
+   ]
+  },
+  {
+   "start": 291.0,
+   "end": 305.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, it now becomes clear that the world of the Hereafter is the locus of manifestation of what? The locus of manifestation of the name the Last. Is that because it comes to an end or because it never comes to an end? It is everlasting.",
+   "terms": [
+    "عالم الآخرة",
+    "مظهر",
+    "الاسم الآخر",
+    "أبدي"
+   ]
+  },
+  {
+   "start": 305.0,
+   "end": 320.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Its manifestation (zuhur) derives from the name the Manifest, and its hiddenness (butun) derives from the name”—which name?—“the Hidden.” Thus, if we take the human being, he has a manifest aspect, namely the body.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الإنسان",
+    "البدن"
+   ]
+  },
+  {
+   "start": 320.0,
+   "end": 337.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He also has a hidden aspect. What is it? It is the soul (nafs), it is the spirit (ruh). So what is he? He is the locus of manifestation of the name the Manifest with respect to this manifestation, this body. And with respect to the soul and the spirit, what is he?",
+   "terms": [
+    "النفس",
+    "الروح",
+    "مظهر الاسم الظاهر",
+    "البدن"
+   ]
+  },
+  {
+   "start": 337.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But is that hiddenness absolute hiddenness or relational, relative hiddenness? Relational. In relation to the body, it is hidden. But in relation to what is above it, is it hidden or manifest? Manifest. In any event,",
+   "terms": [
+    "البطون المطلق",
+    "البطون الإضافي",
+    "النسبي",
+    "الظهور"
+   ]
+  },
+  {
+   "start": 353.0,
+   "end": 370.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, the names”—this is a general principle concerning these four names—“the names relating to origination (ibda') and bringing into existence (ijad) fall under the First.” That is, under the name the First.",
+   "terms": [
+    "الأسماء",
+    "الإبداء",
+    "الإيجاد",
+    "الاسم الأول"
+   ]
+  },
+  {
+   "start": 370.0,
+   "end": 386.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Those relating to restoration (i'ada) and recompense (jaza')” fall under what? “Under the name the Last. Whatever relates to manifestation and hiddenness falls under the Manifest and the Hidden.”",
+   "terms": [
+    "الإعادة",
+    "الجزاء",
+    "الاسم الآخر",
+    "الظهور والبطون"
+   ]
+  },
+  {
+   "start": 386.0,
+   "end": 396.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what of things? Nothing is devoid of these four aspects, manifestation, hiddenness, firstness (awwaliyya) and lastness (akhiriyya). That is why you read at the beginning of Surat al-Hadid,",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الأولية",
+    "الآخرية"
+   ]
+  },
+  {
+   "start": 396.0,
+   "end": 400.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is the First and the Last, the Manifest and the Hidden.” [al-Hadid 57:3]",
+   "terms": [
+    "الأول",
+    "الآخر",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 400.0,
+   "end": 417.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a principle. We have finished with it, and the criterion has become clear. That is the first point. Secondly, if the brothers recall, we previously raised an issue. We asked why it is that when we single out certain worlds, we say,",
+   "terms": [
+    "الضابطة",
+    "العوالم"
+   ]
+  },
+  {
+   "start": 417.0,
+   "end": 437.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This belongs to the Manifest and the Hidden,” or, “It is the locus of manifestation of the relatively Manifest and Hidden,” without calling it an intermediate realm (barzakh). Yet when we single out other worlds, what do we say they are? An intermediate realm.",
+   "terms": [
+    "الظاهر والباطن",
+    "مظهر",
+    "الإضافي",
+    "برزخ"
+   ]
+  },
+  {
+   "start": 437.0,
+   "end": 455.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For example, when we consider the imaginal world ('alam al-mithal) on the arc of descent (qaws al-nuzul), what do we call it? An intermediate realm. Between what and what? Between the world of intellect ('alam al-'aql) and the world of sensible experience. We call it the intermediate world, the descending intermediate realm, as distinct from the ascending intermediate realm.",
+   "terms": [
+    "عالم المثال",
+    "قوس النزول",
+    "عالم العقل",
+    "البرزخ النزولي"
+   ]
+  },
+  {
+   "start": 455.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when we consider the world of intellects ('alam al-'uqul), it too lies between the realm of divine lordship (al-suq' al-rububi) and the imaginal world. Do we apply the term intermediate realm to it as well, or do we not? Why? What is the subtle point here?",
+   "terms": [
+    "عالم العقول",
+    "الصقع الربوبي",
+    "عالم المثال",
+    "البرزخ"
+   ]
+  },
+  {
+   "start": 469.0,
+   "end": 488.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why do we point to the world of intellects and say that it is relative, whereas when we come to the imaginal world, what do we call it? An intermediate realm. I wonder, is that clear? Now for the answer. Keep your attention on what I am saying. The answer is this.",
+   "terms": [
+    "عالم العقول",
+    "إضافي",
+    "عالم المثال",
+    "برزخ"
+   ]
+  },
+  {
+   "start": 488.0,
+   "end": 508.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An existent among existents, or a world among worlds, is called an intermediate realm only if it possesses within itself what precedes it and what follows it.",
+   "terms": [
+    "موجود",
+    "الموجودات",
+    "العوالم",
+    "برزخ"
+   ]
+  },
+  {
+   "start": 508.0,
+   "end": 529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Within itself, irrespective of anything else whatsoever. Now, when you consider which world? The imaginal world. Is it an intermediate realm or is it not? Yes. Insofar as it has length, breadth and shape, what does it resemble? The world of sensible experience, the world of matter.",
+   "terms": [
+    "عالم المثال",
+    "برزخ",
+    "عالم الشهادة",
+    "عالم المادة"
+   ]
+  },
+  {
+   "start": 529.0,
+   "end": 548.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Insofar as matter itself, place and time do not exist in it, what does it resemble? The world of intellects. Thus, this existent, namely the imaginal world, is in reality composed, in itself, of two things.",
+   "terms": [
+    "المادة",
+    "المكان والزمان",
+    "عالم العقول",
+    "عالم المثال"
+   ]
+  },
+  {
+   "start": 548.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It bears some of the characteristics of what precedes it and some of the characteristics of what? Of what follows it. Within itself. I wonder, is that clear?",
+   "terms": [
+    "خصوصيات",
+    "ما قبله",
+    "ما بعده"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 576.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when you consider the world of intellects, does it too bear some of the characteristics of what precedes it and some of the characteristics of what follows it? Well? No, absolutely not. So is it called an intermediate realm on this account? Do we still call it an intermediate realm or do we not?",
+   "terms": [
+    "عالم العقول",
+    "خصوصيات",
+    "برزخ"
+   ]
+  },
+  {
+   "start": 576.0,
+   "end": 587.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We do not. We describe it, however, as the relatively Manifest and Hidden, because this manifestation and hiddenness are considered in relation to something else, rather than with respect to the thing itself.",
+   "terms": [
+    "الظاهر والباطن الإضافي",
+    "الظهور والبطون",
+    "الغير"
+   ]
+  },
+  {
+   "start": 587.0,
+   "end": 604.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, if there is variation (taghayyur) within the thing itself, it is called an intermediate realm. But if the variation in it arises from considering it in relation to something else, is it still called an intermediate realm or not? It is not. This is a principle. Commit it to memory.",
+   "terms": [
+    "التغير",
+    "برزخ",
+    "الغير",
+    "قاعدة"
+   ]
+  },
+  {
+   "start": 604.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why do we technically designate some worlds as intermediate realms, while other worlds—what do we do? We do not designate them as intermediate realms. Whatever exhibits variation in its own essence, meaning that it possesses the characteristics of what precedes it and what follows it, is what? An intermediate realm, because it possesses the characteristics of what comes before and the characteristics of what comes after.",
+   "terms": [
+    "العوالم",
+    "البرزخ",
+    "التغير",
+    "خصوصيات"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 647.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if that is not the case, and it is only in relation to something else that it is sometimes manifest and sometimes hidden, then it is called the Manifest and the Hidden in what sense? In the relative sense, rather than the absolute. This too is a principle.",
+   "terms": [
+    "الغير",
+    "الظاهر والباطن",
+    "الإضافي",
+    "المطلق"
+   ]
+  },
+  {
+   "start": 647.0,
+   "end": 661.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus, the world of entities.” The brothers who attended the lessons on al-Tamhid will recall that we said that referring to the aspects of the realm of divine lordship as a “world” ('alam) involves a certain degree of what? Loose usage (musamaha). Why?",
+   "terms": [
+    "عالم الأعيان",
+    "التمهيد",
+    "شؤون الصقع الربوبي",
+    "مسامحة"
+   ]
+  },
+  {
+   "start": 661.0,
+   "end": 679.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because what exists in the realm of divine lordship is not a sign ('alama) of anything. This is also what he explicitly states here. Turn with me to page one hundred and nine. Turn with us to page one hundred and nine.",
+   "terms": [
+    "الصقع الربوبي",
+    "علامة"
+   ]
+  },
+  {
+   "start": 679.0,
+   "end": 696.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Chapter five, on the exposition of the worlds. “The word ‘world’ ('alam), being derived from ‘sign’ ('alama), denotes in its lexical sense that by means of which a thing is known.",
+   "terms": [
+    "الفصل الخامس",
+    "العوالم",
+    "العالم",
+    "العلامة"
+   ]
+  },
+  {
+   "start": 696.0,
+   "end": 711.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In technical usage, it denotes everything other than God, exalted is He.” So does the term “world” apply to the realm of divine lordship or does it not? Well? It does not apply. It is confined exclusively to what is other than God.",
+   "terms": [
+    "اصطلاحا",
+    "ما سوى الله",
+    "العالم",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 711.0,
+   "end": 724.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For through it God is known with respect to His names and attributes, since through every individual member of the world one of the divine names becomes known, because it is the locus of manifestation of a particular one of those names,” and so forth. Very well.",
+   "terms": [
+    "أسماؤه وصفاته",
+    "أفراد العالم",
+    "الأسماء الإلهية",
+    "مظهر اسم خاص"
+   ]
+  },
+  {
+   "start": 724.0,
+   "end": 740.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he says, “Thus, the world of entities,” is this a literal expression or a loose one? Well? A loose one, because the world of entities, because the immutable entities (al-a'yan al-thabita) pertain to the realm of divine lordship, and not to what is other than God.",
+   "terms": [
+    "عالم الأعيان",
+    "الأعيان الثابتة",
+    "الصقع الربوبي",
+    "ما سوى الله"
+   ]
+  },
+  {
+   "start": 740.86,
+   "end": 756.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, the world of entities (a'yan) is the locus of manifestation (mazhar) of the names the First and the Hidden, both in the absolute sense,” meaning the absolute First and the absolute Hidden.",
+   "terms": [
+    "عالم الأعيان",
+    "مظهر",
+    "الأول",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 756.86,
+   "end": 772.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And as you know, there is no contrariety, no opposition (taqabul), between the First and the Hidden. There is a difference, but difference is one thing and opposition is another. Opposition exists between the First and the Last, and between the Hidden and the Manifest, not between the First and the Hidden.",
+   "terms": [
+    "التضاد",
+    "التقابل",
+    "الأول والآخر",
+    "الباطن والظاهر"
+   ]
+  },
+  {
+   "start": 772.86,
+   "end": 789.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the world of spirits.” We explained to the brothers that what the gnostic ('arif) calls the world of spirits is what world? The world of intellects ('uqul), in the terminology of the philosopher (hakim). “And the world of spirits is the locus of manifestation of the name the Hidden…”",
+   "terms": [
+    "عالم الأرواح",
+    "العارف",
+    "عالم العقول",
+    "الحكيم"
+   ]
+  },
+  {
+   "start": 789.86,
+   "end": 795.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…and the Manifest,” in what sense?",
+   "terms": [
+    "الباطن",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 795.86,
+   "end": 796.86,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "An intermediary realm (barzakh)?",
+   "terms": [
+    "برزخ"
+   ]
+  },
+  {
+   "start": 796.86,
+   "end": 807.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the world of intellects an intermediary realm? No, no. What does he say the world is? “The locus of manifestation of the names the Hidden and the Manifest, both in the relative sense.” That is, relative to something else.",
+   "terms": [
+    "عالم العقول",
+    "برزخ",
+    "الباطن والظاهر",
+    "المضافين"
+   ]
+  },
+  {
+   "start": 807.86,
+   "end": 820.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If one relates it to what is above it, it is the locus of manifestation of the name the Manifest. If one relates it to what is below it, which name is it? It is the locus of manifestation of the name the Hidden.",
+   "terms": [
+    "الظاهر",
+    "الباطن",
+    "مظهر الاسم"
+   ]
+  },
+  {
+   "start": 820.86,
+   "end": 835.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What about the world of the visible ('alam al-shahada)? “And the world of the visible,” this world in which we live, “the world of the visible is the locus of manifestation of the name the absolute Manifest,” pay close attention, “and the Last in one respect.”",
+   "terms": [
+    "عالم الشهادة",
+    "الظاهر المطلق",
+    "الآخر",
+    "من وجه"
+   ]
+  },
+  {
+   "start": 835.86,
+   "end": 851.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This phrase “in one respect” does not qualify both the Manifest and the Last. What alone does it qualify? The Last alone. This “in one respect” does not qualify both the absolute Manifest and the Last. What does it qualify? The Last alone.",
+   "terms": [
+    "من وجه",
+    "الظاهر المطلق",
+    "الآخر"
+   ]
+  },
+  {
+   "start": 851.86,
+   "end": 866.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because, considered from another perspective, what is it? It is the First. For on the arc of descent (qaws al-nuzul), it becomes the locus of manifestation of the Last, whereas on the arc of ascent (qaws al-su'ud), what is it? The locus of manifestation of the First. “And the Last in one respect.”",
+   "terms": [
+    "قوس النزول",
+    "قوس الصعود",
+    "الآخر",
+    "الأول"
+   ]
+  },
+  {
+   "start": 866.86,
+   "end": 882.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the next statement, “And the world of the hereafter is the locus of manifestation of the name the Last,” in what sense? “The absolute Last.” Full stop. Very well. What is the locus of manifestation of a name? Should it read “the locus of manifestation of a name” or “the locus of manifestation of the name”?",
+   "terms": [
+    "عالم الآخرة",
+    "الآخر المطلق",
+    "مظهر اسم",
+    "مظهر الاسم"
+   ]
+  },
+  {
+   "start": 882.86,
+   "end": 899.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have explained the rule. We said that we must distinguish the ontological name (al-ism al-wujudi), the name pertaining to the order of creation (al-ism al-takwini), the name in the gnostic sense (al-ism al-'irfani), from the name in the non-gnostic sense, that is, the conceptual name. How do we designate the ontological, creational, gnostic name? “The name.”",
+   "terms": [
+    "الاسم الوجودي",
+    "الاسم التكويني",
+    "الاسم العرفاني",
+    "المفهومي"
+   ]
+  },
+  {
+   "start": 899.86,
+   "end": 914.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is precisely the rule that these eminent scholars taught us, that they mentioned. And throughout all the preceding instances he said “the name,” “the name.” When he reached this point, what did he say? “A name.” It ought to be corrected. What should it read? “And the locus of manifestation of the name God.”",
+   "terms": [
+    "الاسم",
+    "اسم",
+    "مظهر الاسم الله"
+   ]
+  },
+  {
+   "start": 914.86,
+   "end": 929.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are not speaking of God as the Essence (Allah al-dhati). We are speaking of God in what sense? God as a descriptive name (Allah al-wasfi), which is one of the names of which He manifested three and made them veils of that concealed name.",
+   "terms": [
+    "الله الذاتي",
+    "الله الوصفي",
+    "حجب",
+    "الاسم المكنون"
+   ]
+  },
+  {
+   "start": 929.86,
+   "end": 945.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what was it that He manifested of them? God, blessed and exalted is He. “And the locus of manifestation of the name God, which encompasses these four,” meaning the First, the Last, the Manifest and the Hidden.",
+   "terms": [
+    "الله",
+    "الجامع",
+    "الأول والآخر",
+    "الظاهر والباطن"
+   ]
+  },
+  {
+   "start": 945.86,
+   "end": 964.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Who is it? It is the Perfect Human Being (al-insan al-kamil). Now, is this Perfect Human Being entitled to say, “I am the First and the Last, the Manifest and the Hidden,” or is he not entitled to say that?",
+   "terms": [
+    "الإنسان الكامل",
+    "الأول والآخر",
+    "الظاهر والباطن"
+   ]
+  },
+  {
+   "start": 964.86,
+   "end": 980.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the locus of manifestation of the name God, which encompasses these four, is the human being…” What human being? “The Perfect Human Being.” Very well. How many worlds have we established so far? Stay with me. Stay with me. We have the world of spirits,",
+   "terms": [
+    "مظهر الاسم الله",
+    "الإنسان الكامل",
+    "عالم الأرواح"
+   ]
+  },
+  {
+   "start": 980.86,
+   "end": 998.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the imaginal world ('alam al-mithal), the world of the visible, and what world? The Perfect Human Being. And it has become clear that these four fall under what? Under the encompassing sway of the names the First, the Last, the Manifest and the Hidden,",
+   "terms": [
+    "عالم المثال",
+    "عالم الشهادة",
+    "الإنسان الكامل",
+    "حيطة الأسماء"
+   ]
+  },
+  {
+   "start": 998.86,
+   "end": 1016.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and the name that encompasses these four names. Hence we have the Five Presences (al-hadarat al-khams). The Presences come to five. These four, with the addition of what Presence? The realm of divine lordship (al-suq' al-rububi). Thus the Presences come to five.",
+   "terms": [
+    "الجامع",
+    "الحضرات الخمس",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1016.86,
+   "end": 1030.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They may also be referred to as worlds, although this involves a certain looseness of expression. For is the fifth Presence, which is the realm of divine lordship, one of the worlds or is it not? It is not one of the universal worlds.",
+   "terms": [
+    "العوالم",
+    "الحضرة الخامسة",
+    "الصقع الربوبي",
+    "العوالم الكلية"
+   ]
+  },
+  {
+   "start": 1030.86,
+   "end": 1052.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The one who governs (al-hakim).” Now, this is neither the one who judges in the jurisprudential sense, that is, in the chapter on adjudication (qada'), nor the political ruler, that is, in the context of exercising authority over public affairs (wilayat al-amr), nor the ruler in the theological sense. Who is this one who governs? It is the one who governs in the sphere of the divine names.",
+   "terms": [
+    "الحاكم",
+    "القضاء",
+    "ولاية الأمر",
+    "الحاكم الأسمائي"
+   ]
+  },
+  {
+   "start": 1052.86,
+   "end": 1071.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you yourself lack this expertise, these tools, when you come to the narrations (riwayat), wherever you find the word hakim, how do you treat all these instances? You drive them all with the same whip. Wherever the word hakim occurs, someone says, “Yes, the Qur'an is explicit from beginning to end. Hakim means the head of state, my dear fellow.” End of discussion.",
+   "terms": [
+    "الروايات",
+    "حاكم",
+    "القرآن",
+    "رئيس الدولة"
+   ]
+  },
+  {
+   "start": 1071.86,
+   "end": 1082.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet the Ahl al-Bayt (the Prophet's household) (peace be upon them) sometimes speak of a hakim and what do they mean by it? Adjudication. It has absolutely nothing to do with government. And the expression may be used as follows.",
+   "terms": [
+    "أهل البيت",
+    "حاكم",
+    "القضاء",
+    "الحكومة"
+   ]
+  },
+  {
+   "start": 1082.86,
+   "end": 1087.86,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I have appointed him a hakim over you.”",
+   "terms": [
+    "إني قد جعلته عليكم حاكما"
+   ]
+  },
+  {
+   "start": 1087.86,
+   "end": 1105.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this mean? Which kind of hakim is this? You must ascertain from a combination of contextual indications (qara'in) what the Imam (peace be upon him) means by the word hakim. And in the narrations, and the verb hakama in the Noble Qur'an, “he judged between people,” “you judged,” we want to see what is meant there by hakim.",
+   "terms": [
+    "القرائن",
+    "الإمام",
+    "حاكم",
+    "حكمتم"
+   ]
+  },
+  {
+   "start": 1105.86,
+   "end": 1123.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, when they say hakim, what do they mean? They mean the one who exercises control (al-mutasarrif). Exercises control over what? Over all these worlds. Which worlds? These worlds that begin with the world of spirits and intellects, pass through the imaginal world and end with what world? The world of the visible.",
+   "terms": [
+    "المتصرف",
+    "عالم الأرواح والعقول",
+    "عالم المثال",
+    "الشهادة"
+   ]
+  },
+  {
+   "start": 1123.86,
+   "end": 1139.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The one who governs all the worlds.” What else? How many worlds have we had so far? The world of the Perfect Human Being, the world of the visible, the world of intellects. What remains for us? The imaginal world.",
+   "terms": [
+    "الحاكم في العوالم كلها",
+    "عالم الإنسان الكامل",
+    "عالم الشهادة",
+    "عالم العقول"
+   ]
+  },
+  {
+   "start": 1139.86,
+   "end": 1155.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the imaginal world is the locus of manifestation of the name generated by the conjunction of the Manifest and the Hidden.” It is not the locus of manifestation of the names the Hidden and the Manifest in their relative senses. Is the difference clear now?",
+   "terms": [
+    "عالم المثال",
+    "الاسم المتولد",
+    "اجتماع الظاهر والباطن",
+    "المضافين"
+   ]
+  },
+  {
+   "start": 1155.86,
+   "end": 1172.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why did he say of the world of spirits, the world of intellects, that it is “the locus of manifestation of the names the Manifest and the Hidden in their relative senses,” whereas how did he describe the imaginal world? “The locus of manifestation of the name generated.” Generated. Yes, generated.",
+   "terms": [
+    "عالم الأرواح",
+    "عالم العقول",
+    "عالم المثال",
+    "الاسم المتولد"
+   ]
+  },
+  {
+   "start": 1172.86,
+   "end": 1188.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is where the mutual marriage of what comes in? The mutual marriage of the names (tanakuh al-asma'). And the marriage of the names, does this marriage have an end or does it have no end? Just as you have here in this world, in the world today, the marriage of human beings and the mating of animals.",
+   "terms": [
+    "تناكح الأسماء",
+    "نكاح الأسماء",
+    "نكاح أبناء البشر",
+    "نكاح الحيوانات"
+   ]
+  },
+  {
+   "start": 1188.86,
+   "end": 1203.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has a beginning, but does it have an end or does it have no end? It has no end. As long as this world endures, what happens to this number? It is indefinite, with no stopping point. The same holds for the divine names. They have no stopping point. They continue without end.",
+   "terms": [
+    "لا يقف",
+    "الأسماء الإلهية",
+    "لا إلى نهاية"
+   ]
+  },
+  {
+   "start": 1203.86,
+   "end": 1221.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the imaginal world is the locus of manifestation of the name generated by the conjunction of the Manifest and the Hidden, and it,” that is, the imaginal world, “is the intermediary realm between them,” between the names the Manifest and the Hidden. There, the two were relative. Here, what do we have? An intermediary realm. Good.",
+   "terms": [
+    "عالم المثال",
+    "الاسم المتولد",
+    "الظاهر والباطن",
+    "البرزخ"
+   ]
+  },
+  {
+   "start": 1221.86,
+   "end": 1240.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the highest genera (al-ajnas al-'aliya).” Very well, a question now. What have we come to? In what language do we now wish to speak here? In the language of logic (mantiq), because genera and differentiae (fusul), what language is this? Now, let no one come along and raise an objection.",
+   "terms": [
+    "الأجناس العالية",
+    "المنطق",
+    "أجناس",
+    "فصول"
+   ]
+  },
+  {
+   "start": 1240.86,
+   "end": 1256.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose someone tomorrow devises a system of logic for us that is not based on highest genera, intermediate genera, lowest genera, true species (al-anwa' al-haqiqiyya) and relative species (al-anwa' al-idafiyya). Suppose he challenges this entire theory and refutes it. Would that affect the inquiry into mystical gnosis ('irfan), or would it not?",
+   "terms": [
+    "الأجناس المتوسطة",
+    "الأجناس السافلة",
+    "الأنواع الحقيقية",
+    "الأنواع الإضافية"
+   ]
+  },
+  {
+   "start": 1256.86,
+   "end": 1277.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are now taking these as postulates (usul mawdu'a) from where? From Aristotelian logic, from the philosophy currently available to us, in which they divided genera into highest, intermediate and lowest, and divided species into true and what else? Relative.",
+   "terms": [
+    "أصول موضوعة",
+    "المنطق الأرسطي",
+    "الأجناس",
+    "الأنواع"
+   ]
+  },
+  {
+   "start": 1277.86,
+   "end": 1294.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well, the question is, of what are these genera, species, individuals (afrad) and so forth loci of manifestation? Ultimately, when we have a highest genus such as substance (jawhar), or a highest genus such as quantity (kamm),",
+   "terms": [
+    "الأجناس",
+    "الأفراد",
+    "الجوهر",
+    "الكم"
+   ]
+  },
+  {
+   "start": 1294.86,
+   "end": 1308.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or a highest genus such as this, that and the other, of what are these genera also loci of manifestation? They are loci of manifestation of entities. So of what are they loci of manifestation? This is now an inquiry into the application of the theory, if I may put it that way.",
+   "terms": [
+    "الأجناس",
+    "مظاهر",
+    "أعيان",
+    "بحث تطبيقي"
+   ]
+  },
+  {
+   "start": 1308.86,
+   "end": 1326.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the highest genera are the loci of manifestation of the mother names (ummahat al-asma').” Now, what does he want to do? If the brothers recall the fivefold division that we made, we said that we have the four names. Put these at the first level.",
+   "terms": [
+    "الأجناس العالية",
+    "أمهات الأسماء",
+    "التقسيم الخماسي",
+    "الأسماء الأربعة"
+   ]
+  },
+  {
+   "start": 1326.86,
+   "end": 1343.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And these stand alongside one another at the same level, the First, the Last, the Manifest and the Hidden. What is there beneath these names? A level. There is a level beneath them. What does this correspond to? To what? To the highest genera.",
+   "terms": [
+    "الأول والآخر",
+    "الظاهر والباطن",
+    "مرتبة",
+    "الأجناس العالية"
+   ]
+  },
+  {
+   "start": 1343.86,
+   "end": 1357.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And beneath these names at the second level there is a level corresponding to the intermediate genera. And beneath that, to which genera? The lowest genera.",
+   "terms": [
+    "المرتبة الثانية",
+    "الأجناس المتوسطة",
+    "الأجناس السافلة"
+   ]
+  },
+  {
+   "start": 1357.86,
+   "end": 1370.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well, what does this distinction between highest, intermediate and lowest mean when applied to the names? We explained previously that it means universal and particular encompassment (ihata), ontological breadth and what else? Ontological narrowness.",
+   "terms": [
+    "الإحاطة الكلية والجزئية",
+    "السعة الوجودية",
+    "الضيق الوجودي"
+   ]
+  },
+  {
+   "start": 1370.86,
+   "end": 1389.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the highest genera are the loci of manifestation of the mother names.” Under what do these mother names fall? “Which the four names encompass.” What do the four names encompass? These mother names.",
+   "terms": [
+    "الأجناس العالية",
+    "مظاهر",
+    "أمهات الأسماء",
+    "الأسماء الأربعة"
+   ]
+  },
+  {
+   "start": 1389.86,
+   "end": 1404.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the intermediate,” meaning the intermediate genera, “are the loci of manifestation of the names that are beneath them.” Beneath what? Beneath these mother names “in rank.”",
+   "terms": [
+    "الأجناس المتوسطة",
+    "مظاهر الأسماء",
+    "الأمهات",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1404.86,
+   "end": 1424.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the lowest,” meaning the lowest genera, “are the loci of manifestation of the names that are below them.” Below what? Below these names that are beneath the mother names. What does all this mean? “Beneath,” “beneath,” what does that mean? In encompassing scope and rank, that is, in breadth and narrowness.",
+   "terms": [
+    "الأجناس السافلة",
+    "الأمهات",
+    "الحيطة والمرتبة",
+    "السعة والضيق"
+   ]
+  },
+  {
+   "start": 1424.86,
+   "end": 1440.86,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A question. This is the case with genera. What do you do with species? He says, “And likewise the true species.” Of what are the true species also loci of manifestation? They are loci of manifestation of the names. But which names?",
+   "terms": [
+    "الأجناس",
+    "الأنواع الحقيقية",
+    "مظاهر الأسماء"
+   ]
+  },
+  {
+   "start": 1440.86,
+   "end": 1461.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And likewise the true species are the loci of manifestation…” You must correct the wording in the following manner, as I say it. “The loci of manifestation of the names that are beneath…”",
+   "terms": [
+    "الأنواع الحقيقية",
+    "مظاهر الأسماء",
+    "تحت"
+   ]
+  },
+  {
+   "start": 1461.45,
+   "end": 1480.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The encompassing scope of the relative species (al-anwa‘ al-idafiyya).” That cannot be right! It cannot be right. What are they themselves? They are species. So what must they be loci of manifestation (mazahir) of? Loci of manifestation of names, not loci of manifestation of relative species. I do not know whether that is clear. So how do we correct the wording? As follows.",
+   "terms": [
+    "حيطة",
+    "الأنواع الإضافية",
+    "مظاهر",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 1480.45,
+   "end": 1500.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Likewise, the true species (al-anwa‘ al-haqiqiyya) are the loci of manifestation of the names that fall within the encompassing scope of the names of the relative species.” What do these latter become? They become genera (ajnas), either intermediate or what? Or lowest genera. I do not know whether that is clear.",
+   "terms": [
+    "الأنواع الحقيقية",
+    "الأسماء",
+    "الأنواع الإضافية",
+    "أجناس"
+   ]
+  },
+  {
+   "start": 1500.45,
+   "end": 1519.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And they,” these true species, are of two kinds. “And if they are simple (basita)…” We are speaking of true species, not relative ones. “And they,” meaning the true species, “if they are simple, like the intellects (‘uqul)…” Like the intellects.",
+   "terms": [
+    "الأنواع الحقيقية",
+    "بسيطة",
+    "العقول"
+   ]
+  },
+  {
+   "start": 1519.45,
+   "end": 1539.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Each of them,” each of the species, “is a locus of manifestation of a particular, determinate name.” What theory arises from this? The Lord of the Species (rabb al-anwa‘). Every species in this world has what up there?",
+   "terms": [
+    "اسم خاص معين",
+    "رب الأنواع",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 1539.45,
+   "end": 1560.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "According to the principles of Illuminationist Philosophy (al-hikma al-ishraqiyya), it has an intellect that is the lord of its species. What is that intellect a locus of manifestation of? Of a particular name at the level of the unity of the divine names (wahidiyya). That is to say, where does it have an immutable entity (‘ayn thabita)? At the level of wahidiyya. Is the sequence these people describe clear?",
+   "terms": [
+    "الحكمة الإشراقية",
+    "رب نوعه",
+    "الواحدية",
+    "عين ثابتة"
+   ]
+  },
+  {
+   "start": 1560.45,
+   "end": 1585.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And if those species are composite (murakkaba),” stones, trees and the like, as in our world, “if those true species are composite, each of them,” each of the composite true species, “is a locus of manifestation.” But of what? Of a particular name, or of a name resulting from the conjunction of several names? Some are generated from others. They intermarry with one another and give rise to what? They give rise to this existent.",
+   "terms": [
+    "الأنواع الحقيقية",
+    "مركبة",
+    "اجتماع أسماء متعددة",
+    "يتناكح"
+   ]
+  },
+  {
+   "start": 1585.45,
+   "end": 1605.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Resulting from the conjunction of several names.” Where does this apply? Where does all this apply? To genera and species. What do we move on to now? The brothers will recall that we previously said that classes (asnaf) have no reality of their own. What does have reality? Individuals (ashkhas) do.",
+   "terms": [
+    "الأجناس",
+    "الأنواع",
+    "الأصناف",
+    "الأشخاص"
+   ]
+  },
+  {
+   "start": 1605.45,
+   "end": 1630.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What about individuals? He says, “And their individuals,” meaning the individuals of the true species, not of the genera, because a genus has no individual of its own. It is the species that has an individual, a particular instance (fard). “And their individuals,” the individuals of the true species, “are loci of manifestation” of what? “Of the subtle derivatives of the names (raqa’iq al-asma’).”",
+   "terms": [
+    "أشخاصها",
+    "الأنواع الحقيقية",
+    "فرد",
+    "رقائق الأسماء"
+   ]
+  },
+  {
+   "start": 1630.45,
+   "end": 1651.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From this it becomes clear where the expression “the reality and its subtle derivative” (al-haqiqa wa-l-raqiqa) comes from. That is to say, every name has a reality, and what else does it have? A subtle derivative. Are the individuals in the external world loci of manifestation of the names or loci of manifestation of the subtle derivatives of the names?",
+   "terms": [
+    "الحقيقة",
+    "الرقيقة",
+    "الأفراد في الخارج",
+    "رقائق الأسماء"
+   ]
+  },
+  {
+   "start": 1651.45,
+   "end": 1665.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this is his account here. But you have another account on page seventy-four that differs somewhat from this one. Turn with me to the bottom of page seventy-three, two or three lines from the end.",
+   "terms": []
+  },
+  {
+   "start": 1665.45,
+   "end": 1682.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Every external reality (haqiqa kharijiyya), whether a genus or a species, is” what? “A name.” There we explained why he refers to the locus of manifestation as what? As a name. What was our explanation, if the brothers recall?",
+   "terms": [
+    "حقيقة خارجية",
+    "جنس",
+    "نوع",
+    "المظهر"
+   ]
+  },
+  {
+   "start": 1682.45,
+   "end": 1703.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that it is by virtue of the unity of that which manifests itself (al-zahir) and the locus of manifestation (al-mazhar). It is not itself a name. It is the locus of manifestation of the name. But by virtue of this unity, what do we call it? A name. “A name among the mother names (ummahat al-asma’), because it,” this external reality, whether a genus or a species, “is universal, encompassing particular individuals.” Here is the passage relevant to our point.",
+   "terms": [
+    "اتحاد الظاهر والمظهر",
+    "أمهات الأسماء",
+    "كلية",
+    "أفراد جزئية"
+   ]
+  },
+  {
+   "start": 1703.45,
+   "end": 1720.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, every individual, too, is one of the particular names (al-asma’ al-juz’iyya).” Whereas there he made them loci of manifestation of what? Of the subtle derivatives of the names, not directly of the names themselves. Yes, the difference is clear.",
+   "terms": [
+    "شخص",
+    "الأسماء الجزئية",
+    "رقائق الأسماء"
+   ]
+  },
+  {
+   "start": 1720.45,
+   "end": 1739.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And their individuals are loci of manifestation of the subtle derivatives” of what? “Of the names that arise from their conjunction with one another. From these conjunctions there arise infinitely many names and” what loci of manifestation? “Infinitely many loci of manifestation. From this we come to understand the secret of His saying, exalted is He.”",
+   "terms": [
+    "رقائق الأسماء",
+    "اجتماعات",
+    "أسماء غير متناهية",
+    "مظاهر"
+   ]
+  },
+  {
+   "start": 1739.45,
+   "end": 1753.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Say, ‘If the sea were ink for the words of my Lord, the sea would be exhausted before the words of my Lord were exhausted, even if We brought another like it as replenishment.’” [al-Kahf 18:109]",
+   "terms": [
+    "مدادا",
+    "كلمات ربي",
+    "مددا"
+   ]
+  },
+  {
+   "start": 1753.45,
+   "end": 1775.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. “For His words, exalted is He, which are” what? “The very entities of all realities.” What are His words? They are the very entities of the realities, these immutable entities (al-a‘yan al-thabita). And these are the loci of manifestation of those entities. Since these are infinite, what must those entities also be? Infinite.",
+   "terms": [
+    "كلماته",
+    "أعيان الحقائق",
+    "الأعيان الثابتة",
+    "غير متناهية"
+   ]
+  },
+  {
+   "start": 1775.45,
+   "end": 1793.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So on this basis you are now perfectly able, through the effects (athar) of a person or a thing, to determine what it is a locus of manifestation of. Of one name? Of two names? Of ten names? Of a hundred names? That depends on the effects that proceed from that person. Good.",
+   "terms": [
+    "الأثر",
+    "مظهر",
+    "الآثار"
+   ]
+  },
+  {
+   "start": 1793.45,
+   "end": 1818.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Go back to that discussion there, brothers. Do go back to it. It is a valuable and useful discussion. Also consult volume eight, pages three hundred and sixty-four and three hundred and sixty-five. These are among the valuable discussions. Yes, this discussion on page three hundred and sixty-five in particular is among the most valuable and very useful discussions. There he says,",
+   "terms": []
+  },
+  {
+   "start": 1818.45,
+   "end": 1836.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It follows necessarily that the Name of Majesty (ism al-jalala),” meaning God, “which discloses the Essence (al-dhat) that comprises all the attributes of perfection (sifat al-kamal), is one of the names of the Essence, below the Essence.”",
+   "terms": [
+    "اسم الجلالة",
+    "الذات",
+    "صفات الكمال",
+    "أسماء الذات"
+   ]
+  },
+  {
+   "start": 1836.45,
+   "end": 1851.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which sense of ‘God’ is he speaking of here? The attributive sense, not ‘God’ in the essential sense. He says, “One of His names, exalted is He, below…” Well, how could God be below Himself? That is inconceivable!",
+   "terms": [
+    "الله",
+    "الوصفي",
+    "الذاتي"
+   ]
+  },
+  {
+   "start": 1851.45,
+   "end": 1866.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And below this hidden name (al-ism al-maknun).” For he said that there was a hidden name which He constituted in four parts. He made three of them manifest and made these three veils (hujub) over what? Over that hidden name.",
+   "terms": [
+    "الاسم المكنون",
+    "أربعة أجزاء",
+    "حجب"
+   ]
+  },
+  {
+   "start": 1866.45,
+   "end": 1886.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this ‘God,’ if we wish to speak in terms of degrees, occupies the second degree or the third degree? The third. After the Essence and after that hidden name, what comes next for us? The all-comprehensive name (al-ism al-jami‘).",
+   "terms": [
+    "الذات",
+    "الاسم المكنون",
+    "الاسم الجامع"
+   ]
+  },
+  {
+   "start": 1886.45,
+   "end": 1908.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the account we explained in detail. We said that we have the Essence considered without qualification as the common basis of division (la bi-shart al-maqsami). We have the station of absolute oneness (ahadiyya), do we not? Under the condition of negation (bi-shart la). And what other station do we have? The station of wahidiyya. I do not know whether that has become clear. This can be clearly inferred from this valuable narration (riwaya) in Usul al-Kafi.",
+   "terms": [
+    "لا بشرط المقسمي",
+    "الأحدية",
+    "الواحدية",
+    "أصول الكافي"
+   ]
+  },
+  {
+   "start": 1908.45,
+   "end": 1923.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And below this hidden, treasured name. Likewise, ‘Blessed’ (Tabaraka) and ‘Exalted’ (Ta‘ala). The three names together are guardians and a veil over the hidden name, without any of them preceding the others.”",
+   "terms": [
+    "المكنون المخزون",
+    "تبارك",
+    "تعالى",
+    "سدنة وحجاب"
+   ]
+  },
+  {
+   "start": 1923.45,
+   "end": 1941.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“These three veils and the hidden name veiled by them are all below the Essence.” What does that mean? Are wahidiyya and ahadiyya the Essence itself or below the Essence? So suppose someone comes along…",
+   "terms": [
+    "الحجب الثلاثة",
+    "الاسم المكنون",
+    "الواحدية",
+    "الأحدية"
+   ]
+  },
+  {
+   "start": 1941.45,
+   "end": 1961.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And begins telling us about God, how He comprises the attributes, and so on and so forth. Is he speaking about the Essence or is he not speaking about the Essence? Now, someone for whom ‘God’ simply is this very station of wahidiyya imagines that we are speaking about what? So he starts saying, “The narrations have forbidden speaking about” what? “About the Essence.”",
+   "terms": [
+    "الله",
+    "الصفات",
+    "الذات",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1961.45,
+   "end": 1981.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So are we speaking about something that is the Essence itself or about one of the modes (shu’un) of the Essence? Yet in his view, what is it? The Essence. So the problem concerns the minor premise (sughra). It is a doubt about whether the case falls under the concept (shubha misdaqiyya). Well, what are we to do? Is what we are speaking about the Essence itself or one of the modes of the Essence? One of the modes of the Essence.",
+   "terms": [
+    "شأن من شؤون الذات",
+    "صغروية",
+    "شبهة مصداقية"
+   ]
+  },
+  {
+   "start": 1981.45,
+   "end": 2003.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, this ‘God’ of yours, what you take to be God, what is it for me? One of His modes. And then, my dear fellow, someone else comes along, appears on television channels and mounts the pulpit, saying, “Why, of course, we have no differences over divine unity (tawhid)!” My dear man, even the gnostics (‘urafa’) and the philosophers differ in their understanding of divine unity!",
+   "terms": [
+    "شأن من شؤونه",
+    "التوحيد",
+    "العرفاء",
+    "الفلاسفة"
+   ]
+  },
+  {
+   "start": 2003.45,
+   "end": 2022.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The divine unity professed by the gnostic (‘arif) differs from the divine unity professed by whom? By the philosophical sage (hakim), even at the highest degree of his attainment. The one has one conception of divine unity, the other another. Yes, what does everyone say? “We affirm divine unity.” But come and explain divine unity, my dear fellow, and you will find that the disagreement begins.",
+   "terms": [
+    "التوحيد",
+    "العارف",
+    "الحكيم"
+   ]
+  },
+  {
+   "start": 2022.45,
+   "end": 2041.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They have nothing in common except the formula “There is no god but Allah.” That is a formula. Beyond that, it is unclear what its actual referent (misdaq) is. “These three veils and the hidden name veiled by them are all below the Essence. As for it,” meaning the Essence, what more can be said?",
+   "terms": [
+    "لا إله إلا الله",
+    "المصداق",
+    "الحجب الثلاثة",
+    "الذات"
+   ]
+  },
+  {
+   "start": 2041.45,
+   "end": 2063.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“No indication (ishara) reaches it, and no expression (‘ibara) applies to it.” Has that become clear? Now, in all honesty, these four lines from al-Mizan, would they be clear to someone who has no grasp of the principles of theoretical mystical gnosis (al-‘irfan al-nazari), or would they not?",
+   "terms": [
+    "إشارة",
+    "عبارة",
+    "الميزان",
+    "العرفان النظري"
+   ]
+  },
+  {
+   "start": 2063.45,
+   "end": 2082.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it mean that ‘God’ is two levels below the Essence? What does it mean that the hidden name is one level below the Essence? What does it mean that the Essence has no name, no identifying mark (rasm), and no expression that points to it? Well then, this Qur’an, from beginning to end, speaks about God, His names and His attributes. They are all names of God.",
+   "terms": [
+    "الله",
+    "الذات",
+    "الاسم المكنون",
+    "رسم"
+   ]
+  },
+  {
+   "start": 2082.45,
+   "end": 2086.45,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Say, ‘Call upon God or call upon the All-Merciful. Whichever you call upon, to Him belong the names…’” [al-Isra’ 17:110]",
+   "terms": [
+    "ادعوا الله",
+    "الرحمن",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 2086.45,
+   "end": 2103.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you mean, there is no name that denotes Him, no indication that points to Him? He says, “And the perfections of the shared names…” Now let us turn to these loci of manifestation. Keep your minds on what I am saying. We have seven minutes. What are these loci of manifestation?",
+   "terms": [
+    "إشارة",
+    "كمالات الأسماء المشتركة",
+    "المظاهر"
+   ]
+  },
+  {
+   "start": 2103.45,
+   "end": 2128.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, these loci of manifestation, and this is a general rule, even if these loci of manifestation are identical, even if they are identical in form, in what respect do they differ? In content, in breadth and narrowness. Why? Because they are loci of manifestation of names that differ in breadth and narrowness.",
+   "terms": [
+    "المظاهر",
+    "شكلا",
+    "محتوى",
+    "سعة وضيقا"
+   ]
+  },
+  {
+   "start": 2128.45,
+   "end": 2151.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Honestly, my dear fellow, you see someone who, if you take his own weight together with all his connections and relationships, comes to two thousand five hundred kilograms. Yet how much do his effects weigh? Five grams, my dear fellow! Then you find another person who, with his own weight and everything attached to him, does not come to sixty kilograms. Yet how great are his effects in the world?",
+   "terms": [
+    "آثاره",
+    "ارتباطاته",
+    "علاقاته"
+   ]
+  },
+  {
+   "start": 2151.45,
+   "end": 2166.45,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are beyond counting or reckoning. You see someone, my dear fellow, who lives for a hundred years. Yet what comes of him? Five words! Call them five comments. I do not know how you want to put it. Put it however you like.",
+   "terms": []
+  },
+  {
+   "start": 2166.45,
+   "end": 2181.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But al-Zahra’ (God’s peace be upon her), how long did she live, my dear fellow? Eighteen years. What came of her? Twelve Imams came of her, my dear fellow, and they filled this world and the Hereafter with blessing and perfection. Does that have an end, or is there no end to it?",
+   "terms": [
+    "الزهراء",
+    "اثنا عشر إمام",
+    "الدنيا والآخرة",
+    "بركة وكمالا"
+   ]
+  },
+  {
+   "start": 2181.18,
+   "end": 2194.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, how do we resolve this, given that, in terms of outward form, they are alike, are they not? This capacity to manifest (mazhariyya) — a locus of manifestation (mazhar) of what? A manifestation of what? You are looking into that other case, but what have you yourself become a manifestation of?",
+   "terms": [
+    "المظهرية",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 2194.18,
+   "end": 2202.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, indeed! Well said! Truly, may God protect us! Otherwise, on the Day of Resurrection, you may turn out to have been a manifestation of the One Who Leads Astray (al-Mudill) without even knowing it, my dear fellow. You will come on that Day—",
+   "terms": [
+    "يوم القيامة",
+    "المضل"
+   ]
+  },
+  {
+   "start": 2202.18,
+   "end": 2204.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The Day when secrets are put to the test.” [al-Tariq 86:9]",
+   "terms": [
+    "يوم تبلى السرائر"
+   ]
+  },
+  {
+   "start": 2204.18,
+   "end": 2211.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And it will become apparent that for seventy years our friend was a manifestation of whom? Of whom? He had been breeding in his heart and within his soul.",
+   "terms": [
+    "مظهر",
+    "قلبه",
+    "نفسه"
+   ]
+  },
+  {
+   "start": 2211.18,
+   "end": 2213.18,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then he spoke through their tongues.”",
+   "terms": [
+    "فنطق بألسنتهم"
+   ]
+  },
+  {
+   "start": 2213.18,
+   "end": 2220.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Iblis! He says that at that point he breeds, builds his nest and grows. My dear fellow, he raises his young! Then he says, “Now, my dear fellows, take charge of our friend!”",
+   "terms": [
+    "إبليس"
+   ]
+  },
+  {
+   "start": 2220.18,
+   "end": 2227.18,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Then he spoke through their tongues, looked through their eyes and heard through their ears.”",
+   "terms": [
+    "فنطق بألسنتهم",
+    "ونظر بأعينهم",
+    "وسمع بآذانهم"
+   ]
+  },
+  {
+   "start": 2227.18,
+   "end": 2231.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what does this person become? Satan incarnate! But does he know it or does he not?",
+   "terms": [
+    "شيطان مجسد"
+   ]
+  },
+  {
+   "start": 2231.18,
+   "end": 2246.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They think they are doing good.” [al-Kahf 18:104] “Say, ‘Shall We tell you who will be the greatest losers in respect of their deeds? Those whose efforts have gone astray in the life of this world, while they think they are doing good.’” [al-Kahf 18:103–104]",
+   "terms": [
+    "الأخسرين أعمالا",
+    "ضل سعيهم",
+    "الحياة الدنيا",
+    "يحسبون أنهم يحسنون صنعا"
+   ]
+  },
+  {
+   "start": 2246.18,
+   "end": 2248.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Truly, pay attention to this matter.",
+   "terms": []
+  },
+  {
+   "start": 2248.18,
+   "end": 2251.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, man is a witness against himself.” [al-Qiyama 75:14]",
+   "terms": [
+    "بل الإنسان على نفسه بصيرة"
+   ]
+  },
+  {
+   "start": 2251.18,
+   "end": 2255.18,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever knows himself knows his Lord.”",
+   "terms": [
+    "من عرف نفسه عرف ربه"
+   ]
+  },
+  {
+   "start": 2255.18,
+   "end": 2274.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second characteristic concerns permanence and transformation (al-thabat wa-l-tahawwul). Some loci of manifestation are fixed, while others are what? In perpetual transformation. Take the intellects ('uqul), for example. What sort of loci of manifestation are these? Fixed. The spirits (arwah) are fixed.",
+   "terms": [
+    "الثبات والتحول",
+    "المظاهر",
+    "العقول",
+    "الأرواح"
+   ]
+  },
+  {
+   "start": 2274.18,
+   "end": 2277.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is not one of us who does not have a known station.” [al-Saffat 37:164]",
+   "terms": [
+    "مقام معلوم"
+   ]
+  },
+  {
+   "start": 2277.18,
+   "end": 2286.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does it ascend or descend? Never, never! Its beginning and its state at the Resurrection (hashr) are one and the same. But what about you and me? Are we fixed or changeable?",
+   "terms": [
+    "بدؤه",
+    "حشره",
+    "ثابت",
+    "متقلب"
+   ]
+  },
+  {
+   "start": 2286.18,
+   "end": 2287.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Changeable.",
+   "terms": [
+    "متقلب"
+   ]
+  },
+  {
+   "start": 2287.18,
+   "end": 2301.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Aha! That is why you find no hearts (qulub) among the intellects. But what do you and I have? Hearts. What does that mean? It means that at each and every instant, one breath rises and you are an affirmer of divine unity (muwahhid), and another breath descends and you are what?",
+   "terms": [
+    "العقول",
+    "قلوب",
+    "موحد"
+   ]
+  },
+  {
+   "start": 2301.18,
+   "end": 2302.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "An associator of partners with God.",
+   "terms": [
+    "مشرك"
+   ]
+  },
+  {
+   "start": 2302.18,
+   "end": 2310.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An associator of partners with God (mushrik). One breath rises and you are a believer, and another breath descends and you are what? A transgressor (fasiq), a profligate (fajir), and so on.",
+   "terms": [
+    "مشرك",
+    "مؤمن",
+    "فاسق",
+    "فاجر"
+   ]
+  },
+  {
+   "start": 2310.18,
+   "end": 2326.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, the second distinction between the loci of manifestation is that they differ in respect of permanence and transformation. Now look at your own condition. Do you fall into the category of things that are fixed, or into the category of things that change and undergo transformation? That makes two.",
+   "terms": [
+    "المظاهر",
+    "الثبات والتحول",
+    "الثابتات",
+    "المتغيرات والمتحولات"
+   ]
+  },
+  {
+   "start": 2326.18,
+   "end": 2349.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third point, so that we can read this last line, concerns the distinction between loci of manifestation in respect of commonality and particularity (al-ishtirak wa-l-ikhtisas). What does that mean? It means that there are Names whose manifestations are common to all existent things (mawjudat). Such as what? Life, knowledge, power.",
+   "terms": [
+    "الاشتراك والاختصاص",
+    "أسماء",
+    "مظاهر مشتركة",
+    "الموجودات"
+   ]
+  },
+  {
+   "start": 2349.18,
+   "end": 2352.18,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing that does not glorify Him with praise.” [al-Isra' 17:44]",
+   "terms": [
+    "يسبح بحمده"
+   ]
+  },
+  {
+   "start": 2352.18,
+   "end": 2361.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These Names — knowledge, life, power, hearing and sight — are their manifestations particular to certain beings or common to all?",
+   "terms": [
+    "الأسماء",
+    "علم وحياة وقدرة",
+    "سمع وبصر",
+    "مختصة لو مشتركة"
+   ]
+  },
+  {
+   "start": 2361.18,
+   "end": 2362.18,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Common to all.",
+   "terms": [
+    "مشتركة"
+   ]
+  },
+  {
+   "start": 2362.18,
+   "end": 2381.18,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no existent thing that does not have within it what? Something of these Names. It is therefore a locus of manifestation. And what else do we have? What? Of course, these too differ in intensity and weakness, according to the differences in their degrees. And we have loci of manifestation that are what? Particular.",
+   "terms": [
+    "موجود",
+    "الأسماء",
+    "شدة وضعفا",
+    "مظاهر مختصة"
+   ]
+  },
+  {
+   "start": 2381.18,
+   "end": 2383.18,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "And praise be to God, Lord of all the worlds.",
+   "terms": [
+    "الحمد لله رب العالمين"
+   ]
+  },
+  {
+   "start": 2383.18,
+   "end": 2452.86,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

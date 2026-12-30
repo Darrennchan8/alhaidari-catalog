@@ -1,0 +1,1764 @@
+{
+ "id": "iZf5P6_gM_g",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-30T20:19:18.665890Z",
+ "duration": 2496.84,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.6760885,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T20:19:18.665890Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 721.6760885,
+   "end": 1442.4949204999998,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T20:19:18.665890Z",
+   "problem": null,
+   "segment_count": 39
+  },
+  {
+   "start": 1442.4949204999998,
+   "end": 2164.200839,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T20:19:18.665890Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 2164.200839,
+   "end": 2496.84,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T20:19:18.665890Z",
+   "problem": null,
+   "segment_count": 22
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 89.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “There is another aspect under which knowledge ('ilm) may be considered, namely, the presence within it of the forms of things. It does not constitute the actual state of affairs (nafs al-amr) insofar as it follows those things. Rather, it constitutes the actual state of affairs insofar as the forms of those things are present within it.”",
+   "terms": [
+    "العلم",
+    "صور الأشياء",
+    "تبعيته",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 89.0,
+   "end": 116.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the previous lesson, we stopped at the following question. What is the criterion of truth and falsity in propositions (qadaya)? Well, a familiar formulation and answer is that the criterion of truth and falsity in propositions is correspondence (mutabaqa) with the actual state of affairs.",
+   "terms": [
+    "ملاك الصدق والكذب",
+    "القضايا",
+    "المطابقة",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 116.0,
+   "end": 133.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If a proposition corresponds to the actual state of affairs, it is true. If it does not correspond to it, it is untrue.",
+   "terms": [
+    "القضية",
+    "مطابقة",
+    "نفس الأمر",
+    "صادقة"
+   ]
+  },
+  {
+   "start": 133.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In our previous discussion, we explained when, fundamentally, we need to invoke correspondence and noncorrespondence. Is it in all propositions, whether mental (dhihniyya), singular (shakhsiyya), external (kharijiyya), or real (haqiqiyya)? Or is there a particular type of proposition, a specific class of propositions, in which we need to invoke correspondence and noncorrespondence?",
+   "terms": [
+    "ذهنية",
+    "شخصية",
+    "خارجية",
+    "حقيقية"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one discussion we touched upon. I am merely outlining the discussion so that we can reach the point at issue. That is one discussion. We had another discussion, namely, that the inquiry into correspondence and noncorrespondence is sometimes an inquiry at the level of what obtains in reality (thubut), and at other times an inquiry at the level of how it is established (ithbat).",
+   "terms": [
+    "المطابقة",
+    "عدم المطابقة",
+    "بحث ثبوتي",
+    "بحث إثباتي"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 211.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? Sometimes we ask about the criterion of truth and falsity in a proposition. We answer that if it corresponds, it is true, and if it does not correspond, it is untrue. This is an inquiry at the level of what obtains in reality, concerning the general principle (kubrawi).",
+   "terms": [
+    "ملاك الصدق",
+    "الكذب",
+    "بحث ثبوتي",
+    "كبروي"
+   ]
+  },
+  {
+   "start": 211.0,
+   "end": 233.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We also have an inquiry at the level of how something is established. How do we know whether or not it corresponds? This is a different inquiry from the first. Here we are speaking about what obtains in reality, not about how it is established. That is the second issue, or the second discussion.",
+   "terms": [
+    "بحث إثباتي",
+    "مطابقة",
+    "البحث الثبوتي",
+    "البحث الإثباتي"
+   ]
+  },
+  {
+   "start": 233.0,
+   "end": 258.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third discussion concerns what is meant by the actual state of affairs. Does the actual state of affairs mean the plane of reality (lawh al-waqi'), which is broader than the plane of existence (lawh al-wujud), as our Sayyid, the martyr al-Sadr (may God sanctify his soul), put it? Or does the actual state of affairs mean the First Intellect (al-'aql al-awwal)?",
+   "terms": [
+    "نفس الأمر",
+    "لوح الواقع",
+    "لوح الوجود",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 258.0,
+   "end": 274.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or does the actual state of affairs mean divine knowledge (al-'ilm al-ilahi)? There are various theories. Or does the actual state of affairs mean the matter in itself (al-amr fi nafsihi), as the philosopher al-Sabzawari stated? These are four or five theories that we also mentioned previously.",
+   "terms": [
+    "العلم الإلهي",
+    "نفس الأمر",
+    "الأمر في نفسه",
+    "الحكيم السبزواري"
+   ]
+  },
+  {
+   "start": 274.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here in the introduction, al-Qaysari identifies the actual state of affairs with divine knowledge. He says, what is meant by the actual state of affairs? It is divine knowledge. Pay attention. Turn with me to page seventy-eight.",
+   "terms": [
+    "المقدمة",
+    "القيصري",
+    "نفس الأمر",
+    "العلم الإلهي"
+   ]
+  },
+  {
+   "start": 294.0,
+   "end": 317.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus, the actual state of affairs consists in essential knowledge (al-'ilm al-dhati).” He means divine knowledge, not knowledge at the level of action (al-'ilm al-fi'li), but the essential knowledge of the Real (al-Haqq). “It consists in essential knowledge, which encompasses the forms of all things, both universals and particulars.”",
+   "terms": [
+    "العلم الذاتي",
+    "العلم الفعلي",
+    "الحق",
+    "صور الأشياء"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We explained these expressions word by word, so we shall not go into them again now. “Both small and great, collectively and in detail, whether they have concrete existence or existence in knowledge.”",
+   "terms": [
+    "جمعاً وتفصيلاً",
+    "عينية",
+    "علمية"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 334.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Not even an atom's weight escapes your Lord, either on earth or in heaven.” [Yunus 10:61]",
+   "terms": [
+    "مثقال ذرة"
+   ]
+  },
+  {
+   "start": 334.0,
+   "end": 353.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the actual state of affairs. On the premise that the actual state of affairs is divine knowledge, an objection arose. What was the objection? It was a particularly difficult objection. If the brothers recall, we devoted perhaps an entire lesson to it.",
+   "terms": [
+    "نفس الأمر",
+    "العلم الإلهي",
+    "إشكال"
+   ]
+  },
+  {
+   "start": 353.0,
+   "end": 369.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is that divine knowledge follows its object (ma'lum). It was through this that we disposed of the objection concerning determinism (jabr). The brothers will recall that in our discussion of divine unity (tawhid), in the book al-Tawhid, we raised this objection and answered it.",
+   "terms": [
+    "العلم الإلهي",
+    "المعلوم",
+    "الجبر",
+    "كتاب التوحيد"
+   ]
+  },
+  {
+   "start": 369.0,
+   "end": 386.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that one of the arguments of the determinists (mujabbira) is what? Divine knowledge. Indeed, if divine knowledge were that which is followed (matbu'), what would necessarily follow? Determinism would necessarily follow. But if it is that which follows (tabi'), determinism does not necessarily follow.",
+   "terms": [
+    "المجبرة",
+    "العلم الإلهي",
+    "متبوعاً",
+    "تابعاً"
+   ]
+  },
+  {
+   "start": 386.0,
+   "end": 406.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We explained the meaning of this relation of following (taba'iyya). We said that what is meant by divine knowledge following its object is that knowledge is a light that discloses a thing as it is in reality and in the actual state of affairs. By following, we do not mean knowledge posterior to multiplicity (al-kathra). No, divine knowledge remains knowledge prior to multiplicity.",
+   "terms": [
+    "التبعية",
+    "نفس الأمر",
+    "العلم ما بعد الكثرة",
+    "ما قبل الكثرة"
+   ]
+  },
+  {
+   "start": 406.0,
+   "end": 424.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do we mean by following here? The term “following” may be used to mean knowledge posterior to multiplicity. That is, a thing comes into existence and then we know it. This is knowledge posterior to multiplicity. At other times, the term “following” is applied to knowledge prior to multiplicity.",
+   "terms": [
+    "التابعية",
+    "العلم ما بعد الكثرة",
+    "علم ما قبل الكثرة"
+   ]
+  },
+  {
+   "start": 424.0,
+   "end": 443.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But here, following means that knowledge discloses, that it is a light. Consider how light discloses a thing as it is. It does not change it or demand something else of it. Never. The function of light is to disclose things as they are. Divine knowledge is likewise.",
+   "terms": [
+    "التابعية",
+    "كاشف",
+    "نور",
+    "العلم الإلهي"
+   ]
+  },
+  {
+   "start": 443.0,
+   "end": 466.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, if we consider divine knowledge, it follows its object. Does the actual state of affairs follow, or is it followed? Well? The actual state of affairs is followed. Consequently, divine knowledge cannot be identical with the actual state of affairs, nor can the actual state of affairs be identical with divine knowledge. This is a syllogism (qiyas) of the second figure.",
+   "terms": [
+    "العلم الإلهي",
+    "المعلوم",
+    "نفس الأمر",
+    "قياس من الشكل الثاني"
+   ]
+  },
+  {
+   "start": 466.0,
+   "end": 484.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Divine knowledge follows, whereas the actual state of affairs does not follow. So is the actual state of affairs divine knowledge, or is it not divine knowledge? That is the objection. I wonder if that is clear.",
+   "terms": [
+    "العلم الإلهي",
+    "تابع",
+    "نفس الأمر",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 484.0,
+   "end": 501.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, “If you were to say...” If the brothers recall, the objection was, “If you were to say that knowledge follows its object, which is the Divine Essence (al-dhat al-ilahiyya) and its perfections, how can knowledge constitute the actual state of affairs?”",
+   "terms": [
+    "العلم",
+    "المعلوم",
+    "الذات الإلهية",
+    "كمالاتها"
+   ]
+  },
+  {
+   "start": 501.0,
+   "end": 513.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that here we have a syllogism of the second figure. Knowledge follows, and the actual state of affairs does not follow. Therefore, the actual state of affairs is not what? It is not knowledge.",
+   "terms": [
+    "قياس من الشكل الثاني",
+    "العلم",
+    "تابع",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 513.0,
+   "end": 535.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers recall, we had another problem. Regarding this second problem, we said that the author of the text, or the author of the work, did not address it. We raised it and answered it in detail. Let me also remind the brothers of the objection, or the difficulty. It is one of those particularly difficult problems that I generally have not found discussed in their writings.",
+   "terms": [
+    "الماتن",
+    "المصنف",
+    "الشبهة",
+    "الإشكالية"
+   ]
+  },
+  {
+   "start": 535.0,
+   "end": 551.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is this. When we say that a proposition corresponds, and we examine propositions, or a proposition, do we find it to be one or multiple? Well?",
+   "terms": [
+    "القضية",
+    "مطابقة",
+    "القضايا",
+    "متكثرة"
+   ]
+  },
+  {
+   "start": 551.0,
+   "end": 570.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Even if we take a single proposition, does that single proposition ultimately have one part or several parts? It has at least three parts. Some say four, others five. Well? If we identify the actual state of affairs with divine knowledge, is divine knowledge one or multiple? Is it simple (basit) or composite (murakkab)?",
+   "terms": [
+    "القضية",
+    "العلم الإلهي",
+    "بسيط",
+    "مركب"
+   ]
+  },
+  {
+   "start": 570.0,
+   "end": 589.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How can we conceive of correspondence between something composite, differentiated, and multiple, and something that is what? Well? Simple, one, and noncomposite. This was another difficulty, distinct from the previous difficulty. I wonder if that is clear.",
+   "terms": [
+    "المطابقة",
+    "مركب",
+    "مفصل",
+    "بسيط"
+   ]
+  },
+  {
+   "start": 589.0,
+   "end": 600.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is distinct from the difficulty that divine knowledge follows, while the actual state of affairs does not follow, so that it is inconceivable that the actual state of affairs should be divine knowledge. That is one difficulty.",
+   "terms": [
+    "العلم الإلهي",
+    "تابع",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 600.0,
+   "end": 621.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another difficulty is that what corresponds (al-mutabiq), with a kasra, is manifold, composite, and multiple, whereas that to which it corresponds (al-mutabaq), namely divine knowledge, is simple and one, admitting of no composition. How, then, can we conceive of correspondence between the composite and what? The simple. Between the many and the one, and so forth.",
+   "terms": [
+    "المطابِق",
+    "المطابَق",
+    "العلم الإلهي",
+    "التركيب"
+   ]
+  },
+  {
+   "start": 621.0,
+   "end": 640.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We raised this objection previously and answered it, specifically in lesson sixty-four. The brothers can refer back to lesson sixty-four. What remains for us is the first objection, which he raised in the text. We also raised this objection and answered it. All that remains is to apply our explanation to the wording of the text. We must do that. Otherwise, we have no further substantive point to discuss.",
+   "terms": [
+    "الإشكال الأول",
+    "المتن",
+    "العبارة"
+   ]
+  },
+  {
+   "start": 640.0,
+   "end": 662.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In answering it, if the brothers recall, five months ago we said the following. We said that divine knowledge may be considered under two aspects (i'tibaran). Under one aspect, it follows. Under another aspect, what is it? It is followed. There is no difficulty in that.",
+   "terms": [
+    "العلم الإلهي",
+    "اعتباران",
+    "تابع",
+    "متبوع"
+   ]
+  },
+  {
+   "start": 662.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, insofar as it follows, it is not the actual state of affairs. And insofar as it is the actual state of affairs, what is it not? It does not follow. Consequently, there is no difficulty. So, to give the answer in a single sentence, what did the objector say?",
+   "terms": [
+    "تابع",
+    "نفس الأمر",
+    "المستشكل"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 694.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “How can we conceive of divine knowledge being the actual state of affairs, or of the actual state of affairs being divine knowledge, given that divine knowledge follows, and the actual state of affairs does not follow?”",
+   "terms": [
+    "العلم الإلهي",
+    "نفس الأمر",
+    "تابع"
+   ]
+  },
+  {
+   "start": 694.0,
+   "end": 707.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, in a single sentence, is that divine knowledge has two objectively grounded aspects (i'tibaran nafs amriyyan), meaning two real aspects, not two suppositions posited by someone making a supposition.",
+   "terms": [
+    "العلم الإلهي",
+    "اعتباران نفس أمريان",
+    "اعتباران واقعيان",
+    "فرض الفارض"
+   ]
+  },
+  {
+   "start": 707.0,
+   "end": 721.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of these two aspects, under one of them, what is it? Well? It follows. And under the other, what is it? It is followed. And we traced this back to knowledge...",
+   "terms": [
+    "الاعتباران",
+    "تابعاً",
+    "متبوعاً",
+    "العلم"
+   ]
+  },
+  {
+   "start": 721.68,
+   "end": 741.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the station of absolute oneness (ahadiyya), and to knowledge at what station? At the station of inclusive unity (wahidiyya). We said that knowledge at the station of absolute oneness contains no multiplicity whatsoever, unlike knowledge at the station of inclusive unity, which contains a certain kind of multiplicity. We discussed this in detail in the previous lesson.",
+   "terms": [
+    "مقام الأحدية",
+    "مقام الواحدية",
+    "العلم",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 741.68,
+   "end": 765.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now for the remainder of the passage. He says, “Knowledge has yet another aspect.” Now, why does he say that knowledge has another aspect? Because earlier he said that the relational attributes (al-sifat al-idafiyya) have two aspects, such and such an aspect and such and such another. Knowledge is one of these attributes. The relational attributes, as you know, are three in number, namely knowledge, will and power.",
+   "terms": [
+    "الصفات الإضافية",
+    "العلم",
+    "الإرادة",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 765.68,
+   "end": 787.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These, of course, are what we know as the relational attributes, meaning real attributes involving a relation, that is, having an object. Knowledge requires something known, power requires something over which power is exercised, and will requires what? Something willed. He says that the relational attributes, or the real attributes involving a relation, have two aspects.",
+   "terms": [
+    "صفات حقيقية ذات إضافة",
+    "متعلق",
+    "معلوم",
+    "مراد"
+   ]
+  },
+  {
+   "start": 787.68,
+   "end": 807.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among these attributes, knowledge has this distinctive feature. What is it? He says, “Knowledge has yet another aspect.” What is it? “It is the presence within it of the forms of things,” that is, their presence within divine knowledge. “Thus it,” considered under this aspect…",
+   "terms": [
+    "العلم الإلهي",
+    "صور الأشياء",
+    "اعتبار"
+   ]
+  },
+  {
+   "start": 807.68,
+   "end": 826.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus it does not constitute the actual state of affairs (nafs al-amr) insofar as it follows them,” that is, insofar as divine knowledge follows things. We said that knowledge follows the object known.",
+   "terms": [
+    "تبعيته لها",
+    "نفس الأمر",
+    "العلم",
+    "المعلوم"
+   ]
+  },
+  {
+   "start": 826.68,
+   "end": 853.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Under this aspect, then, is it the actual state of affairs or is it not the actual state of affairs? No, under this aspect it is not the actual state of affairs. “Rather, insofar as,” that is, divine knowledge, “insofar as the forms of those things are present within it,” that is, within divine knowledge, it constitutes what? It constitutes the actual state of affairs.",
+   "terms": [
+    "نفس الأمر",
+    "صور تلك الأشياء",
+    "العلم الإلهي"
+   ]
+  },
+  {
+   "start": 853.68,
+   "end": 874.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, considered under one aspect, what is this knowledge? It is knowledge and is not the actual state of affairs. Considered under another aspect, this knowledge is the actual state of affairs and is not what? Well? It is not something that follows.",
+   "terms": [
+    "العلم",
+    "اعتبار",
+    "نفس الأمر",
+    "تابع"
+   ]
+  },
+  {
+   "start": 874.68,
+   "end": 890.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, under one aspect it follows, and under that aspect it is not the actual state of affairs. Under another aspect it is the actual state of affairs, and it does not do what? It does not follow.",
+   "terms": [
+    "تابع",
+    "نفس الأمر",
+    "اعتبار"
+   ]
+  },
+  {
+   "start": 890.68,
+   "end": 910.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “It.” As for the words “and insofar as it follows them,” some copies indicate that they are superfluous, and that is correct. This phrase is superfluous because the sentence has no connection with what precedes it. The point has already been concluded. He says, “Rather, insofar as the forms of those things are present within it, it constitutes it,” meaning the actual state of affairs.",
+   "terms": [
+    "ومن حيث تبعيته لها",
+    "صورة تلك الأشياء",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 910.68,
+   "end": 929.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This sentence, “and insofar as it follows them,” is superfluous. “One says, ‘The matter in itself is such and such.’” What does “the matter in itself is such and such” mean? This “that is” explains “the matter.” The explanation of “in itself” comes later. Pay close attention.",
+   "terms": [
+    "الأمر في نفسه",
+    "بيان الأمر",
+    "في نفسها"
+   ]
+  },
+  {
+   "start": 929.68,
+   "end": 951.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The matter in itself is such and such, that is,” and this explains “the matter,” “that reality to which knowledge pertains.” And that reality is not other than what? Other than the Essence (dhat).",
+   "terms": [
+    "الأمر في نفسه",
+    "الحقيقة",
+    "العلم",
+    "الذات"
+   ]
+  },
+  {
+   "start": 951.68,
+   "end": 970.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the premise is that the simple reality (basit al-haqiqa) is all things, because we have posited that essential knowledge (al-'ilm al-dhati) is what? It is the actual state of affairs. He says, “That is, that reality to which knowledge pertains,” meaning that knowledge pertains to that reality.",
+   "terms": [
+    "بسيط الحقيقة",
+    "كل الأشياء",
+    "العلم الذاتي",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 970.68,
+   "end": 990.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And that reality is none other than the Essence.” Well? “The matter in itself.” That is the meaning of “the matter.” “In itself,” meaning the reality. Having explained what the matter is, he says, “In itself,” meaning that reality, “is such and such.” We have finished with that. Thus the objection does not arise.",
+   "terms": [
+    "الذات",
+    "الأمر في نفسه",
+    "الحقيقة",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 990.68,
+   "end": 1009.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now he moves on to another discussion. He asks, “What would you say to our identifying the actual state of affairs with the First Intellect (al-'aql al-awwal)?” This position was attributed to al-Muhaqqiq al-Tusi, and we quoted it from volume seven of al-Asfar, as the brothers will recall. He says there is no difficulty in this, given that the First Intellect is the locus of manifestation of what?",
+   "terms": [
+    "نفس الأمر",
+    "العقل الأول",
+    "المحقق الطوسي",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 1009.68,
+   "end": 1032.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is the locus of manifestation (mazhar) of divine knowledge. Thus there is no difficulty in also taking the First Intellect to be what? To be the actual state of affairs. Read it wa-ja'lu, not wa-ja'ala. “The identification by some of the gnostics ('arifin) of the First Intellect with the actual state of affairs is correct.”",
+   "terms": [
+    "مظهر العلم الإلهي",
+    "العقل الأول",
+    "العارفين",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1032.68,
+   "end": 1058.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is likewise no problem in taking the First Intellect to be the actual state of affairs, “because it,” meaning the First Intellect, “is a locus of manifestation of divine knowledge insofar as it encompasses,” that is, insofar as the First Intellect encompasses, “the universals (kulliyyat) that comprise their particulars (juz'iyyat).”",
+   "terms": [
+    "العقل الأول",
+    "العلم الإلهي",
+    "الكليات",
+    "جزئياتها"
+   ]
+  },
+  {
+   "start": 1058.68,
+   "end": 1078.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And because its knowledge,” meaning the knowledge of the First Intellect, “corresponds to what is in the knowledge of God, glorified and exalted is He.” Indeed, we can go lower than that. We can also take the Preserved Tablet (al-lawh al-mahfuz) to be what? Well? The actual state of affairs.",
+   "terms": [
+    "علم العقل الأول",
+    "علم الله",
+    "اللوح المحفوظ",
+    "نفس الأمر"
+   ]
+  },
+  {
+   "start": 1078.68,
+   "end": 1098.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Likewise, the Universal Soul (al-nafs al-kulliyya), called the Preserved Tablet, under this aspect,” also constitutes what? It constitutes the actual state of affairs. One further question remains here, to which he alludes only briefly. We have referred to it repeatedly in our discussions of al-Nihaya and elsewhere.",
+   "terms": [
+    "النفس الكلية",
+    "اللوح المحفوظ",
+    "نفس الأمر",
+    "النهاية"
+   ]
+  },
+  {
+   "start": 1098.68,
+   "end": 1119.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “None knows the reality of knowledge and the manner in which knowledge relates to the objects known except God, glorified and exalted is He.” Now, why does no one else know? As regards the manner of this relation, once we have accepted that knowledge is identical with the Essence…",
+   "terms": [
+    "حقيقة العلم",
+    "كيفية تعلق العلم بالمعلومات",
+    "عين الذات"
+   ]
+  },
+  {
+   "start": 1119.68,
+   "end": 1135.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the innermost nature (kunh) of the Essence is unknown, then what must also be true of the reality of knowledge? Its innermost nature is unknown. This is like mathematics. Two plus two equals four.",
+   "terms": [
+    "الذات",
+    "مجهولة الكنه",
+    "حقيقة العلم"
+   ]
+  },
+  {
+   "start": 1135.68,
+   "end": 1152.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once we have accepted that knowledge is identical with the Essence and that the innermost nature of the Essence is unknown, then what about knowledge, which is identical with it? Its innermost nature is likewise unknown. The reality of knowledge, the manner in which knowledge relates to the objects known, is indeed unknown.",
+   "terms": [
+    "عين الذات",
+    "مجهول الكنه",
+    "حقيقة العلم",
+    "المعلومات"
+   ]
+  },
+  {
+   "start": 1152.68,
+   "end": 1166.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, one question remains. What, then, do you say about the assertion that knowledge is self-evident (badihi)? This is like what we discussed earlier, as the brothers will recall. “Its concept is among the best known of things, while its innermost nature is utterly hidden.”",
+   "terms": [
+    "العلم",
+    "بديهي",
+    "مفهومه",
+    "كنهه"
+   ]
+  },
+  {
+   "start": 1166.68,
+   "end": 1184.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said this about existence (wujud). The same applies to knowledge, which is coextensive with existence. Its concept (mafhum) is self-evident and among the best known of things. This does not apply to its reality, its innermost nature or its external instance (misdaq). Thus we must avoid confusing the concept of knowledge with what?",
+   "terms": [
+    "الوجود",
+    "مساوق للوجود",
+    "مفهومه",
+    "مصداقه الخارجي"
+   ]
+  },
+  {
+   "start": 1184.68,
+   "end": 1200.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With the reality of knowledge, the instance of knowledge. What is unknown in its innermost nature is the instance of knowledge. This is what the narrations (riwayat) call knowledge of the how (ʿilm al-kayfufa). Knowledge of the how is among those kinds of knowledge that cannot be attained. No one can attain it.",
+   "terms": [
+    "حقيقة العلم",
+    "مصداق العلم",
+    "الروايات",
+    "علم الكيفوفة"
+   ]
+  },
+  {
+   "start": 1200.68,
+   "end": 1206.68,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O You whose very reality none knows but You!”",
+   "terms": [
+    "يا من لا يعرف ما هو إلا هو"
+   ]
+  },
+  {
+   "start": 1206.68,
+   "end": 1220.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This concerns individuation (tashakhkhus), the innermost nature, the how, and the like. So do not imagine that what Sayyid al-Tabataba'i (may God have mercy on him) said at the beginning of his discussions of the intellective subject and the intelligible object contradicts this.",
+   "terms": [
+    "التشخص",
+    "الكيفوفة",
+    "السيد الطباطبائي",
+    "العاقل والمعقول"
+   ]
+  },
+  {
+   "start": 1220.68,
+   "end": 1240.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There he said, “The existence of knowledge is immediately evident to us,” meaning the very fact of its existence, “and likewise its concept is self-evident to us.” Pay close attention. Sayyid al-Tabataba'i did not say there that the reality of knowledge, the innermost nature of knowledge, is self-evident to us. No.",
+   "terms": [
+    "وجود العلم",
+    "ضروري",
+    "مفهومه",
+    "كنه العلم"
+   ]
+  },
+  {
+   "start": 1240.68,
+   "end": 1259.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And likewise its concept is self-evident to us.” Hence here too he says, “None knows the reality of knowledge and the manner in which knowledge relates to the objects known except Him, glorified and exalted is He. And the claim that it is self-evident,” meaning that knowledge is self-evident…",
+   "terms": [
+    "حقيقة العلم",
+    "تعلق العلم بالمعلومات",
+    "بداهته"
+   ]
+  },
+  {
+   "start": 1259.68,
+   "end": 1279.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the claim that it is self-evident arises solely from the failure to distinguish between the shadow (zill) and that of which this shadow is the shadow,” meaning the shadow of that original.",
+   "terms": [
+    "بداهته",
+    "الظل",
+    "الأصل"
+   ]
+  },
+  {
+   "start": 1279.68,
+   "end": 1297.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is self-evident to us is its shadow, which is its concept in the mind. That is what is self-evident. And what is it that we maintain cannot be comprehended in its innermost nature? Well? It is that which casts the shadow. It is the original. It is the object standing there.",
+   "terms": [
+    "الظل",
+    "مفهومه في الذهن",
+    "ذو الظل",
+    "الشاخص"
+   ]
+  },
+  {
+   "start": 1297.68,
+   "end": 1317.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The claim that it is self-evident arises solely from the failure to distinguish between the shadow and that of which it is the shadow, for the cognitions of created beings are shadows.” Just like their existences, which are also what? They too are shadows.",
+   "terms": [
+    "الظل",
+    "علوم الأكوان",
+    "ظلال",
+    "وجوداتهم"
+   ]
+  },
+  {
+   "start": 1317.68,
+   "end": 1334.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We explained the meaning of the shadow in previous discussions. To what did we trace the notion of the shadow? To being a mode (sha'niyya). We said that the entire realm of contingency ('alam al-imkan), indeed even the divine domain itself, whatever pertains to the station of inclusive unity and whatever pertains to the station of absolute oneness…",
+   "terms": [
+    "الشأنية",
+    "عالم الإمكان",
+    "الصقع الربوبي",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 1334.68,
+   "end": 1351.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All these are modes (shu'un), modes of that reality which is unconditioned in the sense of being the common ground of the divisions (la bi-shart maqsami). We explained what a mode means. My dear brothers, although this question of the shadow keeps coming up, I find it necessary to repeat it.",
+   "terms": [
+    "شؤون",
+    "اللابشرط المقسمي",
+    "الشأن",
+    "الظل"
+   ]
+  },
+  {
+   "start": 1351.68,
+   "end": 1371.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear brothers, it is true that the eminent scholars have said that, on the basis of the individual unity of existence (al-wahda al-shakhsiyya li-l-wujud), everything other than Him is a shadow, and that a shadow is something privative. They thus reduced all contingent beings to what? To privations. We have never accepted this interpretation,",
+   "terms": [
+    "الوحدة الشخصية للوجود",
+    "الظل",
+    "أمر عدمي",
+    "الممكنات"
+   ]
+  },
+  {
+   "start": 1371.68,
+   "end": 1386.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and we do not accept it in our understanding of the individual unity of existence, my brothers. We accept the theory of modes. We do not accept the theory of nonentities (a'dam), even in the form of shadows.",
+   "terms": [
+    "الوحدة الشخصية في الوجود",
+    "نظرية الشؤون",
+    "نظرية الأعدام",
+    "الظلية"
+   ]
+  },
+  {
+   "start": 1386.68,
+   "end": 1404.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do we mean by modes? Stay with me. What we mean by modes is that we wish to deny mutual isolation and separation between the Creator and the creature. We do not accept this kind of distinction (baynuna).",
+   "terms": [
+    "الشؤون",
+    "العزلية",
+    "الخالق والمخلوق",
+    "البينونة"
+   ]
+  },
+  {
+   "start": 1404.68,
+   "end": 1411.68,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not that there is no distinction. Rather, as the Commander of those who profess divine unity said,",
+   "terms": [
+    "البينونة",
+    "أمير الموحدين"
+   ]
+  },
+  {
+   "start": 1411.68,
+   "end": 1420.68,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The distinction is a distinction of attribute, not a distinction of separation.”",
+   "terms": [
+    "بينونة صفة",
+    "بينونة عزلة"
+   ]
+  },
+  {
+   "start": 1420.68,
+   "end": 1442.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look, let me give the example again. You now, Zayd, have a reality. How do you express this reality? By saying “I.” Whether you are perceiving or not, you say “I.” Whether you are imagining or not, what do you say?",
+   "terms": [
+    "زيد",
+    "حقيقة",
+    "أنا",
+    "متخيلاً"
+   ]
+  },
+  {
+   "start": 1442.49,
+   "end": 1466.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I.” Whether you are speaking or not, what do you say? “I.” Whether you are seeing or not, what do you say? “I.” All these things, whether you are standing or sitting, sleeping or up and about, eating or drinking, are all these things you, or are they modes of your being (shu'un)?",
+   "terms": [
+    "أنا",
+    "شؤونك"
+   ]
+  },
+  {
+   "start": 1466.49,
+   "end": 1486.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The intellect ('aql), imagination (khayal), the common sense (al-hiss al-mushtarak), the faculties, and so on and so forth, standing, sitting, speaking, looking, hearing, eating and drinking. Are all these things you, or is each a mode of your being?",
+   "terms": [
+    "العقل",
+    "الخيال",
+    "الحس المشترك",
+    "القوى"
+   ]
+  },
+  {
+   "start": 1486.49,
+   "end": 1512.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear brothers, the question posed is this. Is the relation of God, glorified and exalted is He, to everything other than Himself like the relation that obtains between you and me? Or is it like the relation that obtains between Zayd and his faculties and his various modes of cognition, activity and operation? Which of the two is it?",
+   "terms": [
+    "الله سبحانه وتعالى",
+    "زيد",
+    "قواه",
+    "شؤونه الإدراكية"
+   ]
+  },
+  {
+   "start": 1512.49,
+   "end": 1532.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What philosophers conventionally have in mind, leaving aside Mulla Sadra's gradational unity (al-wahda al-tashkikiyya) ... For Mulla Sadra, it is the individual unity of existence (al-wahda al-shakhsiyya lil-wujud). There is nothing else. I have said this repeatedly, and I reaffirm it now. Mulla Sadra has no theory opposed to individual unity. It is individual unity in a different guise.",
+   "terms": [
+    "الوحدة التشكيكية",
+    "ملا صدرا",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 1532.49,
+   "end": 1559.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion is with the Peripatetic philosophers (al-mashsha'), who posited a Creator and a creature. And more than that, they made the distinction (baynuna) between the two a distinction of what kind? A distinction of separation ('uzla). What do the gnostics ('urafa') take issue with? It is neither multiplicity nor distinction. Where, then, does their objection lie? In separation.",
+   "terms": [
+    "فلاسفة المشاء",
+    "البينونة",
+    "بينونة عزلة",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1559.49,
+   "end": 1584.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So let no one attribute to the gnostics the claim that we are God. God is not us, nor are we what? God. Just as your intellect is not you, nor are you what? Your intellect. You are you, and what is your intellect? What is it? A mode of your being that subsists in you. I have no other example.",
+   "terms": [
+    "العرفاء",
+    "الله",
+    "عقلك",
+    "قائم بك"
+   ]
+  },
+  {
+   "start": 1584.49,
+   "end": 1602.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the point clear now? So, in individual unity, do we wish to deny plurality (kathra), or do we not? My dear brothers, do not get things confused. Those who uphold the individual unity of existence are not seeking to deny plurality as one would deny the second of the two things seen by someone with double vision. That is not how it is.",
+   "terms": [
+    "الوحدة الشخصية",
+    "الكثرة",
+    "الوحدة الشخصية للوجود",
+    "الأحول"
+   ]
+  },
+  {
+   "start": 1602.49,
+   "end": 1624.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They believe in plurality. They believe that the Creator is other than the creature. They accept all these criteria and all these judgments. But they ask whether the distinction and this plurality entail separation or not. They say they do not entail separation. This is the theory of modal manifestation (tasha''un), the theory of modes (shu'un).",
+   "terms": [
+    "الخالق",
+    "المخلوق",
+    "التشؤن",
+    "الشؤون"
+   ]
+  },
+  {
+   "start": 1624.49,
+   "end": 1640.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, what is the most apt expression? That everything other than Him constitutes His modes, glorified and exalted is He. When I say “shadows,” the example of a shadow leads you to something privative and creates fifty problems for you. Is the point clear now?",
+   "terms": [
+    "شؤونه",
+    "ظلال",
+    "أمر عدمي"
+   ]
+  },
+  {
+   "start": 1640.49,
+   "end": 1659.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The claim that it is self-evident arises solely from failing to distinguish between the shadow and that of which it is the shadow, for the cognitions of created beings are shadows, just like the existences of” what? “Created beings. Furthermore, the occurrence of knowledge is self-evident.” This is clear. Hence he said, “The existence of knowledge is necessary” where? “For us.”",
+   "terms": [
+    "الظل",
+    "علوم الأكوان",
+    "حصول العلم",
+    "بديهي"
+   ]
+  },
+  {
+   "start": 1659.49,
+   "end": 1680.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Furthermore, the occurrence of knowledge is self-evident. The self-evidence of knowing that something occurs does not entail the self-evidence of knowing its reality and” what? “Its quiddity (mahiyya).” Here quiddity is used in the general sense, not in the more specific sense, since knowledge is assumed to be of the order of existence (wujud), and existence has no what? It has no quiddity.",
+   "terms": [
+    "بداهة العلم",
+    "حقيقة الشيء",
+    "الماهية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 1680.49,
+   "end": 1700.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The self-evidence of knowing its reality.” He says, “The self-evidence of knowing that something occurs” — knowledge is necessary for us, self-evident to us — “does not entail the self-evidence of knowing its reality and quiddity. And God knows best” what? “The realities.”",
+   "terms": [
+    "بداهة العلم",
+    "حقيقته",
+    "ماهيته",
+    "الحقائق"
+   ]
+  },
+  {
+   "start": 1700.49,
+   "end": 1722.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That concludes our discussion of this second chapter. What was this second chapter concerned with? With His names and attributes, exalted is He. Good. There are a few matters pertaining to the names and attributes that we should discuss before moving on to the third chapter.",
+   "terms": [
+    "الفصل الثاني",
+    "أسمائه وصفاته",
+    "الفصل الثالث"
+   ]
+  },
+  {
+   "start": 1722.49,
+   "end": 1745.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In fact, the question of the names and attributes is discussed in considerable detail in the Qur'anic verses and narrations (riwayat). We have now seen clearly how the gnostics approached the discussion and how they concluded it. We have finished with that.",
+   "terms": [
+    "الأسماء والصفات",
+    "الآيات",
+    "الروايات",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1745.49,
+   "end": 1766.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So I would like us to pause, even if only for a lesson or two, over what question? The discussion of the names and attributes in the verses and narrations. That is to say, how did the Ahl al-Bayt (the Prophet's household), upon them be God's peace, and before them the Noble Qur'an, approach this discussion? How did they conclude it?",
+   "terms": [
+    "الأسماء والصفات",
+    "أهل البيت",
+    "القرآن الكريم",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1766.49,
+   "end": 1782.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What fundamental criterion did the eminent scholars mention for drawing distinctions? How do we classify something as a name of the Essence (ism dhat) or a name of an attribute (ism sifa), and so forth? These people have presented what they have to say in this field. There are several matters to discuss here. The first matter.",
+   "terms": [
+    "المائز الأصلي",
+    "الأعلام",
+    "اسم ذات",
+    "اسم صفة"
+   ]
+  },
+  {
+   "start": 1782.49,
+   "end": 1807.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of introduction, you must know that the narrations contain a great deal of encouragement and inducement to know God's names and attributes. Indeed, a number of narrations have virtually confined the path to knowledge of God to what alone? To His names and attributes.",
+   "terms": [
+    "الروايات",
+    "معرفة الله",
+    "أسماء الله وصفاته"
+   ]
+  },
+  {
+   "start": 1807.49,
+   "end": 1833.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, unless we acquaint ourselves with His names and attributes, is it possible for us to become acquainted with Him and know Him, or is it impossible? It is impossible. The path to reaching Him and becoming acquainted with Him passes solely through acquainting ourselves with His names and attributes. The brothers will recall that we distinguished between a name (ism) and an attribute (sifa) in our previous discussions.",
+   "terms": [
+    "أسمائه وصفاته",
+    "الاسم",
+    "الصفة"
+   ]
+  },
+  {
+   "start": 1833.49,
+   "end": 1842.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, as I said, there has been a great deal of encouragement. Among the well-known instances is this encouragement transmitted by both schools.",
+   "terms": [
+    "الفريقين"
+   ]
+  },
+  {
+   "start": 1842.49,
+   "end": 1849.49,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“God Most High has ninety-nine names. Whoever enumerates them (ahsaha)” — what happens? — “will enter Paradise.”",
+   "terms": [
+    "تسعة وتسعين اسماً",
+    "أحصاها",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 1849.49,
+   "end": 1866.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What greater inducement could there be than this? What greater encouragement could there be than this? That a person's coming to know these names should be a cause of entering what? Of entering Paradise. What greater inducement could there be than this?",
+   "terms": [
+    "الأسماء",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 1866.49,
+   "end": 1886.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I need not cite the narrations on this subject. The brothers can consult them in al-Kafi and elsewhere. They are there, and they are narrations on which both schools agree. Hence the books written by both schools explaining the Most Beautiful Names (al-asma' al-husna) were based on the substance of these narrations.",
+   "terms": [
+    "الكافي",
+    "الفريقين",
+    "شرح الأسماء الحسنى",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1886.49,
+   "end": 1895.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like the books written on the Forty Hadith. What gave rise to these books on the Forty Hadith written in our tradition? They originated in the narrations that have come down to us.",
+   "terms": [
+    "الأربعين",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1895.49,
+   "end": 1900.49,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever preserves forty hadith for my community (umma) will be raised on the Day of Resurrection as a jurist (faqih).”",
+   "terms": [
+    "أمتي",
+    "أربعين حديثاً",
+    "يوم القيامة",
+    "فقيهاً"
+   ]
+  },
+  {
+   "start": 1900.49,
+   "end": 1914.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the eminent scholars began writing, again from both schools. Likewise, we have books from both schools explaining the Most Beautiful Names. These came about solely through the encouragement contained in these narrations.",
+   "terms": [
+    "الأعلام",
+    "الفريقين",
+    "شرح الأسماء الحسنى",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1914.49,
+   "end": 1934.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But there is a point here that I would like to dwell on briefly. What is meant by enumeration (ihsa') in this narration? What may first come to mind, and there is no objection to this either, is that enumeration means numerical counting. That is, we count them, one, two, three, four, five, six, ten, twenty, and so on.",
+   "terms": [
+    "الإحصاء",
+    "الإحصاء العددي",
+    "الرواية"
+   ]
+  },
+  {
+   "start": 1934.49,
+   "end": 1957.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This too is one degree, just as remembrance (dhikr) has degrees. What is its lowest degree? What kind of remembrance? Verbal remembrance, with the tongue. This too is one of the degrees of remembrance. No one has said that this is not remembrance. It is remembrance, but it is the lowest degree of remembrance. One ought to ascend to remembrance of the heart, to remembrance through one's spiritual state, to remembrance, and so forth.",
+   "terms": [
+    "الذكر",
+    "اللفظي",
+    "الذكر القلبي",
+    "الذكر الحالي"
+   ]
+  },
+  {
+   "start": 1957.49,
+   "end": 1980.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, enumeration too has degrees and ranks. The lowest rank of enumeration is the kind in which you consider each word, each individual term, each name. What is meant by that name? What are the effects of that name? This is one degree of enumeration, and it too has consequences in this world and the hereafter.",
+   "terms": [
+    "الإحصاء",
+    "مراتب الإحصاء",
+    "آثار ذلك الاسم",
+    "آثار دنيوية وأخروية"
+   ]
+  },
+  {
+   "start": 1980.49,
+   "end": 1997.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But there are other degrees. To make those other degrees clear, I will point to a similar matter. You know that our narrations place particular emphasis on divine unity (tawhid), on saying, “There is no god but Allah.”",
+   "terms": [
+    "التوحيد",
+    "رواياتنا",
+    "لا إله إلا الله"
+   ]
+  },
+  {
+   "start": 1997.49,
+   "end": 2012.49,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The narration is from Muhammad ibn Humran, from Abu 'Abd Allah al-Sadiq, who said, “Whoever says, ‘There is no god but Allah,’ with sincerity will enter Paradise.”",
+   "terms": [
+    "محمد بن حمران",
+    "أبي عبد الله الصادق",
+    "مخلصاً",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 2012.49,
+   "end": 2033.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it has become clear that the other practice carries a reward, but subject to its requisite conditions. And what are its conditions? The first condition is sincerity (ikhlas). Otherwise, if there is no sincerity, does it produce a result or not? Does it produce a result or not? It does not. It does not produce the effect required of it.",
+   "terms": [
+    "ثواب",
+    "بشرطها وشروطها",
+    "الإخلاص",
+    "الأثر المطلوب"
+   ]
+  },
+  {
+   "start": 2033.49,
+   "end": 2050.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It may have certain effects, but as for the required effect ... You have seen how, when someone falls ill, he takes certain medicines. For some people, taking the medicine produces a hundred percent of the result. Someone else takes the same medicine. Does it produce a hundred percent for him, or does it produce twenty percent? What is the reason?",
+   "terms": [
+    "الأثر المطلوب",
+    "الأدوية"
+   ]
+  },
+  {
+   "start": 2050.49,
+   "end": 2066.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reason is this. Did this person fulfill all its requisite conditions or did he not? No. He was supposed to abstain from such and such a thing, and he did not abstain from it. He was supposed to refrain from eating something, but he ate it. So does this medicine produce its intended effect or not? The same applies to these matters in the order of creation (nizam al-takwin). Pay close attention.",
+   "terms": [
+    "بشرطها وشروطها",
+    "الأثر المطلوب",
+    "نظام التكوين"
+   ]
+  },
+  {
+   "start": 2066.49,
+   "end": 2082.49,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "The Messenger of God (peace be upon him and his family) said, “There came to me ...” The narration is from Imam Abu 'Abd Allah Ja'far, who said that the Messenger of God said, “Gabriel came to me between al-Safa and al-Marwa and said, ‘O Muhammad, blessed is whoever among your community sincerely says, “There is no god but Allah alone.”’”",
+   "terms": [
+    "أبي عبد الله جعفر",
+    "رسول الله",
+    "جبرائيل",
+    "الصفا والمروة"
+   ]
+  },
+  {
+   "start": 2082.49,
+   "end": 2098.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are numerous narrations to this effect. This is the second level. The third level. What does sincerity in saying this consist in? Now that he has explained that point there, how is sincerity attained? Pay close attention. The third narration is also found in al-Saduq's al-Tawhid, narration twenty-six.",
+   "terms": [
+    "الإخلاص",
+    "توحيد الصدوق",
+    "رواية ستة وعشرين"
+   ]
+  },
+  {
+   "start": 2098.49,
+   "end": 2107.49,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “Whoever sincerely says, ‘There is no god but Allah,’ will enter Paradise. And sincerity in it ...”",
+   "terms": [
+    "لا إله إلا الله",
+    "مخلصاً",
+    "الجنة",
+    "إخلاصه"
+   ]
+  },
+  {
+   "start": 2107.49,
+   "end": 2109.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The pronoun refers back to the utterance.",
+   "terms": [
+    "القول"
+   ]
+  },
+  {
+   "start": 2109.49,
+   "end": 2120.49,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And sincerity in it consists in ‘There is no god but Allah’ restraining him from what God, mighty and majestic, has forbidden.”",
+   "terms": [
+    "إخلاصه",
+    "لا إله إلا الله",
+    "ما حرم الله"
+   ]
+  },
+  {
+   "start": 2120.49,
+   "end": 2142.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if a person finds himself faced with a sin and his footing falters, is he still saying, “There is no god but Allah,” sincerely, or is he not saying it sincerely? This is an evidentiary indication. When he encounters a sin, I am not saying that he actually commits it. No, no. If he commits it, then where does the problem lie? In the very foundation of his belief in divine unity.",
+   "terms": [
+    "معصية",
+    "كاشف إثباتي",
+    "أصل التوحيد"
+   ]
+  },
+  {
+   "start": 2142.49,
+   "end": 2156.49,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, his footing merely falters. “Shall we do it now or shall we not? Shall we put our trust in God now and count on God's generosity afterward, or not?” Does such a person have sincerity in professing divine unity, or does he not? He does not, because the Imam says,",
+   "terms": [
+    "الإخلاص",
+    "التوحيد",
+    "الإمام"
+   ]
+  },
+  {
+   "start": 2156.49,
+   "end": 2164.2,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And sincerity in it consists in ‘There is no god but Allah’ restraining him from what God has forbidden.”",
+   "terms": [
+    "إخلاصه",
+    "لا إله إلا الله",
+    "ما حرم الله"
+   ]
+  },
+  {
+   "start": 2164.2,
+   "end": 2169.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder, is that clear? So here, when we say,",
+   "terms": []
+  },
+  {
+   "start": 2169.2,
+   "end": 2175.2,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“God Most High has ninety-nine names. Whoever enumerates them…”",
+   "terms": [
+    "تسعة وتسعين اسما",
+    "من أحصاها"
+   ]
+  },
+  {
+   "start": 2175.2,
+   "end": 2192.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What sort of meaning does this convey? Does this enumeration (ihsa') have a single degree, or does it have several degrees? One of its degrees is enumeration through knowledge and cognition. Another of its degrees is enumeration through the cultivation of moral character (takhalluq).",
+   "terms": [
+    "الإحصاء",
+    "الإحصاء العلمي والمعرفي",
+    "الإحصاء التخلقي"
+   ]
+  },
+  {
+   "start": 2192.2,
+   "end": 2197.2,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever acquires the moral qualities of God…” and so forth. “Acquire the moral qualities of God.”",
+   "terms": [
+    "تخلقوا بأخلاق الله"
+   ]
+  },
+  {
+   "start": 2197.2,
+   "end": 2215.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what are these names and attributes? They are His moral qualities, glorified and exalted is He. Among the degrees of enumeration, above enumeration through knowledge, cognition and the cultivation of moral character, is enumeration through realization (tahaqquq), whereby one realizes these divine names within oneself to the extent of human capacity.",
+   "terms": [
+    "الأسماء والصفات",
+    "الإحصاء التحققي",
+    "الأسماء الإلهية",
+    "الطاقة البشرية"
+   ]
+  },
+  {
+   "start": 2215.2,
+   "end": 2231.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is one to become? One is to become a locus of manifestation (mazhar) of the name the Bountiful (al-Jawad), a locus of manifestation of the name the Merciful (al-Rahim), a locus of manifestation of such and such a name. What are all these degrees of? All these are degrees of enumeration. Pay close attention to me.",
+   "terms": [
+    "مظهرا",
+    "الجواد",
+    "الرحيم",
+    "مراتب الإحصاء"
+   ]
+  },
+  {
+   "start": 2231.2,
+   "end": 2241.2,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “And sincerity (ikhlas) in it consists in ‘There is no god but Allah’ restraining him from what God, mighty and majestic, has forbidden.”",
+   "terms": [
+    "إخلاصه",
+    "لا إله إلا الله",
+    "تحجزه"
+   ]
+  },
+  {
+   "start": 2241.2,
+   "end": 2259.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which degree is this? Stay with me. There is a fourth degree. How many degrees have we reached so far? Three so far. Saying ‘There is no god but Allah.’ Saying ‘There is no god but Allah’ sincerely. Saying ‘There is no god but Allah’ with that sincerity which restrains one from what? From what God has forbidden.",
+   "terms": [
+    "لا إله إلا الله",
+    "الإخلاص",
+    "ما حرم الله"
+   ]
+  },
+  {
+   "start": 2259.2,
+   "end": 2274.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The degree after that? No, the degree after that, stay with me. There is a very subtle point in this narration (riwaya), which we habitually repeat, but consider its precise meaning. The narration is from Imam al-Rida, as you know. He said, “I heard the Messenger of God…” It is the well-known narration.",
+   "terms": [
+    "الرواية",
+    "الإمام الرضا",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2274.2,
+   "end": 2294.2,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “I heard the Messenger of God say, ‘I heard Gabriel say, “I heard God, mighty and majestic, say, ‘There is no god but Allah’ is My fortress. Whoever enters My fortress is safe from My punishment.”’”",
+   "terms": [
+    "رسول الله",
+    "جبرائيل",
+    "لا إله إلا الله",
+    "حصني"
+   ]
+  },
+  {
+   "start": 2294.2,
+   "end": 2313.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant by “is safe from My punishment”? It means that he commits no sin, because if he sins, what is the inner reality (batin) of sin? It is punishment. What is the difference between “restrains him” and “My fortress”? There He said, “restrains him.” What did He say here? Pay close attention.",
+   "terms": [
+    "أمن من عذابي",
+    "باطن الذنب",
+    "تحجزه",
+    "حصني"
+   ]
+  },
+  {
+   "start": 2313.2,
+   "end": 2335.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a great difference between a person refraining from committing indecency and evil, with the profession of divine unity restraining him so that he himself does not venture to commit them, and indecency and wrongdoing being unable to reach him.",
+   "terms": [
+    "الفحشاء",
+    "السوء",
+    "المنكر",
+    "تحجزه"
+   ]
+  },
+  {
+   "start": 2335.2,
+   "end": 2354.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the first sense, “it restrains him,” the agent does not act. But once he is inside the fortress, can sin reach him at all, or can it not? In other words, once a person is inside the fortress, does sin reach him?",
+   "terms": [
+    "تحجزه",
+    "الفاعل",
+    "الحصن",
+    "الذنب"
+   ]
+  },
+  {
+   "start": 2354.2,
+   "end": 2374.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To put it another way, does he turn away from sin, or does sin turn away from him? Which of the two? If the meaning is that it restrains him, he turns away from sin. But if he is inside the fortress, what happens? Sin turns away from him.",
+   "terms": [
+    "ينصرف عن الذنب",
+    "ينصرف عنه الذنب",
+    "الحصن"
+   ]
+  },
+  {
+   "start": 2374.2,
+   "end": 2384.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the distinction we drew between those who are sincere (mukhlisin) and whom? Those whom God has purified (mukhlasin). Thus you find in Surat Yusuf, what did the Noble Qur'an say about Joseph? It said,",
+   "terms": [
+    "المخلِصين",
+    "المخلَصين",
+    "سورة يوسف",
+    "يوسف"
+   ]
+  },
+  {
+   "start": 2384.2,
+   "end": 2387.2,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And thus, that We might turn away from him…” [Yusuf 12:24]",
+   "terms": [
+    "لنصرف عنه"
+   ]
+  },
+  {
+   "start": 2387.2,
+   "end": 2410.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not say, “that We might turn him away.” He is not the one who turns away. What happens instead? It turns away from him. This too is one of the degrees of enumeration. There is a great difference between a person restraining himself from what God has forbidden and whether those forbidden things can reach him at all. Can they? They lie beneath his feet. They cannot reach him.",
+   "terms": [
+    "لنصرفه",
+    "ينصرف عنه",
+    "درجات الإحصاء",
+    "محارم الله"
+   ]
+  },
+  {
+   "start": 2410.2,
+   "end": 2422.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall this point from our discussions of ethics. We said that the person whom God has purified reaches a degree at which Satan does not know what that person desires, so as to whisper suggestions to him.",
+   "terms": [
+    "الأبحاث الأخلاقية",
+    "المخلَص",
+    "الشيطان",
+    "يوسوس"
+   ]
+  },
+  {
+   "start": 2422.2,
+   "end": 2424.2,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Except those of Your servants among them whom You have purified.” [al-Hijr 15:40]",
+   "terms": [
+    "عبادك",
+    "المخلَصين"
+   ]
+  },
+  {
+   "start": 2424.2,
+   "end": 2443.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This exception is no act of mercy on the part of Iblis. He simply does not know what these people desire, so as to whisper suggestions to them and make things appear alluring to them. Surely he has to know what they desire in order to make things appear alluring and confuse them! If he does not know what they desire, how can he make things appear alluring to them? How can he confound truth with falsehood for them?",
+   "terms": [
+    "إبليس",
+    "يوسوس",
+    "يزين لهم",
+    "الحق بالباطل"
+   ]
+  },
+  {
+   "start": 2443.2,
+   "end": 2458.2,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what did the first discussion concern? Arousing interest. The second discussion concerns the distinction between the names and attributes of the Essence (dhatiyya) and those of action (fi'liyya). We shall discuss this in due course, God willing.",
+   "terms": [
+    "التشويق",
+    "الأسماء والصفات",
+    "الذاتية",
+    "الفعلية"
+   ]
+  },
+  {
+   "start": 2458.2,
+   "end": 2496.84,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

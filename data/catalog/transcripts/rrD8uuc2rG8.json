@@ -1,0 +1,1731 @@
+{
+ "id": "rrD8uuc2rG8",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-30T02:42:56.519090Z",
+ "duration": 2297.89,
+ "chunks": 3,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 722.977517,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T02:42:56.519090Z",
+   "problem": null,
+   "segment_count": 45
+  },
+  {
+   "start": 722.977517,
+   "end": 1468.2577665,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T02:42:56.519090Z",
+   "problem": null,
+   "segment_count": 54
+  },
+  {
+   "start": 1468.2577665,
+   "end": 2297.89,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T02:42:56.519090Z",
+   "problem": null,
+   "segment_count": 44
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 64.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. From Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 81.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There remains one point that we must address, namely the folding of time and space (tayy al-zaman wa-l-makan) in its inward aspect (batin), as distinct from the folding of time and space in its outward aspect (zahir).",
+   "terms": [
+    "طي الزمان والمكان",
+    "الباطن",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 81.0,
+   "end": 101.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As we said, al-Ashtiyani referred to this meaning in his gloss on logic. There, on page ninety-three, he says, “This is what is meant by the folding of time and space for those who have attained perfection (al-kamilin).”",
+   "terms": [
+    "الآشتياني",
+    "المنطق",
+    "طي الزمان والمكان",
+    "الكاملين"
+   ]
+  },
+  {
+   "start": 101.0,
+   "end": 121.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, you know that there is no single degree of perfection for the perfected individual. There are degrees of still greater perfection. He says, “This is what is meant by the folding of time and space for those who have attained perfection, with respect to their operations in the corporeal human realm (nasut) and their outward actions.”",
+   "terms": [
+    "الكامل",
+    "مراتب الأكملية",
+    "تصرفاتهم الناسوتية",
+    "أفعالهم الظاهرية"
+   ]
+  },
+  {
+   "start": 121.0,
+   "end": 142.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is, however, another instance of the folding of time and space that is more important, more subtle and more profound than its outward form. This is what he expresses when he says, “As for their inward actions…”",
+   "terms": [
+    "مصداق",
+    "طي الزمان والمكان",
+    "أفعالهم الباطنية"
+   ]
+  },
+  {
+   "start": 142.0,
+   "end": 157.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, what are inward actions? He says that the most important inward actions are acts of intellection (ta'aqqulat) and apprehensions (idrakat). Apprehensions of what kind? Universal apprehensions. Very good. Pay close attention to me.",
+   "terms": [
+    "الأفعال الباطنية",
+    "التعقلات",
+    "الإدراكات الكلية"
+   ]
+  },
+  {
+   "start": 157.0,
+   "end": 164.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, when we consider humanity in general, the Noble Qur'an explicitly says,",
+   "terms": [
+    "عموم البشر",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 164.0,
+   "end": 179.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God brought you forth from your mothers’ wombs knowing nothing. Then He endowed you with hearing, sight and hearts.” [al-Nahl 16:78]",
+   "terms": [
+    "بطون أمهاتكم",
+    "السمع",
+    "الأبصار",
+    "الأفئدة"
+   ]
+  },
+  {
+   "start": 179.0,
+   "end": 181.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps the end of the verse is,",
+   "terms": []
+  },
+  {
+   "start": 181.0,
+   "end": 183.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“So that you may give thanks.” [al-Nahl 16:78]",
+   "terms": [
+    "لعلكم تشكرون"
+   ]
+  },
+  {
+   "start": 183.0,
+   "end": 195.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Something along those lines. That is the substance of it as I recall it. Well, it is clear, then. Does the human being come into existence possessing knowledge or without knowledge? Which is it? Without knowledge.",
+   "terms": [
+    "الإنسان",
+    "عالم",
+    "غير عالم"
+   ]
+  },
+  {
+   "start": 195.0,
+   "end": 201.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“From your mothers’ wombs knowing nothing. Then He endowed you…” [al-Nahl 16:78]",
+   "terms": [
+    "بطون أمهاتكم",
+    "لا تعلمون شيئا"
+   ]
+  },
+  {
+   "start": 201.0,
+   "end": 219.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These, then, are the instruments of knowledge. Whoever lacks a sense lacks a corresponding kind of knowledge. Thus, the first path to acquiring knowledge is this familiar path, which we describe as the acquisition of knowledge through study ('ilm al-dirasa).",
+   "terms": [
+    "أدوات العلم",
+    "من فقد حسا فقد علما",
+    "تحصيل المعارف",
+    "علم الدراسة"
+   ]
+  },
+  {
+   "start": 219.0,
+   "end": 244.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This takes place over the course of time and by gradual progression. The human being proceeds from the stage of the potential intellect (al-'aql bi-l-quwwa) to that of the actual intellect (al-'aql bi-l-fi'l), then to the habitual intellect (al-'aql bi-l-malaka), then to the acquired intellect (al-'aql al-mustafad), then to the stage of annihilation (fana') in the intellect, or union with the Active Intellect (al-'aql al-fa''al), and so forth.",
+   "terms": [
+    "العقل بالقوة",
+    "العقل بالفعل",
+    "العقل المستفاد",
+    "العقل الفعال"
+   ]
+  },
+  {
+   "start": 244.0,
+   "end": 265.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the degrees to which we referred previously. Now the following question arises. Must everyone pass through these stages in order to acquire their knowledge and become knowledgeable, or does this apply to some people to the exclusion of others?",
+   "terms": [
+    "المراتب",
+    "المعارف",
+    "المراحل"
+   ]
+  },
+  {
+   "start": 265.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the fundamental point that will help us greatly in understanding how the Perfect Human Being (al-insan al-kamil) acquires knowledge. Hence his wording here. He says,",
+   "terms": [
+    "تحصيل العلم",
+    "الإنسان الكامل"
+   ]
+  },
+  {
+   "start": 277.0,
+   "end": 309.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for their inward actions, their apprehensions and their universal acts of intellection, the meaning of the folding of time and space with respect to these” — that is, with respect to inward actions and universal acts of intellection — “is that all their intellectual apprehensions come to occur all at once (daf'iyya), independently of time.”",
+   "terms": [
+    "أفعالهم الباطنية",
+    "تعقلاتهم الكلية",
+    "إدراكاتهم العقلية",
+    "دفعية"
+   ]
+  },
+  {
+   "start": 309.0,
+   "end": 321.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so, what door does this open for us? It opens the way to understanding how we can conceive of certain individuals… Do you recall that we had a discussion in connection with the words of God Most High,",
+   "terms": []
+  },
+  {
+   "start": 321.0,
+   "end": 330.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And when his Lord tested Abraham with certain words and he fulfilled them, He said, ‘I am appointing you an Imam for humankind.’” [al-Baqara 2:124]",
+   "terms": [
+    "إبراهيم",
+    "ابتلى",
+    "بكلمات",
+    "إماما"
+   ]
+  },
+  {
+   "start": 330.0,
+   "end": 345.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We say that this particular station of the Qur'anic Imamate (imama) was bestowed upon Abraham. When was this station, this spiritual authority (wilaya) and Imamate, bestowed upon Abraham? When? After he had become a prophet.",
+   "terms": [
+    "الإمامة القرآنية",
+    "إبراهيم",
+    "الولاية",
+    "نبيا"
+   ]
+  },
+  {
+   "start": 345.0,
+   "end": 362.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet when we turn to some of the Imams (God's peace be upon them), or to the Imams (God's peace be upon them), we find that certain degrees of the Imamate, though not all of them, were bestowed upon them when? When? They were bestowed upon them at the very beginning of their lives.",
+   "terms": [
+    "الأئمة",
+    "مراتب الإمامة"
+   ]
+  },
+  {
+   "start": 362.0,
+   "end": 380.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the question arises. Why, then, must some be put to the test, while others face what? The answer is that the difference between the two is that one needs to traverse a span of time in order to attain it. As for the others, do they need to traverse a span of time or do they have no such need? They have no such need.",
+   "terms": [
+    "يبتلى",
+    "طي الزمان"
+   ]
+  },
+  {
+   "start": 380.0,
+   "end": 394.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the philosophical explanation, the scholarly explanation, of how it is bestowed upon someone prior to the passage of time, meaning prior to gradual progression, whereas others receive it when? After gradual progression.",
+   "terms": [
+    "التوجيه الفلسفي",
+    "التوجيه العلمي",
+    "التدريج"
+   ]
+  },
+  {
+   "start": 394.0,
+   "end": 408.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a fundamental point for understanding the nature of the knowledge possessed by the Most Noble Prophet (peace be upon him and his family) and the Imams of the Ahl al-Bayt (the Prophet's household) (the choicest blessings and peace be upon them), and how knowledge is realized in them.",
+   "terms": [
+    "المعارف",
+    "تحقق العلوم",
+    "النبي الأكرم",
+    "أئمة أهل البيت"
+   ]
+  },
+  {
+   "start": 408.0,
+   "end": 425.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The meaning of the folding of time and space with respect to these” — meaning with respect to universal apprehensions and acts of intellection — “is that all their intellectual apprehensions become…” Become what? “They occur all at once, independently of both time and space,",
+   "terms": [
+    "طي الزمان والمكان",
+    "التعقلات الكلية",
+    "إدراكاتهم العقلية",
+    "دفعية"
+   ]
+  },
+  {
+   "start": 425.0,
+   "end": 444.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in an immaterial (mujarrada), universal (kulliyya), simple (basita) and expansive form, neither determinate nor limited, but encompassing everything small and great, embracing everything moist and dry,",
+   "terms": [
+    "مجردة",
+    "كلية",
+    "بسيطة",
+    "غير متعينة"
+   ]
+  },
+  {
+   "start": 444.0,
+   "end": 459.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "bearing an equal relation to all individuals, times, configurations and directions.” What else? Pay close attention. “Creative of the details.”",
+   "terms": [
+    "متساوية النسبة",
+    "الأزمنة",
+    "الأوضاع والجهات",
+    "خلاقة للتفاصيل"
+   ]
+  },
+  {
+   "start": 459.0,
+   "end": 478.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the brothers recall, we said that knowledge is of two kinds. There is a kind of knowledge that either serves as a principle for exercising power over creation (al-tasarruf al-takwini) or does not. Does it? It does not. Such is our acquired knowledge ('ilm husuli) in general. There is, however, another kind of knowledge that serves as a principle for exercising power within the order of creation.",
+   "terms": [
+    "العلم",
+    "التصرف التكويني",
+    "علومنا الحصولية",
+    "نظام التكوين"
+   ]
+  },
+  {
+   "start": 478.0,
+   "end": 486.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The one who possessed knowledge from the Book said, ‘I will bring it to you before your gaze returns to you.’” [al-Naml 27:40]",
+   "terms": [
+    "علم من الكتاب",
+    "يرتد إليك طرفك"
+   ]
+  },
+  {
+   "start": 486.0,
+   "end": 499.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowledge! Yet it is knowledge that serves as a principle for exercising power over creation. Hence he says, “Creative of the details.” These forms of knowledge and apprehensions that were brought into being all at once,",
+   "terms": [
+    "التصرف في التكوين",
+    "خلاقة للتفاصيل",
+    "الإدراكات",
+    "دفعة"
+   ]
+  },
+  {
+   "start": 499.0,
+   "end": 510.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“are creative of the details, productive of effects (ma'alil), by virtue of the connection of the oceans of their knowledge…”",
+   "terms": [
+    "خلاقة للتفاصيل",
+    "فعالة للمعاليل",
+    "أبحر علومهم"
+   ]
+  },
+  {
+   "start": 510.0,
+   "end": 529.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is because each of these friends of God (awliya') possesses an ocean of knowledge, or is himself one of the streams connected to that ocean. He says, “The oceans of their knowledge are connected to the ocean of the realm of Divinity (lahut) and the locus of the knowledge of the Originator of the corporeal and spiritual dominions (mulk and malakut).”",
+   "terms": [
+    "الأولياء",
+    "عالم اللاهوت",
+    "الملك والملكوت",
+    "بارئ"
+   ]
+  },
+  {
+   "start": 529.0,
+   "end": 547.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he says, “For the soul…” These are al-Ashtiyani's words. “For as long as the soul (nafs) remains at the level of imagination (khayal) or the potential intellect, without having been transformed into the actual intellect or having ascended to the level of the acquired intellect,",
+   "terms": [
+    "الآشتياني",
+    "النفس",
+    "الخيال",
+    "العقل المستفاد"
+   ]
+  },
+  {
+   "start": 547.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "union with the Active Intellect and annihilation in the Most Exalted Real (al-Haqq al-Muta'al),” if that is its condition, “its apprehensions are gradual and temporal.”",
+   "terms": [
+    "الاتحاد بالعقل الفعال",
+    "الفناء",
+    "الحق المتعال",
+    "إدراكاتها تدريجية زمانية"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 577.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear? Now I want to explain this point. Pay close attention. Even among those whose knowledge is temporal, you find that those whose knowledge is temporal also differ in the way they receive knowledge.",
+   "terms": [
+    "علومهم زمانية",
+    "تلقيهم للعلوم"
+   ]
+  },
+  {
+   "start": 577.0,
+   "end": 599.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You find that some people grasp certain bodies of knowledge, certain truths, that others need a year to comprehend. How long does such a person take to grasp them all? A single month. Others need twenty years. How long does he need? Just one year to grasp them all.",
+   "terms": [
+    "العلوم",
+    "الحقائق"
+   ]
+  },
+  {
+   "start": 599.0,
+   "end": 620.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, is this a folding of time or is it not? This too is a folding of time! When you measure it against what is customary, you find that someone who reads and understands this book, acquires this knowledge and specializes in a branch of human knowledge or a branch of religious knowledge ordinarily needs thirty years.",
+   "terms": [
+    "طي الزمان",
+    "المتعارف",
+    "المعرفة الإنسانية",
+    "المعرفة الدينية"
+   ]
+  },
+  {
+   "start": 620.0,
+   "end": 631.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But this person began his studies and, in five years, attained mastery, became a specialist, acquired an established intellectual disposition (malaka) and became capable of independent juristic reasoning (a mujtahid). Indeed, what did he become? A genius in this field.",
+   "terms": [
+    "ملكة",
+    "مجتهدا",
+    "نابغة"
+   ]
+  },
+  {
+   "start": 631.0,
+   "end": 650.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if you consider the time involved, it is true that the entire span of time was not folded. But what kind of folding was it? A relative folding of time. Hence, the folding of time need not necessarily be absolute.",
+   "terms": [
+    "الطي النسبي للزمان",
+    "طيا مطلقا"
+   ]
+  },
+  {
+   "start": 650.0,
+   "end": 662.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What kind of folding might it be? Absolute, meaning without any passage of time. Whether or not this is conceivable is a separate discussion. And what other kind of folding might it be? A relative folding. Let me tell you something that happened.",
+   "terms": [
+    "طيا مطلقا",
+    "بلا زمان",
+    "طيا نسبيا"
+   ]
+  },
+  {
+   "start": 662.0,
+   "end": 679.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I remember one of the students of Sayyid al-Khu'i (may God Most High have mercy on him). He might not consent to my mentioning his name. He was an elderly gentleman who had attended Sayyid al-Khu'i's classes for many long years, perhaps thirty or forty years. He was one of his constant companions.",
+   "terms": [
+    "السيد الخوئي",
+    "الملازمين"
+   ]
+  },
+  {
+   "start": 679.0,
+   "end": 693.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One day I personally asked him, “When you used to attend the lessons of Sayyid al-Khu'i (may God Most High have mercy on him and sanctify his soul), did Sayyid Muhammad Baqir al-Sadr also attend? Sayyid Abu Ja'far, did Sayyid al-Sadr attend as well?” He told me that he did. I asked him, “What distinguished him?”",
+   "terms": [
+    "السيد الخوئي",
+    "السيد محمد باقر الصدر",
+    "السيد أبو جعفر"
+   ]
+  },
+  {
+   "start": 693.0,
+   "end": 710.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention to me, and rest assured. I know this man very well. He has nothing to do with the folding of time, the folding of space or any of these theoretical premises. He said, “I can mention just one distinctive trait to you. What it took us a month to understand from Sayyid al-Khu'i, he would understand in a day.”",
+   "terms": [
+    "طي الزمان",
+    "طي المكان",
+    "المباني",
+    "السيد الخوئي"
+   ]
+  },
+  {
+   "start": 710.0,
+   "end": 722.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“We had to attend Sayyid al-Khu'i's lessons for an entire month to gain a full grasp of the underlying theoretical position (mabna), what Sayyid al-Khu'i meant to say and the implications of that position. Sayyid al-Sadr would absorb all of that in a single day.”",
+   "terms": [
+    "السيد الخوئي",
+    "المبنى",
+    "نتائج هذا المبنى",
+    "السيد الصدر"
+   ]
+  },
+  {
+   "start": 722.98,
+   "end": 746.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I imagine that each of you has experienced this in one way or another. You find others, my dear friends, who spend twenty years studying philosophy and mystical gnosis ('irfan), yet after all that, if you give one of them Bidayat al-Hikma and ask him to unpack a passage, can he do it or can he not? He was genuinely determined to understand these matters, but his aptitudes and the combined circumstances simply did not help him.",
+   "terms": [
+    "الأبحاث الفلسفية",
+    "العرفانية",
+    "بداية الحكمة",
+    "الاستعدادات"
+   ]
+  },
+  {
+   "start": 746.98,
+   "end": 762.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet another person comes to the study of philosophy, mystical gnosis and theology (kalam), and you find that in five years he covers ground that others could not cover in thirty or fifty years. So this is the question of the folding of time (tayy al-zaman).",
+   "terms": [
+    "المباحث الفلسفية",
+    "العرفانية",
+    "الكلامية",
+    "طي الزمان"
+   ]
+  },
+  {
+   "start": 762.98,
+   "end": 784.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, when we speak of the folding of time and space, it does not necessarily involve both time and space on every occasion. What we mean is that sometimes it is a folding of time, sometimes a folding of space (tayy al-makan), and sometimes a folding of both time and space. Here, when we say that there is a folding in the realm of knowledge or in the inner dimension (batin), we mean the folding of time, not the folding of both time and space.",
+   "terms": [
+    "طي الزمان والمكان",
+    "طي زماني",
+    "طي مكاني",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 784.98,
+   "end": 796.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One really must pray to God, glorified and exalted is He, to grant one success in attaining this kind of knowledge and to make one's heart a receptive ear. That concludes this matter.",
+   "terms": [
+    "المعرفة",
+    "أذنا واعية"
+   ]
+  },
+  {
+   "start": 796.98,
+   "end": 820.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question raised by the esteemed shaykh is essentially this. These seven inner dimensions (butun) that have been mentioned here and to which the gnostics ('urafa') have referred, were all seven disclosed to them through mystical unveiling (kashf), or were they not? In other words, how did they come to know these seven inner dimensions?",
+   "terms": [
+    "البطون السبعة",
+    "العرفاء",
+    "كوشفوا"
+   ]
+  },
+  {
+   "start": 820.98,
+   "end": 840.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for their knowledge of these seven inner dimensions and ranks (maratib) to which we have referred, some of it comes through unveiling. There is no difficulty about that. But some of it cannot possibly come through what? Through unveiling. Pay attention. It cannot possibly come through unveiling. Why?",
+   "terms": [
+    "البطون",
+    "المراتب السبع",
+    "كشفية"
+   ]
+  },
+  {
+   "start": 840.98,
+   "end": 864.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because they themselves have explicitly stated that this is exclusive to whom? Exclusive to the station of the Seal of the Prophets and Messengers. How, then, did they become acquainted with this rank? Did they become acquainted with it through acquired knowledge ('ilm husuli), as you and I are now sitting here discussing it, or did they become acquainted with it through what kind of knowledge? Knowledge by direct witnessing ('ilm shuhudi).",
+   "terms": [
+    "مقام خاتم الأنبياء والمرسلين",
+    "العلم الحصولي",
+    "العلم الشهودي"
+   ]
+  },
+  {
+   "start": 864.98,
+   "end": 866.98,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Brief silence]",
+   "terms": []
+  },
+  {
+   "start": 866.98,
+   "end": 886.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In my view, to answer this question we must establish a general principle. My personal understanding, my own personal understanding, is that the Qur'an has alluded to this general principle. I shall explain how it has alluded to it.",
+   "terms": [
+    "قاعدة عامة",
+    "القرآن"
+   ]
+  },
+  {
+   "start": 886.98,
+   "end": 902.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sometimes one of the ranks, one of the realities, is unveiled to a person. What kind of knowledge, then, does he have of that reality and that rank? Knowledge by direct witnessing.",
+   "terms": [
+    "المراتب",
+    "الحقائق",
+    "علما شهوديا"
+   ]
+  },
+  {
+   "start": 902.98,
+   "end": 920.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At other times, too, pay attention, one of the ranks is unveiled to him. But it is not the rank itself that is unveiled. What is unveiled to him is whether this rank pertains to him or to someone else.",
+   "terms": [
+    "المرتبة",
+    "تنكشف"
+   ]
+  },
+  {
+   "start": 920.98,
+   "end": 942.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He thus knows that this rank exists. But is this because the rank itself has been unveiled, or because it has been unveiled to him that this is someone else's rank and not his own? Which of the two is it? Disclosure (inkishaf), unveiling (kashf) and mystical disclosure (mukashafa) take two forms.",
+   "terms": [
+    "انكشاف المرتبة",
+    "الانكشاف",
+    "الكشف",
+    "المكاشفة"
+   ]
+  },
+  {
+   "start": 942.98,
+   "end": 962.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One form is that the rank itself is unveiled to the person, whether by the eye of certainty ('ayn al-yaqin), by the truth of certainty (haqq al-yaqin), or at any other degree of unveiling. At other times, that is not the case. This, too, is unveiling, not acquired knowledge or conceptual knowledge ('ilm mafhumi) of the sort we are now studying here in the Fusus.",
+   "terms": [
+    "عين اليقين",
+    "حق اليقين",
+    "علم مفهومي",
+    "الفصوص"
+   ]
+  },
+  {
+   "start": 962.98,
+   "end": 981.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, does it involve? The reality is unveiled to him in the sense that he comes to see whether this is his rank or the rank of others. What is my evidence for this? My evidence is that even if we go as far as the First Emanated Being (al-sadir al-awwal), pay close attention to me here,",
+   "terms": [
+    "الحقيقة",
+    "الصادر الأول"
+   ]
+  },
+  {
+   "start": 981.98,
+   "end": 1001.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "even if we go as far as the First Emanated Being, is there anyone more perfect than the First Emanated Being? Yet he knows that there are realities among the Names that God has reserved for Himself (al-asma' al-musta'thara). Have these been unveiled to him or have they not? In other words, does he know them through acquired knowledge or through knowledge by direct witnessing?",
+   "terms": [
+    "الصادر الأول",
+    "الأسماء المستأثرة",
+    "علما حصوليا",
+    "علما شهوديا"
+   ]
+  },
+  {
+   "start": 1001.98,
+   "end": 1018.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He knows through direct witnessing that there are realities which are what? Unveiled to him or concealed from him? Concealed from him. So whenever we say that a person has experienced unveiling, it does not necessarily mean that the reality itself has been unveiled.",
+   "terms": [
+    "علما شهوديا",
+    "حقائق",
+    "الكشف",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 1018.98,
+   "end": 1034.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, this too is one of the realities. What is unveiled to him tells him whether this belongs to him or does not belong to him. There are realities beyond the rank you presently occupy. Well, what is the Qur'anic evidence for this?",
+   "terms": [
+    "الحقائق",
+    "مرتبتك",
+    "شاهدها القرآني"
+   ]
+  },
+  {
+   "start": 1034.98,
+   "end": 1045.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Perhaps, and God knows best, pay close attention to me, perhaps, and God knows best, we can derive the Qur'anic evidence for this from the following blessed verse. The Exalted says,",
+   "terms": [
+    "الشاهد القرآني",
+    "الآية المباركة"
+   ]
+  },
+  {
+   "start": 1045.98,
+   "end": 1050.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names.” [al-Baqara 2:31]",
+   "terms": [
+    "آدم",
+    "الأسماء كلها"
+   ]
+  },
+  {
+   "start": 1050.98,
+   "end": 1067.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So Adam was able to apprehend the Names in their entirety by the eye of certainty, by the truth of certainty. In other words, he was able to be a locus of manifestation (mazhar) of all what? Of all the Names.",
+   "terms": [
+    "آدم",
+    "عين اليقين",
+    "حق اليقين",
+    "مظهرا"
+   ]
+  },
+  {
+   "start": 1067.98,
+   "end": 1083.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This encompasses the Names whether they express divine incomparability (tanzih) or likeness (tashbih), whether they are Names of beauty (jamal) or majesty (jalal), whether they are immaterial, wholly abstracted from matter, or appear in the form of one who eats and drinks.",
+   "terms": [
+    "تنزيهية",
+    "تشبيهية",
+    "جمالية",
+    "جلالية"
+   ]
+  },
+  {
+   "start": 1083.98,
+   "end": 1098.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For when we consider Adam, pay close attention, when we consider Adam, who is the locus of manifestation of the Greatest Name (al-ism al-a'zam), just as he eats and walks through the marketplaces, where, at the other extreme, is his station?",
+   "terms": [
+    "آدم",
+    "مظهر الاسم الأعظم",
+    "مقامه"
+   ]
+  },
+  {
+   "start": 1098.98,
+   "end": 1100.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Two bow-lengths away, or nearer.” [al-Najm 53:9]",
+   "terms": [
+    "قاب قوسين أو أدنى"
+   ]
+  },
+  {
+   "start": 1100.98,
+   "end": 1113.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He thus encompasses all the Names, those of abstraction, of incomparability and of likeness. A question, then. When God, glorified and exalted is He, said to Adam, “O Adam,”",
+   "terms": [
+    "الأسماء التجريدية",
+    "التنزيهية",
+    "التشبيهية",
+    "آدم"
+   ]
+  },
+  {
+   "start": 1113.98,
+   "end": 1121.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what did He say to him? Did He say, “Teach them”?",
+   "terms": [
+    "علمهم"
+   ]
+  },
+  {
+   "start": 1121.98,
+   "end": 1141.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, why did the wording change? You have learned. Now teach whom? The answer is this. Are the angels capable of learning, of having these things unveiled to them, of themselves becoming loci of manifestation of what the human being manifests, or are they incapable of it? But they are capable of knowing that they are incapable of it.",
+   "terms": [
+    "الملائكة",
+    "تنكشف",
+    "مظهرا",
+    "الإنسان"
+   ]
+  },
+  {
+   "start": 1141.98,
+   "end": 1143.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why the wording is what?",
+   "terms": []
+  },
+  {
+   "start": 1143.98,
+   "end": 1146.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O Adam, inform them.” [al-Baqara 2:33]",
+   "terms": [
+    "يا آدم أنبئهم"
+   ]
+  },
+  {
+   "start": 1146.98,
+   "end": 1151.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what did they themselves say in the end? What did they say?",
+   "terms": []
+  },
+  {
+   "start": 1151.98,
+   "end": 1154.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“We have no knowledge except what You have taught us.” [al-Baqara 2:32]",
+   "terms": [
+    "لا علم لنا إلا ما علمتنا"
+   ]
+  },
+  {
+   "start": 1154.98,
+   "end": 1160.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can we really learn this? What does it mean to learn it? It means to become a locus of its manifestation. Can we do so or can we not?",
+   "terms": [
+    "نتعلمه",
+    "مظهرا"
+   ]
+  },
+  {
+   "start": 1160.98,
+   "end": 1164.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Glory be to You! We have no knowledge except what You have taught us.” [al-Baqara 2:32]",
+   "terms": [
+    "سبحانك",
+    "لا علم لنا إلا ما علمتنا"
+   ]
+  },
+  {
+   "start": 1164.98,
+   "end": 1170.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our station is that of these Names of divine incomparability, and we are capable of attaining this station.",
+   "terms": [
+    "مقامنا",
+    "الأسماء التنزيهية"
+   ]
+  },
+  {
+   "start": 1170.98,
+   "end": 1172.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is none among us but has a known station.” [al-Saffat 37:164]",
+   "terms": [
+    "مقام معلوم"
+   ]
+  },
+  {
+   "start": 1172.98,
+   "end": 1191.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And we have attained it. But there are other realities. Can we attain them, in the sense of having them disclosed to us, becoming loci of their manifestation and having that rank unveiled to us? Can we? We cannot. This may bring out the subtle point here. Why is it that in speaking of Adam the verse says,",
+   "terms": [
+    "حقائق",
+    "نكاشف بها",
+    "مظهرا",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1191.98,
+   "end": 1194.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names,” [al-Baqara 2:31]",
+   "terms": [
+    "وعلم آدم الأسماء كلها"
+   ]
+  },
+  {
+   "start": 1194.98,
+   "end": 1196.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "yet when He comes to this point, what does He say?",
+   "terms": []
+  },
+  {
+   "start": 1196.98,
+   "end": 1199.98,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O Adam, inform them of their names.” [al-Baqara 2:33]",
+   "terms": [
+    "يا آدم أنبئهم بأسمائهم"
+   ]
+  },
+  {
+   "start": 1199.98,
+   "end": 1216.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I think an everyday illustration of this is quite clear as well. Pay close attention to me. The everyday illustration is clear enough. Let me give you a concrete example drawn from immediate experience. Here is one everyday example. Suppose you approach an ordinary person in the street, a member of the general public, and ask him,",
+   "terms": [
+    "المثال العرفي",
+    "وجداني",
+    "حسي"
+   ]
+  },
+  {
+   "start": 1216.98,
+   "end": 1236.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What is the difference between a seminary student who is a qualified independent jurist (mujtahid) and one who is not?” Can he tell the difference or can he not? He cannot. Look, I am talking about seminary students. Take someone in the street and ask him, “What is the difference between a student who possesses the faculty of independent juristic reasoning (malakat al-ijtihad) and one who does not possess that faculty?”",
+   "terms": [
+    "الطلبة",
+    "المجتهد",
+    "ملكة الاجتهاد"
+   ]
+  },
+  {
+   "start": 1236.98,
+   "end": 1254.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has no idea to begin with. Do these concepts have any meaning for him or do they not? They have no meaning for him. Now take a student who has studied in the seminary (hawza) for five or ten years. Has he attained the faculty of independent juristic reasoning or has he not? He has not attained it.",
+   "terms": [
+    "المفاهيم",
+    "الحوزة",
+    "ملكة الاجتهاد"
+   ]
+  },
+  {
+   "start": 1254.98,
+   "end": 1273.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When you ask him, “Are you a mujtahid?” what does he say? He says, “I am not a mujtahid.” Yet is the faculty of independent juristic reasoning known to him through direct witnessing and presence (hudur), or is it unknown to him? It is unknown to him. You ask him, and he knows that he is not a mujtahid. You say, “Have you attained the faculty of independent juristic reasoning or have you not?” What does he say? He says, “No.”",
+   "terms": [
+    "مجتهد",
+    "ملكة الاجتهاد",
+    "شهودا",
+    "حضورا"
+   ]
+  },
+  {
+   "start": 1273.98,
+   "end": 1291.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet is the faculty of independent juristic reasoning known to him through direct witnessing and presence, or is it unknown to him? It is unknown to him. Nevertheless, he denies that he possesses it. As for someone who has attained the faculty of independent juristic reasoning, he knows that faculty through direct witnessing. So if we wish to affirm or deny something, it is not necessarily the case that…",
+   "terms": [
+    "ملكة الاجتهاد",
+    "شهودا",
+    "حضورا"
+   ]
+  },
+  {
+   "start": 1291.98,
+   "end": 1307.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now ask him, “Is so-and-so a mujtahid or not?” He says, “Yes, so-and-so possesses the faculty of independent juristic reasoning.” He knows that this faculty is absent in himself, and he knows this through immediate awareness (wijdan). He does not know it through what? Through acquired knowledge. He knows through direct witnessing that he has not attained it.",
+   "terms": [
+    "مجتهد",
+    "ملكة الاجتهاد",
+    "الوجدان",
+    "الشهود"
+   ]
+  },
+  {
+   "start": 1307.98,
+   "end": 1327.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when the gnostics wish to explain some of the stations (maqamat) within the seven ranks to which we have referred, it is not necessary that the reality itself be unveiled to them and that they attain it. No, it is sufficient for it to be unveiled to them that they have not attained what? That they have not attained those ranks.",
+   "terms": [
+    "العرفاء",
+    "المقامات",
+    "المراتب السبع",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 1327.98,
+   "end": 1345.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose that each of these ranks admits of gradation (tashkik) and is not what? Univocal (mutawati'). That is, if we come to the seventh inner dimension and accept that the seventh inner dimension itself also admits of what? Of gradation.",
+   "terms": [
+    "مشككة",
+    "متواطئة",
+    "البطن السابع",
+    "مشكك"
+   ]
+  },
+  {
+   "start": 1345.98,
+   "end": 1361.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then yes, they may have attained some of its lower degrees, while some of the higher or highest degrees are exclusive to whom? Exclusive to the Most Noble Prophet and to the Imams of whom? Of the Ahl al-Bayt (the Prophet's household). Take infallibility ('isma), for example. Do we believe that infallibility is univocal or that it admits of gradation? It admits of gradation.",
+   "terms": [
+    "النبي الأكرم",
+    "أئمة أهل البيت",
+    "العصمة",
+    "مشككة"
+   ]
+  },
+  {
+   "start": 1361.98,
+   "end": 1376.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it mean to say that it admits of gradation? It means that many people may possess its lowest degree. Indeed, many do. When I say “many” here, I mean relatively many, not many in absolute terms. Do you see what I mean? Hence this degree of infallibility,",
+   "terms": [
+    "مشككة",
+    "الحد الأدنى",
+    "العصمة"
+   ]
+  },
+  {
+   "start": 1376.98,
+   "end": 1389.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "which is the lowest rank, is something we believe many of the friends of God (awliya' Allah) possess. We may believe that Zaynab possessed it. We believe that Abu al-Fadl al-Abbas possessed it. We believe it of these figures. We believe it of Ma'suma of Qom (peace be upon her). We believe they possessed it.",
+   "terms": [
+    "أولياء الله",
+    "زينب",
+    "أبي الفضل العباس",
+    "معصومة قم"
+   ]
+  },
+  {
+   "start": 1389.98,
+   "end": 1403.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But how does this rank compare with the rank of the Ahl al-Bayt in infallibility? Indeed, if we measure one against the other, would this even be called infallibility or would it not? It might not be called infallibility at all. Are you following?",
+   "terms": [
+    "أهل البيت",
+    "العصمة"
+   ]
+  },
+  {
+   "start": 1403.98,
+   "end": 1419.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, when we come to some of the degrees of infallibility of the prophets (the choicest blessings and peace be upon them) other than the prophets of steadfast resolve (ulu al-'azm), we find the very same issue. We believe that all the prophets are infallible. But here I want to explain this useful theological point.",
+   "terms": [
+    "عصمة الأنبياء",
+    "أنبياء أولي العزم",
+    "معصومون",
+    "النكتة الكلامية"
+   ]
+  },
+  {
+   "start": 1419.98,
+   "end": 1438.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We believe in their infallibility in the sense that the minimum degree of infallibility is present in them. It is common to whom? To them all. But as for the ranks beyond that minimum, the second, the third, the fourth, the fifth, the tenth, they may differ from one another in these respects.",
+   "terms": [
+    "الحد الأدنى من العصمة",
+    "المرتبة"
+   ]
+  },
+  {
+   "start": 1438.98,
+   "end": 1456.98,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, we referred to this point in our earlier discussion. We said that when we speak of the minimum degree of infallibility being present, we mean with regard to what is absolutely obligatory (al-wajib al-mutlaq) and what is absolutely forbidden (al-haram al-mutlaq). In their case, there is no question or doubt about these matters. They neither neglect an obligation nor commit a forbidden act.",
+   "terms": [
+    "الحد الأدنى من العصمة",
+    "الواجب المطلق",
+    "الحرام المطلق"
+   ]
+  },
+  {
+   "start": 1456.98,
+   "end": 1468.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But we have a set of obligations that we have called relative obligations (al-wajibat al-nisbiyya), and we have a set of prohibitions that we have called what? Relative prohibitions (al-muharramat al-nisbiyya). The same applies to these inner dimensions.",
+   "terms": [
+    "الواجبات النسبية",
+    "المحرمات النسبية",
+    "البطون"
+   ]
+  },
+  {
+   "start": 1468.26,
+   "end": 1497.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Not necessarily. God willing, this will become clear in Chapter Eight, when we come to the Four Journeys (al-asfar al-arba'a). When we come to the Four Journeys, it is by no means necessary that someone wishing to embark upon the third journey should have completed the second journey in all its degrees. Indeed, it will become clear whether completing the second journey in all its degrees is possible or impossible. It is fundamentally impossible. Why? Because it is infinite.",
+   "terms": [
+    "الفصل الثامن",
+    "الأسفار الأربعة",
+    "السفر الثالث",
+    "السفر الثاني"
+   ]
+  },
+  {
+   "start": 1497.26,
+   "end": 1520.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what follows from this? It is like the case of seminary students, my dear sir. One student comes to the seminary (hawza), spends five years learning a manual of practical rulings (risala 'amaliyya), and returns to his region. Another comes to the seminary for ten years and, in addition to the manual of practical rulings, studies a couple of works on demonstrative jurisprudence before returning to his region. A third remains in the seminary for fifty years, indeed seventy years, and becomes what? The most learned of the jurists.",
+   "terms": [
+    "الحوزة",
+    "رسالة عملية",
+    "كتابين استدلاليين",
+    "أعلم الفقهاء"
+   ]
+  },
+  {
+   "start": 1520.26,
+   "end": 1540.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The same holds true of the second journey. We shall discuss it later. As regards these degrees to which we have referred, it is by no means necessary that one can move on to the next or higher degree only after completing all the degrees of what? Of the preceding degree. That is one issue.",
+   "terms": [
+    "السفر الثاني",
+    "المراتب",
+    "المرتبة اللاحقة",
+    "المرتبة السابقة"
+   ]
+  },
+  {
+   "start": 1540.26,
+   "end": 1560.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, where does he begin this eighth chapter? He begins with this point, namely, an exposition of the relationship between the Greatest Name (al-ism al-a'zam) and the divine names (al-asma' al-ilahiyya). Although, if you recall, we said previously that all the names of God, glorified and exalted is He—what did we say?",
+   "terms": [
+    "الفصل الثامن",
+    "الاسم الأعظم",
+    "الأسماء الإلهية",
+    "أسماء الله"
+   ]
+  },
+  {
+   "start": 1560.26,
+   "end": 1563.26,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And all Your words are complete.”",
+   "terms": [
+    "كلماتك تامة"
+   ]
+  },
+  {
+   "start": 1563.26,
+   "end": 1592.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when some of them are compared with others—this is a fundamental point, a general rule. Pay attention, dear brothers. When we say “greatest,” does that mean that some of them are merely what? Great? No, no, certainly not. It is in comparative terms that we have what is greatest and what is less than greatest. But considered in themselves, what are they all? They are all greatest.",
+   "terms": [
+    "أعظم",
+    "عظيم",
+    "الأمر القياسي",
+    "الأمر النفسي"
+   ]
+  },
+  {
+   "start": 1592.26,
+   "end": 1618.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is like the issue we encountered, if you recall, in our discussion of major sins (kaba'ir). We said that when sins are compared with one another, what do they become? Major and minor sins (sagha'ir). But if we consider sin precisely insofar as it is sin, and consider who it is that is disobeyed through it—who is it? It is God, glorified and exalted is He. Do we still have minor and major sins? No, no.",
+   "terms": [
+    "الكبائر",
+    "الذنوب",
+    "صغائر",
+    "المعصي"
+   ]
+  },
+  {
+   "start": 1618.26,
+   "end": 1636.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, if there is a dispute over whether all sins are major or whether some are minor and others major, the very formulation of this division is mistaken. For the matter is not being considered from a single standpoint such that we could ask whether there is one position on the issue or what? Two positions on the issue.",
+   "terms": [
+    "كبائر",
+    "صغائر",
+    "التقسيم",
+    "لحاظ واحد"
+   ]
+  },
+  {
+   "start": 1636.26,
+   "end": 1654.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The division into major and minor sins is made from one standpoint. Refraining from dividing them into major and minor sins and treating them all as major is done from another standpoint. These are not two positions standing alongside one another as alternatives. The same applies to the divine names.",
+   "terms": [
+    "الكبائر",
+    "الصغائر",
+    "لحاظ آخر",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 1654.26,
+   "end": 1677.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "With the divine names, my brothers, if we compare them with one another, we have what is greatest and what is less than greatest. But if we consider each name in itself, what is it? It is greatest. It is one of the complete names, one of the perfect names. That is why you repeatedly encounter this meaning in the hadiths.",
+   "terms": [
+    "الأسماء الإلهية",
+    "الأسماء التامة",
+    "الأسماء الكاملة",
+    "الأحاديث"
+   ]
+  },
+  {
+   "start": 1677.26,
+   "end": 1685.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall—I do not know whether we have it here now. Yes. If you recall, we referred to this meaning.",
+   "terms": []
+  },
+  {
+   "start": 1685.26,
+   "end": 1690.26,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O God, I ask You, of Your words, by the most complete of them.”",
+   "terms": [
+    "كلماتك",
+    "بأتمها"
+   ]
+  },
+  {
+   "start": 1690.26,
+   "end": 1694.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That means there is what is most complete and what is less than most complete. But what does he say next?",
+   "terms": [
+    "أتم",
+    "غير أتم"
+   ]
+  },
+  {
+   "start": 1694.26,
+   "end": 1699.26,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And all Your words are”—what?—“complete.”",
+   "terms": [
+    "كلماتك تامة"
+   ]
+  },
+  {
+   "start": 1699.26,
+   "end": 1720.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Considered in themselves, they are complete. Yes, if you compare them with one another, then it is as we have said. Here too, he begins by explaining the relationship between the Greatest Name and the other what? The other divine names. Very well.",
+   "terms": [
+    "الاسم الأعظم",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 1720.26,
+   "end": 1737.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what is the relationship between the Greatest Name and the other divine names? What is the relationship? The answer—pay close attention to me—is that we can conceive of two kinds of relationship.",
+   "terms": [
+    "الاسم الأعظم",
+    "الأسماء الإلهية",
+    "نحوين من العلاقة"
+   ]
+  },
+  {
+   "start": 1737.26,
+   "end": 1757.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In one case, we conceive of how the Greatest Name becomes manifest in the what? The divine names. That is one kind of relationship, namely, the relationship of the Greatest Name to the divine names.",
+   "terms": [
+    "ظهور الاسم الأعظم",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 1757.26,
+   "end": 1775.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the other case, we reverse the direction and consider the relationship of the names to which name? To the Greatest Name. These are two kinds of relationship, my brothers, not a single kind. Stay with me. Let me give you an example to make this clear.",
+   "terms": [
+    "الأسماء",
+    "الاسم الأعظم",
+    "نحوان من العلاقة"
+   ]
+  },
+  {
+   "start": 1775.26,
+   "end": 1799.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consider the concept of the human being. In one case, we conceive of the relationship of the concept of the human being—this species (naw'), this natural universal (al-kulli al-tabi'i)—to the individuals. In the other case, what do we conceive of? The relationship of the individuals to what? To the natural universal. Is this one relationship or two kinds of relationship? Two kinds of relationship, my brothers, not a single kind.",
+   "terms": [
+    "مفهوم الإنسان",
+    "النوع",
+    "الكلي الطبيعي",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 1799.26,
+   "end": 1817.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the divine names, sometimes we consider the relationship of the Greatest Name to them, and sometimes we consider the relationship of the names to what? To the Greatest Name. The first kind of relationship is the manifestation of unity in multiplicity (zuhur al-wahda fi al-kathra).",
+   "terms": [
+    "الأسماء الإلهية",
+    "الاسم الأعظم",
+    "ظهور الوحدة في الكثرة"
+   ]
+  },
+  {
+   "start": 1817.26,
+   "end": 1841.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This Greatest Divine Name becomes manifest where? In this name, and in this name, and in this name. Hence, God the Giver of Life (al-Muhyi), God the Bringer of Death (al-Mumit), God the Withholder (al-Qabid), God the Expander (al-Basit), God the Provider (al-Raziq). Thus, God is manifest where? In all of them.",
+   "terms": [
+    "المحيي",
+    "المميت",
+    "القابض",
+    "الباسط"
+   ]
+  },
+  {
+   "start": 1841.26,
+   "end": 1864.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, is the natural universal present in all the individuals or is it not? It is present. Is the human being present in Zayd, present in 'Amr, and present in Khalid? That is why you say, “Zayd is a human being. 'Amr is a human being. Khalid is a human being.” So the human being is present where? In all of them.",
+   "terms": [
+    "الكلي الطبيعي",
+    "الأفراد",
+    "الإنسان",
+    "زيد"
+   ]
+  },
+  {
+   "start": 1864.26,
+   "end": 1887.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is this relationship clear? We call it the relationship of the manifestation of unity in multiplicity. But what is the relationship of the names to the Greatest Name? It is not the relationship of the manifestation of unity in multiplicity. It is the relationship of the enfolding of multiplicity (intiwa' al-kathra) where? Within unity.",
+   "terms": [
+    "ظهور الوحدة في الكثرة",
+    "الاسم الأعظم",
+    "انطواء الكثرة",
+    "الوحدة"
+   ]
+  },
+  {
+   "start": 1887.26,
+   "end": 1905.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what does this enfolding mean? In other words, the Greatest Name possesses everything that the names possess, in an enfolded manner (al-laff), in a manner of simplicity (al-basata), in accordance with the principle that the simple reality (basit al-haqiqa) is all—what? All things.",
+   "terms": [
+    "الاسم الأعظم",
+    "اللف",
+    "البساطة",
+    "بسيط الحقيقة"
+   ]
+  },
+  {
+   "start": 1905.26,
+   "end": 1925.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why can you not say that Zayd…? Because humanity is not exhausted by whom? By Zayd. Yes, Zayd is truly a human being, but humanity is not Zayd alone. God is present in the name “the Provider,” but the Provider is not what? He is not God, glorified and exalted is He.",
+   "terms": [
+    "الإنسانية",
+    "زيد",
+    "الرازق",
+    "الله"
+   ]
+  },
+  {
+   "start": 1925.26,
+   "end": 1944.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, if you recall, we said previously that this is a kind of relationship involving distinction through encompassment (al-tamayuz al-ihati). That is, what encompasses is present with what is encompassed. But is what is encompassed present with what encompasses, or is it absent? It is absent. I wonder whether this relationship is clear.",
+   "terms": [
+    "التمايز الإحاطي",
+    "المحيط",
+    "المحاط"
+   ]
+  },
+  {
+   "start": 1944.26,
+   "end": 1967.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we have two kinds of relationship between the Greatest Name and what? The divine names. There is the relationship of the manifestation of unity in multiplicity, and the relationship of the enfolding of multiplicity where? Within unity.",
+   "terms": [
+    "الاسم الأعظم",
+    "الأسماء الإلهية",
+    "ظهور الوحدة في الكثرة",
+    "انطواء الكثرة"
+   ]
+  },
+  {
+   "start": 1967.26,
+   "end": 1988.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the discussion to which we referred. Now, we said that we have another rule. Does each of the divine names have a locus of manifestation (mazhar), or does it have none? Here the question arises, what is the relationship between the loci of manifestation of the divine names?",
+   "terms": [
+    "الأسماء الإلهية",
+    "مظهر",
+    "مظاهر الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 1988.26,
+   "end": 2012.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, in a word, is that the very same relationship that governed the divine names in relation to the Greatest Name, in both respects, governs the locus of manifestation of the Greatest Name in relation to the loci of manifestation of the names, in both what? In both relationships and in both respects.",
+   "terms": [
+    "الأسماء الإلهية",
+    "الاسم الأعظم",
+    "مظهر الاسم الأعظم",
+    "مظاهر الأسماء"
+   ]
+  },
+  {
+   "start": 2012.26,
+   "end": 2023.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? It means that the locus of manifestation of the Greatest Name becomes manifest in all the loci of manifestation in the manner of unity where? In multiplicity.",
+   "terms": [
+    "مظهر الاسم الأعظم",
+    "المظاهر",
+    "الوحدة",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 2023.26,
+   "end": 2032.26,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“And your spirits are among the spirits, your souls among the souls, your names among the names, and your bodies…”",
+   "terms": [
+    "أرواحكم",
+    "أنفسكم",
+    "أسماؤكم",
+    "أجسادكم"
+   ]
+  },
+  {
+   "start": 2032.26,
+   "end": 2053.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, it cannot possibly be otherwise. And what is the other aspect? The enfolding of all the loci of manifestation of the names within the manifestation of what? Within the manifestation of what? Within the manifestation of the Greatest Name.",
+   "terms": [
+    "انطواء",
+    "مظاهر الأسماء",
+    "مظهرية الاسم الأعظم"
+   ]
+  },
+  {
+   "start": 2053.26,
+   "end": 2073.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What supports what we have said—I want to make this the conclusion of my discussion, because a gathering in which 'Ali (God's peace be upon him) is mentioned will not be a cause of regret on the Day of Resurrection—what supports what we have said is the statement of the Commander of the Faithful, God's friend (wali Allah) throughout the lands. Page 142.",
+   "terms": [
+    "علي",
+    "يوم القيامة",
+    "أمير المؤمنين",
+    "ولي الله في الأرضين"
+   ]
+  },
+  {
+   "start": 2073.26,
+   "end": 2093.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God's friend throughout the lands, the Pole of those who profess divine unity (qutb al-muwahhidin), 'Ali ibn Abi Talib. Mind you, I am not quoting this from Rajab al-Bursi. These statements I am quoting are not from Rajab al-Bursi. Whom am I quoting? Shaykh Mahmud al-Qaysari. 'Ali ibn Abi Talib, in a sermon he delivered to the people, said,",
+   "terms": [
+    "قطب الموحدين",
+    "علي بن أبي طالب",
+    "رجب البرسي",
+    "محمود القيصري"
+   ]
+  },
+  {
+   "start": 2093.26,
+   "end": 2118.26,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I am the dot of the letter ba', the ba' of ‘In the name of God.’ I am the side of God (janb Allah) toward which you were remiss. I am the Pen (al-qalam), and I am the Preserved Tablet (al-lawh al-mahfuz). I am the Throne (al-'arsh), and I am the Footstool (al-kursi). I am the seven heavens and the earth.”",
+   "terms": [
+    "نقطة باء بسم الله",
+    "جنب الله",
+    "اللوح المحفوظ",
+    "العرش"
+   ]
+  },
+  {
+   "start": 2118.26,
+   "end": 2136.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, which aspect does this statement express? Does it express the first standpoint or the second? In other words, unity in multiplicity or multiplicity in unity? No, multiplicity in unity. Yes, it means, “All these things are I.” That is, where are all these things enfolded? They are enfolded within me.",
+   "terms": [
+    "الاعتبار الأول",
+    "الاعتبار الثاني",
+    "الوحدة في الكثرة",
+    "الكثرة في الوحدة"
+   ]
+  },
+  {
+   "start": 2136.26,
+   "end": 2156.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not mean, “I become manifest in the heavens,” or “Look at the heavens and you will see me.” No, no. “The heavens are I. The earth is”—what?—“I.” What does that mean is enfolded? All multiplicities are enfolded within this unity. Of course, these narrations (riwayat) are found in the books of both schools, but scattered throughout them, rather than gathered together in a single place.",
+   "terms": [
+    "السماوات",
+    "انطواء كل الكثرات",
+    "الروايات",
+    "كتب الفريقين"
+   ]
+  },
+  {
+   "start": 2156.26,
+   "end": 2177.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The principal discussion in this eighth chapter focuses on this issue. As you know, if we were to explain the station of the Perfect Human Being (al-insan al-kamil) to this extent on the basis of our theological discussions (kalam), many of those who expound it might well be accused of exaggeration (ghuluww).",
+   "terms": [
+    "الفصل الثامن",
+    "مقام الإنسان الكامل",
+    "مباحثنا الكلامية",
+    "الغلو"
+   ]
+  },
+  {
+   "start": 2177.26,
+   "end": 2203.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But on the principles of the gnostics ('urafa'), they regard this matter as self-evident. The locus of manifestation that is the Perfect Human Being becomes manifest in all the loci of manifestation and is thus present in them. And from the other side, what follows? Where are all these loci of manifestation enfolded? They are enfolded within that one.",
+   "terms": [
+    "مباني العرفاء",
+    "الإنسان الكامل",
+    "المظاهر",
+    "منطوية"
+   ]
+  },
+  {
+   "start": 2203.26,
+   "end": 2225.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, just this passage on page 143. The Shaykh said in his Futuhat, in explaining the station of the Pole (al-maqam al-qutbi), “When the Perfect Human Being whom God Most High has willed to be the Pole of the world (qutb al-'alam) and God's vicegerent (khalifat Allah) in the world reaches the elements, descending in the third journey”—which we shall discuss later—",
+   "terms": [
+    "الفتوحات",
+    "المقام القطبي",
+    "قطب العالم",
+    "خليفة الله"
+   ]
+  },
+  {
+   "start": 2225.26,
+   "end": 2248.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“he must witness every human individual who is to come into existence (wujud) until the Day of Resurrection. Even by virtue of that witnessing (shuhud), he does not merit the station of Poleship (maqam al-qutbiyya) until he knows their degrees.” Whose degrees? The degrees of these human individuals.",
+   "terms": [
+    "الوجود",
+    "الأفراد الإنسانية",
+    "الشهود",
+    "مقام القطبية"
+   ]
+  },
+  {
+   "start": 2248.26,
+   "end": 2258.26,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“Glory be to Him who ordered all things by His wisdom and perfected all that He made by”—what?—“His mercy.”",
+   "terms": [
+    "بحكمته",
+    "برحمته"
+   ]
+  },
+  {
+   "start": 2258.26,
+   "end": 2261.26,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, the detailed discussion will come in subsequent lessons.",
+   "terms": []
+  },
+  {
+   "start": 2261.26,
+   "end": 2297.89,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

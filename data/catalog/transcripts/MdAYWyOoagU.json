@@ -1,0 +1,1580 @@
+{
+ "id": "MdAYWyOoagU",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-30T14:47:30.458048Z",
+ "duration": 2476.78,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 717.2754985,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T14:47:30.458048Z",
+   "problem": null,
+   "segment_count": 35
+  },
+  {
+   "start": 717.2754985,
+   "end": 1434.5537530000001,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T14:47:30.458048Z",
+   "problem": null,
+   "segment_count": 36
+  },
+  {
+   "start": 1434.5537530000001,
+   "end": 2151.7506235,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T14:47:30.458048Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 2151.7506235,
+   "end": 2476.78,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T14:47:30.458048Z",
+   "problem": null,
+   "segment_count": 14
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. From Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 63.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 81.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Its quiddity (mahiyya) is necessarily different from the reality of knowledge ('ilm), for knowledge may be necessary in itself (wajib bi-l-dhat), as in the Real's knowledge, glorified is He, of His own Essence through His Essence” — or, reading dhatihi rather than dhatahu, “of His Essence through His Essence” — “and it may be an attribute involving a relation.”",
+   "terms": [
+    "الماهية",
+    "حقيقة العلم",
+    "واجبا بالذات",
+    "صفة ذات إضافة"
+   ]
+  },
+  {
+   "start": 81.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that this discussion concerns one of the most important questions relating to His knowledge, exalted is He, of things prior to bringing them into existence (ijad). It is perhaps one of the most difficult philosophical questions in this area.",
+   "terms": [
+    "علمه تعالى",
+    "الأشياء قبل الإيجاد",
+    "المسائل الحكمية"
+   ]
+  },
+  {
+   "start": 103.0,
+   "end": 127.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I have a study on the knowledge of the Real (al-Haqq), glorified and exalted is He. I ask God to grant me success in organizing and publishing it. It runs to approximately five hundred pages on the knowledge of the Real, covering all the questions. Of course, in the first volume of al-Tawhid, we discussed this over some hundred and fifty pages, a hundred pages. But that other study is very detailed indeed. I ask God to grant me success in publishing it.",
+   "terms": [
+    "علم الحق",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 127.0,
+   "end": 154.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this question, namely God's knowledge of things prior to bringing them into existence, some ancient philosophers, such as al-Malati, perhaps followed by some later philosophers, such as al-Tusi, held that His detailed knowledge ('ilm tafsili) of things prior to bringing them into existence comes solely through the presence of the First Intellect (al-'aql al-awwal) before Him.",
+   "terms": [
+    "الملطي",
+    "الطوسي",
+    "العقل الأول",
+    "قبل الإيجاد"
+   ]
+  },
+  {
+   "start": 154.0,
+   "end": 181.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, at the level of His Essence (maqam al-dhat), is there detailed knowledge or is there not? At the level of the Essence, prior to bringing things into existence, there is no detailed knowledge whatsoever. Hence, yesterday we mentioned that some philosophers spared themselves the trouble by saying that bringing things into existence requires no detailed knowledge prior to bringing them into existence. This is the position of those who advocate agency by assent (fa'iliyya bi-l-rida).",
+   "terms": [
+    "مقام الذات",
+    "العلم التفصيلي",
+    "الإيجاد",
+    "الفاعلية بالرضا"
+   ]
+  },
+  {
+   "start": 181.0,
+   "end": 207.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However, a number of philosophers, and indeed the prevalent view among philosophers, hold that there must be detailed knowledge of things prior to bringing them into existence for what to occur? For the bringing of things into existence to occur. Since they were unable to conceive of this knowledge at the level of the Essence, where did they locate it? Outside the Essence, through the first knowledge.",
+   "terms": [
+    "الحكماء",
+    "علم تفصيلي",
+    "مقام الذات",
+    "العلم الأول"
+   ]
+  },
+  {
+   "start": 207.0,
+   "end": 227.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what difficulty does their position entail here? This is the difficulty we pointed out yesterday. He says on page seventy-eight — turn with me to page seventy-eight, the third line — “And the assertion that it is impossible for His Essence, exalted is He...",
+   "terms": [
+    "المحذور",
+    "ذاته تعالى"
+   ]
+  },
+  {
+   "start": 227.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...and His knowledge, which is identical with His Essence, to be a locus for” what sort of things? “A multiplicity of things.” For these thinkers assumed that knowledge of what is other than oneself can only be what kind of knowledge? Representational knowledge ('ilm husuli).",
+   "terms": [
+    "عين ذاته",
+    "الأمور المتكثرة",
+    "العلم بالغير",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 269.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We pointed out this subtlety yesterday. We said that according to the prevalent view among the Peripatetic philosophers (al-mashsha'un), is knowledge of another representational knowledge or knowledge by presence ('ilm huduri)? Transcendent Philosophy (al-hikma al-muta'aliya) holds that knowledge by presence has three instances. The self's knowledge of itself, the self's knowledge of its effect, and the effect's knowledge of what? Of its cause.",
+   "terms": [
+    "المشائين",
+    "العلم الحضوري",
+    "الحكمة المتعالية",
+    "المعلول"
+   ]
+  },
+  {
+   "start": 269.0,
+   "end": 288.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers will recall this point from the discussion of intellect, the intellective subject, and the intelligible. There, in chapter — yes, in chapter eleven of Nihayat al-Hikma, page two hundred and fifty-nine, he says, “On knowledge by presence and the fact that it is not confined to a thing's knowledge of itself.”",
+   "terms": [
+    "العقل والعاقل والمعقول",
+    "نهاية الحكمة",
+    "العلم الحضوري"
+   ]
+  },
+  {
+   "start": 288.0,
+   "end": 308.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Is knowledge by presence confined to a thing's knowledge of itself, or does it encompass that knowledge as well as the cause's knowledge of its effect and the effect's knowledge of its cause? The Peripatetics adopted the first position.”",
+   "terms": [
+    "العلم الحضوري",
+    "العلة",
+    "المعلول",
+    "المشاؤون"
+   ]
+  },
+  {
+   "start": 308.0,
+   "end": 332.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, knowledge by presence is confined to what? To a thing's knowledge of itself. And which position did the Illuminationists (al-ishraqiyyun) adopt? The second. That is, knowledge by presence is not confined to the cause's knowledge of itself. It encompasses the cause's knowledge of itself and of its effect, and the effect's knowledge of what? Of its cause, though each according to its own capacity. Is that not so?",
+   "terms": [
+    "الإشراقيون",
+    "العلم الحضوري",
+    "العلة",
+    "المعلول"
+   ]
+  },
+  {
+   "start": 332.0,
+   "end": 349.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, on whose principles is he speaking here? On the principles of the Peripatetics. The Real's knowledge of His own Essence is knowledge by presence, and it is identical with His Essence. What kind of knowledge does He have of what is other than Himself? Representational knowledge.",
+   "terms": [
+    "مباني المشائين",
+    "علم الحق",
+    "علم حضوري",
+    "حصولي"
+   ]
+  },
+  {
+   "start": 349.0,
+   "end": 367.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is representational knowledge, that means there are forms (suwar) imprinted where? In the soul (nafs), or in the Essence. If there are many forms, what must consequently become multiple? The simple Essence itself must become multiple. I wonder, is that clear?",
+   "terms": [
+    "صور مرتسمة",
+    "النفس",
+    "الذات البسيطة",
+    "تكثر"
+   ]
+  },
+  {
+   "start": 367.0,
+   "end": 388.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, you see, this very objection also arises in the case of the First Intellect, because the First Intellect is immaterial (mujarrad). Is there representational knowledge among immaterial beings or is there not? That too is a matter for discussion. The important point, however, is that they removed detailed knowledge of things, of what is other than Himself, from what level? From the level of the Essence. Hence his expression, “to escape the untenable consequences that their position entails.” Good.",
+   "terms": [
+    "العقل الأول",
+    "المجردات",
+    "العلم الحصولي",
+    "مقام الذات"
+   ]
+  },
+  {
+   "start": 388.0,
+   "end": 409.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, is this argument sound or unsound? Yesterday we pointed to two arguments, two objections, or two demonstrations (burhan) advanced by al-Qaysari to refute the theory that His detailed knowledge of things prior to bringing them into existence comes through the First Intellect. It became clear that the first argument was unsound, and the second argument was what? Sound.",
+   "terms": [
+    "القيصري",
+    "برهانين",
+    "العقل الأول",
+    "قبل الإيجاد"
+   ]
+  },
+  {
+   "start": 409.0,
+   "end": 431.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The third argument. Pay close attention. In the third argument too, we have a syllogism (qiyas) of the second figure (al-shakl al-thani), arranged as follows. We say that the First Intellect has a quiddity. It is contingent (mumkin), and every contingent being has what? It has a quiddity.",
+   "terms": [
+    "قياس",
+    "الشكل الثاني",
+    "العقل الأول",
+    "ماهية"
+   ]
+  },
+  {
+   "start": 431.0,
+   "end": 450.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The First Intellect has what? It has a quiddity. And does knowledge have a quiddity or does it have no quiddity? According to the Peripatetics — keep your minds focused on what I am saying, so that you understand why, when I tell some students...",
+   "terms": [
+    "العقل الأول",
+    "ماهية",
+    "العلم",
+    "المشائين"
+   ]
+  },
+  {
+   "start": 450.0,
+   "end": 467.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "...that we covered these matters in al-Bidaya and covered them in al-Nihaya, quite a few of them get upset with me. Is that right or not, Shaykh Ali? Now this is a question from Bidayat al-Hikma. This is a question from Nihayat al-Hikma.",
+   "terms": [
+    "بداية الحكمة",
+    "نهاية الحكمة",
+    "شيخ علي"
+   ]
+  },
+  {
+   "start": 467.0,
+   "end": 487.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you have now at least studied al-Bidaya. Some of you yourselves teach al-Bidaya. Some of you teach what? Al-Nihaya. Yet this is a question at such a simple, elementary level by your standards, given that you have studied al-Asfar, you have studied al-Tamhid, and where are we studying now?",
+   "terms": [
+    "البداية",
+    "النهاية",
+    "أسفار",
+    "تمهيد"
+   ]
+  },
+  {
+   "start": 487.0,
+   "end": 504.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I mean, where are we now? We are not studying at the doctoral level in philosophy. We are studying above the doctoral level in philosophy. You have seen what this doctorate amounts to, haven't you? Now look at the level at which you are studying, something that even now cannot be organized into a formal program. In any event, my dear brothers...",
+   "terms": [
+    "دكتوراه الفلسفة"
+   ]
+  },
+  {
+   "start": 504.0,
+   "end": 528.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Peripatetics assume, or say, that 'ayn, lam, mim — this word denotes a concept (mafhum) — that this concept is one of the quidditative concepts (al-mafahim al-mahawiyya). What does that mean? It means it is like human being, like cattle, like the heavens, like the earth, like any one of the quiddities.",
+   "terms": [
+    "المشائين",
+    "عين لام ميم",
+    "المفاهيم الماهوية",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 528.0,
+   "end": 548.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what kind of quiddity is it? Substantial (jawhari) or accidental ('aradi)? Accidental. What kind of accident ('arad)? Quantity, where, when, or quality (kayf)? Quality. Which division of quality? Quality pertaining to disposition, to quantities, or a psychic quality (kayf nafsani)?",
+   "terms": [
+    "جوهري",
+    "عرضي",
+    "الكيف",
+    "كيف نفساني"
+   ]
+  },
+  {
+   "start": 548.0,
+   "end": 563.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence they said that knowledge is what kind of quality? A psychic quality. Is that clear? Whose view is this? Whose theory is this? The theory of the Peripatetics. We have finished with that.",
+   "terms": [
+    "العلم",
+    "كيف نفساني",
+    "المشائين"
+   ]
+  },
+  {
+   "start": 563.0,
+   "end": 581.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Transcendent Philosophy holds that the concept of knowledge — that is, these letters 'ayn, lam, mim, this word denoting a particular meaning — is this meaning a quidditative concept or a philosophical concept (mafhum falsafi)? A philosophical concept. What does a philosophical concept mean?",
+   "terms": [
+    "الحكمة المتعالية",
+    "مفهوم العلم",
+    "مفهوم ماهوي",
+    "مفهوم فلسفي"
+   ]
+  },
+  {
+   "start": 581.0,
+   "end": 601.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means something of the order of existence (wujud), contingency (imkan), necessity (darura), the constant, the changing, and so on, potentiality (quwwa) and actuality (fi'l). Are these quiddities or philosophical concepts? Well? On this basis, does it have a quiddity or does it have no quiddity?",
+   "terms": [
+    "وجود",
+    "إمكان",
+    "ضرورة",
+    "قوة وبالفعل"
+   ]
+  },
+  {
+   "start": 601.0,
+   "end": 616.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So the question was perfectly clear, my dear fellow. Does knowledge have a quiddity or does it have no quiddity? On the principles of the Peripatetics, it is one of the quiddities. On the principles of Transcendent Philosophy, it is a philosophical concept, and a philosophical concept has no quiddity.",
+   "terms": [
+    "العلم",
+    "الماهية",
+    "المشائين",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 616.0,
+   "end": 634.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the quiddity of necessity (wujub)? What is the quiddity of contingency? What? Does contingency have a quiddity or does it have no quiddity? You would say to me, “Sayyid, what bearing does that question have? The question itself is misconceived.” Yes, this contingent being — look, the brothers have something in mind, but they are not organizing the discussion properly.",
+   "terms": [
+    "الوجوب",
+    "الإمكان",
+    "الماهية",
+    "الممكن"
+   ]
+  },
+  {
+   "start": 634.0,
+   "end": 654.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, once knowledge is understood as a philosophical concept, it has instances (masadiq). Is that right or not? Some of its instances are necessary, neither substance (jawhar) nor what? Nor accident. Such as whose knowledge? Well? Such as the knowledge of the Necessary Being (al-Wajib).",
+   "terms": [
+    "مفهوم فلسفي",
+    "مصاديق",
+    "جوهر",
+    "علم الواجب"
+   ]
+  },
+  {
+   "start": 654.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Another question. Now, did we say that the term is univocal (mushtarak ma'nawi) or equivocal (mushtarak lafzi)? Well, naturally it is univocal. Once it is a philosophical concept, would it be equivocal or univocal? Univocal. On the principles of Transcendent Philosophy, it is univocal.",
+   "terms": [
+    "مشترك معنوي",
+    "مشترك لفظي",
+    "مفهوم فلسفي",
+    "الحكمة المتعالية"
+   ]
+  },
+  {
+   "start": 669.0,
+   "end": 691.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of its instances is necessary, neither substance nor accident, let alone a quality. Another instance of it is a substance. Such as what? Such as immaterial beings' knowledge of themselves. Does this knowledge exist or does it not exist? And is this a substance or an accident? A substance.",
+   "terms": [
+    "واجب",
+    "جوهر",
+    "عرض",
+    "علم المجردات بأنفسها"
+   ]
+  },
+  {
+   "start": 691.0,
+   "end": 717.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so on until we come to the instance that you and I possess, namely representational knowledge of things. Well? A substance? Is it necessary or contingent? Contingent. A substance or an accident? An accident. Which division of accident does it belong to? Quality. Which division of quality? Psychic quality.",
+   "terms": [
+    "العلم الحصولي",
+    "ممكن",
+    "عرض",
+    "كيف نفساني"
+   ]
+  },
+  {
+   "start": 717.28,
+   "end": 746.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Write this down somewhere, so that if I ask you this question two years from now, you do not tell me, “Sayyid, you never explained it.” Write it down and memorize it, my brothers. Rest assured, in philosophy, if you do not have these keys at your disposal, knowledge will elude you. Even if you spend a thousand years attending lectures, rest assured that you will never retain the foundational principles. You must have these keys. Now that this preliminary point is clear, let us turn to the matter under discussion.",
+   "terms": [
+    "الفلسفة",
+    "المباني",
+    "المفاتيح"
+   ]
+  },
+  {
+   "start": 746.28,
+   "end": 764.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The First Intellect (al-'aql al-awwal) — is it a quiddity (mahiyya) or is it not? Well? Well? Yes, it has a quiddity. It is contingent (mumkin) and has a quiddity. What is its quiddity? A substance (jawhar), an accident ('arad) — the important point is that it has a quiddity.",
+   "terms": [
+    "العقل الأول",
+    "الماهية",
+    "ممكن",
+    "جوهر"
+   ]
+  },
+  {
+   "start": 764.28,
+   "end": 783.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What about knowledge ('ilm)? Does it have a quiddity or does it not? The answer is that it has no quiddity. So we have a syllogism (qiyas) of the first figure. The First Intellect has a quiddity, and knowledge has no quiddity. Is knowledge, then, the First Intellect or is it not the First Intellect?",
+   "terms": [
+    "العلم",
+    "الماهية",
+    "القياس",
+    "الشكل الأول"
+   ]
+  },
+  {
+   "start": 783.28,
+   "end": 808.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you who say that the First Intellect is the Real's (al-Haqq) knowledge of things prior to bringing them into existence (ijad) — is your assertion sound or unsound? Unsound. Why? Because the First Intellect has a quiddity, whereas knowledge — does it have a quiddity or does it not? It has no quiddity.",
+   "terms": [
+    "العقل الأول",
+    "علم الحق",
+    "الإيجاد",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 808.28,
+   "end": 836.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, if the brothers recall, in Nihayat al-Hikma, in the first chapter on the categories (maqulat), he said, “It follows from this that any meaning that is found in more than one category...” Does it fall under a category or does it not? Well? It does not.",
+   "terms": [
+    "نهاية الحكمة",
+    "المقولات",
+    "المعنى"
+   ]
+  },
+  {
+   "start": 836.28,
+   "end": 856.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because if that meaning were to fall under a category, given that it is assumed to be found in more than one category, it would have what sort of genera (ajnas)? Multiple genera. He said, “For if it fell under that to which it applies, it would be classified under two genera.”",
+   "terms": [
+    "المقولة",
+    "مجنسا",
+    "أجناس",
+    "جنسين"
+   ]
+  },
+  {
+   "start": 856.28,
+   "end": 877.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now let us focus on knowledge. Does this meaning fall under a category or does it not? It does not. Why does it not fall under a category? Because if it fell under the category of quality (kayf), could it still be a substance or could it not? It could not, even though we find instances of knowledge that are substances.",
+   "terms": [
+    "العلم",
+    "المقولة",
+    "الكيف",
+    "الجوهر"
+   ]
+  },
+  {
+   "start": 877.28,
+   "end": 896.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it fell under the category of substance, could it still fall under the category of quality or could it not? It could not. Take the human being, for example. If the human being falls under the category of substance, can it still fall under the category of accident? That is, can accident be predicated of it by essential predication (haml dhati)? No, it cannot.",
+   "terms": [
+    "مقولة الجوهر",
+    "مقولة الكيف",
+    "العرض",
+    "حملا ذاتيا"
+   ]
+  },
+  {
+   "start": 896.28,
+   "end": 916.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowledge is a meaning found both in the contingent and in the Necessary (wajib), and within the contingent, in substance and in what else? In accident. Does it therefore fall under a category or does it not? In other words, is it a quidditative concept (mafhum mahawi) or a philosophical concept (mafhum falsafi)? Well? A philosophical concept. I wonder whether this is clear.",
+   "terms": [
+    "الممكن",
+    "الواجب",
+    "مفهوم ماهوي",
+    "مفهوم فلسفي"
+   ]
+  },
+  {
+   "start": 916.28,
+   "end": 937.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sadr al-Muta'allihin (may God Most High have mercy on him) also indicated this point very clearly in al-Asfar, volume six, page 285, which our master and teacher Shaykh Hasan-Zada also referred to in the marginal note. He said, “An instructive observation.”",
+   "terms": [
+    "صدر المتألهين",
+    "الأسفار",
+    "الشيخ حسن زاده",
+    "تعليم تنبيهي"
+   ]
+  },
+  {
+   "start": 937.28,
+   "end": 957.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among the things that alert you to the fact that a single reality (haqiqa) has degrees of existence (wujud), some natural, some psychic, some intellectual and some divine, is that there is no doubt that knowledge is a single reality.”",
+   "terms": [
+    "حقيقة واحدة",
+    "درجات في الوجود",
+    "نفساني",
+    "عقلي"
+   ]
+  },
+  {
+   "start": 957.28,
+   "end": 971.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It may be an accident, it may be a substance, and it may be something that lies outside” — outside what? — “both accident and substance.” Neither substance nor accident. It would be necessary. Understood? Come with me to the passage.",
+   "terms": [
+    "العرض",
+    "الجوهر",
+    "واجبا"
+   ]
+  },
+  {
+   "start": 971.28,
+   "end": 994.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “The quiddity of the First Intellect differs from the reality of knowledge.” He did not say, “from the quiddity of knowledge.” Look how precisely he speaks. He did not say, “The quiddity of the First Intellect differs from the quiddity of knowledge,” because does knowledge have a quiddity or does it not? It has no quiddity, because it is a philosophical concept and not a quidditative concept.",
+   "terms": [
+    "ماهية العقل الأول",
+    "حقيقة العلم",
+    "مفهوم فلسفي",
+    "مفهوم ماهوي"
+   ]
+  },
+  {
+   "start": 994.28,
+   "end": 1013.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It necessarily differs from the reality of knowledge.” This is the conclusion of the syllogism of the second figure that we indicated. Now how did he explain it? He said, “Because knowledge may be necessary in itself (wajib bi-l-dhat).” That is, it is a meaning found in more than what? More than one category.",
+   "terms": [
+    "حقيقة العلم",
+    "القياس",
+    "الشكل الثاني",
+    "واجبا بالذات"
+   ]
+  },
+  {
+   "start": 1013.28,
+   "end": 1036.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Because knowledge may be necessary in itself, as in the Real's knowledge, glorified is He, of His own essence through His essence. And it may be an attribute involving a relation (sifa dhat idafa),” as when something knows another. For knowledge of another is among the real attributes (sifat haqiqiyya) involving what? A relation. It relates to another and requires an object of knowledge (ma'lum).",
+   "terms": [
+    "علم الحق",
+    "صفة ذات إضافة",
+    "الصفات الحقيقية",
+    "معلوم"
+   ]
+  },
+  {
+   "start": 1036.28,
+   "end": 1055.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It may be an attribute involving a relation, and knowledge may be a pure relation (idafa mahda),” such as being a knower ('alimiyya). Well? Quiddity, by contrast, cannot conceivably exist both in the Necessary and in what else? In that which is other than the Necessary. Is that clear now?",
+   "terms": [
+    "صفة ذات إضافة",
+    "إضافة محضة",
+    "العالمية",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1055.28,
+   "end": 1076.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you say...” The objector comes back and says that you are drawing an analogy, but your analogy overlooks a relevant difference (qiyas ma'a al-fariq). For the Necessary Being's knowledge of His own essence is one thing, and the Necessary Being's knowledge of what is other than Himself is what? Something else. This is one thing and that is another.",
+   "terms": [
+    "المستشكل",
+    "القياس مع الفارق",
+    "علم الواجب بذاته",
+    "علم الواجب بغيره"
+   ]
+  },
+  {
+   "start": 1076.28,
+   "end": 1097.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His knowledge of His own essence is indeed one thing. But surely His knowledge of what is other than Himself is not the very same as His knowledge of His own essence. His knowledge of what? Of what is other than Himself is something else. So what objection could there be to His knowledge of His own essence being one reality and His knowledge of what is other than Himself being what? Another reality?",
+   "terms": [
+    "علمه بذاته",
+    "علمه بغيره",
+    "حقيقة أخرى"
+   ]
+  },
+  {
+   "start": 1097.28,
+   "end": 1117.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“If you say, ‘His knowledge of His own essence differs from His knowledge of the objects of His knowledge,’” or “of His effects (ma'lulat)” — both readings are correct — “and this second knowledge is what is called” what? “The First Intellect.” In other words, what objection could there be to one of them being different from the other?",
+   "terms": [
+    "معلوماته",
+    "معلولاته",
+    "العلم الثاني",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1117.28,
+   "end": 1141.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one reality and that is another. He says, “No, you have remembered one thing and overlooked many others.” For is the reality of knowledge equivocal (mushtarak lafzi) or univocal (mushtarak ma'nawi)? Univocal. If it were equivocal, then yes, this would be one reality and that another. But it is univocal. The difference is solely in respect of what? In respect of its instances (masadiq) alone.",
+   "terms": [
+    "حقيقة العلم",
+    "مشترك لفظي",
+    "مشترك معنوي",
+    "المصاديق"
+   ]
+  },
+  {
+   "start": 1141.28,
+   "end": 1162.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I reply that the reality of knowledge is one,” meaning that it is univocal, “and the difference between its individual instances is” what? “A matter of consideration (i'tibariyya).” What is meant by “a matter of consideration” is that the difference does not lie in the reality of knowledge itself. It is only in respect of its instances. “And the difference between its individual instances is” what? “A matter of consideration.”",
+   "terms": [
+    "حقيقة العلم",
+    "مشترك معنوي",
+    "اعتبارية",
+    "المصاديق"
+   ]
+  },
+  {
+   "start": 1162.28,
+   "end": 1181.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“For their difference” — the difference between the individual instances — “is according to the objects to which they relate (muta'allaqat), and not according to” what? “According to their reality. Thus it” — meaning the difference between the objects to which they relate — “does not undermine the unity of the reality of” what? The unity of the reality of knowledge.",
+   "terms": [
+    "اختلاف الأفراد",
+    "المتعلقات",
+    "الحقيقة",
+    "وحدة حقيقة العلم"
+   ]
+  },
+  {
+   "start": 1181.28,
+   "end": 1197.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this sentence that he has included here, although entirely correct and sound on the basis of the foundational principles, has no bearing on the discussion. “And the Real knows things...” This is a sound and explicit formulation of the principle that the Simple Reality (basit al-haqiqa) is all things.",
+   "terms": [
+    "المباني",
+    "الحق",
+    "بسيط الحقيقة كل الأشياء"
+   ]
+  },
+  {
+   "start": 1197.28,
+   "end": 1211.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the Real...” Collect these passages, so that tomorrow, when you want to write a dissertation on the Simple Reality, you will at least know how many times this expression occurs in Fusus al-Hikam or in the introduction.",
+   "terms": [
+    "بسيط الحقيقة",
+    "فصوص الحكم",
+    "المقدمة"
+   ]
+  },
+  {
+   "start": 1211.28,
+   "end": 1232.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the Real knows things through the very same thing through which He knows His own essence,” not through anything else. There is a debate among the eminent scholars as to whether His knowledge of His own essence is identical with His knowledge of things prior to bringing them into existence,",
+   "terms": [
+    "الحق",
+    "علمه بذاته",
+    "علمه بالأشياء",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 1232.28,
+   "end": 1255.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or whether His knowledge of His effects follows necessarily from His knowledge of His own essence. Which of the two is it? The prevalent view among the philosophers (hukama') is that whoever knows the cause ('illa) — what necessarily follows from knowledge of the cause? Knowledge of what? Of the effect (ma'lul).",
+   "terms": [
+    "معلولاته",
+    "الحكماء",
+    "العلة",
+    "المعلول"
+   ]
+  },
+  {
+   "start": 1255.28,
+   "end": 1272.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is this knowledge of the effect identical with knowledge of the cause, or is it a necessary consequence (lazim) of knowledge of the cause? A necessary consequence. Hence, what did they investigate? They raised a new question. They established that He knows what? His own essence. They said that this was one question.",
+   "terms": [
+    "العلم بالمعلول",
+    "العلم بالعلة",
+    "لازم",
+    "عالم بذاته"
+   ]
+  },
+  {
+   "start": 1272.28,
+   "end": 1292.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then they moved on to a second question. What is the proof of His knowledge of what is other than Himself prior to bringing it into existence? What did Sadr al-Muta'allihin do in al-Asfar? And likewise in al-Nihaya. He said, “The Simple Reality is” what? “All things.”",
+   "terms": [
+    "الإيجاد",
+    "صدر المتألهين",
+    "الأسفار",
+    "بسيط الحقيقة"
+   ]
+  },
+  {
+   "start": 1292.28,
+   "end": 1308.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So whoever knows His essence knows what? All things. Does His knowledge of things therefore follow necessarily from His knowledge of His own essence, or is His knowledge of His own essence identical with His knowledge of things? Well? Identical with His knowledge of things.",
+   "terms": [
+    "علمه بذاته",
+    "علمه بالأشياء",
+    "كل الأشياء"
+   ]
+  },
+  {
+   "start": 1308.28,
+   "end": 1324.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether that is clear. This alludes to that principle, namely the principle that the Simple Reality is what? All things. Of course, whether the philosophers accept this assertion or do not accept it is none of our concern here. Now, here there seems to be an objection. Pay close attention to it.",
+   "terms": [
+    "القاعدة",
+    "بسيط الحقيقة",
+    "الحكماء",
+    "إشكال"
+   ]
+  },
+  {
+   "start": 1324.28,
+   "end": 1341.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And its being...” Knowledge. The pronoun refers back to knowledge. This seems to be another objection intended to demonstrate that knowledge, meaning God's knowledge of things prior to bringing them into existence, cannot be what? The First Intellect. Pay attention. How so?",
+   "terms": [
+    "العلم",
+    "علم الله بالأشياء",
+    "الإيجاد",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 1341.28,
+   "end": 1359.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the fact that knowledge is an attribute involving a relation, or a pure relation in certain cases, as we have indicated...” His knowledge of things — well, what is it?",
+   "terms": [
+    "العلم",
+    "صفة ذات إضافة",
+    "إضافة محضة",
+    "علمه بالأشياء"
+   ]
+  },
+  {
+   "start": 1359.28,
+   "end": 1376.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it of the same kind as His knowledge of His own essence? No. His knowledge of things means that it relates to what? It relates to things. It has an object of knowledge distinct from the knowledge itself. “And the fact that knowledge is an attribute involving a relation, or a pure relation in certain cases,",
+   "terms": [
+    "علمه بذاته",
+    "علمه بالأشياء",
+    "معلوم",
+    "إضافة محضة"
+   ]
+  },
+  {
+   "start": 1376.28,
+   "end": 1390.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is incompatible with knowledge” — meaning the Real's knowledge of things prior to bringing them into existence — “being identical with the First Intellect.” Why? Again, a syllogism of the second figure. Why?",
+   "terms": [
+    "علم الحق",
+    "الإيجاد",
+    "العقل الأول",
+    "الشكل الثاني"
+   ]
+  },
+  {
+   "start": 1390.28,
+   "end": 1412.28,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Because the First Intellect is a substance, and knowledge is an accident. It is therefore inconceivable that knowledge should be what? Well? That it should be the Intellect. The First Intellect is a substance, and knowledge is an accident. So the First Intellect cannot be what? Knowledge.",
+   "terms": [
+    "العقل الأول",
+    "جوهر",
+    "العلم",
+    "عرض"
+   ]
+  },
+  {
+   "start": 1412.28,
+   "end": 1434.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “It is incompatible with knowledge” — meaning His knowledge of things prior to bringing them into existence — “being identical with the First Intellect.” Why? “Because the former” — what does that mean? It means the attribute involving a relation or the other alternative — “because the former is an accident, and the latter” — meaning the First Intellect — is what?",
+   "terms": [
+    "العقل الأول",
+    "صفة ذات إضافة",
+    "عرضا",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 1434.55,
+   "end": 1452.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A substance (jawhar). Remove this comma. There is no need for a comma before “the latter.” “Because the former is an accident ('arad) and the latter” is what? “A substance.” Now there is a point to discuss here. Pay close attention.",
+   "terms": [
+    "جوهر",
+    "عرض"
+   ]
+  },
+  {
+   "start": 1452.55,
+   "end": 1472.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This phrase, “And its being a substance,” appears to introduce an objection. To whom is the objection being addressed? To al-Qaysari. One says, “How can you say that knowledge is an accident when you yourself explicitly stated earlier that knowledge is a substance?” Stay with me.",
+   "terms": [
+    "القيصري",
+    "العلم",
+    "عرض",
+    "جوهر"
+   ]
+  },
+  {
+   "start": 1472.55,
+   "end": 1495.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What did he just say? He said that knowledge is an accident. And the Intellect ('aql) is what? A substance. The objection is, “How can you say that knowledge is an accident when you previously said that knowledge was what? Well? A substance.” Now, if knowledge is a substance and the Intellect is a substance, is there still a problem or is there no problem? There is no problem.",
+   "terms": [
+    "العلم",
+    "العقل",
+    "الجوهر",
+    "العرض"
+   ]
+  },
+  {
+   "start": 1495.55,
+   "end": 1511.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does the problem arise? If we suppose that knowledge is an accident and the Intellect is what? A substance. But if knowledge is a substance and the Intellect is also a substance, is it then possible for the Intellect to be knowledge or is it impossible? Yes, it is possible.",
+   "terms": [
+    "العلم",
+    "العقل",
+    "عرض",
+    "جوهر"
+   ]
+  },
+  {
+   "start": 1511.55,
+   "end": 1530.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And its being…” The pronoun in “its being” refers to knowledge, mind you, not to the Intellect. Stay with me. Never mind the marginal glosses. In my understanding, there is a great deal of confusion in the glosses here. I do not know who this poor glossator is. “And its being a substance,” meaning knowledge being a substance.",
+   "terms": [
+    "العلم",
+    "العقل",
+    "الحواشي",
+    "المحشي"
+   ]
+  },
+  {
+   "start": 1530.55,
+   "end": 1558.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And its being one of the substances, as previously stated.” Where was that stated? Turn with me to page fifty-nine, the third line of page fifty-nine. He said, “Life, knowledge and power” are what? “Accidents in one respect and substances” in what respect? “In another respect.”",
+   "terms": [
+    "الحياة",
+    "العلم",
+    "القدرة",
+    "جواهر"
+   ]
+  },
+  {
+   "start": 1558.55,
+   "end": 1579.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what does knowledge turn out to be? Well? He mentions life, knowledge and power there in the third line. In the fifth line he says, “For these realities,” meaning life, knowledge and power, “are accidents in one respect.” And what does he say in the sixth line? “And substances in another respect.”",
+   "terms": [
+    "الحياة",
+    "العلم",
+    "القدرة",
+    "الحقائق"
+   ]
+  },
+  {
+   "start": 1579.55,
+   "end": 1600.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As in the case of immaterial beings (mujarradat).” And the Intellect is one of the immaterial beings. So knowledge would be what? A substance. Why, then, did you say that knowledge was an accident? If, in your view, knowledge is a substance and the First Intellect (al-'aql al-awwal) is a substance, what objection could there be to His knowledge being what? The First Intellect.",
+   "terms": [
+    "المجردات",
+    "العقل الأول",
+    "العلم",
+    "جوهر"
+   ]
+  },
+  {
+   "start": 1600.55,
+   "end": 1616.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether the objection is clear. Unfortunately, these gentlemen, my dear fellow, are very wide of the mark. Look at the gloss. See what is in the gloss. Yes. These glosses are all over the place. I do not know where they came from to end up here. In any case…",
+   "terms": [
+    "الإشكال",
+    "الحاشية"
+   ]
+  },
+  {
+   "start": 1616.55,
+   "end": 1636.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “And its being,” meaning knowledge being, “one of the substances.” And rest assured, my dear fellow, I went and spent an hour listening to both the recording of Aqa Jawadi and the recording of whom? In particular, Aqa Hasanzada, who examines these matters very closely.",
+   "terms": [
+    "العلم",
+    "الجواهر",
+    "آقاي جوادي",
+    "آقاي حسن زاده"
+   ]
+  },
+  {
+   "start": 1636.55,
+   "end": 1654.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wanted to see what he took the pronoun in “its being” to refer to. He took it to refer to the First Intellect, my dear fellow, and the problem remains unresolved. Yet what does the pronoun refer to? It refers to knowledge, not to the First Intellect. “And its being,” that is, knowledge, “one of the substances in our view.” That is correct, in our view.",
+   "terms": [
+    "الضمير",
+    "العقل الأول",
+    "العلم",
+    "الجواهر"
+   ]
+  },
+  {
+   "start": 1654.55,
+   "end": 1678.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As previously stated.” Where was that stated? Here on page fifty-nine. “Is solely because the divine identity (al-huwiyya al-ilahiyya) permeates them.” Now why this expression? God willing, in our discussions of substance and accident, we shall see that these people believe that God is the substance and everything other than Him is dependent upon Him. So it is what? An accident.",
+   "terms": [
+    "الهوية الإلهية",
+    "السريان",
+    "الجوهر",
+    "العرض"
+   ]
+  },
+  {
+   "start": 1678.55,
+   "end": 1699.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, if the Intellect is an accident and knowledge is an accident, the problem is resolved that way too. So why do you have a problem? He says, “Ah, because we believe that this is a substance owing to the permeation of the individual identity.” For there is individual unity (wahda shakhsiyya). Given individual unity, do all the attributes extend throughout the modes (shu'un) or do they not? Yes, they are present in the modes.",
+   "terms": [
+    "الهوية الشخصية",
+    "الوحدة الشخصية",
+    "الصفات",
+    "الشؤون"
+   ]
+  },
+  {
+   "start": 1699.55,
+   "end": 1717.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Because the divine identity permeates them,” that is, the substances. “But this is not the case according to the philosophers (hukama').” Is this position that we have adopted also the position of the philosophers? No.",
+   "terms": [
+    "الهوية الإلهية",
+    "الجواهر",
+    "الحكماء",
+    "المبنى"
+   ]
+  },
+  {
+   "start": 1717.55,
+   "end": 1737.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now what does Shaykh Hasanzada say? He says, “That is, according to the philosophers. That is to say, knowledge does not have this meaning according to the philosophers. Rather, in their view, His knowledge of things consists in the existence of the Intellect without qualification.” That is not the issue here. Pay attention. “And I say that the use of the plural pronoun in ‘according to them’ is either a slip of al-Qaysari's pen or a scribal corruption.”",
+   "terms": [
+    "الشيخ حسن زاده",
+    "الحكماء",
+    "القيصري",
+    "تصحيف النساخ"
+   ]
+  },
+  {
+   "start": 1737.55,
+   "end": 1756.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He is not talking about some of the ancients. What is he talking about? This position of mystical gnosis ('irfan) that he has established. Well, that is not how it is according to the philosophers. I wonder whether the point is clear. He says, “And this is not the case according to them. So it cannot be…” What cannot be? Knowledge or the Intellect? Knowledge!",
+   "terms": [
+    "الأقدمين",
+    "المبنى العرفاني",
+    "الحكماء",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1756.55,
+   "end": 1777.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So knowledge cannot be” what? “A substance.” Read the gloss. “Rather, without qualification, His knowledge of things consists in the existence of the Intellect.” What does that have to do with the matter at hand? What connection does this sentence have with it at all? That is why I am certain that these numbers, in a great many places, have been what? Transposed. Otherwise, this gloss certainly has no connection with what?",
+   "terms": [
+    "العلم",
+    "جوهر",
+    "الحاشية",
+    "وجود العقل"
+   ]
+  },
+  {
+   "start": 1777.55,
+   "end": 1800.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It has no connection with this passage. Well, now for the answer. How much time do we have? Fine. The answer. You said, “You called them substances there. Why don't you call them substances here?” He says, “You have remembered one thing and overlooked others.” There we were discussing the Intellect's knowledge of itself. Here we are discussing the Intellect's knowledge of what? Of things.",
+   "terms": [
+    "الجواهر",
+    "علم العقل",
+    "ذاته",
+    "الأشياء"
+   ]
+  },
+  {
+   "start": 1800.55,
+   "end": 1817.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the case of the Real's (al-Haqq) knowledge of Himself, it is a substance. But in the case of His knowledge of what is other than Himself, what is it? Well? An accident. Come back with me to which page? Well? Page fifty-nine once again. He says…",
+   "terms": [
+    "الحق",
+    "علم الحق بذاته",
+    "جوهر",
+    "عرض"
+   ]
+  },
+  {
+   "start": 1817.55,
+   "end": 1837.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And substances in another respect, as in the case of immaterial beings, since their knowledge of themselves is identical with their very selves in one respect.” So what was the discussion about there? Well? The knowledge that substances, that intellects, have of themselves.",
+   "terms": [
+    "الجواهر",
+    "المجردات",
+    "العقول",
+    "ذواتها"
+   ]
+  },
+  {
+   "start": 1837.55,
+   "end": 1854.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what about here? Is it about the intellects' knowledge of themselves or the intellects' knowledge of what is other than themselves? So there is a considerable difference between the two cases. That makes two. And another objection. Whether it is the third or has become the fourth does not matter. Another objection. He says…",
+   "terms": [
+    "العقول",
+    "علم العقول بذواتها",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 1854.55,
+   "end": 1875.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once we have accepted this principle, stay with me, once we have accepted this principle, namely that these attributes are essential attributes (sifat dhatiyya), what does that mean? Are knowledge and power names of the Essence (asma' al-dhat), names of attributes or names of acts? These are names of the Essence. If they are names of the Essence and perfections of the Essence…",
+   "terms": [
+    "صفات ذاتية",
+    "أسماء الذات",
+    "أسماء الصفات",
+    "أسماء الأفعال"
+   ]
+  },
+  {
+   "start": 1875.55,
+   "end": 1899.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, by the principle that like things are subject to the same judgment as regards what is and is not possible for them, must the judgments applicable to them be the same or different? Well? Once we have accepted that knowledge, power, hearing, sight and so on are what? Among the perfections of the Essence. Are they then alike or different in the judgments applicable to them?",
+   "terms": [
+    "حكم الأمثال",
+    "العلم",
+    "القدرة",
+    "كمالات الذات"
+   ]
+  },
+  {
+   "start": 1899.55,
+   "end": 1919.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Alike. Yet what you say entails that they differ in the judgments applicable to them. Why? He says, “Because we ask you, has it emerged that His knowledge of things is through His own Essence or through the mediation of the First Intellect?” Through the mediation of the First Intellect. Is His power over things through His own Essence or through the mediation of the First Intellect?",
+   "terms": [
+    "الأحكام",
+    "العقل الأول",
+    "العلم",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 1919.55,
+   "end": 1939.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have two alternatives. Either you say that it is through His own Essence, in which case the essential judgments differ. Or you say that the judgments applicable to them are the same, in which case, just as His knowledge is through the Intellect, His power must also be through what? Through the Intellect.",
+   "terms": [
+    "الأحكام الذاتية",
+    "العلم",
+    "القدرة",
+    "العقل"
+   ]
+  },
+  {
+   "start": 1939.55,
+   "end": 1959.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So to make His knowledge of things come through the Intellect, to the exclusion of His power, is to give preference how? Without a determining ground (tarjih bila murajjih). That is why he said, “Just as He knows things, so too He has power.” That is to say, this is one of the attributes, a name among which names? Among the names of the Essence.",
+   "terms": [
+    "الترجيح بلا مرجح",
+    "العلم",
+    "القدرة",
+    "أسماء الذات"
+   ]
+  },
+  {
+   "start": 1959.55,
+   "end": 1981.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So its being,” meaning the First Intellect, “so its constituting His knowledge,” that is, making the First Intellect the very knowledge of the Real, to the exclusion of the Real's power, entails what? Well? Giving preference without a determining ground. “Giving preference without a determining ground.” A comma.",
+   "terms": [
+    "العقل الأول",
+    "علم الحق",
+    "قدرة الحق",
+    "الترجيح بلا مرجح"
+   ]
+  },
+  {
+   "start": 1981.55,
+   "end": 2000.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, it entails giving preference to the less compelling alternative over the more compelling one.” Now, between you and God, are these people versed in philosophy or are they not? Well? My dear fellow, they have an excellent grasp of the foundations of philosophy. They have written on mystical gnosis.",
+   "terms": [
+    "ترجيح المرجوح على الراجح",
+    "الفلسفة",
+    "المباني الفلسفية",
+    "العرفان"
+   ]
+  },
+  {
+   "start": 2000.55,
+   "end": 2020.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“By God, we want to study mystical gnosis. We have no need of philosophy.” What does that mean? Half of mystical gnosis, three-quarters of mystical gnosis, is what? Philosophy! “Indeed, the reverse would be more appropriate.” That is, we ought to make His power operate through the Intellect, rather than make His knowledge operate through what? Through the Intellect. Why?",
+   "terms": [
+    "العرفان",
+    "الفلسفة",
+    "القدرة",
+    "العقل"
+   ]
+  },
+  {
+   "start": 2020.55,
+   "end": 2039.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Because His power encompasses everything, whereas His knowledge does not.” The problem lies with power, not with knowledge. Why? He says, because God has power over everything. Does that mean He has power only over universals (kulliyyat), or over both universals and particulars (juz'iyyat)?",
+   "terms": [
+    "القدرة",
+    "العلم",
+    "الكليات",
+    "الجزئيات"
+   ]
+  },
+  {
+   "start": 2039.55,
+   "end": 2055.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for His knowledge of things, does it extend only to universals or to both universals and particulars? You say that these people hold that He knows universal things to the exclusion of what? To the exclusion of particulars. So if there is a difficulty, is it a difficulty with power or a difficulty with knowledge? Well?",
+   "terms": [
+    "العلم",
+    "الكليات",
+    "الجزئيات",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 2055.55,
+   "end": 2074.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The difficulty lies with power because it encompasses both the universal and the particular, unlike knowledge, which is confined to what? To the universal. There is no problem with knowledge. Where is the problem? With power. So they ought to have reversed it and said that His power is through the First Intellect, rather than that His knowledge is through what? Through the First Intellect.",
+   "terms": [
+    "القدرة",
+    "الكلي",
+    "الجزئي",
+    "العقل الأول"
+   ]
+  },
+  {
+   "start": 2074.55,
+   "end": 2094.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Indeed, the reverse would be more appropriate.” Why? “Because His power encompasses everything subsequent to Him,” as he says, “both particulars and universals.” Gloss number nine. Reflect on that. “Everything subsequent to Him, in their view,” meaning in the view of the philosophers, “to the exclusion of His knowledge.”",
+   "terms": [
+    "القدرة",
+    "الجزئيات",
+    "الكليات",
+    "الحكماء"
+   ]
+  },
+  {
+   "start": 2094.55,
+   "end": 2112.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For does it encompass everything subsequent to Him or does it not? Read the gloss. What connection does this sentence have with what precedes it? I do not know. That is why, my dear brothers, once again, perhaps for the fifth or tenth time, I am telling you about these glosses…",
+   "terms": [
+    "الحاشية",
+    "الحواشي"
+   ]
+  },
+  {
+   "start": 2112.55,
+   "end": 2129.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not take them on trust and then come along tomorrow and say, “Who says so? The shaykh wrote all these glosses.” I am certain that many of these numbers are where? In their proper places or out of place? Out of place. What has happened, then? Things have been moved forward and backward, and God knows best. Is that clear now? So what is the objection?",
+   "terms": [
+    "الحواشي",
+    "التقديم والتأخير",
+    "الإشكال"
+   ]
+  },
+  {
+   "start": 2129.55,
+   "end": 2144.55,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “Because His power encompasses everything subsequent to Him, in their view,” meaning that it encompasses universals and particulars, to the exclusion of what? “To the exclusion of His knowledge,” for it is what? Well? For it is confined to universals.",
+   "terms": [
+    "القدرة",
+    "العلم",
+    "الكليات",
+    "الجزئيات"
+   ]
+  },
+  {
+   "start": 2144.55,
+   "end": 2151.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now I want to pause briefly here with the brothers. “Furthermore, the assertion that the Intellect is identical with His knowledge, exalted is He, invalidates…” Leave that aside.",
+   "terms": [
+    "العقل",
+    "علمه تعالى"
+   ]
+  },
+  {
+   "start": 2151.75,
+   "end": 2169.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I want to pause here for a little while, even if it delays us somewhat, because it is very useful for us to dwell on this. Let me state the subject of the discussion. This proposition concerning God, glorified and exalted is He, is well known in their writings and is attributed to the Peripatetics (al-Mashsha'in). On the basis of the principle that the Simple Reality (basit al-haqiqa) is all things,",
+   "terms": [
+    "المشائين",
+    "بسيط الحقيقة",
+    "كل الأشياء"
+   ]
+  },
+  {
+   "start": 2169.75,
+   "end": 2193.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the Real (al-Haqq), glorified and exalted is He, just as He knows universals (kulliyyat) as universals, knows particulars (juz'iyyat) as what? As particulars. He knows them all. For the Simple Reality is what? All things! All things. Is there anything, then, that falls outside the scope of all things or not? Whether universal or particular, the Simple Reality is what? All things.",
+   "terms": [
+    "الحق",
+    "الكليات",
+    "الجزئيات",
+    "بسيط الحقيقة"
+   ]
+  },
+  {
+   "start": 2193.75,
+   "end": 2211.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And does He know His own essence (dhat), or does He not know His own essence? Some theologians (mutakallimun), admittedly, denied that He knows His own essence. They said that knowledge requires two parties, a knower and an object of knowledge. If we say that God knows His own essence, it follows that the one is two. So they denied that He knows His own essence. That is another discussion, which we addressed in our treatment of divine unity (tawhid) and answered.",
+   "terms": [
+    "المتكلمين",
+    "العلم",
+    "عالم ومعلوم",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 2211.75,
+   "end": 2233.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "His knowledge of His own essence is His knowledge of what? Of all things, universal and particular. Yet the position attributed to them and widely reported in their writings, and one of the objections raised against the philosophers (hukama'), is that they say God knows universals but not what?",
+   "terms": [
+    "علمه بذاته",
+    "الحكماء",
+    "الكليات",
+    "الجزئيات"
+   ]
+  },
+  {
+   "start": 2233.75,
+   "end": 2251.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Particulars. Read the issues that al-Ghazali wrote about in objection to the philosophers. What was one of his objections, on the strength of which he declared the philosophers unbelievers (takfir)? Which issue was it? The issue of their denying the Real's knowledge of what? Of particulars.",
+   "terms": [
+    "الغزالي",
+    "الفلاسفة",
+    "علم الحق",
+    "الجزئيات"
+   ]
+  },
+  {
+   "start": 2251.75,
+   "end": 2276.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, too, the wording is clear. He says, “To the exclusion of His knowledge.” In other words, he too is following what line of thinking? The position attributed to the philosophers, namely, that they deny the Real's knowledge of things prior to bringing them into existence (ijad). Does His detailed knowledge ('ilm tafsili) of particulars prior to bringing them into existence exist or not? Well? It does not exist.",
+   "terms": [
+    "دون علمه",
+    "الحكماء",
+    "الإيجاد",
+    "علمه التفصيلي"
+   ]
+  },
+  {
+   "start": 2276.75,
+   "end": 2300.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, is this attribution accurate or inaccurate, my brothers? The answer is that, very regrettably, owing to a lack of precision on the part of many authors or those who consult these books, they have imagined that the philosophers maintain that the Real, glorified and exalted is He, does not know particulars. What alone does He know? Universals.",
+   "terms": [
+    "الحكماء",
+    "الحق",
+    "الجزئيات",
+    "الكليات"
+   ]
+  },
+  {
+   "start": 2300.75,
+   "end": 2325.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, in a word, is that the philosophers, without exception, are unanimous that God knows both universals and particulars together. This is expressly stated by the Shaykh in the Ilahiyyat of al-Shifa'. After making this statement, he says,",
+   "terms": [
+    "الحكماء",
+    "الكليات",
+    "الجزئيات",
+    "إلهيات الشفاء"
+   ]
+  },
+  {
+   "start": 2325.75,
+   "end": 2328.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Not even the weight of an atom on earth escapes His knowledge.” [Yunus 10:61]",
+   "terms": [
+    "مثقال ذرة"
+   ]
+  },
+  {
+   "start": 2328.75,
+   "end": 2346.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He adduces this very verse as evidence. What, then, did these people say that gave rise to this misconception? The answer is that the Peripatetics generally say, “He knows particulars in a universal manner ('ala wajh kulli).”",
+   "terms": [
+    "المشائين",
+    "الجزئيات",
+    "على وجه كلي"
+   ]
+  },
+  {
+   "start": 2346.75,
+   "end": 2371.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And as soon as these people heard “in a universal manner,” what did they take it to mean? That He knows the particular or that He does not know the particular? That He does not know the particular. I wonder whether it is clear where the objection arose. These people say that He knows particulars inasmuch as they are particular or inasmuch as they are universal? Well? Inasmuch as they are universal.",
+   "terms": [
+    "على وجه كلي",
+    "الجزئي",
+    "الجزئيات",
+    "كلي"
+   ]
+  },
+  {
+   "start": 2371.75,
+   "end": 2392.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why al-Qaysari subsequently says, on the facing page, page seventy-seven, lines seven and eight, “It follows that He would have no knowledge of the particular features of their states insofar as they are particular.” He says that this is one of the necessary implications of what? Of the statements of the philosophers.",
+   "terms": [
+    "القيصري",
+    "جزئيات أحوالها",
+    "لوازم",
+    "الحكماء"
+   ]
+  },
+  {
+   "start": 2392.75,
+   "end": 2406.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we shall see whether this is what they mean by “He knows things, or particulars, in a universal manner.” Is this statement itself sound or unsound? The discussion of that is forthcoming. And praise be to God.",
+   "terms": [
+    "الجزئيات",
+    "على وجه كلي"
+   ]
+  },
+  {
+   "start": 2406.75,
+   "end": 2476.78,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

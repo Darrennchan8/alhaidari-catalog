@@ -1,0 +1,1969 @@
+{
+ "id": "vQ54Ns_TRAI",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-30T11:20:50.171612Z",
+ "duration": 2696.72,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 723.0126534999999,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T11:20:50.171612Z",
+   "problem": null,
+   "segment_count": 42
+  },
+  {
+   "start": 723.0126534999999,
+   "end": 1444.590238,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T11:20:50.171612Z",
+   "problem": null,
+   "segment_count": 44
+  },
+  {
+   "start": 1444.590238,
+   "end": 2166.363254,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T11:20:50.171612Z",
+   "problem": null,
+   "segment_count": 44
+  },
+  {
+   "start": 2166.363254,
+   "end": 2696.72,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-30T11:20:50.171612Z",
+   "problem": null,
+   "segment_count": 29
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 59.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 59.0,
+   "end": 64.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 80.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Among the Names (asma') are those that are the keys to the unseen (ghayb), which none knows save Him and those among the spiritual poles (aqtab) and the perfected ones (kummal) to whom the Real (al-Haqq) has disclosed Himself in His essential identity (huwiyya dhatiyya).” God Most High says,",
+   "terms": [
+    "مفاتيح الغيب",
+    "الهوية الذاتية",
+    "الأقطاب",
+    "الكمل"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 89.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The Knower of the unseen, He reveals His unseen to no one, except a messenger whom He approves.” [al-Jinn 72:26–27]",
+   "terms": [
+    "عالم الغيب",
+    "ارتضى",
+    "رسول"
+   ]
+  },
+  {
+   "start": 89.0,
+   "end": 95.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Prophet (peace be upon him and his family) alluded to this in his supplication when he said,",
+   "terms": [
+    "النبي",
+    "دعائه"
+   ]
+  },
+  {
+   "start": 95.0,
+   "end": 103.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“Or which You have reserved for Yourself in Your knowledge of the unseen.”",
+   "terms": [
+    "استأثرت به",
+    "علم غيبك"
+   ]
+  },
+  {
+   "start": 103.0,
+   "end": 128.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday we said that these determinations (ta'ayyunat) are sometimes determinations that point to a Name or to an unseen reality that has no locus of manifestation (mazhar), or that has a locus of manifestation reserved exclusively for God, just as the Name itself is what? Reserved exclusively for Him (musta'thar).",
+   "terms": [
+    "التعينات",
+    "غيب",
+    "مظهر",
+    "مستأثر"
+   ]
+  },
+  {
+   "start": 128.0,
+   "end": 150.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This depends on the disagreement we mentioned yesterday. Fundamentally, does a Name reserved exclusively for God (al-ism al-musta'thar) mean one that has no locus of manifestation and no effect in the world of concrete entities ('alam al-a'yan)?",
+   "terms": [
+    "الاسم المستأثر",
+    "مظهر",
+    "أثر",
+    "عالم الأعيان"
+   ]
+  },
+  {
+   "start": 150.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or does a Name reserved exclusively for God mean one that does have an effect, but by virtue of the correspondence in nature (musanakha) between that which produces an effect and the effect itself, between the Name and its locus of manifestation, between the Name and its effect, just as the Name is reserved exclusively for Him, what about the effect? The effect is likewise reserved exclusively for Him.",
+   "terms": [
+    "الاسم المستأثر",
+    "المسانخة",
+    "المؤثر والأثر",
+    "الاسم والمظهر"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 199.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why yesterday we read the words of Sayyid al-Tabataba'i (may God sanctify his soul). He said that these Names cannot be captured by a concept (mafhum). In other words, you may describe them as being among the rational impossibilities (mumtani'at 'aqliyya). Rational impossibilities are of two kinds.",
+   "terms": [
+    "السيد الطباطبائي",
+    "مفهوم",
+    "الممتنعات العقلية"
+   ]
+  },
+  {
+   "start": 199.0,
+   "end": 215.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a rational impossibility such as a partner to the Creator. Then there is a rational impossibility in the sense of whether reason ('aql) is capable of apprehending it or incapable of doing so. What is meant by rational impossibility in mystical gnosis ('irfan) is this second sense, not the first.",
+   "terms": [
+    "شريك الباري",
+    "العقل",
+    "الممتنع العقلي",
+    "العرفان"
+   ]
+  },
+  {
+   "start": 215.0,
+   "end": 241.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is said in philosophy? That a partner to the Creator is rationally impossible. What does rationally impossible mean? It is something like a negative proposition in which the predicate is absent, not one in which the subject is absent. That is a rough analogy. In other words, reason apprehends it, but does it judge that it has an actual instance (misdaq) or that it has none? It has none, as in the case of a partner to the Creator. That is rational impossibility.",
+   "terms": [
+    "شريك الباري",
+    "السالبة بانتفاء المحمول",
+    "السالبة بانتفاء الموضوع",
+    "مصداق"
+   ]
+  },
+  {
+   "start": 241.0,
+   "end": 255.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when the mystics ('urafa') say that these Names are rationally impossible, what does rationally impossible mean? It means that reason cannot conceive of them. It cannot understand them.",
+   "terms": [
+    "العرفاء",
+    "ممتنعة عقلا",
+    "يتصورها"
+   ]
+  },
+  {
+   "start": 255.0,
+   "end": 281.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the words of Sayyid al-Tabataba'i (may God Most High have mercy on him), as we read yesterday on page 255 of volume six of al-Mizan, what is his wording? He says, “If you wish, say that it is a Name that cannot be captured by a concept.” It cannot be apprehended by determining what? Its concept.",
+   "terms": [
+    "السيد الطباطبائي",
+    "الميزان",
+    "اسم",
+    "مفهوم"
+   ]
+  },
+  {
+   "start": 281.0,
+   "end": 300.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Life is a concept, even if you define it through its necessary concomitants (lawazim). What do you say? It is the principle of apprehension and what else? And action. Yet it has been apprehended in some manner, even if only through apprehending what? Its necessary concomitants. Knowledge is a concept that can be apprehended.",
+   "terms": [
+    "الحياة",
+    "لوازمه",
+    "مبدأ الدرك والفعل",
+    "العلم"
+   ]
+  },
+  {
+   "start": 300.0,
+   "end": 319.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Power is a concept. Provision, creation, bestowal, withholding, all these are concepts. But can certain Names be apprehended? Can their concepts be apprehended or can they not? Of course, the actual referents of all the Names are beyond our apprehension, because a number of those referents are identical with the Essence (dhat). And can we apprehend the Essence or can we not?",
+   "terms": [
+    "القدرة",
+    "الخلق",
+    "مصاديقها",
+    "عين الذات"
+   ]
+  },
+  {
+   "start": 319.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, the question of the actual referent is more or less common to them all. What are we discussing here? The concept. We cannot ascertain their concept. Yes, he has an expression in that last sentence we read yesterday, “What alone points to it,” that is, to a Name of this kind that cannot be captured by a rational concept,",
+   "terms": [
+    "المصداق",
+    "المفهوم",
+    "اسم",
+    "مفهوم عقلي"
+   ]
+  },
+  {
+   "start": 341.0,
+   "end": 350.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What alone points to it is the attribute of His absolute sovereignty (mulk mutlaq).” That is, He does whatever He wills.",
+   "terms": [
+    "صفة ملكه المطلق",
+    "يفعل ما يريد"
+   ]
+  },
+  {
+   "start": 350.0,
+   "end": 356.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is not questioned about what He does, but they are questioned.” [al-Anbiya' 21:23]",
+   "terms": [
+    "لا يسأل عما يفعل",
+    "وهم يسألون"
+   ]
+  },
+  {
+   "start": 356.0,
+   "end": 379.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is that clear now? In light of this, if the brothers recall, yesterday we said that this question has what sort of implications? Important doctrinal implications. Are you and I alone poised between fear and hope (khawf wa-raja'), or does even the locus of manifestation of the Greatest Name (al-ism al-a'zam) remain poised between fear and hope? Well?",
+   "terms": [
+    "الناحية العقدية",
+    "الخوف والرجاء",
+    "مظهر الاسم الأعظم"
+   ]
+  },
+  {
+   "start": 379.0,
+   "end": 403.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Clearly, this is no peculiarity of mine. It is not something peculiar to me. Even the First Emanation (al-sadir al-awwal), or the locus of manifestation of the First Emanation, or the Greatest Name, also remains what? Between fear and hope. For there are things that might bring about his downfall if he does them, and might also bring about his downfall if he omits them.",
+   "terms": [
+    "الصادر الأول",
+    "مظهر الصادر الأول",
+    "الاسم الأعظم",
+    "الخوف والرجاء"
+   ]
+  },
+  {
+   "start": 403.0,
+   "end": 426.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He does not know what the consequences would be if he failed to perform this deed. In light of this, we can explain certain ways in which the Imams of the Ahl al-Bayt (the Prophet's household) (the choicest blessings and peace be upon them) used to act in their worship, in their invocations, in their supplications, and in their actions and outward conduct.",
+   "terms": [
+    "أئمة أهل البيت",
+    "عباداتهم",
+    "أدعيتهم",
+    "سلوكهم الخارجي"
+   ]
+  },
+  {
+   "start": 426.0,
+   "end": 448.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You find that the Imam, the Commander of the Faithful (Amir al-Mu'minin), would undertake certain tasks while he was the caliph of the Muslims. As one historical researcher puts it, during the caliphate of the Commander of the Faithful, when he became caliph of the Muslims, his state, his empire, encompassed fifty of our present-day countries. Fifty countries!",
+   "terms": [
+    "أمير المؤمنين",
+    "خليفة المسلمين",
+    "خلافة أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 448.0,
+   "end": 465.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For it began, my dear sir, in the Caucasus, passed through northern Iran, and extended all the way, my dear sir, to Syria and North Africa and beyond. As God has willed! All of this was under the command of what? The Islamic caliphate.",
+   "terms": [
+    "قفقاز",
+    "شمال إيران",
+    "شمال أفريقيا",
+    "الخلافة الإسلامية"
+   ]
+  },
+  {
+   "start": 465.0,
+   "end": 485.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet at night, my dear sir, he would carry wheat and go around to the homes of the poor. Could he have entrusted this to some of his companions or not? In other words, in the work of a president of a republic, is this one of the minor tasks or one of the essential tasks that he must undertake personally? There are many other things far more important than this.",
+   "terms": [
+    "الحنطة",
+    "الفقراء",
+    "أصحابه",
+    "رئيس الجمهورية"
+   ]
+  },
+  {
+   "start": 485.0,
+   "end": 496.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is it that the Commander (peace be upon him) and the other Imams, al-Sajjad likewise, and Imam al-Sadiq likewise, did these things? There are certain things that, when we look at them, outwardly appear to be what? Minor or major?",
+   "terms": [
+    "الأمير",
+    "الأئمة",
+    "السجاد",
+    "الإمام الصادق"
+   ]
+  },
+  {
+   "start": 496.0,
+   "end": 497.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Minor.",
+   "terms": []
+  },
+  {
+   "start": 497.0,
+   "end": 517.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Really minor, exceedingly minor. Delivering some wheat to an orphan's home and the like. Well, “Salman, go and do this. 'Ammar, go and do this.” My dear sir, Imam al-Hasan, Imam al-Husayn, the other companions. Indeed, they would have taken genuine pride in the Imam (peace be upon him) commanding them, “Do this, don't do that.” Yet what did the Imam have to do? Perform the deed himself.",
+   "terms": [
+    "سلمان",
+    "عمار",
+    "الإمام الحسن",
+    "الإمام الحسين"
+   ]
+  },
+  {
+   "start": 517.0,
+   "end": 537.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is there in these deeds? My own personal interpretation of the Imam's conduct (peace be upon him) in these matters is that perhaps these deeds have effects that raise a person to such ranks that, were he to worship God for a thousand years, would he attain them or not? He would not.",
+   "terms": [
+    "الإمام",
+    "آثار",
+    "درجات",
+    "يعبد الله"
+   ]
+  },
+  {
+   "start": 537.0,
+   "end": 554.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So take care, beware, both on the side of obedience (ta'a) and on the side of what? On the side of disobedience (ma'siya) as well. Sometimes a person looks down on something because he considers it worthless, or sometimes he considers it trivial. “What is it worth? If we don't do this, what will happen?”",
+   "terms": [
+    "الطاعة",
+    "المعصية",
+    "يستحقرها",
+    "يستصغرها"
+   ]
+  },
+  {
+   "start": 554.0,
+   "end": 575.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So-and-so greeted us and we didn't give him a proper reply. Is the world going to fall apart?” No. Perhaps, in all honesty before God, he is a very guileless person, naive, as we would put it. When he sees that you pay no heed to his greeting, he feels deeply hurt. That hurt, I swear to God, may have an intrinsic consequence (athar wad'i) for you that you cannot rid yourself of for twenty years.",
+   "terms": [
+    "فطري",
+    "ساذج",
+    "الانكسار",
+    "أثرا وضعيا"
+   ]
+  },
+  {
+   "start": 575.0,
+   "end": 595.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rest assured that these afflictions are simply your own deeds being returned to you. Do not go searching high and low to find out where they came from. Go back to your own circles. Go back to yourselves. Look for them within yourselves.",
+   "terms": [
+    "المصائب",
+    "أعمالكم",
+    "ترد إليكم",
+    "أنفسكم"
+   ]
+  },
+  {
+   "start": 595.0,
+   "end": 610.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is an important question. It pertains to the Names reserved exclusively for God, the effects of these reserved Names and their intrinsic consequences, whether negative or positive. That is one point.",
+   "terms": [
+    "الأسماء المستأثرة",
+    "آثارها الوضعية",
+    "سلبا أو إيجابا"
+   ]
+  },
+  {
+   "start": 610.0,
+   "end": 625.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you read about the lives of the righteous and the conduct of the righteous, you find that some people attained spiritual stations (maqamat). You go and investigate such a person's life. Look! There is nothing there. Yes, I mean there is nothing in particular.",
+   "terms": [
+    "الصالحين",
+    "سلوك الصالحين",
+    "مقامات"
+   ]
+  },
+  {
+   "start": 625.0,
+   "end": 644.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What has this fellow done that Abu Salih (peace be upon him) should be sitting at the door of his shop every morning, my dear sir? What has he done? You and I, my dear sir, spend fifty years going here and there, pleading for intercession (tawassul), just to catch a glimpse of his blessed face from afar. Will he grant us permission or not, my dear sir? Well?",
+   "terms": [
+    "أبو صالح",
+    "نتوسل",
+    "وجهه المبارك"
+   ]
+  },
+  {
+   "start": 644.0,
+   "end": 645.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "A dream, sir.",
+   "terms": [
+    "حلم"
+   ]
+  },
+  {
+   "start": 645.0,
+   "end": 657.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It really is a dream for us. But in the case of some people, my dear sir, when the Imam (peace be upon him) wants to sit down and have a conversation, where does he go, my dear sir? Where? He goes to that person, sits down with him and chats.",
+   "terms": [
+    "الإمام"
+   ]
+  },
+  {
+   "start": 657.0,
+   "end": 668.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These things are not arbitrary. Do not imagine that they happen at random. For the Imam's movements during the Occultation (ghayba) follow a precise reckoning. Of course, seeing the Imams during the time of their manifest presence (zuhur) is a different matter, just so you know.",
+   "terms": [
+    "حركة الإمام",
+    "زمن الغيبة",
+    "رؤية الأئمة",
+    "زمن الظهور"
+   ]
+  },
+  {
+   "start": 668.0,
+   "end": 688.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "During the time of manifest presence, my dear sir, the believer, the hypocrite, the good person and the unbeliever, all of them see whom? They see him, sit with him and speak with him, just as was the case with the noble Prophet (peace be upon him and his family). But what governs the Imam's movements during the Occultation? Well? A different reckoning and different rules.",
+   "terms": [
+    "زمن الظهور",
+    "المنافق",
+    "النبي الأكرم",
+    "زمن الغيبة"
+   ]
+  },
+  {
+   "start": 688.0,
+   "end": 704.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Such incidents are reported in accounts of the Imam's life (peace be upon him), concerning trustworthy people whom the Imam has seen. I do not want to mention names. At least one of these people is someone I personally trust. He says, “Yes, I spent forty... yes, forty Fridays, my dear sir,",
+   "terms": [
+    "الإمام",
+    "الموثوقين",
+    "أربعين جمعة"
+   ]
+  },
+  {
+   "start": 704.0,
+   "end": 723.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "going to every mosque, Husayniyya and the like. I had a particular practice of my own that I followed in order to meet the Imam. At the end of the forty, my dear sir, I went out on the fortieth Friday after the morning prayer. I had finished my supplication and my devotional salutations (ziyara) and so forth, and I found a light guiding me to a particular place.” Yes.",
+   "terms": [
+    "مسجد",
+    "حسينية",
+    "صلاة الصبح",
+    "الزيارة"
+   ]
+  },
+  {
+   "start": 723.01,
+   "end": 738.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“So I went there. When I arrived, I saw that the Imam (peace be upon him) was sitting beside an elderly woman who had died, my dear sir. He intended to accompany her funeral procession and perform the funeral prayer over her before she was taken to the grave.” Pay attention to the statement I am about to relate to you.",
+   "terms": [
+    "الإمام",
+    "يشيعها",
+    "يصلي عليها"
+   ]
+  },
+  {
+   "start": 738.01,
+   "end": 753.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “As soon as he saw me, he said, ‘Do not go to such lengths looking for us. If we decide to see you, we shall come to you.’” That is, if it serves some good purpose for you to see us.",
+   "terms": [
+    "مصلحة"
+   ]
+  },
+  {
+   "start": 753.01,
+   "end": 773.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“I said to him, ‘My master, O son of the Messenger of God, what had this woman done for you to come and attend her funeral?’ He said, ‘Yes, at a certain time this woman was compelled to remove her veil (hijab), but she stayed at home for so many years so that she would not have to remove her veil.’”",
+   "terms": [
+    "ابن رسول الله",
+    "جنازتها",
+    "حجابها"
+   ]
+  },
+  {
+   "start": 773.01,
+   "end": 794.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, to you and me, this might seem quite an ordinary deed. But consider that woman who did this, who refrained from going out of her house for many long years so that her veil would not be removed. Was this a great deed or a small one for her? By our reckoning, it might be a small deed.",
+   "terms": [
+    "حجابها"
+   ]
+  },
+  {
+   "start": 794.01,
+   "end": 814.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And take other examples like hers. God knows, I have read about the lives of those who attained the privilege of being in the presence of the Imam (peace be upon him). You find that they all point to one thing. Do not go knocking on doors left and right so much. If we decide to see you, what shall we do? We ourselves shall come knocking at your door.",
+   "terms": [
+    "الإمام"
+   ]
+  },
+  {
+   "start": 814.01,
+   "end": 831.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where does the matter ultimately lie? It lies with you yourself. This is what I call the objective effects (al-athar al-wad'iyya) of the Names God has reserved for Himself (al-asma' al-musta'thara). A person ought to discharge his duty (taklif), and whatever lies beyond that is left to them. That is one point. Another point I touched on very briefly yesterday is the question of a change in the disclosed divine decree (bada').",
+   "terms": [
+    "الآثار الوضعية",
+    "الأسماء المستأثرة",
+    "تكليفه",
+    "البداء"
+   ]
+  },
+  {
+   "start": 831.01,
+   "end": 843.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You know that in our books, bada' is usually associated with what? With what lies below the Mother of the Book (Umm al-Kitab). For when we speak of the Mother of the Book, we say,",
+   "terms": [
+    "البداء",
+    "أم الكتاب"
+   ]
+  },
+  {
+   "start": 843.01,
+   "end": 847.01,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“God effaces whatever He wills and confirms, and with Him is” what? “The Mother of the Book.” [al-Ra'd 13:39]",
+   "terms": [
+    "يمحو الله ما يشاء ويثبت",
+    "أم الكتاب"
+   ]
+  },
+  {
+   "start": 847.01,
+   "end": 864.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we imagine that bada' occurs only at the level of the Book of Effacement and Confirmation (Kitab al-Mahw wa-l-Ithbat). As for what lies above it, is there bada' or is there not? Well, if we accept, as is indeed correct, that the Noble Prophet and the Imams (peace be upon them) have access to what is in the Mother of the Book,",
+   "terms": [
+    "البداء",
+    "كتاب المحو والإثبات",
+    "النبي الأكرم",
+    "أم الكتاب"
+   ]
+  },
+  {
+   "start": 864.01,
+   "end": 880.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "is bada' then conceivable in their case or is it inconceivable? It is inconceivable, because there is nothing they know that subsequently changes. What might happen to you and me? Things happen that we say have their origin in bada'.",
+   "terms": [
+    "البداء"
+   ]
+  },
+  {
+   "start": 880.01,
+   "end": 898.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But as for someone who knows the Mother of the Book, can things happen of which he has no knowledge, such that bada' might occur in them? That is impossible. Yet according to the explanation we have given, bada' is conceivable even in relation to what? Even in relation to the locus of manifestation (mazhar) of the Greatest Name (al-ism al-a'zam). I shall dwell on this no further.",
+   "terms": [
+    "أم الكتاب",
+    "البداء",
+    "مظهر الاسم الأعظم"
+   ]
+  },
+  {
+   "start": 898.01,
+   "end": 918.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Good. He says, “Among the Names are those that are the keys to the unseen (mafatih al-ghayb).” What are these keys? He says, “They are those which none knows except He,",
+   "terms": [
+    "الأسماء",
+    "مفاتيح الغيب"
+   ]
+  },
+  {
+   "start": 918.01,
+   "end": 940.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and those to whom the Real (al-Haqq) has disclosed Himself in His essential identity (al-huwiyya al-dhatiyya).” We said that this does not imply the existence of a partner. Rather, this occurs only through what? Through annihilation (fana'), meaning the annihilation of the individual's identity. Who exemplifies this? He says, “Among the spiritual poles (aqtab) and the perfected ones (kummal).” God Most High says,",
+   "terms": [
+    "الحق",
+    "الهوية الذاتية",
+    "الفناء",
+    "الأقطاب والكمل"
+   ]
+  },
+  {
+   "start": 940.01,
+   "end": 950.01,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Knower of the unseen, He discloses His unseen to no one except a messenger whom He has chosen.” [al-Jinn 72:26–27]",
+   "terms": [
+    "عالم الغيب",
+    "من ارتضى من رسول"
+   ]
+  },
+  {
+   "start": 950.01,
+   "end": 953.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And perhaps in the words of God Most High,",
+   "terms": []
+  },
+  {
+   "start": 953.01,
+   "end": 956.01,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And He taught Adam all the names,” [al-Baqara 2:31]",
+   "terms": [
+    "آدم",
+    "الأسماء كلها"
+   ]
+  },
+  {
+   "start": 956.01,
+   "end": 975.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "there is an indication of what? That this Adam learned all the Names, encompassing both the Names that are the keys to the unseen and the Names that are the keys to what? To the witnessed realm (al-shahada). In any event, perhaps that is so, and God knows best. The Prophet (peace be upon him and his family) alluded to this in his supplication when he said,",
+   "terms": [
+    "آدم",
+    "مفاتيح الغيب",
+    "الشهادة",
+    "النبي"
+   ]
+  },
+  {
+   "start": 975.01,
+   "end": 981.01,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“Or which You have reserved for Yourself in Your knowledge of the unseen.”",
+   "terms": [
+    "استأثرت به",
+    "علم غيبك"
+   ]
+  },
+  {
+   "start": 981.01,
+   "end": 998.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And all of them,” meaning these Names that are the keys to the unseen, “all of them fall under the Names the First (al-Awwal) and the Hidden (al-Batin).”",
+   "terms": [
+    "مفاتيح الغيب",
+    "الأول",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 998.01,
+   "end": 1019.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But for something to fall under one of the Names, my brothers, pay attention to this point, there are two ways in which something may fall under one of the Names. Either it falls under it absolutely (bi-nahw al-itlaq), or it falls under it in what manner? Relatively. That is, sometimes it falls here and sometimes where? There.",
+   "terms": [
+    "الأسماء",
+    "الإطلاق",
+    "نسبي"
+   ]
+  },
+  {
+   "start": 1019.01,
+   "end": 1037.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, when he says “in a certain respect,” he means in an absolute respect. Why? Because these belong to the unseen. It is not that they are sometimes unseen and sometimes what? Witnessed. For they are supposed to be the keys to what? The unseen. Do these themselves become manifest or do they not? They do not become manifest.",
+   "terms": [
+    "بوجه",
+    "الغيب",
+    "الشهادة",
+    "مفاتيح الغيب"
+   ]
+  },
+  {
+   "start": 1037.01,
+   "end": 1059.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he says that they fall under the Name the Hidden, which Hidden does he mean? The absolutely Hidden or the relatively Hidden? The absolutely Hidden. It can no longer be the relatively Hidden, which would mean that in relation to one thing it falls under the Manifest (al-Zahir), and in relation to something else it falls under what? The Hidden. No, that is not the case.",
+   "terms": [
+    "الباطن المطلق",
+    "الباطن النسبي",
+    "الظاهر"
+   ]
+  },
+  {
+   "start": 1059.01,
+   "end": 1076.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the brothers will recall that we previously said that the unseen is sometimes absolutely unseen (ghayb mutlaq) and at other times what? Relatively unseen (ghayb nisbi). What does that mean? It means that in relation to our world it is unseen, whereas in relation to what lies above it, what is it? It is witnessed.",
+   "terms": [
+    "غيب مطلق",
+    "غيب نسبي",
+    "شهادة"
+   ]
+  },
+  {
+   "start": 1076.01,
+   "end": 1090.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is the world of intellects ('alam al-'uqul) unseen or witnessed in relation to the material world? Unseen. But in relation to the station of inclusive unity (al-wahidiyya) and the immutable entities (al-a'yan al-thabita), it is witnessed.",
+   "terms": [
+    "عالم العقول",
+    "عالم المادة",
+    "مقام الواحدية",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1090.01,
+   "end": 1111.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when we say that the world of intellects falls under the Name the Hidden, which Hidden is this? The absolutely Hidden or the relatively Hidden? The relatively Hidden. But when we say that these Names, which are the keys to the unseen, fall under the Hidden, which Hidden is this? The absolutely Hidden, not the relatively Hidden.",
+   "terms": [
+    "عالم العقول",
+    "الباطن المطلق",
+    "الباطن النسبي",
+    "مفاتيح الغيب"
+   ]
+  },
+  {
+   "start": 1111.01,
+   "end": 1130.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why our teacher, Shaykh Hasanzada, commenting on his words in note number three on page seventy, the facing page, number three, says, “The keys to the unseen fall under the Names the First and the Hidden in an absolute respect.”",
+   "terms": [
+    "شيخ حسن زاده",
+    "مفاتيح الغيب",
+    "الأول والباطن",
+    "بوجه الإطلاق"
+   ]
+  },
+  {
+   "start": 1130.01,
+   "end": 1148.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“In a certain respect” means in what respect? In an absolute respect. Page seventy, not seventy-one. Page seventy. “In an absolute respect, that is, under the First and the Hidden,” both of which are what? “Absolute.” Is that clear now?",
+   "terms": [
+    "بوجه الإطلاق",
+    "الأول والباطن المطلقين"
+   ]
+  },
+  {
+   "start": 1148.01,
+   "end": 1168.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And they are...” What are “they”? These Names. Of course, these keys to the unseen, these Names that are the keys to the unseen, are the principle (mabda') of the Names that in turn constitute the principle of the immutable entities.",
+   "terms": [
+    "مفاتيح الغيب",
+    "الأسماء",
+    "مبدأ",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1168.01,
+   "end": 1185.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it becomes clear. Are all the Names at the station of inclusive unity on the same level as one another, or might some stand in a hierarchical relation to others? For he said, “And they are the principle of the Names.” Is that clear now?",
+   "terms": [
+    "الأسماء",
+    "مقام الواحدية",
+    "في عرض البعض",
+    "في طول البعض الآخر"
+   ]
+  },
+  {
+   "start": 1185.01,
+   "end": 1209.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what we read previously. Is there a hierarchy among the Names, or are they all coordinate? No, there is a hierarchy among them. So now, if the brothers recall, we said that the immutable entities are the forms (suwar) of the Names, or the quiddities (mahiyyat) of the Names, or the limits (hudud) of the Names. Correct?",
+   "terms": [
+    "الطولية",
+    "الأعيان الثابتة",
+    "ماهيات الأسماء",
+    "حدود الأسماء"
+   ]
+  },
+  {
+   "start": 1209.01,
+   "end": 1225.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is the principle of these Names? Their principle is these Names that are the keys to the unseen, meaning the Names God has reserved for Himself. But some of them have become manifest, and others have what? Have not become manifest. So pay close attention. He says, “And they,” meaning these Names that are the keys to the unseen,",
+   "terms": [
+    "مفاتيح الغيب",
+    "الأسماء المستأثرة",
+    "ظهر",
+    "لم يظهر"
+   ]
+  },
+  {
+   "start": 1225.01,
+   "end": 1243.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“are the principle of the Names,” these Names at the station of inclusive unity, meaning the manifest Names, “which,” these Names, “are the principle” of what? “Of the immutable entities.”",
+   "terms": [
+    "مقام الواحدية",
+    "الأسماء الظاهرة",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1243.01,
+   "end": 1260.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What comes next? And these immutable entities are the principle of what? Of the external entities (al-a'yan al-kharijiyya). Is that clear now? So this external reality, this world of concrete actuality ('alam al-'ayn), as distinct from the world of knowledge ('alam al-'ilm),",
+   "terms": [
+    "الأعيان الثابتة",
+    "الأعيان الخارجية",
+    "عالم العين",
+    "عالم العلم"
+   ]
+  },
+  {
+   "start": 1260.01,
+   "end": 1276.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the world of concrete actuality is an effect of the immutable entities. The immutable entities are an effect of the Names. And these Names are an effect of what? Of Names God has reserved for Himself. Is the meaning clear now?",
+   "terms": [
+    "عالم العين",
+    "الأعيان الثابتة",
+    "الأسماء",
+    "أسماء مستأثرة"
+   ]
+  },
+  {
+   "start": 1276.01,
+   "end": 1294.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And they are the principle of the Names,” these Names, “which are the principle of the immutable entities, as we shall explain, God Most High willing.” Good. Now, these Names that are the keys to the unseen, which are referred to as the Names God has reserved for Himself, do they have any connection with created beings (al-akwan), or do they have none?",
+   "terms": [
+    "الأعيان الثابتة",
+    "مفاتيح الغيب",
+    "الأسماء المستأثرة",
+    "الأكوان"
+   ]
+  },
+  {
+   "start": 1294.01,
+   "end": 1312.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this allude to? To one of the two methodologies, one of the two orientations, or one of the two positions. He says that the Names God has reserved for Himself have an effect in concrete actuality, or do they have no effect? They have no effect. Hence he says, “And they have no connection with created beings.” Is that clear now?",
+   "terms": [
+    "المنهجين",
+    "الأسماء المستأثرة",
+    "العين",
+    "الأكوان"
+   ]
+  },
+  {
+   "start": 1312.01,
+   "end": 1327.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yesterday we said that there are two positions concerning the Names God has reserved for Himself. One position holds that such a Name has an effect in the world of concrete actuality, or does it not? For what is meant here by being (kawn) is not generation and corruption in the Peripatetic sense (al-kawn wa-l-fasad al-mashsha'i). What is meant by being is everything other than God.",
+   "terms": [
+    "الأسماء المستأثرة",
+    "عالم العين",
+    "الكون والفساد المشائي",
+    "ما سوى الله"
+   ]
+  },
+  {
+   "start": 1327.01,
+   "end": 1346.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Being in what sense? Being in the terminology of mystical gnosis ('irfan), meaning everything other than God. Does it have an effect on created beings, meaning everything other than God, that is, in the world of concrete actuality, or does it have no effect? It has no connection with created beings. These Names God has reserved for Himself have no connection with created beings.",
+   "terms": [
+    "الكون العرفاني",
+    "ما سوى الله",
+    "عالم العين",
+    "الأسماء المستأثرة"
+   ]
+  },
+  {
+   "start": 1346.01,
+   "end": 1363.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This discussion too appeared earlier, on page sixty-six of the book, so we shall not repeat it. The Shaykh said, in support of this statement... Yesterday, if you recall, we read al-Ashtiyani's words. He said that Sadr al-Din al-Qunawi and the Shaykh, judging by the apparent meaning of their words, say what?",
+   "terms": [
+    "الشيخ",
+    "الآشتياني",
+    "صدر الدين القونوي"
+   ]
+  },
+  {
+   "start": 1363.01,
+   "end": 1380.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do they say that these Names God has reserved for Himself have an effect, that they have a connection, or that they have no connection? They have no connection. These are the Shaykh's own words. The Shaykh (may God be pleased with him) said in his al-Futuhat al-Makkiyya, “As for the Names that lie outside creation,” an allusion to the Names God has reserved for Himself,",
+   "terms": [
+    "الأسماء المستأثرة",
+    "الشيخ",
+    "الفتوحات المكية",
+    "الخلق"
+   ]
+  },
+  {
+   "start": 1380.01,
+   "end": 1400.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“and lie outside relations,” by relations he means illuminative relations (al-nisab al-ishraqiyya), “none knows them,” these Names, “none knows them except He, because these Names have no connection” with what? “With created beings.” Good.",
+   "terms": [
+    "النسب",
+    "النسب الإشراقية",
+    "الأسماء",
+    "الأكوان"
+   ]
+  },
+  {
+   "start": 1400.01,
+   "end": 1416.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first category of the Names. As for the second category of the Names, these are the Names that constitute the keys to the witnessed realm (mafatih al-shahada). Keep your attention on what I am saying.",
+   "terms": [
+    "الأسماء",
+    "مفاتيح الشهادة"
+   ]
+  },
+  {
+   "start": 1416.01,
+   "end": 1433.01,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, whoever gains knowledge of these Names has thereby gained knowledge of what? Of the witnessed realm. What is meant by the witnessed realm? Pay close attention to me. Let me explain the terminology to you, because it is extremely important and confusion arises over it.",
+   "terms": [
+    "الأسماء",
+    "الشهادة",
+    "الاصطلاح"
+   ]
+  },
+  {
+   "start": 1433.01,
+   "end": 1444.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Knowing the terminology is half of knowledge. When the Peripatetics (al-Mashsha'un) come to discuss the witnessed realm and set the witnessed realm in opposition to the unseen...",
+   "terms": [
+    "معرفة الاصطلاح",
+    "المشائين",
+    "الشهادة",
+    "الغيب"
+   ]
+  },
+  {
+   "start": 1444.59,
+   "end": 1468.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The unseen (ghayb) and the witnessed (shahada) are two divisions within the realm of contingency ('alam al-imkan), within the realm of concrete reality ('alam al-'ayn). That is, this is the witnessed realm, the realm of matter, the realm of sensible things. And we have the unseen realm, which is the realm of immaterial intellects ('uqul mujarrada). Where, then, are the referents of the unseen and the witnessed to be found? In the realm of concrete reality.",
+   "terms": [
+    "الغيب والشهادة",
+    "عالم الإمكان",
+    "عالم العين",
+    "العقول المجردة"
+   ]
+  },
+  {
+   "start": 1468.59,
+   "end": 1494.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the realm of concrete reality. In the terminology of the gnostic ('arif), the realm of concrete reality is the realm of created being ('alam al-kawn), which comprises everything other than God. Into what do the Peripatetics divide the realm of external entities (a'yan kharijiyya)? Into the unseen, which is the realm of immaterial intellects, and what else? Into the witnessed, which is the realm of sensible things.",
+   "terms": [
+    "العارف",
+    "عالم الكون",
+    "الأعيان الخارجية",
+    "المشائين"
+   ]
+  },
+  {
+   "start": 1494.59,
+   "end": 1510.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is on this basis that they explain the keys to the unseen (mafatih al-ghayb). They say that these higher intellects, which constitute the unseen, have principles of origin (mabadi'), and their principles of origin are their keys. Thus,",
+   "terms": [
+    "مفاتيح الغيب",
+    "العقول العالية",
+    "مبادئ"
+   ]
+  },
+  {
+   "start": 1510.59,
+   "end": 1514.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“With Him are the keys to the unseen.” [al-An'am 6:59]",
+   "terms": [
+    "مفاتح الغيب"
+   ]
+  },
+  {
+   "start": 1514.59,
+   "end": 1534.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant by the unseen? I said that the Peripatetics divided the realm of external reality into the unseen and what else? The witnessed. The witnessed realm is the realm of sensible things. The unseen realm is the realm of what kind of intellects? The higher immaterial intellects.",
+   "terms": [
+    "المشائين",
+    "عالم الخارج",
+    "عالم المحسوسات",
+    "العقول المجردة العالية"
+   ]
+  },
+  {
+   "start": 1534.59,
+   "end": 1538.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "Thus, “With Him are the keys to the unseen.” [al-An'am 6:59]",
+   "terms": [
+    "مفاتح الغيب"
+   ]
+  },
+  {
+   "start": 1538.59,
+   "end": 1554.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This means that the intellects have principles of origin, and with whom are those principles? With Him, exalted is He. As for the unseen, what is meant by it? What is meant is the immaterial intellects. Whose view is this? That of the Peripatetics.",
+   "terms": [
+    "العقول",
+    "مبادئ",
+    "العقول المجردة",
+    "المشائين"
+   ]
+  },
+  {
+   "start": 1554.59,
+   "end": 1562.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "When the gnostics ('urafa') say, “Knower of the unseen and the witnessed” [al-Hashr 59:22], or “With Him are the keys to the unseen” [al-An'am 6:59],",
+   "terms": [
+    "العرفاء",
+    "عالم الغيب والشهادة",
+    "مفاتح الغيب"
+   ]
+  },
+  {
+   "start": 1562.59,
+   "end": 1581.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what do they mean by the unseen? The gnostic says, “No. The witnessed is whatever lies outside the divine domain (al-suq' al-rububi).” And what does that which lies outside the divine domain encompass? It encompasses all the worlds, both immaterial and material.",
+   "terms": [
+    "الشهادة",
+    "الصقع الربوبي",
+    "العوالم المجردة",
+    "المادية"
+   ]
+  },
+  {
+   "start": 1581.59,
+   "end": 1598.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he points to the realm of intellects, is it unseen or witnessed? Witnessed. He points to the imaginal realm ('alam al-mithal). Is it unseen or witnessed? Witnessed. He points to the realm of sensible things and matter. Is it unseen or witnessed? Well? Witnessed.",
+   "terms": [
+    "عالم العقول",
+    "عالم المثال",
+    "عالم المحسوسات",
+    "المادة"
+   ]
+  },
+  {
+   "start": 1598.59,
+   "end": 1606.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, is the unseen corresponding to these realms? Their unseen consists of the Names that are the keys to the unseen, that is, the Names God has reserved for Himself (al-asma' al-musta'thara).",
+   "terms": [
+    "مفاتيح الغيب",
+    "الأسماء المستأثرة"
+   ]
+  },
+  {
+   "start": 1606.59,
+   "end": 1610.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "Thus, when He says, “Knower of the unseen and the witnessed” [al-Hashr 59:22],",
+   "terms": [
+    "عالم الغيب والشهادة"
+   ]
+  },
+  {
+   "start": 1610.59,
+   "end": 1632.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "it means that He knows the Names He has reserved for Himself and which other Names? Those He has not reserved for Himself. I wonder, is the point clear? Thus, the terms “unseen” and “witnessed” mean one thing for the Peripatetics, for the philosophers (hukama'), whereas for the gnostics, what do the terms “unseen” and “witnessed” refer to? Their referents are something else.",
+   "terms": [
+    "الأسماء المستأثرة",
+    "المشائين",
+    "الحكماء",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1632.59,
+   "end": 1658.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And given that a division precludes any overlap between its categories, he said that we have Names that are the keys to the unseen, meaning the absolute unseen (al-ghayb al-mutlaq), and we have Names that are the keys to what? The keys to the witnessed. So does the witnessed mean the realm of sensible things or the realm of external reality and concrete entities? Well? The realm of external reality and concrete entities.",
+   "terms": [
+    "التقسيم قاطع للشركة",
+    "الغيب المطلق",
+    "مفاتيح الشهادة",
+    "عالم الخارج والأعيان"
+   ]
+  },
+  {
+   "start": 1658.59,
+   "end": 1674.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So pay attention to the wording. Keep your mind on what I am saying. He says, “Among them are those that are the keys to the witnessed, by which I mean external reality.” Ah! By the witnessed he does not mean sensible things. What do we mean? Whatever is external to knowledge,",
+   "terms": [
+    "مفاتيح الشهادة",
+    "الخارج",
+    "المحسوسات",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1674.59,
+   "end": 1689.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "whatever lies outside the divine domain. So what does it encompass? It encompasses the realm of intellects, the imaginal realm, and the realm of material sensible things. Is that clear? Yes.",
+   "terms": [
+    "الصقع الربوبي",
+    "عالم العقول",
+    "المثال",
+    "المحسوسات المادية"
+   ]
+  },
+  {
+   "start": 1689.59,
+   "end": 1706.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might ask, “How can these be called witnessed?” He says, “No, these are witnessed in one respect and unseen in what respect?” Yes, manifest (zuhur) in one respect and hidden (butun) in what respect? Thus, they fall under the Manifest (al-Zahir) in one respect and under the Hidden (al-Batin) in another. Very good.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "الظاهر",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1706.59,
+   "end": 1727.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is relative hiddenness and manifestation. There, under what do they fall? Under what kind of hiddenness? Absolute hiddenness. I wonder whether the wording is clear. Thus, the unseen and the witnessed mean one thing for the philosophers, and what do they mean for the gnostics? At least in this passage, they mean something else.",
+   "terms": [
+    "البطون والظهور النسبي",
+    "البطون المطلق",
+    "الحكماء",
+    "العرفاء"
+   ]
+  },
+  {
+   "start": 1727.59,
+   "end": 1746.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he says, “Among them are those that are the keys to the witnessed.” What do you mean by the witnessed? Well? What do you mean by the witnessed? The realm of sensible things? He says, “No, I mean external reality.”",
+   "terms": [
+    "مفاتيح الشهادة",
+    "عالم المحسوسات",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 1746.59,
+   "end": 1764.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why did he use the expression “external reality” here? Pay close attention. He did not call it the realm of concrete reality, because he wants to say that the Names God has reserved for Himself—do they have an external reality or do they have none? Do they issue forth or do they not? They do not issue forth. But what about these other Names? They issue forth.",
+   "terms": [
+    "الخارج",
+    "عالم العين",
+    "الأسماء المستأثرة"
+   ]
+  },
+  {
+   "start": 1764.59,
+   "end": 1787.59,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“O God, I beseech You by Your greatest, greatest, greatest Name, which You created and which came to rest in Your shade, and which did not issue forth from You save unto You.”",
+   "terms": [
+    "اسمك الأعظم",
+    "خلقته",
+    "ظلك"
+   ]
+  },
+  {
+   "start": 1787.59,
+   "end": 1799.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where else do we find this expression? In the supplications (ad'iya), where it is described as issuing forth or what? As not issuing forth. Does this Name issue forth or does it not? It does not issue forth.",
+   "terms": [
+    "الأدعية",
+    "الاسم"
+   ]
+  },
+  {
+   "start": 1799.59,
+   "end": 1822.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You might say, “Sayyid, how, then, did you say that its effect exists?” The answer is that although its effect exists, does it issue forth from Him or does it not? Well? It does not issue forth from Him. Why? Does anyone know this effect or does no one know it? No one knows it. Thus, it did not issue forth from Him save unto Him. “It did not issue forth from You save unto You.”",
+   "terms": [
+    "أثره",
+    "لم يخرج منه إلا إليه"
+   ]
+  },
+  {
+   "start": 1822.59,
+   "end": 1837.59,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“So we beseech You by Your greatest, greatest, greatest Name, the most majestic, the most noble, which You created and which came to rest in Your shade, so that it does not issue forth from You to anyone other than You.”",
+   "terms": [
+    "اسمك الأعظم",
+    "الأجل الأكرم",
+    "ظلك"
+   ]
+  },
+  {
+   "start": 1837.59,
+   "end": 1849.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just now the wording escaped me. “So that it does not issue forth from You to anyone other than You.” And which Names are these? The Names God has reserved for Himself. These are the Names.",
+   "terms": [
+    "الأسماء المستأثرة"
+   ]
+  },
+  {
+   "start": 1849.59,
+   "end": 1869.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this is the general principle we mentioned to the brothers, that the supplications contain certain teachings. Are these teachings found in the devotional salutations (ziyarat) or are they absent from them? We do not have expressions like these in the devotional salutations. But in the supplications, which are a direct address between them and God without any intermediary, these expressions are indeed present.",
+   "terms": [
+    "الأدعية",
+    "المعارف",
+    "الزيارات",
+    "بلا واسطة"
+   ]
+  },
+  {
+   "start": 1869.59,
+   "end": 1883.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So it issued forth and it did not issue forth. The effect exists among people, yet it is unknown which Name it is the effect of. Is that incompatible with its issuing forth or is it not? No, it is not incompatible with its issuing forth.",
+   "terms": [
+    "وجود الأثر",
+    "الخروج"
+   ]
+  },
+  {
+   "start": 1883.59,
+   "end": 1901.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Among them are those that are the keys to the witnessed, by which I mean external reality, for the term ‘witnessed’ may be used to mean only what is manifest to the senses.” This is the usage of the philosophers. Do you see?",
+   "terms": [
+    "مفاتيح الشهادة",
+    "الخارج",
+    "المحسوس الظاهر",
+    "الحكماء"
+   ]
+  },
+  {
+   "start": 1901.59,
+   "end": 1922.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, then, what would be meant by the unseen? What is imperceptible to the senses. And is the realm of immaterial beings perceptible or imperceptible to the senses? Well? Imperceptible. The external existence (al-wujud al-khariji) of a thing is perceptible to the senses. Is its mental existence (al-wujud al-dhihni) perceptible or imperceptible to the senses? Imperceptible. So it becomes unseen. Whose usage is this? That of the philosophers.",
+   "terms": [
+    "عالم المجردات",
+    "الوجود الخارجي",
+    "الوجود الذهني",
+    "الحكماء"
+   ]
+  },
+  {
+   "start": 1922.59,
+   "end": 1937.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For the gnostics, however, external existence and mental existence, sensible things and intelligibles (ma'qulat), the realm of matter and the realm of intellects—where do all of these fall? Within the witnessed realm.",
+   "terms": [
+    "العرفاء",
+    "المحسوسات والمعقولات",
+    "عالم المادة",
+    "عالم العقول"
+   ]
+  },
+  {
+   "start": 1937.59,
+   "end": 1960.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he says, “For the term ‘witnessed’ may be used to mean only what is manifest to the senses, and that is not what is meant here. It may also be used”—that is, the term “witnessed”—“to mean something more inclusive than that,” meaning more inclusive than what is manifest to the senses. Indeed, what does it encompass? It encompasses whatever lies outside the divine domain. As He says,",
+   "terms": [
+    "الشهادة",
+    "المحسوس الظاهر",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1960.59,
+   "end": 1964.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Knower of the unseen and the witnessed.” [al-Hashr 59:22]",
+   "terms": [
+    "عالم الغيب والشهادة"
+   ]
+  },
+  {
+   "start": 1964.59,
+   "end": 1989.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, for the philosopher, “Knower of the unseen and the witnessed” means that He knows immaterial beings and what other beings? Material beings. But for the gnostic, what does “Knower of the unseen and the witnessed” mean? It means that He knows the Names He has reserved for Himself and which other Names? Those He has not reserved for Himself. Is that clear?",
+   "terms": [
+    "الحكيم",
+    "الموجودات المجردة",
+    "العارف",
+    "الأسماء المستأثرة"
+   ]
+  },
+  {
+   "start": 1989.59,
+   "end": 2017.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And all of them fall under”—what are these? These Names that are the keys to the witnessed—“and all of them fall under the Name the Last (al-Akhir) and the Manifest, but in another respect.” Not in an absolute respect, but in what respect? A nonabsolute respect. What stands opposite absoluteness (itlaq)? Well? Relativity.",
+   "terms": [
+    "مفاتيح الشهادة",
+    "الآخر",
+    "الظاهر",
+    "الإطلاق"
+   ]
+  },
+  {
+   "start": 2017.59,
+   "end": 2029.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it clear why there he said “in one respect” and here he said what? “In another respect.” Hence our teacher, the shaykh, also says—turn with me to page seventy, footnote three—",
+   "terms": [
+    "بوجه",
+    "بوجه آخر"
+   ]
+  },
+  {
+   "start": 2029.59,
+   "end": 2045.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he says, “The keys to the witnessed fall under the Name the Last and the Manifest, but”—what?—“in a relational respect (al-wajh al-idafi), that is, under the First (al-Awwal) and the Hidden understood relationally, and likewise under the Last and the Manifest.”",
+   "terms": [
+    "مفاتيح الشهادة",
+    "الوجه الإضافي",
+    "الأول والباطن",
+    "الآخر والظاهر"
+   ]
+  },
+  {
+   "start": 2045.59,
+   "end": 2058.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, in one respect they fall under the Last and the Manifest, and in another respect under what? The First and the Hidden.",
+   "terms": [
+    "الآخر والظاهر",
+    "الأول والباطن"
+   ]
+  },
+  {
+   "start": 2058.59,
+   "end": 2074.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, the Most Beautiful Names (al-asma' al-husna) are the mother Names (ummahat al-asma') of all the Names.” He says, up to this point we have explained to you that there are Names that are the Most Beautiful.",
+   "terms": [
+    "الأسماء الحسنى",
+    "أمهات الأسماء"
+   ]
+  },
+  {
+   "start": 2074.59,
+   "end": 2080.59,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To God belong the Most Beautiful Names.” [al-A'raf 7:180]",
+   "terms": [
+    "الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 2080.59,
+   "end": 2100.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And are these Names finite in number or innumerable? Finite. The Most Beautiful Names are finite in number. Pay close attention. In other words, what about their mother Names? They are finite in number. And this is perfectly compatible with their detailed manifestations being finite or innumerable? Innumerable.",
+   "terms": [
+    "الأسماء الحسنى",
+    "أمهاتها",
+    "تفاصيلها"
+   ]
+  },
+  {
+   "start": 2100.59,
+   "end": 2116.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as with the attributes (sifat). In discussing the attributes, we said, if the brothers recall—turn with me to page sixty-six—he says, “The attributes are divided into those that have all-encompassing scope (al-hita al-tamma) and those that do not.”",
+   "terms": [
+    "الصفات",
+    "الحيطة التامة"
+   ]
+  },
+  {
+   "start": 2116.59,
+   "end": 2134.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The former,” meaning those that have all-encompassing scope, which are the mother attributes—how many are there? Seven. By the same reasoning, are the mother Names finite in number or innumerable? Yes, finite. What are the mother Names? Well? The First, the Last, the Manifest and the Hidden.",
+   "terms": [
+    "الأمهات",
+    "الأسماء الأمهات",
+    "الأول والآخر",
+    "الظاهر والباطن"
+   ]
+  },
+  {
+   "start": 2134.59,
+   "end": 2152.59,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And this does not mean that all the Names are what? Finite in number. “Thus, the Most Beautiful Names are the mother Names of all the Names,” just as he said, “They are four, and they are the mother Names,” on page sixty-eight. Good. We have finished with this division.",
+   "terms": [
+    "الأسماء الحسنى",
+    "أمهات الأسماء",
+    "الأمهات"
+   ]
+  },
+  {
+   "start": 2152.59,
+   "end": 2166.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And know.” Now, this “and know” does not concern the Names alone. It encompasses both the Names and the attributes together. And we have already explained that the division of the Names fundamentally goes back to the division of what?",
+   "terms": [
+    "واعلم",
+    "الأسماء",
+    "الصفات",
+    "تقسيم الأسماء"
+   ]
+  },
+  {
+   "start": 2166.36,
+   "end": 2180.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? The division of the attributes (sifat). This is a fundamental and important principle of mystical gnosis ('irfan), drawn from the teachings of the Noble Qur'an and the teachings of the Ahl al-Bayt (the Prophet's household) (the choicest blessings and peace be upon them).",
+   "terms": [
+    "تقسيم الصفات",
+    "قاعدة عرفانية",
+    "القرآن الكريم",
+    "أهل البيت"
+   ]
+  },
+  {
+   "start": 2180.36,
+   "end": 2212.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, consider the Names (asma'). Some of the Names, when you consider them individually, have a particular effect. And some, when combined with others, when they come together with others and, in their terminology, an intermarriage (tanakuh) occurs between the Names, produce what sort of effect? They produce a different effect.",
+   "terms": [
+    "الأسماء",
+    "الانفراد",
+    "التناكح بين الأسماء",
+    "أثر"
+   ]
+  },
+  {
+   "start": 2212.36,
+   "end": 2235.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is one of the Names of God, glorified and exalted is He? The Just (al-'Adil). Very good. One of His Names is the Just. On the Day of Resurrection, suppose He were to manifest Himself to people under His Name the Just and call people to account under which Name of His? The Just. Do you know what would happen? What would happen? Well?",
+   "terms": [
+    "العادل",
+    "يوم القيامة",
+    "يحاسب الناس"
+   ]
+  },
+  {
+   "start": 2235.36,
+   "end": 2253.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer, in the words of the narrations (riwayat), is that it is not merely that, as you rightly said, they would not enter Paradise. The narrations have explained this. It is remarkable how the narrations explain it. They say, “Do you know why they fear an adverse reckoning?” For the verse says that these are believing, religious people, yet what do they fear?",
+   "terms": [
+    "الروايات",
+    "الجنة",
+    "سوء الحساب",
+    "الآية"
+   ]
+  },
+  {
+   "start": 2253.36,
+   "end": 2255.36,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“An adverse reckoning.” [al-Ra'd 13:21]",
+   "terms": [
+    "سوء الحساب"
+   ]
+  },
+  {
+   "start": 2255.36,
+   "end": 2275.36,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "Imam al-Sadiq asks one of his students, saying to him, “Do you imagine or suppose that He would deal unjustly with them, such that they should fear Him?” He replied, “O son of the Messenger of God, why, then, do they fear an adverse reckoning?” He said, “What they fear is exacting scrutiny in the reckoning.”",
+   "terms": [
+    "الإمام الصادق",
+    "سوء الحساب",
+    "المداقة في الحساب",
+    "رسول الله"
+   ]
+  },
+  {
+   "start": 2275.36,
+   "end": 2286.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If God, glorified and exalted is He, were to scrutinize everything, asking, “Why this? Why this? Why this? Why this?” would anyone then escape unscathed, or would no one escape? No one would escape.",
+   "terms": [
+    "يدقق",
+    "الحساب"
+   ]
+  },
+  {
+   "start": 2286.36,
+   "end": 2305.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But there, pay close attention to me, does God approach His servants under His Name the Just, or under His Name the Just, the Compassionate (al-Ra'uf), the Merciful (al-Rahim)? Which of the two? That is to say, He does not set justice aside. If He were to set justice aside, things would become arbitrary, my dear sir.",
+   "terms": [
+    "العادل",
+    "الرؤوف",
+    "الرحيم",
+    "العدل"
+   ]
+  },
+  {
+   "start": 2305.36,
+   "end": 2325.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We maintain that God, glorified and exalted is He, deals with people according to His justice on the Day of Resurrection. That is why this one goes to Paradise and that one goes where? To the Fire. So His dealing with someone under the Name the Compassionate, the Merciful, does that mean that He nullifies the Name of Justice? No, no, no! He does not nullify this Name.",
+   "terms": [
+    "العدل",
+    "يوم القيامة",
+    "الرؤوف الرحيم",
+    "اسم العدل"
+   ]
+  },
+  {
+   "start": 2325.36,
+   "end": 2346.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, He pairs this Name with what? Well? With another Name. At that point, the meaning of true intercession (shafa'a) becomes clear to you. Up until now, what did we imagine intercession meant? Well?",
+   "terms": [
+    "يشفع",
+    "الشفاعة الحقيقية",
+    "الاسم"
+   ]
+  },
+  {
+   "start": 2346.36,
+   "end": 2360.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for our ordinary people and those who get up here and there to speak, they imagine it means that someone goes and puts in a good word for somebody else. So they imagine that our Imams go and intercede, saying to Him, for example, “For my sake, look after these people. They are my followers.” Something like that.",
+   "terms": [
+    "عوامنا",
+    "أئمتنا",
+    "يتوسطون"
+   ]
+  },
+  {
+   "start": 2360.36,
+   "end": 2377.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the subject I discussed in detail in my book al-Shafa'a, which Sayyid al-Tabataba'i termed the governance of the Names (al-hukuma al-asma'iyya). This differs from governance in the science of the principles of jurisprudence (usul al-fiqh), mind you. What kind of governance is this? It pertains to the science of the Names.",
+   "terms": [
+    "كتاب الشفاعة",
+    "السيد الطباطبائي",
+    "الحكومة الأسمائية",
+    "علم الأصول"
+   ]
+  },
+  {
+   "start": 2377.36,
+   "end": 2390.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For one Name intercedes with another Name and thus exercises governance over what? Over that other Name. Is that clear now? Let me read you the passage and then apply it to that case. He says, “And know…”",
+   "terms": [
+    "يشفع",
+    "يحكم عليه",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 2390.36,
+   "end": 2415.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Between every two opposing Names there is a Name with two faces.” What does “with two faces” mean? Well? It means that it bears an effect from this side and also an effect from where? From that side. “Generated from the two of them,” that is, from these two Names, “as an isthmus (barzakh) between them.”",
+   "terms": [
+    "اسمين متقابلين",
+    "ذا وجهين",
+    "متولدا منهما",
+    "برزخا بينهما"
+   ]
+  },
+  {
+   "start": 2415.36,
+   "end": 2431.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does isthmus mean? In the terminology of the gnostics ('urafa'), an isthmus means an intermediary (wasita). And in their terminology, an intermediary is distinct from an instrument (ala). Commit these terms to memory, my brothers. Really commit them to memory. They are the keys to these sciences.",
+   "terms": [
+    "البرزخ",
+    "العرفاء",
+    "الواسطة",
+    "الآلة"
+   ]
+  },
+  {
+   "start": 2431.36,
+   "end": 2451.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "An instrument, for instance, is this hand. It is an instrument. The pen is an instrument. An intermediary is not an instrument. An intermediary possesses the characteristics of the one for whom it serves as intermediary. An instrument does not possess the characteristics of the one for whom it serves as intermediary.",
+   "terms": [
+    "الآلة",
+    "الواسطة",
+    "خصائص ذي الواسطة"
+   ]
+  },
+  {
+   "start": 2451.36,
+   "end": 2471.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The writer, the person doing the writing, is knowledgeable, rational, learned, and so on. Is that right or not? Well? Does the pen with which he writes possess these characteristics? No. An instrument does not bear the characteristics of whom? Of the person writing with the instrument, the one who uses it. But what about an intermediary?",
+   "terms": [
+    "الكاتب",
+    "ناطق",
+    "القلم",
+    "ذو الآلة"
+   ]
+  },
+  {
+   "start": 2471.36,
+   "end": 2487.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? No. The intermediary is the manifested existence (wujud), the descended existence, descending by way of self-manifestation (tajalli), without vacating its original station (tajafi). The descended existence of whom? Of the one for whom it serves as intermediary.",
+   "terms": [
+    "الوجود المتجلي",
+    "الوجود النازل",
+    "التجافي",
+    "التجلي"
+   ]
+  },
+  {
+   "start": 2487.36,
+   "end": 2504.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, what expression do you use for the Ahl al-Bayt (God's peace be upon them)? Well? The intermediaries of divine effusion (wasa'it al-fayd). What does intermediary mean? It is not an instrument. It is not like this wire, my dear sir. No! This wire possesses none of the characteristics of what?",
+   "terms": [
+    "أهل البيت",
+    "وسائط الفيض",
+    "الواسطة",
+    "الآلة"
+   ]
+  },
+  {
+   "start": 2504.36,
+   "end": 2531.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The characteristics of the electricity that passes through it. No! These persons possess the characteristics of whom? Of the one for whom they serve as intermediaries. That is, if the one for whom it serves as intermediary is knowing, what is this intermediary? Knowing. If He is powerful, this intermediary is powerful. And so on, and so on. All the characteristics, but to what degree? Well? This is what they call an isthmus.",
+   "terms": [
+    "خصائص ذي الواسطة",
+    "عالما",
+    "قادرا",
+    "البرزخ"
+   ]
+  },
+  {
+   "start": 2531.36,
+   "end": 2549.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why, when you consider the world of the isthmus ('alam al-barzakh), or the world of the separate imaginal realm ('alam al-mithal al-munfasil), which lies between the world of intellect ('alam al-'aql) and the world of matter ('alam al-madda), the separate imaginal realm is not an instrument. What is it, then? Well? An intermediary.",
+   "terms": [
+    "عالم البرزخ",
+    "عالم المثال المنفصل",
+    "عالم العقل",
+    "عالم المادة"
+   ]
+  },
+  {
+   "start": 2549.36,
+   "end": 2565.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does that mean? It means that it possesses the characteristics of the world of intellect, but to a lower degree. It possesses all the characteristics that exist there, but to a lower degree. Do we still have time, sir? Two minutes.",
+   "terms": [
+    "خصائص عالم العقل",
+    "درجة أنزل",
+    "درجة نازلة"
+   ]
+  },
+  {
+   "start": 2565.36,
+   "end": 2587.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And know that between every two opposing Names there is a Name with two faces, generated from the two of them, as an isthmus between them, just as between every two attributes…” We have explained that the Names ultimately go back to what? To the attributes. “Just as between every two opposing attributes there is an attribute with two faces,” generated from what? “From the two of them.”",
+   "terms": [
+    "اسمين متقابلين",
+    "برزخا بينهما",
+    "صفتين متقابلتين",
+    "ذات وجهين"
+   ]
+  },
+  {
+   "start": 2587.36,
+   "end": 2605.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And there are also generated from the coming together of the Names with one another…” What is generated? Whether they are opposing or non-opposing, Names that are what? Infinite in number. Even though we said that the Most Beautiful Names (al-asma' al-husna) are what? Finite, and that the mother Names are four.",
+   "terms": [
+    "اجتماع الأسماء",
+    "غير متناهية",
+    "الأسماء الحسنى",
+    "أمهات الأسماء"
+   ]
+  },
+  {
+   "start": 2605.36,
+   "end": 2617.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But through the blending of opposing and non-opposing Names and the intermarriage of the Names, is the number of Names still limited, or is it unlimited? Well? It is unlimited.",
+   "terms": [
+    "المزج",
+    "المتقابلات",
+    "غير المتقابلات",
+    "التناكح بين الأسماء"
+   ]
+  },
+  {
+   "start": 2617.36,
+   "end": 2633.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so you find that this humanity, which now numbers six billion, with perhaps hundreds of billions having already died and thousands of billions more yet to come, has been generated from what? Well? From Adam and his wife. Is there anything else?",
+   "terms": [
+    "البشرية",
+    "آدم وزوجه"
+   ]
+  },
+  {
+   "start": 2633.36,
+   "end": 2646.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet this intermarriage keeps generating for us one intermarriage after another, and billions of individuals. Are they alike or unlike one another? Unlike one another. Each has an effect peculiar to himself. The same applies to the divine Names.",
+   "terms": [
+    "التناكح",
+    "الأفراد",
+    "أثره الخاص",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 2646.36,
+   "end": 2660.36,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When they intermarry, and these intermarried Names themselves intermarry, are the Names finite? This is the demonstration (burhan) of the infinitude of which Names of God, glorified and exalted is He? The particular Names. The remainder of the discussion will follow. And praise be to God.",
+   "terms": [
+    "التناكح",
+    "برهان",
+    "عدم تناهي الأسماء",
+    "الأسماء الجزئية"
+   ]
+  },
+  {
+   "start": 2660.36,
+   "end": 2696.72,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}
