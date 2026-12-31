@@ -1,0 +1,2356 @@
+{
+ "id": "kiQLo3rHqdo",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-31T05:01:55.449550Z",
+ "duration": 2674.57,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.0968594999999,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T05:01:55.449550Z",
+   "problem": null,
+   "segment_count": 54
+  },
+  {
+   "start": 721.0968594999999,
+   "end": 1439.805737,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T05:01:55.449550Z",
+   "problem": null,
+   "segment_count": 54
+  },
+  {
+   "start": 1439.805737,
+   "end": 2160.455408,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T05:01:55.449550Z",
+   "problem": null,
+   "segment_count": 49
+  },
+  {
+   "start": 2160.455408,
+   "end": 2674.57,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T05:01:55.449550Z",
+   "problem": null,
+   "segment_count": 41
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 61.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 61.0,
+   "end": 62.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 62.0,
+   "end": 65.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 65.0,
+   "end": 87.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We were discussing the various ranks of the human being in respect of his actions, in respect of his conduct, and in respect of his attachment to this world, to the Hereafter, or to that which transcends both this world and the Hereafter.",
+   "terms": [
+    "مراتب الإنسان",
+    "العمل",
+    "السلوك",
+    "الدنيا والآخرة"
+   ]
+  },
+  {
+   "start": 87.0,
+   "end": 107.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By way of introduction, as I pointed out yesterday, these ranks of the human being in terms of practical reason (al-'aql al-'amali) are entirely dependent upon the ranks of theoretical reason (al-'aql al-nazari), upon his knowledge.",
+   "terms": [
+    "العقل العملي",
+    "العقل النظري",
+    "العلم"
+   ]
+  },
+  {
+   "start": 107.0,
+   "end": 127.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consider the various kinds of knowledge that a human being possesses. Every degree of knowledge calls for a corresponding degree of action, conduct, moral refinement (tahdhib), ethical character (akhlaq), God-consciousness (taqwa), and so forth.",
+   "terms": [
+    "مراتب العلم",
+    "التهذيب",
+    "الأخلاق",
+    "التقوى"
+   ]
+  },
+  {
+   "start": 127.0,
+   "end": 144.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I would like the brothers to reflect very deeply upon this principle. We can then understand why, in the case of certain prophets, the good deeds of the righteous are the misdeeds of those brought near to God.",
+   "terms": [
+    "الأنبياء",
+    "حسنات الأبرار",
+    "سيئات المقربين"
+   ]
+  },
+  {
+   "start": 144.0,
+   "end": 165.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This principle opens up important horizons for us in understanding religious teachings and the spiritual stations (maqamat) of the prophets, the friends of God (awliya'), and the righteous in the Noble Qur'an. We find that, concerning certain matters involving an infallible prophet in the Qur'an, the Qur'an says to His Messenger,",
+   "terms": [
+    "المعارف الدينية",
+    "مقامات الأنبياء",
+    "الأولياء",
+    "نبي معصوم"
+   ]
+  },
+  {
+   "start": 165.0,
+   "end": 169.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And do not be like the companion of the fish.” [al-Qalam 68:48]",
+   "terms": [
+    "صاحب الحوت"
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 187.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, was this action on the part of the companion of the fish fundamentally an act of disobedience (ma'siya) or not? If we wished to speak in the language of theology (kalam), the companion of the fish, Jonah, is infallible. He is one of the prophets, and he too possesses a lofty degree of infallibility ('isma).",
+   "terms": [
+    "صاحب الحوت",
+    "يونس",
+    "علم الكلام",
+    "العصمة"
+   ]
+  },
+  {
+   "start": 187.0,
+   "end": 204.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nevertheless, would it be fitting for the Seal of the Prophets and Messengers to conduct himself as Jonah did, or would it be unfitting? Well? For the moment, my dear brothers, set aside the question of what is forbidden (haram) and what is lawful (halal).",
+   "terms": [
+    "خاتم الأنبياء والمرسلين",
+    "الحرام",
+    "الحلال"
+   ]
+  },
+  {
+   "start": 204.0,
+   "end": 219.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For, most unfortunately, the terminology of the lawful and the forbidden has been understood univocally (mutawati'). Yet are lawfulness and prohibition, that is, permissibility and impermissibility, univocal or otherwise? Well? They are not univocal. They are graded (mushakkik). They admit of degrees.",
+   "terms": [
+    "متواطئ",
+    "الحلية والحرمة",
+    "الجواز وعدم الجواز",
+    "مشكك"
+   ]
+  },
+  {
+   "start": 219.0,
+   "end": 242.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what appears in the statements of certain scholars under the headings of absolute prohibition and relative prohibition. By absolute prohibition is meant that which is forbidden to everyone. Take lying, for instance. No one is exempt, whether young or old, a friend of God, a prophet, or an Imam. Prayer is obligatory. No one is exempt, whether he be a prophet, the Commander of the Faithful, or who? An ordinary human being.",
+   "terms": [
+    "الحرام المطلق",
+    "الحرام النسبي",
+    "الكذب",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 242.0,
+   "end": 258.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But we also have prohibitions and obligations that are what? Absolute or relative? Relative. What does relative mean? It means that they are not obligatory upon everyone. They are obligatory upon some people to the exclusion of others. Relative prohibitions, what do they mean?",
+   "terms": [
+    "محرمات",
+    "واجبات",
+    "مطلقة",
+    "نسبية"
+   ]
+  },
+  {
+   "start": 258.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means that these things are not forbidden to everyone. They are forbidden to some people to the exclusion of others. And when we say that something is forbidden, we are not necessarily speaking here of prohibition in the sense of jurisprudence (fiqh), although it is also possible to give it a jurisprudential formulation. I am speaking now within the realm of what ought and ought not to be done.",
+   "terms": [
+    "التحريم الفقهي",
+    "ينبغي",
+    "لا ينبغي"
+   ]
+  },
+  {
+   "start": 277.0,
+   "end": 293.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I imagine that this applies to us, to you and me, as well. There are things that we ourselves do. Do other people pay any attention to them or not? They do not, because these are things that we ought to do, whereas this particular obligation does not apply to people in general.",
+   "terms": [
+    "ينبغي",
+    "الانبغاء",
+    "عموم الناس"
+   ]
+  },
+  {
+   "start": 293.0,
+   "end": 308.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And there are things that are unfitting for us. But as far as other people are concerned, are they fitting or unfitting? They are fitting. There is absolutely nothing wrong with them. So this matter, of course, I am now giving you examples of it drawn from ordinary social practice.",
+   "terms": [
+    "لا تنبغي لنا",
+    "أمثلة عرفية"
+   ]
+  },
+  {
+   "start": 308.0,
+   "end": 317.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When it comes to the ranks of the spiritual journey toward God (suluk) and the degrees of ascent toward God, this matter then takes on a very clear dimension. Why is it that,",
+   "terms": [
+    "مراتب السلوك إلى الله",
+    "درجات الصعود إلى الله"
+   ]
+  },
+  {
+   "start": 317.0,
+   "end": 322.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Those messengers, We favored some of them over others.” [al-Baqara 2:253]",
+   "terms": [
+    "الرسل",
+    "فضلنا بعضهم على بعض"
+   ]
+  },
+  {
+   "start": 322.0,
+   "end": 326.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "And likewise, “We favored some of the prophets over others.” [al-Isra' 17:55]",
+   "terms": [
+    "النبيين"
+   ]
+  },
+  {
+   "start": 326.0,
+   "end": 339.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why is it that some belong to the prophets of firm resolve (ulu al-'azm), while others do not? Why is it that even the prophets of firm resolve differ in excellence among themselves? And so on.",
+   "terms": [
+    "أولو العزم",
+    "التفاضل"
+   ]
+  },
+  {
+   "start": 339.0,
+   "end": 356.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Every degree of knowledge, every degree of certainty (yaqin), every degree of the eye of certainty ('ayn al-yaqin), or the truth of certainty (haqq al-yaqin), or any other degree, necessarily entails a corresponding degree of what? Well? A degree of action, a degree of conduct.",
+   "terms": [
+    "مراتب العلم",
+    "مراتب اليقين",
+    "عين اليقين",
+    "حق اليقين"
+   ]
+  },
+  {
+   "start": 356.0,
+   "end": 368.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a fundamental principle. As I told you, it is a door from which a thousand doors open. That is, there are many teachings that we can understand through these explanations. Approach the Noble Qur'an with this understanding.",
+   "terms": [
+    "قاعدة أساسية",
+    "المعارف",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 368.0,
+   "end": 389.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then, concerning what is attributed to the prophets, whether it be forgoing the preferable course (tark al-awla), acts of disobedience, prohibitions addressed to them, or the like, you will understand that if a prophet is forbidden to do something, this does not necessarily mean that it is an absolute prohibition. No, that is not necessarily the case. What kind of prohibition is it, then? A relative prohibition, as opposed to an absolute one. Very well.",
+   "terms": [
+    "ترك الأولى",
+    "المعاصي",
+    "نهي نسبي",
+    "نهي مطلق"
+   ]
+  },
+  {
+   "start": 389.0,
+   "end": 405.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If this principle is clear, my brothers, pay close attention to me. If it is clear, we can now turn to these ranks. The first rank, too, depends upon one's understanding, as I said. What did we say yesterday about the first rank? Those people whose sole concern is what?",
+   "terms": [
+    "المرتبة الأولى",
+    "الفهم"
+   ]
+  },
+  {
+   "start": 405.0,
+   "end": 425.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This world alone. Why is this world their sole concern? Because, fundamentally, do they desire the Hereafter, or do they pay no attention to the Hereafter? Well? In the language of the Noble Qur'an, are these people mindful of the Hereafter, or are they heedless of it?",
+   "terms": [
+    "الدنيا",
+    "الآخرة",
+    "غافلون"
+   ]
+  },
+  {
+   "start": 425.0,
+   "end": 437.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These people have become heedless of the Hereafter. Once they have become heedless of it, will it still be the object of their attention and their pursuit, or will it cease to be the object of their attention and pursuit? Well? Hence the Noble Qur'an says,",
+   "terms": [
+    "الغفلة عن الآخرة",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 437.0,
+   "end": 446.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They know an outward aspect of the life of this world, yet of the Hereafter they are utterly heedless.” [al-Rum 30:7]",
+   "terms": [
+    "ظاهرا من الحياة الدنيا",
+    "الآخرة",
+    "غافلون"
+   ]
+  },
+  {
+   "start": 446.0,
+   "end": 464.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Once a person is heedless of the Hereafter, can it still be the object of his concern, his attention, and his pursuit, or can it not? Naturally, if he pays no attention to the Hereafter, does not seek it, and takes no interest in it, then his concern is this world.",
+   "terms": [
+    "الغفلة",
+    "الآخرة",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 464.0,
+   "end": 474.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if his concern is this world, there is no longer any point in his asking which things are lawful and which are forbidden, which are desirable and which are undesirable, which are good and which are what? Bad.",
+   "terms": [
+    "حلال",
+    "حرام",
+    "حسنة",
+    "سيئة"
+   ]
+  },
+  {
+   "start": 474.0,
+   "end": 477.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us in this world.” [al-Baqara 2:200]",
+   "terms": [
+    "ربنا آتنا في الدنيا"
+   ]
+  },
+  {
+   "start": 477.0,
+   "end": 486.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is all. In this world. Of course, one of the common errors, unfortunately, is found in this exegesis (tafsir), al-Mizan, in its quotation of this very verse. It says,",
+   "terms": [
+    "تفسير الميزان",
+    "الآية"
+   ]
+  },
+  {
+   "start": 486.0,
+   "end": 491.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us good in this world, and he shall have no share in the Hereafter.” [al-Baqara 2:200]",
+   "terms": [
+    "حسنة",
+    "خلاق"
+   ]
+  },
+  {
+   "start": 491.0,
+   "end": 500.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There it is, right here. This error has crept in. It is the following verse that has the words, “Our Lord, give us good in this world and in the Hereafter.” This word “good” has also found its way into the preceding verse. In any event,",
+   "terms": [
+    "حسنة",
+    "الآية اللاحقة",
+    "الآية السابقة"
+   ]
+  },
+  {
+   "start": 500.0,
+   "end": 519.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the first inner level (batn), or the first station. The second rank. Is he heedless of this world or not? Well? No, no, he is not heedless of this world. Pardon me, he is not heedless of the Hereafter. Is he heedless of the Hereafter or not?",
+   "terms": [
+    "البطن الأول",
+    "المقام الأول",
+    "المرتبة الثانية",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 519.0,
+   "end": 531.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He desires the Hereafter and is just as concerned with it as he is with what? With this world. In other words, he has one eye on the Hereafter and one eye on what? Well?",
+   "terms": [
+    "الآخرة",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 531.0,
+   "end": 534.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And do not forget your share of this world.” [al-Qasas 28:77]",
+   "terms": [
+    "نصيبك من الدنيا"
+   ]
+  },
+  {
+   "start": 534.0,
+   "end": 548.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You have seen how some people, when you speak to them about the Hereafter, say, “Yes, that is true, but ultimately this world is important. One must attend to it, work, go out, accumulate things, put things away,” and so on. Hence you find their reasoning expressed very clearly,",
+   "terms": [
+    "الآخرة",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 548.0,
+   "end": 554.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us good in this world, and in the Hereafter,” what? “Good.” [al-Baqara 2:201]",
+   "terms": [
+    "ربنا آتنا في الدنيا حسنة",
+    "في الآخرة حسنة"
+   ]
+  },
+  {
+   "start": 554.0,
+   "end": 573.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For this is the extent of their knowledge of the Hereafter. Otherwise, if these people had grasped the reality of the Hereafter, the pleasures of the Hereafter, the life of the Hereafter, and what God has prepared for the God-conscious in the Hereafter, tell me, in all honesty before God, would they be concerned with it to this extent, or would their concern be greater?",
+   "terms": [
+    "مبلغهم من العلم",
+    "حقيقة الآخرة",
+    "ملاذ الآخرة",
+    "المتقين"
+   ]
+  },
+  {
+   "start": 573.0,
+   "end": 589.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The reason is this faint knowledge of the Hereafter. The reason is this acquired knowledge ('ilm husuli) of the Hereafter. For do we know the Hereafter through knowledge by presence ('ilm huduri), through direct witnessing ('ilm shuhudi), or through acquired knowledge? Well? Through acquired knowledge, meaning conceptual knowledge ('ilm mafhumi), my dear brothers.",
+   "terms": [
+    "العلم الحصولي",
+    "العلم الحضوري",
+    "العلم الشهودي",
+    "العلم المفهومي"
+   ]
+  },
+  {
+   "start": 589.0,
+   "end": 604.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When knowledge is conceptual, does it contain the effects of the object of knowledge as it exists externally, or are those effects absent from it? Those effects are absent. Does it then attract us or not? Contrast this with our knowledge of this world. Is it acquired knowledge or knowledge through direct witnessing?",
+   "terms": [
+    "العلم المفهومي",
+    "آثار المعلوم الخارجية",
+    "علم حصولي",
+    "علم شهودي"
+   ]
+  },
+  {
+   "start": 604.0,
+   "end": 617.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is knowledge through direct witnessing, knowledge by presence. We experience the pleasures right now. We are experiencing the pleasures right now. We experience comfort right now. We find these things right now in our immediate awareness (wijdan). And what stands opposite this? Well?",
+   "terms": [
+    "علم شهودي",
+    "علم حضوري",
+    "اللذائذ",
+    "الوجدان"
+   ]
+  },
+  {
+   "start": 617.0,
+   "end": 629.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Opposite this stands our knowledge of the Hereafter, an acquired knowledge, a knowledge that I describe as faint. Does it have an effect or does it have no effect? It has no effect. So, in reality, those who say,",
+   "terms": [
+    "العلم بالآخرة",
+    "علم حصولي",
+    "علم باهت"
+   ]
+  },
+  {
+   "start": 629.0,
+   "end": 632.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us good in this world and good in the Hereafter.” [al-Baqara 2:201]",
+   "terms": [
+    "ربنا آتنا في الدنيا حسنة",
+    "في الآخرة حسنة"
+   ]
+  },
+  {
+   "start": 632.0,
+   "end": 639.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They really are striving very hard. They are striving very hard indeed, because such a person is prepared to give up forbidden things here, since he says,",
+   "terms": [
+    "يجاهدون",
+    "المحرمات"
+   ]
+  },
+  {
+   "start": 639.0,
+   "end": 642.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us good in this world.” [al-Baqara 2:201]",
+   "terms": [
+    "ربنا آتنا في الدنيا حسنة"
+   ]
+  },
+  {
+   "start": 642.0,
+   "end": 660.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if he is confronted with something forbidden, will he commit it or not? Well? He will not commit it. And yet you find that we do commit such acts. What is the reason? Is that good of the Hereafter known to us through direct witnessing or through acquired knowledge? Well? Through conceptual knowledge. This is the second rank.",
+   "terms": [
+    "المحرم",
+    "علم شهودي",
+    "علم حصولي",
+    "علم مفهومي"
+   ]
+  },
+  {
+   "start": 660.0,
+   "end": 675.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now come with me to the third rank, which is where we left off yesterday. Pay close attention to me. Now, when a human being reaches the third rank, what is the third rank? The Commander of the Faithful (peace be upon him) gives us a criterion for it in the Sermon of Hammam.",
+   "terms": [
+    "المرتبة الثالثة",
+    "أمير المؤمنين",
+    "خطبة همام"
+   ]
+  },
+  {
+   "start": 675.0,
+   "end": 692.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Really, read this Sermon of Hammam as often as you can. For it is a sermon that, I believe, anyone who reads it carefully, and who, beyond reading it carefully, is in a particular spiritual state as he reads it, will recognize as bearing the unmistakable imprint of the Imam, the Commander of the Faithful (peace be upon him). The sermon must be familiar to you.",
+   "terms": [
+    "خطبة همام",
+    "الإمام أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 692.0,
+   "end": 699.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not wish to read it all, but the passage relevant to my point is this sentence. He says,",
+   "terms": [
+    "محل الشاهد"
+   ]
+  },
+  {
+   "start": 699.0,
+   "end": 719.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“As for them and Paradise, they are like those who have already seen it and are enjoying its bliss. And as for them and the Fire, they are like those who have already seen it and are suffering its torment.”",
+   "terms": [
+    "الجنة",
+    "منعمون",
+    "النار",
+    "معذبون"
+   ]
+  },
+  {
+   "start": 719.0,
+   "end": 721.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If a human being were to reach…",
+   "terms": []
+  },
+  {
+   "start": 721.1,
+   "end": 741.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…a station (maqam)—I do not quite know what example to give to bring this notion of “as if” (ka'anna) closer to your minds. My dear brothers, sometimes a person is given an account of what? Of some incident. All that he conceives of it is the acquired knowledge ('ilm husuli) present in his mind.",
+   "terms": [
+    "مقام",
+    "كأن",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 741.1,
+   "end": 768.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At other times, however, in one way or another, he has seen that incident, if only fleetingly. Afterward, what alone remains of it in his mind? An image of it. But this image present in his mind differs from the image present in yours. Although both are images present in the mind, is the image in your mind the same as that of someone who witnessed the incident directly and subsequently recalls it, or does it differ?",
+   "terms": [
+    "الصورة",
+    "شهوداً"
+   ]
+  },
+  {
+   "start": 768.1,
+   "end": 790.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Many people heard what befell the Ahl al-Bayt (the Prophet's household) on the tenth day of Muharram. Did it affect them or not? It may well have affected them, just as it continues to affect people to this very day. But how did it affect those members of the Ahl al-Bayt who lived through that incident, right up until they died and departed this world?",
+   "terms": [
+    "أهل البيت",
+    "العاشر من محرم"
+   ]
+  },
+  {
+   "start": 790.1,
+   "end": 807.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you find that they were able to forget it even for an instant? And yet, what did they have with them, the incident itself or an image of the incident? An image of the incident. This was an image of the incident, not the incident itself, certainly not direct knowledge through witnessing ('ilm shuhudi) of the incident. That was over. What had it become now? These had now become images in the imagination.",
+   "terms": [
+    "صورة الحادثة",
+    "العلم الشهودي",
+    "صور خيالية"
+   ]
+  },
+  {
+   "start": 807.1,
+   "end": 825.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But what became of their effect? They continued to affect them and cause them pain until they departed this world. Is that right or not? To bring the picture closer to your minds, my brothers, acquired knowledge is like the case of someone to whom something about Paradise has been related. What is knowledge of the “as if” variety like?",
+   "terms": [
+    "العلم الحصولي",
+    "الجنة",
+    "كأن"
+   ]
+  },
+  {
+   "start": 825.1,
+   "end": 846.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has had a general vision of it, and that vision has continued to exert its influence and to interact with his very being. At that point it becomes clear that someone who has seen Paradise—and this witnessing (shuhud) of Paradise, or witnessing the Fire and seeing the Fire…",
+   "terms": [
+    "مشاهدة إجمالية",
+    "الشهود",
+    "الجنة",
+    "النار"
+   ]
+  },
+  {
+   "start": 846.1,
+   "end": 850.1,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“No indeed! If only you knew with the knowledge of certainty, you would surely see the Blazing Fire.” [al-Takathur 102:5–6]",
+   "terms": [
+    "علم اليقين",
+    "الجحيم"
+   ]
+  },
+  {
+   "start": 850.1,
+   "end": 871.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is no longer a vision of the “as if” variety. What kind of vision has it become? A vision of “that it is” (anna). It then becomes clear that this vision of “that it is” is no longer associated with the knowledge of certainty ('ilm al-yaqin). What is it associated with? Either the eye of certainty ('ayn al-yaqin) or what? The truth of certainty (haqq al-yaqin). The truth of certainty, the knowledge of certainty—that is associated with direct witnessing.",
+   "terms": [
+    "أنّ",
+    "علم اليقين",
+    "عين اليقين",
+    "حق اليقين"
+   ]
+  },
+  {
+   "start": 871.1,
+   "end": 892.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for “as if,” where are we still living? We are living within the knowledge of certainty. But what kind of knowledge of certainty? From here it becomes clear whether the knowledge of certainty has a single degree or multiple degrees. Multiple degrees. Its lowest degree is this acquired knowledge that we possess. What, then, is its highest degree?",
+   "terms": [
+    "كأن",
+    "علم اليقين",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 892.1,
+   "end": 916.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why a number of eminent scholars classified this “as if” as one of the highest ranks of faith (iman). It is faith. Faith! But it is the highest degree of faith. Where does the degree immediately following it take one? It takes one directly into witnessing. I do not know whether I have managed to clarify this meaning. Good.",
+   "terms": [
+    "كأن",
+    "مراتب الإيمان",
+    "الشهود"
+   ]
+  },
+  {
+   "start": 916.1,
+   "end": 937.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In the narration (riwaya), the Imam (peace be upon him) says that there is a class of people—pay close attention, pay close attention to what I am saying. When these people, too, engage in outward activity, what is the source of their activity? Knowledge, meaning their knowledge of the Hereafter. But is their knowledge of the Hereafter of the “that it is” or the “as if” variety?",
+   "terms": [
+    "الرواية",
+    "الإمام",
+    "الآخرة",
+    "كأن"
+   ]
+  },
+  {
+   "start": 937.1,
+   "end": 960.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They have risen a little, one degree above acquired knowledge, above the concept (mafhum), and have attained what station? The station of “as if.” Now, regarding someone who attains the station of “as if”—pay close attention to me—someone who attains the station of “as if,” how does a human being acquire this station?",
+   "terms": [
+    "العلم الحصولي",
+    "المفهوم",
+    "مقام كأن"
+   ]
+  },
+  {
+   "start": 960.1,
+   "end": 971.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rest assured that this station, too, can be attained only through knowledge of divine unity (tawhid). That is why, when the Commander of the Faithful (peace be upon him) wishes to explain that these people have attained this station, he says,",
+   "terms": [
+    "العلم بالتوحيد",
+    "الأمير"
+   ]
+  },
+  {
+   "start": 971.1,
+   "end": 979.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The Creator loomed so great within their souls that everything other than Him became small in their eyes.”",
+   "terms": [
+    "الخالق",
+    "ما دونه"
+   ]
+  },
+  {
+   "start": 979.1,
+   "end": 1004.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where does this vision of “as if” originate? In knowledge of divine unity. But knowledge of divine unity, too, is not confined to a single degree. There is this degree at which everything has become small in their eyes, and who has become great? The Creator. With some people, however, the Creator and what is other than the Creator are on an equal footing. Or, God forbid, for some people the creature stands above whom? Above the Creator.",
+   "terms": [
+    "التوحيد",
+    "الخالق",
+    "المخلوق",
+    "كأن"
+   ]
+  },
+  {
+   "start": 1004.1,
+   "end": 1031.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, when a person has attained this station in divine unity, this is what his faith in the Hereafter becomes. At the level of practice, then, how does he worship God? Someone who has reached that point in divine unity, how does he worship God in practice? How does he worship Him?",
+   "terms": [
+    "التوحيد",
+    "الآخرة",
+    "إيمان",
+    "العمل"
+   ]
+  },
+  {
+   "start": 1031.1,
+   "end": 1037.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“That you worship God as if you see Him.”",
+   "terms": [
+    "أن تعبد الله",
+    "كأنك تراه"
+   ]
+  },
+  {
+   "start": 1037.1,
+   "end": 1060.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So is this person witnessing Him or is he not? This is the intermediate state (hala barzakhiyya) that we spoke of. You and I, who possess acquired knowledge, do we have direct vision (mushahada) or do we not? We have no direct vision. We have a concept. God, glorious and exalted is He—do we behold Him? Is He present or absent? For when we say, “as if you see Him,” it means that you make Him present.",
+   "terms": [
+    "الحالة البرزخية",
+    "العلم الحصولي",
+    "مشاهدة",
+    "مفهوم"
+   ]
+  },
+  {
+   "start": 1060.1,
+   "end": 1086.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But you and I, who possess acquired knowledge, do we believe Him to be present or absent? We believe Him to be absent. That is why we put forward a thousand proofs to establish His existence (wujud). As for the sun, I see it. I say, “My dear fellow, what need is there for a proof…?” But when it comes to God, glorious and exalted is He, what do I say? “Well, let us look at the proofs, at the middle term (al-hadd al-awsat), and see whether it establishes it or not.” Do you see?",
+   "terms": [
+    "العلم الحصولي",
+    "غيبته",
+    "وجوده",
+    "الحد الأوسط"
+   ]
+  },
+  {
+   "start": 1086.1,
+   "end": 1103.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This person, however, no longer worships God through acquired knowledge and believes in Him through acquired knowledge. He worships Him as if he sees Him, because his knowledge of divine unity was also of this kind. To what extent did his knowledge of divine unity reach?",
+   "terms": [
+    "العلم الحصولي",
+    "كأنه يراه",
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 1103.1,
+   "end": 1111.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know, if I were to explain this in detail, it would take a great deal of time. I am merely giving you some pointers, and God willing, you will work on them. Was this not his knowledge of divine unity?",
+   "terms": [
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 1111.1,
+   "end": 1117.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The Creator loomed great within their souls, and everything other than Him became small.”",
+   "terms": [
+    "الخالق",
+    "ما دونه"
+   ]
+  },
+  {
+   "start": 1117.1,
+   "end": 1131.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does he see this “everything other than Him,” or does he not? He does. He sees duality (ithnayniyya) and otherness (ghayriyya). Yes, God is great, and what is this? And this is still the station of the God-wary (muttaqin), mind you. This is still the third inner level (batn).",
+   "terms": [
+    "اثنينية",
+    "غيرية",
+    "المتقين",
+    "البطن الثالث"
+   ]
+  },
+  {
+   "start": 1131.1,
+   "end": 1141.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is still the third level, which you are now… This is what al-Qaysari said yesterday, “Assess your unveiling (kashf) and your station.” It is now in your own hands.",
+   "terms": [
+    "القيصري",
+    "كشفك",
+    "مقامك"
+   ]
+  },
+  {
+   "start": 1141.1,
+   "end": 1144.1,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, man is a witness against himself.” [al-Qiyama 75:14]",
+   "terms": [
+    "الإنسان",
+    "بصيرة"
+   ]
+  },
+  {
+   "start": 1144.1,
+   "end": 1161.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at yourself honestly. Are you at the first rank? Are you at the second? And within the second rank, are you at its lowest or highest degree? Are you at the beginning of the third rank or at the end of the third? I think that through these explanations I am giving, we can genuinely come to know ourselves. Where are we now?",
+   "terms": [
+    "المرتبة الأولى",
+    "المرتبة الثانية",
+    "المراتب الثالثة"
+   ]
+  },
+  {
+   "start": 1161.1,
+   "end": 1181.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do we stand in relation to worshipping God? Where do we stand in relation to knowing God? Where do we stand in relation to obeying God? Where do we stand? Most regrettably, you see nowadays that many of us, or at least some of us, once we have learned a few expressions of this sort, imagine that we have become what? A gnostic who knows God ('arif bi-llah), my dear fellow! He even writes it, “The gnostic who knows God,” and so on.",
+   "terms": [
+    "عبادة الله",
+    "معرفة الله",
+    "طاعة الله",
+    "العارف بالله"
+   ]
+  },
+  {
+   "start": 1181.1,
+   "end": 1196.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, my dear fellow, that is not how it works. These are a collection of technical terms. One person memorizes the terminology of physics, chemistry and geology. Another memorizes what terminology? The first self-disclosure (tajalli), the second self-disclosure, the first determination (ta'ayyun) and the second determination.",
+   "terms": [
+    "التجلي الأول",
+    "التجلي الثاني",
+    "التعين الأول",
+    "التعين الثاني"
+   ]
+  },
+  {
+   "start": 1196.1,
+   "end": 1211.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He looks to see which of these shops is better. If he finds that there is more money in that shop, he goes there. If this shop is better, where does he come? Here. How many examples there are of this! You remember, before the fall of the regime in Iraq, my dear fellows, we had thousands of students where? In the seminary (hawza). You remember. But when the regime fell, how many of them cast off their turbans, my dear fellows?",
+   "terms": [
+    "العراق",
+    "الحوزة",
+    "عمائمهم"
+   ]
+  },
+  {
+   "start": 1211.1,
+   "end": 1225.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, because he had found a shop from which to earn a living. When he found a better shop, what did he do, my dear fellow? He left this shop for another. Of course, God knows I am not out to accuse anyone. But it is by no means certain that we, too, if we were offered better living conditions than these, would persist in this. Perhaps we would leave for somewhere else.",
+   "terms": []
+  },
+  {
+   "start": 1225.1,
+   "end": 1231.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to me. So this station, the third inner level, or the third station, is “as if you”—what?",
+   "terms": [
+    "البطن الثالث",
+    "المقام الثالث",
+    "كأنك"
+   ]
+  },
+  {
+   "start": 1231.1,
+   "end": 1239.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“As if you see Him. For if you do not see Him, He”—what?—“sees you.”",
+   "terms": [
+    "كأنك تراه",
+    "فإنه يراك"
+   ]
+  },
+  {
+   "start": 1239.1,
+   "end": 1260.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Their hearts are sorrowful, others are safe from their evil, their bodies are lean, their needs are few, and their souls are chaste.” What else? “The world desired them”—what?—“but they did not desire it.”",
+   "terms": [
+    "قلوبهم محزونة",
+    "شرورهم مأمونة",
+    "أنفسهم عفيفة",
+    "أرادتهم الدنيا"
+   ]
+  },
+  {
+   "start": 1260.1,
+   "end": 1261.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a great difference between this and saying,",
+   "terms": []
+  },
+  {
+   "start": 1261.1,
+   "end": 1266.1,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, grant us good in this world and good in the Hereafter.” [al-Baqara 2:201]",
+   "terms": [
+    "الدنيا",
+    "الآخرة",
+    "حسنة"
+   ]
+  },
+  {
+   "start": 1266.1,
+   "end": 1270.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And those people—do they desire this world at all, or do they not?",
+   "terms": [
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 1270.1,
+   "end": 1275.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“My soul has turned away from this world and all that it contains.”",
+   "terms": [
+    "عزفت نفسي",
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 1275.1,
+   "end": 1286.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you still remember the narration we read concerning Zayd ibn Haritha? Do you remember the narration? It is in Usul al-Kafi. He said to him, “You who claim to have attained this station, what is the reality of your faith?”",
+   "terms": [
+    "زيد بن حارثة",
+    "أصول الكافي",
+    "حقيقة إيمانك"
+   ]
+  },
+  {
+   "start": 1286.1,
+   "end": 1302.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “Every certainty (yaqin) has a reality. What, then, is the reality of your certainty?” He replied, “My certainty has filled me with sorrow, kept me awake at night and made me thirsty in the midday heat. Thus my soul has turned away from this world and all that it contains.”",
+   "terms": [
+    "اليقين",
+    "حقيقة يقينك",
+    "أظمأ هواجري",
+    "عزفت نفسي"
+   ]
+  },
+  {
+   "start": 1302.1,
+   "end": 1305.1,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "It is not “Our Lord, grant us in this world”—what?—“good.” [al-Baqara 2:201]",
+   "terms": [
+    "ربنا آتنا",
+    "حسنة"
+   ]
+  },
+  {
+   "start": 1305.1,
+   "end": 1308.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He has no desire for this world at all. That is why, at the end, what did he say?",
+   "terms": [
+    "الدنيا"
+   ]
+  },
+  {
+   "start": 1308.1,
+   "end": 1313.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “Pray for me, O Messenger of God, that I may be granted”—what?—“that I may be granted martyrdom (shahada).”",
+   "terms": [
+    "رسول الله",
+    "الشهادة"
+   ]
+  },
+  {
+   "start": 1313.1,
+   "end": 1322.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Would someone who asks for good in this world ask for martyrdom? Never! He wants to live. He says, “I can perform more good deeds in it.”",
+   "terms": [
+    "حسنة",
+    "الشهادة",
+    "حسنات"
+   ]
+  },
+  {
+   "start": 1322.1,
+   "end": 1327.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “It is as if I…” It filled him with sorrow… “the midday heat, so my soul turned away from this world and all that it contains.”",
+   "terms": [
+    "كأني",
+    "هواجري",
+    "عزفت نفسي"
+   ]
+  },
+  {
+   "start": 1327.1,
+   "end": 1332.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay attention. The Commander of the Faithful is explaining in detail what is stated here. He says,",
+   "terms": [
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1332.1,
+   "end": 1336.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“As for the night, they stand with their feet aligned.”",
+   "terms": [
+    "صافون أقدامهم"
+   ]
+  },
+  {
+   "start": 1336.1,
+   "end": 1346.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are the necessary concomitants of this station. Look at yourself, between you and God. Do you possess them? I told you that the two are inseparable. It is impossible for someone to have attained… Now, I do not wish to state this too precisely, because these are the highest degrees of the God-wary.",
+   "terms": [
+    "لوازم هذا المقام",
+    "المتقين"
+   ]
+  },
+  {
+   "start": 1346.1,
+   "end": 1370.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“As for the night, they stand with their feet aligned, reciting portions of the Qur'an in a slow, measured recitation (tartil). Through it they bring sorrow to their souls, and from it they draw forth the remedy for their ailment. When they come upon a verse that arouses longing, they incline toward it eagerly, filled with hope.”",
+   "terms": [
+    "أجزاء القرآن",
+    "يرتلونها ترتيلاً",
+    "دواء دائهم",
+    "تشويق"
+   ]
+  },
+  {
+   "start": 1370.1,
+   "end": 1372.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is a lengthy passage. He says,",
+   "terms": []
+  },
+  {
+   "start": 1372.1,
+   "end": 1386.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And when they come upon a verse that inspires fear, they listen to it with the ears of their hearts, and they think that the exhalation and inhalation of Hell are sounding in the very depths of their ears.”",
+   "terms": [
+    "تخويف",
+    "مسامع قلوبهم",
+    "زفير جهنم",
+    "شهيقها"
+   ]
+  },
+  {
+   "start": 1386.1,
+   "end": 1397.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And they think”—because this is founded on what? On “as if.” This “as if” is present in all their movements and in all their theoretical and practical knowledge.",
+   "terms": [
+    "وظنوا",
+    "كأن",
+    "معارفهم النظرية والعملية"
+   ]
+  },
+  {
+   "start": 1397.1,
+   "end": 1424.1,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“They bend at the waist, laying their foreheads, the palms of their hands, their knees and the tips of their feet upon the ground, beseeching God Most High to set their necks free. As for the daytime, they are forbearing, learned, righteous and God-wary. Fear has whittled them down as arrow shafts are whittled.”",
+   "terms": [
+    "فكاك رقابهم",
+    "حلماء علماء",
+    "أبرار أتقياء",
+    "بري القداح"
+   ]
+  },
+  {
+   "start": 1424.1,
+   "end": 1431.1,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These sentences, truly… Until he says,",
+   "terms": []
+  },
+  {
+   "start": 1431.1,
+   "end": 1439.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“One who looks at them takes them for sick people, yet these people suffer from no illness.”",
+   "terms": [
+    "فيحسبهم مرضى",
+    "وما بالقوم من مرض"
+   ]
+  },
+  {
+   "start": 1439.81,
+   "end": 1457.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And he says, ‘They have surely lost their minds.’” Have these people lost their minds? The very criterion is different. Their methodology in life is different. “Indeed, a momentous matter has taken possession of them. They are not satisfied…” In any case, how much am I to read?",
+   "terms": [
+    "خولطوا",
+    "المنهج",
+    "أمر عظيم"
+   ]
+  },
+  {
+   "start": 1457.81,
+   "end": 1478.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, consider this exhortation that we are reading now. Suppose the Commander of the Faithful were here now, reading it to us. Ultimately, at the very most, if we possessed some degree of God-wariness (taqwa) and were moved by it, what would we do? We would shed a few tears. But what did it do to Hammam?",
+   "terms": [
+    "الموعظة",
+    "أمير المؤمنين",
+    "التقوى",
+    "همام"
+   ]
+  },
+  {
+   "start": 1478.81,
+   "end": 1485.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He says, “Hammam fell into a swoon in which his soul departed.”",
+   "terms": [
+    "همام",
+    "صعقة"
+   ]
+  },
+  {
+   "start": 1485.81,
+   "end": 1504.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It finished him. Why? Because if a person really pays attention to what the Commander of the Faithful is saying, where does what he is describing stand, and where do we stand? What connection is there? Where do we stand in relation to religion? Where do we stand in relation to faith (iman)? Where do we stand in relation to God-wariness? Where do we stand in relation to obedience? Where are these qualities? To what extent do they apply to us?",
+   "terms": [
+    "أمير المؤمنين",
+    "الإيمان",
+    "التقوى",
+    "الطاعة"
+   ]
+  },
+  {
+   "start": 1504.81,
+   "end": 1523.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "There is also a statement at the end that I must repeatedly convey to you. The Commander of the Faithful (peace be upon him) said, “By God, I had indeed feared this for him.” Then he said, “Such is the effect of penetrating exhortations upon those receptive to them.”",
+   "terms": [
+    "أمير المؤمنين",
+    "المواعظ البالغة",
+    "أهلها"
+   ]
+  },
+  {
+   "start": 1523.81,
+   "end": 1539.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Naturally, if the groundwork is there, if the readiness is there, this is what happens. Someone then said to him, “What about you, Commander of the Faithful?” If exhortations have this effect, then, to put it in our own idiom, my dear fellow, why haven't they had any effect on you? There are people like this in every age.",
+   "terms": [
+    "الاستعداد",
+    "أمير المؤمنين",
+    "المواعظ"
+   ]
+  },
+  {
+   "start": 1539.81,
+   "end": 1553.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are people like this in every age. The answer to him is quite clear, quite clear. Of course, the answer itself is not given here. The Imam (peace be upon him) merely indicated the source of this thought that came to you. Our discussion, after all, concerns incoming spiritual impressions (waridat).",
+   "terms": [
+    "الإمام",
+    "الواردة",
+    "الواردات"
+   ]
+  },
+  {
+   "start": 1553.81,
+   "end": 1565.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He (peace be upon him) said, “Woe to you! Every appointed term has a time beyond which it does not pass and a cause beyond which it does not go. So take it easy. Never say anything like that again, for it was Satan who breathed those words onto your tongue.”",
+   "terms": [
+    "أجل",
+    "سبب",
+    "الشيطان"
+   ]
+  },
+  {
+   "start": 1565.81,
+   "end": 1583.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Was this an angelic impression or a satanic one? This was satanic. Of course, our scholars have addressed the answer in its proper place. The people of spiritual knowledge have devoted a great deal of work to these sermons. Do you see? They answered him, saying that it is obvious that this sermon could not possibly have the same effect on him as it had on Hammam.",
+   "terms": [
+    "واردة ملكية",
+    "شيطانية",
+    "أهل المعرفة",
+    "همام"
+   ]
+  },
+  {
+   "start": 1583.81,
+   "end": 1601.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because he himself says, “The torrent flows down from me.” Here the torrent flowed down from the Commander of the Faithful (peace be upon him). What, my dear sir, will it do to someone standing at the foot of the hill? It will drown him. And it did drown him! Does a torrent drown itself? Is that even conceivable? Does that make any sense at all?",
+   "terms": [
+    "ينحدر عني السيل",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1601.81,
+   "end": 1627.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “Never say anything like that again,” because “the torrent flows down from me.” I told you, Hammam, you couldn't do it! Hammam, you couldn't do it! You couldn't bear it! Yet what did you insist upon? You said, “Speak.” So I spoke, and I knew. He said, “By God, I had indeed feared this for him.” I knew what this would do to him.",
+   "terms": [
+    "ينحدر عني السيل",
+    "همام"
+   ]
+  },
+  {
+   "start": 1627.81,
+   "end": 1647.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where are we now? At the third inner level (batn). I don't know whether we should continue with this third inner level or whether this much is sufficient, because there are a great many discussions concerning this third inner level. And rest assured, when we reach the fifth—I'll speak a little about the fourth—but as for the fifth, sixth and seventh, the very conceptions of them are hazy for us.",
+   "terms": [
+    "البطن الثالث",
+    "الرابع",
+    "الخامس",
+    "السابع"
+   ]
+  },
+  {
+   "start": 1647.81,
+   "end": 1665.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What pertains to the first, second, third and fourth, or a little of the fourth, our faculties of understanding can perhaps accommodate. But when it comes to the fifth, namely the secret (sirr), the hidden (khafi) and the most hidden (akhfa), we will essentially be uttering a collection of words. Who knows what these things even are?",
+   "terms": [
+    "السر",
+    "الخفي",
+    "الأخفى",
+    "مداركنا"
+   ]
+  },
+  {
+   "start": 1665.81,
+   "end": 1689.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do they know that leads them to act in the way we see them acting? All we see, in terms of external existence (al-wujud al-khariji), in terms of what? In terms of the outward effects, is that when he hears the call to prayer (adhan), he turns pale one moment and flushes red the next. What is this the effect of? I too am hearing the call to prayer!",
+   "terms": [
+    "الوجود الخارجي",
+    "الآثار الخارجية",
+    "الأذان"
+   ]
+  },
+  {
+   "start": 1689.81,
+   "end": 1709.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why did he say, “Give us rest, Bilal”? What is it about the sound of the call to prayer, “I bear witness that there is no god but Allah,” that brings such comfort to the heart of the Messenger of God (peace be upon him and his family)? Where is that? Why was the Commander of the Faithful seized by that trembling every night? He would lose consciousness. What made him lose consciousness?",
+   "terms": [
+    "أرحنا يا بلال",
+    "الأذان",
+    "رسول الله",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1709.81,
+   "end": 1727.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All we see are the effects of those spiritual stations (maqamat). That is, as regards those levels of existence, knowledge and spiritual wayfaring (suluk), what are we looking at? Only their effects. Now, with this language in mind, turn to the supplication of Abu Hamza al-Thumali. See how al-Sajjad (peace be upon him) speaks. What am I, and what are You?",
+   "terms": [
+    "المقامات",
+    "المراتب الوجودية",
+    "أبو حمزة الثمالي",
+    "السجاد"
+   ]
+  },
+  {
+   "start": 1727.81,
+   "end": 1744.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if we are unfamiliar with these criteria, what do we say? My dear fellow, he himself is admitting it! We have sins, we have acts of disobedience, we have shortcomings. He himself is admitting it! You must have seen this in the book. Such a person has no idea where Imam al-Sajjad is speaking from or at what station he is speaking.",
+   "terms": [
+    "الموازين",
+    "ذنوب",
+    "معاصي",
+    "الإمام السجاد"
+   ]
+  },
+  {
+   "start": 1744.81,
+   "end": 1760.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is he speaking at the first level, the second level, the third level, the fourth level, the fifth level, of which we have no conception whatsoever except in the most general terms? As for when we reach the seventh level, to whom does this belong in its own right?",
+   "terms": [
+    "المرتبة الخامسة",
+    "الإجمال",
+    "المرتبة السابعة",
+    "بالأصالة"
+   ]
+  },
+  {
+   "start": 1760.81,
+   "end": 1781.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It belongs exclusively to the Seal of the Prophets and Messengers. It belongs to him in his own right, and to whom by inheritance? To the pure Imams (peace be upon them). In its own right, however, it is his. Can words really help us understand what is being said here, what that station is?",
+   "terms": [
+    "خاتم الأنبياء والمرسلين",
+    "بالأصالة",
+    "بالوراثة",
+    "الأئمة الطاهرين"
+   ]
+  },
+  {
+   "start": 1781.81,
+   "end": 1787.81,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Pause]",
+   "terms": []
+  },
+  {
+   "start": 1787.81,
+   "end": 1795.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And you will never reach it.” However much we go up and down, talking and speaking about their stations and their degrees, will we reach it or will we not?",
+   "terms": [
+    "مقاماتهم",
+    "درجاتهم"
+   ]
+  },
+  {
+   "start": 1795.81,
+   "end": 1807.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Acknowledge that we have a Lord to whom we return, and say of us whatever you wish, and you will never reach the full measure.”",
+   "terms": [
+    "ربا نؤوب إليه",
+    "لن تبلغوا"
+   ]
+  },
+  {
+   "start": 1807.81,
+   "end": 1825.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We really will never reach it, because these matters are no mere collection of words for us to read here and there. Nevertheless, I allude to them by way of indication. God willing, if the brothers have time, they can consult them. I would like to mention the sources so that, at the very least, if they have time for some general reading, they can read them.",
+   "terms": [
+    "الإشارة",
+    "المصادر"
+   ]
+  },
+  {
+   "start": 1825.81,
+   "end": 1838.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Especially Jami' al-Asrar by—what is his name?—Sayyid Haydar. The brothers should read the passages I mention so that the picture becomes clear to them. He says, “And the spirit…” This is what he says in the main text.",
+   "terms": [
+    "جامع الأسرار",
+    "السيد حيدر",
+    "المتن",
+    "الروح"
+   ]
+  },
+  {
+   "start": 1838.81,
+   "end": 1855.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the spirit (ruh), insofar as it is individuated in the world of spirits and the Preserved Tablet (al-lawh al-mahfuz), has a third inner level.” We are speaking about the third level. “It is open to their elect. And the language of its level…”",
+   "terms": [
+    "الروح",
+    "عالم الأرواح",
+    "اللوح المحفوظ",
+    "بطن ثالث"
+   ]
+  },
+  {
+   "start": 1855.81,
+   "end": 1870.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that “the language of its level” means the way of thinking of whoever reaches this station. It isn't that at the first level we actually say, “We want this world wherever it may be.” That isn't how it is. This is their way of thinking, their way of thinking. Similarly, the way of thinking of the second level is:",
+   "terms": [
+    "لسان مرتبته",
+    "المقام",
+    "المرتبة الأولى",
+    "المرتبة الثانية"
+   ]
+  },
+  {
+   "start": 1870.81,
+   "end": 1873.81,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Grant us good in this world and good in the Hereafter.” [al-Baqara 2:201]",
+   "terms": [
+    "الدنيا",
+    "الآخرة",
+    "حسنة"
+   ]
+  },
+  {
+   "start": 1873.81,
+   "end": 1893.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What, then, is the way of thinking of the third level? “My soul has turned away.” Turning away does not mean that someone takes up a string of prayer beads and goes about saying, “Yes, I have turned away from this world. I have turned away from this world,” while he is utterly immersed in what? In this world. No, that isn't it. In his conduct, his deeds, his behavior, his relationships, his prestige and position, how do you find him? Detached from it.",
+   "terms": [
+    "المرتبة الثالثة",
+    "عزفت نفسي",
+    "الدنيا",
+    "جاها"
+   ]
+  },
+  {
+   "start": 1893.81,
+   "end": 1912.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He says, “The language of its level is the answer of Harith when the Prophet (peace be upon him and his family) asked him, ‘Haritha, how have you awakened this morning?’ He replied, ‘I have awakened a true believer.’ He said, ‘Every truth (haqq) has a reality (haqiqa).’”",
+   "terms": [
+    "حارث",
+    "حارثة",
+    "مؤمنا حقا",
+    "حقيقة"
+   ]
+  },
+  {
+   "start": 1912.81,
+   "end": 1932.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You really have no idea what the mystics ('urafa') have said about this statement, “Every truth has a reality.” They have entered into a discussion of the levels of faith. A high level of faith is truth, and what is above truth? Reality. Then what is the relationship of reality to truth?",
+   "terms": [
+    "العرفاء",
+    "مراتب الإيمان",
+    "الحق",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 1932.81,
+   "end": 1948.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Don't say to me, “How can all this be derived from that?” Yes, it can be derived, just as “Do not overturn certainty through doubt” can yield five years of discussion. They have a discussion of this. Here Sayyid Hashim al-Ishkawari has valuable marginal notes in this book. God willing, the brothers will consult them.",
+   "terms": [
+    "لا تنقض اليقين بالشك",
+    "السيد هاشم الإشكوري",
+    "حواشي"
+   ]
+  },
+  {
+   "start": 1948.81,
+   "end": 1958.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are detailed marginal notes, perhaps as many as ten. This is on pages twenty and twenty-one of this newer edition of Misbah al-Uns, published by Intisharat-i Mawla. This edition too is old.",
+   "terms": [
+    "مصباح الأنس",
+    "انتشارات مولى"
+   ]
+  },
+  {
+   "start": 1958.81,
+   "end": 1961.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “What, then, is the reality of your faith?”",
+   "terms": [
+    "حقيقة إيمانك"
+   ]
+  },
+  {
+   "start": 1961.81,
+   "end": 1965.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. The reality of my faith means the effects that follow from it.",
+   "terms": [
+    "حقيقة إيماني",
+    "الآثار المترتبة"
+   ]
+  },
+  {
+   "start": 1965.81,
+   "end": 1973.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “My soul has turned away from this world, so that its gold, its stones and its clods of earth are all alike to me.”",
+   "terms": [
+    "عزفت نفسي",
+    "الدنيا",
+    "ذهبها",
+    "مدرها"
+   ]
+  },
+  {
+   "start": 1973.81,
+   "end": 1981.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, I don't know about this. In the narration (riwaya) found in Usul al-Kafi, this wording is absent. Perhaps it is his own explanation. Then he said—pay close attention—then he said:",
+   "terms": [
+    "الرواية",
+    "أصول الكافي"
+   ]
+  },
+  {
+   "start": 1981.81,
+   "end": 1989.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“It is as though I am looking at the Throne of the All-Merciful standing forth in full view.” And so on, until he (peace be upon him and his family) said, “You have come to know, so hold fast.”",
+   "terms": [
+    "عرش الرحمن",
+    "عرفت فالزم"
+   ]
+  },
+  {
+   "start": 1989.81,
+   "end": 2003.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This, then, is the level of worshipping God as though you see Him. The Shaykh has said in al-Fukuk that it is the middle of the levels of spiritual excellence (ihsan).”",
+   "terms": [
+    "أن تعبد الله كأنك تراه",
+    "الشيخ",
+    "الفكوك",
+    "مراتب الإحسان"
+   ]
+  },
+  {
+   "start": 2003.81,
+   "end": 2023.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here too they have a detailed discussion. Is worshipping God as though you see Him essentially one of the levels of faith or one of the levels of spiritual excellence? Many eminent scholars believe that this is the last of the levels of faith, among them al-Ishkawari. Others believe that, no, this is the middle of the levels of what? Of spiritual excellence.",
+   "terms": [
+    "مراتب الإيمان",
+    "مراتب الإحسان",
+    "الإشكوري"
+   ]
+  },
+  {
+   "start": 2023.81,
+   "end": 2041.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, in his marginal note, he says that spiritual excellence has several levels. The first level is doing what ought to be done for the reason for which it ought to be done. The second is what the Prophet gave as his answer when asked about spiritual excellence. The third is the station of direct witnessing (mushahada), without the “as though.”",
+   "terms": [
+    "الإحسان",
+    "فعل ما ينبغي لما ينبغي",
+    "مقام المشاهدة",
+    "كأن"
+   ]
+  },
+  {
+   "start": 2041.81,
+   "end": 2061.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is as related from the Pole of the Friends of God (qutb al-awliya'). It is the highest of the levels of spiritual excellence. Do you worship God as though you see Him, or do you actually see Him? That is why he too says here, “It is the middle of the levels of spiritual excellence, for the last of them”—that is, of the levels of spiritual excellence—“will come later, by which I mean direct witnessing.” Pay close attention.",
+   "terms": [
+    "قطب الأولياء",
+    "مراتب الإحسان",
+    "المشاهدة"
+   ]
+  },
+  {
+   "start": 2061.81,
+   "end": 2082.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From this we discover that the levels of faith begin with acquired knowledge (al-'ilm al-husuli) and culminate in what? In this intermediate state (barzakhiyya) between witnessing (shuhud) and acquired knowledge. After that, what begins for us? Witnessing begins, proceeding from the knowledge of certainty ('ilm al-yaqin) to the eye of certainty ('ayn al-yaqin) and the truth of certainty (haqq al-yaqin).",
+   "terms": [
+    "العلم الحصولي",
+    "الحالة البرزخية",
+    "عين اليقين",
+    "حق اليقين"
+   ]
+  },
+  {
+   "start": 2082.81,
+   "end": 2095.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “By which I mean direct witnessing without the ‘as though.’” There is no longer any “as though” here. This is the last level of spiritual excellence. “And its language”—the language of this particular level of spiritual excellence—is:",
+   "terms": [
+    "المشاهدة",
+    "كأن",
+    "الإحسان",
+    "لسانها"
+   ]
+  },
+  {
+   "start": 2095.81,
+   "end": 2106.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I do not worship a Lord whom I have not seen.” “How could I worship a Lord whom I have not seen?” These are among the statements of the Commander of the Faithful (the choicest blessings and peace be upon him).",
+   "terms": [
+    "لست أعبد ربا لم أره",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 2106.81,
+   "end": 2122.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I had marked out some passages to read, but it seems that time does not permit me. Very well. As for the fourth inner level, or the fourth degree, let me finish these four levels, because, as I told you, I have no intention of going into the last three levels. Perhaps another occasion will arise.",
+   "terms": [
+    "البطن الرابع",
+    "المرتبة الرابعة",
+    "المراتب الثلاث الأخيرة"
+   ]
+  },
+  {
+   "start": 2122.81,
+   "end": 2141.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, as for the fourth level, at this fourth level is his degree still that of “It is as though I am looking at the Throne of my Lord,” or is it “I am looking”?",
+   "terms": [
+    "المرتبة الرابعة",
+    "كأني أنظر",
+    "عرش ربي",
+    "إني أنظر"
+   ]
+  },
+  {
+   "start": 2141.81,
+   "end": 2147.81,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There it was, “It is as though I…” What? “I am looking at the Fire.”",
+   "terms": [
+    "كأني أنظر إلى النار"
+   ]
+  },
+  {
+   "start": 2147.81,
+   "end": 2155.81,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“In relation to Paradise, they are like those who have seen it, and in relation to the Fire, they are like those who have seen it.”",
+   "terms": [
+    "الجنة",
+    "النار",
+    "كمن قد رآها"
+   ]
+  },
+  {
+   "start": 2155.81,
+   "end": 2160.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here too, in relation to Paradise and the Fire, is it still “like those who…” or is it that…",
+   "terms": [
+    "الجنة",
+    "النار",
+    "كمن"
+   ]
+  },
+  {
+   "start": 2160.46,
+   "end": 2162.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here it is “that” (anna).",
+   "terms": [
+    "أنّ"
+   ]
+  },
+  {
+   "start": 2162.46,
+   "end": 2165.46,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“No indeed! If only you knew with the knowledge of certainty, you would surely see…” [al-Takathur 102:5–6]",
+   "terms": [
+    "علم اليقين"
+   ]
+  },
+  {
+   "start": 2165.46,
+   "end": 2178.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not “as though” (ka'anna), “as though you were seeing.” No! Here it is “that” (anna). This is what the Commander of those who profess divine unity says.",
+   "terms": [
+    "كأنّ",
+    "أنّ",
+    "أمير الموحدين"
+   ]
+  },
+  {
+   "start": 2178.46,
+   "end": 2182.46,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Were the veil to be lifted for me, my certainty would increase no further.”",
+   "terms": [
+    "الغطاء",
+    "اليقين"
+   ]
+  },
+  {
+   "start": 2182.46,
+   "end": 2197.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because, as we have repeatedly said, the veil here is a case of a negative proposition whose subject does not exist (saliba bi-intifa' al-mawdu'). That is, the veil has already been lifted for him. He sees Paradise now, he sees the Fire, he sees, he sees…",
+   "terms": [
+    "سالبة بانتفاء الموضوع",
+    "الغطاء",
+    "الجنة",
+    "النار"
+   ]
+  },
+  {
+   "start": 2197.46,
+   "end": 2207.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, when does a human being attain this station (maqam)? What level has his realization of divine unity (tawhid) reached? What level had his realization of divine unity reached at the earlier stage?",
+   "terms": [
+    "المقام",
+    "المرتبة التوحيدية"
+   ]
+  },
+  {
+   "start": 2207.46,
+   "end": 2211.46,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The Creator has grown great, and everything beneath Him has grown small.”",
+   "terms": [
+    "الخالق"
+   ]
+  },
+  {
+   "start": 2211.46,
+   "end": 2226.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So you have something great called God. “Allahu akbar” — God is greater, greater than everything. And you have something that is what? Small. Naturally, when the small is compared with the great, the latter grows greater and the former does what? It grows smaller. It becomes insignificant.",
+   "terms": [
+    "الله أكبر"
+   ]
+  },
+  {
+   "start": 2226.46,
+   "end": 2245.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is it the same here? Is there still one thing that is great and another that is small? Or is there nothing here but need, ontological poverty (faqr), and sheer dependence upon God? Which of the two is it? Is there fundamentally any otherness (ghayriyya) vis-à-vis Him, or is there no otherness?",
+   "terms": [
+    "الحاجة",
+    "الفقر",
+    "الارتباط المحض بالله",
+    "الغيرية"
+   ]
+  },
+  {
+   "start": 2245.46,
+   "end": 2263.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There was otherness at the earlier stage, but what was that other? Small. Here, is there an other, or is there no other? Well? Here, of course, this is what you and I say in philosophy, in Transcendent Philosophy (al-hikma al-muta'aliya), that all existents are the very reality of what?",
+   "terms": [
+    "الغيرية",
+    "الحكمة المتعالية",
+    "الموجودات"
+   ]
+  },
+  {
+   "start": 2263.46,
+   "end": 2280.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of poverty itself. But when we say that all existents are poverty itself, do we say this through acquired knowledge ('ilm husuli) or through knowledge by presence ('ilm huduri)? Through the concept. At this level, one has attained poverty itself through witnessing (shuhud), through direct vision (mushahada).",
+   "terms": [
+    "عين الفقر",
+    "العلم الحصولي",
+    "العلم الحضوري",
+    "الشهود"
+   ]
+  },
+  {
+   "start": 2280.46,
+   "end": 2288.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Is there still a greater and a lesser, or is everything now the very reality of dependence, poverty, and need for God? In other words, they have witnessed this truth of divine unity.",
+   "terms": [
+    "الارتباط",
+    "الفقر",
+    "الحاجة إلى الله",
+    "الحقيقة التوحيدية"
+   ]
+  },
+  {
+   "start": 2288.46,
+   "end": 2299.46,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“O mankind, you are the ones in need of God, and God alone is the Self-Sufficient, the Praiseworthy.” [Fatir 35:15]",
+   "terms": [
+    "الفقراء إلى الله",
+    "الغني",
+    "الحميد"
+   ]
+  },
+  {
+   "start": 2299.46,
+   "end": 2317.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a vision with the eye, a vision with the heart. They have seen this reality. At that point there is no longer any question of great and small and so forth. All this talk simply ceases to have a subject. What has this level of realization of divine unity bestowed upon them?",
+   "terms": [
+    "مشاهدة عين",
+    "مشاهدة قلب",
+    "المرتبة التوحيدية"
+   ]
+  },
+  {
+   "start": 2317.46,
+   "end": 2334.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Has it bestowed upon them the state in which, in relation to Paradise, they are like those who have seen it? Or have they actually seen Paradise and seen the Fire? I do not know whether this is clear or not. On this basis, when such a person worships God, how does he worship Him?",
+   "terms": [
+    "الجنة",
+    "النار",
+    "عبادة الله"
+   ]
+  },
+  {
+   "start": 2334.46,
+   "end": 2339.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the earlier stage, when someone worshipped God, how did he worship Him? Well?",
+   "terms": [
+    "عبادة الله"
+   ]
+  },
+  {
+   "start": 2339.46,
+   "end": 2343.46,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“That you worship God as though you see Him.”",
+   "terms": [
+    "أن تعبد الله كأنك تراه"
+   ]
+  },
+  {
+   "start": 2343.46,
+   "end": 2350.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How does he worship Him here? Very good! It is simply no longer possible otherwise.",
+   "terms": []
+  },
+  {
+   "start": 2350.46,
+   "end": 2363.46,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“How could I worship a Lord whom I have not seen?” “I have never seen anything without seeing God before it, with it, and after it.”",
+   "terms": [
+    "كيف أعبد ربا لم أره",
+    "قبلَه",
+    "معه",
+    "بعده"
+   ]
+  },
+  {
+   "start": 2363.46,
+   "end": 2370.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because He is nearer to you, and He is with you.",
+   "terms": [
+    "أقرب إليكم",
+    "هو معكم"
+   ]
+  },
+  {
+   "start": 2370.46,
+   "end": 2383.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But because it is you who are absent from Him, at the first stage you are altogether unaware that there is anything there. At the second stage you say, “He exists, but He is absent. I must look for proof. Does He exist or does He not?”",
+   "terms": [
+    "غائب",
+    "الدليل"
+   ]
+  },
+  {
+   "start": 2383.46,
+   "end": 2395.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the third stage you attain the station of what? This intermediate state (hala barzakhiyya), “as though you…” Well? You see and yet you do not see. What happens at the fourth stage? Well?",
+   "terms": [
+    "المقام",
+    "الحالة البرزخية"
+   ]
+  },
+  {
+   "start": 2395.46,
+   "end": 2404.46,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "At the fourth stage, is it “that you worship God as though you see Him,” or “How could I worship Him when I have not seen Him?”",
+   "terms": [
+    "أن تعبد الله كأنك تراه",
+    "كيف أعبده لم أره"
+   ]
+  },
+  {
+   "start": 2404.46,
+   "end": 2417.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, between you and God, I mean through actual witnessing, not merely in words. Otherwise, you and I possess acquired knowledge too, my dear fellow. By God, I swear by God, we have acquired knowledge! How many demonstrations have we established in Transcendent Philosophy that He is nearer to us than the jugular vein?",
+   "terms": [
+    "الشهود",
+    "العلم الحصولي",
+    "الحكمة المتعالية",
+    "حبل الوريد"
+   ]
+  },
+  {
+   "start": 2417.46,
+   "end": 2432.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Why? Because I am a relational meaning (ma'na harfi), and a relational meaning is constituted by a self-standing meaning (ma'na ismi). It is impossible to witness the relational meaning except by witnessing what? The self-standing meaning. Hence we have said that no creature apprehends another creature except through God.",
+   "terms": [
+    "المعنى الحرفي",
+    "المعنى الاسمي",
+    "المشاهدة",
+    "مخلوق"
+   ]
+  },
+  {
+   "start": 2432.46,
+   "end": 2445.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet despite all this, when we come to actual, external reality, to use the expression of Imam al-Sajjad, do we regard Him as the most consequential of those watching us or the least consequential? The least consequential! Why do we regard Him as the least consequential of those watching us?",
+   "terms": [
+    "الواقع الخارجي",
+    "الإمام السجاد",
+    "أهون الناظرين"
+   ]
+  },
+  {
+   "start": 2445.46,
+   "end": 2458.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do we lack knowledge? By God, we have knowledge. Acquired knowledge is there, the concept is there. But this knowledge through witnessing, this presence, is absent. Well, suppose this presence were attained. Right now, here in this gathering, in this very gathering…",
+   "terms": [
+    "العلم الحصولي",
+    "المفهوم",
+    "العلم الشهودي",
+    "الحضور"
+   ]
+  },
+  {
+   "start": 2458.46,
+   "end": 2475.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are many, many forbidden acts (muharramat) that you refrain from committing so that you will not be exposed even before this gathering. Every one of us, without exception. I say this for God's sake. At the very least, I speak for myself, and God is my witness to what I say.",
+   "terms": [
+    "المحرمات"
+   ]
+  },
+  {
+   "start": 2475.46,
+   "end": 2495.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There are many things that I would not do here in this gathering right now. But does that necessarily mean that when I am alone I do not do them either? What is the reason? Where does the problem lie? Where is this gap? Where is this gap that is shaping our upbringing in this direction?",
+   "terms": [
+    "الإشكالية",
+    "الثغرة"
+   ]
+  },
+  {
+   "start": 2495.46,
+   "end": 2509.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do you know where the gap lies? The gap lies in the fact that the seminary (hawza) is founded on instruction (ta'lim), not on purification of the soul (tazkiya). That is it in one sentence.",
+   "terms": [
+    "الحوزة",
+    "التعليم",
+    "التزكية"
+   ]
+  },
+  {
+   "start": 2509.46,
+   "end": 2526.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our seminaries have made perfection consist in learning and teaching, studying and giving lessons. The more you know — and by knowing I mean the acquired sciences — the more you learn, the more you teach, the more you write, the more you are what?",
+   "terms": [
+    "حوزاتنا العلمية",
+    "الكمال",
+    "التعلم والتعليم",
+    "علوم حصولية"
+   ]
+  },
+  {
+   "start": 2526.46,
+   "end": 2539.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? You are better, more perfect, more excellent, more God-fearing, and so on and so forth. Yet is this the criterion in the Qur'an and in narration (riwaya), or is it not? No, this is not it.",
+   "terms": [
+    "القرآن",
+    "الرواية",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 2539.46,
+   "end": 2545.46,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Indeed, the most honorable of you in God's sight is the most God-fearing of you.” [al-Hujurat 49:13]",
+   "terms": [
+    "أكرمكم",
+    "أتقاكم"
+   ]
+  },
+  {
+   "start": 2545.46,
+   "end": 2564.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the criterion there. A person may therefore be the most learned of all who came before and all who come after, yet in terms of conduct he may be worth nothing compared with someone, my dear fellow, who really knows nothing of scholarship, but who, in terms of self-purification, observance of the lawful and the forbidden (halal and haram), trustworthiness, fidelity, and adherence to the Sacred Law (Shari'a), may surpass me and thousands like me.",
+   "terms": [
+    "التزكية",
+    "الحلال والحرام",
+    "الأمانة والوفاء",
+    "الشريعة"
+   ]
+  },
+  {
+   "start": 2564.46,
+   "end": 2571.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is the problem. And this is despite the fact that the Qur'an, from beginning to end, says…",
+   "terms": [
+    "القرآن"
+   ]
+  },
+  {
+   "start": 2571.46,
+   "end": 2578.46,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He teaches them and purifies them” [al-Baqara 2:129], “He purifies them and teaches them” [al-Baqara 2:151].",
+   "terms": [
+    "يعلمهم ويزكيهم",
+    "يزكيهم ويعلمهم"
+   ]
+  },
+  {
+   "start": 2578.46,
+   "end": 2595.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Instruction is fundamentally inseparable from purification. And what you now see in all the ministries, “the Ministry of Education and Instruction,” is drawn from what kind of principle? A Qur'anic principle, because neither is separable from the other. And if they are separated, where does the great calamity lie?",
+   "terms": [
+    "التعليم",
+    "التزكية",
+    "وزارة التربية والتعليم",
+    "أصل قرآني"
+   ]
+  },
+  {
+   "start": 2595.46,
+   "end": 2612.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this very separation. There is instruction, but what is missing? There is no purification. Or there is moral formation, there is purification, but in terms of knowledge, what is he? An ignorant devotee.",
+   "terms": [
+    "التعليم",
+    "التزكية",
+    "التربية",
+    "جاهل متنسك"
+   ]
+  },
+  {
+   "start": 2612.46,
+   "end": 2623.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That will suffice. These are the four inner depths (butun). As for the three remaining depths, namely the hidden (al-khafi), the secret (al-sirr), and the most hidden (al-akhfa), I owe you that discussion. God willing, at some point, when we have advanced a little further in our inquiries, we shall pause to examine them.",
+   "terms": [
+    "البطون الأربعة",
+    "الخفي",
+    "السر",
+    "الأخفى"
+   ]
+  },
+  {
+   "start": 2623.46,
+   "end": 2637.46,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We still have a general indication of these levels, which, God willing, I shall read to you tomorrow. Then, God willing, we shall proceed to the final indication, which concerns the folding of time and space (tayy al-zaman wa-l-makan). This too has implications and involves fundamental inquiries. Praise be to God.",
+   "terms": [
+    "المراتب",
+    "طي الزمان والمكان"
+   ]
+  },
+  {
+   "start": 2637.46,
+   "end": 2674.57,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Outro music with wordless male chanting]",
+   "terms": []
+  }
+ ]
+}

@@ -1,0 +1,1904 @@
+{
+ "id": "RG27njr6kes",
+ "model": "gpt-6.3-astra",
+ "created_at": "2026-12-31T15:31:29.369163Z",
+ "duration": 2449.71,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.7452265,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T15:31:29.369163Z",
+   "problem": null,
+   "segment_count": 52
+  },
+  {
+   "start": 721.7452265,
+   "end": 1439.8894785,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T15:31:29.369163Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 1439.8894785,
+   "end": 2159.8548075,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T15:31:29.369163Z",
+   "problem": null,
+   "segment_count": 41
+  },
+  {
+   "start": 2159.8548075,
+   "end": 2449.71,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2026-12-31T15:31:29.369163Z",
+   "problem": null,
+   "segment_count": 20
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": null,
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Compassionate. In Him we seek assistance. Blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 80.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Praise be to God Most High, we have reached the point of explaining some of the practical levels (maratib) of the human being and the requirements of each of these levels.",
+   "terms": [
+    "مراتب الإنسان",
+    "العملية",
+    "اقتضاءات"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 108.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that each of these levels has a requirement peculiar to it. The first level is that of natural disposition (tab'), according to their exposition. The second is that of the soul (nafs). Then there are the third and fourth levels. They have various names. I am not concerned here with explaining the names.",
+   "terms": [
+    "الطبع",
+    "النفس",
+    "المرتبة الأولى",
+    "المرتبة الثانية"
+   ]
+  },
+  {
+   "start": 108.0,
+   "end": 129.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For those brothers who wish to look up these various names, I believe the philosopher al-Sabzawari mentioned them in his gloss on al-Asfar, volume one, page—yes, page eighteen. There he says,",
+   "terms": [
+    "الحكيم السبزواري",
+    "تعليقته على الأسفار"
+   ]
+  },
+  {
+   "start": 129.0,
+   "end": 148.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“These are four of the seven subtle faculties (lata'if) commonly spoken of by the mystics ('urafa'). They are natural disposition, the soul, the heart (qalb), the spirit (ruh), the secret (sirr), the hidden (khafi), and the most hidden (akhfa).”",
+   "terms": [
+    "اللطائف السبع",
+    "السر",
+    "الخفي",
+    "الأخفى"
+   ]
+  },
+  {
+   "start": 148.0,
+   "end": 174.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He believes, of course, that corresponding to these seven levels, known as the seven inner depths (butun), the philosophers also have seven levels. These are the material intellect ('aql hayulani), the habitual intellect ('aql bi-l-malaka), the actual intellect ('aql bi-l-fi'l), the acquired intellect ('aql mustafad), and so on. He says that these, too, correspond to those levels.",
+   "terms": [
+    "العقل الهيولاني",
+    "العقل بالملكة",
+    "العقل بالفعل",
+    "العقل المستفاد"
+   ]
+  },
+  {
+   "start": 174.0,
+   "end": 188.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He believes that these seven levels of the human being can be mapped onto this blessed verse from Surat al-Nur, namely the words of God Most High,",
+   "terms": [
+    "مراتب الإنسان",
+    "سورة النور"
+   ]
+  },
+  {
+   "start": 188.0,
+   "end": 201.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The niche,” “the blessed tree,” “the glass,” “the lamp,” “the brilliant star,” “the fire,” and “light upon light.” [al-Nur 24:35]",
+   "terms": [
+    "المشكاة",
+    "الشجرة المباركة",
+    "الكوكب الدري",
+    "نور على نور"
+   ]
+  },
+  {
+   "start": 201.0,
+   "end": 220.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says that these, too, are the seven levels, and that one can establish a correspondence between them in some fashion. Yesterday we examined some of these levels, or rather some of the principles and requirements of the first four levels of the human being.",
+   "terms": [
+    "المراتب السبعة",
+    "الانطباق",
+    "المراتب الأربع الأول"
+   ]
+  },
+  {
+   "start": 220.0,
+   "end": 242.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are left with the other three levels, namely the level of the secret, the level of the hidden, and the level of what? The most hidden. The brothers must bear in mind that these last three levels pertain to what realm? To the realm of direct witnessing (shuhud).",
+   "terms": [
+    "السر",
+    "الخفي",
+    "الأخفى",
+    "عالم الشهود"
+   ]
+  },
+  {
+   "start": 242.0,
+   "end": 258.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They come after the completion of the first journey (safar). Perhaps they are connected with the Unity of the Many (wahidiyya), Absolute Oneness (ahadiyya), and what lies beyond the Unity of the Many and Absolute Oneness. These are the seven levels.",
+   "terms": [
+    "السفر الأول",
+    "الواحدية",
+    "الأحدية",
+    "المراتب السبعة"
+   ]
+  },
+  {
+   "start": 258.0,
+   "end": 270.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what does each of these seven levels have? A language expressive of its state (lisan al-hal) and a particular requirement. If the brothers recall, we asked what the first level requires.",
+   "terms": [
+    "لسان حال",
+    "اقتضاء",
+    "المرتبة الأولى"
+   ]
+  },
+  {
+   "start": 270.0,
+   "end": 273.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us in this world.” [al-Baqara 2:200]",
+   "terms": [
+    "ربنا آتنا في الدنيا"
+   ]
+  },
+  {
+   "start": 273.0,
+   "end": 277.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the second level, the language expressive of its state, its own way of speaking, is,",
+   "terms": [
+    "المرتبة الثانية",
+    "لسان حالها"
+   ]
+  },
+  {
+   "start": 277.0,
+   "end": 282.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Give us good in this world and good in the Hereafter.” [al-Baqara 2:201]",
+   "terms": [
+    "في الدنيا حسنة",
+    "في الآخرة حسنة"
+   ]
+  },
+  {
+   "start": 282.0,
+   "end": 287.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the third level, what does it require?",
+   "terms": [
+    "المرتبة الثالثة"
+   ]
+  },
+  {
+   "start": 287.0,
+   "end": 292.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“That he worship God as though he sees Him.”",
+   "terms": [
+    "أن يعبد الله كأنه يراه"
+   ]
+  },
+  {
+   "start": 292.0,
+   "end": 295.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the fourth level, what does it require?",
+   "terms": [
+    "المرتبة الرابعة"
+   ]
+  },
+  {
+   "start": 295.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“How could I worship a Lord whom I have not seen?”",
+   "terms": [
+    "كيف أعبد ربا لم أره"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 314.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have already explained this. Of course, at which level does the servant stand? There are particular explanations of that, too. That is to say, when a human being reaches the fourth level, this is the level of proximity through supererogatory acts (qurb al-nawafil). It is the one of which He says,",
+   "terms": [
+    "العبد",
+    "المرتبة الرابعة",
+    "قرب النوافل"
+   ]
+  },
+  {
+   "start": 314.0,
+   "end": 321.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“My servant continually draws near to Me through supererogatory acts until I love him. When I love him, I become his hearing and his sight,” and so on.",
+   "terms": [
+    "يتقرب إلي بالنوافل",
+    "كنت سمعه وبصره"
+   ]
+  },
+  {
+   "start": 321.0,
+   "end": 343.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This pertains to the fourth of the seven well-known levels we mentioned. Now, by way of an overview—we have also touched on this discussion previously—I shall mention these last three levels as al-Qasani, or al-Kashani, explains them here on page eighteen of the first volume of al-Asfar.",
+   "terms": [
+    "المراتب السبع",
+    "القاساني",
+    "الكاشاني",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 343.0,
+   "end": 359.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Al-Kashani said, ‘The journey…’” We read part of this passage previously. “The journey is the heart's turning toward the Real (al-Haqq), Most High.” This is clear. “The journeys are four.”",
+   "terms": [
+    "الكاشاني",
+    "السفر",
+    "توجه القلب",
+    "الحق تعالى"
+   ]
+  },
+  {
+   "start": 359.0,
+   "end": 372.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is clear that the first level falls outside of what? Outside the journey. For at the first level, is a person undertaking a journey, or is he staying here? No. Here it is,",
+   "terms": [
+    "المرتبة الأولى",
+    "السفر"
+   ]
+  },
+  {
+   "start": 372.0,
+   "end": 375.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“You clung heavily to the earth.” [al-Tawba 9:38]",
+   "terms": [
+    "اثاقلتم إلى الأرض"
+   ]
+  },
+  {
+   "start": 375.0,
+   "end": 377.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He inclined to the earth.” [al-A'raf 7:176]",
+   "terms": [
+    "أخلد إلى الأرض"
+   ]
+  },
+  {
+   "start": 377.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does he even wish to depart, or does he not wish to depart? He does not. This discussion concerns someone who wishes to depart. Where does he begin? He begins with the second level, then the third and the fourth.",
+   "terms": [
+    "المرتبة الثانية",
+    "الثالثة",
+    "الرابعة"
+   ]
+  },
+  {
+   "start": 387.0,
+   "end": 405.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The first is journeying toward God from the waystations (manazil) of the soul.” Not natural disposition, because does someone at the level of natural disposition wish to journey or not? He does not. Hence he says, “From the waystations of the soul until one reaches the clear horizon (al-ufuq al-mubin).”",
+   "terms": [
+    "السير إلى الله",
+    "منازل النفس",
+    "الطبع",
+    "الأفق المبين"
+   ]
+  },
+  {
+   "start": 405.0,
+   "end": 423.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is the culmination of the station (maqam) of the heart and the beginning of the self-disclosures of the divine Names (tajalliyat asma'iyya).” This is the first journey. “The second is journeying in God by assuming His attributes and realizing His Names,”",
+   "terms": [
+    "مقام القلب",
+    "التجليات الأسمائية",
+    "السير في الله",
+    "التحقق بأسمائه"
+   ]
+  },
+  {
+   "start": 423.0,
+   "end": 440.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“up to the highest horizon (al-ufuq al-a'la) and the culmination of the Presence”—which Presence?—“of the Unity of the Many.” Whose explanations are these? Al-Kashani's. “As for the third journey, it is the ascent to the very essence of unification ('ayn al-jam') and the Presence of Absolute Oneness.” This is the third journey.",
+   "terms": [
+    "الأفق الأعلى",
+    "الحضرة الواحدية",
+    "عين الجمع",
+    "الحضرة الأحدية"
+   ]
+  },
+  {
+   "start": 440.0,
+   "end": 452.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fourth journey—of course, this third journey “is the station of ‘two bow-lengths’ [al-Najm 53:9] so long as duality (ithnayniyya) remains.” Has complete annihilation (fana') been attained yet or not? It has not.",
+   "terms": [
+    "قاب قوسين",
+    "الاثنينية",
+    "الفناء التام"
+   ]
+  },
+  {
+   "start": 452.0,
+   "end": 465.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“When duality is removed, it is the station of ‘or nearer’ [al-Najm 53:9], which is the culmination of the station of divine friendship (wilaya).” This is the very last of the levels of divine friendship.",
+   "terms": [
+    "الاثنينية",
+    "أو أدنى",
+    "مقام الولاية"
+   ]
+  },
+  {
+   "start": 465.0,
+   "end": 484.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for the fourth journey, it is journeying by God, away from God, for the sake of bringing others to perfection (takmil). It is the station of subsistence after annihilation (baqa' ba'd al-fana').” This is what we express by saying that he subsists, not through God's causing him to subsist, but through what? Through the very subsistence of God, glorified and exalted is He.",
+   "terms": [
+    "السير بالله عن الله",
+    "التكميل",
+    "البقاء بعد الفناء",
+    "بقاء الله"
+   ]
+  },
+  {
+   "start": 484.0,
+   "end": 505.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, after quoting this passage from al-Kashani, the philosopher al-Sabzawari uses the following words. Pay close attention. He says, “This accomplished mystic and scholar has alluded to the last three through the three stations.”",
+   "terms": [
+    "الحكيم السبزواري",
+    "الكاشاني",
+    "المحقق العارف",
+    "المقامات الثلاثة"
+   ]
+  },
+  {
+   "start": 505.0,
+   "end": 527.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“These are the station of ‘two bow-lengths,’” which is the secret, “the station of ‘or nearer,’” which is the station of the hidden, “and the station of subsistence after annihilation,” which is the station of what? The most hidden. This is a brief exposition of the matter.",
+   "terms": [
+    "مقام قاب قوسين",
+    "مقام أو أدنى",
+    "البقاء بعد الفناء",
+    "الأخفى"
+   ]
+  },
+  {
+   "start": 527.0,
+   "end": 541.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For a general overview, if the brothers wish to review the matter, they should try to become genuinely familiar with these passages in al-Misbah, because it appears that we may never have the good fortune to teach al-Misbah one day.",
+   "terms": [
+    "المصباح"
+   ]
+  },
+  {
+   "start": 541.0,
+   "end": 550.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In al-Misbah, as the brothers know, we read this to them yesterday. Where did we get to? To the fourth station. Yesterday we read up to the fourth station.",
+   "terms": [
+    "المصباح",
+    "المقام الرابع"
+   ]
+  },
+  {
+   "start": 550.0,
+   "end": 559.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “It is as though I see the Throne of the All-Merciful standing out plainly,” until he (peace be upon him and his family) said, “You have come to know, so hold fast.”",
+   "terms": [
+    "عرش الرحمن",
+    "عرفت فالزم"
+   ]
+  },
+  {
+   "start": 559.0,
+   "end": 577.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“This, then, is the level of ‘worshipping God as though you see Him.’ It is the third inner depth (batn). The Shaykh has said in al-Fukuk that it is the middlemost of the levels of spiritual excellence (ihsan), for the last of them, by which I mean direct vision (mushahada), is without the ‘as though.’”",
+   "terms": [
+    "البطن الثالث",
+    "الفكوك",
+    "الإحسان",
+    "المشاهدة"
+   ]
+  },
+  {
+   "start": 577.0,
+   "end": 582.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is what we called the fourth inner depth. We explained it yesterday. And the language expressive of it is,",
+   "terms": [
+    "البطن الرابع",
+    "لسانه"
+   ]
+  },
+  {
+   "start": 582.0,
+   "end": 586.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I do not worship a Lord whom I have not seen.”",
+   "terms": [
+    "لست أعبد ربا لم أره"
+   ]
+  },
+  {
+   "start": 586.0,
+   "end": 598.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now we come to the fifth inner depth. This is on page twenty-three of these recent editions published, as we have said repeatedly, by Intisharat-i Mawla.",
+   "terms": [
+    "البطن الخامس",
+    "انتشارات المولى"
+   ]
+  },
+  {
+   "start": 598.0,
+   "end": 618.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for the fifth inner depth, he says, “The divine secret (al-sirr al-ilahi), which is existence (wujud) ascribed to the human reality (al-haqiqa al-insaniyya), insofar as it manifests concretely at the levels of the cosmos, has a fourth inner depth.” What is this fourth inner depth?",
+   "terms": [
+    "السر الإلهي",
+    "الوجود المضاف",
+    "الحقيقة الإنسانية",
+    "مراتب الكون"
+   ]
+  },
+  {
+   "start": 618.0,
+   "end": 621.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“I become his hearing and his sight.”",
+   "terms": [
+    "كنت سمعه وبصره"
+   ]
+  },
+  {
+   "start": 621.0,
+   "end": 637.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is the first of the levels of divine friendship.” Yesterday we said that the level of “as though” is neither acquired knowledge ('ilm husuli) nor what kind of knowledge? Knowledge by direct witnessing ('ilm shuhudi). Rather, it is something of an intermediate realm (barzakh) between acquired knowledge and witnessing.",
+   "terms": [
+    "مراتب الولاية",
+    "علم حصولي",
+    "علم شهودي",
+    "برزخ"
+   ]
+  },
+  {
+   "start": 637.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By contrast, in the fourth inner depth, what kind of knowledge is it? Knowledge by direct witnessing. What next? After that he moves to the fifth inner depth. “And its language,” meaning its mode of expression, its state, is,",
+   "terms": [
+    "البطن الرابع",
+    "علم شهودي",
+    "البطن الخامس",
+    "لسانه"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 658.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“The heart of My believing servant encompasses Me.” “Neither My heavens nor My earth encompass Me, but the heart of My believing servant encompasses Me.”",
+   "terms": [
+    "وسعني قلب عبدي المؤمن",
+    "سماواتي",
+    "أرضي"
+   ]
+  },
+  {
+   "start": 658.0,
+   "end": 675.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is the middlemost of the levels of divine friendship.” As for the sixth inner depth, it is where he reaches the furthest limits of the station of the Unity of the Many. The furthest limits of the station of the Unity of the Many, of course, according to the exposition in al-Misbah.",
+   "terms": [
+    "مراتب الولاية",
+    "البطن السادس",
+    "مقام الواحدية",
+    "المصباح"
+   ]
+  },
+  {
+   "start": 675.0,
+   "end": 690.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Insofar as it spiritually unites manifestation (zuhur) and hiddenness (butun) within the sphere of the attributes of divinity (uluhiyya), which are… a sixth inner depth. This belongs to those who have reached the ultimate stages (ahl al-nihayat), namely the perfected ones (kummal) and the solitary ones (afrad).”",
+   "terms": [
+    "الظهور والبطون",
+    "صفات الألوهية",
+    "أهل النهايات",
+    "الكمل والأفراد"
+   ]
+  },
+  {
+   "start": 690.0,
+   "end": 710.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, God willing, in our discussions of the last of these twelve chapters, that is, on divine friendship, messengership (risala), and prophethood (nubuwwa), it will become clear that all the prophets, including the prophets of firm resolve (ulu al-'azm), ultimately reach, at most, what station? The station of the Unity of the Many.",
+   "terms": [
+    "الولاية",
+    "الرسالة والنبوة",
+    "أنبياء أولي العزم",
+    "مقام الواحدية"
+   ]
+  },
+  {
+   "start": 710.0,
+   "end": 721.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for… “And from the standpoint of the Presence of the Absolute Oneness of the unification of unification (ahadiyyat jam' al-jam') of the whole, unified in its very essence…”",
+   "terms": [
+    "حضرة أحدية جمع الجمع",
+    "الكل",
+    "متوحدة العين"
+   ]
+  },
+  {
+   "start": 721.75,
+   "end": 746.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“A seventh inner dimension (batn).” What is it? “Not even a hint of it is disclosed except to the possessor of the Muhammadan inheritance (irth Muhammadi),” (peace be upon him and his family). For the seventh inner dimension “belongs exclusively to him,” in his own right, “and to his heirs,” by inheritance.",
+   "terms": [
+    "البطن السابع",
+    "الإرث المحمدي",
+    "بالأصالة",
+    "بالوراثة"
+   ]
+  },
+  {
+   "start": 746.75,
+   "end": 765.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, do not debate the question of particular instances (bahth sughrawi), whether so-and-so is an heir or is not an heir. That is a question of particular instances. I might say that he is an heir, and what might you say? That he is not an heir. Someone might come along and say that the Greatest Master (al-Shaykh al-Akbar) is among the heirs, and you might say that the Greatest Master is what? That he is not among the heirs. That is not what I am discussing.",
+   "terms": [
+    "البحث الصغروي",
+    "وارث",
+    "الشيخ الأكبر",
+    "الورثة"
+   ]
+  },
+  {
+   "start": 765.75,
+   "end": 782.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I might say that the Twelve Imams are the most perfect of the heirs. Someone else who does not accept our theories and principles might come along and say what? That this has not been established. Again, that is a question of particular instances. Our entire discussion concerns what? This very proposition. Now pay close attention to what I am saying.",
+   "terms": [
+    "الأئمة الاثنا عشر",
+    "أكمل الورثة",
+    "البحث الصغروي"
+   ]
+  },
+  {
+   "start": 782.75,
+   "end": 801.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for these seven levels, if the brothers really want to study them carefully and seriously, the person who has explained them best is al-Farghani in Muntaha al-Madarik. Al-Farghani, in Muntaha al-Madarik, the first volume of which has now, praise be to God, Lord of the worlds, been published. I obtained it recently. One of the brothers brought it to me.",
+   "terms": [
+    "المراتب السبعة",
+    "الفرغاني",
+    "منتهى المدارك"
+   ]
+  },
+  {
+   "start": 801.75,
+   "end": 826.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, how did I find out? Because Mirza Hashim al-Ishkawari, after explaining these seven levels thoroughly, uses the following words in his gloss on al-Misbah, page 25. He says, “What we have stated in explaining the inner dimensions (butun) is drawn and derived from the words of the commentator al-Farghani.”",
+   "terms": [
+    "ميرزا هاشم الإشكوري",
+    "المصباح",
+    "البطون",
+    "الفرغاني"
+   ]
+  },
+  {
+   "start": 826.75,
+   "end": 844.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "From whom is all this drawn? From al-Farghani. “In his elucidation of the waystations (manazil) and spiritual stations (maqamat). I have thus explained his words by means of his own words, following the example of the learned commentator.” You will find this discussion in the first volume of Muntaha al-Madarik, in this new edition, on page 46.",
+   "terms": [
+    "الفرغاني",
+    "المنازل",
+    "المقامات",
+    "منتهى المدارك"
+   ]
+  },
+  {
+   "start": 844.75,
+   "end": 862.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Its first inner dimension is that these attributes are ascribed to his soul (nafs), but insofar as it has yet to distinguish itself from the souls of other animals.” What is its concern? Its fodder. And what is its worth? What comes out of it. That is all there is to it.",
+   "terms": [
+    "باطنها الأول",
+    "الصفات",
+    "نفسه",
+    "نفوس سائر الحيوانات"
+   ]
+  },
+  {
+   "start": 862.75,
+   "end": 881.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "True, he possesses reason ('aql), but does he make use of this reason or does he not? No, only to this extent, namely, that he makes as much use of it as a beast does. He says, “It has yet to distinguish itself from the souls of other animals except through the outward aspect of the reason concerned with livelihood ('aql ma'ishi), which is confined to worldly affairs.”",
+   "terms": [
+    "العقل",
+    "البهيمة",
+    "العقل المعيشي",
+    "أمور دنيوية"
+   ]
+  },
+  {
+   "start": 881.75,
+   "end": 897.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus his speech, his listening, his looking and his actions are confined to matters pertaining to this world, without extending to anything pertaining to the Hereafter. This is what is meant,” as God Most High has told us,",
+   "terms": [
+    "نطقه",
+    "سماعه",
+    "أمر الدنيا",
+    "أمر أخروي"
+   ]
+  },
+  {
+   "start": 897.75,
+   "end": 904.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“They know an outward aspect of the life of this world, yet of the Hereafter they are heedless.” [al-Rum 30:7]",
+   "terms": [
+    "ظاهرا من الحياة الدنيا",
+    "الآخرة",
+    "غافلون"
+   ]
+  },
+  {
+   "start": 904.75,
+   "end": 908.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "And their cry is, “Our Lord, give us in this world.” [al-Baqara 2:200]",
+   "terms": [
+    "ربنا آتنا في الدنيا"
+   ]
+  },
+  {
+   "start": 908.75,
+   "end": 926.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is the first. “Its second inner dimension is what is ascribed to his soul insofar as his reason is illuminated by the light of the Sacred Law (Shar'), and by faith (iman) in God, His books, His messengers and matters pertaining to” what? “The Hereafter. Thus he crosses over from what pertains to this world to what pertains to the Hereafter,”",
+   "terms": [
+    "باطنها الثاني",
+    "نور الشرع",
+    "الإيمان بالله",
+    "الأمور الأخروية"
+   ]
+  },
+  {
+   "start": 926.75,
+   "end": 947.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“in his speech, his listening, his looking and his actions, with understanding, sound reason and faith.” Yesterday we explained what this way of thinking is. He explains the third, the fourth, the fifth and the sixth, all of them. We shall take up no more time on that.",
+   "terms": [
+    "فهم",
+    "عقل صحيح",
+    "إيمان",
+    "المنطق"
+   ]
+  },
+  {
+   "start": 947.75,
+   "end": 961.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But he has one final point that I would like to read. It is a fundamental point, my brothers. This is important for us in epistemology (nazariyyat al-ma'rifa), so that we may understand what the paths to knowledge are and through what channels knowledge is attained.",
+   "terms": [
+    "نظرية المعرفة",
+    "طرق المعرفة",
+    "المعارف"
+   ]
+  },
+  {
+   "start": 961.75,
+   "end": 981.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Each of these notions, whether speech, listening, hearing, sight or power, has, at each of these ranks, an effect (athar) and a determination (hukm) peculiar to it.”",
+   "terms": [
+    "سماعا",
+    "سمعا",
+    "بصرا",
+    "أثر وحكم خاص"
+   ]
+  },
+  {
+   "start": 981.75,
+   "end": 996.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is a very important point. Now, does an animal possess sight or does it not? It possesses sight. You too possess sight. What is the difference between the two kinds of sight?",
+   "terms": [
+    "الحيوان",
+    "البصر"
+   ]
+  },
+  {
+   "start": 996.75,
+   "end": 1016.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you look at it from the outward standpoint, perhaps some of the external faculties (quwa zahiriyya) of animals, indeed this is certainly the case, are stronger than what? Stronger than the external faculties and senses of human beings. Even so, are these faculties that I possess nobler, or are the faculties that the animal possesses nobler?",
+   "terms": [
+    "القوى الظاهرية",
+    "الحواس الظاهرية",
+    "الإنسان",
+    "أشرف"
+   ]
+  },
+  {
+   "start": 1016.75,
+   "end": 1034.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer is that through these faculties of yours you can cross over to what lies beyond them, what we call faith, what we call the apprehension of divine realities (idrak al-haqa'iq al-ilahiyya). But can an animal do that? Can it draw a lesson through this reflective way of looking at things (nazar i'tibari), or can it not?",
+   "terms": [
+    "الإيمان",
+    "إدراك الحقائق الإلهية",
+    "النظر الاعتباري",
+    "يعتبر"
+   ]
+  },
+  {
+   "start": 1034.75,
+   "end": 1055.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The same applies to the second inner dimension. And the same applies to what? The third inner dimension. What is the conclusion? What conclusion do we arrive at? Each higher level of these faculties, if one acts in accordance with its requirements, is nobler than these same faculties at the level below it.",
+   "terms": [
+    "البطن الثاني",
+    "البطن الثالث",
+    "القوى",
+    "المرتبة الأدنى"
+   ]
+  },
+  {
+   "start": 1055.75,
+   "end": 1076.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When I say “nobler,” I mean ontologically nobler, not nobler in jurisprudence (fiqh). Otherwise, as far as nobility in jurisprudence is concerned, is the compensation (diya) for the eye of a profligate, wicked man who is like a beast the same as that for the eye of a scholar, or does it differ? No, from the standpoint of jurisprudence there is no difference between them. That involves other considerations. But I am speaking from the standpoint of existence and ontological nobility.",
+   "terms": [
+    "الأشرف الوجودي",
+    "الأشرف الفقهي",
+    "ديتها",
+    "الأشرفية الوجودية"
+   ]
+  },
+  {
+   "start": 1076.75,
+   "end": 1095.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Each of these levels has faculties peculiar to it. Once you understand that, you understand the narrations (riwayat) about spirits (arwah), that some people possess three spirits, some possess four spirits, and some possess how many? Five spirits.",
+   "terms": [
+    "القوى",
+    "روايات",
+    "الأرواح",
+    "خمسة أرواح"
+   ]
+  },
+  {
+   "start": 1095.75,
+   "end": 1117.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does it mean that the Imam and the Prophet possess five spirits? It means that the faculties with which each has been endowed are more numerous than the faculties with which someone possessing four spirits has been endowed. Take someone who has four spirits. The believer, for example, has a fourth spirit. Does what the believer has been endowed with exist in the nonbeliever or does it not? It does not.",
+   "terms": [
+    "الإمام",
+    "النبي",
+    "أرواح أربعة",
+    "المؤمن"
+   ]
+  },
+  {
+   "start": 1117.75,
+   "end": 1132.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we speak of spirits, we do not mean that one individual actually becomes a multiplicity. No, no. We mean these aspects of existence (shu'un wujudiyya), these faculties. Of course, they are present in everyone, but they are present in a graded manner (tashkik). Some people actualize them, because they are all present potentially (bi-l-quwwa). For example,",
+   "terms": [
+    "الأرواح",
+    "الشؤون الوجودية",
+    "التشكيك",
+    "بالقوة"
+   ]
+  },
+  {
+   "start": 1132.75,
+   "end": 1136.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And God brought you forth from your mothers’ wombs knowing nothing.” [al-Nahl 16:78]",
+   "terms": [
+    "بطون أمهاتكم",
+    "لا تعلمون شيئا"
+   ]
+  },
+  {
+   "start": 1136.75,
+   "end": 1156.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are present potentially, but some people actualize them, and others do what? They do not actualize them. Is this point clear? Good. Now, if you have been endowed with external faculties, “Whoever lacks a sense lacks” what? “A branch of knowledge.” Now extend the scope of this logical principle of Aristotle’s.",
+   "terms": [
+    "بالقوة",
+    "قوى ظاهرية",
+    "من فقد حسا فقد علما",
+    "أرسطو"
+   ]
+  },
+  {
+   "start": 1156.75,
+   "end": 1179.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you lose an external sense, what knowledge do you lose? External knowledge. If you lose the first inner sense (hiss batini), you lose the knowledge of which inner dimension? The first. If you lose the second inner sense, that of the second inner dimension, what knowledge do you lose? The knowledge of the second inner dimension. And so on.",
+   "terms": [
+    "الحس الظاهري",
+    "الحس الباطني الأول",
+    "معارف البطن الأول",
+    "البطن الثاني"
+   ]
+  },
+  {
+   "start": 1179.75,
+   "end": 1204.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether this meaning has become clear. This helps us a great deal in understanding the knowledge of the prophets, the knowledge of the designated successors (awsiya'), the knowledge of the friends of God (awliya') and the knowledge of the Imams. Do not imagine that it is like the familiar processes of study, that just as we acquire knowledge, they too acquire this same kind of knowledge. No. Each has his own particular instrument and his own particular way of acquiring knowledge.",
+   "terms": [
+    "علوم الأنبياء",
+    "علوم الأوصياء",
+    "علوم الأولياء",
+    "علوم الأئمة"
+   ]
+  },
+  {
+   "start": 1204.75,
+   "end": 1225.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He adds one further point to this. He says, “Each of these notions, whether speech, listening, hearing, sight or power, has, at each of these seven ranks, an effect and a determination.”",
+   "terms": [
+    "قولا",
+    "سماعا",
+    "الرتب السبع",
+    "أثر وحكم"
+   ]
+  },
+  {
+   "start": 1225.75,
+   "end": 1240.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. A determination and an effect, an effect and a determination. “Through the absence of both…” If this effect and determination are absent, that is, if this faculty connected with this inner dimension is absent, what happens? He says,",
+   "terms": [
+    "حكم وأثر",
+    "بانتفائهما",
+    "القوة",
+    "الباطن"
+   ]
+  },
+  {
+   "start": 1240.75,
+   "end": 1265.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The absence of both from a human individual at any one of these ranks entails that individual’s being mute at that rank.” It does not merely entail his being mute. What else does it entail? His blindness. And what else does it entail? His deafness.",
+   "terms": [
+    "شخص إنساني",
+    "بكم",
+    "عماه",
+    "صممه"
+   ]
+  },
+  {
+   "start": 1265.75,
+   "end": 1283.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, at every level, if a human being does not actualize these faculties associated with that level, the consequence is that he is “deaf, mute and blind” [al-Baqara 2:18]. At every level.",
+   "terms": [
+    "مرتبة",
+    "القوى",
+    "صم بكم عمي"
+   ]
+  },
+  {
+   "start": 1283.75,
+   "end": 1305.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, I, who have no knowledge of the third level, who have not reached it and have not actualized its faculties, can I understand it or can I not? Can I hear it or can I not? Can I speak about it or can I not? Can I behold it or can I not?",
+   "terms": [
+    "قوى المرتبة الثالثة",
+    "أفهمها",
+    "أسمعها",
+    "أشاهدها"
+   ]
+  },
+  {
+   "start": 1305.75,
+   "end": 1316.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "Thus, “Deaf, mute and blind.” What comes next? “So they do not return.” [al-Baqara 2:18]",
+   "terms": [
+    "صم بكم عمي",
+    "فهم لا يرجعون"
+   ]
+  },
+  {
+   "start": 1316.75,
+   "end": 1323.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "He says, “From this you understand the words of God Most High, ‘Deaf, mute and blind, so they do not return.’” [al-Baqara 2:18]",
+   "terms": [
+    "صم بكم عمي",
+    "فهم لا يرجعون"
+   ]
+  },
+  {
+   "start": 1323.75,
+   "end": 1343.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“That is, they do not return from this world to the Hereafter.” Well, that is one of the levels. Which one? This is the first inner dimension. If someone is blind at this first inner dimension, if he does not make it a means of drawing a lesson that leads him to the Hereafter, then what is he in relation to the Hereafter? What will he be? He will not merely be blind.",
+   "terms": [
+    "الدنيا",
+    "الآخرة",
+    "البطن الأول",
+    "عبرة"
+   ]
+  },
+  {
+   "start": 1343.75,
+   "end": 1347.75,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Whoever is blind in this world will be” what? “Blind in the Hereafter.” [al-Isra' 17:72]",
+   "terms": [
+    "ومن كان في هذه أعمى",
+    "في الآخرة أعمى"
+   ]
+  },
+  {
+   "start": 1347.75,
+   "end": 1367.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And whoever is deaf in this world will be deaf in the Hereafter. Whoever is mute in this world will be mute in the Hereafter. He says that this is not all. This is the first of those levels. “And from one inner dimension to another.” They do not merely fail to return to the Hereafter. They also fail to return from one inner dimension to another.",
+   "terms": [
+    "أصم",
+    "أبكم",
+    "الآخرة",
+    "من بطن إلى بطن"
+   ]
+  },
+  {
+   "start": 1367.75,
+   "end": 1384.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And from a first inner dimension to a second inner dimension.” For they could hear, see and speak in the first inner dimension. But when they reached the second inner dimension, could they hear, see and speak, or were they “deaf, mute and blind, so they…”?",
+   "terms": [
+    "البطن الأول",
+    "البطن الثاني",
+    "سميعين بصيرين متكلمين",
+    "صم بكم عمي"
+   ]
+  },
+  {
+   "start": 1384.75,
+   "end": 1403.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let no one say to us, “By God, are you not imposing meanings on the verses? What sort of exegesis is this?” My dear brothers, by God, this is not exegesis (tafsir). This is an exposition of what? Is what we have said exegesis, or is it identifying an instance (misdaq)? No, I seek refuge in God! I seek refuge in God! What do you mean, exegesis? Can anyone simply do that arbitrarily?",
+   "terms": [
+    "الآيات",
+    "تفسير",
+    "بيان مصداق",
+    "جزاف"
+   ]
+  },
+  {
+   "start": 1403.75,
+   "end": 1417.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, a person can, through his experience, his learning and his knowledge, where others mention one instance, mention how many himself? He can mention two instances, three instances, four instances, provided those conditions are met. Good.",
+   "terms": [
+    "مصداق",
+    "مصاديق",
+    "الشرائط"
+   ]
+  },
+  {
+   "start": 1417.75,
+   "end": 1439.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he summarizes this on page 48. He says, “People are of varying degrees in the opening up of these inner dimensions,” meaning the seven levels. “Among them are those for whom no door has been opened at all.” And who are they? “They are the insane and children.”",
+   "terms": [
+    "فتح هذه الأبطن",
+    "المراتب السبع",
+    "المجانين",
+    "الأطفال"
+   ]
+  },
+  {
+   "start": 1439.89,
+   "end": 1462.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among them are those for whom only the first door has been opened. They are those who have been given good in this world and who have no…” Of course, this too is one of the common errors, my dear friends. He says, “He is one who has been given good in this world and who has no share in the Hereafter.” No! He is one who has been given something in this world, not one who has been given good in this world. It is the same error that, if you remember, we quoted from Sayyid al-Tabataba'i.",
+   "terms": [
+    "السيد الطباطبائي",
+    "الدنيا",
+    "الآخرة",
+    "خلاق"
+   ]
+  },
+  {
+   "start": 1462.89,
+   "end": 1476.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among them are those for whom a second door has been opened. Such a person is among the ordinary adherents of Islam and faith (iman).” Generally speaking, you and I are at this level, my dear friends. Generally, what we say is,",
+   "terms": [
+    "عوام أهل الإسلام والإيمان",
+    "الإيمان"
+   ]
+  },
+  {
+   "start": 1476.89,
+   "end": 1480.89,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Our Lord, give us good in this world and good in the Hereafter.” [al-Baqara 2:201]",
+   "terms": [
+    "ربنا آتنا في الدنيا حسنة",
+    "الآخرة"
+   ]
+  },
+  {
+   "start": 1480.89,
+   "end": 1495.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among them are those for whom a third door has been opened. Such a person is among the elect of the people of faith. Among them are those for whom a fourth door has been opened. Such a person is among those at the beginning of the station (maqam) of sainthood (wilaya) and spiritual excellence (ihsan).”",
+   "terms": [
+    "خواص أهل الإيمان",
+    "مقام الولاية",
+    "الإحسان"
+   ]
+  },
+  {
+   "start": 1495.89,
+   "end": 1509.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among them are those for whom…” This rests on another understanding of spiritual excellence, because there is a narration (riwaya) concerning spiritual excellence that speaks of worshipping God seeing Him, rather than worshipping God as though you saw Him. So what does he make this? He makes the fourth inner dimension (batn) the first degree of spiritual excellence. In any case,",
+   "terms": [
+    "الإحسان",
+    "رواية",
+    "أن تراه",
+    "البطن الرابع"
+   ]
+  },
+  {
+   "start": 1509.89,
+   "end": 1529.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Among them are those for whom a fifth door has been opened. Such a person is among those midway through the station of sainthood. Among them are those for whom a sixth door has been opened. Such a person is among those who have reached the final stages. These are the perfected ones (kummal) and the unique individuals (afrad). And not even a small aperture in the seventh door is opened…”",
+   "terms": [
+    "مقام الولاية",
+    "أهل النهايات",
+    "الكمل",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 1529.89,
+   "end": 1542.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, a window in it. Except for whom? “Except for the bearer of the Muhammadan inheritance (al-irth al-Muhammadi), for the seventh inner dimension is the exclusive preserve of…” Whom? “Of him (peace be upon him and his family).”",
+   "terms": [
+    "خوخة",
+    "الإرث المحمدي",
+    "البطن السابع"
+   ]
+  },
+  {
+   "start": 1542.89,
+   "end": 1561.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, that concludes what pertains to these stations. Now, there is a valuable discussion which, God willing, will have to be left until next year. But since it will take us some time to get there, I shall try to say a little about it.",
+   "terms": [
+    "المقامات"
+   ]
+  },
+  {
+   "start": 1561.89,
+   "end": 1582.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God willing, in chapter twelve we shall come to an explanation of the distinction between sainthood, messengership (risala) and what? Prophethood (nubuwwa). If the brothers remember, I do not know whether they have the book with them, there in chapter twelve, our last chapter, which is really one of the most important chapters dealing with the subjects of mystical gnosis ('irfan),",
+   "terms": [
+    "الولاية",
+    "الرسالة",
+    "النبوة",
+    "المباحث العرفانية"
+   ]
+  },
+  {
+   "start": 1582.89,
+   "end": 1599.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "he says, “On prophethood, messengership and sainthood. It has already been stated that the Real (al-Haqq), exalted is He, has an outward and an inward aspect. The inward aspect is such and such, and the outward aspect is such and such.” We shall discuss this, God willing. But for now, I shall anticipate the discussion in broad outline, since, as I told you, this will carry over into next year.",
+   "terms": [
+    "الحق تعالى",
+    "الظاهر",
+    "الباطن",
+    "النبوة والرسالة والولاية"
+   ]
+  },
+  {
+   "start": 1599.89,
+   "end": 1619.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here is a passage from Sayyid Hashim al-Ishkawari in his gloss on al-Misbah, page 25. He says, “The aspect of sainthood is the aspect of divine reality and unity.” It faces in that direction, meaning the inward aspect, the aspect of the spiritual dominion (malakut).",
+   "terms": [
+    "السيد هاشم الإشكوري",
+    "المصباح",
+    "الحقانية الإلهية",
+    "الملكوت"
+   ]
+  },
+  {
+   "start": 1619.89,
+   "end": 1639.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The aspect of messengership and prophethood is his aspect of contingency (imkan), creatureliness and multiplicity (kathra).” That is why we have said time and again that sainthood is the inward dimension of what? The inward dimension of messengership, prophethood and the like.",
+   "terms": [
+    "الإمكانية",
+    "الخلقية",
+    "الكثرة",
+    "باطن الرسالة والنبوة"
+   ]
+  },
+  {
+   "start": 1639.89,
+   "end": 1655.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus it has become apparent…” Well, which of the two is nobler in terms of existence (wujud)? Ontologically nobler? Obviously, sainthood will be nobler. But pay attention to this principle that I repeatedly mention and emphasize.",
+   "terms": [
+    "الولاية",
+    "أشرف وجوديا"
+   ]
+  },
+  {
+   "start": 1655.89,
+   "end": 1675.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we say that the aspect of sainthood is nobler than that of messengership and prophethood, do not let it occur to you that every instance of sainthood is nobler than every instance of prophethood. No! What we mean is that the aspect of sainthood in a given person is nobler than what aspect of his? His prophethood.",
+   "terms": [
+    "جهة الولاية",
+    "الرسالة",
+    "النبوة"
+   ]
+  },
+  {
+   "start": 1675.89,
+   "end": 1694.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus it has become apparent that the aspect of sainthood is ontologically nobler, superior and more perfect than the aspect of prophethood and messengership when they are united in a single person.” For what possibility might there be? A person may be a saint (wali) without being a prophet.",
+   "terms": [
+    "الولاية",
+    "النبوة",
+    "الرسالة",
+    "ولي"
+   ]
+  },
+  {
+   "start": 1694.89,
+   "end": 1713.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The converse, however, does not hold. We cannot conceive of a prophet or messenger without what? Without a degree of sainthood commensurate with that office. Pay close attention. There can be a saint who is not a prophet, but there cannot be a prophet or messenger who is not a saint. Good.",
+   "terms": [
+    "نبي",
+    "رسول",
+    "ولاية",
+    "ولي"
+   ]
+  },
+  {
+   "start": 1713.89,
+   "end": 1729.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “When they are united in a single person and the respective aspects are considered.” Pay close attention. “This does not mean that the saint is superior to and more perfect than the prophet.” That is not how it is. Otherwise, what do we believe about the Imams of the Children of Israel?",
+   "terms": [
+    "الولي",
+    "النبي",
+    "أئمة بني إسرائيل"
+   ]
+  },
+  {
+   "start": 1729.89,
+   "end": 1748.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Were there saints among them? Were there Imams or were there no Imams who were saints? Yes, there was sainthood. Does that mean their sainthood was nobler than the prophethood of the Seal of the Prophets (peace be upon him and his family), or than the prophethood of the prophets of firm resolve (ulu al-'azm)? They themselves were not prophets of firm resolve. How could their sainthood be superior to the prophethood of the prophets of firm resolve? That is inconceivable.",
+   "terms": [
+    "أولياء",
+    "الخاتم",
+    "أنبياء أولي العزم",
+    "الولاية"
+   ]
+  },
+  {
+   "start": 1748.89,
+   "end": 1762.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yes, this proposition holds within one and the same person. Pay close attention to what I am saying. He says, “This does not mean that the saint is superior to and more perfect than the prophet, the messenger and those of firm resolve, for they possess intense and complete sainthood in accordance with their respective ranks.”",
+   "terms": [
+    "الولي",
+    "أولي العزم",
+    "الولاية الشديدة التامة",
+    "مراتبهم"
+   ]
+  },
+  {
+   "start": 1762.89,
+   "end": 1778.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How could he be superior to the prophet? That prophet may occupy a higher rank in his prophethood, in which case his sainthood will also be what? Higher. Good. Now, this is a lengthy discussion, and I do not wish to go into it. He says that at this point you can understand the following.",
+   "terms": [
+    "النبي",
+    "النبوة",
+    "الولاية"
+   ]
+  },
+  {
+   "start": 1778.89,
+   "end": 1797.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the aspect of sainthood is nobler than the aspect of prophethood and messengership, then whose prophethood is absolutely the highest of all prophethoods? That of the Seal of the Prophets. His sainthood, then, will be the highest of what? The highest of all sainthoods.",
+   "terms": [
+    "جهة الولاية",
+    "النبوة والرسالة",
+    "الخاتم",
+    "أعلى الولايات"
+   ]
+  },
+  {
+   "start": 1797.89,
+   "end": 1817.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And his Muhammadan heirs, the Imams (the choicest blessings and peace be upon them), which dimension of him did they inherit? The aspect of sainthood. It is higher than all previous sainthoods. They will therefore be superior to whom? To all previous prophets, including the prophets of firm resolve.",
+   "terms": [
+    "ورثته المحمديون",
+    "الأئمة",
+    "الولاية",
+    "أنبياء أولي العزم"
+   ]
+  },
+  {
+   "start": 1817.89,
+   "end": 1835.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I do not know whether you realize that this is one of the arguments the gnostics ('urafa') use to establish the absolute superiority of our Imams over the other prophets. He says, “Thus, over the horizon of this exposition there has risen the sun of the mystery of the precedence of the Muhammadan legatees (awsiya')",
+   "terms": [
+    "العرفاء",
+    "أفضلية أئمتنا",
+    "الأوصياء المحمديين"
+   ]
+  },
+  {
+   "start": 1835.89,
+   "end": 1855.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "over the preceding prophets, both those of firm resolve and the others.” By how many degrees? “By many degrees.” On what basis do we say “by many degrees”? Because these men inherited the sainthood of the Seal of the Prophets (peace be upon him and his family).",
+   "terms": [
+    "الأنبياء السابقين",
+    "أولي العزم",
+    "ولاية الخاتم"
+   ]
+  },
+  {
+   "start": 1855.89,
+   "end": 1872.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, why were they not prophets? It is not enough to say that the Sacred Law (Shari'a) was the final one. He could have left it unsealed and let it continue. The answer is that he brought something that left humanity with no need for another Sacred Law.",
+   "terms": [
+    "أنبياء",
+    "الشريعة",
+    "خاتمة"
+   ]
+  },
+  {
+   "start": 1872.89,
+   "end": 1887.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There was no longer any need. Otherwise, had there been a need, what would have happened to prophethood? It would have continued. But someone came and brought a Book and a Sacred Law sufficient for humanity and its needs, and providing for all its requirements until the coming of the Hour. What remains for the second person?",
+   "terms": [
+    "النبوة",
+    "كتاب",
+    "شريعة",
+    "قيام الساعة"
+   ]
+  },
+  {
+   "start": 1887.89,
+   "end": 1904.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear friends, suppose we have a mosque and want a congregational prayer leader (imam jama'a). We find a prayer leader, the best of all prayer leaders, and appoint him. Then a second man comes along who equals the first imam in the sciences, knowledge and piety (taqwa). What are we to do, my dear friends? Have him stand alongside him? What must he do? Where is he to stand?",
+   "terms": [
+    "مسجد",
+    "إمام جماعة",
+    "المعارف",
+    "التقوى"
+   ]
+  },
+  {
+   "start": 1904.89,
+   "end": 1926.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He stands behind him, and that settles the matter. It is not because this man is inferior in terms of his inward stations. Although, let me make it clear to you, we do in fact believe that the sainthood of the Seal of the Prophets, his stations of sainthood, are higher than whose? Than those of our Imams (the choicest blessings and peace be upon them). We have no doubt about this.",
+   "terms": [
+    "المقامات الباطنية",
+    "خاتم الأنبياء",
+    "مقاماته الولائية",
+    "أئمتنا"
+   ]
+  },
+  {
+   "start": 1926.89,
+   "end": 1945.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we said that he is the one from whom the inheritance comes, and he is the intermediary of divine effusion (wasitat al-fayd) for whom? For his heirs. But my point is, why were they not prophets, just as the other prophets became prophets? The answer depends on whether or not there is a need. There is no longer any need.",
+   "terms": [
+    "صاحب الإرث",
+    "واسطة الفيض",
+    "ورثته",
+    "أنبياء"
+   ]
+  },
+  {
+   "start": 1945.89,
+   "end": 1960.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And the others. Indeed, the precedence…” Now here we have a new point. Pay close attention to what I am saying. He says, “Indeed, the precedence of the scholars of the Muhammadan community (umma) over those who came before.”",
+   "terms": [
+    "علماء الأمة المحمدية",
+    "السابقين"
+   ]
+  },
+  {
+   "start": 1960.89,
+   "end": 1979.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if a scholar of this community were truly able to do so, someone other than the Ahl al-Bayt (the Prophet's household) (God's peace be upon them), for their case lies altogether beyond our conception… No, I mean a scholar of the school of the Ahl al-Bayt who was truly able to become a genuine heir to the noble Prophet, a genuine heir to the Imams of the Ahl al-Bayt. His stations of sainthood might rise",
+   "terms": [
+    "أهل البيت",
+    "النبي الأكرم",
+    "أئمة أهل البيت",
+    "مقاماته الولائية"
+   ]
+  },
+  {
+   "start": 1979.89,
+   "end": 1995.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "above those of some of the prophets, in respect of sainthood, mind you, not in respect of prophethood. “Indeed, the precedence of the scholars of the Muhammadan community over those who came before, or their being of the same degree and station as they. For you have learned that",
+   "terms": [
+    "الولاية",
+    "النبوة",
+    "علماء الأمة المحمدية",
+    "مقامهم"
+   ]
+  },
+  {
+   "start": 1995.89,
+   "end": 2012.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the highest degree attained by the perfected ones among the preceding messengers of firm resolve, whether in spiritual state (hal), utterance or station, and their origin and wellspring, is the sixth inner dimension.” But what of these scholars of the Muhammadan community? They can be the heirs of whom? Of the one who reached the seventh inner dimension.",
+   "terms": [
+    "الكمل",
+    "أولي العزم",
+    "البطن السادس",
+    "البطن السابع"
+   ]
+  },
+  {
+   "start": 2012.89,
+   "end": 2033.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The station of the Muhammadan heir and his rank lie in the seventh inner dimension, the first determination (al-ta'ayyun al-awwal) and the all-embracing true unity (al-wahda al-haqiqiyya al-jami'a),” and so forth. God Almighty willing, I have mentioned this only because our discussion has reached this point. The detailed treatment is left to chapter twelve of these chapters.",
+   "terms": [
+    "الوارث المحمدي",
+    "البطن السابع",
+    "التعين الأول",
+    "الوحدة الحقيقية الجامعة"
+   ]
+  },
+  {
+   "start": 2033.89,
+   "end": 2053.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among the matters mentioned, perhaps once or twice, was that he told us that those who have been endowed with certain degrees of knowledge, some of these seven degrees, come to possess powers of intervention (tasarrufat).",
+   "terms": [
+    "مراتب المعارف",
+    "المراتب السبع",
+    "تصرفات"
+   ]
+  },
+  {
+   "start": 2053.89,
+   "end": 2071.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Among these powers of intervention he mentioned bringing the dead back to life. He mentioned bringing forth in winter what is available in summer. He mentioned releasing those confined in the intermediate realms (barazikh). He mentioned that such a person has the power not only to go himself to the world of the spiritual dominion and to the intermediate world (barzakh) and the inward realm,",
+   "terms": [
+    "إحياء الأموات",
+    "البرازخ",
+    "عالم الملكوت",
+    "عالم البرزخ"
+   ]
+  },
+  {
+   "start": 2071.89,
+   "end": 2088.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but can even take someone with him to show him which world? The intermediate world. But one of the matters he repeated two or three times was the question of folding time and space (tayy al-zaman wa-l-makan). What does folding time and space mean? In fact, with regard to folding time and space,",
+   "terms": [
+    "عالم البرزخ",
+    "طي الزمان والمكان"
+   ]
+  },
+  {
+   "start": 2088.89,
+   "end": 2105.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "a number of instances (masadiq) are cited for folding time and space. The first instance is that a human being has the power to fold time and to fold what? Space. What does it mean for him to fold time and fold space?",
+   "terms": [
+    "مصاديق",
+    "طي الزمان",
+    "طي المكان"
+   ]
+  },
+  {
+   "start": 2105.89,
+   "end": 2122.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It means that the work you yourself perform in a year, this person can perform in what span of time? In a day. The distance that takes you so much time to cover, he covers in a single instant. Perhaps this is one of the clearest instances of folding what? Folding the earth (tayy al-ard),",
+   "terms": [
+    "آن واحد",
+    "طي الأرض"
+   ]
+  },
+  {
+   "start": 2122.89,
+   "end": 2139.89,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "as it is called, although the phenomenon is more general than folding the earth, or folding what? Folding time. This is one instance. Some may also claim this station for themselves. It is not difficult, because this is one of the stations associated with the jinn, if you remember what we discussed previously.",
+   "terms": [
+    "طي الأرض",
+    "طي الزمان",
+    "المقامات",
+    "الجن"
+   ]
+  },
+  {
+   "start": 2139.89,
+   "end": 2159.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that folding time and space is among the things that whom can accomplish? That the jinn can accomplish. I do not know whether the brothers remember or not. Yes. He said, “Thus he is a jinn. Folding space and time, penetrating through things and so forth are among their distinctive properties,” among the distinctive properties of the jinn, and the distinctive properties of whom? Of the angels.",
+   "terms": [
+    "طي المكان والزمان",
+    "النفوذ",
+    "الجن",
+    "الملائكة"
+   ]
+  },
+  {
+   "start": 2159.85,
+   "end": 2172.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second instance, to which I believe the Qur'an has very clearly alluded, is the instance of whom? That righteous servant, or that servant who said,",
+   "terms": [
+    "المصداق",
+    "القرآن",
+    "العبد الصالح"
+   ]
+  },
+  {
+   "start": 2172.85,
+   "end": 2178.85,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Who will bring me her throne before they come to me in submission?” [al-Naml 27:38]",
+   "terms": [
+    "عرشها",
+    "مسلمين"
+   ]
+  },
+  {
+   "start": 2178.85,
+   "end": 2181.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The Qur'an referred to two instances.",
+   "terms": [
+    "القرآن",
+    "مصداقين"
+   ]
+  },
+  {
+   "start": 2181.85,
+   "end": 2183.85,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“A mighty one ('ifrit) among the jinn said.” [al-Naml 27:39]",
+   "terms": [
+    "عفريت",
+    "الجن"
+   ]
+  },
+  {
+   "start": 2183.85,
+   "end": 2186.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That was one case. What was the second case?",
+   "terms": []
+  },
+  {
+   "start": 2186.85,
+   "end": 2196.85,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“The one who had knowledge of the Book said, ‘I will bring it to you before your gaze returns to you.’” [al-Naml 27:40]",
+   "terms": [
+    "علم من الكتاب",
+    "يرتد إليك طرفك"
+   ]
+  },
+  {
+   "start": 2196.85,
+   "end": 2219.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sayyid al-Tabataba'i (may God Most High have mercy on him), in his commentary on this verse, in volume fifteen, page three hundred, clearly refers to this point there. He says, “It becomes evident from what has preceded that this knowledge was not of the kind of discursive sciences ('ulum fikriyya) that admit of acquisition and outward learning.”",
+   "terms": [
+    "السيد الطباطبائي",
+    "العلوم الفكرية",
+    "الاكتساب",
+    "التعلم الظاهري"
+   ]
+  },
+  {
+   "start": 2219.85,
+   "end": 2234.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not come by this route. In other words, is this knowledge acquired through study ('ilm al-dirasa) or knowledge received through inheritance ('ilm al-wiratha)? This is another kind of knowledge. It requires drawing near in being (al-iqtirab al-wujudi). And the closest of all people to him is 'Ali ibn Abi Talib. Thus it requires that proximity in being.",
+   "terms": [
+    "علم الدراسة",
+    "علم الوراثة",
+    "الاقتراب الوجودي",
+    "علي بن أبي طالب"
+   ]
+  },
+  {
+   "start": 2234.85,
+   "end": 2236.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, what does this mean?",
+   "terms": []
+  },
+  {
+   "start": 2236.85,
+   "end": 2239.85,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Before your gaze returns to you.” [al-Naml 27:40]",
+   "terms": [
+    "يرتد إليك طرفك"
+   ]
+  },
+  {
+   "start": 2239.85,
+   "end": 2253.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He offers an interpretation of it. Whether you accept it or not is another matter. He says, “What is meant is that I will bring it to you in less than the time interval between looking at a thing and acquiring knowledge of it.”",
+   "terms": [
+    "الفاصلة الزمانية",
+    "النظر",
+    "العلم"
+   ]
+  },
+  {
+   "start": 2253.85,
+   "end": 2266.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When a person looks at something, what does he acquire after looking? Knowledge. He says it takes less than that interval of time. Now, this is not the apparent meaning of the verse, but Sayyid al-Tabataba'i interprets it in this sense.",
+   "terms": [
+    "العلم",
+    "الفاصلة الزمانية",
+    "ظاهر الآية",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 2266.85,
+   "end": 2287.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, there has been a detailed discussion among the gnostics ('urafa') about what precisely this man does. If the throne is situated over there, and we know that we are living in which world, the material world ('alam al-madda) or the imaginal world ('alam al-mithal)? In the material world. Ultimately, does moving from one place to another require time or does it not? It requires time.",
+   "terms": [
+    "العرفاء",
+    "عالم المادة",
+    "عالم المثال",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 2287.85,
+   "end": 2301.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does this man do? Does he cause it to cease to exist there and bring it into existence here? What happens? Here, on page three hundred and seventy, he gives a brief account.",
+   "terms": [
+    "يعدمه",
+    "يوجده"
+   ]
+  },
+  {
+   "start": 2301.85,
+   "end": 2322.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The explanations he has transmitted,” meaning those he transmitted in al-Majma', “are five in number. The first is that the angels carried it to him. The second is that the wind carried it. The third is that God created in it a succession of movements.”",
+   "terms": [
+    "المجمع",
+    "الملائكة",
+    "الريح",
+    "حركات متوالية"
+   ]
+  },
+  {
+   "start": 2322.85,
+   "end": 2340.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The fourth is that the ground at the spot where it stood over there split open, and then the throne sprang up before Solomon. The fifth is that God caused it to cease to exist in its original location and restored it”—where?—“in Solomon's assembly.” These are the five explanations he transmits from al-Tabrisi's al-Majma'.",
+   "terms": [
+    "سليمان",
+    "أعدمه",
+    "المجمع",
+    "الطبرسي"
+   ]
+  },
+  {
+   "start": 2340.85,
+   "end": 2353.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “There is another explanation mentioned by some of them,” meaning the gnostics, “namely, that existence (wujud) proceeds through the renewal of similars (tajaddud al-amthal).” At every instant there is a coming into existence and what else? A cessation of existence.",
+   "terms": [
+    "العرفاء",
+    "الوجود",
+    "تجدد الأمثال",
+    "انعدام"
+   ]
+  },
+  {
+   "start": 2353.85,
+   "end": 2366.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Through His bringing it into existence, through the renewal of similars, through His bringing it into existence. God had bestowed existence upon her throne over there, followed by a cessation of existence, and then He brought it into existence once again where? In Solomon's presence.",
+   "terms": [
+    "تجدد الأمثال",
+    "إيجاده",
+    "أفاض الله الوجود",
+    "سليمان"
+   ]
+  },
+  {
+   "start": 2366.85,
+   "end": 2379.85,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He does not accept these explanations. He says, “These explanations range from what is impossible to what there is no evidence for.” Now, what really happened is another discussion. God willing, perhaps we shall discuss it in the chapter on Solomon (al-Fass al-Sulaymani), with a reference to this point.",
+   "terms": [
+    "ممتنع",
+    "دليل",
+    "الفص السليماني"
+   ]
+  },
+  {
+   "start": 2379.85,
+   "end": 2449.71,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Outro music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}
