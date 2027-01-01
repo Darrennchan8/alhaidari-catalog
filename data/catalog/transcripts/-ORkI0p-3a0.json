@@ -1,0 +1,1862 @@
+{
+ "id": "-ORkI0p-3a0",
+ "model": "gpt-6.3-astra",
+ "created_at": "2027-01-01T09:10:18.977863Z",
+ "duration": 2565.43,
+ "chunks": 4,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 716.7115305,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T09:10:18.977863Z",
+   "problem": null,
+   "segment_count": 46
+  },
+  {
+   "start": 716.7115305,
+   "end": 1431.240272,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T09:10:18.977863Z",
+   "problem": null,
+   "segment_count": 40
+  },
+  {
+   "start": 1431.240272,
+   "end": 2149.0678909999997,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T09:10:18.977863Z",
+   "problem": null,
+   "segment_count": 46
+  },
+  {
+   "start": 2149.0678909999997,
+   "end": 2565.43,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T09:10:18.977863Z",
+   "problem": null,
+   "segment_count": 19
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 60.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed. In the name of God, the All-Merciful, the Most Compassionate. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 64.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad.",
+   "terms": [
+    "محمد",
+    "آل محمد"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 84.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In fact, we said that, as regards the study of the names and attributes (al-asma' wa-l-sifat), the discussion concerns a number of matters.",
+   "terms": [
+    "الأسماء",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 106.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The first matter is that the narrations (riwayat) we have received, in addition to the Qur'anic verses, have placed great emphasis on acquiring knowledge of the divine names, strongly encouraged it and aroused a great longing for it. We explained what it means to know a name and what it means to enumerate (ihsa') a name.",
+   "terms": [
+    "الروايات",
+    "الأسماء الإلهية",
+    "معرفة الاسم",
+    "إحصاء الاسم"
+   ]
+  },
+  {
+   "start": 106.0,
+   "end": 110.0,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever enumerates them shall enter Paradise.”",
+   "terms": [
+    "من أحصاها",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 110.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What is meant by enumeration in these narrations? We touched upon this question in our previous discussions.",
+   "terms": [
+    "الإحصاء",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 138.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second question, which we needed to dwell on for a little while, and which we said deserved our attention, is this. Are the divine names distinct from one another or are they not?",
+   "terms": [
+    "الأسماء الإلهية",
+    "تتمايز"
+   ]
+  },
+  {
+   "start": 138.0,
+   "end": 161.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that in this second inquiry we ought to examine two matters. First of all, is God, glorified and exalted is He, truly characterized by these attributes, and does He truly bear these names, or does He not?",
+   "terms": [
+    "الأوصاف",
+    "الأسماء",
+    "حقيقة"
+   ]
+  },
+  {
+   "start": 161.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here the brothers will recall that in the previous discussion we examined the theory of Shaykh al-Saduq, in which he maintained that God, glorified and exalted is He, does not truly bear these names.",
+   "terms": [
+    "الشيخ الصدوق",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 202.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, when we say that He is knowing, it means that He is not ignorant. When we say that He is powerful, it means that He is not incapable. Does this mean that He truly bears these names or that He does not? He does not truly bear them. We also discussed this at length in the previous inquiry.",
+   "terms": [
+    "عالم",
+    "جاهل",
+    "قادر",
+    "عاجز"
+   ]
+  },
+  {
+   "start": 202.0,
+   "end": 218.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The substance of what we pointed out is stated here by Sayyid al-Tabataba'i (may God the Exalted have mercy on him) in his valuable work of exegesis (tafsir), al-Mizan, volume eight, page 351. There is a passage there in which he says,",
+   "terms": [
+    "السيد الطباطبائي",
+    "تفسيره",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 218.0,
+   "end": 243.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“From what has preceded, the invalidity becomes apparent of the view of those who say that the meanings of His attributes, exalted is He, reduce to negation (nafy), out of concern to uphold His transcendence (tanzih), glorified and exalted is He.” For he reduced the affirmative attributes (al-sifat al-thubutiyya) to what? To privations.",
+   "terms": [
+    "النفي",
+    "تنزيهه",
+    "الصفات الثبوتية",
+    "أمور عدمية"
+   ]
+  },
+  {
+   "start": 243.0,
+   "end": 261.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“To declare Him transcendent above the attributes of His creatures. Thus knowledge, power and life in His case mean the absence of ignorance, incapacity and death, and likewise with the rest of the sublime attributes. This is because it entails…”",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "الحياة",
+    "الصفات العليا"
+   ]
+  },
+  {
+   "start": 261.0,
+   "end": 270.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, this is the objection he raises, which we too have mentioned. “This is because it entails denying Him, exalted is He, all attributes of perfection.”",
+   "terms": [
+    "صفات الكمال",
+    "نفي"
+   ]
+  },
+  {
+   "start": 270.0,
+   "end": 295.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, what would this imply about all these verses that speak of His names and attributes, and the narrations that speak of them? Would they mean that He truly bears these names or that He does not? This runs counter to the apparent meaning (zahir) of these verses and narrations. “And you have already learned that…” and so on. The brothers can consult this discussion. That is the first inquiry.",
+   "terms": [
+    "أسمائه",
+    "صفاته",
+    "الروايات",
+    "ظاهر هذه الآيات"
+   ]
+  },
+  {
+   "start": 295.0,
+   "end": 318.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second inquiry. Once it has been established that God, glorified and exalted is He, is truly characterized by these attributes and truly bears these names, is there anything that distinguishes these attributes and names from one another, or is there nothing that distinguishes them?",
+   "terms": [
+    "الصفات",
+    "الأسماء",
+    "مائز"
+   ]
+  },
+  {
+   "start": 318.0,
+   "end": 344.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, as the brothers are well aware, there is a question here that is among the important questions. We touched upon it in the philosophical discussion as well. Fundamentally, how did the names and attributes become distinct? How did they come to be multiple?",
+   "terms": [
+    "البحث الفلسفي",
+    "تمايزت",
+    "تكثرت",
+    "الأسماء والصفات"
+   ]
+  },
+  {
+   "start": 344.0,
+   "end": 356.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, if the brothers will permit me, let us first enter into the discussion and assume that there is multiplicity (takathur). Indeed, there really is, for the Noble Qur'an explicitly says,",
+   "terms": [
+    "تكاثر",
+    "القرآن الكريم"
+   ]
+  },
+  {
+   "start": 356.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To God belong the most beautiful names.” [al-A'raf 7:180]",
+   "terms": [
+    "الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 366.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So He does not have just one name. What does He have? Names.",
+   "terms": [
+    "اسم",
+    "أسماء"
+   ]
+  },
+  {
+   "start": 366.0,
+   "end": 375.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Say, ‘Call upon God or call upon the All-Merciful. Whichever you call upon, to Him belong the most beautiful names.’” [al-Isra' 17:110]",
+   "terms": [
+    "الله",
+    "الرحمن",
+    "الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 375.0,
+   "end": 389.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The explicit wording of the Noble Qur'an, together with the narrations that go beyond even the threshold of mass transmission (tawatur), establishes that God, glorified and exalted is He, has what? Multiple names and multiple attributes.",
+   "terms": [
+    "القرآن الكريم",
+    "التواتر",
+    "أسماء متعددة",
+    "صفات متعددة"
+   ]
+  },
+  {
+   "start": 389.0,
+   "end": 410.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fundamental question, of course, as I said, is that before undertaking this inquiry we must know what? The origin of this multiplicity (ta'addud). The origin of this multiplicity. Let me make a brief statement and then return to the source on this issue. What is the origin of this multiplicity?",
+   "terms": [
+    "منشأ هذا التعدد",
+    "التعدد"
+   ]
+  },
+  {
+   "start": 410.0,
+   "end": 424.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention to the argument. The origin of this multiplicity is not ontological (thubuti). What, then, is its origin? It is epistemic (ithbati).",
+   "terms": [
+    "منشأ هذا التعدد",
+    "ثبوتي",
+    "إثباتي"
+   ]
+  },
+  {
+   "start": 424.0,
+   "end": 447.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, when we turned to ourselves, to our own essences and our perfections (kamalat), did we find these perfections to be one or multiple? The reason for their multiplicity is their limitedness (mahdudiyya). When we put our finger on…",
+   "terms": [
+    "ذاتنا",
+    "كمالاتنا",
+    "تعددها",
+    "المحدودية"
+   ]
+  },
+  {
+   "start": 447.0,
+   "end": 452.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sir, is the sound coming through or not? Yes, thank you. If possible, please. Excuse me.",
+   "terms": []
+  },
+  {
+   "start": 452.0,
+   "end": 473.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we put our finger on knowledge, because knowledge is limited, it is distinct from what? It is distinct from power. And when we put our finger on power, because it is limited, what is it? It is distinct from life, and so on. That is one point.",
+   "terms": [
+    "العلم",
+    "القدرة",
+    "الحياة",
+    "محدود"
+   ]
+  },
+  {
+   "start": 473.0,
+   "end": 491.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So where did we begin? We did not begin with the simple reality (al-haqiqa al-basita) in which there is neither plurality nor multiplicity, which is what I call the ontological aspect. Where, then, did we begin?",
+   "terms": [
+    "الحقيقة البسيطة",
+    "تعدد",
+    "تكثر",
+    "الأمر الثبوتي"
+   ]
+  },
+  {
+   "start": 491.0,
+   "end": 501.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We began with ourselves. And when we began here, did we find that perfection was one or that the perfections were multiple? That is one point.",
+   "terms": [
+    "الكمال",
+    "الكمالات"
+   ]
+  },
+  {
+   "start": 501.0,
+   "end": 527.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second point is that we found these perfections to be perfections that are not peculiar to a particular degree of existence (martaba wujudiyya). What kind of perfections are they, then? They are general existential perfections. That is, whatever degree we put our finger on, did we find this attribute to be a perfection or a deficiency? We found it to be a perfection.",
+   "terms": [
+    "كمالات",
+    "مرتبة وجودية",
+    "وجودية عامة",
+    "نقص"
+   ]
+  },
+  {
+   "start": 527.0,
+   "end": 540.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In this way we distinguished between the different kinds of perfections, between perfections tied to a particular degree and perfections tied to what? To existence (wujud). That makes two points.",
+   "terms": [
+    "الكمالات",
+    "مرتبة",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 540.0,
+   "end": 550.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And what corroborated our understanding? For someone might object, “How can you draw an analogy with God, glorified and exalted is He?”",
+   "terms": [
+    "تقيسون",
+    "الله"
+   ]
+  },
+  {
+   "start": 550.0,
+   "end": 552.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“There is nothing like Him.” [al-Shura 42:11]",
+   "terms": [
+    "ليس كمثله شيء"
+   ]
+  },
+  {
+   "start": 552.0,
+   "end": 567.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "How can you judge God in His perfections by analogy with what? With your own perfections? The answer is that, regarding what we have apprehended of our own perfections, we find that, prior to reason ('aql), mind you, or subsequent to reason, we find that",
+   "terms": [
+    "كمالاته",
+    "كمالاتكم",
+    "العقل"
+   ]
+  },
+  {
+   "start": 567.0,
+   "end": 582.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "the Qur'an and the definitively established Sunna (al-Sunna al-qat'iyya) have corroborated our understanding that these perfections are not peculiar to the contingent being (mumkin). They can also be perfections of what? Of the Necessary Being (wajib) as well.",
+   "terms": [
+    "القرآن",
+    "السنة القطعية",
+    "الممكن",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 582.0,
+   "end": 597.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On what evidence? On the evidence that the Qur'an speaks of the knowledge of God, glorified and exalted is He, speaks of His power, speaks of His life, and speaks of His hearing and His sight, and so on. I do not know whether this point is clear.",
+   "terms": [
+    "علم الله",
+    "قدرته",
+    "حياته",
+    "سمعه وبصره"
+   ]
+  },
+  {
+   "start": 597.0,
+   "end": 614.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, through these premises, the names and attributes became multiple. Otherwise, what is the reality of the matter? I can put it in a single sentence. The reason for the multiplicity stems from our own limitedness.",
+   "terms": [
+    "المقدمات",
+    "الأسماء والصفات",
+    "التعدد",
+    "محدوديتنا"
+   ]
+  },
+  {
+   "start": 614.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For if we were unlimited, what would we have apprehended? Reality as it is. And since we cannot apprehend reality as it is,",
+   "terms": [
+    "غير محدودين",
+    "الحقيقة"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 640.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "what have we been compelled to do? To divide that reality into pieces. To what end? So that we can apprehend it, so that we can understand it, so that we can grasp it.",
+   "terms": [
+    "الحقيقة",
+    "ندرك",
+    "نفهم"
+   ]
+  },
+  {
+   "start": 640.0,
+   "end": 655.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The brothers may recall that in Nihayat al-Hikma I gave an example. I said that the stomach can hold, let us suppose, how much? Half a kilogram of food. The stomach can hold that amount.",
+   "terms": [
+    "نهاية الحكمة",
+    "المعدة"
+   ]
+  },
+  {
+   "start": 655.0,
+   "end": 669.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It can hold a kilogram of food. It can hold five liters of water. The stomach can accommodate this, yes? But to get that quantity into it, this instrument, this implement,",
+   "terms": [
+    "المعدة",
+    "الآلة",
+    "الأداة"
+   ]
+  },
+  {
+   "start": 669.0,
+   "end": 684.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "namely the mouth, can it accommodate our taking in that whole quantity at once, or can it not? It cannot. So the problem does not lie in the stomach or in the stomach's capacity. Where does the problem lie? In the instrument",
+   "terms": [
+    "الفم",
+    "استيعاب المعدة",
+    "الأداة"
+   ]
+  },
+  {
+   "start": 684.0,
+   "end": 698.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "through which we want to convey food and water to the stomach. We must therefore divide it up, one mouthful at a time or one sip at a time. To what end? So that we can take in that quantity. Is that clear now?",
+   "terms": [
+    "المعدة",
+    "لقمة",
+    "شربة"
+   ]
+  },
+  {
+   "start": 698.0,
+   "end": 710.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I found a valuable passage by Sayyid al-Tabataba'i on this subject in volume six of al-Mizan, page 101. Here are his words. Pay close attention to the wording.",
+   "terms": [
+    "السيد الطباطبائي",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 710.0,
+   "end": 716.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And it is that these meanings…”",
+   "terms": [
+    "المعاني"
+   ]
+  },
+  {
+   "start": 716.71,
+   "end": 746.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And concepts are to reason ('aql)…” So at what level are we speaking? At the level of acquired knowledge ('ilm husuli), not at the level of knowledge through direct witnessing ('ilm shuhudi) and knowledge by presence ('ilm huduri). “These meanings and concepts are to reason what scales and measures are, by which external existence (wujud) and actual being are weighed and measured.”",
+   "terms": [
+    "العقل",
+    "العلم الحصولي",
+    "العلم الشهودي والحضوري",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 746.71,
+   "end": 766.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are our instruments, these are our scales, these are our measures. These are our instruments for apprehending what? For apprehending external existence. And since that external existence is infinite, unlimited, what follows? It follows that we can apprehend it only through our limited instruments.",
+   "terms": [
+    "الموازين",
+    "المكاييل",
+    "الوجود الخارجي",
+    "غير متناه"
+   ]
+  },
+  {
+   "start": 766.71,
+   "end": 794.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They are therefore limits that are themselves limited, inseparable from this characteristic,” namely, their limitedness, “even if we combine them with one another and draw upon one to supplement another. With these limited concepts”—knowledge, power and life—“one can scoop up in their vessels only that which approximates them in extent.”",
+   "terms": [
+    "المحدودية",
+    "العلم",
+    "القدرة",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 794.71,
+   "end": 816.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, if these vessels are limited, if these receptacles and instruments are limited, if these concepts are limited, well, what do we attain of that which is unlimited? Do we attain the unlimited as it is in itself, or do we attain of the unlimited only as much as this limited measure allows? Only as much as this limited measure allows.",
+   "terms": [
+    "المفاهيم",
+    "اللامحدود",
+    "المحدود"
+   ]
+  },
+  {
+   "start": 816.71,
+   "end": 836.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, what became multiple? The divine names (asma') became multiple, and the divine attributes (sifat) became multiple. So, regarding the multiplicity of the divine names and attributes, someone might ask, as we ourselves raised this question in our discussion of al-Asfar, how is it conceivable…",
+   "terms": [
+    "الأسماء",
+    "الصفات الإلهية",
+    "الأسفار"
+   ]
+  },
+  {
+   "start": 836.71,
+   "end": 865.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…that the Essence (dhat) should be simple, absolutely one and infinite, while the names that express it are what? Limited, finite and multiple? The answer is that these features pertain to the instrument. They do not pertain to what? To the object of apprehension (mudrak). They pertain to the apprehending subject (mudrik), rather than to what? Rather than to the object of apprehension.",
+   "terms": [
+    "الذات",
+    "أحدية",
+    "المدرِك",
+    "المدرَك"
+   ]
+  },
+  {
+   "start": 865.71,
+   "end": 888.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, pay close attention, on this basis, although these names and attributes have been able to express the Real (al-Haqq), glorified and exalted is He, they have been able to express the Real only according to our measure, not according to His measure. Hence…",
+   "terms": [
+    "الأسماء والصفات",
+    "الحق",
+    "على قدرنا"
+   ]
+  },
+  {
+   "start": 888.71,
+   "end": 895.71,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“And the perfection of sincere devotion (ikhlas) to Him is to negate attributes of Him.”",
+   "terms": [
+    "كمال الإخلاص",
+    "نفي الصفات"
+   ]
+  },
+  {
+   "start": 895.71,
+   "end": 915.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you want that real, objective, directly witnessed divine unity (tawhid), meaning divine unity as it actually is in reality, can it be attained through these attributes or can it not? It cannot be attained, because these are one thing, and that is what? That is something else.",
+   "terms": [
+    "التوحيد الواقعي",
+    "العيني",
+    "الشهودي",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 915.71,
+   "end": 917.71,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct interjection.]",
+   "terms": []
+  },
+  {
+   "start": 917.71,
+   "end": 925.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Excellent. May God reward you well. Hence, what is this? This is divine unity to the extent appropriate to us.",
+   "terms": [
+    "التوحيد"
+   ]
+  },
+  {
+   "start": 925.71,
+   "end": 927.71,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "“We have not known You as You deserve to be known.”",
+   "terms": [
+    "حق معرفتك"
+   ]
+  },
+  {
+   "start": 927.71,
+   "end": 943.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But we have known You how? According to our measure, to the full extent of our own capacity for knowledge. According to our measure, we have indeed known You. But as for saying, “We have known You as You deserve to be known,” it is impossible for anyone to know Him how? As He deserves to be known.",
+   "terms": [
+    "المعرفة",
+    "حق معرفته"
+   ]
+  },
+  {
+   "start": 943.71,
+   "end": 965.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is the pure divine unity that Sayyid al-Tabataba'i (may God have mercy on him) emphasizes here. Hence he says, “The concept of knowledge ('ilm), for example, is a meaning that we have derived from a limited quality in the external world.” It is a perfection (kamal), but what sort of perfection? Limited or unlimited? A limited perfection.",
+   "terms": [
+    "التوحيد الخالص",
+    "السيد الطباطبائي",
+    "مفهوم العلم",
+    "الكمال"
+   ]
+  },
+  {
+   "start": 965.71,
+   "end": 992.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the perfection is limited, does God transcend deficiencies alone, or does He transcend limited perfections as well? God, glorified and exalted is He, transcends not only deficiencies but even what constitutes a perfection for us. Why? Because what sort of perfection is it? A limited perfection, a contingent perfection (kamal imkani). His perfection is a necessary perfection (kamal wujubi), an infinite perfection.",
+   "terms": [
+    "النقائص",
+    "الكمالات المحدودة",
+    "كمال إمكاني",
+    "كمال وجوبي"
+   ]
+  },
+  {
+   "start": 992.71,
+   "end": 1011.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The concept of knowledge is a meaning we have derived from a limited quality in the external world, which we regard as a perfection for that which lacks it.” Relative to us, when someone who knows is compared with someone who does not know, what does it amount to? It is a perfection for him by virtue of this comparison within our own sphere.",
+   "terms": [
+    "مفهوم العلم",
+    "الكمال",
+    "المقايسة الداخلية"
+   ]
+  },
+  {
+   "start": 1011.71,
+   "end": 1018.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if God and I are compared, is this a perfection for Him too? No. This is a limited matter bound up with contingency (imkan).",
+   "terms": [
+    "الإمكان",
+    "الكمال"
+   ]
+  },
+  {
+   "start": 1018.71,
+   "end": 1020.71,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Partially indistinct] The good deeds of the righteous, that is…",
+   "terms": [
+    "حسنات الأبرار"
+   ]
+  },
+  {
+   "start": 1020.71,
+   "end": 1032.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, you yourselves can now… In fact, there are many things we can use to bring this truth closer to understanding. “There is a limitation inherent in this concept that prevents it from encompassing power (qudra) and life (hayat).”",
+   "terms": [
+    "التحديد",
+    "القدرة",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1032.71,
+   "end": 1048.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "However high the concept of knowledge may ascend, it remains what? It remains distinct from power and distinct from what? Distinct from life. “So when we apply it to Him, exalted is He…” Do we not say that God is knowing? What can we do?",
+   "terms": [
+    "مفهوم العلم",
+    "القدرة",
+    "الحياة",
+    "عالم"
+   ]
+  },
+  {
+   "start": 1048.71,
+   "end": 1068.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We strip it down. We strip it down. We say, knowledge… What we ultimately arrive at is to say, “Knowledge unlike other kinds of knowledge.” Yet it remains knowledge distinct from what? Distinct from power. Whereas there, what is knowledge? It is identical with power. Knowledge through and through, with no ignorance in it.",
+   "terms": [
+    "علم لا كالعلوم",
+    "عين القدرة",
+    "الجهل"
+   ]
+  },
+  {
+   "start": 1068.71,
+   "end": 1092.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The knowledge we possess is one thing, and the knowledge there is what? Something else. “Then we modify its limitedness by qualifying it, as when we say, ‘Knowledge unlike other kinds of knowledge.’ Grant that it thereby sheds some of its limitations. It nevertheless remains a concept inseparable from its characteristic, namely, its inability to encompass what lies beyond it.”",
+   "terms": [
+    "المحدودية",
+    "التقييد",
+    "علم لا كالعلوم",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 1092.71,
+   "end": 1108.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And every concept has something beyond it that it falls short of encompassing.” Take any concept you please in the realm of acquired knowledge. It encompasses its instances (masadiq), but what does it fail to encompass? What lies beyond that concept.",
+   "terms": [
+    "المفهوم",
+    "العلم الحصولي",
+    "مصاديقه"
+   ]
+  },
+  {
+   "start": 1108.71,
+   "end": 1130.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Adding one concept to another does not abolish the distinctive property of being a concept.” The upshot is that if you wish to approach God by way of acquired knowledge, this is how much you will attain. Indeed, you should never expect acquired knowledge to yield any knowledge better than this.",
+   "terms": [
+    "المفهومية",
+    "المفهوم",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 1130.71,
+   "end": 1147.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, your expectation is misplaced if you expect, by means of concepts and acquired knowledge, to arrive at a knowledge of Him that is better than what? Better than this knowledge. What knowledge could you possibly obtain through this means that would be better than this?",
+   "terms": [
+    "المفهوم",
+    "العلم الحصولي"
+   ]
+  },
+  {
+   "start": 1147.71,
+   "end": 1169.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, “Were it not that concepts fall away upon approaching the precincts of His majesty…” If we actually reach external reality, can these concepts still serve as…? Yes, they can serve as forms of knowledge in broad outline (ma'arif ijmaliyya). What sort of divine unity? Divine unity apprehended in broad outline.",
+   "terms": [
+    "المفاهيم",
+    "ساحة عظمته",
+    "الواقع الخارجي",
+    "توحيد إجمالي"
+   ]
+  },
+  {
+   "start": 1169.71,
+   "end": 1189.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He goes on to say, and I do not wish to prolong this, “For this manner of description leaves nothing…” Further on he says, “Can anything, then, encompass Him? Or is what is precluded the encompassing of Him in detail, whereas there is no objection to encompassing Him in broad outline?”",
+   "terms": [
+    "الوصف",
+    "الإحاطة به تفصيلاً",
+    "الإحاطة الإجمالية"
+   ]
+  },
+  {
+   "start": 1189.71,
+   "end": 1209.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What we possess, even at its most precise in philosophical discussions and those of mystical gnosis ('irfan), meaning everything connected with the realm of concepts, gives us only what sort of divine unity? Divine unity in broad outline, in the form of a general representation. Otherwise, the reality of divine unity is something else. Well, that is one discussion we have concluded.",
+   "terms": [
+    "المباحث الفلسفية",
+    "العرفانية",
+    "عالم المفهوم",
+    "حقيقة التوحيد"
+   ]
+  },
+  {
+   "start": 1209.71,
+   "end": 1225.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The second question that is before us, which we raised, is this. Now that it has been established that God, glorified and exalted is He, bears these names, and given that they are many, are these names distinguishable from one another or are they not?",
+   "terms": [
+    "الأسماء",
+    "التمايز"
+   ]
+  },
+  {
+   "start": 1225.71,
+   "end": 1254.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One of the most important distinctions among the divine names that He bears is something we find quite clearly in the Qur'an, and we alluded to this in an earlier discussion. We find that God, glorified and exalted is He, bears certain names but does not bear their opposites. Yet in the case of certain other names, He bears both those names and their opposites.",
+   "terms": [
+    "الأسماء الإلهية",
+    "التمايزات",
+    "مقابلها"
+   ]
+  },
+  {
+   "start": 1254.71,
+   "end": 1271.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, on this basis, leaving aside for now, before we come to the essential names (dhatiyya), the names of action (fi'liyya), the names of beauty (jamaliyya) and the names of majesty (jalaliyya), these philosophical and theological classifications, what are we discussing at present? For now, this is simply an inductive survey of the Qur'an and an inductive survey of the narrations (riwayat).",
+   "terms": [
+    "الذاتية",
+    "الفعلية",
+    "الجمالية",
+    "الجلالية"
+   ]
+  },
+  {
+   "start": 1271.71,
+   "end": 1293.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We find that God, glorified and exalted is He, bears certain names absolutely. It is never the case that He bears those names on one occasion and their opposites on another. Never. And what about certain other names? He bears them on one occasion and bears their opposites on another.",
+   "terms": [
+    "الأسماء",
+    "مطلقاً",
+    "مقابلها"
+   ]
+  },
+  {
+   "start": 1293.71,
+   "end": 1317.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence al-Kulayni, in al-Kafi, sought to distinguish between the attributes on the basis of this consideration. He said that if God is named by something and is not named by its opposite, what kind of attribute is it? An attribute of the Essence (sifat al-dhat).",
+   "terms": [
+    "الكليني",
+    "الكافي",
+    "الصفات",
+    "صفة الذات"
+   ]
+  },
+  {
+   "start": 1317.71,
+   "end": 1332.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if God bears that name and also bears its opposite, what kind of attribute is it? An attribute of action (sifat al-fi'l). Now, as a preliminary step, let us establish what essence and action mean.",
+   "terms": [
+    "صفة فعل",
+    "الذات",
+    "الفعل"
+   ]
+  },
+  {
+   "start": 1332.71,
+   "end": 1352.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear brothers, you yourself have an essence, a rational animal (hayawan natiq). And you have actions. What, for instance? Standing up, sitting down, being seated, walking, eating, drinking and so forth. Well, do the attributes that characterize you fall into two categories or do they not? Yes, they do.",
+   "terms": [
+    "الذات",
+    "حيوان ناطق",
+    "الفعل",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1352.71,
+   "end": 1369.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "When we turn to the essence, we find that you are characterized by a set of attributes. Your essence, that is, your animality (hayawaniyya) and rationality (natiqiyya). And when we turn to actions, we find that they are characterized by what? By a set of attributes.",
+   "terms": [
+    "الذات",
+    "الحيوانية",
+    "الناطقية",
+    "الأفعال"
+   ]
+  },
+  {
+   "start": 1369.71,
+   "end": 1384.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what do the attributes of the Essence and the attributes of actions mean, my dear brothers? It means that there is a set of attributes that belong to the very essence of a thing, and another set of attributes…",
+   "terms": [
+    "صفات الذات",
+    "صفات الأفعال",
+    "ذات الشيء"
+   ]
+  },
+  {
+   "start": 1384.71,
+   "end": 1386.71,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "To the action of the thing.",
+   "terms": [
+    "فعل الشيء"
+   ]
+  },
+  {
+   "start": 1386.71,
+   "end": 1405.71,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They do not belong to the action. They belong to the essence, but considered in relation to what? In relation to its action. This means that if these actions do not exist, do these attributes exist or do they not? They do not exist.",
+   "terms": [
+    "الفعل",
+    "الذات",
+    "بلحاظ فعله",
+    "الصفات"
+   ]
+  },
+  {
+   "start": 1405.71,
+   "end": 1431.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "My dear brothers, attributes of action does not mean that they describe the action. No, no. They describe the essence, but considered in relation to what? In relation to the actions. So if the actions exist, these attributes likewise do what? They exist. If these actions do not exist, do these attributes exist or do they not? They do not exist.",
+   "terms": [
+    "صفات الفعل",
+    "أوصاف الفعل",
+    "أوصاف الذات",
+    "الأفعال"
+   ]
+  },
+  {
+   "start": 1431.24,
+   "end": 1454.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, the criterion that al-Kulayni mentions, as the brothers know, is the criterion he mentions in Usul al-Kafi, volume one, page 111, under the heading, “A General Account of the Attributes of Essence (sifat al-dhat) and the Attributes of Action (sifat al-fiʿl).”",
+   "terms": [
+    "الكليني",
+    "أصول الكافي",
+    "صفات الذات",
+    "صفات الفعل"
+   ]
+  },
+  {
+   "start": 1454.24,
+   "end": 1470.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does he say? I shall give you the gist of it. The brothers can read it themselves, because reading it out would take time. In brief, it is this. Pay close attention. These three points must be taken into account, as I have extracted them from the text. Look, these are the three points.",
+   "terms": [
+    "الضابط",
+    "النص"
+   ]
+  },
+  {
+   "start": 1470.24,
+   "end": 1498.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, the attribute must have an opposite (muqabil). That is one. Second, this opposite must be something positive in existence (amr wujudi), rather than something privative (amr ʿadami). Third, He must be characterized by what? By both of these positive realities. In that case, what is it? An attribute of action.",
+   "terms": [
+    "الصفة",
+    "مقابل",
+    "أمر وجودي",
+    "أمر عدمي"
+   ]
+  },
+  {
+   "start": 1498.24,
+   "end": 1521.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "First, it must have an opposite. Second, this opposite must be something what? Something positive in existence. And the Real (al-Haqq) must be characterized by what? By both together. As in what case? As in the case of giving life (ihyaʾ) and causing death (imata).",
+   "terms": [
+    "الحق",
+    "الإحياء",
+    "الإماتة",
+    "مقابل"
+   ]
+  },
+  {
+   "start": 1521.24,
+   "end": 1528.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For causing death is not something privative. What is it, then? Something positive in existence.",
+   "terms": [
+    "الإماتة",
+    "أمر عدمي",
+    "أمر وجودي"
+   ]
+  },
+  {
+   "start": 1528.24,
+   "end": 1531.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He created death and life.” [al-Mulk 67:2]",
+   "terms": [
+    "الموت",
+    "الحياة"
+   ]
+  },
+  {
+   "start": 1531.24,
+   "end": 1550.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If death were something privative, could it be created? Could creation apply to it or not? It could not. So death and life are two what? Two positive realities. Giving life and causing death are two what? Two positive realities.",
+   "terms": [
+    "الموت",
+    "الحياة",
+    "الإحياء",
+    "الإماتة"
+   ]
+  },
+  {
+   "start": 1550.24,
+   "end": 1573.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does God, glorified and exalted be He, do? He gives life and causes death. This reveals, first, that this attribute has an opposite, that its opposite is something positive in existence, and that He is characterized by them how? By both together.",
+   "terms": [
+    "يحيي",
+    "يميت",
+    "الصفة",
+    "أمر وجودي"
+   ]
+  },
+  {
+   "start": 1573.24,
+   "end": 1594.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, according to this account, what becomes of the attributes of essence? Does an attribute of essence have a positive opposite or does it have no positive opposite? It does not. For if it had a positive opposite and God were not characterized by that positive opposite, He would lack what? One of the perfections (kamalat).",
+   "terms": [
+    "صفات الذات",
+    "مقابل وجودي",
+    "الكمالات"
+   ]
+  },
+  {
+   "start": 1594.24,
+   "end": 1610.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So an essential attribute, keep this in mind, does have an opposite. But is it positive or privative? Privative. That is the first point. Second, is God characterized by that privative attribute or is He not? He is not.",
+   "terms": [
+    "الصفة الذاتية",
+    "عدمي",
+    "الوصف العدمي"
+   ]
+  },
+  {
+   "start": 1610.24,
+   "end": 1634.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we arrive at a principle established by al-Kulayni. Every attribute that has a positive opposite and by which the Real is characterized ... Of course, the Real must be characterized by both, because if there were a positive opposite and He were not characterized by one of the two, that would mean He lacked one of the perfections. So He must be characterized by both. This constitutes an attribute of action.",
+   "terms": [
+    "الكليني",
+    "مقابل وجودي",
+    "الحق",
+    "صفة فعل"
+   ]
+  },
+  {
+   "start": 1634.24,
+   "end": 1653.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if it has no opposite of what kind? A positive one. If, instead, it has a privative opposite, then naturally He will be characterized by the positive reality to the exclusion of what? The privative one. In that case, what kind of attribute is it? An attribute of essence.",
+   "terms": [
+    "مقابل عدمي",
+    "الأمر الوجودي",
+    "العدمي",
+    "صفة ذات"
+   ]
+  },
+  {
+   "start": 1653.24,
+   "end": 1671.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This criterion really is a precise, profound and sound one. But there are some counterexamples to it. If these counterexamples can be resolved, we can adhere to this criterion. Otherwise, we cannot. A question. There is a particular counterexample to this criterion.",
+   "terms": [
+    "الضابط",
+    "النقوض",
+    "نقض"
+   ]
+  },
+  {
+   "start": 1671.24,
+   "end": 1687.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does God, glorified and exalted be He, have an emanation (fayd) or does He not? And is this emanation sometimes interrupted and sometimes continuous, or is it continuous?",
+   "terms": [
+    "فيض",
+    "منقطع",
+    "متصل"
+   ]
+  },
+  {
+   "start": 1687.24,
+   "end": 1711.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The point is that we have found a case in which an attribute has no positive opposite. What kind of opposite does it have? A privative one. And the Necessary Being (al-Wajib) is characterized by the positive reality to the exclusion of what? The privative one. Yet is it an attribute of essence or is it not an attribute of essence?",
+   "terms": [
+    "مقابل وجودي",
+    "عدمي",
+    "الواجب",
+    "صفة ذات"
+   ]
+  },
+  {
+   "start": 1711.24,
+   "end": 1715.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, if we wish to speak in the language of the Qur'an,",
+   "terms": []
+  },
+  {
+   "start": 1715.24,
+   "end": 1717.24,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And My mercy encompasses all things.” [al-Aʿraf 7:156]",
+   "terms": [
+    "رحمتي"
+   ]
+  },
+  {
+   "start": 1717.24,
+   "end": 1732.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Take this statement, “My mercy encompasses all things.” Is there any punishment standing opposite universal mercy (al-rahma al-ʿamma), or is there no punishment? There is no punishment. Yet is universal mercy associated with the essence or with action? It is associated with emanation, with action.",
+   "terms": [
+    "الرحمة العامة",
+    "عقاب",
+    "الفيض",
+    "الفعل"
+   ]
+  },
+  {
+   "start": 1732.24,
+   "end": 1751.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So this criterion really does face this difficulty. That is the first point. From here, we really must move on to another formulation. Perhaps this is also what Shaykh al-Kulayni intended in Usul al-Kafi. It is as follows.",
+   "terms": [
+    "الضابط",
+    "الإشكالية",
+    "الكليني",
+    "أصول الكافي"
+   ]
+  },
+  {
+   "start": 1751.24,
+   "end": 1770.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If an attribute is infinite (la mutanahin), it is an attribute of what? Of the essence. If it is finite (mutanahin), it is an attribute of action.",
+   "terms": [
+    "الوصف",
+    "لا متناه",
+    "متناه",
+    "وصف الفعل"
+   ]
+  },
+  {
+   "start": 1770.24,
+   "end": 1789.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It must, of course, be infinite in itself (bi-l-dhat), because something may be infinite accidentally (bi-l-ʿarad), but that is insufficient. For, on the assumption of the perpetuity of emanation (dawam al-fayd), if we accept that emanation is uninterrupted from all eternity and for all eternity, it too is infinite. But is it infinite in itself or through another (bi-l-ghayr)? Through another. So it is not an attribute of essence.",
+   "terms": [
+    "بالذات",
+    "بالعرض",
+    "دوام الفيض",
+    "بالغير"
+   ]
+  },
+  {
+   "start": 1789.24,
+   "end": 1804.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If an attribute is infinite in itself, neither accidentally nor through another, what kind of attribute is it? An attribute of essence. But if it is otherwise, what kind of attribute is it? An attribute of action.",
+   "terms": [
+    "لا متناه بالذات",
+    "بالعرض",
+    "صفة ذات",
+    "صفة فعل"
+   ]
+  },
+  {
+   "start": 1804.24,
+   "end": 1815.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what you find very clearly emphasized in connection with what issue? The issue of limitation (hadd) in the narrations (riwayat). That is, what issue did the narrations emphasize?",
+   "terms": [
+    "الحد",
+    "الروايات"
+   ]
+  },
+  {
+   "start": 1815.24,
+   "end": 1828.24,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Whoever limits Him has numbered Him, and whoever numbers Him has invalidated” what? “His beginningless eternity,” as the Imam, the Commander of the Faithful, says (may the finest blessings and peace be upon him).",
+   "terms": [
+    "حده",
+    "عده",
+    "أزله",
+    "أمير المؤمنين"
+   ]
+  },
+  {
+   "start": 1828.24,
+   "end": 1846.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So, up to this point, pay close attention, we have arrived at the following conclusion concerning the criterion for distinguishing the names of essence (al-asmaʾ al-dhatiyya) from the names of action (al-asmaʾ al-fiʿliyya). If a name or an attribute is infinite ...",
+   "terms": [
+    "الضابطة",
+    "الأسماء الذاتية",
+    "الفعلية",
+    "لا متناهية"
+   ]
+  },
+  {
+   "start": 1846.24,
+   "end": 1861.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what Sayyid al-Tabataba'i expressed in Nihayat al-Hikma, if the brothers remember. He said that if the essence itself, and the essence is infinite, is the basis for abstracting (intizaʿ) the attribute, then what kind of attribute is it? An attribute of essence.",
+   "terms": [
+    "السيد الطباطبائي",
+    "نهاية الحكمة",
+    "انتزاع الصفة",
+    "صفة ذات"
+   ]
+  },
+  {
+   "start": 1861.24,
+   "end": 1876.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if the essence by itself is insufficient for the abstraction, and one must also take the action into consideration, then the action plays a part in it. And since the action is limited, what kind of attribute will it be? An attribute of action. That is one point.",
+   "terms": [
+    "الذات",
+    "الانتزاع",
+    "الفعل محدود",
+    "صفة فعل"
+   ]
+  },
+  {
+   "start": 1876.24,
+   "end": 1896.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sayyid al-Tabataba'i (may God have mercy on him) has a valuable discussion here, for those brothers who would like to consult it, in al-Rasaʾil al-Tawhidiyya. He has a discussion of this matter there. Yes, on page ...",
+   "terms": [
+    "السيد الطباطبائي",
+    "الرسائل التوحيدية"
+   ]
+  },
+  {
+   "start": 1896.24,
+   "end": 1909.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Al-Rasaʾil al-Tawhidiyya. Yes, on page 22 of these treatises, in the first chapter of Risalat al-Asmaʾ, the first chapter of Risalat al-Asmaʾ, for those brothers who have the book.",
+   "terms": [
+    "الرسائل التوحيدية",
+    "رسالة الأسماء",
+    "الفصل الأول"
+   ]
+  },
+  {
+   "start": 1909.24,
+   "end": 1923.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Furthermore, since He encompasses the realities of all existential perfections (al-kamalat al-wujudiyya), He is characterized by them all.” All the perfections. We have explained this.",
+   "terms": [
+    "حقائق",
+    "الكمالات الوجودية",
+    "متصف"
+   ]
+  },
+  {
+   "start": 1923.24,
+   "end": 1933.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, why are the perfections multiple? This multiplicity does not arise from the essence, because the essence is simple (basita). Where, then, does the multiplicity come from? From what? From the perceiving subject (al-mudrik).",
+   "terms": [
+    "تعدد الكمالات",
+    "الذات بسيطة",
+    "التعدد",
+    "المدرك"
+   ]
+  },
+  {
+   "start": 1933.24,
+   "end": 1943.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus He is named by them, and they are His names, for a name is nothing other than the essence considered with respect to certain” what? “Attributes of His.” This is the extramental name (al-ism al-khariji), or the name in the terminology of mystical gnosis (ʿirfan).",
+   "terms": [
+    "أسماؤه",
+    "الذات",
+    "الاسم الخارجي",
+    "الاسم العرفاني"
+   ]
+  },
+  {
+   "start": 1943.24,
+   "end": 1958.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus He, glorified be He, is in Himself and by virtue of His own essence characterized by them and named by them, and their concepts are abstracted from His essence by virtue of His essence alone.” Now, these are the names of essence, or the attributes of essence.",
+   "terms": [
+    "مفاهيمها",
+    "تنتزع",
+    "أسماء الذات",
+    "صفات الذات"
+   ]
+  },
+  {
+   "start": 1958.24,
+   "end": 1976.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And when the existents emanating from Him are considered together with Him ...” So the names of action and the attributes of action are not, strictly speaking, attributes of the action. What are they? His attributes, but considered in relation to His actions.",
+   "terms": [
+    "الوجودات الفائضة",
+    "أسماء الفعل",
+    "صفات الفعل",
+    "أفعاله"
+   ]
+  },
+  {
+   "start": 1976.24,
+   "end": 2000.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And when the existents emanating from Him, issuing forth from Him, are considered together with Him, relations (nisab) emerge between them and His essential names. These are like ties linking those existents to those names, to the exclusion of the essence, for He is free of determinations (taʿayyunat) and relations, as you have learned.” Very well.",
+   "terms": [
+    "الوجودات الفائضة",
+    "أسمائه الذاتية",
+    "النسب",
+    "التعينات"
+   ]
+  },
+  {
+   "start": 2000.24,
+   "end": 2019.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The essence is such that, were it supposed ...” and so forth. “From here you learn that the existential perfections, inasmuch as they belong to the essence, and the deficiencies ...” and so forth.",
+   "terms": [
+    "الذات",
+    "الكمالات الوجودية",
+    "النواقص"
+   ]
+  },
+  {
+   "start": 2019.24,
+   "end": 2037.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is one formulation. Now I want to explain this formulation in another way. I recall explaining what is here in our discussion of Nihayat al-Hikma. I shall explain it again now by way of a reminder. My dear brothers, we have established that God, glorified and exalted be He, encompasses all perfections in His essence.",
+   "terms": [
+    "نهاية الحكمة",
+    "الله",
+    "الكمالات",
+    "ذاته"
+   ]
+  },
+  {
+   "start": 2037.24,
+   "end": 2051.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Power (qudra) is not separate from knowledge (ʿilm), nor is knowledge separate from power or from life (hayat), and so on and so forth. Each is identical with the others, and all of them are identical with what? All of them are identical with the essence.",
+   "terms": [
+    "القدرة",
+    "العلم",
+    "الحياة",
+    "عين الذات"
+   ]
+  },
+  {
+   "start": 2051.24,
+   "end": 2072.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These essential attributes, these essential attributes, if they were to manifest themselves to us, how would they manifest themselves? I mean, suppose power were to manifest itself to us. How would it manifest itself? Well?",
+   "terms": [
+    "الصفات الذاتية",
+    "القدرة",
+    "تظهر"
+   ]
+  },
+  {
+   "start": 2072.24,
+   "end": 2074.24,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Through its effects.",
+   "terms": [
+    "آثارها"
+   ]
+  },
+  {
+   "start": 2074.24,
+   "end": 2083.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Through its effect, wouldn't it? Yes, through its effect, meaning through the effects that proceed from it. What are the effects that proceed from it? They are the action of the attribute, the action of the attribute.",
+   "terms": [
+    "أثرها",
+    "الآثار الصادرة عنها",
+    "فعل الصفة"
+   ]
+  },
+  {
+   "start": 2083.24,
+   "end": 2096.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, from Him proceed provision (rizq), giving life, causing death, giving and withholding. All these are the effects of what? The effects of power.",
+   "terms": [
+    "رزق",
+    "إحياء",
+    "إماتة",
+    "آثار القدرة"
+   ]
+  },
+  {
+   "start": 2096.24,
+   "end": 2112.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So we can express it in a single sentence. Pay close attention. We put it this way. The attributes of action are manifestations (mazahir) of which attributes? The essential attributes.",
+   "terms": [
+    "الصفات الفعلية",
+    "مظاهر",
+    "الصفات الذاتية"
+   ]
+  },
+  {
+   "start": 2112.24,
+   "end": 2125.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Since I find myself in a situation where I need something I call provision, what have I called this effect? Provision. And what have I called the One who gave it? The Provider (Raziq).",
+   "terms": [
+    "رزق",
+    "الأثر",
+    "رازق"
+   ]
+  },
+  {
+   "start": 2125.24,
+   "end": 2138.24,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Since I am the one who needs healing, what have I called the One who gave me this? But all these fall under what heading? Under the heading of power.",
+   "terms": [
+    "الشفاء",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 2138.24,
+   "end": 2149.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And so it is when we come to which attribute? The attribute of knowledge. So, then, the names and attributes of action ...",
+   "terms": [
+    "صفة العلم",
+    "الأسماء",
+    "الصفات الفعلية"
+   ]
+  },
+  {
+   "start": 2149.07,
+   "end": 2184.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…are the manifestations (mazahir) of which names and attributes? Those of the Essence. That is, if those perfections (kamalat) are to be translated into concrete terms, to use modern language, if they are to become manifest, if they are to enter the realm of descent (tanazzul) and self-disclosure (tajalli), what do they become? They become provision, giving, life, death, and so on, as far as God wills.",
+   "terms": [
+    "مظاهر",
+    "الكمالات",
+    "التنزل",
+    "التجلي"
+   ]
+  },
+  {
+   "start": 2184.07,
+   "end": 2207.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what they mean when they say, concerning God, glorified and exalted is He, that the meaning of the Living (al-Hayy)… the meaning of the Giver of Death (al-Mumit) is that He has the power to do what? To bring about death. Do you remember this discussion? We referred to it there. This is also what Sayyid al-Tabataba'i is indicating.",
+   "terms": [
+    "الحي",
+    "المميت",
+    "الإماتة",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 2207.07,
+   "end": 2231.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Pay close attention. He says that what this means is that the Essence (dhat) is such that, if we were to suppose, for example, that there were something created, then what would He be? He would be its Creator. What does it mean that He is its Creator? It means that He has the power to do what? To create, to bring into existence (ijad).",
+   "terms": [
+    "الذات",
+    "خلقه",
+    "خالقه",
+    "الإيجاد"
+   ]
+  },
+  {
+   "start": 2231.07,
+   "end": 2254.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And if we were to suppose that there were some provision, then what would He be? He would be its Provider. That is, He has the power to do what? To provide. Thus, the names of action (al-asma' al-fi'liyya) are on the same footing as the names of the Essence (al-asma' al-dhatiyya). It has therefore become clear that the names of action ultimately refer back to what? To the Essence.",
+   "terms": [
+    "رزق",
+    "رازقه",
+    "الأسماء الفعلية",
+    "الأسماء الذاتية"
+   ]
+  },
+  {
+   "start": 2254.07,
+   "end": 2278.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why we did not accept the designation of these names as names of the Essence and names of action. We said that all of them are what? Names of the Essence. Sometimes, however, they are names of the Essence considered in itself, and at other times they are names of the Essence considered in what respect? In respect of the effect (athar) that proceeds from the Essence.",
+   "terms": [
+    "أسماء ذات",
+    "أسماء فعل",
+    "الذات بما هي هي",
+    "الأثر الصادر من الذات"
+   ]
+  },
+  {
+   "start": 2278.07,
+   "end": 2304.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On this basis, when you say, “Zayd is standing,” to whom does the standing actually belong? To Zayd. Literally or figuratively? Literally! Literally, to whom does the standing belong? To Zayd. But in what respect? In respect of something intrinsic to him, or in respect of this effect that proceeds from him, namely, his standing? In respect of the latter.",
+   "terms": [
+    "زيد قائم",
+    "القيام",
+    "حقيقة",
+    "مجازاً"
+   ]
+  },
+  {
+   "start": 2304.07,
+   "end": 2324.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So let no one say to us, as some formulations in works of philosophical wisdom and philosophy have it, that the attributes of action (al-sifat al-fi'liyya) describe the actions, whereas the attributes of the Essence (al-sifat al-dhatiyya) describe what? The Essence. No, no, no, absolutely not! What are all of them? All of them describe the Essence.",
+   "terms": [
+    "الصفات الفعلية",
+    "أوصاف الأفعال",
+    "الصفات الذاتية",
+    "أوصاف الذات"
+   ]
+  },
+  {
+   "start": 2324.07,
+   "end": 2344.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Sometimes, however, it is the Essence considered in itself. That is, the attributes belong to His Essence by virtue of His Essence. At other times they belong to His Essence, but by virtue of what? By virtue of the act and the effect that proceed from Him. Pay attention to the wording. “Thus, the names of action are on the same footing as the names of the Essence…\"",
+   "terms": [
+    "الذات بما هي هي",
+    "بذاته لذاته",
+    "الفعل",
+    "الأثر الصادر"
+   ]
+  },
+  {
+   "start": 2344.07,
+   "end": 2364.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…in that all of them truly belong to the Essence.” Of course, this differs from his formulation in Nihayat al-Hikma. How does he put it in Nihayat al-Hikma? These are descriptions of what? Descriptions of actions. Hence they are temporally originated (haditha) and multiple.",
+   "terms": [
+    "الذات",
+    "نهاية الحكمة",
+    "أوصاف الأفعال",
+    "حادثة"
+   ]
+  },
+  {
+   "start": 2364.07,
+   "end": 2386.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very good. That is the very same… But here, in this treatise, he says no. The names of the Essence and the names of action all describe the Essence in what sense? They truly describe the Essence. Sometimes, however, they describe the Essence insofar as it is the Essence, and sometimes they describe the Essence in respect of what it has. Of what? Of the effect and the act that proceed from it.",
+   "terms": [
+    "الأسماء الذاتية",
+    "الأسماء الفعلية",
+    "الذات بما هي ذات",
+    "الأثر والفعل"
+   ]
+  },
+  {
+   "start": 2386.07,
+   "end": 2403.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “In that all of them truly belong to the Essence. Admittedly…” This is the point we have indicated. “Admittedly, in abstracting the names of the Essence, we need nothing beyond the Essence itself.”",
+   "terms": [
+    "الذات",
+    "الذاتية",
+    "انتزاعها"
+   ]
+  },
+  {
+   "start": 2403.07,
+   "end": 2423.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The names of action, however, require, at the stage of abstraction (intiza'), an act that has actually occurred in external reality. So understand this well.” Indeed, understand this well! For in the books available to us, even the philosophical works, they treat the attributes of action as descriptions of the act.",
+   "terms": [
+    "الفعلية",
+    "مرحلة الانتزاع",
+    "متحقق في الخارج",
+    "الأوصاف الفعلية"
+   ]
+  },
+  {
+   "start": 2423.07,
+   "end": 2445.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And they treat the attributes of the Essence as descriptions of what? Descriptions of the Essence. In reality, however, according to this analysis, whether the attributes are attributes of action or attributes of the Essence, what do they describe? They describe the Essence. But considered in what respect? In respect of the Essence or in respect of the act. This is an important point.",
+   "terms": [
+    "الأوصاف الذاتية",
+    "وصف الذات",
+    "بلحاظ الذات",
+    "بلحاظ الفعل"
+   ]
+  },
+  {
+   "start": 2445.07,
+   "end": 2464.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the beginning of chapter ten of Nihayat al-Hikma, on page 287 of Nihayat al-Hikma, I have a detailed annotation there. In reality, the attributes of action are the manifestation to us of the attributes of the Essence. For if power (qudra) were to manifest itself to us, it would manifest itself…",
+   "terms": [
+    "الفصل العاشر",
+    "نهاية الحكمة",
+    "الصفات الفعلية",
+    "القدرة"
+   ]
+  },
+  {
+   "start": 2464.07,
+   "end": 2483.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…in these attributes, namely, creation, provision, death, life, giving, and the like. The same applies to the remaining attributes of the Essence. For when they are to manifest themselves to us, I mean the attributes of the Essence, they manifest themselves through actions.",
+   "terms": [
+    "الخلق",
+    "الرزق",
+    "العطاء",
+    "الصفات الذاتية"
+   ]
+  },
+  {
+   "start": 2483.07,
+   "end": 2501.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what they mean when they say that the attributes of action can be abstracted only after the act has come into existence where? In external reality. Prior to that, these attributes do not exist, even though their realities and their perfections are present in the Essence. Take the example of a scholar. So long as he has not spoken…",
+   "terms": [
+    "الصفات الفعلية",
+    "وجود الفعل",
+    "حقائقها",
+    "كمالاتها"
+   ]
+  },
+  {
+   "start": 2501.07,
+   "end": 2515.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, you, sir, are a scholar. When do they call you an author? This perfection is present. The perfection of authorship is present. But are you an author or are you not an author? You are not an author. You are not called an author.",
+   "terms": [
+    "عالم",
+    "مؤلف",
+    "كمال التأليف"
+   ]
+  },
+  {
+   "start": 2515.07,
+   "end": 2529.07,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, for that perfection to become manifest to us, what must proceed from it? Some effect or other must proceed from it. Until the effect proceeds from it, can we ascertain that perfection or can we not? We cannot.",
+   "terms": [
+    "الكمال",
+    "صدور أثر",
+    "الأثر"
+   ]
+  },
+  {
+   "start": 2529.07,
+   "end": 2565.43,
+   "speaker": "other",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting]",
+   "terms": []
+  }
+ ]
+}

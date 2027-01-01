@@ -1,0 +1,1623 @@
+{
+ "id": "YVF2yJ8u4Gg",
+ "model": "gpt-6.3-astra",
+ "created_at": "2027-01-01T11:05:32.874958Z",
+ "duration": 2297.71,
+ "chunks": 3,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 721.6202265,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T11:05:32.874958Z",
+   "problem": null,
+   "segment_count": 37
+  },
+  {
+   "start": 721.6202265,
+   "end": 1441.383061,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T11:05:32.874958Z",
+   "problem": null,
+   "segment_count": 46
+  },
+  {
+   "start": 1441.383061,
+   "end": 2297.71,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T11:05:32.874958Z",
+   "problem": null,
+   "segment_count": 47
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 47.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 47.0,
+   "end": 57.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family.",
+   "terms": [
+    "محمد",
+    "آله الطيبين الطاهرين"
+   ]
+  },
+  {
+   "start": 57.0,
+   "end": 65.0,
+   "speaker": "Audience",
+   "kind": "dua",
+   "text": "O God, bless Muhammad and the family of Muhammad, and hasten their deliverance.",
+   "terms": [
+    "آل محمد",
+    "عجل فرجهم"
+   ]
+  },
+  {
+   "start": 65.0,
+   "end": 94.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “The forms of these names are existences in divine knowledge (wujudat 'ilmiyya) that cannot be characterized by concrete existence (wujud 'ayni). Those who rely on reason ('aql) have no awareness of this category, and reason has no access to it. Acquaintance with meanings such as these comes exclusively from the niche of prophethood (nubuwwa) and spiritual authority (wilaya), and from faith in both.”",
+   "terms": [
+    "وجودات علمية",
+    "الوجود العيني",
+    "النبوة",
+    "الولاية"
+   ]
+  },
+  {
+   "start": 94.0,
+   "end": 120.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the immutable entity ('ayn thabita) is realized through the Most Holy Effusion (al-fayd al-aqdas), and that the relation of the immutable entity to the name is analogous to the relation of quiddity (mahiyya) to existence (wujud) in our terminology.",
+   "terms": [
+    "العين الثابتة",
+    "الفيض الأقدس",
+    "الماهية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 135.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We then moved on to another question concerning the immutable entities (al-a'yan al-thabita). This question, of course, involves an objection and a response.",
+   "terms": [
+    "الأعيان الثابتة",
+    "إشكال"
+   ]
+  },
+  {
+   "start": 135.0,
+   "end": 163.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is this. If we accept that God, glorified and exalted is He, is perfect in His agency (fa'iliyya) and effusion (fayd), and it has also become clear to us that the immutable entity is perfect in its preparedness (isti'dad) and receptivity (qabiliyya), how can we conceive of some of them existing externally and others failing to exist externally?",
+   "terms": [
+    "الفاعلية",
+    "الفيض",
+    "الاستعداد",
+    "القابلية"
+   ]
+  },
+  {
+   "start": 163.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If the agent is perfect in its agency and the recipient is perfect in its receptivity and preparedness, how, then, is it conceivable that we should divide the immutable entities into those that exist among external entities",
+   "terms": [
+    "الفاعل",
+    "القابل",
+    "الأعيان الثابتة",
+    "الأعيان الخارجية"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 201.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and those whose existence among external entities is impossible, given that the agent is perfect in its agency and the recipient is perfect in its receptivity?",
+   "terms": [
+    "ممتنعة الوجود",
+    "الأعيان الخارجية",
+    "الفاعلية",
+    "القابلية"
+   ]
+  },
+  {
+   "start": 201.0,
+   "end": 224.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The answer to this question has become clear from what preceded. We never said that these immutable entities constitute a preparedness to depart from their own condition. Rather, they constitute a preparedness for, and a seeking of, what they desire.",
+   "terms": [
+    "الأعيان الثابتة",
+    "استعداد",
+    "طلب"
+   ]
+  },
+  {
+   "start": 224.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some desire manifestation (zuhur), while others desire what? They desire hiddenness (butun). Some desire to emerge into concrete external reality and to have an external locus of manifestation (mazhar), while others flee from what sort of locus of manifestation? From an external locus of manifestation.",
+   "terms": [
+    "الظهور",
+    "البطون",
+    "العين الخارجية",
+    "مظهر خارجي"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 270.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, this does not conflict with the principle that God is perfect in His agency and the recipient is perfect in its receptivity. Why, then, are the entities divided into possible and what else? Impossible. This makes it clear that possibility (imkan) and impossibility (imtina') constitute a classification of these preparednesses present where? In the immutable entities.",
+   "terms": [
+    "الإمكان",
+    "الامتناع",
+    "الاستعدادات",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 270.0,
+   "end": 294.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is to say, this seeking present in the immutable entities is of two kinds. There is a seeking of manifestation, which we designate as the possible (mumkin), and a seeking of nonmanifestation and hiddenness, which we designate as what? The impossible (mumtani'). Thus, the objection does not arise.",
+   "terms": [
+    "طلب للظهور",
+    "البطون",
+    "الممكن",
+    "الممتنع"
+   ]
+  },
+  {
+   "start": 294.0,
+   "end": 318.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The forms of these names are existences in divine knowledge that cannot be characterized by concrete existence.” Why is it impossible for them to be characterized by concrete existence? Because, by their very essences, they seek what? They seek hiddenness and to remain in the hidden realm.",
+   "terms": [
+    "صور هذه الأسماء",
+    "وجودات علمية",
+    "الوجود العيني",
+    "البطون"
+   ]
+  },
+  {
+   "start": 318.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Those who rely on reason have no awareness of this category.” That is, this matter cannot be established through rational methodology and philosophical inquiry. Here we encounter the well-known principle that this is a plane beyond the plane of reason, above the plane of reason.",
+   "terms": [
+    "أهل العقل",
+    "المنهج العقلي",
+    "البحث الفلسفي",
+    "طور وراء طور العقل"
+   ]
+  },
+  {
+   "start": 341.0,
+   "end": 365.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We have repeatedly explained that this principle does not mean something opposed to reason or incompatible with reason. It means something that reason cannot apprehend with the instrument at its disposal. Just as sense perception (hiss) cannot apprehend the intelligible (ma'qul), and the intelligible cannot apprehend the sensible (mahsus).",
+   "terms": [
+    "العقل",
+    "الحس",
+    "المعقول",
+    "المحسوس"
+   ]
+  },
+  {
+   "start": 365.0,
+   "end": 387.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, there are things apprehended through direct witnessing (shuhud) that reason cannot do what? Cannot apprehend. He says that establishing the existence of realities, and of immutable entities that seek hiddenness—what about this?",
+   "terms": [
+    "الشهود",
+    "حقائق",
+    "أعيان ثابتة",
+    "البطون"
+   ]
+  },
+  {
+   "start": 387.0,
+   "end": 409.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This cannot be established through philosophical inquiry and demonstrative reasoning (istidlal burhani). “Those who rely on reason have no awareness of this category, and reason has no access to it.” It is not that reason has access to it and contradicts it. “And acquaintance…” Well then, how did you yourselves arrive at it? He says, no, this requires what?",
+   "terms": [
+    "البحث الفلسفي",
+    "الاستدلال البرهاني",
+    "أهل العقل",
+    "الاطلاع"
+   ]
+  },
+  {
+   "start": 409.0,
+   "end": 413.0,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“For one who has a heart or lends an ear while bearing witness.” [Qaf 50:37]",
+   "terms": [
+    "قلب",
+    "ألقى السمع",
+    "شهيد"
+   ]
+  },
+  {
+   "start": 413.0,
+   "end": 432.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The path to it is either to delve deeply into the study of what is received through hearing (sam'), or what else? Direct witnessing. “Acquaintance with meanings such as these comes exclusively from the niche of prophethood and spiritual authority, and from faith”—in what?—“in both.”",
+   "terms": [
+    "مباحث السمع",
+    "الشهود",
+    "مشكاة النبوة",
+    "الولاية"
+   ]
+  },
+  {
+   "start": 432.0,
+   "end": 452.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus, the impossibles”—this is the conclusion he reaches—“the impossibles are divine realities.” This statement is clear enough now. Which impossibles are these? The impossibles of the second category, not those of the first category. For what are the impossibles of the first category? They are a supposition, a supposition at the level of what?",
+   "terms": [
+    "الممتنعات",
+    "حقائق إلهية",
+    "القسم الثاني",
+    "فرض"
+   ]
+  },
+  {
+   "start": 452.0,
+   "end": 469.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the level of reason mingled with the estimative faculty (wahm). “Thus, the impossibles are divine realities.” What is the nature of these realities? It is in their nature not to manifest externally. They flee from external reality.",
+   "terms": [
+    "العقل المشوب بالوهم",
+    "الممتنعات",
+    "حقائق إلهية",
+    "عدم الظهور"
+   ]
+  },
+  {
+   "start": 469.0,
+   "end": 487.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as it is in the nature of possible things to manifest—where do these possible things manifest? Externally. Good. In Tamhid al-Qawa'id, we pointed to a certain truth. Let us now recall that very same truth.",
+   "terms": [
+    "الممكنات",
+    "الظهور",
+    "الخارج",
+    "تمهيد القواعد"
+   ]
+  },
+  {
+   "start": 487.0,
+   "end": 503.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do these realities have loci of manifestation, or do they have none? Well? Do they have loci of manifestation or not? These impossibles. These impossibles are realities, but do they have loci of manifestation or not?",
+   "terms": [
+    "الحقائق",
+    "مظاهر",
+    "الممتنعات"
+   ]
+  },
+  {
+   "start": 503.0,
+   "end": 524.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Can we then arrive at those realities through the method or approach of inference from effect to cause (al-maslak al-inni), or can we not? We cannot. Why? Because, fundamentally, if a given reality has a locus of manifestation available to us,",
+   "terms": [
+    "المسلك الإني",
+    "الحقائق",
+    "مظهر"
+   ]
+  },
+  {
+   "start": 524.0,
+   "end": 539.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "we can acquaint ourselves with that locus of manifestation, whether through sense perception, estimation, imagination (khayal), reason, or any other means. Then, through the locus of manifestation, we discover what? The reality present in which entity? In the immutable entity.",
+   "terms": [
+    "الحس",
+    "الوهم",
+    "الخيال",
+    "العين الثابتة"
+   ]
+  },
+  {
+   "start": 539.0,
+   "end": 560.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if these impossibles and these realities have no external loci of manifestation—of course, the immutable entities too are, in a certain respect, loci of manifestation, but they are immutable loci of manifestation, not external ones. We use these terms to distinguish the immutable entity from concrete reality, or external entities.",
+   "terms": [
+    "الممتنعات",
+    "مظاهر ثابتة",
+    "العين الثابتة",
+    "الأعيان الخارجية"
+   ]
+  },
+  {
+   "start": 560.0,
+   "end": 579.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In that case, we cannot acquaint ourselves with them. Hence some designate them as the secret of divine determination (sirr al-qadar). For what, in reality, is the secret of divine determination? What is the secret of divine determination? The secret of divine determination is, in fact, that you find certain acts proceeding",
+   "terms": [
+    "سر القدر",
+    "الأفعال"
+   ]
+  },
+  {
+   "start": 579.0,
+   "end": 598.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and certain determinations proceeding from the agent, but within these existing loci of manifestation, do you find a law and a rule governing them, or do you not? Well? You do not.",
+   "terms": [
+    "الأحكام",
+    "الفاعل",
+    "المظاهر",
+    "قاعدة"
+   ]
+  },
+  {
+   "start": 598.0,
+   "end": 615.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Some acts conform to established standards and rules. You can account for them. You say, if such and such happens, such and such follows, and if he refrains from such and such, he does such and such. But others? No, you cannot.",
+   "terms": [
+    "الأفعال",
+    "الموازين",
+    "القواعد"
+   ]
+  },
+  {
+   "start": 615.0,
+   "end": 630.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where do these things that you cannot account for originate, even though an effect and a determination proceed from Him? Where do these come from? Their source is those realities that are impossibles. Turn with me to the beginning of page sixty-six.",
+   "terms": [
+    "أثر",
+    "حكم",
+    "الحقائق",
+    "الممتنعات"
+   ]
+  },
+  {
+   "start": 630.0,
+   "end": 649.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “They are not concretely existing things, and they never enter into existence at all. They never enter into existence at all. What enters into it is that which becomes determinate of the existence of the Real (al-Haqq) at those levels of the names. Thus, they exist in the intellect, are nonexistent in concrete reality, and exercise an effect and a determination upon that which possesses concrete existence,”",
+   "terms": [
+    "موجودات عينية",
+    "وجود الحق",
+    "الأسماء",
+    "الوجود العيني"
+   ]
+  },
+  {
+   "start": 649.0,
+   "end": 667.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“as the Shaykh indicated in the first chapter (fass). An explanation of this will follow, God exalted willing.” That is, God exalted willing, on the page we indicated there. On page two hundred and sixty-three, well done. On page two hundred and sixty-three, we said that this discussion would come, God exalted willing.",
+   "terms": [
+    "الشيخ",
+    "الفص الأول"
+   ]
+  },
+  {
+   "start": 667.0,
+   "end": 678.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“We say that although universal matters (al-umur al-kulliyya) have no existence in their own right, they are undoubtedly intelligible and known. Thus, they are hidden and never cease to accompany concrete existence,” and so forth. The discussion of this will follow.",
+   "terms": [
+    "الأمور الكلية",
+    "معقولة",
+    "باطنة",
+    "الوجود العيني"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 698.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This idea, in the writings of Sayyid al-Tabataba'i—I have not found it anywhere else. Perhaps he took it from someone else. I have not seen it, but this idea is present in al-Mizan. Sayyid al-Tabataba'i (may God have mercy upon him), in al-Mizan, volume six, page two hundred and fifty-five, says the following.",
+   "terms": [
+    "السيد الطباطبائي",
+    "الميزان"
+   ]
+  },
+  {
+   "start": 698.0,
+   "end": 716.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are his words. Pay attention to the wording. “And these principles that it has elucidated…” For he says that the Noble Qur'an, through its apparent meanings (zawahir), has elucidated many general laws concerning the Origin and the Return (al-mabda' wa-l-ma'ad), and what God exalted has ordained concerning felicity and wretchedness.",
+   "terms": [
+    "ظواهره",
+    "المبدأ والمعاد",
+    "السعادة",
+    "الشقاوة"
+   ]
+  },
+  {
+   "start": 716.0,
+   "end": 721.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, God, glorified and exalted is He, has elucidated many of these realities and established patterns in the Book and the Sunna.",
+   "terms": [
+    "الحقائق",
+    "السنن",
+    "الكتاب",
+    "السنة"
+   ]
+  },
+  {
+   "start": 721.62,
+   "end": 747.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "After this detailed introduction, he says, “What He has elucidated is what His exalted names entail, insofar as He has taught us about them through His instruction.” So has He taught us everything that His names entail, or has He not? Some of them. Of these names, He has taught us the meanings of a number of them, what they entail and what necessarily follows from them.",
+   "terms": [
+    "أسمائه تعالى",
+    "مقتضيات أسمائه",
+    "معانيها",
+    "لوازمها"
+   ]
+  },
+  {
+   "start": 747.62,
+   "end": 759.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Yet beyond all this, He, exalted is He, is the absolute Sovereign.” It is true that He has said that if you do such and such, you will enter Paradise.",
+   "terms": [
+    "المالك على الإطلاق",
+    "الجنة"
+   ]
+  },
+  {
+   "start": 759.62,
+   "end": 762.62,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Whoever does evil shall be recompensed for it.” [al-Nisa' 4:123]",
+   "terms": [
+    "من يعمل سوءا يجز به"
+   ]
+  },
+  {
+   "start": 762.62,
+   "end": 783.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He will go to the Fire. If you do something, if you refrain from something, if you strike someone, and so on. He has elucidated all of this. “Yet beyond all this, He is the absolute Sovereign. He may do whatever He pleases and decree” what? “Whatever He wills.” If you take this passage up to this point and add to it His exalted words,",
+   "terms": [
+    "النار",
+    "المالك على الإطلاق",
+    "يحكم ما يريد"
+   ]
+  },
+  {
+   "start": 783.62,
+   "end": 786.62,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is not questioned about what He does, but they are questioned.” [al-Anbiya' 21:23]",
+   "terms": [
+    "لا يسأل عما يفعل",
+    "وهم يسألون"
+   ]
+  },
+  {
+   "start": 786.62,
+   "end": 800.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What do you arrive at, my dear sir? The Ash'arite theory. This is precisely the Ash'arite theory. True, but even so, what can He do with these laws of His? He can overturn them as He wills. That is all. Why?",
+   "terms": [
+    "نظرية الأشاعرة",
+    "القوانين"
+   ]
+  },
+  {
+   "start": 800.62,
+   "end": 803.62,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is not questioned about what He does, but they are questioned.” [al-Anbiya' 21:23]",
+   "terms": [
+    "لا يسأل عما يفعل",
+    "وهم يسألون"
+   ]
+  },
+  {
+   "start": 803.62,
+   "end": 823.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Up to this point, this is the Ash'arite understanding, assuming the attribution is correct. I have not checked it myself, so I do not know. This is the Ash'arite understanding. Sayyid al-Tabataba'i says, no, what we are saying is not founded on the Ash'arite understanding. It is founded on another law, namely that God, glorified and exalted is He,",
+   "terms": [
+    "الفهم الأشعري",
+    "السيد الطباطبائي"
+   ]
+  },
+  {
+   "start": 823.62,
+   "end": 841.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "in His effects, His decrees, His laws and His acts, is not governed solely by those of His names that we know, glorified and exalted is He. There is a group of names known as the names He has reserved to Himself (al-asma' al-musta'thara). These have effects and decrees of their own.",
+   "terms": [
+    "آثاره",
+    "أحكامه",
+    "قوانينه",
+    "الأسماء المستأثرة"
+   ]
+  },
+  {
+   "start": 841.62,
+   "end": 858.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So does God, glorified and exalted is He, act according to a principle and in accordance with the effect appropriate to each name, or does He act arbitrarily? According to a principle. But we have no way of knowing these names or becoming acquainted with them. Herein lies the difference between the two possibilities.",
+   "terms": [
+    "القاعدة",
+    "الأثر المناسب",
+    "الفعل الجزافي"
+   ]
+  },
+  {
+   "start": 858.62,
+   "end": 876.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "One is that the will should be arbitrary, and the other is that there should be a divine pattern (sunna ilahiyya), but we do not know what gives rise to this pattern. Hence his wording here. He says, “This very meaning is one of His exalted names, the innermost reality of which is unknown to us.”",
+   "terms": [
+    "إرادة جزافية",
+    "سنة إلهية",
+    "منشأ هذه السنة",
+    "مجهول الكنه"
+   ]
+  },
+  {
+   "start": 876.62,
+   "end": 883.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A name, mind you, not a locus of manifestation (mazhar) of a name. This, namely that He is the absolute Sovereign who does whatever He wills,",
+   "terms": [
+    "اسم",
+    "مظهر لاسم",
+    "المالك على الإطلاق"
+   ]
+  },
+  {
+   "start": 883.62,
+   "end": 886.62,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is not questioned about what He does, but they are questioned.” [al-Anbiya' 21:23]",
+   "terms": [
+    "لا يسأل عما يفعل",
+    "وهم يسألون"
+   ]
+  },
+  {
+   "start": 886.62,
+   "end": 910.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“There is no way for any of His creatures to attain knowledge of it.” And which names are these? They are the names He has reserved to Himself. “For everything we know of His names is something expressed by one concept or another. Then, by relating it to that concept, we identify the effects of that concept in existence (wujud).”",
+   "terms": [
+    "الأسماء المستأثرة",
+    "مفهوم",
+    "آثار ذلك المفهوم",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 910.62,
+   "end": 931.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for those effects which there is no way of identifying in existence” — which existence does he mean? External existence (al-wujud al-khariji), external entities (al-a'yan al-kharijiyya) — “they are necessarily the effects of a name whose meaning there is no way of grasping and of which there is no way of attaining knowledge.” This is closed to us.",
+   "terms": [
+    "الآثار",
+    "الوجود الخارجي",
+    "الأعيان الخارجية",
+    "تعلق العلم"
+   ]
+  },
+  {
+   "start": 931.62,
+   "end": 940.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what meaning now becomes clear here? The meaning of the narrations (riwayat) which say,",
+   "terms": [
+    "الروايات"
+   ]
+  },
+  {
+   "start": 940.62,
+   "end": 952.62,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“God, glorified and exalted is He, has concealed four things in four things.” His friends, His wrath, His good pleasure, all of these.",
+   "terms": [
+    "أخفى أربعا في أربعة",
+    "أولياءه",
+    "غضبه",
+    "رضاه"
+   ]
+  },
+  {
+   "start": 952.62,
+   "end": 969.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Where does this concealment come from? Is it not that we know some of the laws governing good pleasure, wrath, allegiance, spiritual authority (wilaya) and the friend of God (wali), while others we do not know? He says, “They are necessarily the effects of a name whose meaning there is no way of grasping.”",
+   "terms": [
+    "الرضا والغضب",
+    "الولاء",
+    "الولاية",
+    "الولي"
+   ]
+  },
+  {
+   "start": 969.62,
+   "end": 988.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Or, if you wish, say” — pay close attention — “or, if you wish, say, a name that cannot be captured by a concept.” Does reason ('aql), then, have any way of reaching it? Can people of reason have knowledge of this, or do they have no way of reaching it?",
+   "terms": [
+    "اسم لا يصطاد بمفهوم",
+    "العقل",
+    "أهل العقل"
+   ]
+  },
+  {
+   "start": 988.62,
+   "end": 1000.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “People of reason have no awareness of this name.” A name that cannot be captured by a concept. It has merely been alluded to in His words,",
+   "terms": [
+    "أهل العقل",
+    "الاسم",
+    "مفهوم"
+   ]
+  },
+  {
+   "start": 1000.62,
+   "end": 1004.62,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“He is not questioned about what He does, but they are questioned.” [al-Anbiya' 21:23]",
+   "terms": [
+    "لا يسأل عما يفعل",
+    "وهم يسألون"
+   ]
+  },
+  {
+   "start": 1004.62,
+   "end": 1019.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here I recall something from Tamhid al-Qawa'id. The brothers who attended will remember. There I said that there is a kind of change in what God discloses (bada'). This differs from the bada' that pertains to which entities? To external entities.",
+   "terms": [
+    "تمهيد القواعد",
+    "البداء",
+    "الأعيان الخارجية"
+   ]
+  },
+  {
+   "start": 1019.62,
+   "end": 1037.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what you find with the Ahl al-Bayt (the Prophet's household), indeed even with the First Emanated Being (al-sadir al-awwal) (peace be upon him), who is the Greatest Messenger, and with 'Ali, the Commander of the Faithful. Whenever they say anything, whatever they report, what do they do with it? They make it subject to the divine will.",
+   "terms": [
+    "أهل البيت",
+    "الصادر الأول",
+    "أمير المؤمنين",
+    "الإرادة الإلهية"
+   ]
+  },
+  {
+   "start": 1037.62,
+   "end": 1059.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Indeed, when the Commander of the Faithful saw the indications that night, he said, “By God, this is the night.” But was he categorical about it or not? No, no, he was not categorical, because there was a possibility that, through those names reserved to God and what lies above them, a change in what God disclosed might have occurred that very night. Could he then be categorical or not?",
+   "terms": [
+    "أمير المؤمنين",
+    "الأسماء المستأثرة",
+    "البداء"
+   ]
+  },
+  {
+   "start": 1059.62,
+   "end": 1085.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Through this we can understand much of the conduct of the Imams, the worship of the Imams, the fear of the Imams and the hope of the Imams. For they have knowledge up to a certain point (may the finest blessings and peace be upon them). There are degrees of knowledge that have effects. Do they know them or not? They do not. Those effects may therefore prevail without their knowing it.",
+   "terms": [
+    "سلوك الأئمة",
+    "عبادات الأئمة",
+    "خوف الأئمة",
+    "درجات من العلم"
+   ]
+  },
+  {
+   "start": 1085.62,
+   "end": 1103.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do we now need to know what their stations are? That is a discussion concerning the particular Imamate (al-imama al-khassa). It is beyond our present discussion. It belongs to the study of particular prophethood (al-nubuwwa al-khassa) and the particular Imamate. We would examine how far Abraham attained and how far Moses attained.",
+   "terms": [
+    "الإمامة الخاصة",
+    "النبوة الخاصة",
+    "إبراهيم",
+    "موسى"
+   ]
+  },
+  {
+   "start": 1103.62,
+   "end": 1114.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "You find that when we come to Moses, there are many matters of inward knowledge, of, say, the fourth or fifth degree. Did he know them or not? You have his words right before you,",
+   "terms": [
+    "موسى",
+    "قضايا باطنية"
+   ]
+  },
+  {
+   "start": 1114.62,
+   "end": 1119.62,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“That you may teach me something of the right guidance you have been taught.” [al-Kahf 18:66]",
+   "terms": [
+    "مما علمت رشدا"
+   ]
+  },
+  {
+   "start": 1119.62,
+   "end": 1138.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And that righteous servant told him quite explicitly, “Can you even endure this course of instruction or not? You cannot bear this responsibility.” For in reality, the degree of your knowledge, the degree of your perfection, or your station extends only to a certain point and no further.",
+   "terms": [
+    "العبد الصالح",
+    "درجة علمك",
+    "درجة كمالك",
+    "مقامك"
+   ]
+  },
+  {
+   "start": 1138.62,
+   "end": 1161.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise, when we come to the Imams (peace be upon them), this issue arises there too. Rest assured, as I have repeatedly mentioned, that there are degrees of knowledge — bear this in mind — that constitute stations (maqamat) for the Imams (peace be upon them), and degrees of knowledge that constitute what for them? States (ahwal), my brothers.",
+   "terms": [
+    "الأئمة",
+    "درجات من العلم",
+    "مقامات",
+    "حالات"
+   ]
+  },
+  {
+   "start": 1161.62,
+   "end": 1178.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, he cannot remain permanently at that station. For him it is a state that comes and goes. As for other degrees of knowledge, I have already told you that this is a discussion connected with the particular Imamate, that is, with each of the Imams individually.",
+   "terms": [
+    "المقام",
+    "حال",
+    "درجات من العلم",
+    "الإمامة الخاصة"
+   ]
+  },
+  {
+   "start": 1178.62,
+   "end": 1196.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In fact, this is one of the subjects missing from our discussions. If one can do so, go and collect them at the very least. At least make an inventory of them in one place. Begin by cataloguing the narrations that speak of the Imams in terms of their inward stations.",
+   "terms": [
+    "الروايات",
+    "الأئمة",
+    "مقاماتهم الباطنية"
+   ]
+  },
+  {
+   "start": 1196.62,
+   "end": 1211.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Look at what the narrations say about the Commander of the Faithful on the arc of descent (qaws al-nuzul) and the arc of ascent (qaws al-su'ud). Look at what they say about Imam al-Hasan. Look at what they say about Imam al-Husayn. Look at Imam al-Baqir, Imam al-Sadiq and Imam al-Jawad. Rest assured, we have a great many narrations. But because they have not been collected, we imagine we have none.",
+   "terms": [
+    "أمير المؤمنين",
+    "قوس النزول",
+    "قوس الصعود",
+    "الإمام الجواد"
+   ]
+  },
+  {
+   "start": 1211.62,
+   "end": 1220.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet all of these elucidate their degrees, because they are in the world of multiplicity ('alam al-kathra). This also becomes clear on the arc of ascent. Good.",
+   "terms": [
+    "عالم الكثرة",
+    "قوس الصعود"
+   ]
+  },
+  {
+   "start": 1220.62,
+   "end": 1237.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, having explained that they are of two kinds, and having dealt with the impossible ones, he returns to the first. For, if you remember, he said, “Entities, according to whether their existence in the external world is possible or impossible, fall into two categories. The first comprises possible things (mumkinat), and the second impossible things (mumtani'at).”",
+   "terms": [
+    "الأعيان",
+    "الممكنات",
+    "الممتنعات",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 1237.62,
+   "end": 1253.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So he dealt with impossible things first. Now what does he return to discussing? Possible things. He says, “Just as it is in the nature of possible things to become manifest” — that is, for possible things to become manifest — “in the external world. And every reality…” What are we discussing now?",
+   "terms": [
+    "الممتنعات",
+    "الممكنات",
+    "ظهورها",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 1253.62,
+   "end": 1276.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We are discussing the possible immutable entities (al-a'yan al-thabita al-mumkina). What does “possible” mean here? It means capable of becoming manifest in the realm of external concrete reality. “And every reality whose existence is possible.” Where? In the external world.",
+   "terms": [
+    "الأعيان الثابتة الممكنة",
+    "الظهور",
+    "عالم العين الخارجي",
+    "حقيقة"
+   ]
+  },
+  {
+   "start": 1276.62,
+   "end": 1294.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And every reality whose existence is possible…” Here is another rule for you to become familiar with as a matter of terminology. Immutable entities are not described as existent. In earlier discussions we explained why they are not called existent. For in truth they do exist,",
+   "terms": [
+    "الأعيان الثابتة",
+    "موجودة",
+    "اصطلاح"
+   ]
+  },
+  {
+   "start": 1294.62,
+   "end": 1310.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "but they do not exist through their own particular existence. Through what, then? Through the existence of that which brings them into being (ja'il). So they themselves are not existent. We are entitled to say that in truth they are what? They are not existent, but we qualify that by saying, “through their own particular existence.”",
+   "terms": [
+    "وجودها الخاص",
+    "جاعلها",
+    "موجودة"
+   ]
+  },
+  {
+   "start": 1310.62,
+   "end": 1326.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, when we said that we cannot attribute existence to them, we did not mean existence absolutely. Which existence did we mean? Their own particular existence. Thus you find that we said they do not exist through their own particular existence, nor are they nonexistent, because the premise is that they are what?",
+   "terms": [
+    "مطلق الوجود",
+    "الوجود الخاص",
+    "معدومة"
+   ]
+  },
+  {
+   "start": 1326.62,
+   "end": 1346.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are existent, but through the existence of what? They also have an objection to the term “that which brings them into being.” Through the existence of what, then? They exist through the existence of that in which they subsist, namely the names, and so forth. Although the expression “through the existence of that which brings them into being” may also be applicable to them.",
+   "terms": [
+    "الجاعل",
+    "من تقوم به",
+    "الأسماء"
+   ]
+  },
+  {
+   "start": 1346.62,
+   "end": 1374.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And every reality whose existence is possible, although, considered in respect of its immutability in the Presence of Knowledge (al-hadra al-'ilmiyya)” — in the divine domain (al-suq' al-rububi) — “although, considered in respect of its immutability in the Presence of Knowledge from pre-eternity to everlasting eternity, it has never caught the scent of existence…”",
+   "terms": [
+    "ثبوتها",
+    "الحضرة العلمية",
+    "الصقع الربوبي",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1374.62,
+   "end": 1392.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our teacher, Shaykh Hasanzada, on page eighty-seven — turn with me to page eighty-seven, footnote number three — “The immutable entities have never caught the scent of existence.” What does this sentence mean?",
+   "terms": [
+    "شيخ حسن زاده",
+    "الأعيان الثابتة",
+    "رائحة الوجود"
+   ]
+  },
+  {
+   "start": 1392.62,
+   "end": 1410.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“What they mean by this statement is that they do not exist in respect of themselves.” If they exist, do they do so through themselves? Through that which brings them into being. Hence they have no existence peculiar to themselves.",
+   "terms": [
+    "من حيث أنفسها",
+    "بجاعلها",
+    "وجود مختص بها"
+   ]
+  },
+  {
+   "start": 1410.62,
+   "end": 1429.62,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nor is existence” — which existence? Their own particular existence — “nor is existence an attribute that supervenes upon them or subsists in them. Nor do they supervene upon existence or subsist” in what? “In it,” that is, in their own particular existence.",
+   "terms": [
+    "الوجود الخاص",
+    "صفة عارضة",
+    "قائمة بها",
+    "عارضة للوجود"
+   ]
+  },
+  {
+   "start": 1429.62,
+   "end": 1441.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nor, again, are they brought into being by existence as its effects.” What are they, then? “Rather, they are immutable in pre-eternity…”",
+   "terms": [
+    "مجعولة للوجود",
+    "معلولة له",
+    "ثابتة في الأزل"
+   ]
+  },
+  {
+   "start": 1441.38,
+   "end": 1464.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "…through the very absence of an act of making (ja'l) that pertains to what existence (wujud)? To the existence of absolute oneness (al-wujud al-ahadi). So do they exist through His bringing them into being or through His existence? Aha! This is what Mulla Sadra says. “Just as quiddity (mahiyya) is established in a contingent being through the act of making that pertains to its existence, not to its quiddity, for the latter is not made in its own right.”",
+   "terms": [
+    "الجعل",
+    "الوجود الأحدي",
+    "ملا صدرا",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1464.38,
+   "end": 1484.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus spoke Sadr al-Muta'allihin in the metaphysics of al-Asfar. The gnostics ('urafa') say that they do not pass from the unseen (ghayb) into manifestation (zuhur). Rather, what becomes manifest is the shadows of what is in the unseen, not those very things themselves. This is what they mean when they say that they have never caught the scent of existence.” Which existence? External existence (al-wujud al-khariji).",
+   "terms": [
+    "صدر المتألهين",
+    "إلهيات الأسفار",
+    "العرفاء",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 1484.38,
+   "end": 1505.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is not simply that they had never previously caught the scent of existence. They have never caught it and never will, from pre-eternity to everlasting eternity. For we said that when they emerge and descend, do they do so by vacating their former station (tajafi) or by self-disclosure (tajalli)? By self-disclosure. So they themselves do not emerge. What exists here is their likeness. These are their loci of manifestation (mazahir), these are their signs. Call them what you will.",
+   "terms": [
+    "التجافي",
+    "التجلي",
+    "مظاهرها",
+    "آياتها"
+   ]
+  },
+  {
+   "start": 1505.38,
+   "end": 1526.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Although, considered in respect of their immutability in the Presence of divine knowledge (al-hadra al-'ilmiyya), they have never caught the scent of existence, from pre-eternity to everlasting eternity, nevertheless, considered in respect of their external loci of manifestation…” What are all these entities (a'yan)? They exist externally.",
+   "terms": [
+    "ثبوتها",
+    "الحضرة العلمية",
+    "مظاهرها الخارجية",
+    "الأعيان"
+   ]
+  },
+  {
+   "start": 1526.38,
+   "end": 1550.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, by means of two exceptive syllogisms (qiyasan istithna'iyyan), what does he establish? He establishes the following truth. What is it? It is that every possible immutable entity ('ayn thabita) must have a locus of manifestation in external existence.",
+   "terms": [
+    "قياسين استثنائيين",
+    "عين ثابتة ممكنة",
+    "مظهر",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 1550.38,
+   "end": 1576.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Every possible immutable entity, not an immutable entity that is what? Impossible. Why? He says that one possibility is that He does not bring it into being because of a deficiency in generosity (jud) and in the agent (fa'il). Yet the assumption is that He is perfect in His agency (fa'iliyya) and perfect in generosity and munificence.",
+   "terms": [
+    "عين ثابتة",
+    "ممتنعة",
+    "الجود",
+    "الفاعلية"
+   ]
+  },
+  {
+   "start": 1576.38,
+   "end": 1600.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, if He did not bring them into being, it would necessarily follow that He was neither generous nor a lavish bestower. The consequent (tali) is false, so what of the antecedent (muqaddam)? Likewise. Now you might say, “Well, He brings some of them into being to the exclusion of others.” But if He brought some into being to the exclusion of others, this would entail preference without a preponderating ground (tarjih bila murajjih). The consequent is false, so what of the antecedent?",
+   "terms": [
+    "جوادا",
+    "وهابا",
+    "التالي",
+    "الترجيح بلا مرجح"
+   ]
+  },
+  {
+   "start": 1600.38,
+   "end": 1617.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Likewise. Thus this universal affirmative proposition (al-mujiba al-kulliyya) is established, namely, that every immutable entity whose external existence is possible has what sort of manifestation? It has an external locus of manifestation. He says… Now for the rule.",
+   "terms": [
+    "الموجبة الكلية",
+    "عين ثابتة",
+    "مظهر خارجي"
+   ]
+  },
+  {
+   "start": 1617.38,
+   "end": 1636.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Nevertheless, considered in respect of their external loci of manifestation, all of them…” All of them! Pay close attention. First, there was the question of existence as such. They do exist, and they exist in the sense of a universal affirmative proposition. “All of them exist therein, and none of them remains in knowledge in such a way that it has yet to be brought into being.”",
+   "terms": [
+    "مظاهرها الخارجية",
+    "الموجبة الكلية",
+    "العلم"
+   ]
+  },
+  {
+   "start": 1636.38,
+   "end": 1662.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now, by what argument? By setting out two exceptive syllogisms. “Because they…” This explains how they all exist in concrete reality ('ayn) and do not remain where? In knowledge. “Because they, through the language of their predispositions (isti'dadat)…” They are possible. Do they seek manifestation or hiddenness (butun)? Their existence is possible, so they seek manifestation.",
+   "terms": [
+    "قياسين استثنائيين",
+    "العين",
+    "استعداداتها",
+    "البطون"
+   ]
+  },
+  {
+   "start": 1662.38,
+   "end": 1685.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“They seek concrete existence (al-wujud al-'ayni).” Now let us formulate an exceptive syllogism. “If the generous Bestower did not grant…” Pay close attention to this expression. This is an instance of attaching a judgment to a descriptive attribute in a way that suggests a causal connection. “If the generous Bestower did not grant…” These names serve as the middle term (hadd awsat).",
+   "terms": [
+    "الوجود العيني",
+    "الواهب الجواد",
+    "العلية",
+    "حد أوسط"
+   ]
+  },
+  {
+   "start": 1685.38,
+   "end": 1706.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…their existence,” meaning their external existence, “the Generous would not be generous.” The consequent is false, so what of the antecedent? Likewise. Now why do you say “all of them,” in the sense of a universal affirmative proposition? Here is another exceptive syllogism. “If He brought some of them into being to the exclusion of others…”",
+   "terms": [
+    "وجودها الخارجي",
+    "الجواد",
+    "الموجبة الكلية",
+    "قياس استثنائي"
+   ]
+  },
+  {
+   "start": 1706.38,
+   "end": 1730.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…given that the assumption is that they all seek concrete existence, this would entail preference without a preponderating ground.” Preference without a preponderating ground is invalid, so what of the antecedent? Likewise. “If He brought some of them into being to the exclusion of others, although all of them, or all of them”—kulluha or kullaha—“seek existence, this would constitute preference” without what? “Without a preponderating ground.”",
+   "terms": [
+    "الوجود العيني",
+    "الترجيح بلا مرجح",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 1730.38,
+   "end": 1751.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now a question. If the agent is perfect in agency, and the recipient (qabil) is what? Perfect in receptivity (qab iliyya), in the sense that it seeks external manifestation, how many individuals does humanity comprise?",
+   "terms": [
+    "الفاعل",
+    "تام الفاعلية",
+    "القابل",
+    "تام القابلية"
+   ]
+  },
+  {
+   "start": 1751.38,
+   "end": 1774.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Humanity, the human being, is one species among the species. How many individuals does it comprise? Fifty billion? A hundred billion? A thousand billion? They would have to be brought into being all at once. Why? Because the agent is perfect in agency, and what of the predisposition and the immutable entity? Perfect in receptivity.",
+   "terms": [
+    "الإنسان",
+    "الأنواع",
+    "الاستعداد",
+    "العين الثابتة"
+   ]
+  },
+  {
+   "start": 1774.38,
+   "end": 1798.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Yet we find that this is not the case. The answer lies in his words, “And their individual instances.” These words answer this anticipated question. He says, yes, the agent is perfect in agency, but recipients differ in priority and posteriority, in whether the requisite conditions are present or absent, and in whether impediments are present or absent.",
+   "terms": [
+    "أفرادها",
+    "القوابل",
+    "الشرائط",
+    "الموانع"
+   ]
+  },
+  {
+   "start": 1798.38,
+   "end": 1819.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And their individual instances,” the individual instances of those realities. “And their individual instances.” Individual instances of what? Of the entities, whether those entities are universal (kulliyya) or what? Or particular (juz'iyya). “And their individual instances.” For if the brothers recall, this point appears on page seventy-three.",
+   "terms": [
+    "الحقائق",
+    "الأعيان",
+    "كلية",
+    "جزئية"
+   ]
+  },
+  {
+   "start": 1819.38,
+   "end": 1841.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We discussed it there in detail. We said, “Know that all things that exist externally come under the Name ‘the Manifest’ (al-Zahir) in respect of their external existence.” Very well, what about their existence in knowledge (al-wujud al-'ilmi)? Do they come under the Name ‘the Manifest’",
+   "terms": [
+    "الاسم الظاهر",
+    "وجودها الخارجي",
+    "وجودها العلمي"
+   ]
+  },
+  {
+   "start": 1841.38,
+   "end": 1864.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "or ‘the Hidden’ (al-Batin)? The Hidden. Obviously, they do not come under the Manifest. The Manifest pertains to the realm of external entities, not to entities in knowledge. “Just as, in respect of its hiddenness, it is identical with the Hidden. Just as the immutable entities in knowledge, from the standpoint of the Hidden, are His names, and externally existent things are their loci of manifestation, so too are the natures of the entities…”",
+   "terms": [
+    "الباطن",
+    "الأعيان الخارجية",
+    "الأعيان العلمية",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1864.38,
+   "end": 1885.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Then he says that we have universal names and we have what other names? Particular names. The universal names are for genera and species, and the particular names are for what? For individuals. Here, too, he alludes to this. He says, “And their individual instances,” meaning the individual instances of that reality whose existence is possible, or of the realities whose existence is possible.",
+   "terms": [
+    "أسماء كلية",
+    "أسماء جزئية",
+    "الأجناس والأنواع",
+    "الأفراد"
+   ]
+  },
+  {
+   "start": 1885.38,
+   "end": 1909.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And their individual instances, since they depend upon their respective times…” For each of these individuals has a time peculiar to it, and that time is a constitutive component. In Mulla Sadra's terminology, what does it become? The fourth dimension of that individual. “And their individual instances, since they depend upon their respective times…”",
+   "terms": [
+    "أزمانها",
+    "جزء مقوم",
+    "ملا صدرا",
+    "البعد الرابع"
+   ]
+  },
+  {
+   "start": 1909.38,
+   "end": 1933.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "All the available copies read, “which the Real (al-Haqq) knows.” Is that not how it reads? All the copies. But the wording does not make sense. I have found no one who has corrected it. In all the copies I have, those of Ashtiyani and Hasanzada and the rest, I found that this correction was missing. Yet the wording does not make sense.",
+   "terms": [
+    "الحق",
+    "آشتياني",
+    "حسن زاده",
+    "التصحيح"
+   ]
+  },
+  {
+   "start": 1933.38,
+   "end": 1956.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “And their individual instances, since they depend upon their respective times, in which the Real knows they will occur, become manifest.” He says, “And their individual instances become manifest, passing from the unseen to the witnessed realm (shahada).” They do not come into being by passing from nonexistence ('adam) to existence. This is what we have said repeatedly.",
+   "terms": [
+    "الحق",
+    "الغيب",
+    "الشهادة",
+    "العدم"
+   ]
+  },
+  {
+   "start": 1956.38,
+   "end": 1976.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nothing is added to this world, encompassing as it does all that is other than God and the divine domain (al-suq' al-rububi), and nothing is subtracted from it. So is there continuity of the divine effusion (fayd) or a cessation of the effusion? It is impossible. The cessation of the effusion is impossible.",
+   "terms": [
+    "ما سوى الله",
+    "الصقع الربوبي",
+    "دوام الفيض",
+    "انقطاع الفيض"
+   ]
+  },
+  {
+   "start": 1976.38,
+   "end": 1998.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "At the very least, the effusion cannot cease with respect to what? With respect to everlasting eternity (abad). Even if there is some debate about pre-eternity (azal), what about everlasting eternity? There is no sense in speaking of a cessation of the effusion. He says, then, since the agent is perfect in agency and the recipient perfect in receptivity… But perfect receptivity does not mean that all are beings of the realm of command (amr), brought into being by “Be, and it is.”",
+   "terms": [
+    "الأبد",
+    "الأزل",
+    "موجودات أمرية",
+    "كن فيكون"
+   ]
+  },
+  {
+   "start": 1998.38,
+   "end": 2019.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, some belong to the realm of command and come into being through “Be, and it is,” while others belong to the realm of creation (khalq). What do they require? Conditions, preparatory factors, the removal of impediments, and so forth. Hence it becomes clear why command and creation belong to God, glorified is He. Command pertains to beings that come into existence instantaneously, and creation pertains to beings that come into existence gradually. Does this cease or does it continue?",
+   "terms": [
+    "أمرية",
+    "خلقية",
+    "الموجودات الدفعية",
+    "الموجودات التدريجية"
+   ]
+  },
+  {
+   "start": 2019.38,
+   "end": 2041.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It continues without interruption. Well, you say that this world comes to an end. It is precisely here that he tries to answer this question. He says that while this world exists, where is His effusion? It is present in this world. When this world passes away, what happens to the Hereafter? It begins, and His effusion begins there.",
+   "terms": [
+    "الدنيا",
+    "الآخرة",
+    "فيضه"
+   ]
+  },
+  {
+   "start": 2041.38,
+   "end": 2062.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is no cessation of the effusion from Him. The effusion from Him is perpetual and continuous. And what is the recipient of the effusion (mustafid)? At one time it is this world, at another time what? At another time the Hereafter. What, then, does this change pertain to? It pertains to the recipient of the effusion, not to the perpetuity of the effusion.",
+   "terms": [
+    "انقطاع الفيض",
+    "الفيض",
+    "المستفيض",
+    "دوام الفيض"
+   ]
+  },
+  {
+   "start": 2062.38,
+   "end": 2084.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence he says, “They become manifest from the unseen…” These possible beings, that is, the possible immutable entities. He says, “They become manifest from the unseen to the witnessed realm in an uninterrupted manifestation.” Very well, what are its instances? He says, “Until the passing away of the worldly order of existence (al-nash'a al-dunyawiyya)”—remove the comma—“and in the Hereafter as well.”",
+   "terms": [
+    "الممكنات",
+    "الأعيان الثابتة الممكنة",
+    "الشهادة",
+    "النشأة الدنيوية"
+   ]
+  },
+  {
+   "start": 2084.38,
+   "end": 2102.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Do not read the sentence as “uninterrupted until the passing away of the worldly order of existence.” That would produce a contradiction. No, it would produce a contradiction, because he says, “Uninterrupted until the passing away of” what? “The worldly order of existence.” Well, in that case it would come to an end. It would hardly be uninterrupted.",
+   "terms": [
+    "غير منقطع",
+    "انقراض النشأة الدنيوية"
+   ]
+  },
+  {
+   "start": 2102.38,
+   "end": 2121.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Rather, the sentence reads as follows. “Uninterrupted, until the passing away of the worldly order of existence and in the Hereafter.” What contextual indication (qarina) do we have? First, the expression “uninterrupted,” and second, the word “also.” If this were an independent sentence, it would make no sense for him to say, “And in the Hereafter also.” What would that mean? It would make no sense at all.",
+   "terms": [
+    "غير منقطع",
+    "النشأة الدنيوية",
+    "قرينة",
+    "جملة ابتدائية"
+   ]
+  },
+  {
+   "start": 2121.38,
+   "end": 2141.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus the words “and in the Hereafter also” are connected with the uninterrupted character of the effusion. “And in the Hereafter also.” Both the verses and the narrations (riwayat) establish this truth. “As stated in the authentic hadith (hadith sahih)…” Now, perhaps by “authentic” he means authentic according to their own criteria. Yes, a text close to this one, as our teacher, the shaykh, says in the footnote, appears in volume fifty-three of Bihar al-Anwar.",
+   "terms": [
+    "الفيض",
+    "الروايات",
+    "الحديث الصحيح",
+    "البحار"
+   ]
+  },
+  {
+   "start": 2141.38,
+   "end": 2156.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The narration is there, but whether it is authentic or not, I do not know. He says, “In the authentic report.” In Bihar al-Anwar, the text appears in the following form on page 163. Here is the wording, in the chapter on the written rescripts (tawqi'at) issued by him.",
+   "terms": [
+    "الخبر الصحيح",
+    "البحار",
+    "توقيعاته"
+   ]
+  },
+  {
+   "start": 2156.38,
+   "end": 2168.38,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“He (peace be upon him) replied, ‘In Paradise there is no pregnancy for women, no childbirth, no menstruation, no postpartum bleeding, and no hardship associated with infancy.’”",
+   "terms": [
+    "الجنة",
+    "الطمث",
+    "النفاس",
+    "الطفولية"
+   ]
+  },
+  {
+   "start": 2168.38,
+   "end": 2173.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“And therein is whatever souls desire and eyes delight in” [al-Zukhruf 43:71], as He, glorified is He, has said.",
+   "terms": [
+    "ما تشتهي الأنفس",
+    "تلذ الأعين"
+   ]
+  },
+  {
+   "start": 2173.38,
+   "end": 2176.38,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“So if the believer desires a child…”",
+   "terms": [
+    "المؤمن"
+   ]
+  },
+  {
+   "start": 2176.38,
+   "end": 2183.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now what are we to do? Suppose, my dear fellow, that over there he would like to have a little child to play with, you see, and take delight in.",
+   "terms": []
+  },
+  {
+   "start": 2183.38,
+   "end": 2193.38,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“So if the believer desires a child, God, mighty and majestic, creates it without pregnancy or childbirth, in the very form he desires.”",
+   "terms": [
+    "المؤمن",
+    "خلقه الله",
+    "حمل",
+    "ولادة"
+   ]
+  },
+  {
+   "start": 2193.38,
+   "end": 2195.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “As stated in the authentic hadith…”",
+   "terms": [
+    "الحديث الصحيح"
+   ]
+  },
+  {
+   "start": 2195.38,
+   "end": 2204.38,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“When the believer desires a child in Paradise, its gestation, its delivery, and its teething…”",
+   "terms": [
+    "المؤمن",
+    "الجنة",
+    "حمله ووضعه",
+    "سنه"
+   ]
+  },
+  {
+   "start": 2204.38,
+   "end": 2222.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here sinnu means its teeth, mind you, not its age. “And its teething.” For you know, my dear fellow, that cutting teeth is extremely painful. There is a saying among old women that if a mother knew the pain her child suffers when a tooth comes through, she would sit by its grave. That is how great the pain is.",
+   "terms": [
+    "سنه",
+    "خروج الأسنان",
+    "خروج السن"
+   ]
+  },
+  {
+   "start": 2222.38,
+   "end": 2231.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For free? God has given nothing away for free! Even in this case He says, “You want teeth? You have to pay. There is no such thing as getting something for nothing.” In any event, he says,",
+   "terms": []
+  },
+  {
+   "start": 2231.38,
+   "end": 2235.38,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "“Its gestation, delivery, and teething all take place in a single hour.”",
+   "terms": [
+    "حمله",
+    "وضعه",
+    "سنه",
+    "ساعة واحدة"
+   ]
+  },
+  {
+   "start": 2235.38,
+   "end": 2238.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, simply by an act of will, without the passage of time. “As he desires.” God Most High says,",
+   "terms": [
+    "الإرادة",
+    "الزمان"
+   ]
+  },
+  {
+   "start": 2238.38,
+   "end": 2246.38,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“Therein you shall have whatever your souls desire, and therein you shall have whatever you ask for, as a welcome from One who is All-Forgiving,” and what else? “Most Merciful.” [Fussilat 41:31–32]",
+   "terms": [
+    "ما تشتهي أنفسكم",
+    "ما تدعون",
+    "غفور رحيم"
+   ]
+  },
+  {
+   "start": 2246.38,
+   "end": 2252.38,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the entities…” From here he will proceed to the classifications of what? Of the possible immutable entities. That will come later. Praise be to God.",
+   "terms": [
+    "الأعيان الثابتة الممكنة"
+   ]
+  },
+  {
+   "start": 2252.38,
+   "end": 2297.71,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Closing music with wordless vocals]",
+   "terms": []
+  }
+ ]
+}

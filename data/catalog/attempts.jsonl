@@ -817,3 +817,23 @@
 {"video":"pIdunwIKyGQ","chunk":2,"start":1447.06,"end":2167.21,"model":"gpt-6.3-astra","at":"2026-12-31T15:37:55.725827Z","kind":"new","outcome":"accepted","check":null,"problem":null}
 {"video":"pIdunwIKyGQ","chunk":3,"start":2167.21,"end":2543.84,"model":"gpt-6.3-astra","at":"2026-12-31T15:39:33.183941Z","kind":"new","outcome":"accepted","check":null,"problem":null}
 {"video":"-ORkI0p-3a0","chunk":0,"start":0.0,"end":716.71,"model":"gpt-6.3-astra","at":"2026-12-31T17:33:58.626034Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vYrCXeEs3S0","chunk":0,"start":0.0,"end":719.47,"model":"gpt-6.3-astra","at":"2026-12-31T20:58:12.343973Z","kind":"new","outcome":"retry","check":"overrun","problem":"timestamps overran the clip by 8% (rescaled)"}
+{"video":"vYrCXeEs3S0","chunk":0,"start":0.0,"end":719.47,"model":"gpt-6.3-astra","at":"2027-01-01T05:39:22.614513Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vYrCXeEs3S0","chunk":1,"start":719.47,"end":1435.97,"model":"gpt-6.3-astra","at":"2027-01-01T05:58:27.543575Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vYrCXeEs3S0","chunk":2,"start":1435.97,"end":2157.66,"model":"gpt-6.3-astra","at":"2027-01-01T07:33:33.845573Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"vYrCXeEs3S0","chunk":3,"start":2157.66,"end":2522.76,"model":"gpt-6.3-astra","at":"2027-01-01T07:35:13.883095Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-ORkI0p-3a0","chunk":1,"start":716.71,"end":1431.24,"model":"gpt-6.3-astra","at":"2027-01-01T09:13:11.008878Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-ORkI0p-3a0","chunk":2,"start":1431.24,"end":2149.07,"model":"gpt-6.3-astra","at":"2027-01-01T09:16:23.748094Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"-ORkI0p-3a0","chunk":3,"start":2149.07,"end":2565.43,"model":"gpt-6.3-astra","at":"2027-01-01T09:18:20.536442Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"YVF2yJ8u4Gg","chunk":2,"start":1441.38,"end":2297.71,"model":"gpt-6.3-astra","at":"2027-01-01T11:09:09.884370Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"LpaBZjszckQ","chunk":1,"start":718.75,"end":1440.21,"model":"gpt-6.3-astra","at":"2027-01-01T11:37:52.395160Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"LpaBZjszckQ","chunk":2,"start":1440.21,"end":2301.0,"model":"gpt-6.3-astra","at":"2027-01-01T13:07:50.190711Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"w5KzP1UV7D8","chunk":0,"start":0.0,"end":721.98,"model":"gpt-6.3-astra","at":"2027-01-01T13:22:21.070392Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"_i0DbpNxPm8","chunk":0,"start":0.0,"end":721.08,"model":"gpt-6.3-astra","at":"2027-01-01T14:46:30.995594Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"_i0DbpNxPm8","chunk":1,"start":721.08,"end":1445.13,"model":"gpt-6.3-astra","at":"2027-01-01T14:50:09.863893Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"_i0DbpNxPm8","chunk":2,"start":1445.13,"end":2167.64,"model":"gpt-6.3-astra","at":"2027-01-01T16:26:41.428714Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"_i0DbpNxPm8","chunk":3,"start":2167.64,"end":2519.83,"model":"gpt-6.3-astra","at":"2027-01-01T16:45:22.259482Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"A9TXneTd0u4","chunk":0,"start":0.0,"end":724.31,"model":"gpt-6.3-astra","at":"2027-01-01T17:00:33.281777Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"nDGzUj41j6Q","chunk":0,"start":0.0,"end":720.95,"model":"gpt-6.3-astra","at":"2027-01-01T18:09:20.877862Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"nDGzUj41j6Q","chunk":1,"start":720.95,"end":1442.57,"model":"gpt-6.3-astra","at":"2027-01-01T18:12:44.525287Z","kind":"new","outcome":"accepted","check":null,"problem":null}
+{"video":"styFrfC-G1I","chunk":0,"start":0.0,"end":721.65,"model":"gpt-6.3-astra","at":"2027-01-01T19:56:25.995068Z","kind":"new","outcome":"accepted","check":null,"problem":null}

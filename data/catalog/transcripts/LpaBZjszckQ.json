@@ -1,0 +1,1799 @@
+{
+ "id": "LpaBZjszckQ",
+ "model": "gpt-6.3-astra",
+ "created_at": "2027-01-01T13:04:08.806319Z",
+ "duration": 2301.0,
+ "chunks": 3,
+ "chunk_info": [
+  {
+   "start": 0.0,
+   "end": 718.749354,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T13:04:08.806319Z",
+   "problem": null,
+   "segment_count": 53
+  },
+  {
+   "start": 718.749354,
+   "end": 1440.2126075,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T13:04:08.806319Z",
+   "problem": null,
+   "segment_count": 43
+  },
+  {
+   "start": 1440.2126075,
+   "end": 2301.0,
+   "model": "gpt-6.3-astra",
+   "translated_at": "2027-01-01T13:04:08.806319Z",
+   "problem": null,
+   "segment_count": 51
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 48.0,
+   "speaker": "al-Haydari",
+   "kind": "other",
+   "text": "[Intro music with wordless vocal chanting]",
+   "terms": []
+  },
+  {
+   "start": 48.0,
+   "end": 63.0,
+   "speaker": "al-Haydari",
+   "kind": "dua",
+   "text": "I seek refuge in God, the All-Hearing, the All-Knowing, from Satan, the accursed. In the name of God, the All-Merciful, the Ever-Merciful. In Him we seek assistance. May blessings and peace be upon Muhammad and his good and pure family. O God, bless Muhammad and the family of Muhammad and hasten their deliverance.",
+   "terms": [
+    "محمد",
+    "آل محمد",
+    "فرجهم"
+   ]
+  },
+  {
+   "start": 63.0,
+   "end": 88.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“As for the assertion that we conceive of quiddity (mahiyya) while being oblivious to its existence (wujud), this applies only to external existence (al-wujud al-khariji). For were we oblivious to its mental existence (al-wujud al-dhihni), there would be nothing whatsoever in the mind.”",
+   "terms": [
+    "الماهية",
+    "الوجود الخارجي",
+    "الوجود الذهني",
+    "الذهول"
+   ]
+  },
+  {
+   "start": 88.0,
+   "end": 112.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The question is this. Is quiddity distinct from existence in respect of its aspect (tahayyuth), even though it is united with existence externally and in concrete reality? Or is quiddity identical with existence externally?",
+   "terms": [
+    "الماهية",
+    "الوجود",
+    "تحيثاً",
+    "خارجاً وعيناً"
+   ]
+  },
+  {
+   "start": 112.0,
+   "end": 132.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They are unanimous in holding that what is understood by the one differs from what is understood by the other. The concept (mafhum) of existence is one thing, and the concept of the human being, for example, is another.",
+   "terms": [
+    "المفهوم",
+    "مفهوم الوجود",
+    "مفهوم الإنسان"
+   ]
+  },
+  {
+   "start": 132.0,
+   "end": 151.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Our discussion does not concern the conceptual realm. For in the conceptual realm, there is no dispute that existence is additional to quiddity and that what is understood by the one differs from what is understood by the other.",
+   "terms": [
+    "عالم المفهومية",
+    "زيادة الوجود على الماهية",
+    "المفهوم"
+   ]
+  },
+  {
+   "start": 151.0,
+   "end": 180.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The discussion concerns the relationship between the two in concrete realities (al-a'yan), that is, in terms of common predication (al-haml al-sha'i'), in the external world. Is quiddity distinct from existence in its aspect and the respect under which it is considered, even though it is united with existence and the two are one in identity (huwiyya)?",
+   "terms": [
+    "الأعيان",
+    "الحمل الشائع",
+    "حيثية",
+    "هوية"
+   ]
+  },
+  {
+   "start": 180.0,
+   "end": 202.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or is quiddity identical with existence in the very fabric of concrete realities? On the basis of the principles of the gnostics ('urafa'), we presented the proof that the gnostic holds quiddities to be identical with existence.",
+   "terms": [
+    "متن الأعيان",
+    "مباني العرفاء",
+    "العارف",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 202.0,
+   "end": 223.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, were this not the case, it would necessarily follow that He, exalted is He, is a locus for a multiplicity of things genuinely distinct from His essence (dhat). The consequent (tali) is false, so what about the antecedent (muqaddam)? It is likewise false. That concludes the discussion up to this point.",
+   "terms": [
+    "ذاته",
+    "المتكثرة",
+    "التالي",
+    "المقدم"
+   ]
+  },
+  {
+   "start": 223.0,
+   "end": 247.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "We said that the passage beginning with “As for the assertion” and what follows presents the arguments of those who maintain a distinction in the very fabric of concrete realities, not at the conceptual level. What proof did they adduce that quiddity is distinct from existence in its aspect and the respect under which it is considered?",
+   "terms": [
+    "المغايرة",
+    "متن الأعيان",
+    "الماهية",
+    "حيثية"
+   ]
+  },
+  {
+   "start": 247.0,
+   "end": 273.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "They said, “We conceive of quiddity while being oblivious to what? To its existence.” The consequent is false, so what about the antecedent? The antecedent is likewise false. I wonder whether this has become clear. Whose argument is this? This is the argument of those who maintain that quiddity and existence are distinct in concrete reality.",
+   "terms": [
+    "تصور الماهية",
+    "الذهول",
+    "المغايرة",
+    "عيناً"
+   ]
+  },
+  {
+   "start": 273.0,
+   "end": 299.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In reply, al-Qaysari says that, fundamentally, this does not establish that quiddity is distinct from existence without qualification. It establishes only that quiddity is distinct from external existence.",
+   "terms": [
+    "القيصري",
+    "الماهية",
+    "الوجود مطلقاً",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 318.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "There is a difference between negating the specific (al-khass) and negating what? Negating the general (al-'amm). Our claim is that quiddity cannot be without existence. Quiddity in the mind lacks what kind of existence? It lacks external existence.",
+   "terms": [
+    "نفي الخاص",
+    "نفي العام",
+    "الماهية",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 318.0,
+   "end": 329.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if one were oblivious to the existence of quiddity in the mind, would there still be a quiddity or would there be no quiddity?",
+   "terms": [
+    "وجود الماهية",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 329.0,
+   "end": 330.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply]",
+   "terms": []
+  },
+  {
+   "start": 330.0,
+   "end": 333.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Would it exist?",
+   "terms": []
+  },
+  {
+   "start": 333.0,
+   "end": 334.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "No, it would not.",
+   "terms": []
+  },
+  {
+   "start": 334.0,
+   "end": 338.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It would not exist. Well, if it did not exist, then what would one be attending to?",
+   "terms": [
+    "الملتفت إليه"
+   ]
+  },
+  {
+   "start": 338.0,
+   "end": 339.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "If one were oblivious to it...",
+   "terms": [
+    "الذهول"
+   ]
+  },
+  {
+   "start": 339.0,
+   "end": 341.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am saying, oblivious to what?",
+   "terms": []
+  },
+  {
+   "start": 341.0,
+   "end": 342.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "To its existence.",
+   "terms": [
+    "وجودها"
+   ]
+  },
+  {
+   "start": 342.0,
+   "end": 346.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To its existence. What is quiddity? An existence other than its own existence?",
+   "terms": [
+    "الماهية",
+    "وجودها"
+   ]
+  },
+  {
+   "start": 346.0,
+   "end": 347.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "But that is precisely the point at issue.",
+   "terms": [
+    "أول الكلام"
+   ]
+  },
+  {
+   "start": 347.0,
+   "end": 360.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I am asking you. Tell me. Let me speak, let me speak. All right, fine. Are you claiming that quiddity has an existence other than its own existence, or that it is united with it? Is it realized (mutahassila) or is it not realized?",
+   "terms": [
+    "الماهية",
+    "متحدة",
+    "متحصلة"
+   ]
+  },
+  {
+   "start": 360.0,
+   "end": 361.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It is realized.",
+   "terms": [
+    "متحصلة"
+   ]
+  },
+  {
+   "start": 361.0,
+   "end": 362.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Quiddity is realized?",
+   "terms": [
+    "الماهية"
+   ]
+  },
+  {
+   "start": 362.0,
+   "end": 364.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "I mean, existence is not... [indistinct]",
+   "terms": [
+    "الوجود"
+   ]
+  },
+  {
+   "start": 364.0,
+   "end": 383.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Did we not suppose that we had disregarded its existence? Its existence is no longer there. He says, “We attend to quiddity without its existence. Hence quiddity is distinct from existence.” He does not mean that quiddity is distinct from existence at the level of demonstration (ithbat). Quiddity is distinct from existence at what level? In reality, at the level of actual being (thubut). That is different from what you are saying.",
+   "terms": [
+    "الغفلة",
+    "الالتفات",
+    "إثباتاً",
+    "ثبوتاً"
+   ]
+  },
+  {
+   "start": 383.0,
+   "end": 404.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The philosophers' argument for establishing the distinction runs as follows. They say, “We attend to quiddity while being oblivious to and heedless of its existence.” This is the best evidence of what? That quiddity is distinct from what? From existence. Otherwise, if quiddity were identical with existence, would that be possible or impossible?",
+   "terms": [
+    "الحكماء",
+    "المغايرة",
+    "الذهول",
+    "الغفلة"
+   ]
+  },
+  {
+   "start": 404.0,
+   "end": 415.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He replied to them. What did he say? He said, “If one were oblivious to the existence of quiddity, would quiddity still have any actuality (tahaqquq), or would it have none?”",
+   "terms": [
+    "وجود الماهية",
+    "تحقق"
+   ]
+  },
+  {
+   "start": 415.0,
+   "end": 416.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "None.",
+   "terms": []
+  },
+  {
+   "start": 416.0,
+   "end": 434.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you say that it has actuality, is that through that very existence or through another existence? If through the first existence, then the point we sought to establish is proven, namely, that quiddity is inseparable from what? From existence. If through another existence, let us transfer the discussion to that existence, until we arrive at the conclusion that existence is identical with what? With quiddity.",
+   "terms": [
+    "تحقق",
+    "الوجود الأول",
+    "الماهية",
+    "عين الماهية"
+   ]
+  },
+  {
+   "start": 434.0,
+   "end": 453.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So pay attention to the wording. He said, “As for the assertion that we conceive of quiddity while being heedless of and oblivious to the existence of quiddity, this applies only to” what? “To external existence.”",
+   "terms": [
+    "تصور الماهية",
+    "الغفلة",
+    "الذهول",
+    "الوجود الخارجي"
+   ]
+  },
+  {
+   "start": 453.0,
+   "end": 471.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "In other words, all you have told us is that the quiddity that exists in the mind does not exist externally. I accept that. What we want to establish is that negating the specific does not entail negating what? Negating the general. We want to say that quiddity is identical with existence in either of the two domains.",
+   "terms": [
+    "الموجود في الذهن",
+    "نفي الخاص",
+    "نفي العام",
+    "عين الوجود"
+   ]
+  },
+  {
+   "start": 471.0,
+   "end": 491.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And you say, “No. We considered quiddity in the mind, and it lacks what kind of existence? It lacks external existence.” So have you established a distinction between quiddity and existence, or between the quiddity that exists in the mind and the quiddity that exists externally? You have established the second, not the first.",
+   "terms": [
+    "الماهية",
+    "الوجود الخارجي",
+    "المغايرة",
+    "الذهن"
+   ]
+  },
+  {
+   "start": 491.0,
+   "end": 506.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Otherwise, if what was meant was being oblivious to the existence of quiddity without qualification, then, once one is oblivious to its existence, does it have actuality or does it have no actuality? How, then, can one attend to it? He says, “Distinct from existence...”",
+   "terms": [
+    "الذهول",
+    "وجود الماهية",
+    "تحقق",
+    "الالتفات"
+   ]
+  },
+  {
+   "start": 506.0,
+   "end": 523.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “This applies only to external existence. For were we oblivious to its mental existence...” Would there be anything in the mind or would there be nothing in the mind? There would be nothing in the mind. So what would one be attending to? “There would be nothing whatsoever in the mind.”",
+   "terms": [
+    "الوجود الخارجي",
+    "الوجود الذهني",
+    "الملتفت إليه"
+   ]
+  },
+  {
+   "start": 523.0,
+   "end": 542.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Now he wants to make a concession for the sake of argument. Stay with me. He wants to make a concession. He says, “Even if we were to grant...” This is what Shaykh 'Abd Allah is saying. Very well, let us now grant that our being oblivious to its existence does not entail our being oblivious to what? To quiddity itself.",
+   "terms": [
+    "التنزل",
+    "شيخ عبد الله",
+    "الذهول",
+    "بالذات"
+   ]
+  },
+  {
+   "start": 542.0,
+   "end": 563.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Even if it were granted that we could be oblivious to its mental existence,” that is, that this were possible, although is it possible or impossible? Impossible. “Even if it were granted that we could be oblivious to the mental existence of quiddity without being oblivious to quiddity...”",
+   "terms": [
+    "وجود الماهية الذهني",
+    "الذهول",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 563.0,
+   "end": 578.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well? Even this does not entail that quiddity is distinct from existence in what sense? Distinct from existence without qualification. Stay with me so that you can see the philosophical discussion.",
+   "terms": [
+    "الماهية",
+    "الوجود مطلقاً",
+    "البحث الفلسفي"
+   ]
+  },
+  {
+   "start": 578.0,
+   "end": 596.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These discussions of mystical gnosis ('irfan) are philosophical discussions, after all. It is as though we were now reading the Bidaya, the Nihaya, the Asfar or the Manzuma. It is a philosophical discussion because it is guidance for whom? Guidance for those who engage in rational inquiry, because we want to address the practitioners of rational inquiry, the philosophers.",
+   "terms": [
+    "المباحث العرفانية",
+    "أسفار",
+    "منظومة",
+    "الناظرين"
+   ]
+  },
+  {
+   "start": 596.0,
+   "end": 618.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “If we were to grant that we can be oblivious to existence, and that it is possible to attend to quiddity without attending to” what? To existence. Even so, this does not establish the desired conclusion, namely, that existence is distinct from what? That existence is distinct from quiddity. Why?",
+   "terms": [
+    "الوجود",
+    "الالتفات",
+    "الماهية",
+    "المطلوب"
+   ]
+  },
+  {
+   "start": 618.0,
+   "end": 638.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, when you yourself come to consider existence itself, there are two possibilities concerning existence, depending on whether one subscribes to the primacy of existence (asalat al-wujud) or the primacy of quiddity (asalat al-mahiyya). Does existence exist or does it not exist?",
+   "terms": [
+    "الوجود",
+    "أصالة الوجود",
+    "أصالة الماهية",
+    "موجود"
+   ]
+  },
+  {
+   "start": 638.0,
+   "end": 639.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "On the assumption of its primacy, it exists.",
+   "terms": [
+    "أصالته"
+   ]
+  },
+  {
+   "start": 639.0,
+   "end": 647.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "On the doctrine of the primacy of existence, you say, “Existence exists.” And on the doctrine of the primacy of quiddity?",
+   "terms": [
+    "أصالة الوجود",
+    "الوجود موجود",
+    "أصالة الماهية"
+   ]
+  },
+  {
+   "start": 647.0,
+   "end": 648.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply]",
+   "terms": []
+  },
+  {
+   "start": 648.0,
+   "end": 668.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Existence, well? Does not exist. Now, this existence here is no longer a quiddity. This existence, when you say that it exists or does not exist, does this existent have existence or does it have no existence?",
+   "terms": [
+    "الوجود",
+    "الماهية",
+    "الموجود"
+   ]
+  },
+  {
+   "start": 668.0,
+   "end": 670.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Do you mean “existent” as the predicate?",
+   "terms": [
+    "الموجود",
+    "المحمول"
+   ]
+  },
+  {
+   "start": 670.0,
+   "end": 677.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, not the predicate (mahmul). As for the predicate, it is either yes or no. It is either an affirmative proposition (qadiyya mujiba) or what kind of proposition?",
+   "terms": [
+    "المحمول",
+    "قضية موجبة"
+   ]
+  },
+  {
+   "start": 677.0,
+   "end": 678.0,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The subject.",
+   "terms": [
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 678.0,
+   "end": 692.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Or a negative proposition (qadiyya saliba). I am discussing the subject (mawdu'), existence. “Existence exists.” The affirmation of something of something else is what? It is contingent upon the establishment of that of which it is affirmed. “Existence is not” what? “Does not exist.”",
+   "terms": [
+    "قضية سالبة",
+    "الموضوع",
+    "الوجود موجود",
+    "ثبوت شيء لشيء"
+   ]
+  },
+  {
+   "start": 692.0,
+   "end": 710.0,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here, in these two instances, although you say “existence” or “no existence,” what does that mean? It means that you may disregard the existence predicated of the subject. Does that mean that the subject has no existence, or does it have existence?",
+   "terms": [
+    "الوجود المحمول",
+    "الموضوع",
+    "الغفلة"
+   ]
+  },
+  {
+   "start": 710.0,
+   "end": 718.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Suppose you disregarded the predicate. You said neither “existent” nor what?",
+   "terms": [
+    "المحمول",
+    "موجود"
+   ]
+  },
+  {
+   "start": 718.75,
+   "end": 740.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Nor “nonexistent.” You have disregarded the predicate (mahmul). Does that mean that the subject (mawdu') has no existence (wujud)? Is there a necessary connection between the two? Now suppose that we have disregarded the existence of quiddity (mahiyya). Does that necessarily mean that quiddity has no existence?",
+   "terms": [
+    "المحمول",
+    "الموضوع",
+    "الوجود",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 740.75,
+   "end": 765.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Let me repeat the very same sentence. Does disregarding the predicate mean that the subject has no actuality (tahaqquq)? You say that we disregard the existence of quiddity. Therefore, what follows about quiddity? That it does not exist. That is not the case. That quiddity is actualized without existence, that it is separable from existence? No, that is not the case.",
+   "terms": [
+    "الغفلة عن المحمول",
+    "تحقق الموضوع",
+    "الماهية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 765.75,
+   "end": 790.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For disregarding the predicate does not necessarily mean that the subject has what? That it has no existence. You may attend to the predicate and predicate existence of the subject. Or you may pay no attention whatsoever to the predicate. This does not negate the fact that the subject has what? That it has actuality.",
+   "terms": [
+    "المحمول",
+    "الموضوع",
+    "الوجود",
+    "تحقق"
+   ]
+  },
+  {
+   "start": 790.75,
+   "end": 803.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Hence, even if we concede that we are oblivious to its mental existence (al-wujud al-dhihni), what is its mental existence? It means the predicate that is predicated of it. Does this reveal that the subject has no actuality?",
+   "terms": [
+    "الذهول",
+    "الوجود الذهني",
+    "المحمول",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 803.75,
+   "end": 823.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The person advancing the argument and maintaining that the two are distinct (mughayara) says, “We disregard existence, which is the predicate, and attend to quiddity, which is the subject. This reveals that quiddity is distinct from what? From existence.”",
+   "terms": [
+    "المستدل",
+    "المغايرة",
+    "الوجود المحمول",
+    "الماهية الموضوع"
+   ]
+  },
+  {
+   "start": 823.75,
+   "end": 834.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does al-Qaysari say? Al-Qaysari says, “Does disregarding the predicate entail the nonexistence of the subject?”",
+   "terms": [
+    "القيصري",
+    "الغفلة عن المحمول",
+    "عدم وجود الموضوع"
+   ]
+  },
+  {
+   "start": 834.75,
+   "end": 835.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "It does not.",
+   "terms": []
+  },
+  {
+   "start": 835.75,
+   "end": 854.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It does not. So has the distinction been established or has it not? The distinction has not been established. For what was the person advancing the argument trying to say, in a single sentence? He said, “What I wish to say is that we are oblivious to the predicate, which is existence, and attend to the subject, which is quiddity.”",
+   "terms": [
+    "المغايرة",
+    "المستدل",
+    "المحمول",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 854.75,
+   "end": 872.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And this is the best evidence that quiddity is distinct from what? From existence.” The answer is this. Does being oblivious to the predicate, which is existence, necessarily entail the nonexistence of the subject or does it not? It does not.",
+   "terms": [
+    "الماهية",
+    "الوجود",
+    "الذهول عن المحمول",
+    "الموضوع"
+   ]
+  },
+  {
+   "start": 872.75,
+   "end": 891.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consequently, we cannot infer from our being oblivious to the predicate that the subject has what? That it has no existence and is separable from existence. I wonder whether the point is clear. He says, “Even if it be conceded that we are oblivious to its mental existence…”",
+   "terms": [
+    "الذهول",
+    "المحمول",
+    "الانفكاك عن الوجود",
+    "وجودها الذهني"
+   ]
+  },
+  {
+   "start": 891.75,
+   "end": 916.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which mental existence is this? What is this existence? The one predicated of it. “…while we are not oblivious to it.” To what? To quiddity, that is, to the subject. “It still does not follow that it,” meaning quiddity, “is distinct from existence” in what sense? “Distinct from existence absolutely.”",
+   "terms": [
+    "الوجود الذهني",
+    "الماهية",
+    "الموضوع",
+    "الوجود مطلقا"
+   ]
+  },
+  {
+   "start": 916.75,
+   "end": 937.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "For what does the person advancing the argument wish to prove? Does he wish to prove that it is distinct from particular existence (al-wujud al-khass), or from existence as such (mutlaq al-wujud)? He wishes to say that quiddity, the aspect of quiddity as such, is distinct from the aspect of what? Of existence. If you deny it external existence (al-wujud al-khariji), does that mean you have denied it existence absolutely? No. For the negation of the particular does not entail what? The negation of the general.",
+   "terms": [
+    "الوجود الخاص",
+    "مطلق الوجود",
+    "الوجود الخارجي",
+    "نفي الخاص"
+   ]
+  },
+  {
+   "start": 937.75,
+   "end": 959.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Nor does it follow that it,” meaning quiddity, “is distinct from what exists absolutely, since it is possible…” What? “Since it is possible that quiddity,” meaning the subject, “is a particular existence to which there accrues” what? “Existence in the mind.”",
+   "terms": [
+    "الماهية",
+    "الموضوع",
+    "وجودا خاصا",
+    "الوجود في الذهن"
+   ]
+  },
+  {
+   "start": 959.75,
+   "end": 977.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus you have a subject, which is quiddity, and it has its own particular existence. And you have a predicate, which is what? “Existent.” Does disregarding the predicate entail the nonexistence of the subject? No. The predicate may be disregarded. The proof of this is that, in the case of existence itself,",
+   "terms": [
+    "الموضوع",
+    "الماهية",
+    "وجودها الخاص",
+    "المحمول"
+   ]
+  },
+  {
+   "start": 977.75,
+   "end": 995.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "you say “existent” or “nonexistent.” That is, existence as a predicate may be disregarded. This does not reveal that the existence which is the subject has what? That it has no actuality in the very realm of concrete realities (matn al-a'yan), meaning that it has no actuality in the mind or at any level of existence.",
+   "terms": [
+    "الوجود المحمول",
+    "الوجود الموضوع",
+    "متن الأعيان",
+    "مرتبة وجودية"
+   ]
+  },
+  {
+   "start": 995.75,
+   "end": 1015.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Nor does it follow that it is distinct… since it is possible that quiddity is a particular existence,” in the sphere of the mind, of course, “to which existence in the mind accrues.” And what is that? It is this quiddity's being where? In the mind. Just as there is a thing's being where? In the external world, so there is its being where? In the mind.",
+   "terms": [
+    "الماهية",
+    "وجودا خاصا",
+    "الوجود في الذهن",
+    "الخارج"
+   ]
+  },
+  {
+   "start": 1015.75,
+   "end": 1036.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Just as existence accrues to it,” that is, to quiddity, where? “In the external world.” Well, if that is so, it is a particular existence to which there accrues what? Being in the mind or being where? So if you disregard being in the mind or being in the external world, does that mean that it is separable from existence? No, no. There is no necessary connection.",
+   "terms": [
+    "الماهية",
+    "وجود خاص",
+    "الكون في الذهن",
+    "الكون في الخارج"
+   ]
+  },
+  {
+   "start": 1036.75,
+   "end": 1056.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Just as existence accrues to it in the external world, which is its being in the external world. Thus one may be oblivious to its existence in the mind.” “Thus one may be oblivious to its existence,” meaning this existence predicated of what? Of quiddity. “Thus one may…”",
+   "terms": [
+    "الوجود في الخارج",
+    "الذهول",
+    "الوجود المحمول",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1056.75,
+   "end": 1073.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“That is, to the concept.” Now, I am telling you, you need to make a few corrections to these marginal notes. Otherwise, my dear sir, the discussion is not about the concept (mafhum). It is agreed that the concept of one is distinct from the concept of the other. The discussion is not about the concept. The question is whether quiddity is identical with existence in the very realm of concrete realities or not.",
+   "terms": [
+    "المفهوم",
+    "الحواشي",
+    "عين الوجود",
+    "متن الأعيان"
+   ]
+  },
+  {
+   "start": 1073.75,
+   "end": 1093.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And when I say “the very realm of concrete realities,” I do not mean the external world as opposed to the mind. Everything has a certain mode of external reality (kharijiyya). The mind, too, has a certain mode of what? Take the tree in the mind. This tree, the tree insofar as it is what it is, must be identical with existence, identical with particular existence.",
+   "terms": [
+    "متن الأعيان",
+    "الخارجية",
+    "الشجر في الذهن",
+    "الوجود الخاص"
+   ]
+  },
+  {
+   "start": 1093.75,
+   "end": 1112.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is impossible, because, my brothers, once we have traced quiddity back to a certain mode of determination (ta'ayyun), it becomes impossible for you to have a mode of determination without having what? Its existence. It cannot be. Have you not accepted that quiddity is the distinctive character of existence? I am speaking on the basis of this position.",
+   "terms": [
+    "الماهية",
+    "التعين",
+    "خصوصية الوجود",
+    "المبنى"
+   ]
+  },
+  {
+   "start": 1112.75,
+   "end": 1126.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Have you not accepted that quiddity is a mode (tawr) of existence? Then you attend to the mode, and what about its existence? In the first place, if its existence is absent, the mode does not exist. It is a negative proposition by virtue of the absence of what? By virtue of the absence of the subject (saliba bi-intifa' al-mawdu').",
+   "terms": [
+    "الماهية",
+    "طور الوجود",
+    "سالبة بانتفاء الموضوع"
+   ]
+  },
+  {
+   "start": 1126.75,
+   "end": 1141.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He says, “Thus one may be oblivious to its existence in the external world, without being oblivious…” What? “Thus one may be oblivious to its existence in the mind without being oblivious to it.” What? “Without being oblivious to it,” that is, to quiddity.",
+   "terms": [
+    "الذهول",
+    "وجودها في الخارج",
+    "وجودها في الذهن",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1141.75,
+   "end": 1157.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So what he says in note four about the concept, that all this entails is that the concepts of existence and quiddity differ, all of this has what bearing? These marginal notes have no bearing on the very issue that the eminent scholar al-Qaysari is investigating. Now he gives an illustration. The eminent scholar al-Qaysari adduces evidence. He says, “The evidence for what we say…”",
+   "terms": [
+    "المفهوم",
+    "تغاير مفهوم الوجود والماهية",
+    "الحواشي",
+    "العلامة القيصري"
+   ]
+  },
+  {
+   "start": 1157.75,
+   "end": 1177.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Consider existence. What accrues to it? Being existent (mawjudiyya) accrues to it. You may disregard this accruing attribute of being existent. Does that mean that existence, which is the subject, has no actuality? No. There is no necessary connection. For being existent may accrue to existence as the subject, or what? It may not accrue to it.",
+   "terms": [
+    "الوجود",
+    "الموجودية",
+    "الموجودية العارضة",
+    "الوجود الموضوع"
+   ]
+  },
+  {
+   "start": 1177.75,
+   "end": 1196.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "The fact that it does not accrue, and one's being oblivious to the accruing attribute of being existent, do not entail the absence of what? Of the actuality of the subject. “Existence accrues to itself in view of its multiplicity, just as general existence (al-wujud al-'amm), which necessarily accompanies particular existences, accrues to them.”",
+   "terms": [
+    "العروض",
+    "الموجودية العارضة",
+    "الوجود العام",
+    "الوجودات الخاصة"
+   ]
+  },
+  {
+   "start": 1196.75,
+   "end": 1212.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is, being existent accrues to existence just as existence accrues to the human being, who is what kind of existence? A particular existence. Just as you say, “The human being is existent,” you say, “Existence is” what? “Existent.”",
+   "terms": [
+    "الموجودية",
+    "الوجود",
+    "الإنسان",
+    "وجود خاص"
+   ]
+  },
+  {
+   "start": 1212.75,
+   "end": 1229.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Just as, in the example, disregarding the fact that existence is existent does not mean that existence has no actuality, so disregarding the fact that the human being is existent does not mean that the human being is separable from what? From existence. I wonder whether the point is clear up to here.",
+   "terms": [
+    "موجودية الوجود",
+    "تحقق الوجود",
+    "موجودية الإنسان",
+    "الانفكاك عن الوجود"
+   ]
+  },
+  {
+   "start": 1229.75,
+   "end": 1245.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And the truth is…” Good. What is the truth, my dear sir? The truth is, first, that existence is what is fundamental (asil). And in my judgment, no one has disagreed on this point.",
+   "terms": [
+    "الحق",
+    "الوجود",
+    "الأصيل"
+   ]
+  },
+  {
+   "start": 1245.75,
+   "end": 1261.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Second, quiddity is the manifestation (zuhur) and reflection (in'ikas) of particular existence where? In the realm of the mind.",
+   "terms": [
+    "الماهية",
+    "ظهور",
+    "انعكاس الوجود الخاص",
+    "عالم الذهن"
+   ]
+  },
+  {
+   "start": 1261.75,
+   "end": 1278.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "To use the expression of Sayyid al-Tabataba'i (may God have mercy on him), though I do not know whether or not he intends this meaning, on page fifteen of al-Nihaya, these are his words. At the beginning of the first stage, he says, and these are his words,",
+   "terms": [
+    "السيد الطباطبائي",
+    "النهاية",
+    "المرحلة الأولى"
+   ]
+  },
+  {
+   "start": 1278.75,
+   "end": 1298.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Now, since quiddities are the manifestations of existence to minds…” The reflection of particular existence where? Where? To minds. Thus quiddity is identical with existence.",
+   "terms": [
+    "الماهيات",
+    "ظهورات الوجود",
+    "الأذهان",
+    "عين الوجود"
+   ]
+  },
+  {
+   "start": 1298.75,
+   "end": 1315.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But when this existence is reflected, if we wish to put it in very clear and explicit language, what is particular existence in the mind called? Quiddity.",
+   "terms": [
+    "الوجود الخاص",
+    "الذهن",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1315.75,
+   "end": 1337.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is a name for it, an image of it. What is the image of particular existence called? Quiddity. That is all they mean by what? By quiddity. That is all they mean by quiddity. Very well, very good. On this basis, I think the matter has now become clear.",
+   "terms": [
+    "صورة الوجود الخاص",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1337.75,
+   "end": 1342.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Does the Necessary Being (al-Wajib) have a quiddity or does He have no quiddity?",
+   "terms": [
+    "الواجب",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1342.75,
+   "end": 1343.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "He has no quiddity.",
+   "terms": [
+    "ماهية"
+   ]
+  },
+  {
+   "start": 1343.75,
+   "end": 1358.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No more of this “on the basis of.” In fact, at this point I want to dispense with this “on the basis of” altogether. Why? Because we say that the reflection of existence in the mind is its quiddity. Well, is the Necessary Being reflected or is He not reflected? Therefore, He has no quiddity. That settles it.",
+   "terms": [
+    "انعكاس الوجود",
+    "الذهن",
+    "الماهية",
+    "الواجب"
+   ]
+  },
+  {
+   "start": 1358.75,
+   "end": 1373.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That settles it in a single sentence. Well, yes, the question remains, why is He not reflected? That is a logical question. We have stated the universal criterion (al-dabita al-kulliyya), namely that the reflection and manifestation of particular existence…",
+   "terms": [
+    "الضابطة الكلية",
+    "انعكاس",
+    "ظهور",
+    "الوجود الخاص"
+   ]
+  },
+  {
+   "start": 1373.75,
+   "end": 1388.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "God, too, is a particular existence, mind you. All existence is particular existence. They are all particular existences. The reflection of determinate existence (al-wujud al-muta'ayyin) in the mind is what? Quiddity.",
+   "terms": [
+    "الله",
+    "وجودات خاصة",
+    "الوجود المتعين",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 1388.75,
+   "end": 1401.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Well, that which is not reflected, that whose existence is not reflected in the mind, does it have a quiddity or does it have no quiddity? It has no quiddity. Now, a question. Why is God not reflected?",
+   "terms": [
+    "الذهن",
+    "الماهية",
+    "الله"
+   ]
+  },
+  {
+   "start": 1401.75,
+   "end": 1403.75,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Because He is infinite.",
+   "terms": [
+    "غير متناهي"
+   ]
+  },
+  {
+   "start": 1403.75,
+   "end": 1420.75,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Precisely. There you have it in a single sentence. It is because we, in whom the reflection takes place, are finite. So if the thing before us is finite, it is reflected. But if it is greater than our existence, it is like a mirror. Imagine a mirror.",
+   "terms": [
+    "متناهي",
+    "وجودنا",
+    "مرآة"
+   ]
+  },
+  {
+   "start": 1420.75,
+   "end": 1440.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "A finite mirror, after all, has a limit. If you place a finite reality before it, where is it reflected? In the mirror. But if you place before it a reality that is what? Infinite. Is it reflected or is it not? It is reflected in the mirror to the extent of the mirror's capacity, not to the extent of that reality itself. And…",
+   "terms": [
+    "مرآة متناهية",
+    "حقيقة متناهية",
+    "لا متناهية",
+    "ينعكس"
+   ]
+  },
+  {
+   "start": 1440.21,
+   "end": 1467.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The correct view is what was stated earlier, namely that existence (wujud)…” Some manuscripts contain an addition that is perhaps very useful indeed, “which is the Real (al-Haqq).” For at the beginning of the first chapter, if you recall, how did he express it? He said, “On existence and its being…” What? “And its being the Real.” His wording was, “On existence and its being the Real.” And what are we discussing? We are discussing the individual unity of existence (al-wahda al-shakhsiyya li-l-wujud).",
+   "terms": [
+    "الوجود",
+    "الحق",
+    "الوحدة الشخصية للوجود"
+   ]
+  },
+  {
+   "start": 1467.21,
+   "end": 1487.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“The correct view is what was stated earlier, namely that existence”—put this between two dashes—“which is the Real,” this existence, “manifests itself through one of the attributes.” Now, this self-manifestation (tajalli) is either through an attribute of the Essence or through what kind of attribute? An attribute of action.",
+   "terms": [
+    "التجلي",
+    "صفة ذاتية",
+    "صفة فعلية",
+    "الحق"
+   ]
+  },
+  {
+   "start": 1487.21,
+   "end": 1509.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If it is through an attribute of the Essence, we have the realm of the Names and the entities (a'yan). If it is through an attribute of action, we have the realm of spirits, the imaginal realm ('alam al-mithal), the realm of sensible manifestation ('alam al-shahada), and so forth. Is that not so? “Existence, which is the Real, manifests itself through one of the attributes, and existence thereby acquires determination (ta'ayyun).”",
+   "terms": [
+    "عالم الأسماء والأعيان",
+    "عالم الأرواح",
+    "عالم المثال",
+    "عالم الشهادة"
+   ]
+  },
+  {
+   "start": 1509.21,
+   "end": 1529.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It acquires determination. What kind of existence does it become? What does it become? A determinate existence, a particular existence. Very good. “And it becomes distinct.” Distinct from what? From another existence? On the basis of individual unity, do we have a second existence? No.",
+   "terms": [
+    "التعين",
+    "وجود متعين",
+    "وجود خاص",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 1529.21,
+   "end": 1551.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It becomes distinct from existence, which is the Real, under another determination. So what does this one existence have? Determinations. What does this one existence have? Modes (shu'un). What, then, comes about through each attribute? This existence. For we have already mentioned that this determination is not something superadded to what?",
+   "terms": [
+    "الوجود",
+    "الحق",
+    "تعينات",
+    "شؤون"
+   ]
+  },
+  {
+   "start": 1551.21,
+   "end": 1570.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "By virtue of the attribute of intellect ('aql), what do we say he is? One who thinks. By virtue of the attribute of imagination (khayal), what do we say? One who imagines. Now, are imagination and intellect two things superadded to this human being, or are they two of his modes?",
+   "terms": [
+    "العقل",
+    "الخيال",
+    "عاقل",
+    "متخيل"
+   ]
+  },
+  {
+   "start": 1570.21,
+   "end": 1590.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This one existence acquires determination, on one occasion, through contemplation, and we call it intellect. Through imagining, what do we call it? Imagination. Through estimation, what do we call it? The estimative faculty (wahm). The same applies to this individually one existence. Accordingly, what is each of these determinations, whose origin is existence?",
+   "terms": [
+    "التأمل",
+    "التخيل",
+    "التوهم",
+    "الوجود الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1590.21,
+   "end": 1611.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "It is one of the realities of the Names (al-haqa'iq al-asma'iyya) in the realm of inclusive unity (wahidiyya), the realm of multiplicity. Before the realm of multiplicity, in the realm of absolute oneness (ahadiyya), are there determinations or not? There are none. Determinations are excluded, negated, on condition of their absence (bi-shart la). Thus, in the realm of inclusive unity, a determination arises through each of the attributes. What happens then?",
+   "terms": [
+    "الحقائق الأسمائية",
+    "عالم الواحدية",
+    "عالم الأحدية",
+    "بشرط لا"
+   ]
+  },
+  {
+   "start": 1611.21,
+   "end": 1629.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“That determination then becomes…” Or that existence, it makes no difference. “That determinate existence then becomes a certain reality among…” What realities? “Among the realities of the Names.” I wonder whether everything is clear up to this point.",
+   "terms": [
+    "التعين",
+    "الوجود المتعين",
+    "الحقائق الأسمائية"
+   ]
+  },
+  {
+   "start": 1629.21,
+   "end": 1649.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Very well. Does this reality have a reflection or does it not? Its reflection is the quiddity (mahiyya), or the immutable entity (al-'ayn al-thabita). In the terminology of the gnostic ('arif), it is its form (sura). Its form means that which is reflected in the mirror. Its form. What is this determination called?",
+   "terms": [
+    "الماهية",
+    "العين الثابتة",
+    "العارف",
+    "صورتها"
+   ]
+  },
+  {
+   "start": 1649.21,
+   "end": 1650.21,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "Quiddity.",
+   "terms": [
+    "ماهية"
+   ]
+  },
+  {
+   "start": 1650.21,
+   "end": 1671.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which is identical with what? Identical with this very existence. It is not something other than existence. He says, “And the form of that reality…” Which reality? A certain reality among the realities of the Names. “And the form of that reality in the knowledge of the Real, exalted is He, is what is called…”",
+   "terms": [
+    "الوجود",
+    "الحقائق الأسمائية",
+    "علم الحق"
+   ]
+  },
+  {
+   "start": 1671.21,
+   "end": 1690.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“…quiddity.” In whose terminology? That of the sage and the philosopher. “And the immutable entity.” In whose terminology? That of the gnostic. I wonder whether this meaning has now become clear. Now let us see whether this has already been discussed. Turn with me to page thirty-five, the fourth line.",
+   "terms": [
+    "الماهية",
+    "الحكيم",
+    "الفيلسوف",
+    "العين الثابتة"
+   ]
+  },
+  {
+   "start": 1690.21,
+   "end": 1710.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Before I explain it, let me read you the passage. What does the fourth line say? Now, are these Names His perfections or are they not? The divine Names, these realities, each of which, with each successive determination, became one of the Names. He says, “Thus the quiddities…”",
+   "terms": [
+    "الأسماء الإلهية",
+    "كمالاته",
+    "التعين",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 1710.21,
+   "end": 1723.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Which are what? They are the immutable entities (al-a'yan al-thabita). “Thus the quiddities are the forms of His perfections.” So when you put your hand on a tree, what is this?",
+   "terms": [
+    "الأعيان الثابتة",
+    "الماهيات",
+    "صور كمالاته"
+   ]
+  },
+  {
+   "start": 1723.21,
+   "end": 1725.21,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "The form of a perfection.",
+   "terms": [
+    "صورة كمال"
+   ]
+  },
+  {
+   "start": 1725.21,
+   "end": 1747.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is one of the divine perfections. Put your hand on the sea, on any quiddity whatsoever. What is this? What is it? A locus of manifestation (mazhar). Of what? Of the immutable entity. And the immutable entity is a locus of manifestation of what?",
+   "terms": [
+    "الكمالات الإلهية",
+    "ماهية",
+    "مظهر",
+    "العين الثابتة"
+   ]
+  },
+  {
+   "start": 1747.21,
+   "end": 1770.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of one of the Names. And by the principle of the unity of the locus of manifestation and that which manifests itself (ittihad al-mazhar wa-l-zahir), what, then, is this tree? Tell me. A Name. It was a locus of manifestation. By the principle of unity, the unity between the locus of manifestation and that which manifests itself, what does it become? One of the divine Names.",
+   "terms": [
+    "اتحاد المظهر والظاهر",
+    "المظهر",
+    "الظاهر",
+    "الأسماء الإلهية"
+   ]
+  },
+  {
+   "start": 1770.21,
+   "end": 1791.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, what is it in reality? It is the locus of manifestation of a Name. But by the principle of the unity between the locus of manifestation and that which manifests itself, what is it? It is a Name. Now, if the Name is universal (kulli), what is this locus of manifestation, this Name here on our plane of existence? Universal. If it is particular (juz'i), then this too is particular.",
+   "terms": [
+    "المظهر",
+    "الظاهر",
+    "كلي",
+    "جزئي"
+   ]
+  },
+  {
+   "start": 1791.21,
+   "end": 1797.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Thus, on this basis, the meaning of “We are the Names…” becomes clear.",
+   "terms": [
+    "نحن الأسماء"
+   ]
+  },
+  {
+   "start": 1797.21,
+   "end": 1802.21,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“To God belong the Most Beautiful Names, so call upon Him by them.” [al-A'raf 7:180]",
+   "terms": [
+    "الأسماء الحسنى",
+    "فادعوه بها"
+   ]
+  },
+  {
+   "start": 1802.21,
+   "end": 1805.21,
+   "speaker": "al-Haydari",
+   "kind": "hadith",
+   "text": "He said, “We are…” What? “We are the Most Beautiful Names.”",
+   "terms": [
+    "نحن الأسماء الحسنى"
+   ]
+  },
+  {
+   "start": 1805.21,
+   "end": 1819.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "What does “We are the Most Beautiful Names” mean? Does it mean that I am the attribute together with the determination in the divine domain (al-suqu' al-rububi)? No, no, absolutely not! Someone might say, “My dear fellow, that cannot be. This is figurative language.” No, no, absolutely not! What he means by “we” is…",
+   "terms": [
+    "الأسماء الحسنى",
+    "الصفة",
+    "التعين",
+    "الصقع الربوبي"
+   ]
+  },
+  {
+   "start": 1819.21,
+   "end": 1839.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Of course, we have to see what he is referring to with the pronoun “we.” If he is referring to his material existence, what is he a locus of manifestation of? There will be some five intermediaries in the relationship of manifestation. He says, “I am a locus of manifestation of the imaginal realm, the imaginal realm is a locus of manifestation of the intellectual realm, and the intellectual realm is a locus of manifestation of the immutable entities.”",
+   "terms": [
+    "الوجود المادي",
+    "عالم المثال",
+    "عالم العقل",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1839.21,
+   "end": 1851.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And the immutable entities are loci of manifestation of what? The Names. That is if he is referring to which existence of his? His sensible existence. If he is referring to his intellectual existence, there is one intermediary. If he is referring to his existence among the immutable entities, there is no longer any intermediary here.",
+   "terms": [
+    "الأسماء",
+    "وجوده الحسي",
+    "وجوده العقلي",
+    "الأعيان الثابتة"
+   ]
+  },
+  {
+   "start": 1851.21,
+   "end": 1868.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So take this principle and go into the narrations (riwayat). Look at the Ahl al-Bayt (the Prophet's household) (peace be upon them), and see why what is predicated of this “we” varies. For on one occasion he is speaking about his corporeal existence.",
+   "terms": [
+    "الروايات",
+    "أهل البيت",
+    "المحمول",
+    "وجوده الجسماني"
+   ]
+  },
+  {
+   "start": 1868.21,
+   "end": 1870.21,
+   "speaker": "al-Haydari",
+   "kind": "quran",
+   "text": "“I am only a human being like you.” [al-Kahf 18:110]",
+   "terms": [
+    "إنما أنا بشر مثلكم"
+   ]
+  },
+  {
+   "start": 1870.21,
+   "end": 1890.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "So when he introduces predicates, which predicates does he introduce? Predicates associated with the realm of sense perception and sensible manifestation. But when he speaks about his imaginal existence, which predicates must he introduce? Sensible, intellectual, or imaginal ones? He must introduce imaginal ones. When he speaks about his intellectual existence, then?",
+   "terms": [
+    "المحمولات",
+    "عالم الحس والشهادة",
+    "وجوده المثالي",
+    "وجوده العقلاني"
+   ]
+  },
+  {
+   "start": 1890.21,
+   "end": 1905.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "And sometimes, my dear sir, you find him bringing all of these together in a single passage. Why? Because he is speaking insofar as he is an emanation, insofar as he is the first emanation (al-sadir al-awwal). And what does the first emanation encompass? All of these planes of existence (nasha'at).",
+   "terms": [
+    "الصادر الأول",
+    "النشآت"
+   ]
+  },
+  {
+   "start": 1905.21,
+   "end": 1924.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "But if you fail to take these things into account, what will you say? “My dear fellow, on one occasion he says that not even an atom's weight escapes his knowledge. On another he says, ‘By God, I swear by God, my maidservant went out of here and I do not know where she is.’” If you fail to notice in which domain and within which sphere he is speaking, what will you think there is between the statements of the Imams? Incoherence, contradiction, and so forth.",
+   "terms": [
+    "علمه",
+    "كلام الأئمة",
+    "تهافت",
+    "تناقض"
+   ]
+  },
+  {
+   "start": 1924.21,
+   "end": 1940.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what it means for someone to approach a narration without having the underlying theoretical principle at his disposal. These are the problems that arise. What comes next? He says, “Thus the quiddities are the forms of His perfections and the loci of manifestation of His Names and attributes.” These quiddities “first appeared in knowledge.”",
+   "terms": [
+    "المبنى",
+    "الرواية",
+    "الماهيات",
+    "مظاهر أسمائه وصفاته"
+   ]
+  },
+  {
+   "start": 1940.21,
+   "end": 1957.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "These are what we call the immutable entities. “Then they appeared in concrete existence ('ayn), in accordance with His love of making His signs manifest and raising His standards and banners. Thus He became multiple…” Who became multiple? That One, the individually One.",
+   "terms": [
+    "الأعيان الثابتة",
+    "العين",
+    "إظهار آياته",
+    "الواحد الشخصي"
+   ]
+  },
+  {
+   "start": 1957.21,
+   "end": 1981.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“Thus He became multiple with respect to the forms, while retaining His true unity and His eternal perfections.” Does this multiplicity conflict with His unity or does it not? Why does it not conflict with it? Why? Why? How is it that, although these are quiddities, these quiddities do not conflict with unity?",
+   "terms": [
+    "الصور",
+    "وحدته الحقيقية",
+    "كمالاته السرمدية",
+    "الماهيات"
+   ]
+  },
+  {
+   "start": 1981.21,
+   "end": 1999.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "If you recall, what did we explain there? We explained that multiplicity (kathra) is of two kinds. There is a multiplicity that can be traced back to unity, namely philosophical concepts (al-mafahim al-falsafiyya), and a multiplicity that cannot be traced back to unity, namely what kind of concepts? Quidditative concepts (al-mafahim al-mahawiyya). Is that not how we explained it to you? Now, does that explanation still stand, or is it mistaken?",
+   "terms": [
+    "الكثرة",
+    "الوحدة",
+    "المفاهيم الفلسفية",
+    "المفاهيم الماهوية"
+   ]
+  },
+  {
+   "start": 1999.21,
+   "end": 2002.21,
+   "speaker": "Audience",
+   "kind": "speech",
+   "text": "[Indistinct reply.]",
+   "terms": []
+  },
+  {
+   "start": 2002.21,
+   "end": 2020.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "No, here, here. We explained it here. Here we explained that multiplicity is of two kinds. This is what you studied in Nihayat al-Hikma, my brothers, that multiplicity is divided into two categories. Sayyid al-Tabataba'i (may God have mercy on him) said that individual realities (huwiyyat) are characterized by multiplicity in one respect as human, horse, tree,",
+   "terms": [
+    "نهاية الحكمة",
+    "السيد الطباطبائي",
+    "الهويات",
+    "الكثرة"
+   ]
+  },
+  {
+   "start": 2020.21,
+   "end": 2038.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "and in another respect as actual and potential. It has been established that the first aspect of multiplicity exists in extramental reality derivatively, by virtue of existence (bi-'arad al-wujud). And what did Jawadi and others say? Does it revert to unity or does it not? For quiddity is the source of multiplicity and diversity.",
+   "terms": [
+    "بالفعل",
+    "بالقوة",
+    "بعرض الوجود",
+    "جوادي"
+   ]
+  },
+  {
+   "start": 2038.21,
+   "end": 2053.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "As for potential and actual, temporally originated (hadith) and eternal (qadim), to what do they revert? To existence. Now, do both kinds of multiplicity revert to existence or do they not? On the premise that quiddities are identical with existence.",
+   "terms": [
+    "بالقوة وبالفعل",
+    "حادث",
+    "قديم",
+    "الماهيات عين الوجود"
+   ]
+  },
+  {
+   "start": 2053.21,
+   "end": 2073.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why I went back to the passage here. Even that explanation I gave there reflected an understanding based on the premise that the aspect of quiddity differs from the aspect of what? Of existence. That is to say, the multiplicity of quiddity does not revert to existence. But on the basis of the explanation we have now given, does quidditative multiplicity revert to existence or does it not?",
+   "terms": [
+    "حيثية الماهية",
+    "حيثية الوجود",
+    "الكثرة الماهوية"
+   ]
+  },
+  {
+   "start": 2073.21,
+   "end": 2090.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "That is why he said, “While retaining His true unity and His…” What kind of perfections? “His eternal perfections.” In other words, does this multiplicity, the multiplicity of forms and quiddities, impair unity or does it not? It does not. Of course, there are two ways in which it can leave unity unimpaired.",
+   "terms": [
+    "وحدته الحقيقية",
+    "كمالاته السرمدية",
+    "كثرة الصور والماهيات",
+    "الوحدة"
+   ]
+  },
+  {
+   "start": 2090.21,
+   "end": 2110.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Either you reduce quiddities to privative matters (umur 'adamiyya), which means that when you say “tree,” it means there is no tree. Or you reduce them to what kind of matters? Existential matters, identical with existence itself. Otherwise, if they were merely united with existence, they would have an aspect other than what? Other than existence. Then the objection would arise.",
+   "terms": [
+    "الماهيات",
+    "أمور عدمية",
+    "أمور وجودية",
+    "عين الوجود"
+   ]
+  },
+  {
+   "start": 2110.21,
+   "end": 2130.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "I wonder whether I have managed to convey the point. He says… When I said, “It was stated earlier,” I meant that it was stated on page thirty-five. Of course, I would like the brothers tonight, now that we have explained this individual unity, to go back to the beginning and read this from the beginning.",
+   "terms": [
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 2130.21,
+   "end": 2145.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Here it is. “Know that existence, considered in and of itself, is other than extramental and mental existence.” Page twenty-two. What comes next? “Rather, these things are necessary concomitants of it.” Page twenty-three.",
+   "terms": [
+    "الوجود من حيث هو هو",
+    "الوجود الخارجي",
+    "الوجود الذهني"
+   ]
+  },
+  {
+   "start": 2145.21,
+   "end": 2163.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It is neither a substance (jawhar), nor an accident ('arad), nor a mentally posited matter (amr i'tibari).” Next, “It is the most universal of things insofar as its universality is considered.” Page twenty-five. “Nothing is realized either in the intellect or in extramental reality except through it.” The end of page twenty-five. Next?",
+   "terms": [
+    "جوهر",
+    "عرض",
+    "أمر اعتباري",
+    "أعم الأشياء"
+   ]
+  },
+  {
+   "start": 2163.21,
+   "end": 2179.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“It has neither a contrary nor a likeness.” Brothers, what you studied in Nihayat al-Hikma, that existence has neither a contrary nor a likeness, applies only to individual unity. If we say that existence is multiple, what does existence have? It has a contrary and it has a likeness.",
+   "terms": [
+    "لا ضد له",
+    "لا مثل له",
+    "نهاية الحكمة",
+    "الوحدة الشخصية"
+   ]
+  },
+  {
+   "start": 2179.21,
+   "end": 2198.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This is what I have repeatedly called a conflation of gradational unity (al-wahda al-tashkikiyya) with what kind of unity? These are the properties of individual unity. And this is the best evidence that Sadr al-Muta'allihin believes gradational unity to be what kind of unity? Individual unity. Otherwise, he would not have said that it has no contrary, no likeness, no rival, nothing other than itself, and so forth.",
+   "terms": [
+    "الوحدة التشكيكية",
+    "الوحدة الشخصية",
+    "صدر المتألهين",
+    "لا ند له"
+   ]
+  },
+  {
+   "start": 2198.21,
+   "end": 2211.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "Next, “It is through it that the two contraries are realized.” And so on. My dear sir, we have discussed this repeatedly. Let us read a little of the passage, if we have a minute left. He says… He called it… What, then, did quiddity turn out to be?",
+   "terms": [
+    "الضدان",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 2211.21,
+   "end": 2231.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "He said, “And the form of that reality is…” What? “It is quiddity.” Now he goes a step further. He says, “And if you wish, you may say that that reality is quiddity.” It is no longer a matter of quiddity being the form of that reality. Quiddity is that very existence, not the form of what? The form of that existence.",
+   "terms": [
+    "صورة تلك الحقيقة",
+    "الماهية",
+    "الوجود"
+   ]
+  },
+  {
+   "start": 2231.21,
+   "end": 2249.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "“And if you wish, you may say that that reality…” Which reality? A reality among the realities of the Names, meaning the Essence together with a determination. “And if you wish, you may say that that reality is quiddity, for that too is…” What? “That too is correct.”",
+   "terms": [
+    "الحقائق الأسمائية",
+    "الذات",
+    "تعين",
+    "الماهية"
+   ]
+  },
+  {
+   "start": 2249.21,
+   "end": 2262.21,
+   "speaker": "al-Haydari",
+   "kind": "speech",
+   "text": "This quiddity, which quiddity? The one that is the forms, indeed, that is the reality itself. At one time it has extramental existence, and at another time what kind of existence does it have? Existence in knowledge ('ilmi). And praise be to God.",
+   "terms": [
+    "الماهية",
+    "الحقيقة",
+    "وجود خارجي",
+    "وجود علمي"
+   ]
+  },
+  {
+   "start": 2262.21,
+   "end": 2301.0,
+   "speaker": "Other",
+   "kind": "other",
+   "text": "[Closing music with wordless vocal chanting.]",
+   "terms": []
+  }
+ ]
+}
