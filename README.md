@@ -135,22 +135,32 @@ video-understanding tool hears the audio track of an MP4, so the chunk is wrappe
 the model is asked to listen to all of it and answer in the chunk JSON schema (`--output-schema`). A 12-minute chunk
 takes about 3 minutes and, on Plus in December 2026, about 1% of the 5-hour allowance.
 
-The plan's usage is shared with your own ChatGPT and Codex use, in a 5-hour window and a weekly window. After
-every chunk the pipeline saves the latest reading (from the Codex session log) to `data/raw/codex_limits.json`. Each
-window has a cap that ramps linearly from 0% when the window starts to its ceiling when it resets
-(`CATALOG_CODEX_MAX_5H` and `CATALOG_CODEX_MAX_WEEK`, both 95% by default; `CATALOG_CODEX_RAMP=0` makes the ceilings
-flat). While usage is above either cap, the Astra driver stops and is skipped until the cap catches up (or the
-window resets), so Astra's work is spread across each window: early on most of the allowance is left for you, and
-near the reset it uses what would otherwise expire unused. A reported usage-limit error also pauses it until the
-reset. `catalog status` shows the last reading and the current caps. Readings lag by about a percent and a chunk
-costs about 2.5% of the 5-hour window (about 0.5% of the week), so usage can overshoot a cap by a few percent.
+The plan's usage is shared with your own ChatGPT and Codex use, in a 5-hour window and a weekly window. Before deciding
+whether to run, the pipeline reads live usage from the Codex app-server (`account/rateLimits/read`, falling back to
+`data/raw/codex_limits.json`), and pauses according to a low-priority batch policy:
+
+- **Weekly window (back-loaded):** the cap stays at `0%` early in the week and ramps up only near reset as
+  `max(0, CATALOG_CODEX_MAX_WEEK − CATALOG_CODEX_WEEK_BURN_RATE × hours_to_reset)` (defaults `95%` and `2.0%/h`, so an
+  untouched pool starts burning ~48 hours before reset; your own use pushes the start closer to reset). A fresh or
+  expired weekly window allows one chunk (~0.5% weekly) to start the clock. Set `CATALOG_CODEX_WEEK_BURN_RATE=0`,
+  `CATALOG_CODEX_BURN=1`, or run `astra-loop burn [--until TIME]` to burn ahead of schedule.
+- **5-hour window (flat cap):** capped at `CATALOG_CODEX_MAX_5H` (`80%` by default), rising to `CATALOG_CODEX_MAX_WEEK`
+  (`95%`) in the final `CATALOG_CODEX_FINAL_HOURS` (`6h`) before the weekly reset.
+- **Yielding to active use:** if live usage rose outside the loop (from any device), it pauses for
+  `CATALOG_CODEX_USER_COOLDOWN` (`30 min`; dropped in the final 6h). Whenever the local Codex app-server reports an
+  active turn, it always yields.
+
+Codex policy pauses are recomputed live each run rather than persisted in `data/raw/quota.json`, so an early plan reset
+or `astra-loop burn` takes effect on the next check. `catalog status` shows the latest reading, active caps, and why it
+is paused.
 
 `pipeline/scripts/astra-loop start` runs `catalog transcribe --model gpt-6.3-astra` every 15 minutes in the
-background (`stop`, `status`, `once`, `log`, `publish`; output in `data/raw/astra-loop.log`). Runs exit
-immediately while Astra is paused. Once a day (`ASTRA_LOOP_PUBLISH_HOURS`, 0 to turn off) it commits whatever changed
-in `data/catalog` and pushes `main`, which redeploys the site; it publishes only from `main` and leaves other local
-changes alone. The loop doesn't survive a restart of the machine or container, so start it again after one (a
-Claude Code `SessionStart` hook can run `astra-loop start`, which does nothing if it is already running).
+background (`stop`, `status`, `once`, `burn [--until TIME | off]`, `log`, `publish`; output in
+`data/raw/astra-loop.log`). Runs exit immediately while Astra is paused. Once a day (`ASTRA_LOOP_PUBLISH_HOURS`, 0 to
+turn off) it commits whatever changed in `data/catalog` and pushes `main`, which redeploys the site; it publishes only
+from `main` and leaves other local changes alone. The loop doesn't survive a restart of the machine or container, so
+start it again after one (a Claude Code `SessionStart` hook can run `astra-loop start`, which does nothing if it is
+already running).
 
 A failed or unparseable Codex answer is retried once. Chunks keep their boundaries, so Astra upgrades Gemini
 transcripts chunk by chunk and its results pass the same acceptance checks.

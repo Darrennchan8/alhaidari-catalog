@@ -26,3 +26,4 @@ def isolated_logs(tmp_path, monkeypatch):
     from catalog import codex
 
     monkeypatch.setattr(codex, "LIMITS_FILE", tmp_path / "codex_limits.json")
+    monkeypatch.setattr(codex, "read_live_status", lambda home=None: None)

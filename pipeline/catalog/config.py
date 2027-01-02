@@ -56,12 +56,20 @@ TRANSCRIBE_RANKING = [
 ]
 CODEX_BIN = os.getenv("CATALOG_CODEX_BIN", "codex")
 CODEX_HOME = Path(os.getenv("CODEX_HOME", Path.home() / ".codex"))
-# Caps on the plan's usage (shared with the user's own use) for Codex models, per window: the
-# 5-hour window and the weekly window. With the ramp (default) each cap rises linearly from 0%
-# at the window's start to this ceiling at its reset; without it the ceiling applies throughout.
-CODEX_MAX_5H = float(os.getenv("CATALOG_CODEX_MAX_5H", "95"))
+# Quota policy for Codex models (shared with the user's own ChatGPT/Codex use):
+# - 5-hour window: flat ceiling (CATALOG_CODEX_MAX_5H), rising to CATALOG_CODEX_MAX_WEEK in the
+#   final CATALOG_CODEX_FINAL_HOURS before the weekly reset.
+# - Weekly window: back-loaded curve `max(0, max_week - burn_rate * hours_to_reset)`, leaving the
+#   pool untouched early in the week and burning leftover quota before reset (set burn_rate=0 or
+#   CATALOG_CODEX_BURN=1 for a flat weekly ceiling).
+# - Yielding: pauses for CATALOG_CODEX_USER_COOLDOWN seconds when external usage is detected
+#   (dropped in the final hours, though active local turns still yield).
+CODEX_MAX_5H = float(os.getenv("CATALOG_CODEX_MAX_5H", "80"))
 CODEX_MAX_WEEK = float(os.getenv("CATALOG_CODEX_MAX_WEEK", "95"))
-CODEX_RAMP = os.getenv("CATALOG_CODEX_RAMP", "1").lower() not in ("0", "false", "no", "")
+CODEX_WEEK_BURN_RATE = float(os.getenv("CATALOG_CODEX_WEEK_BURN_RATE", "2.0"))  # %/hour
+CODEX_FINAL_HOURS = float(os.getenv("CATALOG_CODEX_FINAL_HOURS", "6"))
+CODEX_USER_COOLDOWN = float(os.getenv("CATALOG_CODEX_USER_COOLDOWN", "1800"))  # seconds
+CODEX_BURN = os.getenv("CATALOG_CODEX_BURN", "0").lower() not in ("0", "false", "no", "")
 CODEX_TIMEOUT = float(os.getenv("CATALOG_CODEX_TIMEOUT", "1800"))  # seconds per chunk
 # Preferred for the one-off taxonomy design call; falls back along MODEL_RANKING.
 TAXONOMY_MODEL = os.getenv("CATALOG_TAXONOMY_MODEL", "gemini-3.1-pro-preview")

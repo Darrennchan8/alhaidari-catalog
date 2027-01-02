@@ -93,7 +93,8 @@ class Gemini:
         self._local = threading.local()
         self._states: dict[str, ModelState] = {}
         for model, until in _load_quota().items():
-            self._state(model).exhausted_until = until
+            if model not in config.CODEX_MODELS:
+                self._state(model).exhausted_until = until
         if blocked := self.codex.blocked_until():
             for model in config.CODEX_MODELS:
                 st = self._state(model)
@@ -326,7 +327,7 @@ class Gemini:
         with self._lock:
             self.usage["requests"] += 1
         log.info("%s plan usage: %s", model, self.codex.usage_note())
-        if blocked := self.codex.blocked_until():
+        if blocked := self.codex.blocked_until(refresh=False):
             self._mark_exhausted(model, blocked)  # over the ceiling now: stop after this one
         return result
 
@@ -385,8 +386,16 @@ def _load_quota() -> dict[str, float]:
 def _save_quota(exhausted: dict[str, float]) -> None:
     QUOTA_FILE.parent.mkdir(parents=True, exist_ok=True)
     now = time.time()
+    # Codex policy pauses are recomputed live each run (never persisted here, so early plan
+    # resets or burn overrides take effect on the very next check).
     QUOTA_FILE.write_text(
-        json.dumps({m: t for m, t in exhausted.items() if t != float("inf") and t > now})
+        json.dumps(
+            {
+                m: t
+                for m, t in exhausted.items()
+                if m not in config.CODEX_MODELS and t != float("inf") and t > now
+            }
+        )
     )
 
 

@@ -1,19 +1,21 @@
 #!/bin/sh
 # Keep transcribing with GPT-6.3 Astra (via the Codex CLI) in the background.
 #
-#   astra-loop start    start the loop (detached; survives the shell that started it)
-#   astra-loop stop     stop it (a chunk in progress is abandoned; it is redone next time)
-#   astra-loop status   is it running, and the plan usage / caps
-#   astra-loop once     one run in the foreground (extra args go to `catalog transcribe`)
-#   astra-loop log      follow the log
-#   astra-loop publish  commit and push new results in data/catalog now
+#   astra-loop start              start the loop (detached; survives the shell that started it)
+#   astra-loop stop               stop it (a chunk in progress is abandoned; it is redone next time)
+#   astra-loop status             is it running, and the plan usage / caps
+#   astra-loop once               one run in the foreground (extra args go to `catalog transcribe`)
+#   astra-loop burn [--until T]   ignore the weekly back-load until T (default: weekly reset; `off` to clear)
+#   astra-loop log                follow the log
+#   astra-loop publish            commit and push new results in data/catalog now
 #
 # Every ASTRA_LOOP_INTERVAL seconds (default 900) it runs `catalog transcribe --model
-# gpt-6.3-astra`. A run works until the plan's usage reaches its current cap
-# (CATALOG_CODEX_MAX_5H / CATALOG_CODEX_MAX_WEEK, ramping over each window) and exits at once
-# while paused, so frequent runs cost nothing. Every ASTRA_LOOP_PUBLISH_HOURS (default 24;
-# 0 = never) it commits whatever changed in data/catalog and pushes main, which redeploys the
-# site. It only publishes from main. Output: data/raw/astra-loop.log.
+# gpt-6.3-astra`. A run checks live plan usage and works only when allowed by the back-loaded
+# weekly curve and flat 5-hour cap (CATALOG_CODEX_MAX_5H / CATALOG_CODEX_MAX_WEEK /
+# CATALOG_CODEX_WEEK_BURN_RATE), exiting at once while paused or yielding to active Codex use.
+# Every ASTRA_LOOP_PUBLISH_HOURS (default 24; 0 = never) it commits whatever changed in
+# data/catalog and pushes main, which redeploys the site. It only publishes from main.
+# Output: data/raw/astra-loop.log.
 set -u
 
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -75,6 +77,39 @@ publish() (
     echo "published: $added new and $updated updated transcripts"
 )
 
+burn() {
+    if [ "${1:-}" = off ] || [ "${1:-}" = stop ] || [ "${1:-}" = cancel ]; then
+        (cd "$PIPELINE" && uv run python -c 'from catalog.codex import Codex; Codex().set_burn_until(None)')
+        echo "burn override cleared"
+        return 0
+    fi
+    until_ts=""
+    if [ "${1:-}" = --until ]; then
+        shift
+        [ -n "${1:-}" ] || { echo "usage: astra-loop burn [--until TIME | off]" >&2; return 2; }
+        until_ts=$(date -d "$1" +%s 2>/dev/null) || { echo "could not parse time: $1" >&2; return 2; }
+    elif [ -n "${1:-}" ]; then
+        echo "usage: astra-loop burn [--until TIME | off]" >&2
+        return 2
+    fi
+    (cd "$PIPELINE" && uv run python - "$until_ts" <<'PY'
+import sys, time
+from catalog.codex import Codex
+
+c = Codex()
+c.refresh(force=True)
+if sys.argv[1]:
+    until = float(sys.argv[1])
+else:
+    sec = (c.limits().get("rate_limits") or {}).get("secondary") or {}
+    until = float(sec.get("resets_at") or (time.time() + 24 * 3600))
+c.set_burn_until(until)
+print(f"burn override active until {time.strftime('%Y-%m-%d %H:%M', time.localtime(until))}")
+print(f"plan usage: {c.usage_note()}")
+PY
+    )
+}
+
 rotate() {
     if [ -f "$LOG" ] && [ "$(wc -c <"$LOG")" -gt 5000000 ]; then
         mv "$LOG" "$LOG.1"
@@ -125,11 +160,32 @@ status)
     else
         echo "not running"
     fi
-    (cd "$PIPELINE" && uv run catalog status 2>/dev/null | grep '^Codex')
+    (cd "$PIPELINE" && uv run python - <<'PY' 2>/dev/null
+import time
+from catalog import config
+from catalog.codex import Codex
+
+if config.CODEX_MODELS:
+    c = Codex()
+    blocked = c.blocked_until()
+    reason = c.pause_reason()
+    why = f" ({reason})" if reason else ""
+    state = (
+        f"paused{why} until {time.strftime('%a %H:%M', time.localtime(blocked))}"
+        if blocked
+        else "available"
+    )
+    print(f"Codex ({', '.join(config.CODEX_MODELS)}): {state}; plan usage {c.usage_note()}")
+PY
+    )
     ;;
 once)
     shift
     once "$@"
+    ;;
+burn)
+    shift
+    burn "$@"
     ;;
 log)
     tail -n 50 -f "$LOG"
@@ -138,7 +194,7 @@ publish)
     publish
     ;;
 *)
-    sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '2,18p' "$0" | sed 's/^# \{0,1\}//'
     exit 2
     ;;
 esac

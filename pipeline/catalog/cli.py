@@ -691,8 +691,10 @@ def status() -> None:
 
         codex = Codex()
         blocked = codex.blocked_until()
+        reason = codex.pause_reason()
+        why = f" ({reason})" if reason else ""
         state = (
-            f"paused until {time.strftime('%a %H:%M', time.localtime(blocked))}"
+            f"paused{why} until {time.strftime('%a %H:%M', time.localtime(blocked))}"
             if blocked
             else "available"
         )
