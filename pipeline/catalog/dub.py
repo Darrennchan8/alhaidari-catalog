@@ -57,6 +57,11 @@ API_KEY = os.getenv("CATALOG_DUB_API_KEY") or config.GEMINI_API_KEY
 MIN_FREE_GB = float(os.getenv("CATALOG_DUB_MIN_FREE_GB", "2.0"))
 
 
+# Stop a run after this many consecutive download failures (avoids hammering YouTube when
+# rate-limited or prompted for cookies; dub-loop retries on its next interval).
+MAX_CONSECUTIVE_DOWNLOAD_FAILURES = 3
+
+
 class DubQuota(RuntimeError):
     """The model refused for quota or rate reasons; try again later."""
 
@@ -373,10 +378,22 @@ def remote_name(video_id: str) -> str:
     return f"{clean(series)}/{clean(title)} [{video_id}].m4a"
 
 
+def _rclone_bin() -> str | None:
+    found = shutil.which("rclone")
+    if found:
+        return found
+    local = Path.home() / ".local" / "bin" / "rclone"
+    return str(local) if local.is_file() and os.access(local, os.X_OK) else None
+
+
 def upload_pending() -> int:
     """Move finished dubs to REMOTE with rclone, deleting each local copy once it is uploaded.
     Returns how many were moved; stops at the first failure (retried next time)."""
     if not REMOTE:
+        return 0
+    rclone = _rclone_bin()
+    if not rclone:
+        log.warning("rclone is not installed; dubs stay in %s", DUB_DIR)
         return 0
     moved = 0
     for f in sorted(DUB_DIR.glob("*.m4a")):
@@ -384,7 +401,7 @@ def upload_pending() -> int:
             continue
         dest = f"{REMOTE.rstrip('/')}/{remote_name(f.stem)}"
         try:
-            r = subprocess.run(["rclone", "moveto", str(f), dest], capture_output=True, text=True)
+            r = subprocess.run([rclone, "moveto", str(f), dest], capture_output=True, text=True)
         except FileNotFoundError:
             log.warning("rclone is not installed; dubs stay in %s", DUB_DIR)
             return moved
@@ -401,11 +418,20 @@ def upload_pending() -> int:
     return moved
 
 
+def _find_cached_audio(video_id: str) -> Path | None:
+    if not config.AUDIO_DIR.exists():
+        return None
+    found = [p for p in config.AUDIO_DIR.glob(f"{video_id}.*") if not p.name.endswith(".part")]
+    return found[0] if found else None
+
+
 async def dub_video(client, video_id: str) -> dict:
     """Dub one video (resuming from cached pieces). Returns its metadata."""
     work = WORK_DIR / video_id
     work.mkdir(parents=True, exist_ok=True)
-    src = await asyncio.to_thread(ytdlp.download_audio, video_id, work)
+    src = _find_cached_audio(video_id) or await asyncio.to_thread(
+        ytdlp.download_audio, video_id, work
+    )
     duration = await asyncio.to_thread(audio.probe_duration, src)
     silences = await asyncio.to_thread(audio.detect_silences, src)
     pieces = plan_pieces(duration, silences)
@@ -482,10 +508,15 @@ async def dub_many(
     failures: dict[str, int] = {}
     stop = asyncio.Event()
     backoff = [300.0]
+    quota_until = [0.0]
+    dl_failures = [0]
 
     async def worker(w: int) -> None:
         nonlocal done
         while not stop.is_set() and not todo.empty():
+            if (wait := quota_until[0] - time.monotonic()) > 0:
+                await asyncio.sleep(min(wait, 30.0))
+                continue
             if shutil.disk_usage(config.RAW).free < MIN_FREE_GB * 1e9:
                 log.warning("less than %.1f GB free; stopping dubs", MIN_FREE_GB)
                 stop.set()
@@ -499,12 +530,30 @@ async def dub_many(
                 return
             except DubQuota as e:
                 todo.put_nowait(vid)
-                wait = backoff[0]
-                backoff[0] = min(backoff[0] * 2, 3600)
-                log.warning(
-                    "[dub %d] quota/rate limited (%s); waiting %.0f s", w, str(e)[:120], wait
-                )
-                await asyncio.sleep(wait)
+                now = time.monotonic()
+                if now >= quota_until[0]:
+                    wait = backoff[0]
+                    backoff[0] = min(backoff[0] * 2, 3600)
+                    quota_until[0] = now + wait
+                    log.warning(
+                        "[dub %d] quota/rate limited (%s); pausing workers for %.0f s",
+                        w,
+                        str(e)[:120],
+                        wait,
+                    )
+                continue
+            except ytdlp.YtDlpError as e:
+                shutil.rmtree(WORK_DIR / vid, ignore_errors=True)
+                dl_failures[0] += 1
+                log.error("[dub %d] %s download failed (%d in a row): %s", w, vid, dl_failures[0], e)
+                if dl_failures[0] >= MAX_CONSECUTIVE_DOWNLOAD_FAILURES:
+                    log.warning(
+                        "stopping run after %d consecutive download failures "
+                        "(check YouTube access / CATALOG_YTDLP_COOKIES)",
+                        dl_failures[0],
+                    )
+                    stop.set()
+                    return
                 continue
             except Exception:
                 failures[vid] = failures.get(vid, 0) + 1
@@ -514,6 +563,7 @@ async def dub_many(
                 else:  # give up on it for this run; don't keep its download around
                     shutil.rmtree(WORK_DIR / vid, ignore_errors=True)
                 continue
+            dl_failures[0] = 0
             backoff[0] = 300.0
             done += 1
             await asyncio.to_thread(upload_pending)

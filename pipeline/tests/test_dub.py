@@ -121,3 +121,39 @@ def test_upload_moves_dubs_to_the_remote_with_readable_names(tmp_path, monkeypat
     dest = "fake:Dubs/Dialogue with Atheists/What is Being Part 1 2 [abc].m4a"
     assert json.loads((tmp_path / "dubs" / "abc.json").read_text())["remote"] == dest
     assert dub.is_dubbed("abc") and not dub.is_dubbed("other")
+
+
+def test_dub_many_stops_after_consecutive_download_failures(tmp_path, monkeypatch):
+    import asyncio
+
+    from catalog import ytdlp
+
+    monkeypatch.setattr(dub, "WORK_DIR", tmp_path / "work")
+    monkeypatch.setattr(dub, "DUB_DIR", tmp_path / "dubs")
+    monkeypatch.setattr(dub, "REMOTE", "")
+    monkeypatch.setattr(dub.config, "RAW", tmp_path)
+    monkeypatch.setattr(dub, "MIN_FREE_GB", 0.0)
+    calls: list[str] = []
+
+    async def fail_download(client, vid):
+        calls.append(vid)
+        raise ytdlp.YtDlpError("Sign in to confirm you're not a bot")
+
+    monkeypatch.setattr(dub, "dub_video", fail_download)
+    done = asyncio.run(
+        dub.dub_many(
+            [f"v{i}" for i in range(10)], workers=1, make_client=lambda: object()
+        )
+    )
+    assert done == 0
+    assert len(calls) == dub.MAX_CONSECUTIVE_DOWNLOAD_FAILURES
+
+
+def test_find_cached_audio_reuses_audio_dir(tmp_path, monkeypatch):
+    from catalog import config
+
+    monkeypatch.setattr(config, "AUDIO_DIR", tmp_path)
+    (tmp_path / "vid1.m4a.part").write_bytes(b"partial")
+    assert dub._find_cached_audio("vid1") is None
+    (tmp_path / "vid1.m4a").write_bytes(b"audio")
+    assert dub._find_cached_audio("vid1") == tmp_path / "vid1.m4a"
